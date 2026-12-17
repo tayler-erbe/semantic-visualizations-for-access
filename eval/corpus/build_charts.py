@@ -175,7 +175,8 @@ def render(c: dict, path: Path):
     df = pd.DataFrame(c["rows"], columns=["x", "series", "value"])
     series = list(dict.fromkeys(df["series"]))
     xs = list(dict.fromkeys(df["x"]))
-    fig, ax = plt.subplots(figsize=(8, 5), dpi=100)
+    # wider canvas: the legend sits outside the plot so it can never hide a bar or a line
+    fig, ax = plt.subplots(figsize=(9.5, 5), dpi=100)
     t = c["type"]
     if t in ("line", "area"):
         for s in series:
@@ -209,7 +210,7 @@ def render(c: dict, path: Path):
     ax.set_ylabel(c["x_label"] if t == "horizontal_bar" else c["y_label"])
     ax.grid(axis="x" if t == "horizontal_bar" else "y", alpha=0.3)
     if len(series) > 1:
-        ax.legend(fontsize=9)
+        ax.legend(fontsize=9, loc="upper left", bbox_to_anchor=(1.01, 1.0), borderaxespad=0.0, frameon=False)
     fig.tight_layout()
     fig.savefig(path)
     plt.close(fig)

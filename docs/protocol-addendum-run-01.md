@@ -30,7 +30,7 @@ so that everything can be published and re-run by anyone.
 - **Strata:** chart type × complexity (1 series, 2 to 4, 5 or more), 120 charts in total.
 - **Split:** fixed random seed (20261216), 20 development and 100 test charts. The split file
   `eval/charts/split.json` records a SHA-256 hash of every test file. Test-set hash:
-  `fbb67607c542f474`.
+  `99de701d3bd0276b` (see the amendment at the end for why it changed once).
 
 ### 2. A new, independent rules describer
 
@@ -131,3 +131,46 @@ checker did not flag.
 - The charts are clean and drawn by me; real-world charts are messier.
 - Rules and answer key share an author.
 - Level labels are not validated.
+
+## Amendment, 17 December 2026 (before the test run restarted)
+
+Two things changed after the development review. Both were fixed before any test output was
+scored, and the first test run was thrown away.
+
+### The chart images were re-drawn
+
+On the development set, several models said Guam's 2010 bar on chart c002 was about 72%. The
+data says 100%. Looking at the image showed why: **the legend sat on top of the last bars and
+hid their tops.** That was my rendering mistake, and it would have counted against the
+image-based conditions (A1 and A3) unfairly.
+
+- Every chart now puts its legend outside the plot area, on a wider canvas.
+- The data, the specs, the split, the fact sheets and the rule descriptions are byte-for-byte
+  unchanged. Only the PNG files changed, so the test-set hash changed from
+  `fbb67607c542f474` to `99de701d3bd0276b`.
+- The first test run had produced 476 of 14,000 descriptions on the old images when I stopped
+  it. Those were set aside unscored and are not used anywhere. The test run restarted from zero.
+
+### The scorer was tightened on development outputs only
+
+Reading the scorer's "wrong" verdicts on 547 development descriptions showed cases where the
+scorer, not the model, was wrong. I changed these rules, using development charts only:
+
+- **Axis and scale sentences** ("the y-axis runs from 0 to 80,000"): their numbers are counted
+  as unscored, since they describe the axis, not the data.
+- **Bounds** ("over 50%", "less than 1"): unscored, since they are not values.
+- **Hedged numbers** ("about 30%", "roughly 29 percent"): allowed 10% instead of 2%.
+- **Counts** ("8 countries") are only checked when they describe the chart ("the chart shows
+  8 countries"), not a subset ("two countries reach 100%"). Years are never counts.
+- **Extremes**: "second highest", "lowest among the remaining", "most countries" and "the
+  biggest difference" are not checked as highest or lowest. An ambiguous extreme sentence is
+  correct if any plain reading is true: another entity in the same clause as the subject, a
+  named year being the extreme within a named series, or the sentence's number being the
+  extreme value.
+- **Directions** are checked over any pair of years the sentence names, the step into a named
+  year, and the whole series when the sentence says "overall" or names one year.
+- **Ratios** ("more than double") are not checked as comparisons.
+
+These changes make the scorer **more lenient toward the AI conditions**, which works against
+H2, not for it. The rules' own descriptions still score 2,042 of 2,042 claims correct on all
+120 charts. The scorer is frozen as of this commit.
