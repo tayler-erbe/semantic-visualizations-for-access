@@ -1,0 +1,4747 @@
+{
+ "id": "c088",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Share of people using the internet, 3 countries, 1993-2015",
+ "x_label": "Year",
+ "y_label": "Share of people using the internet (%)",
+ "values": [
+  {
+   "x": "1993",
+   "series": "Costa Rica",
+   "value": 0.1
+  },
+  {
+   "x": "1995",
+   "series": "Costa Rica",
+   "value": 0.4
+  },
+  {
+   "x": "1997",
+   "series": "Costa Rica",
+   "value": 1.6
+  },
+  {
+   "x": "1999",
+   "series": "Costa Rica",
+   "value": 3.9
+  },
+  {
+   "x": "2001",
+   "series": "Costa Rica",
+   "value": 9.6
+  },
+  {
+   "x": "2003",
+   "series": "Costa Rica",
+   "value": 20.3
+  },
+  {
+   "x": "2005",
+   "series": "Costa Rica",
+   "value": 22.1
+  },
+  {
+   "x": "2007",
+   "series": "Costa Rica",
+   "value": 28.4
+  },
+  {
+   "x": "2009",
+   "series": "Costa Rica",
+   "value": 34.3
+  },
+  {
+   "x": "2011",
+   "series": "Costa Rica",
+   "value": 39.2
+  },
+  {
+   "x": "2013",
+   "series": "Costa Rica",
+   "value": 46.0
+  },
+  {
+   "x": "2015",
+   "series": "Costa Rica",
+   "value": 59.8
+  },
+  {
+   "x": "1993",
+   "series": "Finland",
+   "value": 2.6
+  },
+  {
+   "x": "1995",
+   "series": "Finland",
+   "value": 13.9
+  },
+  {
+   "x": "1997",
+   "series": "Finland",
+   "value": 19.5
+  },
+  {
+   "x": "1999",
+   "series": "Finland",
+   "value": 32.3
+  },
+  {
+   "x": "2001",
+   "series": "Finland",
+   "value": 43.1
+  },
+  {
+   "x": "2003",
+   "series": "Finland",
+   "value": 69.2
+  },
+  {
+   "x": "2005",
+   "series": "Finland",
+   "value": 74.5
+  },
+  {
+   "x": "2007",
+   "series": "Finland",
+   "value": 80.8
+  },
+  {
+   "x": "2009",
+   "series": "Finland",
+   "value": 82.5
+  },
+  {
+   "x": "2011",
+   "series": "Finland",
+   "value": 88.7
+  },
+  {
+   "x": "2013",
+   "series": "Finland",
+   "value": 91.5
+  },
+  {
+   "x": "2015",
+   "series": "Finland",
+   "value": 86.4
+  },
+  {
+   "x": "1993",
+   "series": "Togo",
+   "value": 0.0
+  },
+  {
+   "x": "1995",
+   "series": "Togo",
+   "value": 0.0
+  },
+  {
+   "x": "1997",
+   "series": "Togo",
+   "value": 0.2
+  },
+  {
+   "x": "1999",
+   "series": "Togo",
+   "value": 0.6
+  },
+  {
+   "x": "2001",
+   "series": "Togo",
+   "value": 0.9
+  },
+  {
+   "x": "2003",
+   "series": "Togo",
+   "value": 1.2
+  },
+  {
+   "x": "2005",
+   "series": "Togo",
+   "value": 1.8
+  },
+  {
+   "x": "2007",
+   "series": "Togo",
+   "value": 2.2
+  },
+  {
+   "x": "2009",
+   "series": "Togo",
+   "value": 2.6
+  },
+  {
+   "x": "2011",
+   "series": "Togo",
+   "value": 3.5
+  },
+  {
+   "x": "2013",
+   "series": "Togo",
+   "value": 4.5
+  },
+  {
+   "x": "2015",
+   "series": "Togo",
+   "value": 7.1
+  }
+ ],
+ "series": {
+  "Costa Rica": {
+   "first": {
+    "at": "1993",
+    "value": 0.1
+   },
+   "last": {
+    "at": "2015",
+    "value": 59.8
+   },
+   "change": 59.699999999999996,
+   "direction": "up",
+   "pct_change": 59699.999999999985,
+   "max": {
+    "at": "2015",
+    "value": 59.8
+   },
+   "min": {
+    "at": "1993",
+    "value": 0.1
+   },
+   "mean": 22.141666666666666,
+   "largest_step": {
+    "from": "2013",
+    "to": "2015",
+    "change": 13.799999999999997
+   },
+   "steps": [
+    {
+     "from": "1993",
+     "to": "1995",
+     "change": 0.30000000000000004,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "1997",
+     "change": 1.2000000000000002,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "1999",
+     "change": 2.3,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2001",
+     "change": 5.699999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2003",
+     "change": 10.700000000000001,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2005",
+     "change": 1.8000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "2005",
+     "to": "2007",
+     "change": 6.299999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "2007",
+     "to": "2009",
+     "change": 5.899999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "2009",
+     "to": "2011",
+     "change": 4.900000000000006,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2013",
+     "change": 6.799999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2015",
+     "change": 13.799999999999997,
+     "direction": "up"
+    }
+   ]
+  },
+  "Finland": {
+   "first": {
+    "at": "1993",
+    "value": 2.6
+   },
+   "last": {
+    "at": "2015",
+    "value": 86.4
+   },
+   "change": 83.80000000000001,
+   "direction": "up",
+   "pct_change": 3223.0769230769233,
+   "max": {
+    "at": "2013",
+    "value": 91.5
+   },
+   "min": {
+    "at": "1993",
+    "value": 2.6
+   },
+   "mean": 57.083333333333336,
+   "largest_step": {
+    "from": "2001",
+    "to": "2003",
+    "change": 26.1
+   },
+   "steps": [
+    {
+     "from": "1993",
+     "to": "1995",
+     "change": 11.3,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "1997",
+     "change": 5.6,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "1999",
+     "change": 12.799999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2001",
+     "change": 10.800000000000004,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2003",
+     "change": 26.1,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2005",
+     "change": 5.299999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "2005",
+     "to": "2007",
+     "change": 6.299999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "2007",
+     "to": "2009",
+     "change": 1.7000000000000028,
+     "direction": "up"
+    },
+    {
+     "from": "2009",
+     "to": "2011",
+     "change": 6.200000000000003,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2013",
+     "change": 2.799999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2015",
+     "change": -5.099999999999994,
+     "direction": "down"
+    }
+   ]
+  },
+  "Togo": {
+   "first": {
+    "at": "1993",
+    "value": 0.0
+   },
+   "last": {
+    "at": "2015",
+    "value": 7.1
+   },
+   "change": 7.1,
+   "direction": "up",
+   "pct_change": null,
+   "max": {
+    "at": "2015",
+    "value": 7.1
+   },
+   "min": {
+    "at": "1993",
+    "value": 0.0
+   },
+   "mean": 2.0500000000000003,
+   "largest_step": {
+    "from": "2013",
+    "to": "2015",
+    "change": 2.5999999999999996
+   },
+   "steps": [
+    {
+     "from": "1993",
+     "to": "1995",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1995",
+     "to": "1997",
+     "change": 0.2,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "1999",
+     "change": 0.39999999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2001",
+     "change": 0.30000000000000004,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2003",
+     "change": 0.29999999999999993,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2005",
+     "change": 0.6000000000000001,
+     "direction": "up"
+    },
+    {
+     "from": "2005",
+     "to": "2007",
+     "change": 0.40000000000000013,
+     "direction": "up"
+    },
+    {
+     "from": "2007",
+     "to": "2009",
+     "change": 0.3999999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "2009",
+     "to": "2011",
+     "change": 0.8999999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2013",
+     "change": 1.0,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2015",
+     "change": 2.5999999999999996,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1993": {
+   "max": {
+    "series": "Finland",
+    "value": 2.6
+   },
+   "min": {
+    "series": "Togo",
+    "value": 0.0
+   }
+  },
+  "1995": {
+   "max": {
+    "series": "Finland",
+    "value": 13.9
+   },
+   "min": {
+    "series": "Togo",
+    "value": 0.0
+   }
+  },
+  "1997": {
+   "max": {
+    "series": "Finland",
+    "value": 19.5
+   },
+   "min": {
+    "series": "Togo",
+    "value": 0.2
+   }
+  },
+  "1999": {
+   "max": {
+    "series": "Finland",
+    "value": 32.3
+   },
+   "min": {
+    "series": "Togo",
+    "value": 0.6
+   }
+  },
+  "2001": {
+   "max": {
+    "series": "Finland",
+    "value": 43.1
+   },
+   "min": {
+    "series": "Togo",
+    "value": 0.9
+   }
+  },
+  "2003": {
+   "max": {
+    "series": "Finland",
+    "value": 69.2
+   },
+   "min": {
+    "series": "Togo",
+    "value": 1.2
+   }
+  },
+  "2005": {
+   "max": {
+    "series": "Finland",
+    "value": 74.5
+   },
+   "min": {
+    "series": "Togo",
+    "value": 1.8
+   }
+  },
+  "2007": {
+   "max": {
+    "series": "Finland",
+    "value": 80.8
+   },
+   "min": {
+    "series": "Togo",
+    "value": 2.2
+   }
+  },
+  "2009": {
+   "max": {
+    "series": "Finland",
+    "value": 82.5
+   },
+   "min": {
+    "series": "Togo",
+    "value": 2.6
+   }
+  },
+  "2011": {
+   "max": {
+    "series": "Finland",
+    "value": 88.7
+   },
+   "min": {
+    "series": "Togo",
+    "value": 3.5
+   }
+  },
+  "2013": {
+   "max": {
+    "series": "Finland",
+    "value": 91.5
+   },
+   "min": {
+    "series": "Togo",
+    "value": 4.5
+   }
+  },
+  "2015": {
+   "max": {
+    "series": "Finland",
+    "value": 86.4
+   },
+   "min": {
+    "series": "Togo",
+    "value": 7.1
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2013",
+   "series": "Finland",
+   "value": 91.5
+  },
+  "min": {
+   "x": "1993",
+   "series": "Togo",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.1,
+   "what": "value Costa Rica at 1993"
+  },
+  {
+   "value": 0.4,
+   "what": "value Costa Rica at 1995"
+  },
+  {
+   "value": 1.6,
+   "what": "value Costa Rica at 1997"
+  },
+  {
+   "value": 3.9,
+   "what": "value Costa Rica at 1999"
+  },
+  {
+   "value": 9.6,
+   "what": "value Costa Rica at 2001"
+  },
+  {
+   "value": 20.3,
+   "what": "value Costa Rica at 2003"
+  },
+  {
+   "value": 22.1,
+   "what": "value Costa Rica at 2005"
+  },
+  {
+   "value": 28.4,
+   "what": "value Costa Rica at 2007"
+  },
+  {
+   "value": 34.3,
+   "what": "value Costa Rica at 2009"
+  },
+  {
+   "value": 39.2,
+   "what": "value Costa Rica at 2011"
+  },
+  {
+   "value": 46.0,
+   "what": "value Costa Rica at 2013"
+  },
+  {
+   "value": 59.8,
+   "what": "value Costa Rica at 2015"
+  },
+  {
+   "value": 2.6,
+   "what": "value Finland at 1993"
+  },
+  {
+   "value": 13.9,
+   "what": "value Finland at 1995"
+  },
+  {
+   "value": 19.5,
+   "what": "value Finland at 1997"
+  },
+  {
+   "value": 32.3,
+   "what": "value Finland at 1999"
+  },
+  {
+   "value": 43.1,
+   "what": "value Finland at 2001"
+  },
+  {
+   "value": 69.2,
+   "what": "value Finland at 2003"
+  },
+  {
+   "value": 74.5,
+   "what": "value Finland at 2005"
+  },
+  {
+   "value": 80.8,
+   "what": "value Finland at 2007"
+  },
+  {
+   "value": 82.5,
+   "what": "value Finland at 2009"
+  },
+  {
+   "value": 88.7,
+   "what": "value Finland at 2011"
+  },
+  {
+   "value": 91.5,
+   "what": "value Finland at 2013"
+  },
+  {
+   "value": 86.4,
+   "what": "value Finland at 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "value Togo at 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "value Togo at 1995"
+  },
+  {
+   "value": 0.2,
+   "what": "value Togo at 1997"
+  },
+  {
+   "value": 0.6,
+   "what": "value Togo at 1999"
+  },
+  {
+   "value": 0.9,
+   "what": "value Togo at 2001"
+  },
+  {
+   "value": 1.2,
+   "what": "value Togo at 2003"
+  },
+  {
+   "value": 1.8,
+   "what": "value Togo at 2005"
+  },
+  {
+   "value": 2.2,
+   "what": "value Togo at 2007"
+  },
+  {
+   "value": 2.6,
+   "what": "value Togo at 2009"
+  },
+  {
+   "value": 3.5,
+   "what": "value Togo at 2011"
+  },
+  {
+   "value": 4.5,
+   "what": "value Togo at 2013"
+  },
+  {
+   "value": 7.1,
+   "what": "value Togo at 2015"
+  },
+  {
+   "value": 59.7,
+   "what": "change Costa Rica 1993 to 2015"
+  },
+  {
+   "value": 22.141667,
+   "what": "mean Costa Rica"
+  },
+  {
+   "value": 59700.0,
+   "what": "percent change Costa Rica"
+  },
+  {
+   "value": 0.3,
+   "what": "change Costa Rica 1993 to 1995"
+  },
+  {
+   "value": 300.0,
+   "what": "percent change Costa Rica 1993 to 1995"
+  },
+  {
+   "value": 1.5,
+   "what": "change Costa Rica 1993 to 1997"
+  },
+  {
+   "value": 1500.0,
+   "what": "percent change Costa Rica 1993 to 1997"
+  },
+  {
+   "value": 3.8,
+   "what": "change Costa Rica 1993 to 1999"
+  },
+  {
+   "value": 3800.0,
+   "what": "percent change Costa Rica 1993 to 1999"
+  },
+  {
+   "value": 9.5,
+   "what": "change Costa Rica 1993 to 2001"
+  },
+  {
+   "value": 9500.0,
+   "what": "percent change Costa Rica 1993 to 2001"
+  },
+  {
+   "value": 20.2,
+   "what": "change Costa Rica 1993 to 2003"
+  },
+  {
+   "value": 20200.0,
+   "what": "percent change Costa Rica 1993 to 2003"
+  },
+  {
+   "value": 22.0,
+   "what": "change Costa Rica 1993 to 2005"
+  },
+  {
+   "value": 22000.0,
+   "what": "percent change Costa Rica 1993 to 2005"
+  },
+  {
+   "value": 28.3,
+   "what": "change Costa Rica 1993 to 2007"
+  },
+  {
+   "value": 28300.0,
+   "what": "percent change Costa Rica 1993 to 2007"
+  },
+  {
+   "value": 34.2,
+   "what": "change Costa Rica 1993 to 2009"
+  },
+  {
+   "value": 34200.0,
+   "what": "percent change Costa Rica 1993 to 2009"
+  },
+  {
+   "value": 39.1,
+   "what": "change Costa Rica 1993 to 2011"
+  },
+  {
+   "value": 39100.0,
+   "what": "percent change Costa Rica 1993 to 2011"
+  },
+  {
+   "value": 45.9,
+   "what": "change Costa Rica 1993 to 2013"
+  },
+  {
+   "value": 45900.0,
+   "what": "percent change Costa Rica 1993 to 2013"
+  },
+  {
+   "value": 59.7,
+   "what": "change Costa Rica 1993 to 2015"
+  },
+  {
+   "value": 59700.0,
+   "what": "percent change Costa Rica 1993 to 2015"
+  },
+  {
+   "value": 1.2,
+   "what": "change Costa Rica 1995 to 1997"
+  },
+  {
+   "value": 300.0,
+   "what": "percent change Costa Rica 1995 to 1997"
+  },
+  {
+   "value": 3.5,
+   "what": "change Costa Rica 1995 to 1999"
+  },
+  {
+   "value": 875.0,
+   "what": "percent change Costa Rica 1995 to 1999"
+  },
+  {
+   "value": 9.2,
+   "what": "change Costa Rica 1995 to 2001"
+  },
+  {
+   "value": 2300.0,
+   "what": "percent change Costa Rica 1995 to 2001"
+  },
+  {
+   "value": 19.9,
+   "what": "change Costa Rica 1995 to 2003"
+  },
+  {
+   "value": 4975.0,
+   "what": "percent change Costa Rica 1995 to 2003"
+  },
+  {
+   "value": 21.7,
+   "what": "change Costa Rica 1995 to 2005"
+  },
+  {
+   "value": 5425.0,
+   "what": "percent change Costa Rica 1995 to 2005"
+  },
+  {
+   "value": 28.0,
+   "what": "change Costa Rica 1995 to 2007"
+  },
+  {
+   "value": 7000.0,
+   "what": "percent change Costa Rica 1995 to 2007"
+  },
+  {
+   "value": 33.9,
+   "what": "change Costa Rica 1995 to 2009"
+  },
+  {
+   "value": 8475.0,
+   "what": "percent change Costa Rica 1995 to 2009"
+  },
+  {
+   "value": 38.8,
+   "what": "change Costa Rica 1995 to 2011"
+  },
+  {
+   "value": 9700.0,
+   "what": "percent change Costa Rica 1995 to 2011"
+  },
+  {
+   "value": 45.6,
+   "what": "change Costa Rica 1995 to 2013"
+  },
+  {
+   "value": 11400.0,
+   "what": "percent change Costa Rica 1995 to 2013"
+  },
+  {
+   "value": 59.4,
+   "what": "change Costa Rica 1995 to 2015"
+  },
+  {
+   "value": 14850.0,
+   "what": "percent change Costa Rica 1995 to 2015"
+  },
+  {
+   "value": 2.3,
+   "what": "change Costa Rica 1997 to 1999"
+  },
+  {
+   "value": 143.75,
+   "what": "percent change Costa Rica 1997 to 1999"
+  },
+  {
+   "value": 8.0,
+   "what": "change Costa Rica 1997 to 2001"
+  },
+  {
+   "value": 500.0,
+   "what": "percent change Costa Rica 1997 to 2001"
+  },
+  {
+   "value": 18.7,
+   "what": "change Costa Rica 1997 to 2003"
+  },
+  {
+   "value": 1168.75,
+   "what": "percent change Costa Rica 1997 to 2003"
+  },
+  {
+   "value": 20.5,
+   "what": "change Costa Rica 1997 to 2005"
+  },
+  {
+   "value": 1281.25,
+   "what": "percent change Costa Rica 1997 to 2005"
+  },
+  {
+   "value": 26.8,
+   "what": "change Costa Rica 1997 to 2007"
+  },
+  {
+   "value": 1675.0,
+   "what": "percent change Costa Rica 1997 to 2007"
+  },
+  {
+   "value": 32.7,
+   "what": "change Costa Rica 1997 to 2009"
+  },
+  {
+   "value": 2043.75,
+   "what": "percent change Costa Rica 1997 to 2009"
+  },
+  {
+   "value": 37.6,
+   "what": "change Costa Rica 1997 to 2011"
+  },
+  {
+   "value": 2350.0,
+   "what": "percent change Costa Rica 1997 to 2011"
+  },
+  {
+   "value": 44.4,
+   "what": "change Costa Rica 1997 to 2013"
+  },
+  {
+   "value": 2775.0,
+   "what": "percent change Costa Rica 1997 to 2013"
+  },
+  {
+   "value": 58.2,
+   "what": "change Costa Rica 1997 to 2015"
+  },
+  {
+   "value": 3637.5,
+   "what": "percent change Costa Rica 1997 to 2015"
+  },
+  {
+   "value": 5.7,
+   "what": "change Costa Rica 1999 to 2001"
+  },
+  {
+   "value": 146.153846,
+   "what": "percent change Costa Rica 1999 to 2001"
+  },
+  {
+   "value": 16.4,
+   "what": "change Costa Rica 1999 to 2003"
+  },
+  {
+   "value": 420.512821,
+   "what": "percent change Costa Rica 1999 to 2003"
+  },
+  {
+   "value": 18.2,
+   "what": "change Costa Rica 1999 to 2005"
+  },
+  {
+   "value": 466.666667,
+   "what": "percent change Costa Rica 1999 to 2005"
+  },
+  {
+   "value": 24.5,
+   "what": "change Costa Rica 1999 to 2007"
+  },
+  {
+   "value": 628.205128,
+   "what": "percent change Costa Rica 1999 to 2007"
+  },
+  {
+   "value": 30.4,
+   "what": "change Costa Rica 1999 to 2009"
+  },
+  {
+   "value": 779.487179,
+   "what": "percent change Costa Rica 1999 to 2009"
+  },
+  {
+   "value": 35.3,
+   "what": "change Costa Rica 1999 to 2011"
+  },
+  {
+   "value": 905.128205,
+   "what": "percent change Costa Rica 1999 to 2011"
+  },
+  {
+   "value": 42.1,
+   "what": "change Costa Rica 1999 to 2013"
+  },
+  {
+   "value": 1079.487179,
+   "what": "percent change Costa Rica 1999 to 2013"
+  },
+  {
+   "value": 55.9,
+   "what": "change Costa Rica 1999 to 2015"
+  },
+  {
+   "value": 1433.333333,
+   "what": "percent change Costa Rica 1999 to 2015"
+  },
+  {
+   "value": 10.7,
+   "what": "change Costa Rica 2001 to 2003"
+  },
+  {
+   "value": 111.458333,
+   "what": "percent change Costa Rica 2001 to 2003"
+  },
+  {
+   "value": 12.5,
+   "what": "change Costa Rica 2001 to 2005"
+  },
+  {
+   "value": 130.208333,
+   "what": "percent change Costa Rica 2001 to 2005"
+  },
+  {
+   "value": 18.8,
+   "what": "change Costa Rica 2001 to 2007"
+  },
+  {
+   "value": 195.833333,
+   "what": "percent change Costa Rica 2001 to 2007"
+  },
+  {
+   "value": 24.7,
+   "what": "change Costa Rica 2001 to 2009"
+  },
+  {
+   "value": 257.291667,
+   "what": "percent change Costa Rica 2001 to 2009"
+  },
+  {
+   "value": 29.6,
+   "what": "change Costa Rica 2001 to 2011"
+  },
+  {
+   "value": 308.333333,
+   "what": "percent change Costa Rica 2001 to 2011"
+  },
+  {
+   "value": 36.4,
+   "what": "change Costa Rica 2001 to 2013"
+  },
+  {
+   "value": 379.166667,
+   "what": "percent change Costa Rica 2001 to 2013"
+  },
+  {
+   "value": 50.2,
+   "what": "change Costa Rica 2001 to 2015"
+  },
+  {
+   "value": 522.916667,
+   "what": "percent change Costa Rica 2001 to 2015"
+  },
+  {
+   "value": 1.8,
+   "what": "change Costa Rica 2003 to 2005"
+  },
+  {
+   "value": 8.866995,
+   "what": "percent change Costa Rica 2003 to 2005"
+  },
+  {
+   "value": 8.1,
+   "what": "change Costa Rica 2003 to 2007"
+  },
+  {
+   "value": 39.901478,
+   "what": "percent change Costa Rica 2003 to 2007"
+  },
+  {
+   "value": 14.0,
+   "what": "change Costa Rica 2003 to 2009"
+  },
+  {
+   "value": 68.965517,
+   "what": "percent change Costa Rica 2003 to 2009"
+  },
+  {
+   "value": 18.9,
+   "what": "change Costa Rica 2003 to 2011"
+  },
+  {
+   "value": 93.103448,
+   "what": "percent change Costa Rica 2003 to 2011"
+  },
+  {
+   "value": 25.7,
+   "what": "change Costa Rica 2003 to 2013"
+  },
+  {
+   "value": 126.600985,
+   "what": "percent change Costa Rica 2003 to 2013"
+  },
+  {
+   "value": 39.5,
+   "what": "change Costa Rica 2003 to 2015"
+  },
+  {
+   "value": 194.581281,
+   "what": "percent change Costa Rica 2003 to 2015"
+  },
+  {
+   "value": 6.3,
+   "what": "change Costa Rica 2005 to 2007"
+  },
+  {
+   "value": 28.506787,
+   "what": "percent change Costa Rica 2005 to 2007"
+  },
+  {
+   "value": 12.2,
+   "what": "change Costa Rica 2005 to 2009"
+  },
+  {
+   "value": 55.20362,
+   "what": "percent change Costa Rica 2005 to 2009"
+  },
+  {
+   "value": 17.1,
+   "what": "change Costa Rica 2005 to 2011"
+  },
+  {
+   "value": 77.375566,
+   "what": "percent change Costa Rica 2005 to 2011"
+  },
+  {
+   "value": 23.9,
+   "what": "change Costa Rica 2005 to 2013"
+  },
+  {
+   "value": 108.144796,
+   "what": "percent change Costa Rica 2005 to 2013"
+  },
+  {
+   "value": 37.7,
+   "what": "change Costa Rica 2005 to 2015"
+  },
+  {
+   "value": 170.588235,
+   "what": "percent change Costa Rica 2005 to 2015"
+  },
+  {
+   "value": 5.9,
+   "what": "change Costa Rica 2007 to 2009"
+  },
+  {
+   "value": 20.774648,
+   "what": "percent change Costa Rica 2007 to 2009"
+  },
+  {
+   "value": 10.8,
+   "what": "change Costa Rica 2007 to 2011"
+  },
+  {
+   "value": 38.028169,
+   "what": "percent change Costa Rica 2007 to 2011"
+  },
+  {
+   "value": 17.6,
+   "what": "change Costa Rica 2007 to 2013"
+  },
+  {
+   "value": 61.971831,
+   "what": "percent change Costa Rica 2007 to 2013"
+  },
+  {
+   "value": 31.4,
+   "what": "change Costa Rica 2007 to 2015"
+  },
+  {
+   "value": 110.56338,
+   "what": "percent change Costa Rica 2007 to 2015"
+  },
+  {
+   "value": 4.9,
+   "what": "change Costa Rica 2009 to 2011"
+  },
+  {
+   "value": 14.285714,
+   "what": "percent change Costa Rica 2009 to 2011"
+  },
+  {
+   "value": 11.7,
+   "what": "change Costa Rica 2009 to 2013"
+  },
+  {
+   "value": 34.110787,
+   "what": "percent change Costa Rica 2009 to 2013"
+  },
+  {
+   "value": 25.5,
+   "what": "change Costa Rica 2009 to 2015"
+  },
+  {
+   "value": 74.344023,
+   "what": "percent change Costa Rica 2009 to 2015"
+  },
+  {
+   "value": 6.8,
+   "what": "change Costa Rica 2011 to 2013"
+  },
+  {
+   "value": 17.346939,
+   "what": "percent change Costa Rica 2011 to 2013"
+  },
+  {
+   "value": 20.6,
+   "what": "change Costa Rica 2011 to 2015"
+  },
+  {
+   "value": 52.55102,
+   "what": "percent change Costa Rica 2011 to 2015"
+  },
+  {
+   "value": 13.8,
+   "what": "change Costa Rica 2013 to 2015"
+  },
+  {
+   "value": 30.0,
+   "what": "percent change Costa Rica 2013 to 2015"
+  },
+  {
+   "value": 83.8,
+   "what": "change Finland 1993 to 2015"
+  },
+  {
+   "value": 57.083333,
+   "what": "mean Finland"
+  },
+  {
+   "value": 3223.076923,
+   "what": "percent change Finland"
+  },
+  {
+   "value": 11.3,
+   "what": "change Finland 1993 to 1995"
+  },
+  {
+   "value": 434.615385,
+   "what": "percent change Finland 1993 to 1995"
+  },
+  {
+   "value": 16.9,
+   "what": "change Finland 1993 to 1997"
+  },
+  {
+   "value": 650.0,
+   "what": "percent change Finland 1993 to 1997"
+  },
+  {
+   "value": 29.7,
+   "what": "change Finland 1993 to 1999"
+  },
+  {
+   "value": 1142.307692,
+   "what": "percent change Finland 1993 to 1999"
+  },
+  {
+   "value": 40.5,
+   "what": "change Finland 1993 to 2001"
+  },
+  {
+   "value": 1557.692308,
+   "what": "percent change Finland 1993 to 2001"
+  },
+  {
+   "value": 66.6,
+   "what": "change Finland 1993 to 2003"
+  },
+  {
+   "value": 2561.538462,
+   "what": "percent change Finland 1993 to 2003"
+  },
+  {
+   "value": 71.9,
+   "what": "change Finland 1993 to 2005"
+  },
+  {
+   "value": 2765.384615,
+   "what": "percent change Finland 1993 to 2005"
+  },
+  {
+   "value": 78.2,
+   "what": "change Finland 1993 to 2007"
+  },
+  {
+   "value": 3007.692308,
+   "what": "percent change Finland 1993 to 2007"
+  },
+  {
+   "value": 79.9,
+   "what": "change Finland 1993 to 2009"
+  },
+  {
+   "value": 3073.076923,
+   "what": "percent change Finland 1993 to 2009"
+  },
+  {
+   "value": 86.1,
+   "what": "change Finland 1993 to 2011"
+  },
+  {
+   "value": 3311.538462,
+   "what": "percent change Finland 1993 to 2011"
+  },
+  {
+   "value": 88.9,
+   "what": "change Finland 1993 to 2013"
+  },
+  {
+   "value": 3419.230769,
+   "what": "percent change Finland 1993 to 2013"
+  },
+  {
+   "value": 83.8,
+   "what": "change Finland 1993 to 2015"
+  },
+  {
+   "value": 3223.076923,
+   "what": "percent change Finland 1993 to 2015"
+  },
+  {
+   "value": 5.6,
+   "what": "change Finland 1995 to 1997"
+  },
+  {
+   "value": 40.28777,
+   "what": "percent change Finland 1995 to 1997"
+  },
+  {
+   "value": 18.4,
+   "what": "change Finland 1995 to 1999"
+  },
+  {
+   "value": 132.374101,
+   "what": "percent change Finland 1995 to 1999"
+  },
+  {
+   "value": 29.2,
+   "what": "change Finland 1995 to 2001"
+  },
+  {
+   "value": 210.071942,
+   "what": "percent change Finland 1995 to 2001"
+  },
+  {
+   "value": 55.3,
+   "what": "change Finland 1995 to 2003"
+  },
+  {
+   "value": 397.841727,
+   "what": "percent change Finland 1995 to 2003"
+  },
+  {
+   "value": 60.6,
+   "what": "change Finland 1995 to 2005"
+  },
+  {
+   "value": 435.971223,
+   "what": "percent change Finland 1995 to 2005"
+  },
+  {
+   "value": 66.9,
+   "what": "change Finland 1995 to 2007"
+  },
+  {
+   "value": 481.294964,
+   "what": "percent change Finland 1995 to 2007"
+  },
+  {
+   "value": 68.6,
+   "what": "change Finland 1995 to 2009"
+  },
+  {
+   "value": 493.52518,
+   "what": "percent change Finland 1995 to 2009"
+  },
+  {
+   "value": 74.8,
+   "what": "change Finland 1995 to 2011"
+  },
+  {
+   "value": 538.129496,
+   "what": "percent change Finland 1995 to 2011"
+  },
+  {
+   "value": 77.6,
+   "what": "change Finland 1995 to 2013"
+  },
+  {
+   "value": 558.273381,
+   "what": "percent change Finland 1995 to 2013"
+  },
+  {
+   "value": 72.5,
+   "what": "change Finland 1995 to 2015"
+  },
+  {
+   "value": 521.582734,
+   "what": "percent change Finland 1995 to 2015"
+  },
+  {
+   "value": 12.8,
+   "what": "change Finland 1997 to 1999"
+  },
+  {
+   "value": 65.641026,
+   "what": "percent change Finland 1997 to 1999"
+  },
+  {
+   "value": 23.6,
+   "what": "change Finland 1997 to 2001"
+  },
+  {
+   "value": 121.025641,
+   "what": "percent change Finland 1997 to 2001"
+  },
+  {
+   "value": 49.7,
+   "what": "change Finland 1997 to 2003"
+  },
+  {
+   "value": 254.871795,
+   "what": "percent change Finland 1997 to 2003"
+  },
+  {
+   "value": 55.0,
+   "what": "change Finland 1997 to 2005"
+  },
+  {
+   "value": 282.051282,
+   "what": "percent change Finland 1997 to 2005"
+  },
+  {
+   "value": 61.3,
+   "what": "change Finland 1997 to 2007"
+  },
+  {
+   "value": 314.358974,
+   "what": "percent change Finland 1997 to 2007"
+  },
+  {
+   "value": 63.0,
+   "what": "change Finland 1997 to 2009"
+  },
+  {
+   "value": 323.076923,
+   "what": "percent change Finland 1997 to 2009"
+  },
+  {
+   "value": 69.2,
+   "what": "change Finland 1997 to 2011"
+  },
+  {
+   "value": 354.871795,
+   "what": "percent change Finland 1997 to 2011"
+  },
+  {
+   "value": 72.0,
+   "what": "change Finland 1997 to 2013"
+  },
+  {
+   "value": 369.230769,
+   "what": "percent change Finland 1997 to 2013"
+  },
+  {
+   "value": 66.9,
+   "what": "change Finland 1997 to 2015"
+  },
+  {
+   "value": 343.076923,
+   "what": "percent change Finland 1997 to 2015"
+  },
+  {
+   "value": 10.8,
+   "what": "change Finland 1999 to 2001"
+  },
+  {
+   "value": 33.436533,
+   "what": "percent change Finland 1999 to 2001"
+  },
+  {
+   "value": 36.9,
+   "what": "change Finland 1999 to 2003"
+  },
+  {
+   "value": 114.241486,
+   "what": "percent change Finland 1999 to 2003"
+  },
+  {
+   "value": 42.2,
+   "what": "change Finland 1999 to 2005"
+  },
+  {
+   "value": 130.650155,
+   "what": "percent change Finland 1999 to 2005"
+  },
+  {
+   "value": 48.5,
+   "what": "change Finland 1999 to 2007"
+  },
+  {
+   "value": 150.154799,
+   "what": "percent change Finland 1999 to 2007"
+  },
+  {
+   "value": 50.2,
+   "what": "change Finland 1999 to 2009"
+  },
+  {
+   "value": 155.417957,
+   "what": "percent change Finland 1999 to 2009"
+  },
+  {
+   "value": 56.4,
+   "what": "change Finland 1999 to 2011"
+  },
+  {
+   "value": 174.613003,
+   "what": "percent change Finland 1999 to 2011"
+  },
+  {
+   "value": 59.2,
+   "what": "change Finland 1999 to 2013"
+  },
+  {
+   "value": 183.281734,
+   "what": "percent change Finland 1999 to 2013"
+  },
+  {
+   "value": 54.1,
+   "what": "change Finland 1999 to 2015"
+  },
+  {
+   "value": 167.49226,
+   "what": "percent change Finland 1999 to 2015"
+  },
+  {
+   "value": 26.1,
+   "what": "change Finland 2001 to 2003"
+  },
+  {
+   "value": 60.556845,
+   "what": "percent change Finland 2001 to 2003"
+  },
+  {
+   "value": 31.4,
+   "what": "change Finland 2001 to 2005"
+  },
+  {
+   "value": 72.853828,
+   "what": "percent change Finland 2001 to 2005"
+  },
+  {
+   "value": 37.7,
+   "what": "change Finland 2001 to 2007"
+  },
+  {
+   "value": 87.470998,
+   "what": "percent change Finland 2001 to 2007"
+  },
+  {
+   "value": 39.4,
+   "what": "change Finland 2001 to 2009"
+  },
+  {
+   "value": 91.415313,
+   "what": "percent change Finland 2001 to 2009"
+  },
+  {
+   "value": 45.6,
+   "what": "change Finland 2001 to 2011"
+  },
+  {
+   "value": 105.800464,
+   "what": "percent change Finland 2001 to 2011"
+  },
+  {
+   "value": 48.4,
+   "what": "change Finland 2001 to 2013"
+  },
+  {
+   "value": 112.296984,
+   "what": "percent change Finland 2001 to 2013"
+  },
+  {
+   "value": 43.3,
+   "what": "change Finland 2001 to 2015"
+  },
+  {
+   "value": 100.464037,
+   "what": "percent change Finland 2001 to 2015"
+  },
+  {
+   "value": 5.3,
+   "what": "change Finland 2003 to 2005"
+  },
+  {
+   "value": 7.65896,
+   "what": "percent change Finland 2003 to 2005"
+  },
+  {
+   "value": 11.6,
+   "what": "change Finland 2003 to 2007"
+  },
+  {
+   "value": 16.763006,
+   "what": "percent change Finland 2003 to 2007"
+  },
+  {
+   "value": 13.3,
+   "what": "change Finland 2003 to 2009"
+  },
+  {
+   "value": 19.219653,
+   "what": "percent change Finland 2003 to 2009"
+  },
+  {
+   "value": 19.5,
+   "what": "change Finland 2003 to 2011"
+  },
+  {
+   "value": 28.179191,
+   "what": "percent change Finland 2003 to 2011"
+  },
+  {
+   "value": 22.3,
+   "what": "change Finland 2003 to 2013"
+  },
+  {
+   "value": 32.225434,
+   "what": "percent change Finland 2003 to 2013"
+  },
+  {
+   "value": 17.2,
+   "what": "change Finland 2003 to 2015"
+  },
+  {
+   "value": 24.855491,
+   "what": "percent change Finland 2003 to 2015"
+  },
+  {
+   "value": 6.3,
+   "what": "change Finland 2005 to 2007"
+  },
+  {
+   "value": 8.456376,
+   "what": "percent change Finland 2005 to 2007"
+  },
+  {
+   "value": 8.0,
+   "what": "change Finland 2005 to 2009"
+  },
+  {
+   "value": 10.738255,
+   "what": "percent change Finland 2005 to 2009"
+  },
+  {
+   "value": 14.2,
+   "what": "change Finland 2005 to 2011"
+  },
+  {
+   "value": 19.060403,
+   "what": "percent change Finland 2005 to 2011"
+  },
+  {
+   "value": 17.0,
+   "what": "change Finland 2005 to 2013"
+  },
+  {
+   "value": 22.818792,
+   "what": "percent change Finland 2005 to 2013"
+  },
+  {
+   "value": 11.9,
+   "what": "change Finland 2005 to 2015"
+  },
+  {
+   "value": 15.973154,
+   "what": "percent change Finland 2005 to 2015"
+  },
+  {
+   "value": 1.7,
+   "what": "change Finland 2007 to 2009"
+  },
+  {
+   "value": 2.10396,
+   "what": "percent change Finland 2007 to 2009"
+  },
+  {
+   "value": 7.9,
+   "what": "change Finland 2007 to 2011"
+  },
+  {
+   "value": 9.777228,
+   "what": "percent change Finland 2007 to 2011"
+  },
+  {
+   "value": 10.7,
+   "what": "change Finland 2007 to 2013"
+  },
+  {
+   "value": 13.242574,
+   "what": "percent change Finland 2007 to 2013"
+  },
+  {
+   "value": 5.6,
+   "what": "change Finland 2007 to 2015"
+  },
+  {
+   "value": 6.930693,
+   "what": "percent change Finland 2007 to 2015"
+  },
+  {
+   "value": 6.2,
+   "what": "change Finland 2009 to 2011"
+  },
+  {
+   "value": 7.515152,
+   "what": "percent change Finland 2009 to 2011"
+  },
+  {
+   "value": 9.0,
+   "what": "change Finland 2009 to 2013"
+  },
+  {
+   "value": 10.909091,
+   "what": "percent change Finland 2009 to 2013"
+  },
+  {
+   "value": 3.9,
+   "what": "change Finland 2009 to 2015"
+  },
+  {
+   "value": 4.727273,
+   "what": "percent change Finland 2009 to 2015"
+  },
+  {
+   "value": 2.8,
+   "what": "change Finland 2011 to 2013"
+  },
+  {
+   "value": 3.156708,
+   "what": "percent change Finland 2011 to 2013"
+  },
+  {
+   "value": 2.3,
+   "what": "change Finland 2011 to 2015"
+  },
+  {
+   "value": 2.59301,
+   "what": "percent change Finland 2011 to 2015"
+  },
+  {
+   "value": 5.1,
+   "what": "change Finland 2013 to 2015"
+  },
+  {
+   "value": 5.57377,
+   "what": "percent change Finland 2013 to 2015"
+  },
+  {
+   "value": 7.1,
+   "what": "change Togo 1993 to 2015"
+  },
+  {
+   "value": 2.05,
+   "what": "mean Togo"
+  },
+  {
+   "value": 0.0,
+   "what": "change Togo 1993 to 1995"
+  },
+  {
+   "value": 0.2,
+   "what": "change Togo 1993 to 1997"
+  },
+  {
+   "value": 0.6,
+   "what": "change Togo 1993 to 1999"
+  },
+  {
+   "value": 0.9,
+   "what": "change Togo 1993 to 2001"
+  },
+  {
+   "value": 1.2,
+   "what": "change Togo 1993 to 2003"
+  },
+  {
+   "value": 1.8,
+   "what": "change Togo 1993 to 2005"
+  },
+  {
+   "value": 2.2,
+   "what": "change Togo 1993 to 2007"
+  },
+  {
+   "value": 2.6,
+   "what": "change Togo 1993 to 2009"
+  },
+  {
+   "value": 3.5,
+   "what": "change Togo 1993 to 2011"
+  },
+  {
+   "value": 4.5,
+   "what": "change Togo 1993 to 2013"
+  },
+  {
+   "value": 7.1,
+   "what": "change Togo 1993 to 2015"
+  },
+  {
+   "value": 0.2,
+   "what": "change Togo 1995 to 1997"
+  },
+  {
+   "value": 0.6,
+   "what": "change Togo 1995 to 1999"
+  },
+  {
+   "value": 0.9,
+   "what": "change Togo 1995 to 2001"
+  },
+  {
+   "value": 1.2,
+   "what": "change Togo 1995 to 2003"
+  },
+  {
+   "value": 1.8,
+   "what": "change Togo 1995 to 2005"
+  },
+  {
+   "value": 2.2,
+   "what": "change Togo 1995 to 2007"
+  },
+  {
+   "value": 2.6,
+   "what": "change Togo 1995 to 2009"
+  },
+  {
+   "value": 3.5,
+   "what": "change Togo 1995 to 2011"
+  },
+  {
+   "value": 4.5,
+   "what": "change Togo 1995 to 2013"
+  },
+  {
+   "value": 7.1,
+   "what": "change Togo 1995 to 2015"
+  },
+  {
+   "value": 0.4,
+   "what": "change Togo 1997 to 1999"
+  },
+  {
+   "value": 200.0,
+   "what": "percent change Togo 1997 to 1999"
+  },
+  {
+   "value": 0.7,
+   "what": "change Togo 1997 to 2001"
+  },
+  {
+   "value": 350.0,
+   "what": "percent change Togo 1997 to 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "change Togo 1997 to 2003"
+  },
+  {
+   "value": 500.0,
+   "what": "percent change Togo 1997 to 2003"
+  },
+  {
+   "value": 1.6,
+   "what": "change Togo 1997 to 2005"
+  },
+  {
+   "value": 800.0,
+   "what": "percent change Togo 1997 to 2005"
+  },
+  {
+   "value": 2.0,
+   "what": "change Togo 1997 to 2007"
+  },
+  {
+   "value": 1000.0,
+   "what": "percent change Togo 1997 to 2007"
+  },
+  {
+   "value": 2.4,
+   "what": "change Togo 1997 to 2009"
+  },
+  {
+   "value": 1200.0,
+   "what": "percent change Togo 1997 to 2009"
+  },
+  {
+   "value": 3.3,
+   "what": "change Togo 1997 to 2011"
+  },
+  {
+   "value": 1650.0,
+   "what": "percent change Togo 1997 to 2011"
+  },
+  {
+   "value": 4.3,
+   "what": "change Togo 1997 to 2013"
+  },
+  {
+   "value": 2150.0,
+   "what": "percent change Togo 1997 to 2013"
+  },
+  {
+   "value": 6.9,
+   "what": "change Togo 1997 to 2015"
+  },
+  {
+   "value": 3450.0,
+   "what": "percent change Togo 1997 to 2015"
+  },
+  {
+   "value": 0.3,
+   "what": "change Togo 1999 to 2001"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Togo 1999 to 2001"
+  },
+  {
+   "value": 0.6,
+   "what": "change Togo 1999 to 2003"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Togo 1999 to 2003"
+  },
+  {
+   "value": 1.2,
+   "what": "change Togo 1999 to 2005"
+  },
+  {
+   "value": 200.0,
+   "what": "percent change Togo 1999 to 2005"
+  },
+  {
+   "value": 1.6,
+   "what": "change Togo 1999 to 2007"
+  },
+  {
+   "value": 266.666667,
+   "what": "percent change Togo 1999 to 2007"
+  },
+  {
+   "value": 2.0,
+   "what": "change Togo 1999 to 2009"
+  },
+  {
+   "value": 333.333333,
+   "what": "percent change Togo 1999 to 2009"
+  },
+  {
+   "value": 2.9,
+   "what": "change Togo 1999 to 2011"
+  },
+  {
+   "value": 483.333333,
+   "what": "percent change Togo 1999 to 2011"
+  },
+  {
+   "value": 3.9,
+   "what": "change Togo 1999 to 2013"
+  },
+  {
+   "value": 650.0,
+   "what": "percent change Togo 1999 to 2013"
+  },
+  {
+   "value": 6.5,
+   "what": "change Togo 1999 to 2015"
+  },
+  {
+   "value": 1083.333333,
+   "what": "percent change Togo 1999 to 2015"
+  },
+  {
+   "value": 0.3,
+   "what": "change Togo 2001 to 2003"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Togo 2001 to 2003"
+  },
+  {
+   "value": 0.9,
+   "what": "change Togo 2001 to 2005"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Togo 2001 to 2005"
+  },
+  {
+   "value": 1.3,
+   "what": "change Togo 2001 to 2007"
+  },
+  {
+   "value": 144.444444,
+   "what": "percent change Togo 2001 to 2007"
+  },
+  {
+   "value": 1.7,
+   "what": "change Togo 2001 to 2009"
+  },
+  {
+   "value": 188.888889,
+   "what": "percent change Togo 2001 to 2009"
+  },
+  {
+   "value": 2.6,
+   "what": "change Togo 2001 to 2011"
+  },
+  {
+   "value": 288.888889,
+   "what": "percent change Togo 2001 to 2011"
+  },
+  {
+   "value": 3.6,
+   "what": "change Togo 2001 to 2013"
+  },
+  {
+   "value": 400.0,
+   "what": "percent change Togo 2001 to 2013"
+  },
+  {
+   "value": 6.2,
+   "what": "change Togo 2001 to 2015"
+  },
+  {
+   "value": 688.888889,
+   "what": "percent change Togo 2001 to 2015"
+  },
+  {
+   "value": 0.6,
+   "what": "change Togo 2003 to 2005"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Togo 2003 to 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "change Togo 2003 to 2007"
+  },
+  {
+   "value": 83.333333,
+   "what": "percent change Togo 2003 to 2007"
+  },
+  {
+   "value": 1.4,
+   "what": "change Togo 2003 to 2009"
+  },
+  {
+   "value": 116.666667,
+   "what": "percent change Togo 2003 to 2009"
+  },
+  {
+   "value": 2.3,
+   "what": "change Togo 2003 to 2011"
+  },
+  {
+   "value": 191.666667,
+   "what": "percent change Togo 2003 to 2011"
+  },
+  {
+   "value": 3.3,
+   "what": "change Togo 2003 to 2013"
+  },
+  {
+   "value": 275.0,
+   "what": "percent change Togo 2003 to 2013"
+  },
+  {
+   "value": 5.9,
+   "what": "change Togo 2003 to 2015"
+  },
+  {
+   "value": 491.666667,
+   "what": "percent change Togo 2003 to 2015"
+  },
+  {
+   "value": 0.4,
+   "what": "change Togo 2005 to 2007"
+  },
+  {
+   "value": 22.222222,
+   "what": "percent change Togo 2005 to 2007"
+  },
+  {
+   "value": 0.8,
+   "what": "change Togo 2005 to 2009"
+  },
+  {
+   "value": 44.444444,
+   "what": "percent change Togo 2005 to 2009"
+  },
+  {
+   "value": 1.7,
+   "what": "change Togo 2005 to 2011"
+  },
+  {
+   "value": 94.444444,
+   "what": "percent change Togo 2005 to 2011"
+  },
+  {
+   "value": 2.7,
+   "what": "change Togo 2005 to 2013"
+  },
+  {
+   "value": 150.0,
+   "what": "percent change Togo 2005 to 2013"
+  },
+  {
+   "value": 5.3,
+   "what": "change Togo 2005 to 2015"
+  },
+  {
+   "value": 294.444444,
+   "what": "percent change Togo 2005 to 2015"
+  },
+  {
+   "value": 0.4,
+   "what": "change Togo 2007 to 2009"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Togo 2007 to 2009"
+  },
+  {
+   "value": 1.3,
+   "what": "change Togo 2007 to 2011"
+  },
+  {
+   "value": 59.090909,
+   "what": "percent change Togo 2007 to 2011"
+  },
+  {
+   "value": 2.3,
+   "what": "change Togo 2007 to 2013"
+  },
+  {
+   "value": 104.545455,
+   "what": "percent change Togo 2007 to 2013"
+  },
+  {
+   "value": 4.9,
+   "what": "change Togo 2007 to 2015"
+  },
+  {
+   "value": 222.727273,
+   "what": "percent change Togo 2007 to 2015"
+  },
+  {
+   "value": 0.9,
+   "what": "change Togo 2009 to 2011"
+  },
+  {
+   "value": 34.615385,
+   "what": "percent change Togo 2009 to 2011"
+  },
+  {
+   "value": 1.9,
+   "what": "change Togo 2009 to 2013"
+  },
+  {
+   "value": 73.076923,
+   "what": "percent change Togo 2009 to 2013"
+  },
+  {
+   "value": 4.5,
+   "what": "change Togo 2009 to 2015"
+  },
+  {
+   "value": 173.076923,
+   "what": "percent change Togo 2009 to 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "change Togo 2011 to 2013"
+  },
+  {
+   "value": 28.571429,
+   "what": "percent change Togo 2011 to 2013"
+  },
+  {
+   "value": 3.6,
+   "what": "change Togo 2011 to 2015"
+  },
+  {
+   "value": 102.857143,
+   "what": "percent change Togo 2011 to 2015"
+  },
+  {
+   "value": 2.6,
+   "what": "change Togo 2013 to 2015"
+  },
+  {
+   "value": 57.777778,
+   "what": "percent change Togo 2013 to 2015"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Costa Rica: 1993 vs 1995"
+  },
+  {
+   "value": 0.25,
+   "what": "ratio Costa Rica: 1993 / 1995"
+  },
+  {
+   "value": 4.0,
+   "what": "ratio Costa Rica: 1995 / 1993"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Costa Rica: 1993 vs 1997"
+  },
+  {
+   "value": 0.0625,
+   "what": "ratio Costa Rica: 1993 / 1997"
+  },
+  {
+   "value": 16.0,
+   "what": "ratio Costa Rica: 1997 / 1993"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Costa Rica: 1993 vs 1999"
+  },
+  {
+   "value": 0.025641,
+   "what": "ratio Costa Rica: 1993 / 1999"
+  },
+  {
+   "value": 39.0,
+   "what": "ratio Costa Rica: 1999 / 1993"
+  },
+  {
+   "value": 9.5,
+   "what": "difference Costa Rica: 1993 vs 2001"
+  },
+  {
+   "value": 0.010417,
+   "what": "ratio Costa Rica: 1993 / 2001"
+  },
+  {
+   "value": 96.0,
+   "what": "ratio Costa Rica: 2001 / 1993"
+  },
+  {
+   "value": 20.2,
+   "what": "difference Costa Rica: 1993 vs 2003"
+  },
+  {
+   "value": 0.004926,
+   "what": "ratio Costa Rica: 1993 / 2003"
+  },
+  {
+   "value": 203.0,
+   "what": "ratio Costa Rica: 2003 / 1993"
+  },
+  {
+   "value": 22.0,
+   "what": "difference Costa Rica: 1993 vs 2005"
+  },
+  {
+   "value": 0.004525,
+   "what": "ratio Costa Rica: 1993 / 2005"
+  },
+  {
+   "value": 221.0,
+   "what": "ratio Costa Rica: 2005 / 1993"
+  },
+  {
+   "value": 28.3,
+   "what": "difference Costa Rica: 1993 vs 2007"
+  },
+  {
+   "value": 0.003521,
+   "what": "ratio Costa Rica: 1993 / 2007"
+  },
+  {
+   "value": 284.0,
+   "what": "ratio Costa Rica: 2007 / 1993"
+  },
+  {
+   "value": 34.2,
+   "what": "difference Costa Rica: 1993 vs 2009"
+  },
+  {
+   "value": 0.002915,
+   "what": "ratio Costa Rica: 1993 / 2009"
+  },
+  {
+   "value": 343.0,
+   "what": "ratio Costa Rica: 2009 / 1993"
+  },
+  {
+   "value": 39.1,
+   "what": "difference Costa Rica: 1993 vs 2011"
+  },
+  {
+   "value": 0.002551,
+   "what": "ratio Costa Rica: 1993 / 2011"
+  },
+  {
+   "value": 392.0,
+   "what": "ratio Costa Rica: 2011 / 1993"
+  },
+  {
+   "value": 45.9,
+   "what": "difference Costa Rica: 1993 vs 2013"
+  },
+  {
+   "value": 0.002174,
+   "what": "ratio Costa Rica: 1993 / 2013"
+  },
+  {
+   "value": 460.0,
+   "what": "ratio Costa Rica: 2013 / 1993"
+  },
+  {
+   "value": 59.7,
+   "what": "difference Costa Rica: 1993 vs 2015"
+  },
+  {
+   "value": 0.001672,
+   "what": "ratio Costa Rica: 1993 / 2015"
+  },
+  {
+   "value": 598.0,
+   "what": "ratio Costa Rica: 2015 / 1993"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Costa Rica: 1995 vs 1997"
+  },
+  {
+   "value": 0.25,
+   "what": "ratio Costa Rica: 1995 / 1997"
+  },
+  {
+   "value": 4.0,
+   "what": "ratio Costa Rica: 1997 / 1995"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Costa Rica: 1995 vs 1999"
+  },
+  {
+   "value": 0.102564,
+   "what": "ratio Costa Rica: 1995 / 1999"
+  },
+  {
+   "value": 9.75,
+   "what": "ratio Costa Rica: 1999 / 1995"
+  },
+  {
+   "value": 9.2,
+   "what": "difference Costa Rica: 1995 vs 2001"
+  },
+  {
+   "value": 0.041667,
+   "what": "ratio Costa Rica: 1995 / 2001"
+  },
+  {
+   "value": 24.0,
+   "what": "ratio Costa Rica: 2001 / 1995"
+  },
+  {
+   "value": 19.9,
+   "what": "difference Costa Rica: 1995 vs 2003"
+  },
+  {
+   "value": 0.019704,
+   "what": "ratio Costa Rica: 1995 / 2003"
+  },
+  {
+   "value": 50.75,
+   "what": "ratio Costa Rica: 2003 / 1995"
+  },
+  {
+   "value": 21.7,
+   "what": "difference Costa Rica: 1995 vs 2005"
+  },
+  {
+   "value": 0.0181,
+   "what": "ratio Costa Rica: 1995 / 2005"
+  },
+  {
+   "value": 55.25,
+   "what": "ratio Costa Rica: 2005 / 1995"
+  },
+  {
+   "value": 28.0,
+   "what": "difference Costa Rica: 1995 vs 2007"
+  },
+  {
+   "value": 0.014085,
+   "what": "ratio Costa Rica: 1995 / 2007"
+  },
+  {
+   "value": 71.0,
+   "what": "ratio Costa Rica: 2007 / 1995"
+  },
+  {
+   "value": 33.9,
+   "what": "difference Costa Rica: 1995 vs 2009"
+  },
+  {
+   "value": 0.011662,
+   "what": "ratio Costa Rica: 1995 / 2009"
+  },
+  {
+   "value": 85.75,
+   "what": "ratio Costa Rica: 2009 / 1995"
+  },
+  {
+   "value": 38.8,
+   "what": "difference Costa Rica: 1995 vs 2011"
+  },
+  {
+   "value": 0.010204,
+   "what": "ratio Costa Rica: 1995 / 2011"
+  },
+  {
+   "value": 98.0,
+   "what": "ratio Costa Rica: 2011 / 1995"
+  },
+  {
+   "value": 45.6,
+   "what": "difference Costa Rica: 1995 vs 2013"
+  },
+  {
+   "value": 0.008696,
+   "what": "ratio Costa Rica: 1995 / 2013"
+  },
+  {
+   "value": 115.0,
+   "what": "ratio Costa Rica: 2013 / 1995"
+  },
+  {
+   "value": 59.4,
+   "what": "difference Costa Rica: 1995 vs 2015"
+  },
+  {
+   "value": 0.006689,
+   "what": "ratio Costa Rica: 1995 / 2015"
+  },
+  {
+   "value": 149.5,
+   "what": "ratio Costa Rica: 2015 / 1995"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Costa Rica: 1997 vs 1999"
+  },
+  {
+   "value": 0.410256,
+   "what": "ratio Costa Rica: 1997 / 1999"
+  },
+  {
+   "value": 2.4375,
+   "what": "ratio Costa Rica: 1999 / 1997"
+  },
+  {
+   "value": 8.0,
+   "what": "difference Costa Rica: 1997 vs 2001"
+  },
+  {
+   "value": 0.166667,
+   "what": "ratio Costa Rica: 1997 / 2001"
+  },
+  {
+   "value": 6.0,
+   "what": "ratio Costa Rica: 2001 / 1997"
+  },
+  {
+   "value": 18.7,
+   "what": "difference Costa Rica: 1997 vs 2003"
+  },
+  {
+   "value": 0.078818,
+   "what": "ratio Costa Rica: 1997 / 2003"
+  },
+  {
+   "value": 12.6875,
+   "what": "ratio Costa Rica: 2003 / 1997"
+  },
+  {
+   "value": 20.5,
+   "what": "difference Costa Rica: 1997 vs 2005"
+  },
+  {
+   "value": 0.072398,
+   "what": "ratio Costa Rica: 1997 / 2005"
+  },
+  {
+   "value": 13.8125,
+   "what": "ratio Costa Rica: 2005 / 1997"
+  },
+  {
+   "value": 26.8,
+   "what": "difference Costa Rica: 1997 vs 2007"
+  },
+  {
+   "value": 0.056338,
+   "what": "ratio Costa Rica: 1997 / 2007"
+  },
+  {
+   "value": 17.75,
+   "what": "ratio Costa Rica: 2007 / 1997"
+  },
+  {
+   "value": 32.7,
+   "what": "difference Costa Rica: 1997 vs 2009"
+  },
+  {
+   "value": 0.046647,
+   "what": "ratio Costa Rica: 1997 / 2009"
+  },
+  {
+   "value": 21.4375,
+   "what": "ratio Costa Rica: 2009 / 1997"
+  },
+  {
+   "value": 37.6,
+   "what": "difference Costa Rica: 1997 vs 2011"
+  },
+  {
+   "value": 0.040816,
+   "what": "ratio Costa Rica: 1997 / 2011"
+  },
+  {
+   "value": 24.5,
+   "what": "ratio Costa Rica: 2011 / 1997"
+  },
+  {
+   "value": 44.4,
+   "what": "difference Costa Rica: 1997 vs 2013"
+  },
+  {
+   "value": 0.034783,
+   "what": "ratio Costa Rica: 1997 / 2013"
+  },
+  {
+   "value": 28.75,
+   "what": "ratio Costa Rica: 2013 / 1997"
+  },
+  {
+   "value": 58.2,
+   "what": "difference Costa Rica: 1997 vs 2015"
+  },
+  {
+   "value": 0.026756,
+   "what": "ratio Costa Rica: 1997 / 2015"
+  },
+  {
+   "value": 37.375,
+   "what": "ratio Costa Rica: 2015 / 1997"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Costa Rica: 1999 vs 2001"
+  },
+  {
+   "value": 0.40625,
+   "what": "ratio Costa Rica: 1999 / 2001"
+  },
+  {
+   "value": 2.461538,
+   "what": "ratio Costa Rica: 2001 / 1999"
+  },
+  {
+   "value": 16.4,
+   "what": "difference Costa Rica: 1999 vs 2003"
+  },
+  {
+   "value": 0.192118,
+   "what": "ratio Costa Rica: 1999 / 2003"
+  },
+  {
+   "value": 5.205128,
+   "what": "ratio Costa Rica: 2003 / 1999"
+  },
+  {
+   "value": 18.2,
+   "what": "difference Costa Rica: 1999 vs 2005"
+  },
+  {
+   "value": 0.176471,
+   "what": "ratio Costa Rica: 1999 / 2005"
+  },
+  {
+   "value": 5.666667,
+   "what": "ratio Costa Rica: 2005 / 1999"
+  },
+  {
+   "value": 24.5,
+   "what": "difference Costa Rica: 1999 vs 2007"
+  },
+  {
+   "value": 0.137324,
+   "what": "ratio Costa Rica: 1999 / 2007"
+  },
+  {
+   "value": 7.282051,
+   "what": "ratio Costa Rica: 2007 / 1999"
+  },
+  {
+   "value": 30.4,
+   "what": "difference Costa Rica: 1999 vs 2009"
+  },
+  {
+   "value": 0.113703,
+   "what": "ratio Costa Rica: 1999 / 2009"
+  },
+  {
+   "value": 8.794872,
+   "what": "ratio Costa Rica: 2009 / 1999"
+  },
+  {
+   "value": 35.3,
+   "what": "difference Costa Rica: 1999 vs 2011"
+  },
+  {
+   "value": 0.09949,
+   "what": "ratio Costa Rica: 1999 / 2011"
+  },
+  {
+   "value": 10.051282,
+   "what": "ratio Costa Rica: 2011 / 1999"
+  },
+  {
+   "value": 42.1,
+   "what": "difference Costa Rica: 1999 vs 2013"
+  },
+  {
+   "value": 0.084783,
+   "what": "ratio Costa Rica: 1999 / 2013"
+  },
+  {
+   "value": 11.794872,
+   "what": "ratio Costa Rica: 2013 / 1999"
+  },
+  {
+   "value": 55.9,
+   "what": "difference Costa Rica: 1999 vs 2015"
+  },
+  {
+   "value": 0.065217,
+   "what": "ratio Costa Rica: 1999 / 2015"
+  },
+  {
+   "value": 15.333333,
+   "what": "ratio Costa Rica: 2015 / 1999"
+  },
+  {
+   "value": 10.7,
+   "what": "difference Costa Rica: 2001 vs 2003"
+  },
+  {
+   "value": 0.472906,
+   "what": "ratio Costa Rica: 2001 / 2003"
+  },
+  {
+   "value": 2.114583,
+   "what": "ratio Costa Rica: 2003 / 2001"
+  },
+  {
+   "value": 12.5,
+   "what": "difference Costa Rica: 2001 vs 2005"
+  },
+  {
+   "value": 0.434389,
+   "what": "ratio Costa Rica: 2001 / 2005"
+  },
+  {
+   "value": 2.302083,
+   "what": "ratio Costa Rica: 2005 / 2001"
+  },
+  {
+   "value": 18.8,
+   "what": "difference Costa Rica: 2001 vs 2007"
+  },
+  {
+   "value": 0.338028,
+   "what": "ratio Costa Rica: 2001 / 2007"
+  },
+  {
+   "value": 2.958333,
+   "what": "ratio Costa Rica: 2007 / 2001"
+  },
+  {
+   "value": 24.7,
+   "what": "difference Costa Rica: 2001 vs 2009"
+  },
+  {
+   "value": 0.279883,
+   "what": "ratio Costa Rica: 2001 / 2009"
+  },
+  {
+   "value": 3.572917,
+   "what": "ratio Costa Rica: 2009 / 2001"
+  },
+  {
+   "value": 29.6,
+   "what": "difference Costa Rica: 2001 vs 2011"
+  },
+  {
+   "value": 0.244898,
+   "what": "ratio Costa Rica: 2001 / 2011"
+  },
+  {
+   "value": 4.083333,
+   "what": "ratio Costa Rica: 2011 / 2001"
+  },
+  {
+   "value": 36.4,
+   "what": "difference Costa Rica: 2001 vs 2013"
+  },
+  {
+   "value": 0.208696,
+   "what": "ratio Costa Rica: 2001 / 2013"
+  },
+  {
+   "value": 4.791667,
+   "what": "ratio Costa Rica: 2013 / 2001"
+  },
+  {
+   "value": 50.2,
+   "what": "difference Costa Rica: 2001 vs 2015"
+  },
+  {
+   "value": 0.160535,
+   "what": "ratio Costa Rica: 2001 / 2015"
+  },
+  {
+   "value": 6.229167,
+   "what": "ratio Costa Rica: 2015 / 2001"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Costa Rica: 2003 vs 2005"
+  },
+  {
+   "value": 0.918552,
+   "what": "ratio Costa Rica: 2003 / 2005"
+  },
+  {
+   "value": 1.08867,
+   "what": "ratio Costa Rica: 2005 / 2003"
+  },
+  {
+   "value": 8.1,
+   "what": "difference Costa Rica: 2003 vs 2007"
+  },
+  {
+   "value": 0.714789,
+   "what": "ratio Costa Rica: 2003 / 2007"
+  },
+  {
+   "value": 1.399015,
+   "what": "ratio Costa Rica: 2007 / 2003"
+  },
+  {
+   "value": 14.0,
+   "what": "difference Costa Rica: 2003 vs 2009"
+  },
+  {
+   "value": 0.591837,
+   "what": "ratio Costa Rica: 2003 / 2009"
+  },
+  {
+   "value": 1.689655,
+   "what": "ratio Costa Rica: 2009 / 2003"
+  },
+  {
+   "value": 18.9,
+   "what": "difference Costa Rica: 2003 vs 2011"
+  },
+  {
+   "value": 0.517857,
+   "what": "ratio Costa Rica: 2003 / 2011"
+  },
+  {
+   "value": 1.931034,
+   "what": "ratio Costa Rica: 2011 / 2003"
+  },
+  {
+   "value": 25.7,
+   "what": "difference Costa Rica: 2003 vs 2013"
+  },
+  {
+   "value": 0.441304,
+   "what": "ratio Costa Rica: 2003 / 2013"
+  },
+  {
+   "value": 2.26601,
+   "what": "ratio Costa Rica: 2013 / 2003"
+  },
+  {
+   "value": 39.5,
+   "what": "difference Costa Rica: 2003 vs 2015"
+  },
+  {
+   "value": 0.339465,
+   "what": "ratio Costa Rica: 2003 / 2015"
+  },
+  {
+   "value": 2.945813,
+   "what": "ratio Costa Rica: 2015 / 2003"
+  },
+  {
+   "value": 6.3,
+   "what": "difference Costa Rica: 2005 vs 2007"
+  },
+  {
+   "value": 0.778169,
+   "what": "ratio Costa Rica: 2005 / 2007"
+  },
+  {
+   "value": 1.285068,
+   "what": "ratio Costa Rica: 2007 / 2005"
+  },
+  {
+   "value": 12.2,
+   "what": "difference Costa Rica: 2005 vs 2009"
+  },
+  {
+   "value": 0.644315,
+   "what": "ratio Costa Rica: 2005 / 2009"
+  },
+  {
+   "value": 1.552036,
+   "what": "ratio Costa Rica: 2009 / 2005"
+  },
+  {
+   "value": 17.1,
+   "what": "difference Costa Rica: 2005 vs 2011"
+  },
+  {
+   "value": 0.563776,
+   "what": "ratio Costa Rica: 2005 / 2011"
+  },
+  {
+   "value": 1.773756,
+   "what": "ratio Costa Rica: 2011 / 2005"
+  },
+  {
+   "value": 23.9,
+   "what": "difference Costa Rica: 2005 vs 2013"
+  },
+  {
+   "value": 0.480435,
+   "what": "ratio Costa Rica: 2005 / 2013"
+  },
+  {
+   "value": 2.081448,
+   "what": "ratio Costa Rica: 2013 / 2005"
+  },
+  {
+   "value": 37.7,
+   "what": "difference Costa Rica: 2005 vs 2015"
+  },
+  {
+   "value": 0.369565,
+   "what": "ratio Costa Rica: 2005 / 2015"
+  },
+  {
+   "value": 2.705882,
+   "what": "ratio Costa Rica: 2015 / 2005"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Costa Rica: 2007 vs 2009"
+  },
+  {
+   "value": 0.827988,
+   "what": "ratio Costa Rica: 2007 / 2009"
+  },
+  {
+   "value": 1.207746,
+   "what": "ratio Costa Rica: 2009 / 2007"
+  },
+  {
+   "value": 10.8,
+   "what": "difference Costa Rica: 2007 vs 2011"
+  },
+  {
+   "value": 0.72449,
+   "what": "ratio Costa Rica: 2007 / 2011"
+  },
+  {
+   "value": 1.380282,
+   "what": "ratio Costa Rica: 2011 / 2007"
+  },
+  {
+   "value": 17.6,
+   "what": "difference Costa Rica: 2007 vs 2013"
+  },
+  {
+   "value": 0.617391,
+   "what": "ratio Costa Rica: 2007 / 2013"
+  },
+  {
+   "value": 1.619718,
+   "what": "ratio Costa Rica: 2013 / 2007"
+  },
+  {
+   "value": 31.4,
+   "what": "difference Costa Rica: 2007 vs 2015"
+  },
+  {
+   "value": 0.474916,
+   "what": "ratio Costa Rica: 2007 / 2015"
+  },
+  {
+   "value": 2.105634,
+   "what": "ratio Costa Rica: 2015 / 2007"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Costa Rica: 2009 vs 2011"
+  },
+  {
+   "value": 0.875,
+   "what": "ratio Costa Rica: 2009 / 2011"
+  },
+  {
+   "value": 1.142857,
+   "what": "ratio Costa Rica: 2011 / 2009"
+  },
+  {
+   "value": 11.7,
+   "what": "difference Costa Rica: 2009 vs 2013"
+  },
+  {
+   "value": 0.745652,
+   "what": "ratio Costa Rica: 2009 / 2013"
+  },
+  {
+   "value": 1.341108,
+   "what": "ratio Costa Rica: 2013 / 2009"
+  },
+  {
+   "value": 25.5,
+   "what": "difference Costa Rica: 2009 vs 2015"
+  },
+  {
+   "value": 0.573579,
+   "what": "ratio Costa Rica: 2009 / 2015"
+  },
+  {
+   "value": 1.74344,
+   "what": "ratio Costa Rica: 2015 / 2009"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Costa Rica: 2011 vs 2013"
+  },
+  {
+   "value": 0.852174,
+   "what": "ratio Costa Rica: 2011 / 2013"
+  },
+  {
+   "value": 1.173469,
+   "what": "ratio Costa Rica: 2013 / 2011"
+  },
+  {
+   "value": 20.6,
+   "what": "difference Costa Rica: 2011 vs 2015"
+  },
+  {
+   "value": 0.655518,
+   "what": "ratio Costa Rica: 2011 / 2015"
+  },
+  {
+   "value": 1.52551,
+   "what": "ratio Costa Rica: 2015 / 2011"
+  },
+  {
+   "value": 13.8,
+   "what": "difference Costa Rica: 2013 vs 2015"
+  },
+  {
+   "value": 0.769231,
+   "what": "ratio Costa Rica: 2013 / 2015"
+  },
+  {
+   "value": 1.3,
+   "what": "ratio Costa Rica: 2015 / 2013"
+  },
+  {
+   "value": 11.3,
+   "what": "difference Finland: 1993 vs 1995"
+  },
+  {
+   "value": 0.18705,
+   "what": "ratio Finland: 1993 / 1995"
+  },
+  {
+   "value": 5.346154,
+   "what": "ratio Finland: 1995 / 1993"
+  },
+  {
+   "value": 16.9,
+   "what": "difference Finland: 1993 vs 1997"
+  },
+  {
+   "value": 0.133333,
+   "what": "ratio Finland: 1993 / 1997"
+  },
+  {
+   "value": 7.5,
+   "what": "ratio Finland: 1997 / 1993"
+  },
+  {
+   "value": 29.7,
+   "what": "difference Finland: 1993 vs 1999"
+  },
+  {
+   "value": 0.080495,
+   "what": "ratio Finland: 1993 / 1999"
+  },
+  {
+   "value": 12.423077,
+   "what": "ratio Finland: 1999 / 1993"
+  },
+  {
+   "value": 40.5,
+   "what": "difference Finland: 1993 vs 2001"
+  },
+  {
+   "value": 0.060325,
+   "what": "ratio Finland: 1993 / 2001"
+  },
+  {
+   "value": 16.576923,
+   "what": "ratio Finland: 2001 / 1993"
+  },
+  {
+   "value": 66.6,
+   "what": "difference Finland: 1993 vs 2003"
+  },
+  {
+   "value": 0.037572,
+   "what": "ratio Finland: 1993 / 2003"
+  },
+  {
+   "value": 26.615385,
+   "what": "ratio Finland: 2003 / 1993"
+  },
+  {
+   "value": 71.9,
+   "what": "difference Finland: 1993 vs 2005"
+  },
+  {
+   "value": 0.034899,
+   "what": "ratio Finland: 1993 / 2005"
+  },
+  {
+   "value": 28.653846,
+   "what": "ratio Finland: 2005 / 1993"
+  },
+  {
+   "value": 78.2,
+   "what": "difference Finland: 1993 vs 2007"
+  },
+  {
+   "value": 0.032178,
+   "what": "ratio Finland: 1993 / 2007"
+  },
+  {
+   "value": 31.076923,
+   "what": "ratio Finland: 2007 / 1993"
+  },
+  {
+   "value": 79.9,
+   "what": "difference Finland: 1993 vs 2009"
+  },
+  {
+   "value": 0.031515,
+   "what": "ratio Finland: 1993 / 2009"
+  },
+  {
+   "value": 31.730769,
+   "what": "ratio Finland: 2009 / 1993"
+  },
+  {
+   "value": 86.1,
+   "what": "difference Finland: 1993 vs 2011"
+  },
+  {
+   "value": 0.029312,
+   "what": "ratio Finland: 1993 / 2011"
+  },
+  {
+   "value": 34.115385,
+   "what": "ratio Finland: 2011 / 1993"
+  },
+  {
+   "value": 88.9,
+   "what": "difference Finland: 1993 vs 2013"
+  },
+  {
+   "value": 0.028415,
+   "what": "ratio Finland: 1993 / 2013"
+  },
+  {
+   "value": 35.192308,
+   "what": "ratio Finland: 2013 / 1993"
+  },
+  {
+   "value": 83.8,
+   "what": "difference Finland: 1993 vs 2015"
+  },
+  {
+   "value": 0.030093,
+   "what": "ratio Finland: 1993 / 2015"
+  },
+  {
+   "value": 33.230769,
+   "what": "ratio Finland: 2015 / 1993"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Finland: 1995 vs 1997"
+  },
+  {
+   "value": 0.712821,
+   "what": "ratio Finland: 1995 / 1997"
+  },
+  {
+   "value": 1.402878,
+   "what": "ratio Finland: 1997 / 1995"
+  },
+  {
+   "value": 18.4,
+   "what": "difference Finland: 1995 vs 1999"
+  },
+  {
+   "value": 0.430341,
+   "what": "ratio Finland: 1995 / 1999"
+  },
+  {
+   "value": 2.323741,
+   "what": "ratio Finland: 1999 / 1995"
+  },
+  {
+   "value": 29.2,
+   "what": "difference Finland: 1995 vs 2001"
+  },
+  {
+   "value": 0.322506,
+   "what": "ratio Finland: 1995 / 2001"
+  },
+  {
+   "value": 3.100719,
+   "what": "ratio Finland: 2001 / 1995"
+  },
+  {
+   "value": 55.3,
+   "what": "difference Finland: 1995 vs 2003"
+  },
+  {
+   "value": 0.200867,
+   "what": "ratio Finland: 1995 / 2003"
+  },
+  {
+   "value": 4.978417,
+   "what": "ratio Finland: 2003 / 1995"
+  },
+  {
+   "value": 60.6,
+   "what": "difference Finland: 1995 vs 2005"
+  },
+  {
+   "value": 0.186577,
+   "what": "ratio Finland: 1995 / 2005"
+  },
+  {
+   "value": 5.359712,
+   "what": "ratio Finland: 2005 / 1995"
+  },
+  {
+   "value": 66.9,
+   "what": "difference Finland: 1995 vs 2007"
+  },
+  {
+   "value": 0.17203,
+   "what": "ratio Finland: 1995 / 2007"
+  },
+  {
+   "value": 5.81295,
+   "what": "ratio Finland: 2007 / 1995"
+  },
+  {
+   "value": 68.6,
+   "what": "difference Finland: 1995 vs 2009"
+  },
+  {
+   "value": 0.168485,
+   "what": "ratio Finland: 1995 / 2009"
+  },
+  {
+   "value": 5.935252,
+   "what": "ratio Finland: 2009 / 1995"
+  },
+  {
+   "value": 74.8,
+   "what": "difference Finland: 1995 vs 2011"
+  },
+  {
+   "value": 0.156708,
+   "what": "ratio Finland: 1995 / 2011"
+  },
+  {
+   "value": 6.381295,
+   "what": "ratio Finland: 2011 / 1995"
+  },
+  {
+   "value": 77.6,
+   "what": "difference Finland: 1995 vs 2013"
+  },
+  {
+   "value": 0.151913,
+   "what": "ratio Finland: 1995 / 2013"
+  },
+  {
+   "value": 6.582734,
+   "what": "ratio Finland: 2013 / 1995"
+  },
+  {
+   "value": 72.5,
+   "what": "difference Finland: 1995 vs 2015"
+  },
+  {
+   "value": 0.16088,
+   "what": "ratio Finland: 1995 / 2015"
+  },
+  {
+   "value": 6.215827,
+   "what": "ratio Finland: 2015 / 1995"
+  },
+  {
+   "value": 12.8,
+   "what": "difference Finland: 1997 vs 1999"
+  },
+  {
+   "value": 0.603715,
+   "what": "ratio Finland: 1997 / 1999"
+  },
+  {
+   "value": 1.65641,
+   "what": "ratio Finland: 1999 / 1997"
+  },
+  {
+   "value": 23.6,
+   "what": "difference Finland: 1997 vs 2001"
+  },
+  {
+   "value": 0.452436,
+   "what": "ratio Finland: 1997 / 2001"
+  },
+  {
+   "value": 2.210256,
+   "what": "ratio Finland: 2001 / 1997"
+  },
+  {
+   "value": 49.7,
+   "what": "difference Finland: 1997 vs 2003"
+  },
+  {
+   "value": 0.281792,
+   "what": "ratio Finland: 1997 / 2003"
+  },
+  {
+   "value": 3.548718,
+   "what": "ratio Finland: 2003 / 1997"
+  },
+  {
+   "value": 55.0,
+   "what": "difference Finland: 1997 vs 2005"
+  },
+  {
+   "value": 0.261745,
+   "what": "ratio Finland: 1997 / 2005"
+  },
+  {
+   "value": 3.820513,
+   "what": "ratio Finland: 2005 / 1997"
+  },
+  {
+   "value": 61.3,
+   "what": "difference Finland: 1997 vs 2007"
+  },
+  {
+   "value": 0.241337,
+   "what": "ratio Finland: 1997 / 2007"
+  },
+  {
+   "value": 4.14359,
+   "what": "ratio Finland: 2007 / 1997"
+  },
+  {
+   "value": 63.0,
+   "what": "difference Finland: 1997 vs 2009"
+  },
+  {
+   "value": 0.236364,
+   "what": "ratio Finland: 1997 / 2009"
+  },
+  {
+   "value": 4.230769,
+   "what": "ratio Finland: 2009 / 1997"
+  },
+  {
+   "value": 69.2,
+   "what": "difference Finland: 1997 vs 2011"
+  },
+  {
+   "value": 0.219842,
+   "what": "ratio Finland: 1997 / 2011"
+  },
+  {
+   "value": 4.548718,
+   "what": "ratio Finland: 2011 / 1997"
+  },
+  {
+   "value": 72.0,
+   "what": "difference Finland: 1997 vs 2013"
+  },
+  {
+   "value": 0.213115,
+   "what": "ratio Finland: 1997 / 2013"
+  },
+  {
+   "value": 4.692308,
+   "what": "ratio Finland: 2013 / 1997"
+  },
+  {
+   "value": 66.9,
+   "what": "difference Finland: 1997 vs 2015"
+  },
+  {
+   "value": 0.225694,
+   "what": "ratio Finland: 1997 / 2015"
+  },
+  {
+   "value": 4.430769,
+   "what": "ratio Finland: 2015 / 1997"
+  },
+  {
+   "value": 10.8,
+   "what": "difference Finland: 1999 vs 2001"
+  },
+  {
+   "value": 0.74942,
+   "what": "ratio Finland: 1999 / 2001"
+  },
+  {
+   "value": 1.334365,
+   "what": "ratio Finland: 2001 / 1999"
+  },
+  {
+   "value": 36.9,
+   "what": "difference Finland: 1999 vs 2003"
+  },
+  {
+   "value": 0.466763,
+   "what": "ratio Finland: 1999 / 2003"
+  },
+  {
+   "value": 2.142415,
+   "what": "ratio Finland: 2003 / 1999"
+  },
+  {
+   "value": 42.2,
+   "what": "difference Finland: 1999 vs 2005"
+  },
+  {
+   "value": 0.433557,
+   "what": "ratio Finland: 1999 / 2005"
+  },
+  {
+   "value": 2.306502,
+   "what": "ratio Finland: 2005 / 1999"
+  },
+  {
+   "value": 48.5,
+   "what": "difference Finland: 1999 vs 2007"
+  },
+  {
+   "value": 0.399752,
+   "what": "ratio Finland: 1999 / 2007"
+  },
+  {
+   "value": 2.501548,
+   "what": "ratio Finland: 2007 / 1999"
+  },
+  {
+   "value": 50.2,
+   "what": "difference Finland: 1999 vs 2009"
+  },
+  {
+   "value": 0.391515,
+   "what": "ratio Finland: 1999 / 2009"
+  },
+  {
+   "value": 2.55418,
+   "what": "ratio Finland: 2009 / 1999"
+  },
+  {
+   "value": 56.4,
+   "what": "difference Finland: 1999 vs 2011"
+  },
+  {
+   "value": 0.364149,
+   "what": "ratio Finland: 1999 / 2011"
+  },
+  {
+   "value": 2.74613,
+   "what": "ratio Finland: 2011 / 1999"
+  },
+  {
+   "value": 59.2,
+   "what": "difference Finland: 1999 vs 2013"
+  },
+  {
+   "value": 0.353005,
+   "what": "ratio Finland: 1999 / 2013"
+  },
+  {
+   "value": 2.832817,
+   "what": "ratio Finland: 2013 / 1999"
+  },
+  {
+   "value": 54.1,
+   "what": "difference Finland: 1999 vs 2015"
+  },
+  {
+   "value": 0.373843,
+   "what": "ratio Finland: 1999 / 2015"
+  },
+  {
+   "value": 2.674923,
+   "what": "ratio Finland: 2015 / 1999"
+  },
+  {
+   "value": 26.1,
+   "what": "difference Finland: 2001 vs 2003"
+  },
+  {
+   "value": 0.622832,
+   "what": "ratio Finland: 2001 / 2003"
+  },
+  {
+   "value": 1.605568,
+   "what": "ratio Finland: 2003 / 2001"
+  },
+  {
+   "value": 31.4,
+   "what": "difference Finland: 2001 vs 2005"
+  },
+  {
+   "value": 0.578523,
+   "what": "ratio Finland: 2001 / 2005"
+  },
+  {
+   "value": 1.728538,
+   "what": "ratio Finland: 2005 / 2001"
+  },
+  {
+   "value": 37.7,
+   "what": "difference Finland: 2001 vs 2007"
+  },
+  {
+   "value": 0.533416,
+   "what": "ratio Finland: 2001 / 2007"
+  },
+  {
+   "value": 1.87471,
+   "what": "ratio Finland: 2007 / 2001"
+  },
+  {
+   "value": 39.4,
+   "what": "difference Finland: 2001 vs 2009"
+  },
+  {
+   "value": 0.522424,
+   "what": "ratio Finland: 2001 / 2009"
+  },
+  {
+   "value": 1.914153,
+   "what": "ratio Finland: 2009 / 2001"
+  },
+  {
+   "value": 45.6,
+   "what": "difference Finland: 2001 vs 2011"
+  },
+  {
+   "value": 0.485908,
+   "what": "ratio Finland: 2001 / 2011"
+  },
+  {
+   "value": 2.058005,
+   "what": "ratio Finland: 2011 / 2001"
+  },
+  {
+   "value": 48.4,
+   "what": "difference Finland: 2001 vs 2013"
+  },
+  {
+   "value": 0.471038,
+   "what": "ratio Finland: 2001 / 2013"
+  },
+  {
+   "value": 2.12297,
+   "what": "ratio Finland: 2013 / 2001"
+  },
+  {
+   "value": 43.3,
+   "what": "difference Finland: 2001 vs 2015"
+  },
+  {
+   "value": 0.498843,
+   "what": "ratio Finland: 2001 / 2015"
+  },
+  {
+   "value": 2.00464,
+   "what": "ratio Finland: 2015 / 2001"
+  },
+  {
+   "value": 5.3,
+   "what": "difference Finland: 2003 vs 2005"
+  },
+  {
+   "value": 0.928859,
+   "what": "ratio Finland: 2003 / 2005"
+  },
+  {
+   "value": 1.07659,
+   "what": "ratio Finland: 2005 / 2003"
+  },
+  {
+   "value": 11.6,
+   "what": "difference Finland: 2003 vs 2007"
+  },
+  {
+   "value": 0.856436,
+   "what": "ratio Finland: 2003 / 2007"
+  },
+  {
+   "value": 1.16763,
+   "what": "ratio Finland: 2007 / 2003"
+  },
+  {
+   "value": 13.3,
+   "what": "difference Finland: 2003 vs 2009"
+  },
+  {
+   "value": 0.838788,
+   "what": "ratio Finland: 2003 / 2009"
+  },
+  {
+   "value": 1.192197,
+   "what": "ratio Finland: 2009 / 2003"
+  },
+  {
+   "value": 19.5,
+   "what": "difference Finland: 2003 vs 2011"
+  },
+  {
+   "value": 0.780158,
+   "what": "ratio Finland: 2003 / 2011"
+  },
+  {
+   "value": 1.281792,
+   "what": "ratio Finland: 2011 / 2003"
+  },
+  {
+   "value": 22.3,
+   "what": "difference Finland: 2003 vs 2013"
+  },
+  {
+   "value": 0.756284,
+   "what": "ratio Finland: 2003 / 2013"
+  },
+  {
+   "value": 1.322254,
+   "what": "ratio Finland: 2013 / 2003"
+  },
+  {
+   "value": 17.2,
+   "what": "difference Finland: 2003 vs 2015"
+  },
+  {
+   "value": 0.800926,
+   "what": "ratio Finland: 2003 / 2015"
+  },
+  {
+   "value": 1.248555,
+   "what": "ratio Finland: 2015 / 2003"
+  },
+  {
+   "value": 6.3,
+   "what": "difference Finland: 2005 vs 2007"
+  },
+  {
+   "value": 0.92203,
+   "what": "ratio Finland: 2005 / 2007"
+  },
+  {
+   "value": 1.084564,
+   "what": "ratio Finland: 2007 / 2005"
+  },
+  {
+   "value": 8.0,
+   "what": "difference Finland: 2005 vs 2009"
+  },
+  {
+   "value": 0.90303,
+   "what": "ratio Finland: 2005 / 2009"
+  },
+  {
+   "value": 1.107383,
+   "what": "ratio Finland: 2009 / 2005"
+  },
+  {
+   "value": 14.2,
+   "what": "difference Finland: 2005 vs 2011"
+  },
+  {
+   "value": 0.83991,
+   "what": "ratio Finland: 2005 / 2011"
+  },
+  {
+   "value": 1.190604,
+   "what": "ratio Finland: 2011 / 2005"
+  },
+  {
+   "value": 17.0,
+   "what": "difference Finland: 2005 vs 2013"
+  },
+  {
+   "value": 0.814208,
+   "what": "ratio Finland: 2005 / 2013"
+  },
+  {
+   "value": 1.228188,
+   "what": "ratio Finland: 2013 / 2005"
+  },
+  {
+   "value": 11.9,
+   "what": "difference Finland: 2005 vs 2015"
+  },
+  {
+   "value": 0.862269,
+   "what": "ratio Finland: 2005 / 2015"
+  },
+  {
+   "value": 1.159732,
+   "what": "ratio Finland: 2015 / 2005"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Finland: 2007 vs 2009"
+  },
+  {
+   "value": 0.979394,
+   "what": "ratio Finland: 2007 / 2009"
+  },
+  {
+   "value": 1.02104,
+   "what": "ratio Finland: 2009 / 2007"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Finland: 2007 vs 2011"
+  },
+  {
+   "value": 0.910936,
+   "what": "ratio Finland: 2007 / 2011"
+  },
+  {
+   "value": 1.097772,
+   "what": "ratio Finland: 2011 / 2007"
+  },
+  {
+   "value": 10.7,
+   "what": "difference Finland: 2007 vs 2013"
+  },
+  {
+   "value": 0.88306,
+   "what": "ratio Finland: 2007 / 2013"
+  },
+  {
+   "value": 1.132426,
+   "what": "ratio Finland: 2013 / 2007"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Finland: 2007 vs 2015"
+  },
+  {
+   "value": 0.935185,
+   "what": "ratio Finland: 2007 / 2015"
+  },
+  {
+   "value": 1.069307,
+   "what": "ratio Finland: 2015 / 2007"
+  },
+  {
+   "value": 6.2,
+   "what": "difference Finland: 2009 vs 2011"
+  },
+  {
+   "value": 0.930101,
+   "what": "ratio Finland: 2009 / 2011"
+  },
+  {
+   "value": 1.075152,
+   "what": "ratio Finland: 2011 / 2009"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Finland: 2009 vs 2013"
+  },
+  {
+   "value": 0.901639,
+   "what": "ratio Finland: 2009 / 2013"
+  },
+  {
+   "value": 1.109091,
+   "what": "ratio Finland: 2013 / 2009"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Finland: 2009 vs 2015"
+  },
+  {
+   "value": 0.954861,
+   "what": "ratio Finland: 2009 / 2015"
+  },
+  {
+   "value": 1.047273,
+   "what": "ratio Finland: 2015 / 2009"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Finland: 2011 vs 2013"
+  },
+  {
+   "value": 0.969399,
+   "what": "ratio Finland: 2011 / 2013"
+  },
+  {
+   "value": 1.031567,
+   "what": "ratio Finland: 2013 / 2011"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Finland: 2011 vs 2015"
+  },
+  {
+   "value": 1.02662,
+   "what": "ratio Finland: 2011 / 2015"
+  },
+  {
+   "value": 0.97407,
+   "what": "ratio Finland: 2015 / 2011"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Finland: 2013 vs 2015"
+  },
+  {
+   "value": 1.059028,
+   "what": "ratio Finland: 2013 / 2015"
+  },
+  {
+   "value": 0.944262,
+   "what": "ratio Finland: 2015 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Togo: 1993 vs 1995"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Togo: 1993 vs 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1993 / 1997"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Togo: 1993 vs 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1993 / 1999"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Togo: 1993 vs 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1993 / 2001"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Togo: 1993 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1993 / 2003"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Togo: 1993 vs 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1993 / 2005"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Togo: 1993 vs 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1993 / 2007"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Togo: 1993 vs 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1993 / 2009"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Togo: 1993 vs 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1993 / 2011"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Togo: 1993 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1993 / 2013"
+  },
+  {
+   "value": 7.1,
+   "what": "difference Togo: 1993 vs 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1993 / 2015"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Togo: 1995 vs 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1995 / 1997"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Togo: 1995 vs 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1995 / 1999"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Togo: 1995 vs 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1995 / 2001"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Togo: 1995 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1995 / 2003"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Togo: 1995 vs 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1995 / 2005"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Togo: 1995 vs 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1995 / 2007"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Togo: 1995 vs 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1995 / 2009"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Togo: 1995 vs 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1995 / 2011"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Togo: 1995 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1995 / 2013"
+  },
+  {
+   "value": 7.1,
+   "what": "difference Togo: 1995 vs 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Togo: 1995 / 2015"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Togo: 1997 vs 1999"
+  },
+  {
+   "value": 0.333333,
+   "what": "ratio Togo: 1997 / 1999"
+  },
+  {
+   "value": 3.0,
+   "what": "ratio Togo: 1999 / 1997"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Togo: 1997 vs 2001"
+  },
+  {
+   "value": 0.222222,
+   "what": "ratio Togo: 1997 / 2001"
+  },
+  {
+   "value": 4.5,
+   "what": "ratio Togo: 2001 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Togo: 1997 vs 2003"
+  },
+  {
+   "value": 0.166667,
+   "what": "ratio Togo: 1997 / 2003"
+  },
+  {
+   "value": 6.0,
+   "what": "ratio Togo: 2003 / 1997"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Togo: 1997 vs 2005"
+  },
+  {
+   "value": 0.111111,
+   "what": "ratio Togo: 1997 / 2005"
+  },
+  {
+   "value": 9.0,
+   "what": "ratio Togo: 2005 / 1997"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Togo: 1997 vs 2007"
+  },
+  {
+   "value": 0.090909,
+   "what": "ratio Togo: 1997 / 2007"
+  },
+  {
+   "value": 11.0,
+   "what": "ratio Togo: 2007 / 1997"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Togo: 1997 vs 2009"
+  },
+  {
+   "value": 0.076923,
+   "what": "ratio Togo: 1997 / 2009"
+  },
+  {
+   "value": 13.0,
+   "what": "ratio Togo: 2009 / 1997"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Togo: 1997 vs 2011"
+  },
+  {
+   "value": 0.057143,
+   "what": "ratio Togo: 1997 / 2011"
+  },
+  {
+   "value": 17.5,
+   "what": "ratio Togo: 2011 / 1997"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Togo: 1997 vs 2013"
+  },
+  {
+   "value": 0.044444,
+   "what": "ratio Togo: 1997 / 2013"
+  },
+  {
+   "value": 22.5,
+   "what": "ratio Togo: 2013 / 1997"
+  },
+  {
+   "value": 6.9,
+   "what": "difference Togo: 1997 vs 2015"
+  },
+  {
+   "value": 0.028169,
+   "what": "ratio Togo: 1997 / 2015"
+  },
+  {
+   "value": 35.5,
+   "what": "ratio Togo: 2015 / 1997"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Togo: 1999 vs 2001"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Togo: 1999 / 2001"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Togo: 2001 / 1999"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Togo: 1999 vs 2003"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Togo: 1999 / 2003"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Togo: 2003 / 1999"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Togo: 1999 vs 2005"
+  },
+  {
+   "value": 0.333333,
+   "what": "ratio Togo: 1999 / 2005"
+  },
+  {
+   "value": 3.0,
+   "what": "ratio Togo: 2005 / 1999"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Togo: 1999 vs 2007"
+  },
+  {
+   "value": 0.272727,
+   "what": "ratio Togo: 1999 / 2007"
+  },
+  {
+   "value": 3.666667,
+   "what": "ratio Togo: 2007 / 1999"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Togo: 1999 vs 2009"
+  },
+  {
+   "value": 0.230769,
+   "what": "ratio Togo: 1999 / 2009"
+  },
+  {
+   "value": 4.333333,
+   "what": "ratio Togo: 2009 / 1999"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Togo: 1999 vs 2011"
+  },
+  {
+   "value": 0.171429,
+   "what": "ratio Togo: 1999 / 2011"
+  },
+  {
+   "value": 5.833333,
+   "what": "ratio Togo: 2011 / 1999"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Togo: 1999 vs 2013"
+  },
+  {
+   "value": 0.133333,
+   "what": "ratio Togo: 1999 / 2013"
+  },
+  {
+   "value": 7.5,
+   "what": "ratio Togo: 2013 / 1999"
+  },
+  {
+   "value": 6.5,
+   "what": "difference Togo: 1999 vs 2015"
+  },
+  {
+   "value": 0.084507,
+   "what": "ratio Togo: 1999 / 2015"
+  },
+  {
+   "value": 11.833333,
+   "what": "ratio Togo: 2015 / 1999"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Togo: 2001 vs 2003"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Togo: 2001 / 2003"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Togo: 2003 / 2001"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Togo: 2001 vs 2005"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Togo: 2001 / 2005"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Togo: 2005 / 2001"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Togo: 2001 vs 2007"
+  },
+  {
+   "value": 0.409091,
+   "what": "ratio Togo: 2001 / 2007"
+  },
+  {
+   "value": 2.444444,
+   "what": "ratio Togo: 2007 / 2001"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Togo: 2001 vs 2009"
+  },
+  {
+   "value": 0.346154,
+   "what": "ratio Togo: 2001 / 2009"
+  },
+  {
+   "value": 2.888889,
+   "what": "ratio Togo: 2009 / 2001"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Togo: 2001 vs 2011"
+  },
+  {
+   "value": 0.257143,
+   "what": "ratio Togo: 2001 / 2011"
+  },
+  {
+   "value": 3.888889,
+   "what": "ratio Togo: 2011 / 2001"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Togo: 2001 vs 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio Togo: 2001 / 2013"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio Togo: 2013 / 2001"
+  },
+  {
+   "value": 6.2,
+   "what": "difference Togo: 2001 vs 2015"
+  },
+  {
+   "value": 0.126761,
+   "what": "ratio Togo: 2001 / 2015"
+  },
+  {
+   "value": 7.888889,
+   "what": "ratio Togo: 2015 / 2001"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Togo: 2003 vs 2005"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Togo: 2003 / 2005"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Togo: 2005 / 2003"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Togo: 2003 vs 2007"
+  },
+  {
+   "value": 0.545455,
+   "what": "ratio Togo: 2003 / 2007"
+  },
+  {
+   "value": 1.833333,
+   "what": "ratio Togo: 2007 / 2003"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Togo: 2003 vs 2009"
+  },
+  {
+   "value": 0.461538,
+   "what": "ratio Togo: 2003 / 2009"
+  },
+  {
+   "value": 2.166667,
+   "what": "ratio Togo: 2009 / 2003"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Togo: 2003 vs 2011"
+  },
+  {
+   "value": 0.342857,
+   "what": "ratio Togo: 2003 / 2011"
+  },
+  {
+   "value": 2.916667,
+   "what": "ratio Togo: 2011 / 2003"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Togo: 2003 vs 2013"
+  },
+  {
+   "value": 0.266667,
+   "what": "ratio Togo: 2003 / 2013"
+  },
+  {
+   "value": 3.75,
+   "what": "ratio Togo: 2013 / 2003"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Togo: 2003 vs 2015"
+  },
+  {
+   "value": 0.169014,
+   "what": "ratio Togo: 2003 / 2015"
+  },
+  {
+   "value": 5.916667,
+   "what": "ratio Togo: 2015 / 2003"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Togo: 2005 vs 2007"
+  },
+  {
+   "value": 0.818182,
+   "what": "ratio Togo: 2005 / 2007"
+  },
+  {
+   "value": 1.222222,
+   "what": "ratio Togo: 2007 / 2005"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Togo: 2005 vs 2009"
+  },
+  {
+   "value": 0.692308,
+   "what": "ratio Togo: 2005 / 2009"
+  },
+  {
+   "value": 1.444444,
+   "what": "ratio Togo: 2009 / 2005"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Togo: 2005 vs 2011"
+  },
+  {
+   "value": 0.514286,
+   "what": "ratio Togo: 2005 / 2011"
+  },
+  {
+   "value": 1.944444,
+   "what": "ratio Togo: 2011 / 2005"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Togo: 2005 vs 2013"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio Togo: 2005 / 2013"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio Togo: 2013 / 2005"
+  },
+  {
+   "value": 5.3,
+   "what": "difference Togo: 2005 vs 2015"
+  },
+  {
+   "value": 0.253521,
+   "what": "ratio Togo: 2005 / 2015"
+  },
+  {
+   "value": 3.944444,
+   "what": "ratio Togo: 2015 / 2005"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Togo: 2007 vs 2009"
+  },
+  {
+   "value": 0.846154,
+   "what": "ratio Togo: 2007 / 2009"
+  },
+  {
+   "value": 1.181818,
+   "what": "ratio Togo: 2009 / 2007"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Togo: 2007 vs 2011"
+  },
+  {
+   "value": 0.628571,
+   "what": "ratio Togo: 2007 / 2011"
+  },
+  {
+   "value": 1.590909,
+   "what": "ratio Togo: 2011 / 2007"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Togo: 2007 vs 2013"
+  },
+  {
+   "value": 0.488889,
+   "what": "ratio Togo: 2007 / 2013"
+  },
+  {
+   "value": 2.045455,
+   "what": "ratio Togo: 2013 / 2007"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Togo: 2007 vs 2015"
+  },
+  {
+   "value": 0.309859,
+   "what": "ratio Togo: 2007 / 2015"
+  },
+  {
+   "value": 3.227273,
+   "what": "ratio Togo: 2015 / 2007"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Togo: 2009 vs 2011"
+  },
+  {
+   "value": 0.742857,
+   "what": "ratio Togo: 2009 / 2011"
+  },
+  {
+   "value": 1.346154,
+   "what": "ratio Togo: 2011 / 2009"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Togo: 2009 vs 2013"
+  },
+  {
+   "value": 0.577778,
+   "what": "ratio Togo: 2009 / 2013"
+  },
+  {
+   "value": 1.730769,
+   "what": "ratio Togo: 2013 / 2009"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Togo: 2009 vs 2015"
+  },
+  {
+   "value": 0.366197,
+   "what": "ratio Togo: 2009 / 2015"
+  },
+  {
+   "value": 2.730769,
+   "what": "ratio Togo: 2015 / 2009"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Togo: 2011 vs 2013"
+  },
+  {
+   "value": 0.777778,
+   "what": "ratio Togo: 2011 / 2013"
+  },
+  {
+   "value": 1.285714,
+   "what": "ratio Togo: 2013 / 2011"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Togo: 2011 vs 2015"
+  },
+  {
+   "value": 0.492958,
+   "what": "ratio Togo: 2011 / 2015"
+  },
+  {
+   "value": 2.028571,
+   "what": "ratio Togo: 2015 / 2011"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Togo: 2013 vs 2015"
+  },
+  {
+   "value": 0.633803,
+   "what": "ratio Togo: 2013 / 2015"
+  },
+  {
+   "value": 1.577778,
+   "what": "ratio Togo: 2015 / 2013"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at 1993: Costa Rica vs Finland"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 1993: Costa Rica vs Togo"
+  },
+  {
+   "value": 2.6,
+   "what": "difference at 1993: Finland vs Togo"
+  },
+  {
+   "value": 13.5,
+   "what": "difference at 1995: Costa Rica vs Finland"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at 1995: Costa Rica vs Togo"
+  },
+  {
+   "value": 13.9,
+   "what": "difference at 1995: Finland vs Togo"
+  },
+  {
+   "value": 17.9,
+   "what": "difference at 1997: Costa Rica vs Finland"
+  },
+  {
+   "value": 1.4,
+   "what": "difference at 1997: Costa Rica vs Togo"
+  },
+  {
+   "value": 19.3,
+   "what": "difference at 1997: Finland vs Togo"
+  },
+  {
+   "value": 28.4,
+   "what": "difference at 1999: Costa Rica vs Finland"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 1999: Costa Rica vs Togo"
+  },
+  {
+   "value": 31.7,
+   "what": "difference at 1999: Finland vs Togo"
+  },
+  {
+   "value": 33.5,
+   "what": "difference at 2001: Costa Rica vs Finland"
+  },
+  {
+   "value": 8.7,
+   "what": "difference at 2001: Costa Rica vs Togo"
+  },
+  {
+   "value": 42.2,
+   "what": "difference at 2001: Finland vs Togo"
+  },
+  {
+   "value": 48.9,
+   "what": "difference at 2003: Costa Rica vs Finland"
+  },
+  {
+   "value": 19.1,
+   "what": "difference at 2003: Costa Rica vs Togo"
+  },
+  {
+   "value": 68.0,
+   "what": "difference at 2003: Finland vs Togo"
+  },
+  {
+   "value": 52.4,
+   "what": "difference at 2005: Costa Rica vs Finland"
+  },
+  {
+   "value": 20.3,
+   "what": "difference at 2005: Costa Rica vs Togo"
+  },
+  {
+   "value": 72.7,
+   "what": "difference at 2005: Finland vs Togo"
+  },
+  {
+   "value": 52.4,
+   "what": "difference at 2007: Costa Rica vs Finland"
+  },
+  {
+   "value": 26.2,
+   "what": "difference at 2007: Costa Rica vs Togo"
+  },
+  {
+   "value": 78.6,
+   "what": "difference at 2007: Finland vs Togo"
+  },
+  {
+   "value": 48.2,
+   "what": "difference at 2009: Costa Rica vs Finland"
+  },
+  {
+   "value": 31.7,
+   "what": "difference at 2009: Costa Rica vs Togo"
+  },
+  {
+   "value": 79.9,
+   "what": "difference at 2009: Finland vs Togo"
+  },
+  {
+   "value": 49.5,
+   "what": "difference at 2011: Costa Rica vs Finland"
+  },
+  {
+   "value": 35.7,
+   "what": "difference at 2011: Costa Rica vs Togo"
+  },
+  {
+   "value": 85.2,
+   "what": "difference at 2011: Finland vs Togo"
+  },
+  {
+   "value": 45.5,
+   "what": "difference at 2013: Costa Rica vs Finland"
+  },
+  {
+   "value": 41.5,
+   "what": "difference at 2013: Costa Rica vs Togo"
+  },
+  {
+   "value": 87.0,
+   "what": "difference at 2013: Finland vs Togo"
+  },
+  {
+   "value": 26.6,
+   "what": "difference at 2015: Costa Rica vs Finland"
+  },
+  {
+   "value": 52.7,
+   "what": "difference at 2015: Costa Rica vs Togo"
+  },
+  {
+   "value": 79.3,
+   "what": "difference at 2015: Finland vs Togo"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1993",
+   "1995",
+   "1997",
+   "1999",
+   "2001",
+   "2003",
+   "2005",
+   "2007",
+   "2009",
+   "2011",
+   "2013",
+   "2015"
+  ],
+  "series": [
+   "Costa Rica",
+   "Finland",
+   "Togo"
+  ]
+ }
+}

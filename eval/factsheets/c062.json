@@ -1,0 +1,2371 @@
+{
+ "id": "c062",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Life expectancy at birth, 3 countries, 1968-2003",
+ "x_label": "Year",
+ "y_label": "Life expectancy at birth (years)",
+ "values": [
+  {
+   "x": "1968",
+   "series": "Jamaica",
+   "value": 66.3
+  },
+  {
+   "x": "1973",
+   "series": "Jamaica",
+   "value": 67.6
+  },
+  {
+   "x": "1978",
+   "series": "Jamaica",
+   "value": 68.7
+  },
+  {
+   "x": "1983",
+   "series": "Jamaica",
+   "value": 69.5
+  },
+  {
+   "x": "1988",
+   "series": "Jamaica",
+   "value": 71.2
+  },
+  {
+   "x": "1993",
+   "series": "Jamaica",
+   "value": 71.8
+  },
+  {
+   "x": "1998",
+   "series": "Jamaica",
+   "value": 71.2
+  },
+  {
+   "x": "2003",
+   "series": "Jamaica",
+   "value": 71.6
+  },
+  {
+   "x": "1968",
+   "series": "Puerto Rico",
+   "value": 70.6
+  },
+  {
+   "x": "1973",
+   "series": "Puerto Rico",
+   "value": 70.9
+  },
+  {
+   "x": "1978",
+   "series": "Puerto Rico",
+   "value": 72.5
+  },
+  {
+   "x": "1983",
+   "series": "Puerto Rico",
+   "value": 73.4
+  },
+  {
+   "x": "1988",
+   "series": "Puerto Rico",
+   "value": 73.2
+  },
+  {
+   "x": "1993",
+   "series": "Puerto Rico",
+   "value": 73.3
+  },
+  {
+   "x": "1998",
+   "series": "Puerto Rico",
+   "value": 74.6
+  },
+  {
+   "x": "2003",
+   "series": "Puerto Rico",
+   "value": 76.9
+  },
+  {
+   "x": "1968",
+   "series": "Turkmenistan",
+   "value": 55.3
+  },
+  {
+   "x": "1973",
+   "series": "Turkmenistan",
+   "value": 56.8
+  },
+  {
+   "x": "1978",
+   "series": "Turkmenistan",
+   "value": 58.3
+  },
+  {
+   "x": "1983",
+   "series": "Turkmenistan",
+   "value": 62.0
+  },
+  {
+   "x": "1988",
+   "series": "Turkmenistan",
+   "value": 63.7
+  },
+  {
+   "x": "1993",
+   "series": "Turkmenistan",
+   "value": 63.6
+  },
+  {
+   "x": "1998",
+   "series": "Turkmenistan",
+   "value": 64.0
+  },
+  {
+   "x": "2003",
+   "series": "Turkmenistan",
+   "value": 65.9
+  }
+ ],
+ "series": {
+  "Jamaica": {
+   "first": {
+    "at": "1968",
+    "value": 66.3
+   },
+   "last": {
+    "at": "2003",
+    "value": 71.6
+   },
+   "change": 5.299999999999997,
+   "direction": "up",
+   "pct_change": 7.993966817496226,
+   "max": {
+    "at": "1993",
+    "value": 71.8
+   },
+   "min": {
+    "at": "1968",
+    "value": 66.3
+   },
+   "mean": 69.7375,
+   "largest_step": {
+    "from": "1983",
+    "to": "1988",
+    "change": 1.7000000000000028
+   },
+   "steps": [
+    {
+     "from": "1968",
+     "to": "1973",
+     "change": 1.2999999999999972,
+     "direction": "up"
+    },
+    {
+     "from": "1973",
+     "to": "1978",
+     "change": 1.1000000000000085,
+     "direction": "up"
+    },
+    {
+     "from": "1978",
+     "to": "1983",
+     "change": 0.7999999999999972,
+     "direction": "up"
+    },
+    {
+     "from": "1983",
+     "to": "1988",
+     "change": 1.7000000000000028,
+     "direction": "up"
+    },
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": 0.5999999999999943,
+     "direction": "up"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": -0.5999999999999943,
+     "direction": "down"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 0.3999999999999915,
+     "direction": "up"
+    }
+   ]
+  },
+  "Puerto Rico": {
+   "first": {
+    "at": "1968",
+    "value": 70.6
+   },
+   "last": {
+    "at": "2003",
+    "value": 76.9
+   },
+   "change": 6.300000000000011,
+   "direction": "up",
+   "pct_change": 8.923512747875371,
+   "max": {
+    "at": "2003",
+    "value": 76.9
+   },
+   "min": {
+    "at": "1968",
+    "value": 70.6
+   },
+   "mean": 73.175,
+   "largest_step": {
+    "from": "1998",
+    "to": "2003",
+    "change": 2.3000000000000114
+   },
+   "steps": [
+    {
+     "from": "1968",
+     "to": "1973",
+     "change": 0.30000000000001137,
+     "direction": "up"
+    },
+    {
+     "from": "1973",
+     "to": "1978",
+     "change": 1.5999999999999943,
+     "direction": "up"
+    },
+    {
+     "from": "1978",
+     "to": "1983",
+     "change": 0.9000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "1983",
+     "to": "1988",
+     "change": -0.20000000000000284,
+     "direction": "down"
+    },
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": 0.09999999999999432,
+     "direction": "up"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": 1.2999999999999972,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 2.3000000000000114,
+     "direction": "up"
+    }
+   ]
+  },
+  "Turkmenistan": {
+   "first": {
+    "at": "1968",
+    "value": 55.3
+   },
+   "last": {
+    "at": "2003",
+    "value": 65.9
+   },
+   "change": 10.600000000000009,
+   "direction": "up",
+   "pct_change": 19.168173598553363,
+   "max": {
+    "at": "2003",
+    "value": 65.9
+   },
+   "min": {
+    "at": "1968",
+    "value": 55.3
+   },
+   "mean": 61.2,
+   "largest_step": {
+    "from": "1978",
+    "to": "1983",
+    "change": 3.700000000000003
+   },
+   "steps": [
+    {
+     "from": "1968",
+     "to": "1973",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "1973",
+     "to": "1978",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "1978",
+     "to": "1983",
+     "change": 3.700000000000003,
+     "direction": "up"
+    },
+    {
+     "from": "1983",
+     "to": "1988",
+     "change": 1.7000000000000028,
+     "direction": "up"
+    },
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": -0.10000000000000142,
+     "direction": "down"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": 0.3999999999999986,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 1.9000000000000057,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1968": {
+   "max": {
+    "series": "Puerto Rico",
+    "value": 70.6
+   },
+   "min": {
+    "series": "Turkmenistan",
+    "value": 55.3
+   }
+  },
+  "1973": {
+   "max": {
+    "series": "Puerto Rico",
+    "value": 70.9
+   },
+   "min": {
+    "series": "Turkmenistan",
+    "value": 56.8
+   }
+  },
+  "1978": {
+   "max": {
+    "series": "Puerto Rico",
+    "value": 72.5
+   },
+   "min": {
+    "series": "Turkmenistan",
+    "value": 58.3
+   }
+  },
+  "1983": {
+   "max": {
+    "series": "Puerto Rico",
+    "value": 73.4
+   },
+   "min": {
+    "series": "Turkmenistan",
+    "value": 62.0
+   }
+  },
+  "1988": {
+   "max": {
+    "series": "Puerto Rico",
+    "value": 73.2
+   },
+   "min": {
+    "series": "Turkmenistan",
+    "value": 63.7
+   }
+  },
+  "1993": {
+   "max": {
+    "series": "Puerto Rico",
+    "value": 73.3
+   },
+   "min": {
+    "series": "Turkmenistan",
+    "value": 63.6
+   }
+  },
+  "1998": {
+   "max": {
+    "series": "Puerto Rico",
+    "value": 74.6
+   },
+   "min": {
+    "series": "Turkmenistan",
+    "value": 64.0
+   }
+  },
+  "2003": {
+   "max": {
+    "series": "Puerto Rico",
+    "value": 76.9
+   },
+   "min": {
+    "series": "Turkmenistan",
+    "value": 65.9
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2003",
+   "series": "Puerto Rico",
+   "value": 76.9
+  },
+  "min": {
+   "x": "1968",
+   "series": "Turkmenistan",
+   "value": 55.3
+  }
+ },
+ "numbers": [
+  {
+   "value": 66.3,
+   "what": "value Jamaica at 1968"
+  },
+  {
+   "value": 67.6,
+   "what": "value Jamaica at 1973"
+  },
+  {
+   "value": 68.7,
+   "what": "value Jamaica at 1978"
+  },
+  {
+   "value": 69.5,
+   "what": "value Jamaica at 1983"
+  },
+  {
+   "value": 71.2,
+   "what": "value Jamaica at 1988"
+  },
+  {
+   "value": 71.8,
+   "what": "value Jamaica at 1993"
+  },
+  {
+   "value": 71.2,
+   "what": "value Jamaica at 1998"
+  },
+  {
+   "value": 71.6,
+   "what": "value Jamaica at 2003"
+  },
+  {
+   "value": 70.6,
+   "what": "value Puerto Rico at 1968"
+  },
+  {
+   "value": 70.9,
+   "what": "value Puerto Rico at 1973"
+  },
+  {
+   "value": 72.5,
+   "what": "value Puerto Rico at 1978"
+  },
+  {
+   "value": 73.4,
+   "what": "value Puerto Rico at 1983"
+  },
+  {
+   "value": 73.2,
+   "what": "value Puerto Rico at 1988"
+  },
+  {
+   "value": 73.3,
+   "what": "value Puerto Rico at 1993"
+  },
+  {
+   "value": 74.6,
+   "what": "value Puerto Rico at 1998"
+  },
+  {
+   "value": 76.9,
+   "what": "value Puerto Rico at 2003"
+  },
+  {
+   "value": 55.3,
+   "what": "value Turkmenistan at 1968"
+  },
+  {
+   "value": 56.8,
+   "what": "value Turkmenistan at 1973"
+  },
+  {
+   "value": 58.3,
+   "what": "value Turkmenistan at 1978"
+  },
+  {
+   "value": 62.0,
+   "what": "value Turkmenistan at 1983"
+  },
+  {
+   "value": 63.7,
+   "what": "value Turkmenistan at 1988"
+  },
+  {
+   "value": 63.6,
+   "what": "value Turkmenistan at 1993"
+  },
+  {
+   "value": 64.0,
+   "what": "value Turkmenistan at 1998"
+  },
+  {
+   "value": 65.9,
+   "what": "value Turkmenistan at 2003"
+  },
+  {
+   "value": 5.3,
+   "what": "change Jamaica 1968 to 2003"
+  },
+  {
+   "value": 69.7375,
+   "what": "mean Jamaica"
+  },
+  {
+   "value": 7.993967,
+   "what": "percent change Jamaica"
+  },
+  {
+   "value": 1.3,
+   "what": "change Jamaica 1968 to 1973"
+  },
+  {
+   "value": 1.960784,
+   "what": "percent change Jamaica 1968 to 1973"
+  },
+  {
+   "value": 2.4,
+   "what": "change Jamaica 1968 to 1978"
+  },
+  {
+   "value": 3.61991,
+   "what": "percent change Jamaica 1968 to 1978"
+  },
+  {
+   "value": 3.2,
+   "what": "change Jamaica 1968 to 1983"
+  },
+  {
+   "value": 4.826546,
+   "what": "percent change Jamaica 1968 to 1983"
+  },
+  {
+   "value": 4.9,
+   "what": "change Jamaica 1968 to 1988"
+  },
+  {
+   "value": 7.390649,
+   "what": "percent change Jamaica 1968 to 1988"
+  },
+  {
+   "value": 5.5,
+   "what": "change Jamaica 1968 to 1993"
+  },
+  {
+   "value": 8.295626,
+   "what": "percent change Jamaica 1968 to 1993"
+  },
+  {
+   "value": 4.9,
+   "what": "change Jamaica 1968 to 1998"
+  },
+  {
+   "value": 7.390649,
+   "what": "percent change Jamaica 1968 to 1998"
+  },
+  {
+   "value": 5.3,
+   "what": "change Jamaica 1968 to 2003"
+  },
+  {
+   "value": 7.993967,
+   "what": "percent change Jamaica 1968 to 2003"
+  },
+  {
+   "value": 1.1,
+   "what": "change Jamaica 1973 to 1978"
+  },
+  {
+   "value": 1.627219,
+   "what": "percent change Jamaica 1973 to 1978"
+  },
+  {
+   "value": 1.9,
+   "what": "change Jamaica 1973 to 1983"
+  },
+  {
+   "value": 2.810651,
+   "what": "percent change Jamaica 1973 to 1983"
+  },
+  {
+   "value": 3.6,
+   "what": "change Jamaica 1973 to 1988"
+  },
+  {
+   "value": 5.325444,
+   "what": "percent change Jamaica 1973 to 1988"
+  },
+  {
+   "value": 4.2,
+   "what": "change Jamaica 1973 to 1993"
+  },
+  {
+   "value": 6.213018,
+   "what": "percent change Jamaica 1973 to 1993"
+  },
+  {
+   "value": 3.6,
+   "what": "change Jamaica 1973 to 1998"
+  },
+  {
+   "value": 5.325444,
+   "what": "percent change Jamaica 1973 to 1998"
+  },
+  {
+   "value": 4.0,
+   "what": "change Jamaica 1973 to 2003"
+  },
+  {
+   "value": 5.91716,
+   "what": "percent change Jamaica 1973 to 2003"
+  },
+  {
+   "value": 0.8,
+   "what": "change Jamaica 1978 to 1983"
+  },
+  {
+   "value": 1.164483,
+   "what": "percent change Jamaica 1978 to 1983"
+  },
+  {
+   "value": 2.5,
+   "what": "change Jamaica 1978 to 1988"
+  },
+  {
+   "value": 3.63901,
+   "what": "percent change Jamaica 1978 to 1988"
+  },
+  {
+   "value": 3.1,
+   "what": "change Jamaica 1978 to 1993"
+  },
+  {
+   "value": 4.512373,
+   "what": "percent change Jamaica 1978 to 1993"
+  },
+  {
+   "value": 2.5,
+   "what": "change Jamaica 1978 to 1998"
+  },
+  {
+   "value": 3.63901,
+   "what": "percent change Jamaica 1978 to 1998"
+  },
+  {
+   "value": 2.9,
+   "what": "change Jamaica 1978 to 2003"
+  },
+  {
+   "value": 4.221252,
+   "what": "percent change Jamaica 1978 to 2003"
+  },
+  {
+   "value": 1.7,
+   "what": "change Jamaica 1983 to 1988"
+  },
+  {
+   "value": 2.446043,
+   "what": "percent change Jamaica 1983 to 1988"
+  },
+  {
+   "value": 2.3,
+   "what": "change Jamaica 1983 to 1993"
+  },
+  {
+   "value": 3.309353,
+   "what": "percent change Jamaica 1983 to 1993"
+  },
+  {
+   "value": 1.7,
+   "what": "change Jamaica 1983 to 1998"
+  },
+  {
+   "value": 2.446043,
+   "what": "percent change Jamaica 1983 to 1998"
+  },
+  {
+   "value": 2.1,
+   "what": "change Jamaica 1983 to 2003"
+  },
+  {
+   "value": 3.021583,
+   "what": "percent change Jamaica 1983 to 2003"
+  },
+  {
+   "value": 0.6,
+   "what": "change Jamaica 1988 to 1993"
+  },
+  {
+   "value": 0.842697,
+   "what": "percent change Jamaica 1988 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "change Jamaica 1988 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Jamaica 1988 to 1998"
+  },
+  {
+   "value": 0.4,
+   "what": "change Jamaica 1988 to 2003"
+  },
+  {
+   "value": 0.561798,
+   "what": "percent change Jamaica 1988 to 2003"
+  },
+  {
+   "value": 0.6,
+   "what": "change Jamaica 1993 to 1998"
+  },
+  {
+   "value": 0.835655,
+   "what": "percent change Jamaica 1993 to 1998"
+  },
+  {
+   "value": 0.2,
+   "what": "change Jamaica 1993 to 2003"
+  },
+  {
+   "value": 0.278552,
+   "what": "percent change Jamaica 1993 to 2003"
+  },
+  {
+   "value": 0.4,
+   "what": "change Jamaica 1998 to 2003"
+  },
+  {
+   "value": 0.561798,
+   "what": "percent change Jamaica 1998 to 2003"
+  },
+  {
+   "value": 6.3,
+   "what": "change Puerto Rico 1968 to 2003"
+  },
+  {
+   "value": 73.175,
+   "what": "mean Puerto Rico"
+  },
+  {
+   "value": 8.923513,
+   "what": "percent change Puerto Rico"
+  },
+  {
+   "value": 0.3,
+   "what": "change Puerto Rico 1968 to 1973"
+  },
+  {
+   "value": 0.424929,
+   "what": "percent change Puerto Rico 1968 to 1973"
+  },
+  {
+   "value": 1.9,
+   "what": "change Puerto Rico 1968 to 1978"
+  },
+  {
+   "value": 2.691218,
+   "what": "percent change Puerto Rico 1968 to 1978"
+  },
+  {
+   "value": 2.8,
+   "what": "change Puerto Rico 1968 to 1983"
+  },
+  {
+   "value": 3.966006,
+   "what": "percent change Puerto Rico 1968 to 1983"
+  },
+  {
+   "value": 2.6,
+   "what": "change Puerto Rico 1968 to 1988"
+  },
+  {
+   "value": 3.68272,
+   "what": "percent change Puerto Rico 1968 to 1988"
+  },
+  {
+   "value": 2.7,
+   "what": "change Puerto Rico 1968 to 1993"
+  },
+  {
+   "value": 3.824363,
+   "what": "percent change Puerto Rico 1968 to 1993"
+  },
+  {
+   "value": 4.0,
+   "what": "change Puerto Rico 1968 to 1998"
+  },
+  {
+   "value": 5.665722,
+   "what": "percent change Puerto Rico 1968 to 1998"
+  },
+  {
+   "value": 6.3,
+   "what": "change Puerto Rico 1968 to 2003"
+  },
+  {
+   "value": 8.923513,
+   "what": "percent change Puerto Rico 1968 to 2003"
+  },
+  {
+   "value": 1.6,
+   "what": "change Puerto Rico 1973 to 1978"
+  },
+  {
+   "value": 2.2567,
+   "what": "percent change Puerto Rico 1973 to 1978"
+  },
+  {
+   "value": 2.5,
+   "what": "change Puerto Rico 1973 to 1983"
+  },
+  {
+   "value": 3.526093,
+   "what": "percent change Puerto Rico 1973 to 1983"
+  },
+  {
+   "value": 2.3,
+   "what": "change Puerto Rico 1973 to 1988"
+  },
+  {
+   "value": 3.244006,
+   "what": "percent change Puerto Rico 1973 to 1988"
+  },
+  {
+   "value": 2.4,
+   "what": "change Puerto Rico 1973 to 1993"
+  },
+  {
+   "value": 3.385049,
+   "what": "percent change Puerto Rico 1973 to 1993"
+  },
+  {
+   "value": 3.7,
+   "what": "change Puerto Rico 1973 to 1998"
+  },
+  {
+   "value": 5.218618,
+   "what": "percent change Puerto Rico 1973 to 1998"
+  },
+  {
+   "value": 6.0,
+   "what": "change Puerto Rico 1973 to 2003"
+  },
+  {
+   "value": 8.462623,
+   "what": "percent change Puerto Rico 1973 to 2003"
+  },
+  {
+   "value": 0.9,
+   "what": "change Puerto Rico 1978 to 1983"
+  },
+  {
+   "value": 1.241379,
+   "what": "percent change Puerto Rico 1978 to 1983"
+  },
+  {
+   "value": 0.7,
+   "what": "change Puerto Rico 1978 to 1988"
+  },
+  {
+   "value": 0.965517,
+   "what": "percent change Puerto Rico 1978 to 1988"
+  },
+  {
+   "value": 0.8,
+   "what": "change Puerto Rico 1978 to 1993"
+  },
+  {
+   "value": 1.103448,
+   "what": "percent change Puerto Rico 1978 to 1993"
+  },
+  {
+   "value": 2.1,
+   "what": "change Puerto Rico 1978 to 1998"
+  },
+  {
+   "value": 2.896552,
+   "what": "percent change Puerto Rico 1978 to 1998"
+  },
+  {
+   "value": 4.4,
+   "what": "change Puerto Rico 1978 to 2003"
+  },
+  {
+   "value": 6.068966,
+   "what": "percent change Puerto Rico 1978 to 2003"
+  },
+  {
+   "value": 0.2,
+   "what": "change Puerto Rico 1983 to 1988"
+  },
+  {
+   "value": 0.27248,
+   "what": "percent change Puerto Rico 1983 to 1988"
+  },
+  {
+   "value": 0.1,
+   "what": "change Puerto Rico 1983 to 1993"
+  },
+  {
+   "value": 0.13624,
+   "what": "percent change Puerto Rico 1983 to 1993"
+  },
+  {
+   "value": 1.2,
+   "what": "change Puerto Rico 1983 to 1998"
+  },
+  {
+   "value": 1.634877,
+   "what": "percent change Puerto Rico 1983 to 1998"
+  },
+  {
+   "value": 3.5,
+   "what": "change Puerto Rico 1983 to 2003"
+  },
+  {
+   "value": 4.768392,
+   "what": "percent change Puerto Rico 1983 to 2003"
+  },
+  {
+   "value": 0.1,
+   "what": "change Puerto Rico 1988 to 1993"
+  },
+  {
+   "value": 0.136612,
+   "what": "percent change Puerto Rico 1988 to 1993"
+  },
+  {
+   "value": 1.4,
+   "what": "change Puerto Rico 1988 to 1998"
+  },
+  {
+   "value": 1.912568,
+   "what": "percent change Puerto Rico 1988 to 1998"
+  },
+  {
+   "value": 3.7,
+   "what": "change Puerto Rico 1988 to 2003"
+  },
+  {
+   "value": 5.054645,
+   "what": "percent change Puerto Rico 1988 to 2003"
+  },
+  {
+   "value": 1.3,
+   "what": "change Puerto Rico 1993 to 1998"
+  },
+  {
+   "value": 1.773533,
+   "what": "percent change Puerto Rico 1993 to 1998"
+  },
+  {
+   "value": 3.6,
+   "what": "change Puerto Rico 1993 to 2003"
+  },
+  {
+   "value": 4.911323,
+   "what": "percent change Puerto Rico 1993 to 2003"
+  },
+  {
+   "value": 2.3,
+   "what": "change Puerto Rico 1998 to 2003"
+  },
+  {
+   "value": 3.08311,
+   "what": "percent change Puerto Rico 1998 to 2003"
+  },
+  {
+   "value": 10.6,
+   "what": "change Turkmenistan 1968 to 2003"
+  },
+  {
+   "value": 61.2,
+   "what": "mean Turkmenistan"
+  },
+  {
+   "value": 19.168174,
+   "what": "percent change Turkmenistan"
+  },
+  {
+   "value": 1.5,
+   "what": "change Turkmenistan 1968 to 1973"
+  },
+  {
+   "value": 2.712477,
+   "what": "percent change Turkmenistan 1968 to 1973"
+  },
+  {
+   "value": 3.0,
+   "what": "change Turkmenistan 1968 to 1978"
+  },
+  {
+   "value": 5.424955,
+   "what": "percent change Turkmenistan 1968 to 1978"
+  },
+  {
+   "value": 6.7,
+   "what": "change Turkmenistan 1968 to 1983"
+  },
+  {
+   "value": 12.115732,
+   "what": "percent change Turkmenistan 1968 to 1983"
+  },
+  {
+   "value": 8.4,
+   "what": "change Turkmenistan 1968 to 1988"
+  },
+  {
+   "value": 15.189873,
+   "what": "percent change Turkmenistan 1968 to 1988"
+  },
+  {
+   "value": 8.3,
+   "what": "change Turkmenistan 1968 to 1993"
+  },
+  {
+   "value": 15.009042,
+   "what": "percent change Turkmenistan 1968 to 1993"
+  },
+  {
+   "value": 8.7,
+   "what": "change Turkmenistan 1968 to 1998"
+  },
+  {
+   "value": 15.732369,
+   "what": "percent change Turkmenistan 1968 to 1998"
+  },
+  {
+   "value": 10.6,
+   "what": "change Turkmenistan 1968 to 2003"
+  },
+  {
+   "value": 19.168174,
+   "what": "percent change Turkmenistan 1968 to 2003"
+  },
+  {
+   "value": 1.5,
+   "what": "change Turkmenistan 1973 to 1978"
+  },
+  {
+   "value": 2.640845,
+   "what": "percent change Turkmenistan 1973 to 1978"
+  },
+  {
+   "value": 5.2,
+   "what": "change Turkmenistan 1973 to 1983"
+  },
+  {
+   "value": 9.15493,
+   "what": "percent change Turkmenistan 1973 to 1983"
+  },
+  {
+   "value": 6.9,
+   "what": "change Turkmenistan 1973 to 1988"
+  },
+  {
+   "value": 12.147887,
+   "what": "percent change Turkmenistan 1973 to 1988"
+  },
+  {
+   "value": 6.8,
+   "what": "change Turkmenistan 1973 to 1993"
+  },
+  {
+   "value": 11.971831,
+   "what": "percent change Turkmenistan 1973 to 1993"
+  },
+  {
+   "value": 7.2,
+   "what": "change Turkmenistan 1973 to 1998"
+  },
+  {
+   "value": 12.676056,
+   "what": "percent change Turkmenistan 1973 to 1998"
+  },
+  {
+   "value": 9.1,
+   "what": "change Turkmenistan 1973 to 2003"
+  },
+  {
+   "value": 16.021127,
+   "what": "percent change Turkmenistan 1973 to 2003"
+  },
+  {
+   "value": 3.7,
+   "what": "change Turkmenistan 1978 to 1983"
+  },
+  {
+   "value": 6.346484,
+   "what": "percent change Turkmenistan 1978 to 1983"
+  },
+  {
+   "value": 5.4,
+   "what": "change Turkmenistan 1978 to 1988"
+  },
+  {
+   "value": 9.262436,
+   "what": "percent change Turkmenistan 1978 to 1988"
+  },
+  {
+   "value": 5.3,
+   "what": "change Turkmenistan 1978 to 1993"
+  },
+  {
+   "value": 9.090909,
+   "what": "percent change Turkmenistan 1978 to 1993"
+  },
+  {
+   "value": 5.7,
+   "what": "change Turkmenistan 1978 to 1998"
+  },
+  {
+   "value": 9.777015,
+   "what": "percent change Turkmenistan 1978 to 1998"
+  },
+  {
+   "value": 7.6,
+   "what": "change Turkmenistan 1978 to 2003"
+  },
+  {
+   "value": 13.036021,
+   "what": "percent change Turkmenistan 1978 to 2003"
+  },
+  {
+   "value": 1.7,
+   "what": "change Turkmenistan 1983 to 1988"
+  },
+  {
+   "value": 2.741935,
+   "what": "percent change Turkmenistan 1983 to 1988"
+  },
+  {
+   "value": 1.6,
+   "what": "change Turkmenistan 1983 to 1993"
+  },
+  {
+   "value": 2.580645,
+   "what": "percent change Turkmenistan 1983 to 1993"
+  },
+  {
+   "value": 2.0,
+   "what": "change Turkmenistan 1983 to 1998"
+  },
+  {
+   "value": 3.225806,
+   "what": "percent change Turkmenistan 1983 to 1998"
+  },
+  {
+   "value": 3.9,
+   "what": "change Turkmenistan 1983 to 2003"
+  },
+  {
+   "value": 6.290323,
+   "what": "percent change Turkmenistan 1983 to 2003"
+  },
+  {
+   "value": 0.1,
+   "what": "change Turkmenistan 1988 to 1993"
+  },
+  {
+   "value": 0.156986,
+   "what": "percent change Turkmenistan 1988 to 1993"
+  },
+  {
+   "value": 0.3,
+   "what": "change Turkmenistan 1988 to 1998"
+  },
+  {
+   "value": 0.470958,
+   "what": "percent change Turkmenistan 1988 to 1998"
+  },
+  {
+   "value": 2.2,
+   "what": "change Turkmenistan 1988 to 2003"
+  },
+  {
+   "value": 3.453689,
+   "what": "percent change Turkmenistan 1988 to 2003"
+  },
+  {
+   "value": 0.4,
+   "what": "change Turkmenistan 1993 to 1998"
+  },
+  {
+   "value": 0.628931,
+   "what": "percent change Turkmenistan 1993 to 1998"
+  },
+  {
+   "value": 2.3,
+   "what": "change Turkmenistan 1993 to 2003"
+  },
+  {
+   "value": 3.616352,
+   "what": "percent change Turkmenistan 1993 to 2003"
+  },
+  {
+   "value": 1.9,
+   "what": "change Turkmenistan 1998 to 2003"
+  },
+  {
+   "value": 2.96875,
+   "what": "percent change Turkmenistan 1998 to 2003"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Jamaica: 1968 vs 1973"
+  },
+  {
+   "value": 0.980769,
+   "what": "ratio Jamaica: 1968 / 1973"
+  },
+  {
+   "value": 1.019608,
+   "what": "ratio Jamaica: 1973 / 1968"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Jamaica: 1968 vs 1978"
+  },
+  {
+   "value": 0.965066,
+   "what": "ratio Jamaica: 1968 / 1978"
+  },
+  {
+   "value": 1.036199,
+   "what": "ratio Jamaica: 1978 / 1968"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Jamaica: 1968 vs 1983"
+  },
+  {
+   "value": 0.953957,
+   "what": "ratio Jamaica: 1968 / 1983"
+  },
+  {
+   "value": 1.048265,
+   "what": "ratio Jamaica: 1983 / 1968"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Jamaica: 1968 vs 1988"
+  },
+  {
+   "value": 0.93118,
+   "what": "ratio Jamaica: 1968 / 1988"
+  },
+  {
+   "value": 1.073906,
+   "what": "ratio Jamaica: 1988 / 1968"
+  },
+  {
+   "value": 5.5,
+   "what": "difference Jamaica: 1968 vs 1993"
+  },
+  {
+   "value": 0.923398,
+   "what": "ratio Jamaica: 1968 / 1993"
+  },
+  {
+   "value": 1.082956,
+   "what": "ratio Jamaica: 1993 / 1968"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Jamaica: 1968 vs 1998"
+  },
+  {
+   "value": 0.93118,
+   "what": "ratio Jamaica: 1968 / 1998"
+  },
+  {
+   "value": 1.073906,
+   "what": "ratio Jamaica: 1998 / 1968"
+  },
+  {
+   "value": 5.3,
+   "what": "difference Jamaica: 1968 vs 2003"
+  },
+  {
+   "value": 0.925978,
+   "what": "ratio Jamaica: 1968 / 2003"
+  },
+  {
+   "value": 1.07994,
+   "what": "ratio Jamaica: 2003 / 1968"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Jamaica: 1973 vs 1978"
+  },
+  {
+   "value": 0.983988,
+   "what": "ratio Jamaica: 1973 / 1978"
+  },
+  {
+   "value": 1.016272,
+   "what": "ratio Jamaica: 1978 / 1973"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Jamaica: 1973 vs 1983"
+  },
+  {
+   "value": 0.972662,
+   "what": "ratio Jamaica: 1973 / 1983"
+  },
+  {
+   "value": 1.028107,
+   "what": "ratio Jamaica: 1983 / 1973"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Jamaica: 1973 vs 1988"
+  },
+  {
+   "value": 0.949438,
+   "what": "ratio Jamaica: 1973 / 1988"
+  },
+  {
+   "value": 1.053254,
+   "what": "ratio Jamaica: 1988 / 1973"
+  },
+  {
+   "value": 4.2,
+   "what": "difference Jamaica: 1973 vs 1993"
+  },
+  {
+   "value": 0.941504,
+   "what": "ratio Jamaica: 1973 / 1993"
+  },
+  {
+   "value": 1.06213,
+   "what": "ratio Jamaica: 1993 / 1973"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Jamaica: 1973 vs 1998"
+  },
+  {
+   "value": 0.949438,
+   "what": "ratio Jamaica: 1973 / 1998"
+  },
+  {
+   "value": 1.053254,
+   "what": "ratio Jamaica: 1998 / 1973"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Jamaica: 1973 vs 2003"
+  },
+  {
+   "value": 0.944134,
+   "what": "ratio Jamaica: 1973 / 2003"
+  },
+  {
+   "value": 1.059172,
+   "what": "ratio Jamaica: 2003 / 1973"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Jamaica: 1978 vs 1983"
+  },
+  {
+   "value": 0.988489,
+   "what": "ratio Jamaica: 1978 / 1983"
+  },
+  {
+   "value": 1.011645,
+   "what": "ratio Jamaica: 1983 / 1978"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Jamaica: 1978 vs 1988"
+  },
+  {
+   "value": 0.964888,
+   "what": "ratio Jamaica: 1978 / 1988"
+  },
+  {
+   "value": 1.03639,
+   "what": "ratio Jamaica: 1988 / 1978"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Jamaica: 1978 vs 1993"
+  },
+  {
+   "value": 0.956825,
+   "what": "ratio Jamaica: 1978 / 1993"
+  },
+  {
+   "value": 1.045124,
+   "what": "ratio Jamaica: 1993 / 1978"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Jamaica: 1978 vs 1998"
+  },
+  {
+   "value": 0.964888,
+   "what": "ratio Jamaica: 1978 / 1998"
+  },
+  {
+   "value": 1.03639,
+   "what": "ratio Jamaica: 1998 / 1978"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Jamaica: 1978 vs 2003"
+  },
+  {
+   "value": 0.959497,
+   "what": "ratio Jamaica: 1978 / 2003"
+  },
+  {
+   "value": 1.042213,
+   "what": "ratio Jamaica: 2003 / 1978"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Jamaica: 1983 vs 1988"
+  },
+  {
+   "value": 0.976124,
+   "what": "ratio Jamaica: 1983 / 1988"
+  },
+  {
+   "value": 1.02446,
+   "what": "ratio Jamaica: 1988 / 1983"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Jamaica: 1983 vs 1993"
+  },
+  {
+   "value": 0.967967,
+   "what": "ratio Jamaica: 1983 / 1993"
+  },
+  {
+   "value": 1.033094,
+   "what": "ratio Jamaica: 1993 / 1983"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Jamaica: 1983 vs 1998"
+  },
+  {
+   "value": 0.976124,
+   "what": "ratio Jamaica: 1983 / 1998"
+  },
+  {
+   "value": 1.02446,
+   "what": "ratio Jamaica: 1998 / 1983"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Jamaica: 1983 vs 2003"
+  },
+  {
+   "value": 0.97067,
+   "what": "ratio Jamaica: 1983 / 2003"
+  },
+  {
+   "value": 1.030216,
+   "what": "ratio Jamaica: 2003 / 1983"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Jamaica: 1988 vs 1993"
+  },
+  {
+   "value": 0.991643,
+   "what": "ratio Jamaica: 1988 / 1993"
+  },
+  {
+   "value": 1.008427,
+   "what": "ratio Jamaica: 1993 / 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Jamaica: 1988 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Jamaica: 1988 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Jamaica: 1998 / 1988"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Jamaica: 1988 vs 2003"
+  },
+  {
+   "value": 0.994413,
+   "what": "ratio Jamaica: 1988 / 2003"
+  },
+  {
+   "value": 1.005618,
+   "what": "ratio Jamaica: 2003 / 1988"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Jamaica: 1993 vs 1998"
+  },
+  {
+   "value": 1.008427,
+   "what": "ratio Jamaica: 1993 / 1998"
+  },
+  {
+   "value": 0.991643,
+   "what": "ratio Jamaica: 1998 / 1993"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Jamaica: 1993 vs 2003"
+  },
+  {
+   "value": 1.002793,
+   "what": "ratio Jamaica: 1993 / 2003"
+  },
+  {
+   "value": 0.997214,
+   "what": "ratio Jamaica: 2003 / 1993"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Jamaica: 1998 vs 2003"
+  },
+  {
+   "value": 0.994413,
+   "what": "ratio Jamaica: 1998 / 2003"
+  },
+  {
+   "value": 1.005618,
+   "what": "ratio Jamaica: 2003 / 1998"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Puerto Rico: 1968 vs 1973"
+  },
+  {
+   "value": 0.995769,
+   "what": "ratio Puerto Rico: 1968 / 1973"
+  },
+  {
+   "value": 1.004249,
+   "what": "ratio Puerto Rico: 1973 / 1968"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Puerto Rico: 1968 vs 1978"
+  },
+  {
+   "value": 0.973793,
+   "what": "ratio Puerto Rico: 1968 / 1978"
+  },
+  {
+   "value": 1.026912,
+   "what": "ratio Puerto Rico: 1978 / 1968"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Puerto Rico: 1968 vs 1983"
+  },
+  {
+   "value": 0.961853,
+   "what": "ratio Puerto Rico: 1968 / 1983"
+  },
+  {
+   "value": 1.03966,
+   "what": "ratio Puerto Rico: 1983 / 1968"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Puerto Rico: 1968 vs 1988"
+  },
+  {
+   "value": 0.964481,
+   "what": "ratio Puerto Rico: 1968 / 1988"
+  },
+  {
+   "value": 1.036827,
+   "what": "ratio Puerto Rico: 1988 / 1968"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Puerto Rico: 1968 vs 1993"
+  },
+  {
+   "value": 0.963165,
+   "what": "ratio Puerto Rico: 1968 / 1993"
+  },
+  {
+   "value": 1.038244,
+   "what": "ratio Puerto Rico: 1993 / 1968"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Puerto Rico: 1968 vs 1998"
+  },
+  {
+   "value": 0.946381,
+   "what": "ratio Puerto Rico: 1968 / 1998"
+  },
+  {
+   "value": 1.056657,
+   "what": "ratio Puerto Rico: 1998 / 1968"
+  },
+  {
+   "value": 6.3,
+   "what": "difference Puerto Rico: 1968 vs 2003"
+  },
+  {
+   "value": 0.918075,
+   "what": "ratio Puerto Rico: 1968 / 2003"
+  },
+  {
+   "value": 1.089235,
+   "what": "ratio Puerto Rico: 2003 / 1968"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Puerto Rico: 1973 vs 1978"
+  },
+  {
+   "value": 0.977931,
+   "what": "ratio Puerto Rico: 1973 / 1978"
+  },
+  {
+   "value": 1.022567,
+   "what": "ratio Puerto Rico: 1978 / 1973"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Puerto Rico: 1973 vs 1983"
+  },
+  {
+   "value": 0.96594,
+   "what": "ratio Puerto Rico: 1973 / 1983"
+  },
+  {
+   "value": 1.035261,
+   "what": "ratio Puerto Rico: 1983 / 1973"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Puerto Rico: 1973 vs 1988"
+  },
+  {
+   "value": 0.968579,
+   "what": "ratio Puerto Rico: 1973 / 1988"
+  },
+  {
+   "value": 1.03244,
+   "what": "ratio Puerto Rico: 1988 / 1973"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Puerto Rico: 1973 vs 1993"
+  },
+  {
+   "value": 0.967258,
+   "what": "ratio Puerto Rico: 1973 / 1993"
+  },
+  {
+   "value": 1.03385,
+   "what": "ratio Puerto Rico: 1993 / 1973"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Puerto Rico: 1973 vs 1998"
+  },
+  {
+   "value": 0.950402,
+   "what": "ratio Puerto Rico: 1973 / 1998"
+  },
+  {
+   "value": 1.052186,
+   "what": "ratio Puerto Rico: 1998 / 1973"
+  },
+  {
+   "value": 6.0,
+   "what": "difference Puerto Rico: 1973 vs 2003"
+  },
+  {
+   "value": 0.921977,
+   "what": "ratio Puerto Rico: 1973 / 2003"
+  },
+  {
+   "value": 1.084626,
+   "what": "ratio Puerto Rico: 2003 / 1973"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Puerto Rico: 1978 vs 1983"
+  },
+  {
+   "value": 0.987738,
+   "what": "ratio Puerto Rico: 1978 / 1983"
+  },
+  {
+   "value": 1.012414,
+   "what": "ratio Puerto Rico: 1983 / 1978"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Puerto Rico: 1978 vs 1988"
+  },
+  {
+   "value": 0.990437,
+   "what": "ratio Puerto Rico: 1978 / 1988"
+  },
+  {
+   "value": 1.009655,
+   "what": "ratio Puerto Rico: 1988 / 1978"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Puerto Rico: 1978 vs 1993"
+  },
+  {
+   "value": 0.989086,
+   "what": "ratio Puerto Rico: 1978 / 1993"
+  },
+  {
+   "value": 1.011034,
+   "what": "ratio Puerto Rico: 1993 / 1978"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Puerto Rico: 1978 vs 1998"
+  },
+  {
+   "value": 0.97185,
+   "what": "ratio Puerto Rico: 1978 / 1998"
+  },
+  {
+   "value": 1.028966,
+   "what": "ratio Puerto Rico: 1998 / 1978"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Puerto Rico: 1978 vs 2003"
+  },
+  {
+   "value": 0.942783,
+   "what": "ratio Puerto Rico: 1978 / 2003"
+  },
+  {
+   "value": 1.06069,
+   "what": "ratio Puerto Rico: 2003 / 1978"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Puerto Rico: 1983 vs 1988"
+  },
+  {
+   "value": 1.002732,
+   "what": "ratio Puerto Rico: 1983 / 1988"
+  },
+  {
+   "value": 0.997275,
+   "what": "ratio Puerto Rico: 1988 / 1983"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Puerto Rico: 1983 vs 1993"
+  },
+  {
+   "value": 1.001364,
+   "what": "ratio Puerto Rico: 1983 / 1993"
+  },
+  {
+   "value": 0.998638,
+   "what": "ratio Puerto Rico: 1993 / 1983"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Puerto Rico: 1983 vs 1998"
+  },
+  {
+   "value": 0.983914,
+   "what": "ratio Puerto Rico: 1983 / 1998"
+  },
+  {
+   "value": 1.016349,
+   "what": "ratio Puerto Rico: 1998 / 1983"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Puerto Rico: 1983 vs 2003"
+  },
+  {
+   "value": 0.954486,
+   "what": "ratio Puerto Rico: 1983 / 2003"
+  },
+  {
+   "value": 1.047684,
+   "what": "ratio Puerto Rico: 2003 / 1983"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Puerto Rico: 1988 vs 1993"
+  },
+  {
+   "value": 0.998636,
+   "what": "ratio Puerto Rico: 1988 / 1993"
+  },
+  {
+   "value": 1.001366,
+   "what": "ratio Puerto Rico: 1993 / 1988"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Puerto Rico: 1988 vs 1998"
+  },
+  {
+   "value": 0.981233,
+   "what": "ratio Puerto Rico: 1988 / 1998"
+  },
+  {
+   "value": 1.019126,
+   "what": "ratio Puerto Rico: 1998 / 1988"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Puerto Rico: 1988 vs 2003"
+  },
+  {
+   "value": 0.951886,
+   "what": "ratio Puerto Rico: 1988 / 2003"
+  },
+  {
+   "value": 1.050546,
+   "what": "ratio Puerto Rico: 2003 / 1988"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Puerto Rico: 1993 vs 1998"
+  },
+  {
+   "value": 0.982574,
+   "what": "ratio Puerto Rico: 1993 / 1998"
+  },
+  {
+   "value": 1.017735,
+   "what": "ratio Puerto Rico: 1998 / 1993"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Puerto Rico: 1993 vs 2003"
+  },
+  {
+   "value": 0.953186,
+   "what": "ratio Puerto Rico: 1993 / 2003"
+  },
+  {
+   "value": 1.049113,
+   "what": "ratio Puerto Rico: 2003 / 1993"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Puerto Rico: 1998 vs 2003"
+  },
+  {
+   "value": 0.970091,
+   "what": "ratio Puerto Rico: 1998 / 2003"
+  },
+  {
+   "value": 1.030831,
+   "what": "ratio Puerto Rico: 2003 / 1998"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Turkmenistan: 1968 vs 1973"
+  },
+  {
+   "value": 0.973592,
+   "what": "ratio Turkmenistan: 1968 / 1973"
+  },
+  {
+   "value": 1.027125,
+   "what": "ratio Turkmenistan: 1973 / 1968"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Turkmenistan: 1968 vs 1978"
+  },
+  {
+   "value": 0.948542,
+   "what": "ratio Turkmenistan: 1968 / 1978"
+  },
+  {
+   "value": 1.05425,
+   "what": "ratio Turkmenistan: 1978 / 1968"
+  },
+  {
+   "value": 6.7,
+   "what": "difference Turkmenistan: 1968 vs 1983"
+  },
+  {
+   "value": 0.891935,
+   "what": "ratio Turkmenistan: 1968 / 1983"
+  },
+  {
+   "value": 1.121157,
+   "what": "ratio Turkmenistan: 1983 / 1968"
+  },
+  {
+   "value": 8.4,
+   "what": "difference Turkmenistan: 1968 vs 1988"
+  },
+  {
+   "value": 0.868132,
+   "what": "ratio Turkmenistan: 1968 / 1988"
+  },
+  {
+   "value": 1.151899,
+   "what": "ratio Turkmenistan: 1988 / 1968"
+  },
+  {
+   "value": 8.3,
+   "what": "difference Turkmenistan: 1968 vs 1993"
+  },
+  {
+   "value": 0.869497,
+   "what": "ratio Turkmenistan: 1968 / 1993"
+  },
+  {
+   "value": 1.15009,
+   "what": "ratio Turkmenistan: 1993 / 1968"
+  },
+  {
+   "value": 8.7,
+   "what": "difference Turkmenistan: 1968 vs 1998"
+  },
+  {
+   "value": 0.864062,
+   "what": "ratio Turkmenistan: 1968 / 1998"
+  },
+  {
+   "value": 1.157324,
+   "what": "ratio Turkmenistan: 1998 / 1968"
+  },
+  {
+   "value": 10.6,
+   "what": "difference Turkmenistan: 1968 vs 2003"
+  },
+  {
+   "value": 0.83915,
+   "what": "ratio Turkmenistan: 1968 / 2003"
+  },
+  {
+   "value": 1.191682,
+   "what": "ratio Turkmenistan: 2003 / 1968"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Turkmenistan: 1973 vs 1978"
+  },
+  {
+   "value": 0.974271,
+   "what": "ratio Turkmenistan: 1973 / 1978"
+  },
+  {
+   "value": 1.026408,
+   "what": "ratio Turkmenistan: 1978 / 1973"
+  },
+  {
+   "value": 5.2,
+   "what": "difference Turkmenistan: 1973 vs 1983"
+  },
+  {
+   "value": 0.916129,
+   "what": "ratio Turkmenistan: 1973 / 1983"
+  },
+  {
+   "value": 1.091549,
+   "what": "ratio Turkmenistan: 1983 / 1973"
+  },
+  {
+   "value": 6.9,
+   "what": "difference Turkmenistan: 1973 vs 1988"
+  },
+  {
+   "value": 0.89168,
+   "what": "ratio Turkmenistan: 1973 / 1988"
+  },
+  {
+   "value": 1.121479,
+   "what": "ratio Turkmenistan: 1988 / 1973"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Turkmenistan: 1973 vs 1993"
+  },
+  {
+   "value": 0.893082,
+   "what": "ratio Turkmenistan: 1973 / 1993"
+  },
+  {
+   "value": 1.119718,
+   "what": "ratio Turkmenistan: 1993 / 1973"
+  },
+  {
+   "value": 7.2,
+   "what": "difference Turkmenistan: 1973 vs 1998"
+  },
+  {
+   "value": 0.8875,
+   "what": "ratio Turkmenistan: 1973 / 1998"
+  },
+  {
+   "value": 1.126761,
+   "what": "ratio Turkmenistan: 1998 / 1973"
+  },
+  {
+   "value": 9.1,
+   "what": "difference Turkmenistan: 1973 vs 2003"
+  },
+  {
+   "value": 0.861912,
+   "what": "ratio Turkmenistan: 1973 / 2003"
+  },
+  {
+   "value": 1.160211,
+   "what": "ratio Turkmenistan: 2003 / 1973"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Turkmenistan: 1978 vs 1983"
+  },
+  {
+   "value": 0.940323,
+   "what": "ratio Turkmenistan: 1978 / 1983"
+  },
+  {
+   "value": 1.063465,
+   "what": "ratio Turkmenistan: 1983 / 1978"
+  },
+  {
+   "value": 5.4,
+   "what": "difference Turkmenistan: 1978 vs 1988"
+  },
+  {
+   "value": 0.915228,
+   "what": "ratio Turkmenistan: 1978 / 1988"
+  },
+  {
+   "value": 1.092624,
+   "what": "ratio Turkmenistan: 1988 / 1978"
+  },
+  {
+   "value": 5.3,
+   "what": "difference Turkmenistan: 1978 vs 1993"
+  },
+  {
+   "value": 0.916667,
+   "what": "ratio Turkmenistan: 1978 / 1993"
+  },
+  {
+   "value": 1.090909,
+   "what": "ratio Turkmenistan: 1993 / 1978"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Turkmenistan: 1978 vs 1998"
+  },
+  {
+   "value": 0.910937,
+   "what": "ratio Turkmenistan: 1978 / 1998"
+  },
+  {
+   "value": 1.09777,
+   "what": "ratio Turkmenistan: 1998 / 1978"
+  },
+  {
+   "value": 7.6,
+   "what": "difference Turkmenistan: 1978 vs 2003"
+  },
+  {
+   "value": 0.884674,
+   "what": "ratio Turkmenistan: 1978 / 2003"
+  },
+  {
+   "value": 1.13036,
+   "what": "ratio Turkmenistan: 2003 / 1978"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Turkmenistan: 1983 vs 1988"
+  },
+  {
+   "value": 0.973312,
+   "what": "ratio Turkmenistan: 1983 / 1988"
+  },
+  {
+   "value": 1.027419,
+   "what": "ratio Turkmenistan: 1988 / 1983"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Turkmenistan: 1983 vs 1993"
+  },
+  {
+   "value": 0.974843,
+   "what": "ratio Turkmenistan: 1983 / 1993"
+  },
+  {
+   "value": 1.025806,
+   "what": "ratio Turkmenistan: 1993 / 1983"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Turkmenistan: 1983 vs 1998"
+  },
+  {
+   "value": 0.96875,
+   "what": "ratio Turkmenistan: 1983 / 1998"
+  },
+  {
+   "value": 1.032258,
+   "what": "ratio Turkmenistan: 1998 / 1983"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Turkmenistan: 1983 vs 2003"
+  },
+  {
+   "value": 0.940819,
+   "what": "ratio Turkmenistan: 1983 / 2003"
+  },
+  {
+   "value": 1.062903,
+   "what": "ratio Turkmenistan: 2003 / 1983"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Turkmenistan: 1988 vs 1993"
+  },
+  {
+   "value": 1.001572,
+   "what": "ratio Turkmenistan: 1988 / 1993"
+  },
+  {
+   "value": 0.99843,
+   "what": "ratio Turkmenistan: 1993 / 1988"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Turkmenistan: 1988 vs 1998"
+  },
+  {
+   "value": 0.995313,
+   "what": "ratio Turkmenistan: 1988 / 1998"
+  },
+  {
+   "value": 1.00471,
+   "what": "ratio Turkmenistan: 1998 / 1988"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Turkmenistan: 1988 vs 2003"
+  },
+  {
+   "value": 0.966616,
+   "what": "ratio Turkmenistan: 1988 / 2003"
+  },
+  {
+   "value": 1.034537,
+   "what": "ratio Turkmenistan: 2003 / 1988"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Turkmenistan: 1993 vs 1998"
+  },
+  {
+   "value": 0.99375,
+   "what": "ratio Turkmenistan: 1993 / 1998"
+  },
+  {
+   "value": 1.006289,
+   "what": "ratio Turkmenistan: 1998 / 1993"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Turkmenistan: 1993 vs 2003"
+  },
+  {
+   "value": 0.965099,
+   "what": "ratio Turkmenistan: 1993 / 2003"
+  },
+  {
+   "value": 1.036164,
+   "what": "ratio Turkmenistan: 2003 / 1993"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Turkmenistan: 1998 vs 2003"
+  },
+  {
+   "value": 0.971168,
+   "what": "ratio Turkmenistan: 1998 / 2003"
+  },
+  {
+   "value": 1.029688,
+   "what": "ratio Turkmenistan: 2003 / 1998"
+  },
+  {
+   "value": 4.3,
+   "what": "difference at 1968: Jamaica vs Puerto Rico"
+  },
+  {
+   "value": 11.0,
+   "what": "difference at 1968: Jamaica vs Turkmenistan"
+  },
+  {
+   "value": 15.3,
+   "what": "difference at 1968: Puerto Rico vs Turkmenistan"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 1973: Jamaica vs Puerto Rico"
+  },
+  {
+   "value": 10.8,
+   "what": "difference at 1973: Jamaica vs Turkmenistan"
+  },
+  {
+   "value": 14.1,
+   "what": "difference at 1973: Puerto Rico vs Turkmenistan"
+  },
+  {
+   "value": 3.8,
+   "what": "difference at 1978: Jamaica vs Puerto Rico"
+  },
+  {
+   "value": 10.4,
+   "what": "difference at 1978: Jamaica vs Turkmenistan"
+  },
+  {
+   "value": 14.2,
+   "what": "difference at 1978: Puerto Rico vs Turkmenistan"
+  },
+  {
+   "value": 3.9,
+   "what": "difference at 1983: Jamaica vs Puerto Rico"
+  },
+  {
+   "value": 7.5,
+   "what": "difference at 1983: Jamaica vs Turkmenistan"
+  },
+  {
+   "value": 11.4,
+   "what": "difference at 1983: Puerto Rico vs Turkmenistan"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at 1988: Jamaica vs Puerto Rico"
+  },
+  {
+   "value": 7.5,
+   "what": "difference at 1988: Jamaica vs Turkmenistan"
+  },
+  {
+   "value": 9.5,
+   "what": "difference at 1988: Puerto Rico vs Turkmenistan"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at 1993: Jamaica vs Puerto Rico"
+  },
+  {
+   "value": 8.2,
+   "what": "difference at 1993: Jamaica vs Turkmenistan"
+  },
+  {
+   "value": 9.7,
+   "what": "difference at 1993: Puerto Rico vs Turkmenistan"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at 1998: Jamaica vs Puerto Rico"
+  },
+  {
+   "value": 7.2,
+   "what": "difference at 1998: Jamaica vs Turkmenistan"
+  },
+  {
+   "value": 10.6,
+   "what": "difference at 1998: Puerto Rico vs Turkmenistan"
+  },
+  {
+   "value": 5.3,
+   "what": "difference at 2003: Jamaica vs Puerto Rico"
+  },
+  {
+   "value": 5.7,
+   "what": "difference at 2003: Jamaica vs Turkmenistan"
+  },
+  {
+   "value": 11.0,
+   "what": "difference at 2003: Puerto Rico vs Turkmenistan"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1968",
+   "1973",
+   "1978",
+   "1983",
+   "1988",
+   "1993",
+   "1998",
+   "2003"
+  ],
+  "series": [
+   "Jamaica",
+   "Puerto Rico",
+   "Turkmenistan"
+  ]
+ }
+}

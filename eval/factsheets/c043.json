@@ -1,0 +1,433 @@
+{
+ "id": "c043",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "million tonnes",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Annual CO2 emissions by country, 2016",
+ "x_label": "Country",
+ "y_label": "Annual CO2 emissions (million tonnes)",
+ "values": [
+  {
+   "x": "Curacao",
+   "series": "Annual CO2 emissions",
+   "value": 5.5
+  },
+  {
+   "x": "France",
+   "series": "Annual CO2 emissions",
+   "value": 335.8
+  },
+  {
+   "x": "Israel",
+   "series": "Annual CO2 emissions",
+   "value": 63.0
+  },
+  {
+   "x": "Mauritius",
+   "series": "Annual CO2 emissions",
+   "value": 4.4
+  },
+  {
+   "x": "Sierra Leone",
+   "series": "Annual CO2 emissions",
+   "value": 1.2
+  },
+  {
+   "x": "Slovenia",
+   "series": "Annual CO2 emissions",
+   "value": 14.5
+  },
+  {
+   "x": "Wallis and Futuna",
+   "series": "Annual CO2 emissions",
+   "value": 0.0
+  }
+ ],
+ "series": {
+  "Annual CO2 emissions": {
+   "max": {
+    "at": "France",
+    "value": 335.8
+   },
+   "min": {
+    "at": "Wallis and Futuna",
+    "value": 0.0
+   },
+   "mean": 60.62857142857143
+  }
+ },
+ "categories": {
+  "Curacao": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 5.5
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 5.5
+   }
+  },
+  "France": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 335.8
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 335.8
+   }
+  },
+  "Israel": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 63.0
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 63.0
+   }
+  },
+  "Mauritius": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 4.4
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 4.4
+   }
+  },
+  "Sierra Leone": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 1.2
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 1.2
+   }
+  },
+  "Slovenia": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 14.5
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 14.5
+   }
+  },
+  "Wallis and Futuna": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 0.0
+   }
+  }
+ },
+ "ranks": {
+  "Annual CO2 emissions": [
+   "France",
+   "Israel",
+   "Slovenia",
+   "Curacao",
+   "Mauritius",
+   "Sierra Leone",
+   "Wallis and Futuna"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "France",
+   "series": "Annual CO2 emissions",
+   "value": 335.8
+  },
+  "min": {
+   "x": "Wallis and Futuna",
+   "series": "Annual CO2 emissions",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 5.5,
+   "what": "value Annual CO2 emissions at Curacao"
+  },
+  {
+   "value": 335.8,
+   "what": "value Annual CO2 emissions at France"
+  },
+  {
+   "value": 63.0,
+   "what": "value Annual CO2 emissions at Israel"
+  },
+  {
+   "value": 4.4,
+   "what": "value Annual CO2 emissions at Mauritius"
+  },
+  {
+   "value": 1.2,
+   "what": "value Annual CO2 emissions at Sierra Leone"
+  },
+  {
+   "value": 14.5,
+   "what": "value Annual CO2 emissions at Slovenia"
+  },
+  {
+   "value": 0.0,
+   "what": "value Annual CO2 emissions at Wallis and Futuna"
+  },
+  {
+   "value": 60.628571,
+   "what": "mean Annual CO2 emissions"
+  },
+  {
+   "value": 330.3,
+   "what": "difference Annual CO2 emissions: Curacao vs France"
+  },
+  {
+   "value": 0.016379,
+   "what": "ratio Annual CO2 emissions: Curacao / France"
+  },
+  {
+   "value": 61.054545,
+   "what": "ratio Annual CO2 emissions: France / Curacao"
+  },
+  {
+   "value": 57.5,
+   "what": "difference Annual CO2 emissions: Curacao vs Israel"
+  },
+  {
+   "value": 0.087302,
+   "what": "ratio Annual CO2 emissions: Curacao / Israel"
+  },
+  {
+   "value": 11.454545,
+   "what": "ratio Annual CO2 emissions: Israel / Curacao"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Annual CO2 emissions: Curacao vs Mauritius"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Annual CO2 emissions: Curacao / Mauritius"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Annual CO2 emissions: Mauritius / Curacao"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Annual CO2 emissions: Curacao vs Sierra Leone"
+  },
+  {
+   "value": 4.583333,
+   "what": "ratio Annual CO2 emissions: Curacao / Sierra Leone"
+  },
+  {
+   "value": 0.218182,
+   "what": "ratio Annual CO2 emissions: Sierra Leone / Curacao"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Annual CO2 emissions: Curacao vs Slovenia"
+  },
+  {
+   "value": 0.37931,
+   "what": "ratio Annual CO2 emissions: Curacao / Slovenia"
+  },
+  {
+   "value": 2.636364,
+   "what": "ratio Annual CO2 emissions: Slovenia / Curacao"
+  },
+  {
+   "value": 5.5,
+   "what": "difference Annual CO2 emissions: Curacao vs Wallis and Futuna"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Annual CO2 emissions: Wallis and Futuna / Curacao"
+  },
+  {
+   "value": 272.8,
+   "what": "difference Annual CO2 emissions: France vs Israel"
+  },
+  {
+   "value": 5.330159,
+   "what": "ratio Annual CO2 emissions: France / Israel"
+  },
+  {
+   "value": 0.187612,
+   "what": "ratio Annual CO2 emissions: Israel / France"
+  },
+  {
+   "value": 331.4,
+   "what": "difference Annual CO2 emissions: France vs Mauritius"
+  },
+  {
+   "value": 76.318182,
+   "what": "ratio Annual CO2 emissions: France / Mauritius"
+  },
+  {
+   "value": 0.013103,
+   "what": "ratio Annual CO2 emissions: Mauritius / France"
+  },
+  {
+   "value": 334.6,
+   "what": "difference Annual CO2 emissions: France vs Sierra Leone"
+  },
+  {
+   "value": 279.833333,
+   "what": "ratio Annual CO2 emissions: France / Sierra Leone"
+  },
+  {
+   "value": 0.003574,
+   "what": "ratio Annual CO2 emissions: Sierra Leone / France"
+  },
+  {
+   "value": 321.3,
+   "what": "difference Annual CO2 emissions: France vs Slovenia"
+  },
+  {
+   "value": 23.158621,
+   "what": "ratio Annual CO2 emissions: France / Slovenia"
+  },
+  {
+   "value": 0.04318,
+   "what": "ratio Annual CO2 emissions: Slovenia / France"
+  },
+  {
+   "value": 335.8,
+   "what": "difference Annual CO2 emissions: France vs Wallis and Futuna"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Annual CO2 emissions: Wallis and Futuna / France"
+  },
+  {
+   "value": 58.6,
+   "what": "difference Annual CO2 emissions: Israel vs Mauritius"
+  },
+  {
+   "value": 14.318182,
+   "what": "ratio Annual CO2 emissions: Israel / Mauritius"
+  },
+  {
+   "value": 0.069841,
+   "what": "ratio Annual CO2 emissions: Mauritius / Israel"
+  },
+  {
+   "value": 61.8,
+   "what": "difference Annual CO2 emissions: Israel vs Sierra Leone"
+  },
+  {
+   "value": 52.5,
+   "what": "ratio Annual CO2 emissions: Israel / Sierra Leone"
+  },
+  {
+   "value": 0.019048,
+   "what": "ratio Annual CO2 emissions: Sierra Leone / Israel"
+  },
+  {
+   "value": 48.5,
+   "what": "difference Annual CO2 emissions: Israel vs Slovenia"
+  },
+  {
+   "value": 4.344828,
+   "what": "ratio Annual CO2 emissions: Israel / Slovenia"
+  },
+  {
+   "value": 0.230159,
+   "what": "ratio Annual CO2 emissions: Slovenia / Israel"
+  },
+  {
+   "value": 63.0,
+   "what": "difference Annual CO2 emissions: Israel vs Wallis and Futuna"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Annual CO2 emissions: Wallis and Futuna / Israel"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Annual CO2 emissions: Mauritius vs Sierra Leone"
+  },
+  {
+   "value": 3.666667,
+   "what": "ratio Annual CO2 emissions: Mauritius / Sierra Leone"
+  },
+  {
+   "value": 0.272727,
+   "what": "ratio Annual CO2 emissions: Sierra Leone / Mauritius"
+  },
+  {
+   "value": 10.1,
+   "what": "difference Annual CO2 emissions: Mauritius vs Slovenia"
+  },
+  {
+   "value": 0.303448,
+   "what": "ratio Annual CO2 emissions: Mauritius / Slovenia"
+  },
+  {
+   "value": 3.295455,
+   "what": "ratio Annual CO2 emissions: Slovenia / Mauritius"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Annual CO2 emissions: Mauritius vs Wallis and Futuna"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Annual CO2 emissions: Wallis and Futuna / Mauritius"
+  },
+  {
+   "value": 13.3,
+   "what": "difference Annual CO2 emissions: Sierra Leone vs Slovenia"
+  },
+  {
+   "value": 0.082759,
+   "what": "ratio Annual CO2 emissions: Sierra Leone / Slovenia"
+  },
+  {
+   "value": 12.083333,
+   "what": "ratio Annual CO2 emissions: Slovenia / Sierra Leone"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Annual CO2 emissions: Sierra Leone vs Wallis and Futuna"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Annual CO2 emissions: Wallis and Futuna / Sierra Leone"
+  },
+  {
+   "value": 14.5,
+   "what": "difference Annual CO2 emissions: Slovenia vs Wallis and Futuna"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Annual CO2 emissions: Wallis and Futuna / Slovenia"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Curacao",
+   "France",
+   "Israel",
+   "Mauritius",
+   "Sierra Leone",
+   "Slovenia",
+   "Wallis and Futuna"
+  ],
+  "series": [
+   "Annual CO2 emissions"
+  ]
+ }
+}

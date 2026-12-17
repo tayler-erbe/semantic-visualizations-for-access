@@ -1,0 +1,666 @@
+{
+ "id": "c037",
+ "type": "stacked_bar",
+ "complexity": "2-4",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from hydro, nuclear, solar and oil, 2014",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Eswatini",
+   "series": "Hydro",
+   "value": 47.9
+  },
+  {
+   "x": "Eswatini",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "Eswatini",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Eswatini",
+   "series": "Oil",
+   "value": 0.0
+  },
+  {
+   "x": "Mozambique",
+   "series": "Hydro",
+   "value": 98.7
+  },
+  {
+   "x": "Mozambique",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "Mozambique",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Mozambique",
+   "series": "Oil",
+   "value": 0.1
+  },
+  {
+   "x": "New Zealand",
+   "series": "Hydro",
+   "value": 56.1
+  },
+  {
+   "x": "New Zealand",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "New Zealand",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "New Zealand",
+   "series": "Oil",
+   "value": 1.5
+  },
+  {
+   "x": "Switzerland",
+   "series": "Hydro",
+   "value": 54.3
+  },
+  {
+   "x": "Switzerland",
+   "series": "Nuclear",
+   "value": 39.3
+  },
+  {
+   "x": "Switzerland",
+   "series": "Solar",
+   "value": 1.2
+  },
+  {
+   "x": "Switzerland",
+   "series": "Oil",
+   "value": 1.9
+  }
+ ],
+ "series": {
+  "Hydro": {
+   "max": {
+    "at": "Mozambique",
+    "value": 98.7
+   },
+   "min": {
+    "at": "Eswatini",
+    "value": 47.9
+   },
+   "mean": 64.25
+  },
+  "Nuclear": {
+   "max": {
+    "at": "Switzerland",
+    "value": 39.3
+   },
+   "min": {
+    "at": "Eswatini",
+    "value": 0.0
+   },
+   "mean": 9.825
+  },
+  "Solar": {
+   "max": {
+    "at": "Switzerland",
+    "value": 1.2
+   },
+   "min": {
+    "at": "Eswatini",
+    "value": 0.0
+   },
+   "mean": 0.3
+  },
+  "Oil": {
+   "max": {
+    "at": "Switzerland",
+    "value": 1.9
+   },
+   "min": {
+    "at": "Eswatini",
+    "value": 0.0
+   },
+   "mean": 0.875
+  }
+ },
+ "categories": {
+  "Eswatini": {
+   "max": {
+    "series": "Hydro",
+    "value": 47.9
+   },
+   "min": {
+    "series": "Nuclear",
+    "value": 0.0
+   },
+   "total": 47.9
+  },
+  "Mozambique": {
+   "max": {
+    "series": "Hydro",
+    "value": 98.7
+   },
+   "min": {
+    "series": "Nuclear",
+    "value": 0.0
+   },
+   "total": 98.8
+  },
+  "New Zealand": {
+   "max": {
+    "series": "Hydro",
+    "value": 56.1
+   },
+   "min": {
+    "series": "Nuclear",
+    "value": 0.0
+   },
+   "total": 57.6
+  },
+  "Switzerland": {
+   "max": {
+    "series": "Hydro",
+    "value": 54.3
+   },
+   "min": {
+    "series": "Solar",
+    "value": 1.2
+   },
+   "total": 96.69999999999999
+  }
+ },
+ "ranks": {
+  "Hydro": [
+   "Mozambique",
+   "New Zealand",
+   "Switzerland",
+   "Eswatini"
+  ],
+  "Nuclear": [
+   "Switzerland",
+   "Eswatini",
+   "Mozambique",
+   "New Zealand"
+  ],
+  "Solar": [
+   "Switzerland",
+   "Eswatini",
+   "Mozambique",
+   "New Zealand"
+  ],
+  "Oil": [
+   "Switzerland",
+   "New Zealand",
+   "Mozambique",
+   "Eswatini"
+  ],
+  "_total": [
+   "Mozambique",
+   "Switzerland",
+   "New Zealand",
+   "Eswatini"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Mozambique",
+   "series": "Hydro",
+   "value": 98.7
+  },
+  "min": {
+   "x": "Eswatini",
+   "series": "Nuclear",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 47.9,
+   "what": "value Hydro at Eswatini"
+  },
+  {
+   "value": 0.0,
+   "what": "value Nuclear at Eswatini"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at Eswatini"
+  },
+  {
+   "value": 0.0,
+   "what": "value Oil at Eswatini"
+  },
+  {
+   "value": 98.7,
+   "what": "value Hydro at Mozambique"
+  },
+  {
+   "value": 0.0,
+   "what": "value Nuclear at Mozambique"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at Mozambique"
+  },
+  {
+   "value": 0.1,
+   "what": "value Oil at Mozambique"
+  },
+  {
+   "value": 56.1,
+   "what": "value Hydro at New Zealand"
+  },
+  {
+   "value": 0.0,
+   "what": "value Nuclear at New Zealand"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at New Zealand"
+  },
+  {
+   "value": 1.5,
+   "what": "value Oil at New Zealand"
+  },
+  {
+   "value": 54.3,
+   "what": "value Hydro at Switzerland"
+  },
+  {
+   "value": 39.3,
+   "what": "value Nuclear at Switzerland"
+  },
+  {
+   "value": 1.2,
+   "what": "value Solar at Switzerland"
+  },
+  {
+   "value": 1.9,
+   "what": "value Oil at Switzerland"
+  },
+  {
+   "value": 64.25,
+   "what": "mean Hydro"
+  },
+  {
+   "value": 50.8,
+   "what": "difference Hydro: Eswatini vs Mozambique"
+  },
+  {
+   "value": 0.485309,
+   "what": "ratio Hydro: Eswatini / Mozambique"
+  },
+  {
+   "value": 2.060543,
+   "what": "ratio Hydro: Mozambique / Eswatini"
+  },
+  {
+   "value": 8.2,
+   "what": "difference Hydro: Eswatini vs New Zealand"
+  },
+  {
+   "value": 0.853832,
+   "what": "ratio Hydro: Eswatini / New Zealand"
+  },
+  {
+   "value": 1.17119,
+   "what": "ratio Hydro: New Zealand / Eswatini"
+  },
+  {
+   "value": 6.4,
+   "what": "difference Hydro: Eswatini vs Switzerland"
+  },
+  {
+   "value": 0.882136,
+   "what": "ratio Hydro: Eswatini / Switzerland"
+  },
+  {
+   "value": 1.133612,
+   "what": "ratio Hydro: Switzerland / Eswatini"
+  },
+  {
+   "value": 42.6,
+   "what": "difference Hydro: Mozambique vs New Zealand"
+  },
+  {
+   "value": 1.759358,
+   "what": "ratio Hydro: Mozambique / New Zealand"
+  },
+  {
+   "value": 0.568389,
+   "what": "ratio Hydro: New Zealand / Mozambique"
+  },
+  {
+   "value": 44.4,
+   "what": "difference Hydro: Mozambique vs Switzerland"
+  },
+  {
+   "value": 1.81768,
+   "what": "ratio Hydro: Mozambique / Switzerland"
+  },
+  {
+   "value": 0.550152,
+   "what": "ratio Hydro: Switzerland / Mozambique"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Hydro: New Zealand vs Switzerland"
+  },
+  {
+   "value": 1.033149,
+   "what": "ratio Hydro: New Zealand / Switzerland"
+  },
+  {
+   "value": 0.967914,
+   "what": "ratio Hydro: Switzerland / New Zealand"
+  },
+  {
+   "value": 9.825,
+   "what": "mean Nuclear"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Eswatini vs Mozambique"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Eswatini vs New Zealand"
+  },
+  {
+   "value": 39.3,
+   "what": "difference Nuclear: Eswatini vs Switzerland"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Nuclear: Eswatini / Switzerland"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Mozambique vs New Zealand"
+  },
+  {
+   "value": 39.3,
+   "what": "difference Nuclear: Mozambique vs Switzerland"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Nuclear: Mozambique / Switzerland"
+  },
+  {
+   "value": 39.3,
+   "what": "difference Nuclear: New Zealand vs Switzerland"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Nuclear: New Zealand / Switzerland"
+  },
+  {
+   "value": 0.3,
+   "what": "mean Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Solar: Eswatini vs Mozambique"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Solar: Eswatini vs New Zealand"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Solar: Eswatini vs Switzerland"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Eswatini / Switzerland"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Solar: Mozambique vs New Zealand"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Solar: Mozambique vs Switzerland"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Mozambique / Switzerland"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Solar: New Zealand vs Switzerland"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: New Zealand / Switzerland"
+  },
+  {
+   "value": 0.875,
+   "what": "mean Oil"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Oil: Eswatini vs Mozambique"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Eswatini / Mozambique"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Oil: Eswatini vs New Zealand"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Eswatini / New Zealand"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Oil: Eswatini vs Switzerland"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Eswatini / Switzerland"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Oil: Mozambique vs New Zealand"
+  },
+  {
+   "value": 0.066667,
+   "what": "ratio Oil: Mozambique / New Zealand"
+  },
+  {
+   "value": 15.0,
+   "what": "ratio Oil: New Zealand / Mozambique"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Oil: Mozambique vs Switzerland"
+  },
+  {
+   "value": 0.052632,
+   "what": "ratio Oil: Mozambique / Switzerland"
+  },
+  {
+   "value": 19.0,
+   "what": "ratio Oil: Switzerland / Mozambique"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Oil: New Zealand vs Switzerland"
+  },
+  {
+   "value": 0.789474,
+   "what": "ratio Oil: New Zealand / Switzerland"
+  },
+  {
+   "value": 1.266667,
+   "what": "ratio Oil: Switzerland / New Zealand"
+  },
+  {
+   "value": 47.9,
+   "what": "total at Eswatini"
+  },
+  {
+   "value": 47.9,
+   "what": "difference at Eswatini: Hydro vs Nuclear"
+  },
+  {
+   "value": 47.9,
+   "what": "difference at Eswatini: Hydro vs Solar"
+  },
+  {
+   "value": 47.9,
+   "what": "difference at Eswatini: Hydro vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Eswatini: Nuclear vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Eswatini: Nuclear vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Eswatini: Solar vs Oil"
+  },
+  {
+   "value": 98.8,
+   "what": "total at Mozambique"
+  },
+  {
+   "value": 98.7,
+   "what": "difference at Mozambique: Hydro vs Nuclear"
+  },
+  {
+   "value": 98.7,
+   "what": "difference at Mozambique: Hydro vs Solar"
+  },
+  {
+   "value": 98.6,
+   "what": "difference at Mozambique: Hydro vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Mozambique: Nuclear vs Solar"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Mozambique: Nuclear vs Oil"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Mozambique: Solar vs Oil"
+  },
+  {
+   "value": 57.6,
+   "what": "total at New Zealand"
+  },
+  {
+   "value": 56.1,
+   "what": "difference at New Zealand: Hydro vs Nuclear"
+  },
+  {
+   "value": 56.1,
+   "what": "difference at New Zealand: Hydro vs Solar"
+  },
+  {
+   "value": 54.6,
+   "what": "difference at New Zealand: Hydro vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at New Zealand: Nuclear vs Solar"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at New Zealand: Nuclear vs Oil"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at New Zealand: Solar vs Oil"
+  },
+  {
+   "value": 96.7,
+   "what": "total at Switzerland"
+  },
+  {
+   "value": 15.0,
+   "what": "difference at Switzerland: Hydro vs Nuclear"
+  },
+  {
+   "value": 53.1,
+   "what": "difference at Switzerland: Hydro vs Solar"
+  },
+  {
+   "value": 52.4,
+   "what": "difference at Switzerland: Hydro vs Oil"
+  },
+  {
+   "value": 38.1,
+   "what": "difference at Switzerland: Nuclear vs Solar"
+  },
+  {
+   "value": 37.4,
+   "what": "difference at Switzerland: Nuclear vs Oil"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at Switzerland: Solar vs Oil"
+  },
+  {
+   "value": 2.1,
+   "what": "difference in total: Mozambique vs Switzerland"
+  },
+  {
+   "value": 41.2,
+   "what": "difference in total: Mozambique vs New Zealand"
+  },
+  {
+   "value": 50.9,
+   "what": "difference in total: Mozambique vs Eswatini"
+  },
+  {
+   "value": 39.1,
+   "what": "difference in total: Switzerland vs New Zealand"
+  },
+  {
+   "value": 48.8,
+   "what": "difference in total: Switzerland vs Eswatini"
+  },
+  {
+   "value": 9.7,
+   "what": "difference in total: New Zealand vs Eswatini"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Eswatini",
+   "Mozambique",
+   "New Zealand",
+   "Switzerland"
+  ],
+  "series": [
+   "Hydro",
+   "Nuclear",
+   "Solar",
+   "Oil"
+  ]
+ }
+}

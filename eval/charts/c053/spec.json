@@ -1,0 +1,16 @@
+{
+  "type": "bar",
+  "complexity": "1",
+  "dataset": "life-expectancy",
+  "title": "Life expectancy at birth by country, 2019",
+  "x_label": "Country",
+  "y_label": "Life expectancy at birth (years)",
+  "unit": "years",
+  "decimals": 1,
+  "x_is_year": false,
+  "id": "c053",
+  "source": "Our World in Data, grapher/life-expectancy; Riley (2005); Zijdeman et al. (2015); HMD (2025); UN WPP (2024) - with major processing by Our World in Data",
+  "source_url": "https://ourworldindata.org/grapher/life-expectancy",
+  "license": "CC BY 4.0 (Our World in Data)",
+  "retrieved": "2026-12-16"
+}

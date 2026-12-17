@@ -1,0 +1,1502 @@
+{
+ "id": "c056",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "international $",
+ "decimals": 0,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "GDP per person by country, 2001 to 2016",
+ "x_label": "Country",
+ "y_label": "GDP per person (international $)",
+ "values": [
+  {
+   "x": "Andorra",
+   "series": "2001",
+   "value": 59109.0
+  },
+  {
+   "x": "Andorra",
+   "series": "2006",
+   "value": 66390.0
+  },
+  {
+   "x": "Andorra",
+   "series": "2011",
+   "value": 60470.0
+  },
+  {
+   "x": "Andorra",
+   "series": "2016",
+   "value": 64403.0
+  },
+  {
+   "x": "Guatemala",
+   "series": "2001",
+   "value": 8771.0
+  },
+  {
+   "x": "Guatemala",
+   "series": "2006",
+   "value": 9386.0
+  },
+  {
+   "x": "Guatemala",
+   "series": "2011",
+   "value": 10032.0
+  },
+  {
+   "x": "Guatemala",
+   "series": "2016",
+   "value": 10873.0
+  },
+  {
+   "x": "Guinea-Bissau",
+   "series": "2001",
+   "value": 2026.0
+  },
+  {
+   "x": "Guinea-Bissau",
+   "series": "2006",
+   "value": 2065.0
+  },
+  {
+   "x": "Guinea-Bissau",
+   "series": "2011",
+   "value": 2279.0
+  },
+  {
+   "x": "Guinea-Bissau",
+   "series": "2016",
+   "value": 2293.0
+  },
+  {
+   "x": "Mongolia",
+   "series": "2001",
+   "value": 5917.0
+  },
+  {
+   "x": "Mongolia",
+   "series": "2006",
+   "value": 8044.0
+  },
+  {
+   "x": "Mongolia",
+   "series": "2011",
+   "value": 10960.0
+  },
+  {
+   "x": "Mongolia",
+   "series": "2016",
+   "value": 13898.0
+  },
+  {
+   "x": "Philippines",
+   "series": "2001",
+   "value": 4778.0
+  },
+  {
+   "x": "Philippines",
+   "series": "2006",
+   "value": 5579.0
+  },
+  {
+   "x": "Philippines",
+   "series": "2011",
+   "value": 6388.0
+  },
+  {
+   "x": "Philippines",
+   "series": "2016",
+   "value": 8132.0
+  }
+ ],
+ "series": {
+  "Andorra": {
+   "first": {
+    "at": "2001",
+    "value": 59109.0
+   },
+   "last": {
+    "at": "2016",
+    "value": 64403.0
+   },
+   "change": 5294.0,
+   "direction": "up",
+   "pct_change": 8.956334906697796,
+   "max": {
+    "at": "2006",
+    "value": 66390.0
+   },
+   "min": {
+    "at": "2001",
+    "value": 59109.0
+   },
+   "mean": 62593.0,
+   "largest_step": {
+    "from": "2001",
+    "to": "2006",
+    "change": 7281.0
+   },
+   "steps": [
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 7281.0,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": -5920.0,
+     "direction": "down"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 3933.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Guatemala": {
+   "first": {
+    "at": "2001",
+    "value": 8771.0
+   },
+   "last": {
+    "at": "2016",
+    "value": 10873.0
+   },
+   "change": 2102.0,
+   "direction": "up",
+   "pct_change": 23.965340326074564,
+   "max": {
+    "at": "2016",
+    "value": 10873.0
+   },
+   "min": {
+    "at": "2001",
+    "value": 8771.0
+   },
+   "mean": 9765.5,
+   "largest_step": {
+    "from": "2011",
+    "to": "2016",
+    "change": 841.0
+   },
+   "steps": [
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 615.0,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 646.0,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 841.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Guinea-Bissau": {
+   "first": {
+    "at": "2001",
+    "value": 2026.0
+   },
+   "last": {
+    "at": "2016",
+    "value": 2293.0
+   },
+   "change": 267.0,
+   "direction": "up",
+   "pct_change": 13.1786771964462,
+   "max": {
+    "at": "2016",
+    "value": 2293.0
+   },
+   "min": {
+    "at": "2001",
+    "value": 2026.0
+   },
+   "mean": 2165.75,
+   "largest_step": {
+    "from": "2006",
+    "to": "2011",
+    "change": 214.0
+   },
+   "steps": [
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 39.0,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 214.0,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 14.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Mongolia": {
+   "first": {
+    "at": "2001",
+    "value": 5917.0
+   },
+   "last": {
+    "at": "2016",
+    "value": 13898.0
+   },
+   "change": 7981.0,
+   "direction": "up",
+   "pct_change": 134.88254182862937,
+   "max": {
+    "at": "2016",
+    "value": 13898.0
+   },
+   "min": {
+    "at": "2001",
+    "value": 5917.0
+   },
+   "mean": 9704.75,
+   "largest_step": {
+    "from": "2011",
+    "to": "2016",
+    "change": 2938.0
+   },
+   "steps": [
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 2127.0,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 2916.0,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 2938.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Philippines": {
+   "first": {
+    "at": "2001",
+    "value": 4778.0
+   },
+   "last": {
+    "at": "2016",
+    "value": 8132.0
+   },
+   "change": 3354.0,
+   "direction": "up",
+   "pct_change": 70.19673503557974,
+   "max": {
+    "at": "2016",
+    "value": 8132.0
+   },
+   "min": {
+    "at": "2001",
+    "value": 4778.0
+   },
+   "mean": 6219.25,
+   "largest_step": {
+    "from": "2011",
+    "to": "2016",
+    "change": 1744.0
+   },
+   "steps": [
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 801.0,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 809.0,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 1744.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "2001": {
+   "max": {
+    "at": "Andorra",
+    "value": 59109.0
+   },
+   "min": {
+    "at": "Guinea-Bissau",
+    "value": 2026.0
+   },
+   "mean": 16120.2
+  },
+  "2006": {
+   "max": {
+    "at": "Andorra",
+    "value": 66390.0
+   },
+   "min": {
+    "at": "Guinea-Bissau",
+    "value": 2065.0
+   },
+   "mean": 18292.8
+  },
+  "2011": {
+   "max": {
+    "at": "Andorra",
+    "value": 60470.0
+   },
+   "min": {
+    "at": "Guinea-Bissau",
+    "value": 2279.0
+   },
+   "mean": 18025.8
+  },
+  "2016": {
+   "max": {
+    "at": "Andorra",
+    "value": 64403.0
+   },
+   "min": {
+    "at": "Guinea-Bissau",
+    "value": 2293.0
+   },
+   "mean": 19919.8
+  }
+ },
+ "categories": {
+  "Andorra": {
+   "max": {
+    "series": "2006",
+    "value": 66390.0
+   },
+   "min": {
+    "series": "2001",
+    "value": 59109.0
+   }
+  },
+  "Guatemala": {
+   "max": {
+    "series": "2016",
+    "value": 10873.0
+   },
+   "min": {
+    "series": "2001",
+    "value": 8771.0
+   }
+  },
+  "Guinea-Bissau": {
+   "max": {
+    "series": "2016",
+    "value": 2293.0
+   },
+   "min": {
+    "series": "2001",
+    "value": 2026.0
+   }
+  },
+  "Mongolia": {
+   "max": {
+    "series": "2016",
+    "value": 13898.0
+   },
+   "min": {
+    "series": "2001",
+    "value": 5917.0
+   }
+  },
+  "Philippines": {
+   "max": {
+    "series": "2016",
+    "value": 8132.0
+   },
+   "min": {
+    "series": "2001",
+    "value": 4778.0
+   }
+  }
+ },
+ "ranks": {
+  "2001": [
+   "Andorra",
+   "Guatemala",
+   "Mongolia",
+   "Philippines",
+   "Guinea-Bissau"
+  ],
+  "2006": [
+   "Andorra",
+   "Guatemala",
+   "Mongolia",
+   "Philippines",
+   "Guinea-Bissau"
+  ],
+  "2011": [
+   "Andorra",
+   "Mongolia",
+   "Guatemala",
+   "Philippines",
+   "Guinea-Bissau"
+  ],
+  "2016": [
+   "Andorra",
+   "Mongolia",
+   "Guatemala",
+   "Philippines",
+   "Guinea-Bissau"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Andorra",
+   "series": "2006",
+   "value": 66390.0
+  },
+  "min": {
+   "x": "Guinea-Bissau",
+   "series": "2001",
+   "value": 2026.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 59109.0,
+   "what": "value 2001 at Andorra"
+  },
+  {
+   "value": 66390.0,
+   "what": "value 2006 at Andorra"
+  },
+  {
+   "value": 60470.0,
+   "what": "value 2011 at Andorra"
+  },
+  {
+   "value": 64403.0,
+   "what": "value 2016 at Andorra"
+  },
+  {
+   "value": 8771.0,
+   "what": "value 2001 at Guatemala"
+  },
+  {
+   "value": 9386.0,
+   "what": "value 2006 at Guatemala"
+  },
+  {
+   "value": 10032.0,
+   "what": "value 2011 at Guatemala"
+  },
+  {
+   "value": 10873.0,
+   "what": "value 2016 at Guatemala"
+  },
+  {
+   "value": 2026.0,
+   "what": "value 2001 at Guinea-Bissau"
+  },
+  {
+   "value": 2065.0,
+   "what": "value 2006 at Guinea-Bissau"
+  },
+  {
+   "value": 2279.0,
+   "what": "value 2011 at Guinea-Bissau"
+  },
+  {
+   "value": 2293.0,
+   "what": "value 2016 at Guinea-Bissau"
+  },
+  {
+   "value": 5917.0,
+   "what": "value 2001 at Mongolia"
+  },
+  {
+   "value": 8044.0,
+   "what": "value 2006 at Mongolia"
+  },
+  {
+   "value": 10960.0,
+   "what": "value 2011 at Mongolia"
+  },
+  {
+   "value": 13898.0,
+   "what": "value 2016 at Mongolia"
+  },
+  {
+   "value": 4778.0,
+   "what": "value 2001 at Philippines"
+  },
+  {
+   "value": 5579.0,
+   "what": "value 2006 at Philippines"
+  },
+  {
+   "value": 6388.0,
+   "what": "value 2011 at Philippines"
+  },
+  {
+   "value": 8132.0,
+   "what": "value 2016 at Philippines"
+  },
+  {
+   "value": 5294.0,
+   "what": "change Andorra 2001 to 2016"
+  },
+  {
+   "value": 62593.0,
+   "what": "mean Andorra"
+  },
+  {
+   "value": 8.956335,
+   "what": "percent change Andorra"
+  },
+  {
+   "value": 7281.0,
+   "what": "change Andorra 2001 to 2006"
+  },
+  {
+   "value": 12.317921,
+   "what": "percent change Andorra 2001 to 2006"
+  },
+  {
+   "value": 1361.0,
+   "what": "change Andorra 2001 to 2011"
+  },
+  {
+   "value": 2.302526,
+   "what": "percent change Andorra 2001 to 2011"
+  },
+  {
+   "value": 5294.0,
+   "what": "change Andorra 2001 to 2016"
+  },
+  {
+   "value": 8.956335,
+   "what": "percent change Andorra 2001 to 2016"
+  },
+  {
+   "value": 5920.0,
+   "what": "change Andorra 2006 to 2011"
+  },
+  {
+   "value": 8.917006,
+   "what": "percent change Andorra 2006 to 2011"
+  },
+  {
+   "value": 1987.0,
+   "what": "change Andorra 2006 to 2016"
+  },
+  {
+   "value": 2.992921,
+   "what": "percent change Andorra 2006 to 2016"
+  },
+  {
+   "value": 3933.0,
+   "what": "change Andorra 2011 to 2016"
+  },
+  {
+   "value": 6.504052,
+   "what": "percent change Andorra 2011 to 2016"
+  },
+  {
+   "value": 2102.0,
+   "what": "change Guatemala 2001 to 2016"
+  },
+  {
+   "value": 9765.5,
+   "what": "mean Guatemala"
+  },
+  {
+   "value": 23.96534,
+   "what": "percent change Guatemala"
+  },
+  {
+   "value": 615.0,
+   "what": "change Guatemala 2001 to 2006"
+  },
+  {
+   "value": 7.011743,
+   "what": "percent change Guatemala 2001 to 2006"
+  },
+  {
+   "value": 1261.0,
+   "what": "change Guatemala 2001 to 2011"
+  },
+  {
+   "value": 14.376924,
+   "what": "percent change Guatemala 2001 to 2011"
+  },
+  {
+   "value": 2102.0,
+   "what": "change Guatemala 2001 to 2016"
+  },
+  {
+   "value": 23.96534,
+   "what": "percent change Guatemala 2001 to 2016"
+  },
+  {
+   "value": 646.0,
+   "what": "change Guatemala 2006 to 2011"
+  },
+  {
+   "value": 6.882591,
+   "what": "percent change Guatemala 2006 to 2011"
+  },
+  {
+   "value": 1487.0,
+   "what": "change Guatemala 2006 to 2016"
+  },
+  {
+   "value": 15.842745,
+   "what": "percent change Guatemala 2006 to 2016"
+  },
+  {
+   "value": 841.0,
+   "what": "change Guatemala 2011 to 2016"
+  },
+  {
+   "value": 8.383174,
+   "what": "percent change Guatemala 2011 to 2016"
+  },
+  {
+   "value": 267.0,
+   "what": "change Guinea-Bissau 2001 to 2016"
+  },
+  {
+   "value": 2165.75,
+   "what": "mean Guinea-Bissau"
+  },
+  {
+   "value": 13.178677,
+   "what": "percent change Guinea-Bissau"
+  },
+  {
+   "value": 39.0,
+   "what": "change Guinea-Bissau 2001 to 2006"
+  },
+  {
+   "value": 1.924975,
+   "what": "percent change Guinea-Bissau 2001 to 2006"
+  },
+  {
+   "value": 253.0,
+   "what": "change Guinea-Bissau 2001 to 2011"
+  },
+  {
+   "value": 12.48766,
+   "what": "percent change Guinea-Bissau 2001 to 2011"
+  },
+  {
+   "value": 267.0,
+   "what": "change Guinea-Bissau 2001 to 2016"
+  },
+  {
+   "value": 13.178677,
+   "what": "percent change Guinea-Bissau 2001 to 2016"
+  },
+  {
+   "value": 214.0,
+   "what": "change Guinea-Bissau 2006 to 2011"
+  },
+  {
+   "value": 10.363196,
+   "what": "percent change Guinea-Bissau 2006 to 2011"
+  },
+  {
+   "value": 228.0,
+   "what": "change Guinea-Bissau 2006 to 2016"
+  },
+  {
+   "value": 11.041162,
+   "what": "percent change Guinea-Bissau 2006 to 2016"
+  },
+  {
+   "value": 14.0,
+   "what": "change Guinea-Bissau 2011 to 2016"
+  },
+  {
+   "value": 0.614305,
+   "what": "percent change Guinea-Bissau 2011 to 2016"
+  },
+  {
+   "value": 7981.0,
+   "what": "change Mongolia 2001 to 2016"
+  },
+  {
+   "value": 9704.75,
+   "what": "mean Mongolia"
+  },
+  {
+   "value": 134.882542,
+   "what": "percent change Mongolia"
+  },
+  {
+   "value": 2127.0,
+   "what": "change Mongolia 2001 to 2006"
+  },
+  {
+   "value": 35.947271,
+   "what": "percent change Mongolia 2001 to 2006"
+  },
+  {
+   "value": 5043.0,
+   "what": "change Mongolia 2001 to 2011"
+  },
+  {
+   "value": 85.229001,
+   "what": "percent change Mongolia 2001 to 2011"
+  },
+  {
+   "value": 7981.0,
+   "what": "change Mongolia 2001 to 2016"
+  },
+  {
+   "value": 134.882542,
+   "what": "percent change Mongolia 2001 to 2016"
+  },
+  {
+   "value": 2916.0,
+   "what": "change Mongolia 2006 to 2011"
+  },
+  {
+   "value": 36.250622,
+   "what": "percent change Mongolia 2006 to 2011"
+  },
+  {
+   "value": 5854.0,
+   "what": "change Mongolia 2006 to 2016"
+  },
+  {
+   "value": 72.774739,
+   "what": "percent change Mongolia 2006 to 2016"
+  },
+  {
+   "value": 2938.0,
+   "what": "change Mongolia 2011 to 2016"
+  },
+  {
+   "value": 26.806569,
+   "what": "percent change Mongolia 2011 to 2016"
+  },
+  {
+   "value": 3354.0,
+   "what": "change Philippines 2001 to 2016"
+  },
+  {
+   "value": 6219.25,
+   "what": "mean Philippines"
+  },
+  {
+   "value": 70.196735,
+   "what": "percent change Philippines"
+  },
+  {
+   "value": 801.0,
+   "what": "change Philippines 2001 to 2006"
+  },
+  {
+   "value": 16.764337,
+   "what": "percent change Philippines 2001 to 2006"
+  },
+  {
+   "value": 1610.0,
+   "what": "change Philippines 2001 to 2011"
+  },
+  {
+   "value": 33.696107,
+   "what": "percent change Philippines 2001 to 2011"
+  },
+  {
+   "value": 3354.0,
+   "what": "change Philippines 2001 to 2016"
+  },
+  {
+   "value": 70.196735,
+   "what": "percent change Philippines 2001 to 2016"
+  },
+  {
+   "value": 809.0,
+   "what": "change Philippines 2006 to 2011"
+  },
+  {
+   "value": 14.500807,
+   "what": "percent change Philippines 2006 to 2011"
+  },
+  {
+   "value": 2553.0,
+   "what": "change Philippines 2006 to 2016"
+  },
+  {
+   "value": 45.760889,
+   "what": "percent change Philippines 2006 to 2016"
+  },
+  {
+   "value": 1744.0,
+   "what": "change Philippines 2011 to 2016"
+  },
+  {
+   "value": 27.30119,
+   "what": "percent change Philippines 2011 to 2016"
+  },
+  {
+   "value": 16120.2,
+   "what": "mean 2001"
+  },
+  {
+   "value": 50338.0,
+   "what": "difference 2001: Andorra vs Guatemala"
+  },
+  {
+   "value": 6.73914,
+   "what": "ratio 2001: Andorra / Guatemala"
+  },
+  {
+   "value": 0.148387,
+   "what": "ratio 2001: Guatemala / Andorra"
+  },
+  {
+   "value": 57083.0,
+   "what": "difference 2001: Andorra vs Guinea-Bissau"
+  },
+  {
+   "value": 29.175222,
+   "what": "ratio 2001: Andorra / Guinea-Bissau"
+  },
+  {
+   "value": 0.034276,
+   "what": "ratio 2001: Guinea-Bissau / Andorra"
+  },
+  {
+   "value": 53192.0,
+   "what": "difference 2001: Andorra vs Mongolia"
+  },
+  {
+   "value": 9.989691,
+   "what": "ratio 2001: Andorra / Mongolia"
+  },
+  {
+   "value": 0.100103,
+   "what": "ratio 2001: Mongolia / Andorra"
+  },
+  {
+   "value": 54331.0,
+   "what": "difference 2001: Andorra vs Philippines"
+  },
+  {
+   "value": 12.371076,
+   "what": "ratio 2001: Andorra / Philippines"
+  },
+  {
+   "value": 0.080834,
+   "what": "ratio 2001: Philippines / Andorra"
+  },
+  {
+   "value": 6745.0,
+   "what": "difference 2001: Guatemala vs Guinea-Bissau"
+  },
+  {
+   "value": 4.32922,
+   "what": "ratio 2001: Guatemala / Guinea-Bissau"
+  },
+  {
+   "value": 0.230988,
+   "what": "ratio 2001: Guinea-Bissau / Guatemala"
+  },
+  {
+   "value": 2854.0,
+   "what": "difference 2001: Guatemala vs Mongolia"
+  },
+  {
+   "value": 1.482339,
+   "what": "ratio 2001: Guatemala / Mongolia"
+  },
+  {
+   "value": 0.67461,
+   "what": "ratio 2001: Mongolia / Guatemala"
+  },
+  {
+   "value": 3993.0,
+   "what": "difference 2001: Guatemala vs Philippines"
+  },
+  {
+   "value": 1.835705,
+   "what": "ratio 2001: Guatemala / Philippines"
+  },
+  {
+   "value": 0.54475,
+   "what": "ratio 2001: Philippines / Guatemala"
+  },
+  {
+   "value": 3891.0,
+   "what": "difference 2001: Guinea-Bissau vs Mongolia"
+  },
+  {
+   "value": 0.342403,
+   "what": "ratio 2001: Guinea-Bissau / Mongolia"
+  },
+  {
+   "value": 2.920533,
+   "what": "ratio 2001: Mongolia / Guinea-Bissau"
+  },
+  {
+   "value": 2752.0,
+   "what": "difference 2001: Guinea-Bissau vs Philippines"
+  },
+  {
+   "value": 0.424027,
+   "what": "ratio 2001: Guinea-Bissau / Philippines"
+  },
+  {
+   "value": 2.358342,
+   "what": "ratio 2001: Philippines / Guinea-Bissau"
+  },
+  {
+   "value": 1139.0,
+   "what": "difference 2001: Mongolia vs Philippines"
+  },
+  {
+   "value": 1.238384,
+   "what": "ratio 2001: Mongolia / Philippines"
+  },
+  {
+   "value": 0.807504,
+   "what": "ratio 2001: Philippines / Mongolia"
+  },
+  {
+   "value": 18292.8,
+   "what": "mean 2006"
+  },
+  {
+   "value": 57004.0,
+   "what": "difference 2006: Andorra vs Guatemala"
+  },
+  {
+   "value": 7.073301,
+   "what": "ratio 2006: Andorra / Guatemala"
+  },
+  {
+   "value": 0.141377,
+   "what": "ratio 2006: Guatemala / Andorra"
+  },
+  {
+   "value": 64325.0,
+   "what": "difference 2006: Andorra vs Guinea-Bissau"
+  },
+  {
+   "value": 32.150121,
+   "what": "ratio 2006: Andorra / Guinea-Bissau"
+  },
+  {
+   "value": 0.031104,
+   "what": "ratio 2006: Guinea-Bissau / Andorra"
+  },
+  {
+   "value": 58346.0,
+   "what": "difference 2006: Andorra vs Mongolia"
+  },
+  {
+   "value": 8.253357,
+   "what": "ratio 2006: Andorra / Mongolia"
+  },
+  {
+   "value": 0.121163,
+   "what": "ratio 2006: Mongolia / Andorra"
+  },
+  {
+   "value": 60811.0,
+   "what": "difference 2006: Andorra vs Philippines"
+  },
+  {
+   "value": 11.899982,
+   "what": "ratio 2006: Andorra / Philippines"
+  },
+  {
+   "value": 0.084034,
+   "what": "ratio 2006: Philippines / Andorra"
+  },
+  {
+   "value": 7321.0,
+   "what": "difference 2006: Guatemala vs Guinea-Bissau"
+  },
+  {
+   "value": 4.545278,
+   "what": "ratio 2006: Guatemala / Guinea-Bissau"
+  },
+  {
+   "value": 0.220009,
+   "what": "ratio 2006: Guinea-Bissau / Guatemala"
+  },
+  {
+   "value": 1342.0,
+   "what": "difference 2006: Guatemala vs Mongolia"
+  },
+  {
+   "value": 1.166832,
+   "what": "ratio 2006: Guatemala / Mongolia"
+  },
+  {
+   "value": 0.857021,
+   "what": "ratio 2006: Mongolia / Guatemala"
+  },
+  {
+   "value": 3807.0,
+   "what": "difference 2006: Guatemala vs Philippines"
+  },
+  {
+   "value": 1.68238,
+   "what": "ratio 2006: Guatemala / Philippines"
+  },
+  {
+   "value": 0.594396,
+   "what": "ratio 2006: Philippines / Guatemala"
+  },
+  {
+   "value": 5979.0,
+   "what": "difference 2006: Guinea-Bissau vs Mongolia"
+  },
+  {
+   "value": 0.256713,
+   "what": "ratio 2006: Guinea-Bissau / Mongolia"
+  },
+  {
+   "value": 3.8954,
+   "what": "ratio 2006: Mongolia / Guinea-Bissau"
+  },
+  {
+   "value": 3514.0,
+   "what": "difference 2006: Guinea-Bissau vs Philippines"
+  },
+  {
+   "value": 0.370138,
+   "what": "ratio 2006: Guinea-Bissau / Philippines"
+  },
+  {
+   "value": 2.701695,
+   "what": "ratio 2006: Philippines / Guinea-Bissau"
+  },
+  {
+   "value": 2465.0,
+   "what": "difference 2006: Mongolia vs Philippines"
+  },
+  {
+   "value": 1.441835,
+   "what": "ratio 2006: Mongolia / Philippines"
+  },
+  {
+   "value": 0.69356,
+   "what": "ratio 2006: Philippines / Mongolia"
+  },
+  {
+   "value": 18025.8,
+   "what": "mean 2011"
+  },
+  {
+   "value": 50438.0,
+   "what": "difference 2011: Andorra vs Guatemala"
+  },
+  {
+   "value": 6.027711,
+   "what": "ratio 2011: Andorra / Guatemala"
+  },
+  {
+   "value": 0.1659,
+   "what": "ratio 2011: Guatemala / Andorra"
+  },
+  {
+   "value": 58191.0,
+   "what": "difference 2011: Andorra vs Guinea-Bissau"
+  },
+  {
+   "value": 26.533567,
+   "what": "ratio 2011: Andorra / Guinea-Bissau"
+  },
+  {
+   "value": 0.037688,
+   "what": "ratio 2011: Guinea-Bissau / Andorra"
+  },
+  {
+   "value": 49510.0,
+   "what": "difference 2011: Andorra vs Mongolia"
+  },
+  {
+   "value": 5.517336,
+   "what": "ratio 2011: Andorra / Mongolia"
+  },
+  {
+   "value": 0.181247,
+   "what": "ratio 2011: Mongolia / Andorra"
+  },
+  {
+   "value": 54082.0,
+   "what": "difference 2011: Andorra vs Philippines"
+  },
+  {
+   "value": 9.466187,
+   "what": "ratio 2011: Andorra / Philippines"
+  },
+  {
+   "value": 0.105639,
+   "what": "ratio 2011: Philippines / Andorra"
+  },
+  {
+   "value": 7753.0,
+   "what": "difference 2011: Guatemala vs Guinea-Bissau"
+  },
+  {
+   "value": 4.401931,
+   "what": "ratio 2011: Guatemala / Guinea-Bissau"
+  },
+  {
+   "value": 0.227173,
+   "what": "ratio 2011: Guinea-Bissau / Guatemala"
+  },
+  {
+   "value": 928.0,
+   "what": "difference 2011: Guatemala vs Mongolia"
+  },
+  {
+   "value": 0.915328,
+   "what": "ratio 2011: Guatemala / Mongolia"
+  },
+  {
+   "value": 1.092504,
+   "what": "ratio 2011: Mongolia / Guatemala"
+  },
+  {
+   "value": 3644.0,
+   "what": "difference 2011: Guatemala vs Philippines"
+  },
+  {
+   "value": 1.570445,
+   "what": "ratio 2011: Guatemala / Philippines"
+  },
+  {
+   "value": 0.636762,
+   "what": "ratio 2011: Philippines / Guatemala"
+  },
+  {
+   "value": 8681.0,
+   "what": "difference 2011: Guinea-Bissau vs Mongolia"
+  },
+  {
+   "value": 0.207938,
+   "what": "ratio 2011: Guinea-Bissau / Mongolia"
+  },
+  {
+   "value": 4.809127,
+   "what": "ratio 2011: Mongolia / Guinea-Bissau"
+  },
+  {
+   "value": 4109.0,
+   "what": "difference 2011: Guinea-Bissau vs Philippines"
+  },
+  {
+   "value": 0.356763,
+   "what": "ratio 2011: Guinea-Bissau / Philippines"
+  },
+  {
+   "value": 2.802984,
+   "what": "ratio 2011: Philippines / Guinea-Bissau"
+  },
+  {
+   "value": 4572.0,
+   "what": "difference 2011: Mongolia vs Philippines"
+  },
+  {
+   "value": 1.715717,
+   "what": "ratio 2011: Mongolia / Philippines"
+  },
+  {
+   "value": 0.582847,
+   "what": "ratio 2011: Philippines / Mongolia"
+  },
+  {
+   "value": 19919.8,
+   "what": "mean 2016"
+  },
+  {
+   "value": 53530.0,
+   "what": "difference 2016: Andorra vs Guatemala"
+  },
+  {
+   "value": 5.923204,
+   "what": "ratio 2016: Andorra / Guatemala"
+  },
+  {
+   "value": 0.168828,
+   "what": "ratio 2016: Guatemala / Andorra"
+  },
+  {
+   "value": 62110.0,
+   "what": "difference 2016: Andorra vs Guinea-Bissau"
+  },
+  {
+   "value": 28.086786,
+   "what": "ratio 2016: Andorra / Guinea-Bissau"
+  },
+  {
+   "value": 0.035604,
+   "what": "ratio 2016: Guinea-Bissau / Andorra"
+  },
+  {
+   "value": 50505.0,
+   "what": "difference 2016: Andorra vs Mongolia"
+  },
+  {
+   "value": 4.633976,
+   "what": "ratio 2016: Andorra / Mongolia"
+  },
+  {
+   "value": 0.215797,
+   "what": "ratio 2016: Mongolia / Andorra"
+  },
+  {
+   "value": 56271.0,
+   "what": "difference 2016: Andorra vs Philippines"
+  },
+  {
+   "value": 7.9197,
+   "what": "ratio 2016: Andorra / Philippines"
+  },
+  {
+   "value": 0.126267,
+   "what": "ratio 2016: Philippines / Andorra"
+  },
+  {
+   "value": 8580.0,
+   "what": "difference 2016: Guatemala vs Guinea-Bissau"
+  },
+  {
+   "value": 4.741823,
+   "what": "ratio 2016: Guatemala / Guinea-Bissau"
+  },
+  {
+   "value": 0.210889,
+   "what": "ratio 2016: Guinea-Bissau / Guatemala"
+  },
+  {
+   "value": 3025.0,
+   "what": "difference 2016: Guatemala vs Mongolia"
+  },
+  {
+   "value": 0.782343,
+   "what": "ratio 2016: Guatemala / Mongolia"
+  },
+  {
+   "value": 1.278212,
+   "what": "ratio 2016: Mongolia / Guatemala"
+  },
+  {
+   "value": 2741.0,
+   "what": "difference 2016: Guatemala vs Philippines"
+  },
+  {
+   "value": 1.337063,
+   "what": "ratio 2016: Guatemala / Philippines"
+  },
+  {
+   "value": 0.747908,
+   "what": "ratio 2016: Philippines / Guatemala"
+  },
+  {
+   "value": 11605.0,
+   "what": "difference 2016: Guinea-Bissau vs Mongolia"
+  },
+  {
+   "value": 0.164988,
+   "what": "ratio 2016: Guinea-Bissau / Mongolia"
+  },
+  {
+   "value": 6.061055,
+   "what": "ratio 2016: Mongolia / Guinea-Bissau"
+  },
+  {
+   "value": 5839.0,
+   "what": "difference 2016: Guinea-Bissau vs Philippines"
+  },
+  {
+   "value": 0.281972,
+   "what": "ratio 2016: Guinea-Bissau / Philippines"
+  },
+  {
+   "value": 3.546446,
+   "what": "ratio 2016: Philippines / Guinea-Bissau"
+  },
+  {
+   "value": 5766.0,
+   "what": "difference 2016: Mongolia vs Philippines"
+  },
+  {
+   "value": 1.709051,
+   "what": "ratio 2016: Mongolia / Philippines"
+  },
+  {
+   "value": 0.58512,
+   "what": "ratio 2016: Philippines / Mongolia"
+  },
+  {
+   "value": 7281.0,
+   "what": "difference at Andorra: 2001 vs 2006"
+  },
+  {
+   "value": 1361.0,
+   "what": "difference at Andorra: 2001 vs 2011"
+  },
+  {
+   "value": 5294.0,
+   "what": "difference at Andorra: 2001 vs 2016"
+  },
+  {
+   "value": 5920.0,
+   "what": "difference at Andorra: 2006 vs 2011"
+  },
+  {
+   "value": 1987.0,
+   "what": "difference at Andorra: 2006 vs 2016"
+  },
+  {
+   "value": 3933.0,
+   "what": "difference at Andorra: 2011 vs 2016"
+  },
+  {
+   "value": 615.0,
+   "what": "difference at Guatemala: 2001 vs 2006"
+  },
+  {
+   "value": 1261.0,
+   "what": "difference at Guatemala: 2001 vs 2011"
+  },
+  {
+   "value": 2102.0,
+   "what": "difference at Guatemala: 2001 vs 2016"
+  },
+  {
+   "value": 646.0,
+   "what": "difference at Guatemala: 2006 vs 2011"
+  },
+  {
+   "value": 1487.0,
+   "what": "difference at Guatemala: 2006 vs 2016"
+  },
+  {
+   "value": 841.0,
+   "what": "difference at Guatemala: 2011 vs 2016"
+  },
+  {
+   "value": 39.0,
+   "what": "difference at Guinea-Bissau: 2001 vs 2006"
+  },
+  {
+   "value": 253.0,
+   "what": "difference at Guinea-Bissau: 2001 vs 2011"
+  },
+  {
+   "value": 267.0,
+   "what": "difference at Guinea-Bissau: 2001 vs 2016"
+  },
+  {
+   "value": 214.0,
+   "what": "difference at Guinea-Bissau: 2006 vs 2011"
+  },
+  {
+   "value": 228.0,
+   "what": "difference at Guinea-Bissau: 2006 vs 2016"
+  },
+  {
+   "value": 14.0,
+   "what": "difference at Guinea-Bissau: 2011 vs 2016"
+  },
+  {
+   "value": 2127.0,
+   "what": "difference at Mongolia: 2001 vs 2006"
+  },
+  {
+   "value": 5043.0,
+   "what": "difference at Mongolia: 2001 vs 2011"
+  },
+  {
+   "value": 7981.0,
+   "what": "difference at Mongolia: 2001 vs 2016"
+  },
+  {
+   "value": 2916.0,
+   "what": "difference at Mongolia: 2006 vs 2011"
+  },
+  {
+   "value": 5854.0,
+   "what": "difference at Mongolia: 2006 vs 2016"
+  },
+  {
+   "value": 2938.0,
+   "what": "difference at Mongolia: 2011 vs 2016"
+  },
+  {
+   "value": 801.0,
+   "what": "difference at Philippines: 2001 vs 2006"
+  },
+  {
+   "value": 1610.0,
+   "what": "difference at Philippines: 2001 vs 2011"
+  },
+  {
+   "value": 3354.0,
+   "what": "difference at Philippines: 2001 vs 2016"
+  },
+  {
+   "value": 809.0,
+   "what": "difference at Philippines: 2006 vs 2011"
+  },
+  {
+   "value": 2553.0,
+   "what": "difference at Philippines: 2006 vs 2016"
+  },
+  {
+   "value": 1744.0,
+   "what": "difference at Philippines: 2011 vs 2016"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Andorra",
+   "Guatemala",
+   "Guinea-Bissau",
+   "Mongolia",
+   "Philippines"
+  ],
+  "series": [
+   "2001",
+   "2006",
+   "2011",
+   "2016"
+  ]
+ }
+}

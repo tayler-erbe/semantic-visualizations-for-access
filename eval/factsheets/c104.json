@@ -1,0 +1,1029 @@
+{
+ "id": "c104",
+ "type": "line",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Share of people using the internet, Malawi, 1999-2015",
+ "x_label": "Year",
+ "y_label": "Share of people using the internet (%)",
+ "values": [
+  {
+   "x": "1999",
+   "series": "Malawi",
+   "value": 0.1
+  },
+  {
+   "x": "2001",
+   "series": "Malawi",
+   "value": 0.2
+  },
+  {
+   "x": "2003",
+   "series": "Malawi",
+   "value": 0.3
+  },
+  {
+   "x": "2005",
+   "series": "Malawi",
+   "value": 0.4
+  },
+  {
+   "x": "2007",
+   "series": "Malawi",
+   "value": 1.0
+  },
+  {
+   "x": "2009",
+   "series": "Malawi",
+   "value": 1.1
+  },
+  {
+   "x": "2011",
+   "series": "Malawi",
+   "value": 3.3
+  },
+  {
+   "x": "2013",
+   "series": "Malawi",
+   "value": 5.0
+  },
+  {
+   "x": "2015",
+   "series": "Malawi",
+   "value": 6.0
+  }
+ ],
+ "series": {
+  "Malawi": {
+   "first": {
+    "at": "1999",
+    "value": 0.1
+   },
+   "last": {
+    "at": "2015",
+    "value": 6.0
+   },
+   "change": 5.9,
+   "direction": "up",
+   "pct_change": 5900.0,
+   "max": {
+    "at": "2015",
+    "value": 6.0
+   },
+   "min": {
+    "at": "1999",
+    "value": 0.1
+   },
+   "mean": 1.9333333333333331,
+   "largest_step": {
+    "from": "2009",
+    "to": "2011",
+    "change": 2.1999999999999997
+   },
+   "steps": [
+    {
+     "from": "1999",
+     "to": "2001",
+     "change": 0.1,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2003",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2005",
+     "change": 0.10000000000000003,
+     "direction": "up"
+    },
+    {
+     "from": "2005",
+     "to": "2007",
+     "change": 0.6,
+     "direction": "up"
+    },
+    {
+     "from": "2007",
+     "to": "2009",
+     "change": 0.10000000000000009,
+     "direction": "up"
+    },
+    {
+     "from": "2009",
+     "to": "2011",
+     "change": 2.1999999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2013",
+     "change": 1.7000000000000002,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2015",
+     "change": 1.0,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1999": {
+   "max": {
+    "series": "Malawi",
+    "value": 0.1
+   },
+   "min": {
+    "series": "Malawi",
+    "value": 0.1
+   }
+  },
+  "2001": {
+   "max": {
+    "series": "Malawi",
+    "value": 0.2
+   },
+   "min": {
+    "series": "Malawi",
+    "value": 0.2
+   }
+  },
+  "2003": {
+   "max": {
+    "series": "Malawi",
+    "value": 0.3
+   },
+   "min": {
+    "series": "Malawi",
+    "value": 0.3
+   }
+  },
+  "2005": {
+   "max": {
+    "series": "Malawi",
+    "value": 0.4
+   },
+   "min": {
+    "series": "Malawi",
+    "value": 0.4
+   }
+  },
+  "2007": {
+   "max": {
+    "series": "Malawi",
+    "value": 1.0
+   },
+   "min": {
+    "series": "Malawi",
+    "value": 1.0
+   }
+  },
+  "2009": {
+   "max": {
+    "series": "Malawi",
+    "value": 1.1
+   },
+   "min": {
+    "series": "Malawi",
+    "value": 1.1
+   }
+  },
+  "2011": {
+   "max": {
+    "series": "Malawi",
+    "value": 3.3
+   },
+   "min": {
+    "series": "Malawi",
+    "value": 3.3
+   }
+  },
+  "2013": {
+   "max": {
+    "series": "Malawi",
+    "value": 5.0
+   },
+   "min": {
+    "series": "Malawi",
+    "value": 5.0
+   }
+  },
+  "2015": {
+   "max": {
+    "series": "Malawi",
+    "value": 6.0
+   },
+   "min": {
+    "series": "Malawi",
+    "value": 6.0
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2015",
+   "series": "Malawi",
+   "value": 6.0
+  },
+  "min": {
+   "x": "1999",
+   "series": "Malawi",
+   "value": 0.1
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.1,
+   "what": "value Malawi at 1999"
+  },
+  {
+   "value": 0.2,
+   "what": "value Malawi at 2001"
+  },
+  {
+   "value": 0.3,
+   "what": "value Malawi at 2003"
+  },
+  {
+   "value": 0.4,
+   "what": "value Malawi at 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "value Malawi at 2007"
+  },
+  {
+   "value": 1.1,
+   "what": "value Malawi at 2009"
+  },
+  {
+   "value": 3.3,
+   "what": "value Malawi at 2011"
+  },
+  {
+   "value": 5.0,
+   "what": "value Malawi at 2013"
+  },
+  {
+   "value": 6.0,
+   "what": "value Malawi at 2015"
+  },
+  {
+   "value": 5.9,
+   "what": "change Malawi 1999 to 2015"
+  },
+  {
+   "value": 1.933333,
+   "what": "mean Malawi"
+  },
+  {
+   "value": 5900.0,
+   "what": "percent change Malawi"
+  },
+  {
+   "value": 0.1,
+   "what": "change Malawi 1999 to 2001"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Malawi 1999 to 2001"
+  },
+  {
+   "value": 0.2,
+   "what": "change Malawi 1999 to 2003"
+  },
+  {
+   "value": 200.0,
+   "what": "percent change Malawi 1999 to 2003"
+  },
+  {
+   "value": 0.3,
+   "what": "change Malawi 1999 to 2005"
+  },
+  {
+   "value": 300.0,
+   "what": "percent change Malawi 1999 to 2005"
+  },
+  {
+   "value": 0.9,
+   "what": "change Malawi 1999 to 2007"
+  },
+  {
+   "value": 900.0,
+   "what": "percent change Malawi 1999 to 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "change Malawi 1999 to 2009"
+  },
+  {
+   "value": 1000.0,
+   "what": "percent change Malawi 1999 to 2009"
+  },
+  {
+   "value": 3.2,
+   "what": "change Malawi 1999 to 2011"
+  },
+  {
+   "value": 3200.0,
+   "what": "percent change Malawi 1999 to 2011"
+  },
+  {
+   "value": 4.9,
+   "what": "change Malawi 1999 to 2013"
+  },
+  {
+   "value": 4900.0,
+   "what": "percent change Malawi 1999 to 2013"
+  },
+  {
+   "value": 5.9,
+   "what": "change Malawi 1999 to 2015"
+  },
+  {
+   "value": 5900.0,
+   "what": "percent change Malawi 1999 to 2015"
+  },
+  {
+   "value": 0.1,
+   "what": "change Malawi 2001 to 2003"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Malawi 2001 to 2003"
+  },
+  {
+   "value": 0.2,
+   "what": "change Malawi 2001 to 2005"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Malawi 2001 to 2005"
+  },
+  {
+   "value": 0.8,
+   "what": "change Malawi 2001 to 2007"
+  },
+  {
+   "value": 400.0,
+   "what": "percent change Malawi 2001 to 2007"
+  },
+  {
+   "value": 0.9,
+   "what": "change Malawi 2001 to 2009"
+  },
+  {
+   "value": 450.0,
+   "what": "percent change Malawi 2001 to 2009"
+  },
+  {
+   "value": 3.1,
+   "what": "change Malawi 2001 to 2011"
+  },
+  {
+   "value": 1550.0,
+   "what": "percent change Malawi 2001 to 2011"
+  },
+  {
+   "value": 4.8,
+   "what": "change Malawi 2001 to 2013"
+  },
+  {
+   "value": 2400.0,
+   "what": "percent change Malawi 2001 to 2013"
+  },
+  {
+   "value": 5.8,
+   "what": "change Malawi 2001 to 2015"
+  },
+  {
+   "value": 2900.0,
+   "what": "percent change Malawi 2001 to 2015"
+  },
+  {
+   "value": 0.1,
+   "what": "change Malawi 2003 to 2005"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Malawi 2003 to 2005"
+  },
+  {
+   "value": 0.7,
+   "what": "change Malawi 2003 to 2007"
+  },
+  {
+   "value": 233.333333,
+   "what": "percent change Malawi 2003 to 2007"
+  },
+  {
+   "value": 0.8,
+   "what": "change Malawi 2003 to 2009"
+  },
+  {
+   "value": 266.666667,
+   "what": "percent change Malawi 2003 to 2009"
+  },
+  {
+   "value": 3.0,
+   "what": "change Malawi 2003 to 2011"
+  },
+  {
+   "value": 1000.0,
+   "what": "percent change Malawi 2003 to 2011"
+  },
+  {
+   "value": 4.7,
+   "what": "change Malawi 2003 to 2013"
+  },
+  {
+   "value": 1566.666667,
+   "what": "percent change Malawi 2003 to 2013"
+  },
+  {
+   "value": 5.7,
+   "what": "change Malawi 2003 to 2015"
+  },
+  {
+   "value": 1900.0,
+   "what": "percent change Malawi 2003 to 2015"
+  },
+  {
+   "value": 0.6,
+   "what": "change Malawi 2005 to 2007"
+  },
+  {
+   "value": 150.0,
+   "what": "percent change Malawi 2005 to 2007"
+  },
+  {
+   "value": 0.7,
+   "what": "change Malawi 2005 to 2009"
+  },
+  {
+   "value": 175.0,
+   "what": "percent change Malawi 2005 to 2009"
+  },
+  {
+   "value": 2.9,
+   "what": "change Malawi 2005 to 2011"
+  },
+  {
+   "value": 725.0,
+   "what": "percent change Malawi 2005 to 2011"
+  },
+  {
+   "value": 4.6,
+   "what": "change Malawi 2005 to 2013"
+  },
+  {
+   "value": 1150.0,
+   "what": "percent change Malawi 2005 to 2013"
+  },
+  {
+   "value": 5.6,
+   "what": "change Malawi 2005 to 2015"
+  },
+  {
+   "value": 1400.0,
+   "what": "percent change Malawi 2005 to 2015"
+  },
+  {
+   "value": 0.1,
+   "what": "change Malawi 2007 to 2009"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Malawi 2007 to 2009"
+  },
+  {
+   "value": 2.3,
+   "what": "change Malawi 2007 to 2011"
+  },
+  {
+   "value": 230.0,
+   "what": "percent change Malawi 2007 to 2011"
+  },
+  {
+   "value": 4.0,
+   "what": "change Malawi 2007 to 2013"
+  },
+  {
+   "value": 400.0,
+   "what": "percent change Malawi 2007 to 2013"
+  },
+  {
+   "value": 5.0,
+   "what": "change Malawi 2007 to 2015"
+  },
+  {
+   "value": 500.0,
+   "what": "percent change Malawi 2007 to 2015"
+  },
+  {
+   "value": 2.2,
+   "what": "change Malawi 2009 to 2011"
+  },
+  {
+   "value": 200.0,
+   "what": "percent change Malawi 2009 to 2011"
+  },
+  {
+   "value": 3.9,
+   "what": "change Malawi 2009 to 2013"
+  },
+  {
+   "value": 354.545455,
+   "what": "percent change Malawi 2009 to 2013"
+  },
+  {
+   "value": 4.9,
+   "what": "change Malawi 2009 to 2015"
+  },
+  {
+   "value": 445.454545,
+   "what": "percent change Malawi 2009 to 2015"
+  },
+  {
+   "value": 1.7,
+   "what": "change Malawi 2011 to 2013"
+  },
+  {
+   "value": 51.515152,
+   "what": "percent change Malawi 2011 to 2013"
+  },
+  {
+   "value": 2.7,
+   "what": "change Malawi 2011 to 2015"
+  },
+  {
+   "value": 81.818182,
+   "what": "percent change Malawi 2011 to 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "change Malawi 2013 to 2015"
+  },
+  {
+   "value": 20.0,
+   "what": "percent change Malawi 2013 to 2015"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Malawi: 1999 vs 2001"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Malawi: 1999 / 2001"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Malawi: 2001 / 1999"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Malawi: 1999 vs 2003"
+  },
+  {
+   "value": 0.333333,
+   "what": "ratio Malawi: 1999 / 2003"
+  },
+  {
+   "value": 3.0,
+   "what": "ratio Malawi: 2003 / 1999"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Malawi: 1999 vs 2005"
+  },
+  {
+   "value": 0.25,
+   "what": "ratio Malawi: 1999 / 2005"
+  },
+  {
+   "value": 4.0,
+   "what": "ratio Malawi: 2005 / 1999"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Malawi: 1999 vs 2007"
+  },
+  {
+   "value": 0.1,
+   "what": "ratio Malawi: 1999 / 2007"
+  },
+  {
+   "value": 10.0,
+   "what": "ratio Malawi: 2007 / 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Malawi: 1999 vs 2009"
+  },
+  {
+   "value": 0.090909,
+   "what": "ratio Malawi: 1999 / 2009"
+  },
+  {
+   "value": 11.0,
+   "what": "ratio Malawi: 2009 / 1999"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Malawi: 1999 vs 2011"
+  },
+  {
+   "value": 0.030303,
+   "what": "ratio Malawi: 1999 / 2011"
+  },
+  {
+   "value": 33.0,
+   "what": "ratio Malawi: 2011 / 1999"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Malawi: 1999 vs 2013"
+  },
+  {
+   "value": 0.02,
+   "what": "ratio Malawi: 1999 / 2013"
+  },
+  {
+   "value": 50.0,
+   "what": "ratio Malawi: 2013 / 1999"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Malawi: 1999 vs 2015"
+  },
+  {
+   "value": 0.016667,
+   "what": "ratio Malawi: 1999 / 2015"
+  },
+  {
+   "value": 60.0,
+   "what": "ratio Malawi: 2015 / 1999"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Malawi: 2001 vs 2003"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Malawi: 2001 / 2003"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Malawi: 2003 / 2001"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Malawi: 2001 vs 2005"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Malawi: 2001 / 2005"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Malawi: 2005 / 2001"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Malawi: 2001 vs 2007"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio Malawi: 2001 / 2007"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio Malawi: 2007 / 2001"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Malawi: 2001 vs 2009"
+  },
+  {
+   "value": 0.181818,
+   "what": "ratio Malawi: 2001 / 2009"
+  },
+  {
+   "value": 5.5,
+   "what": "ratio Malawi: 2009 / 2001"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Malawi: 2001 vs 2011"
+  },
+  {
+   "value": 0.060606,
+   "what": "ratio Malawi: 2001 / 2011"
+  },
+  {
+   "value": 16.5,
+   "what": "ratio Malawi: 2011 / 2001"
+  },
+  {
+   "value": 4.8,
+   "what": "difference Malawi: 2001 vs 2013"
+  },
+  {
+   "value": 0.04,
+   "what": "ratio Malawi: 2001 / 2013"
+  },
+  {
+   "value": 25.0,
+   "what": "ratio Malawi: 2013 / 2001"
+  },
+  {
+   "value": 5.8,
+   "what": "difference Malawi: 2001 vs 2015"
+  },
+  {
+   "value": 0.033333,
+   "what": "ratio Malawi: 2001 / 2015"
+  },
+  {
+   "value": 30.0,
+   "what": "ratio Malawi: 2015 / 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Malawi: 2003 vs 2005"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Malawi: 2003 / 2005"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Malawi: 2005 / 2003"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Malawi: 2003 vs 2007"
+  },
+  {
+   "value": 0.3,
+   "what": "ratio Malawi: 2003 / 2007"
+  },
+  {
+   "value": 3.333333,
+   "what": "ratio Malawi: 2007 / 2003"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Malawi: 2003 vs 2009"
+  },
+  {
+   "value": 0.272727,
+   "what": "ratio Malawi: 2003 / 2009"
+  },
+  {
+   "value": 3.666667,
+   "what": "ratio Malawi: 2009 / 2003"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Malawi: 2003 vs 2011"
+  },
+  {
+   "value": 0.090909,
+   "what": "ratio Malawi: 2003 / 2011"
+  },
+  {
+   "value": 11.0,
+   "what": "ratio Malawi: 2011 / 2003"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Malawi: 2003 vs 2013"
+  },
+  {
+   "value": 0.06,
+   "what": "ratio Malawi: 2003 / 2013"
+  },
+  {
+   "value": 16.666667,
+   "what": "ratio Malawi: 2013 / 2003"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Malawi: 2003 vs 2015"
+  },
+  {
+   "value": 0.05,
+   "what": "ratio Malawi: 2003 / 2015"
+  },
+  {
+   "value": 20.0,
+   "what": "ratio Malawi: 2015 / 2003"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Malawi: 2005 vs 2007"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio Malawi: 2005 / 2007"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio Malawi: 2007 / 2005"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Malawi: 2005 vs 2009"
+  },
+  {
+   "value": 0.363636,
+   "what": "ratio Malawi: 2005 / 2009"
+  },
+  {
+   "value": 2.75,
+   "what": "ratio Malawi: 2009 / 2005"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Malawi: 2005 vs 2011"
+  },
+  {
+   "value": 0.121212,
+   "what": "ratio Malawi: 2005 / 2011"
+  },
+  {
+   "value": 8.25,
+   "what": "ratio Malawi: 2011 / 2005"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Malawi: 2005 vs 2013"
+  },
+  {
+   "value": 0.08,
+   "what": "ratio Malawi: 2005 / 2013"
+  },
+  {
+   "value": 12.5,
+   "what": "ratio Malawi: 2013 / 2005"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Malawi: 2005 vs 2015"
+  },
+  {
+   "value": 0.066667,
+   "what": "ratio Malawi: 2005 / 2015"
+  },
+  {
+   "value": 15.0,
+   "what": "ratio Malawi: 2015 / 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Malawi: 2007 vs 2009"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Malawi: 2007 / 2009"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Malawi: 2009 / 2007"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Malawi: 2007 vs 2011"
+  },
+  {
+   "value": 0.30303,
+   "what": "ratio Malawi: 2007 / 2011"
+  },
+  {
+   "value": 3.3,
+   "what": "ratio Malawi: 2011 / 2007"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Malawi: 2007 vs 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio Malawi: 2007 / 2013"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio Malawi: 2013 / 2007"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Malawi: 2007 vs 2015"
+  },
+  {
+   "value": 0.166667,
+   "what": "ratio Malawi: 2007 / 2015"
+  },
+  {
+   "value": 6.0,
+   "what": "ratio Malawi: 2015 / 2007"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Malawi: 2009 vs 2011"
+  },
+  {
+   "value": 0.333333,
+   "what": "ratio Malawi: 2009 / 2011"
+  },
+  {
+   "value": 3.0,
+   "what": "ratio Malawi: 2011 / 2009"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Malawi: 2009 vs 2013"
+  },
+  {
+   "value": 0.22,
+   "what": "ratio Malawi: 2009 / 2013"
+  },
+  {
+   "value": 4.545455,
+   "what": "ratio Malawi: 2013 / 2009"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Malawi: 2009 vs 2015"
+  },
+  {
+   "value": 0.183333,
+   "what": "ratio Malawi: 2009 / 2015"
+  },
+  {
+   "value": 5.454545,
+   "what": "ratio Malawi: 2015 / 2009"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Malawi: 2011 vs 2013"
+  },
+  {
+   "value": 0.66,
+   "what": "ratio Malawi: 2011 / 2013"
+  },
+  {
+   "value": 1.515152,
+   "what": "ratio Malawi: 2013 / 2011"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Malawi: 2011 vs 2015"
+  },
+  {
+   "value": 0.55,
+   "what": "ratio Malawi: 2011 / 2015"
+  },
+  {
+   "value": 1.818182,
+   "what": "ratio Malawi: 2015 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Malawi: 2013 vs 2015"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Malawi: 2013 / 2015"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Malawi: 2015 / 2013"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1999",
+   "2001",
+   "2003",
+   "2005",
+   "2007",
+   "2009",
+   "2011",
+   "2013",
+   "2015"
+  ],
+  "series": [
+   "Malawi"
+  ]
+ }
+}

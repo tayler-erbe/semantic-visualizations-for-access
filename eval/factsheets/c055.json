@@ -1,0 +1,4953 @@
+{
+ "id": "c055",
+ "type": "line",
+ "complexity": "5+",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Share of people with electricity, 5 countries, 2011-2019",
+ "x_label": "Year",
+ "y_label": "Share of people with electricity (%)",
+ "values": [
+  {
+   "x": "2011",
+   "series": "Albania",
+   "value": 99.7
+  },
+  {
+   "x": "2012",
+   "series": "Albania",
+   "value": 99.9
+  },
+  {
+   "x": "2013",
+   "series": "Albania",
+   "value": 99.9
+  },
+  {
+   "x": "2014",
+   "series": "Albania",
+   "value": 100.0
+  },
+  {
+   "x": "2015",
+   "series": "Albania",
+   "value": 100.0
+  },
+  {
+   "x": "2016",
+   "series": "Albania",
+   "value": 99.9
+  },
+  {
+   "x": "2017",
+   "series": "Albania",
+   "value": 99.9
+  },
+  {
+   "x": "2018",
+   "series": "Albania",
+   "value": 100.0
+  },
+  {
+   "x": "2019",
+   "series": "Albania",
+   "value": 100.0
+  },
+  {
+   "x": "2011",
+   "series": "Australia",
+   "value": 100.0
+  },
+  {
+   "x": "2012",
+   "series": "Australia",
+   "value": 100.0
+  },
+  {
+   "x": "2013",
+   "series": "Australia",
+   "value": 100.0
+  },
+  {
+   "x": "2014",
+   "series": "Australia",
+   "value": 100.0
+  },
+  {
+   "x": "2015",
+   "series": "Australia",
+   "value": 100.0
+  },
+  {
+   "x": "2016",
+   "series": "Australia",
+   "value": 100.0
+  },
+  {
+   "x": "2017",
+   "series": "Australia",
+   "value": 100.0
+  },
+  {
+   "x": "2018",
+   "series": "Australia",
+   "value": 100.0
+  },
+  {
+   "x": "2019",
+   "series": "Australia",
+   "value": 100.0
+  },
+  {
+   "x": "2011",
+   "series": "Germany",
+   "value": 100.0
+  },
+  {
+   "x": "2012",
+   "series": "Germany",
+   "value": 100.0
+  },
+  {
+   "x": "2013",
+   "series": "Germany",
+   "value": 100.0
+  },
+  {
+   "x": "2014",
+   "series": "Germany",
+   "value": 100.0
+  },
+  {
+   "x": "2015",
+   "series": "Germany",
+   "value": 100.0
+  },
+  {
+   "x": "2016",
+   "series": "Germany",
+   "value": 100.0
+  },
+  {
+   "x": "2017",
+   "series": "Germany",
+   "value": 100.0
+  },
+  {
+   "x": "2018",
+   "series": "Germany",
+   "value": 100.0
+  },
+  {
+   "x": "2019",
+   "series": "Germany",
+   "value": 100.0
+  },
+  {
+   "x": "2011",
+   "series": "Norway",
+   "value": 100.0
+  },
+  {
+   "x": "2012",
+   "series": "Norway",
+   "value": 100.0
+  },
+  {
+   "x": "2013",
+   "series": "Norway",
+   "value": 100.0
+  },
+  {
+   "x": "2014",
+   "series": "Norway",
+   "value": 100.0
+  },
+  {
+   "x": "2015",
+   "series": "Norway",
+   "value": 100.0
+  },
+  {
+   "x": "2016",
+   "series": "Norway",
+   "value": 100.0
+  },
+  {
+   "x": "2017",
+   "series": "Norway",
+   "value": 100.0
+  },
+  {
+   "x": "2018",
+   "series": "Norway",
+   "value": 100.0
+  },
+  {
+   "x": "2019",
+   "series": "Norway",
+   "value": 100.0
+  },
+  {
+   "x": "2011",
+   "series": "Singapore",
+   "value": 100.0
+  },
+  {
+   "x": "2012",
+   "series": "Singapore",
+   "value": 100.0
+  },
+  {
+   "x": "2013",
+   "series": "Singapore",
+   "value": 100.0
+  },
+  {
+   "x": "2014",
+   "series": "Singapore",
+   "value": 100.0
+  },
+  {
+   "x": "2015",
+   "series": "Singapore",
+   "value": 100.0
+  },
+  {
+   "x": "2016",
+   "series": "Singapore",
+   "value": 100.0
+  },
+  {
+   "x": "2017",
+   "series": "Singapore",
+   "value": 100.0
+  },
+  {
+   "x": "2018",
+   "series": "Singapore",
+   "value": 100.0
+  },
+  {
+   "x": "2019",
+   "series": "Singapore",
+   "value": 100.0
+  }
+ ],
+ "series": {
+  "Albania": {
+   "first": {
+    "at": "2011",
+    "value": 99.7
+   },
+   "last": {
+    "at": "2019",
+    "value": 100.0
+   },
+   "change": 0.29999999999999716,
+   "direction": "up",
+   "pct_change": 0.30090270812437026,
+   "max": {
+    "at": "2014",
+    "value": 100.0
+   },
+   "min": {
+    "at": "2011",
+    "value": 99.7
+   },
+   "mean": 99.92222222222223,
+   "largest_step": {
+    "from": "2011",
+    "to": "2012",
+    "change": 0.20000000000000284
+   },
+   "steps": [
+    {
+     "from": "2011",
+     "to": "2012",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    },
+    {
+     "from": "2012",
+     "to": "2013",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2013",
+     "to": "2014",
+     "change": 0.09999999999999432,
+     "direction": "up"
+    },
+    {
+     "from": "2014",
+     "to": "2015",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2015",
+     "to": "2016",
+     "change": -0.09999999999999432,
+     "direction": "down"
+    },
+    {
+     "from": "2016",
+     "to": "2017",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2017",
+     "to": "2018",
+     "change": 0.09999999999999432,
+     "direction": "up"
+    },
+    {
+     "from": "2018",
+     "to": "2019",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Australia": {
+   "first": {
+    "at": "2011",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2019",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "2011",
+    "value": 100.0
+   },
+   "min": {
+    "at": "2011",
+    "value": 100.0
+   },
+   "mean": 100.0,
+   "largest_step": {
+    "from": "2011",
+    "to": "2012",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "2011",
+     "to": "2012",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2012",
+     "to": "2013",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2013",
+     "to": "2014",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2014",
+     "to": "2015",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2015",
+     "to": "2016",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2016",
+     "to": "2017",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2017",
+     "to": "2018",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2018",
+     "to": "2019",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Germany": {
+   "first": {
+    "at": "2011",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2019",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "2011",
+    "value": 100.0
+   },
+   "min": {
+    "at": "2011",
+    "value": 100.0
+   },
+   "mean": 100.0,
+   "largest_step": {
+    "from": "2011",
+    "to": "2012",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "2011",
+     "to": "2012",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2012",
+     "to": "2013",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2013",
+     "to": "2014",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2014",
+     "to": "2015",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2015",
+     "to": "2016",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2016",
+     "to": "2017",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2017",
+     "to": "2018",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2018",
+     "to": "2019",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Norway": {
+   "first": {
+    "at": "2011",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2019",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "2011",
+    "value": 100.0
+   },
+   "min": {
+    "at": "2011",
+    "value": 100.0
+   },
+   "mean": 100.0,
+   "largest_step": {
+    "from": "2011",
+    "to": "2012",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "2011",
+     "to": "2012",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2012",
+     "to": "2013",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2013",
+     "to": "2014",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2014",
+     "to": "2015",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2015",
+     "to": "2016",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2016",
+     "to": "2017",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2017",
+     "to": "2018",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2018",
+     "to": "2019",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Singapore": {
+   "first": {
+    "at": "2011",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2019",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "2011",
+    "value": 100.0
+   },
+   "min": {
+    "at": "2011",
+    "value": 100.0
+   },
+   "mean": 100.0,
+   "largest_step": {
+    "from": "2011",
+    "to": "2012",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "2011",
+     "to": "2012",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2012",
+     "to": "2013",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2013",
+     "to": "2014",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2014",
+     "to": "2015",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2015",
+     "to": "2016",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2016",
+     "to": "2017",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2017",
+     "to": "2018",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2018",
+     "to": "2019",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "2011": {
+   "max": {
+    "series": "Australia",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Albania",
+    "value": 99.7
+   }
+  },
+  "2012": {
+   "max": {
+    "series": "Australia",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Albania",
+    "value": 99.9
+   }
+  },
+  "2013": {
+   "max": {
+    "series": "Australia",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Albania",
+    "value": 99.9
+   }
+  },
+  "2014": {
+   "max": {
+    "series": "Albania",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Albania",
+    "value": 100.0
+   }
+  },
+  "2015": {
+   "max": {
+    "series": "Albania",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Albania",
+    "value": 100.0
+   }
+  },
+  "2016": {
+   "max": {
+    "series": "Australia",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Albania",
+    "value": 99.9
+   }
+  },
+  "2017": {
+   "max": {
+    "series": "Australia",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Albania",
+    "value": 99.9
+   }
+  },
+  "2018": {
+   "max": {
+    "series": "Albania",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Albania",
+    "value": 100.0
+   }
+  },
+  "2019": {
+   "max": {
+    "series": "Albania",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Albania",
+    "value": 100.0
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2019",
+   "series": "Singapore",
+   "value": 100.0
+  },
+  "min": {
+   "x": "2011",
+   "series": "Albania",
+   "value": 99.7
+  }
+ },
+ "numbers": [
+  {
+   "value": 99.7,
+   "what": "value Albania at 2011"
+  },
+  {
+   "value": 99.9,
+   "what": "value Albania at 2012"
+  },
+  {
+   "value": 99.9,
+   "what": "value Albania at 2013"
+  },
+  {
+   "value": 100.0,
+   "what": "value Albania at 2014"
+  },
+  {
+   "value": 100.0,
+   "what": "value Albania at 2015"
+  },
+  {
+   "value": 99.9,
+   "what": "value Albania at 2016"
+  },
+  {
+   "value": 99.9,
+   "what": "value Albania at 2017"
+  },
+  {
+   "value": 100.0,
+   "what": "value Albania at 2018"
+  },
+  {
+   "value": 100.0,
+   "what": "value Albania at 2019"
+  },
+  {
+   "value": 100.0,
+   "what": "value Australia at 2011"
+  },
+  {
+   "value": 100.0,
+   "what": "value Australia at 2012"
+  },
+  {
+   "value": 100.0,
+   "what": "value Australia at 2013"
+  },
+  {
+   "value": 100.0,
+   "what": "value Australia at 2014"
+  },
+  {
+   "value": 100.0,
+   "what": "value Australia at 2015"
+  },
+  {
+   "value": 100.0,
+   "what": "value Australia at 2016"
+  },
+  {
+   "value": 100.0,
+   "what": "value Australia at 2017"
+  },
+  {
+   "value": 100.0,
+   "what": "value Australia at 2018"
+  },
+  {
+   "value": 100.0,
+   "what": "value Australia at 2019"
+  },
+  {
+   "value": 100.0,
+   "what": "value Germany at 2011"
+  },
+  {
+   "value": 100.0,
+   "what": "value Germany at 2012"
+  },
+  {
+   "value": 100.0,
+   "what": "value Germany at 2013"
+  },
+  {
+   "value": 100.0,
+   "what": "value Germany at 2014"
+  },
+  {
+   "value": 100.0,
+   "what": "value Germany at 2015"
+  },
+  {
+   "value": 100.0,
+   "what": "value Germany at 2016"
+  },
+  {
+   "value": 100.0,
+   "what": "value Germany at 2017"
+  },
+  {
+   "value": 100.0,
+   "what": "value Germany at 2018"
+  },
+  {
+   "value": 100.0,
+   "what": "value Germany at 2019"
+  },
+  {
+   "value": 100.0,
+   "what": "value Norway at 2011"
+  },
+  {
+   "value": 100.0,
+   "what": "value Norway at 2012"
+  },
+  {
+   "value": 100.0,
+   "what": "value Norway at 2013"
+  },
+  {
+   "value": 100.0,
+   "what": "value Norway at 2014"
+  },
+  {
+   "value": 100.0,
+   "what": "value Norway at 2015"
+  },
+  {
+   "value": 100.0,
+   "what": "value Norway at 2016"
+  },
+  {
+   "value": 100.0,
+   "what": "value Norway at 2017"
+  },
+  {
+   "value": 100.0,
+   "what": "value Norway at 2018"
+  },
+  {
+   "value": 100.0,
+   "what": "value Norway at 2019"
+  },
+  {
+   "value": 100.0,
+   "what": "value Singapore at 2011"
+  },
+  {
+   "value": 100.0,
+   "what": "value Singapore at 2012"
+  },
+  {
+   "value": 100.0,
+   "what": "value Singapore at 2013"
+  },
+  {
+   "value": 100.0,
+   "what": "value Singapore at 2014"
+  },
+  {
+   "value": 100.0,
+   "what": "value Singapore at 2015"
+  },
+  {
+   "value": 100.0,
+   "what": "value Singapore at 2016"
+  },
+  {
+   "value": 100.0,
+   "what": "value Singapore at 2017"
+  },
+  {
+   "value": 100.0,
+   "what": "value Singapore at 2018"
+  },
+  {
+   "value": 100.0,
+   "what": "value Singapore at 2019"
+  },
+  {
+   "value": 0.3,
+   "what": "change Albania 2011 to 2019"
+  },
+  {
+   "value": 99.922222,
+   "what": "mean Albania"
+  },
+  {
+   "value": 0.300903,
+   "what": "percent change Albania"
+  },
+  {
+   "value": 0.2,
+   "what": "change Albania 2011 to 2012"
+  },
+  {
+   "value": 0.200602,
+   "what": "percent change Albania 2011 to 2012"
+  },
+  {
+   "value": 0.2,
+   "what": "change Albania 2011 to 2013"
+  },
+  {
+   "value": 0.200602,
+   "what": "percent change Albania 2011 to 2013"
+  },
+  {
+   "value": 0.3,
+   "what": "change Albania 2011 to 2014"
+  },
+  {
+   "value": 0.300903,
+   "what": "percent change Albania 2011 to 2014"
+  },
+  {
+   "value": 0.3,
+   "what": "change Albania 2011 to 2015"
+  },
+  {
+   "value": 0.300903,
+   "what": "percent change Albania 2011 to 2015"
+  },
+  {
+   "value": 0.2,
+   "what": "change Albania 2011 to 2016"
+  },
+  {
+   "value": 0.200602,
+   "what": "percent change Albania 2011 to 2016"
+  },
+  {
+   "value": 0.2,
+   "what": "change Albania 2011 to 2017"
+  },
+  {
+   "value": 0.200602,
+   "what": "percent change Albania 2011 to 2017"
+  },
+  {
+   "value": 0.3,
+   "what": "change Albania 2011 to 2018"
+  },
+  {
+   "value": 0.300903,
+   "what": "percent change Albania 2011 to 2018"
+  },
+  {
+   "value": 0.3,
+   "what": "change Albania 2011 to 2019"
+  },
+  {
+   "value": 0.300903,
+   "what": "percent change Albania 2011 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Albania 2012 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Albania 2012 to 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2012 to 2014"
+  },
+  {
+   "value": 0.1001,
+   "what": "percent change Albania 2012 to 2014"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2012 to 2015"
+  },
+  {
+   "value": 0.1001,
+   "what": "percent change Albania 2012 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Albania 2012 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Albania 2012 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Albania 2012 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Albania 2012 to 2017"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2012 to 2018"
+  },
+  {
+   "value": 0.1001,
+   "what": "percent change Albania 2012 to 2018"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2012 to 2019"
+  },
+  {
+   "value": 0.1001,
+   "what": "percent change Albania 2012 to 2019"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2013 to 2014"
+  },
+  {
+   "value": 0.1001,
+   "what": "percent change Albania 2013 to 2014"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2013 to 2015"
+  },
+  {
+   "value": 0.1001,
+   "what": "percent change Albania 2013 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Albania 2013 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Albania 2013 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Albania 2013 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Albania 2013 to 2017"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2013 to 2018"
+  },
+  {
+   "value": 0.1001,
+   "what": "percent change Albania 2013 to 2018"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2013 to 2019"
+  },
+  {
+   "value": 0.1001,
+   "what": "percent change Albania 2013 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Albania 2014 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Albania 2014 to 2015"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2014 to 2016"
+  },
+  {
+   "value": 0.1,
+   "what": "percent change Albania 2014 to 2016"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2014 to 2017"
+  },
+  {
+   "value": 0.1,
+   "what": "percent change Albania 2014 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Albania 2014 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Albania 2014 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Albania 2014 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Albania 2014 to 2019"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2015 to 2016"
+  },
+  {
+   "value": 0.1,
+   "what": "percent change Albania 2015 to 2016"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2015 to 2017"
+  },
+  {
+   "value": 0.1,
+   "what": "percent change Albania 2015 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Albania 2015 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Albania 2015 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Albania 2015 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Albania 2015 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Albania 2016 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Albania 2016 to 2017"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2016 to 2018"
+  },
+  {
+   "value": 0.1001,
+   "what": "percent change Albania 2016 to 2018"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2016 to 2019"
+  },
+  {
+   "value": 0.1001,
+   "what": "percent change Albania 2016 to 2019"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2017 to 2018"
+  },
+  {
+   "value": 0.1001,
+   "what": "percent change Albania 2017 to 2018"
+  },
+  {
+   "value": 0.1,
+   "what": "change Albania 2017 to 2019"
+  },
+  {
+   "value": 0.1001,
+   "what": "percent change Albania 2017 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Albania 2018 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Albania 2018 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2011 to 2019"
+  },
+  {
+   "value": 100.0,
+   "what": "mean Australia"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2011 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2011 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2011 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2011 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2011 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2011 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2011 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2011 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2011 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2011 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2011 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2011 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2011 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2011 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2011 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2011 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2012 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2012 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2012 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2012 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2012 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2012 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2012 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2012 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2012 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2012 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2012 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2012 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2012 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2012 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2013 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2013 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2013 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2013 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2013 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2013 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2013 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2013 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2013 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2013 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2013 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2013 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2014 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2014 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2014 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2014 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2014 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2014 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2014 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2014 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2014 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2014 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2015 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2015 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2015 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2015 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2015 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2015 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2015 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2015 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2016 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2016 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2016 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2016 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2016 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2016 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2017 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2017 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2017 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2017 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Australia 2018 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Australia 2018 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2011 to 2019"
+  },
+  {
+   "value": 100.0,
+   "what": "mean Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2011 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2011 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2011 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2011 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2011 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2011 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2011 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2011 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2011 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2011 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2011 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2011 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2011 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2011 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2011 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2011 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2012 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2012 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2012 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2012 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2012 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2012 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2012 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2012 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2012 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2012 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2012 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2012 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2012 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2012 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2013 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2013 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2013 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2013 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2013 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2013 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2013 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2013 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2013 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2013 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2013 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2013 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2014 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2014 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2014 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2014 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2014 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2014 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2014 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2014 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2014 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2014 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2015 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2015 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2015 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2015 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2015 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2015 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2015 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2015 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2016 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2016 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2016 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2016 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2016 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2016 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2017 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2017 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2017 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2017 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Germany 2018 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Germany 2018 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2011 to 2019"
+  },
+  {
+   "value": 100.0,
+   "what": "mean Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2011 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2011 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2011 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2011 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2011 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2011 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2011 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2011 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2011 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2011 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2011 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2011 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2011 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2011 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2011 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2011 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2012 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2012 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2012 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2012 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2012 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2012 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2012 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2012 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2012 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2012 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2012 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2012 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2012 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2012 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2013 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2013 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2013 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2013 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2013 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2013 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2013 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2013 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2013 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2013 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2013 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2013 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2014 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2014 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2014 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2014 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2014 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2014 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2014 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2014 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2014 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2014 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2015 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2015 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2015 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2015 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2015 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2015 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2015 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2015 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2016 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2016 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2016 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2016 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2016 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2016 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2017 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2017 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2017 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2017 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Norway 2018 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Norway 2018 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2011 to 2019"
+  },
+  {
+   "value": 100.0,
+   "what": "mean Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2011 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2011 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2011 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2011 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2011 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2011 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2011 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2011 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2011 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2011 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2011 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2011 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2011 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2011 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2011 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2011 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2012 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2012 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2012 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2012 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2012 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2012 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2012 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2012 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2012 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2012 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2012 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2012 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2012 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2012 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2013 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2013 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2013 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2013 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2013 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2013 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2013 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2013 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2013 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2013 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2013 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2013 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2014 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2014 to 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2014 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2014 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2014 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2014 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2014 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2014 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2014 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2014 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2015 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2015 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2015 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2015 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2015 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2015 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2015 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2015 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2016 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2016 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2016 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2016 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2016 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2016 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2017 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2017 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2017 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2017 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Singapore 2018 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Singapore 2018 to 2019"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Albania: 2011 vs 2012"
+  },
+  {
+   "value": 0.997998,
+   "what": "ratio Albania: 2011 / 2012"
+  },
+  {
+   "value": 1.002006,
+   "what": "ratio Albania: 2012 / 2011"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Albania: 2011 vs 2013"
+  },
+  {
+   "value": 0.997998,
+   "what": "ratio Albania: 2011 / 2013"
+  },
+  {
+   "value": 1.002006,
+   "what": "ratio Albania: 2013 / 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Albania: 2011 vs 2014"
+  },
+  {
+   "value": 0.997,
+   "what": "ratio Albania: 2011 / 2014"
+  },
+  {
+   "value": 1.003009,
+   "what": "ratio Albania: 2014 / 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Albania: 2011 vs 2015"
+  },
+  {
+   "value": 0.997,
+   "what": "ratio Albania: 2011 / 2015"
+  },
+  {
+   "value": 1.003009,
+   "what": "ratio Albania: 2015 / 2011"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Albania: 2011 vs 2016"
+  },
+  {
+   "value": 0.997998,
+   "what": "ratio Albania: 2011 / 2016"
+  },
+  {
+   "value": 1.002006,
+   "what": "ratio Albania: 2016 / 2011"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Albania: 2011 vs 2017"
+  },
+  {
+   "value": 0.997998,
+   "what": "ratio Albania: 2011 / 2017"
+  },
+  {
+   "value": 1.002006,
+   "what": "ratio Albania: 2017 / 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Albania: 2011 vs 2018"
+  },
+  {
+   "value": 0.997,
+   "what": "ratio Albania: 2011 / 2018"
+  },
+  {
+   "value": 1.003009,
+   "what": "ratio Albania: 2018 / 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Albania: 2011 vs 2019"
+  },
+  {
+   "value": 0.997,
+   "what": "ratio Albania: 2011 / 2019"
+  },
+  {
+   "value": 1.003009,
+   "what": "ratio Albania: 2019 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Albania: 2012 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2012 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2013 / 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2012 vs 2014"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2012 / 2014"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2014 / 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2012 vs 2015"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2012 / 2015"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2015 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Albania: 2012 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2012 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2016 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Albania: 2012 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2012 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2017 / 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2012 vs 2018"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2012 / 2018"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2018 / 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2012 vs 2019"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2012 / 2019"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2019 / 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2013 vs 2014"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2013 / 2014"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2014 / 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2013 vs 2015"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2013 / 2015"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2015 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Albania: 2013 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2013 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2016 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Albania: 2013 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2013 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2017 / 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2013 vs 2018"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2013 / 2018"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2018 / 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2013 vs 2019"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2013 / 2019"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2019 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Albania: 2014 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2014 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2015 / 2014"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2014 vs 2016"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2014 / 2016"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2016 / 2014"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2014 vs 2017"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2014 / 2017"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2017 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Albania: 2014 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2014 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2018 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Albania: 2014 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2014 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2019 / 2014"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2015 vs 2016"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2015 / 2016"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2016 / 2015"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2015 vs 2017"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2015 / 2017"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2017 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Albania: 2015 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2015 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2018 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Albania: 2015 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2015 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2019 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Albania: 2016 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2016 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2017 / 2016"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2016 vs 2018"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2016 / 2018"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2018 / 2016"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2016 vs 2019"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2016 / 2019"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2019 / 2016"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2017 vs 2018"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2017 / 2018"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2018 / 2017"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Albania: 2017 vs 2019"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Albania: 2017 / 2019"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Albania: 2019 / 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Albania: 2018 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2018 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Albania: 2019 / 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2011 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2011 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2012 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2011 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2011 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2013 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2011 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2011 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2014 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2011 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2011 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2015 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2011 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2011 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2016 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2011 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2011 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2017 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2011 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2011 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2018 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2011 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2011 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2019 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2012 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2012 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2013 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2012 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2012 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2014 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2012 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2012 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2015 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2012 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2012 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2016 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2012 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2012 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2017 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2012 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2012 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2018 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2012 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2012 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2019 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2013 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2013 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2014 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2013 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2013 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2015 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2013 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2013 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2016 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2013 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2013 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2017 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2013 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2013 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2018 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2013 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2013 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2019 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2014 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2014 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2015 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2014 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2014 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2016 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2014 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2014 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2017 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2014 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2014 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2018 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2014 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2014 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2019 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2015 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2015 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2016 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2015 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2015 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2017 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2015 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2015 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2018 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2015 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2015 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2019 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2016 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2016 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2017 / 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2016 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2016 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2018 / 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2016 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2016 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2019 / 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2017 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2017 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2018 / 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2017 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2017 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2019 / 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Australia: 2018 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2018 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Australia: 2019 / 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2011 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2011 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2012 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2011 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2011 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2013 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2011 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2011 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2014 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2011 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2011 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2015 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2011 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2011 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2016 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2011 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2011 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2017 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2011 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2011 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2018 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2011 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2011 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2019 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2012 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2012 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2013 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2012 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2012 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2014 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2012 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2012 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2015 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2012 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2012 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2016 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2012 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2012 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2017 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2012 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2012 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2018 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2012 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2012 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2019 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2013 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2013 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2014 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2013 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2013 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2015 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2013 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2013 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2016 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2013 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2013 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2017 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2013 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2013 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2018 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2013 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2013 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2019 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2014 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2014 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2015 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2014 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2014 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2016 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2014 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2014 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2017 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2014 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2014 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2018 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2014 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2014 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2019 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2015 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2015 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2016 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2015 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2015 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2017 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2015 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2015 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2018 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2015 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2015 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2019 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2016 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2016 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2017 / 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2016 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2016 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2018 / 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2016 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2016 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2019 / 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2017 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2017 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2018 / 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2017 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2017 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2019 / 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Germany: 2018 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2018 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Germany: 2019 / 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2011 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2011 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2012 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2011 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2011 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2013 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2011 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2011 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2014 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2011 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2011 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2015 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2011 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2011 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2016 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2011 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2011 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2017 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2011 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2011 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2018 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2011 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2011 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2019 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2012 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2012 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2013 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2012 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2012 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2014 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2012 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2012 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2015 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2012 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2012 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2016 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2012 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2012 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2017 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2012 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2012 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2018 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2012 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2012 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2019 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2013 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2013 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2014 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2013 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2013 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2015 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2013 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2013 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2016 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2013 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2013 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2017 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2013 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2013 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2018 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2013 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2013 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2019 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2014 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2014 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2015 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2014 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2014 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2016 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2014 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2014 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2017 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2014 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2014 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2018 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2014 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2014 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2019 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2015 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2015 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2016 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2015 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2015 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2017 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2015 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2015 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2018 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2015 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2015 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2019 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2016 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2016 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2017 / 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2016 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2016 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2018 / 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2016 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2016 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2019 / 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2017 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2017 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2018 / 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2017 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2017 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2019 / 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Norway: 2018 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2018 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Norway: 2019 / 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2011 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2011 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2012 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2011 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2011 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2013 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2011 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2011 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2014 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2011 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2011 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2015 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2011 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2011 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2016 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2011 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2011 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2017 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2011 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2011 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2018 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2011 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2011 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2019 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2012 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2012 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2013 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2012 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2012 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2014 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2012 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2012 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2015 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2012 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2012 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2016 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2012 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2012 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2017 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2012 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2012 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2018 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2012 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2012 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2019 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2013 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2013 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2014 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2013 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2013 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2015 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2013 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2013 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2016 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2013 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2013 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2017 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2013 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2013 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2018 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2013 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2013 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2019 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2014 vs 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2014 / 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2015 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2014 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2014 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2016 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2014 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2014 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2017 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2014 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2014 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2018 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2014 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2014 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2019 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2015 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2015 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2016 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2015 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2015 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2017 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2015 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2015 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2018 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2015 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2015 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2019 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2016 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2016 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2017 / 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2016 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2016 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2018 / 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2016 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2016 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2019 / 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2017 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2017 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2018 / 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2017 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2017 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2019 / 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Singapore: 2018 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2018 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Singapore: 2019 / 2018"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at 2011: Albania vs Australia"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at 2011: Albania vs Germany"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at 2011: Albania vs Norway"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at 2011: Albania vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2011: Australia vs Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2011: Australia vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2011: Australia vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2011: Germany vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2011: Germany vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2011: Norway vs Singapore"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2012: Albania vs Australia"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2012: Albania vs Germany"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2012: Albania vs Norway"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2012: Albania vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2012: Australia vs Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2012: Australia vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2012: Australia vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2012: Germany vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2012: Germany vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2012: Norway vs Singapore"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2013: Albania vs Australia"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2013: Albania vs Germany"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2013: Albania vs Norway"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2013: Albania vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2013: Australia vs Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2013: Australia vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2013: Australia vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2013: Germany vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2013: Germany vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2013: Norway vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2014: Albania vs Australia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2014: Albania vs Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2014: Albania vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2014: Albania vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2014: Australia vs Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2014: Australia vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2014: Australia vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2014: Germany vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2014: Germany vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2014: Norway vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2015: Albania vs Australia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2015: Albania vs Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2015: Albania vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2015: Albania vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2015: Australia vs Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2015: Australia vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2015: Australia vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2015: Germany vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2015: Germany vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2015: Norway vs Singapore"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2016: Albania vs Australia"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2016: Albania vs Germany"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2016: Albania vs Norway"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2016: Albania vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2016: Australia vs Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2016: Australia vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2016: Australia vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2016: Germany vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2016: Germany vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2016: Norway vs Singapore"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2017: Albania vs Australia"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2017: Albania vs Germany"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2017: Albania vs Norway"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2017: Albania vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2017: Australia vs Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2017: Australia vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2017: Australia vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2017: Germany vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2017: Germany vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2017: Norway vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2018: Albania vs Australia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2018: Albania vs Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2018: Albania vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2018: Albania vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2018: Australia vs Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2018: Australia vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2018: Australia vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2018: Germany vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2018: Germany vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2018: Norway vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2019: Albania vs Australia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2019: Albania vs Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2019: Albania vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2019: Albania vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2019: Australia vs Germany"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2019: Australia vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2019: Australia vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2019: Germany vs Norway"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2019: Germany vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2019: Norway vs Singapore"
+  }
+ ],
+ "entities": {
+  "x": [
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019"
+  ],
+  "series": [
+   "Albania",
+   "Australia",
+   "Germany",
+   "Norway",
+   "Singapore"
+  ]
+ }
+}

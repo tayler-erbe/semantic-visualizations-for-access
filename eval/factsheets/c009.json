@@ -1,0 +1,824 @@
+{
+ "id": "c009",
+ "type": "stacked_bar",
+ "complexity": "5+",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from coal, gas, solar, oil and bioenergy, 2014",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Eswatini",
+   "series": "Coal",
+   "value": 4.2
+  },
+  {
+   "x": "Eswatini",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Eswatini",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Eswatini",
+   "series": "Oil",
+   "value": 0.0
+  },
+  {
+   "x": "Eswatini",
+   "series": "Bioenergy",
+   "value": 47.9
+  },
+  {
+   "x": "Kenya",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Kenya",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Kenya",
+   "series": "Solar",
+   "value": 0.5
+  },
+  {
+   "x": "Kenya",
+   "series": "Oil",
+   "value": 23.6
+  },
+  {
+   "x": "Kenya",
+   "series": "Bioenergy",
+   "value": 5.1
+  },
+  {
+   "x": "North Korea",
+   "series": "Coal",
+   "value": 37.3
+  },
+  {
+   "x": "North Korea",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "North Korea",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "North Korea",
+   "series": "Oil",
+   "value": 2.7
+  },
+  {
+   "x": "North Korea",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Uzbekistan",
+   "series": "Coal",
+   "value": 4.1
+  },
+  {
+   "x": "Uzbekistan",
+   "series": "Gas",
+   "value": 84.6
+  },
+  {
+   "x": "Uzbekistan",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Uzbekistan",
+   "series": "Oil",
+   "value": 0.4
+  },
+  {
+   "x": "Uzbekistan",
+   "series": "Bioenergy",
+   "value": 0.0
+  }
+ ],
+ "series": {
+  "Coal": {
+   "max": {
+    "at": "North Korea",
+    "value": 37.3
+   },
+   "min": {
+    "at": "Kenya",
+    "value": 0.0
+   },
+   "mean": 11.399999999999999
+  },
+  "Gas": {
+   "max": {
+    "at": "Uzbekistan",
+    "value": 84.6
+   },
+   "min": {
+    "at": "Eswatini",
+    "value": 0.0
+   },
+   "mean": 21.15
+  },
+  "Solar": {
+   "max": {
+    "at": "Kenya",
+    "value": 0.5
+   },
+   "min": {
+    "at": "Eswatini",
+    "value": 0.0
+   },
+   "mean": 0.125
+  },
+  "Oil": {
+   "max": {
+    "at": "Kenya",
+    "value": 23.6
+   },
+   "min": {
+    "at": "Eswatini",
+    "value": 0.0
+   },
+   "mean": 6.675000000000001
+  },
+  "Bioenergy": {
+   "max": {
+    "at": "Eswatini",
+    "value": 47.9
+   },
+   "min": {
+    "at": "North Korea",
+    "value": 0.0
+   },
+   "mean": 13.25
+  }
+ },
+ "categories": {
+  "Eswatini": {
+   "max": {
+    "series": "Bioenergy",
+    "value": 47.9
+   },
+   "min": {
+    "series": "Gas",
+    "value": 0.0
+   },
+   "total": 52.1
+  },
+  "Kenya": {
+   "max": {
+    "series": "Oil",
+    "value": 23.6
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 29.200000000000003
+  },
+  "North Korea": {
+   "max": {
+    "series": "Coal",
+    "value": 37.3
+   },
+   "min": {
+    "series": "Gas",
+    "value": 0.0
+   },
+   "total": 40.0
+  },
+  "Uzbekistan": {
+   "max": {
+    "series": "Gas",
+    "value": 84.6
+   },
+   "min": {
+    "series": "Solar",
+    "value": 0.0
+   },
+   "total": 89.1
+  }
+ },
+ "ranks": {
+  "Coal": [
+   "North Korea",
+   "Eswatini",
+   "Uzbekistan",
+   "Kenya"
+  ],
+  "Gas": [
+   "Uzbekistan",
+   "Eswatini",
+   "Kenya",
+   "North Korea"
+  ],
+  "Solar": [
+   "Kenya",
+   "Eswatini",
+   "North Korea",
+   "Uzbekistan"
+  ],
+  "Oil": [
+   "Kenya",
+   "North Korea",
+   "Uzbekistan",
+   "Eswatini"
+  ],
+  "Bioenergy": [
+   "Eswatini",
+   "Kenya",
+   "North Korea",
+   "Uzbekistan"
+  ],
+  "_total": [
+   "Uzbekistan",
+   "Eswatini",
+   "North Korea",
+   "Kenya"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Uzbekistan",
+   "series": "Gas",
+   "value": 84.6
+  },
+  "min": {
+   "x": "Eswatini",
+   "series": "Gas",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 4.2,
+   "what": "value Coal at Eswatini"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at Eswatini"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at Eswatini"
+  },
+  {
+   "value": 0.0,
+   "what": "value Oil at Eswatini"
+  },
+  {
+   "value": 47.9,
+   "what": "value Bioenergy at Eswatini"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Kenya"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at Kenya"
+  },
+  {
+   "value": 0.5,
+   "what": "value Solar at Kenya"
+  },
+  {
+   "value": 23.6,
+   "what": "value Oil at Kenya"
+  },
+  {
+   "value": 5.1,
+   "what": "value Bioenergy at Kenya"
+  },
+  {
+   "value": 37.3,
+   "what": "value Coal at North Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at North Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at North Korea"
+  },
+  {
+   "value": 2.7,
+   "what": "value Oil at North Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at North Korea"
+  },
+  {
+   "value": 4.1,
+   "what": "value Coal at Uzbekistan"
+  },
+  {
+   "value": 84.6,
+   "what": "value Gas at Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at Uzbekistan"
+  },
+  {
+   "value": 0.4,
+   "what": "value Oil at Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Uzbekistan"
+  },
+  {
+   "value": 11.4,
+   "what": "mean Coal"
+  },
+  {
+   "value": 4.2,
+   "what": "difference Coal: Eswatini vs Kenya"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Kenya / Eswatini"
+  },
+  {
+   "value": 33.1,
+   "what": "difference Coal: Eswatini vs North Korea"
+  },
+  {
+   "value": 0.112601,
+   "what": "ratio Coal: Eswatini / North Korea"
+  },
+  {
+   "value": 8.880952,
+   "what": "ratio Coal: North Korea / Eswatini"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Coal: Eswatini vs Uzbekistan"
+  },
+  {
+   "value": 1.02439,
+   "what": "ratio Coal: Eswatini / Uzbekistan"
+  },
+  {
+   "value": 0.97619,
+   "what": "ratio Coal: Uzbekistan / Eswatini"
+  },
+  {
+   "value": 37.3,
+   "what": "difference Coal: Kenya vs North Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Kenya / North Korea"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Coal: Kenya vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Kenya / Uzbekistan"
+  },
+  {
+   "value": 33.2,
+   "what": "difference Coal: North Korea vs Uzbekistan"
+  },
+  {
+   "value": 9.097561,
+   "what": "ratio Coal: North Korea / Uzbekistan"
+  },
+  {
+   "value": 0.10992,
+   "what": "ratio Coal: Uzbekistan / North Korea"
+  },
+  {
+   "value": 21.15,
+   "what": "mean Gas"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Eswatini vs Kenya"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Eswatini vs North Korea"
+  },
+  {
+   "value": 84.6,
+   "what": "difference Gas: Eswatini vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Eswatini / Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Kenya vs North Korea"
+  },
+  {
+   "value": 84.6,
+   "what": "difference Gas: Kenya vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Kenya / Uzbekistan"
+  },
+  {
+   "value": 84.6,
+   "what": "difference Gas: North Korea vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: North Korea / Uzbekistan"
+  },
+  {
+   "value": 0.125,
+   "what": "mean Solar"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Solar: Eswatini vs Kenya"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Eswatini / Kenya"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Solar: Eswatini vs North Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Solar: Eswatini vs Uzbekistan"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Solar: Kenya vs North Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: North Korea / Kenya"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Solar: Kenya vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Uzbekistan / Kenya"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Solar: North Korea vs Uzbekistan"
+  },
+  {
+   "value": 6.675,
+   "what": "mean Oil"
+  },
+  {
+   "value": 23.6,
+   "what": "difference Oil: Eswatini vs Kenya"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Eswatini / Kenya"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Oil: Eswatini vs North Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Eswatini / North Korea"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Oil: Eswatini vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Eswatini / Uzbekistan"
+  },
+  {
+   "value": 20.9,
+   "what": "difference Oil: Kenya vs North Korea"
+  },
+  {
+   "value": 8.740741,
+   "what": "ratio Oil: Kenya / North Korea"
+  },
+  {
+   "value": 0.114407,
+   "what": "ratio Oil: North Korea / Kenya"
+  },
+  {
+   "value": 23.2,
+   "what": "difference Oil: Kenya vs Uzbekistan"
+  },
+  {
+   "value": 59.0,
+   "what": "ratio Oil: Kenya / Uzbekistan"
+  },
+  {
+   "value": 0.016949,
+   "what": "ratio Oil: Uzbekistan / Kenya"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Oil: North Korea vs Uzbekistan"
+  },
+  {
+   "value": 6.75,
+   "what": "ratio Oil: North Korea / Uzbekistan"
+  },
+  {
+   "value": 0.148148,
+   "what": "ratio Oil: Uzbekistan / North Korea"
+  },
+  {
+   "value": 13.25,
+   "what": "mean Bioenergy"
+  },
+  {
+   "value": 42.8,
+   "what": "difference Bioenergy: Eswatini vs Kenya"
+  },
+  {
+   "value": 9.392157,
+   "what": "ratio Bioenergy: Eswatini / Kenya"
+  },
+  {
+   "value": 0.106472,
+   "what": "ratio Bioenergy: Kenya / Eswatini"
+  },
+  {
+   "value": 47.9,
+   "what": "difference Bioenergy: Eswatini vs North Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: North Korea / Eswatini"
+  },
+  {
+   "value": 47.9,
+   "what": "difference Bioenergy: Eswatini vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Uzbekistan / Eswatini"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Bioenergy: Kenya vs North Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: North Korea / Kenya"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Bioenergy: Kenya vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Uzbekistan / Kenya"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: North Korea vs Uzbekistan"
+  },
+  {
+   "value": 52.1,
+   "what": "total at Eswatini"
+  },
+  {
+   "value": 4.2,
+   "what": "difference at Eswatini: Coal vs Gas"
+  },
+  {
+   "value": 4.2,
+   "what": "difference at Eswatini: Coal vs Solar"
+  },
+  {
+   "value": 4.2,
+   "what": "difference at Eswatini: Coal vs Oil"
+  },
+  {
+   "value": 43.7,
+   "what": "difference at Eswatini: Coal vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Eswatini: Gas vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Eswatini: Gas vs Oil"
+  },
+  {
+   "value": 47.9,
+   "what": "difference at Eswatini: Gas vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Eswatini: Solar vs Oil"
+  },
+  {
+   "value": 47.9,
+   "what": "difference at Eswatini: Solar vs Bioenergy"
+  },
+  {
+   "value": 47.9,
+   "what": "difference at Eswatini: Oil vs Bioenergy"
+  },
+  {
+   "value": 29.2,
+   "what": "total at Kenya"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Kenya: Coal vs Gas"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at Kenya: Coal vs Solar"
+  },
+  {
+   "value": 23.6,
+   "what": "difference at Kenya: Coal vs Oil"
+  },
+  {
+   "value": 5.1,
+   "what": "difference at Kenya: Coal vs Bioenergy"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at Kenya: Gas vs Solar"
+  },
+  {
+   "value": 23.6,
+   "what": "difference at Kenya: Gas vs Oil"
+  },
+  {
+   "value": 5.1,
+   "what": "difference at Kenya: Gas vs Bioenergy"
+  },
+  {
+   "value": 23.1,
+   "what": "difference at Kenya: Solar vs Oil"
+  },
+  {
+   "value": 4.6,
+   "what": "difference at Kenya: Solar vs Bioenergy"
+  },
+  {
+   "value": 18.5,
+   "what": "difference at Kenya: Oil vs Bioenergy"
+  },
+  {
+   "value": 40.0,
+   "what": "total at North Korea"
+  },
+  {
+   "value": 37.3,
+   "what": "difference at North Korea: Coal vs Gas"
+  },
+  {
+   "value": 37.3,
+   "what": "difference at North Korea: Coal vs Solar"
+  },
+  {
+   "value": 34.6,
+   "what": "difference at North Korea: Coal vs Oil"
+  },
+  {
+   "value": 37.3,
+   "what": "difference at North Korea: Coal vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at North Korea: Gas vs Solar"
+  },
+  {
+   "value": 2.7,
+   "what": "difference at North Korea: Gas vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at North Korea: Gas vs Bioenergy"
+  },
+  {
+   "value": 2.7,
+   "what": "difference at North Korea: Solar vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at North Korea: Solar vs Bioenergy"
+  },
+  {
+   "value": 2.7,
+   "what": "difference at North Korea: Oil vs Bioenergy"
+  },
+  {
+   "value": 89.1,
+   "what": "total at Uzbekistan"
+  },
+  {
+   "value": 80.5,
+   "what": "difference at Uzbekistan: Coal vs Gas"
+  },
+  {
+   "value": 4.1,
+   "what": "difference at Uzbekistan: Coal vs Solar"
+  },
+  {
+   "value": 3.7,
+   "what": "difference at Uzbekistan: Coal vs Oil"
+  },
+  {
+   "value": 4.1,
+   "what": "difference at Uzbekistan: Coal vs Bioenergy"
+  },
+  {
+   "value": 84.6,
+   "what": "difference at Uzbekistan: Gas vs Solar"
+  },
+  {
+   "value": 84.2,
+   "what": "difference at Uzbekistan: Gas vs Oil"
+  },
+  {
+   "value": 84.6,
+   "what": "difference at Uzbekistan: Gas vs Bioenergy"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at Uzbekistan: Solar vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Uzbekistan: Solar vs Bioenergy"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at Uzbekistan: Oil vs Bioenergy"
+  },
+  {
+   "value": 37.0,
+   "what": "difference in total: Uzbekistan vs Eswatini"
+  },
+  {
+   "value": 49.1,
+   "what": "difference in total: Uzbekistan vs North Korea"
+  },
+  {
+   "value": 59.9,
+   "what": "difference in total: Uzbekistan vs Kenya"
+  },
+  {
+   "value": 12.1,
+   "what": "difference in total: Eswatini vs North Korea"
+  },
+  {
+   "value": 22.9,
+   "what": "difference in total: Eswatini vs Kenya"
+  },
+  {
+   "value": 10.8,
+   "what": "difference in total: North Korea vs Kenya"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Eswatini",
+   "Kenya",
+   "North Korea",
+   "Uzbekistan"
+  ],
+  "series": [
+   "Coal",
+   "Gas",
+   "Solar",
+   "Oil",
+   "Bioenergy"
+  ]
+ }
+}

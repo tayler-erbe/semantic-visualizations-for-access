@@ -1,0 +1,506 @@
+{
+ "id": "c058",
+ "type": "horizontal_bar",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of people using the internet by country, 1997",
+ "x_label": "Country",
+ "y_label": "Share of people using the internet (%)",
+ "values": [
+  {
+   "x": "Barbados",
+   "series": "Share of people using the internet",
+   "value": 0.8
+  },
+  {
+   "x": "Belgium",
+   "series": "Share of people using the internet",
+   "value": 4.9
+  },
+  {
+   "x": "Burundi",
+   "series": "Share of people using the internet",
+   "value": 0.0
+  },
+  {
+   "x": "Cameroon",
+   "series": "Share of people using the internet",
+   "value": 0.0
+  },
+  {
+   "x": "New Caledonia",
+   "series": "Share of people using the internet",
+   "value": 1.0
+  },
+  {
+   "x": "Philippines",
+   "series": "Share of people using the internet",
+   "value": 0.1
+  },
+  {
+   "x": "United Kingdom",
+   "series": "Share of people using the internet",
+   "value": 7.4
+  },
+  {
+   "x": "United States Virgin Islands",
+   "series": "Share of people using the internet",
+   "value": 7.0
+  }
+ ],
+ "series": {
+  "Share of people using the internet": {
+   "max": {
+    "at": "United Kingdom",
+    "value": 7.4
+   },
+   "min": {
+    "at": "Burundi",
+    "value": 0.0
+   },
+   "mean": 2.65
+  }
+ },
+ "categories": {
+  "Barbados": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 0.8
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 0.8
+   }
+  },
+  "Belgium": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 4.9
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 4.9
+   }
+  },
+  "Burundi": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 0.0
+   }
+  },
+  "Cameroon": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 0.0
+   }
+  },
+  "New Caledonia": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 1.0
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 1.0
+   }
+  },
+  "Philippines": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 0.1
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 0.1
+   }
+  },
+  "United Kingdom": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 7.4
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 7.4
+   }
+  },
+  "United States Virgin Islands": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 7.0
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 7.0
+   }
+  }
+ },
+ "ranks": {
+  "Share of people using the internet": [
+   "United Kingdom",
+   "United States Virgin Islands",
+   "Belgium",
+   "New Caledonia",
+   "Barbados",
+   "Philippines",
+   "Burundi",
+   "Cameroon"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "United Kingdom",
+   "series": "Share of people using the internet",
+   "value": 7.4
+  },
+  "min": {
+   "x": "Burundi",
+   "series": "Share of people using the internet",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.8,
+   "what": "value Share of people using the internet at Barbados"
+  },
+  {
+   "value": 4.9,
+   "what": "value Share of people using the internet at Belgium"
+  },
+  {
+   "value": 0.0,
+   "what": "value Share of people using the internet at Burundi"
+  },
+  {
+   "value": 0.0,
+   "what": "value Share of people using the internet at Cameroon"
+  },
+  {
+   "value": 1.0,
+   "what": "value Share of people using the internet at New Caledonia"
+  },
+  {
+   "value": 0.1,
+   "what": "value Share of people using the internet at Philippines"
+  },
+  {
+   "value": 7.4,
+   "what": "value Share of people using the internet at United Kingdom"
+  },
+  {
+   "value": 7.0,
+   "what": "value Share of people using the internet at United States Virgin Islands"
+  },
+  {
+   "value": 2.65,
+   "what": "mean Share of people using the internet"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Share of people using the internet: Barbados vs Belgium"
+  },
+  {
+   "value": 0.163265,
+   "what": "ratio Share of people using the internet: Barbados / Belgium"
+  },
+  {
+   "value": 6.125,
+   "what": "ratio Share of people using the internet: Belgium / Barbados"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Share of people using the internet: Barbados vs Burundi"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Burundi / Barbados"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Share of people using the internet: Barbados vs Cameroon"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Cameroon / Barbados"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Share of people using the internet: Barbados vs New Caledonia"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Share of people using the internet: Barbados / New Caledonia"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Share of people using the internet: New Caledonia / Barbados"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Share of people using the internet: Barbados vs Philippines"
+  },
+  {
+   "value": 8.0,
+   "what": "ratio Share of people using the internet: Barbados / Philippines"
+  },
+  {
+   "value": 0.125,
+   "what": "ratio Share of people using the internet: Philippines / Barbados"
+  },
+  {
+   "value": 6.6,
+   "what": "difference Share of people using the internet: Barbados vs United Kingdom"
+  },
+  {
+   "value": 0.108108,
+   "what": "ratio Share of people using the internet: Barbados / United Kingdom"
+  },
+  {
+   "value": 9.25,
+   "what": "ratio Share of people using the internet: United Kingdom / Barbados"
+  },
+  {
+   "value": 6.2,
+   "what": "difference Share of people using the internet: Barbados vs United States Virgin Islands"
+  },
+  {
+   "value": 0.114286,
+   "what": "ratio Share of people using the internet: Barbados / United States Virgin Islands"
+  },
+  {
+   "value": 8.75,
+   "what": "ratio Share of people using the internet: United States Virgin Islands / Barbados"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Share of people using the internet: Belgium vs Burundi"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Burundi / Belgium"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Share of people using the internet: Belgium vs Cameroon"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Cameroon / Belgium"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Share of people using the internet: Belgium vs New Caledonia"
+  },
+  {
+   "value": 4.9,
+   "what": "ratio Share of people using the internet: Belgium / New Caledonia"
+  },
+  {
+   "value": 0.204082,
+   "what": "ratio Share of people using the internet: New Caledonia / Belgium"
+  },
+  {
+   "value": 4.8,
+   "what": "difference Share of people using the internet: Belgium vs Philippines"
+  },
+  {
+   "value": 49.0,
+   "what": "ratio Share of people using the internet: Belgium / Philippines"
+  },
+  {
+   "value": 0.020408,
+   "what": "ratio Share of people using the internet: Philippines / Belgium"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Share of people using the internet: Belgium vs United Kingdom"
+  },
+  {
+   "value": 0.662162,
+   "what": "ratio Share of people using the internet: Belgium / United Kingdom"
+  },
+  {
+   "value": 1.510204,
+   "what": "ratio Share of people using the internet: United Kingdom / Belgium"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Share of people using the internet: Belgium vs United States Virgin Islands"
+  },
+  {
+   "value": 0.7,
+   "what": "ratio Share of people using the internet: Belgium / United States Virgin Islands"
+  },
+  {
+   "value": 1.428571,
+   "what": "ratio Share of people using the internet: United States Virgin Islands / Belgium"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people using the internet: Burundi vs Cameroon"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Share of people using the internet: Burundi vs New Caledonia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Burundi / New Caledonia"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Share of people using the internet: Burundi vs Philippines"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Burundi / Philippines"
+  },
+  {
+   "value": 7.4,
+   "what": "difference Share of people using the internet: Burundi vs United Kingdom"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Burundi / United Kingdom"
+  },
+  {
+   "value": 7.0,
+   "what": "difference Share of people using the internet: Burundi vs United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Burundi / United States Virgin Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Share of people using the internet: Cameroon vs New Caledonia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Cameroon / New Caledonia"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Share of people using the internet: Cameroon vs Philippines"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Cameroon / Philippines"
+  },
+  {
+   "value": 7.4,
+   "what": "difference Share of people using the internet: Cameroon vs United Kingdom"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Cameroon / United Kingdom"
+  },
+  {
+   "value": 7.0,
+   "what": "difference Share of people using the internet: Cameroon vs United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Cameroon / United States Virgin Islands"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Share of people using the internet: New Caledonia vs Philippines"
+  },
+  {
+   "value": 10.0,
+   "what": "ratio Share of people using the internet: New Caledonia / Philippines"
+  },
+  {
+   "value": 0.1,
+   "what": "ratio Share of people using the internet: Philippines / New Caledonia"
+  },
+  {
+   "value": 6.4,
+   "what": "difference Share of people using the internet: New Caledonia vs United Kingdom"
+  },
+  {
+   "value": 0.135135,
+   "what": "ratio Share of people using the internet: New Caledonia / United Kingdom"
+  },
+  {
+   "value": 7.4,
+   "what": "ratio Share of people using the internet: United Kingdom / New Caledonia"
+  },
+  {
+   "value": 6.0,
+   "what": "difference Share of people using the internet: New Caledonia vs United States Virgin Islands"
+  },
+  {
+   "value": 0.142857,
+   "what": "ratio Share of people using the internet: New Caledonia / United States Virgin Islands"
+  },
+  {
+   "value": 7.0,
+   "what": "ratio Share of people using the internet: United States Virgin Islands / New Caledonia"
+  },
+  {
+   "value": 7.3,
+   "what": "difference Share of people using the internet: Philippines vs United Kingdom"
+  },
+  {
+   "value": 0.013514,
+   "what": "ratio Share of people using the internet: Philippines / United Kingdom"
+  },
+  {
+   "value": 74.0,
+   "what": "ratio Share of people using the internet: United Kingdom / Philippines"
+  },
+  {
+   "value": 6.9,
+   "what": "difference Share of people using the internet: Philippines vs United States Virgin Islands"
+  },
+  {
+   "value": 0.014286,
+   "what": "ratio Share of people using the internet: Philippines / United States Virgin Islands"
+  },
+  {
+   "value": 70.0,
+   "what": "ratio Share of people using the internet: United States Virgin Islands / Philippines"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Share of people using the internet: United Kingdom vs United States Virgin Islands"
+  },
+  {
+   "value": 1.057143,
+   "what": "ratio Share of people using the internet: United Kingdom / United States Virgin Islands"
+  },
+  {
+   "value": 0.945946,
+   "what": "ratio Share of people using the internet: United States Virgin Islands / United Kingdom"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Barbados",
+   "Belgium",
+   "Burundi",
+   "Cameroon",
+   "New Caledonia",
+   "Philippines",
+   "United Kingdom",
+   "United States Virgin Islands"
+  ],
+  "series": [
+   "Share of people using the internet"
+  ]
+ }
+}

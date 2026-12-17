@@ -1,0 +1,531 @@
+{
+ "id": "c115",
+ "type": "stacked_bar",
+ "complexity": "2-4",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from gas and solar, 2023",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Antigua and Barbuda",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Antigua and Barbuda",
+   "series": "Solar",
+   "value": 5.6
+  },
+  {
+   "x": "Hungary",
+   "series": "Gas",
+   "value": 20.5
+  },
+  {
+   "x": "Hungary",
+   "series": "Solar",
+   "value": 19.5
+  },
+  {
+   "x": "Macao",
+   "series": "Gas",
+   "value": 56.1
+  },
+  {
+   "x": "Macao",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Tunisia",
+   "series": "Gas",
+   "value": 95.1
+  },
+  {
+   "x": "Tunisia",
+   "series": "Solar",
+   "value": 2.3
+  },
+  {
+   "x": "Turkey",
+   "series": "Gas",
+   "value": 20.8
+  },
+  {
+   "x": "Turkey",
+   "series": "Solar",
+   "value": 5.8
+  }
+ ],
+ "series": {
+  "Gas": {
+   "max": {
+    "at": "Tunisia",
+    "value": 95.1
+   },
+   "min": {
+    "at": "Antigua and Barbuda",
+    "value": 0.0
+   },
+   "mean": 38.5
+  },
+  "Solar": {
+   "max": {
+    "at": "Hungary",
+    "value": 19.5
+   },
+   "min": {
+    "at": "Macao",
+    "value": 0.0
+   },
+   "mean": 6.640000000000001
+  }
+ },
+ "categories": {
+  "Antigua and Barbuda": {
+   "max": {
+    "series": "Solar",
+    "value": 5.6
+   },
+   "min": {
+    "series": "Gas",
+    "value": 0.0
+   },
+   "total": 5.6
+  },
+  "Hungary": {
+   "max": {
+    "series": "Gas",
+    "value": 20.5
+   },
+   "min": {
+    "series": "Solar",
+    "value": 19.5
+   },
+   "total": 40.0
+  },
+  "Macao": {
+   "max": {
+    "series": "Gas",
+    "value": 56.1
+   },
+   "min": {
+    "series": "Solar",
+    "value": 0.0
+   },
+   "total": 56.1
+  },
+  "Tunisia": {
+   "max": {
+    "series": "Gas",
+    "value": 95.1
+   },
+   "min": {
+    "series": "Solar",
+    "value": 2.3
+   },
+   "total": 97.39999999999999
+  },
+  "Turkey": {
+   "max": {
+    "series": "Gas",
+    "value": 20.8
+   },
+   "min": {
+    "series": "Solar",
+    "value": 5.8
+   },
+   "total": 26.6
+  }
+ },
+ "ranks": {
+  "Gas": [
+   "Tunisia",
+   "Macao",
+   "Turkey",
+   "Hungary",
+   "Antigua and Barbuda"
+  ],
+  "Solar": [
+   "Hungary",
+   "Turkey",
+   "Antigua and Barbuda",
+   "Tunisia",
+   "Macao"
+  ],
+  "_total": [
+   "Tunisia",
+   "Macao",
+   "Hungary",
+   "Turkey",
+   "Antigua and Barbuda"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Tunisia",
+   "series": "Gas",
+   "value": 95.1
+  },
+  "min": {
+   "x": "Antigua and Barbuda",
+   "series": "Gas",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.0,
+   "what": "value Gas at Antigua and Barbuda"
+  },
+  {
+   "value": 5.6,
+   "what": "value Solar at Antigua and Barbuda"
+  },
+  {
+   "value": 20.5,
+   "what": "value Gas at Hungary"
+  },
+  {
+   "value": 19.5,
+   "what": "value Solar at Hungary"
+  },
+  {
+   "value": 56.1,
+   "what": "value Gas at Macao"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at Macao"
+  },
+  {
+   "value": 95.1,
+   "what": "value Gas at Tunisia"
+  },
+  {
+   "value": 2.3,
+   "what": "value Solar at Tunisia"
+  },
+  {
+   "value": 20.8,
+   "what": "value Gas at Turkey"
+  },
+  {
+   "value": 5.8,
+   "what": "value Solar at Turkey"
+  },
+  {
+   "value": 38.5,
+   "what": "mean Gas"
+  },
+  {
+   "value": 20.5,
+   "what": "difference Gas: Antigua and Barbuda vs Hungary"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Antigua and Barbuda / Hungary"
+  },
+  {
+   "value": 56.1,
+   "what": "difference Gas: Antigua and Barbuda vs Macao"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Antigua and Barbuda / Macao"
+  },
+  {
+   "value": 95.1,
+   "what": "difference Gas: Antigua and Barbuda vs Tunisia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Antigua and Barbuda / Tunisia"
+  },
+  {
+   "value": 20.8,
+   "what": "difference Gas: Antigua and Barbuda vs Turkey"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Antigua and Barbuda / Turkey"
+  },
+  {
+   "value": 35.6,
+   "what": "difference Gas: Hungary vs Macao"
+  },
+  {
+   "value": 0.365419,
+   "what": "ratio Gas: Hungary / Macao"
+  },
+  {
+   "value": 2.736585,
+   "what": "ratio Gas: Macao / Hungary"
+  },
+  {
+   "value": 74.6,
+   "what": "difference Gas: Hungary vs Tunisia"
+  },
+  {
+   "value": 0.215563,
+   "what": "ratio Gas: Hungary / Tunisia"
+  },
+  {
+   "value": 4.639024,
+   "what": "ratio Gas: Tunisia / Hungary"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Gas: Hungary vs Turkey"
+  },
+  {
+   "value": 0.985577,
+   "what": "ratio Gas: Hungary / Turkey"
+  },
+  {
+   "value": 1.014634,
+   "what": "ratio Gas: Turkey / Hungary"
+  },
+  {
+   "value": 39.0,
+   "what": "difference Gas: Macao vs Tunisia"
+  },
+  {
+   "value": 0.589905,
+   "what": "ratio Gas: Macao / Tunisia"
+  },
+  {
+   "value": 1.695187,
+   "what": "ratio Gas: Tunisia / Macao"
+  },
+  {
+   "value": 35.3,
+   "what": "difference Gas: Macao vs Turkey"
+  },
+  {
+   "value": 2.697115,
+   "what": "ratio Gas: Macao / Turkey"
+  },
+  {
+   "value": 0.370766,
+   "what": "ratio Gas: Turkey / Macao"
+  },
+  {
+   "value": 74.3,
+   "what": "difference Gas: Tunisia vs Turkey"
+  },
+  {
+   "value": 4.572115,
+   "what": "ratio Gas: Tunisia / Turkey"
+  },
+  {
+   "value": 0.218717,
+   "what": "ratio Gas: Turkey / Tunisia"
+  },
+  {
+   "value": 6.64,
+   "what": "mean Solar"
+  },
+  {
+   "value": 13.9,
+   "what": "difference Solar: Antigua and Barbuda vs Hungary"
+  },
+  {
+   "value": 0.287179,
+   "what": "ratio Solar: Antigua and Barbuda / Hungary"
+  },
+  {
+   "value": 3.482143,
+   "what": "ratio Solar: Hungary / Antigua and Barbuda"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Solar: Antigua and Barbuda vs Macao"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Macao / Antigua and Barbuda"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Solar: Antigua and Barbuda vs Tunisia"
+  },
+  {
+   "value": 2.434783,
+   "what": "ratio Solar: Antigua and Barbuda / Tunisia"
+  },
+  {
+   "value": 0.410714,
+   "what": "ratio Solar: Tunisia / Antigua and Barbuda"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Solar: Antigua and Barbuda vs Turkey"
+  },
+  {
+   "value": 0.965517,
+   "what": "ratio Solar: Antigua and Barbuda / Turkey"
+  },
+  {
+   "value": 1.035714,
+   "what": "ratio Solar: Turkey / Antigua and Barbuda"
+  },
+  {
+   "value": 19.5,
+   "what": "difference Solar: Hungary vs Macao"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Macao / Hungary"
+  },
+  {
+   "value": 17.2,
+   "what": "difference Solar: Hungary vs Tunisia"
+  },
+  {
+   "value": 8.478261,
+   "what": "ratio Solar: Hungary / Tunisia"
+  },
+  {
+   "value": 0.117949,
+   "what": "ratio Solar: Tunisia / Hungary"
+  },
+  {
+   "value": 13.7,
+   "what": "difference Solar: Hungary vs Turkey"
+  },
+  {
+   "value": 3.362069,
+   "what": "ratio Solar: Hungary / Turkey"
+  },
+  {
+   "value": 0.297436,
+   "what": "ratio Solar: Turkey / Hungary"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Solar: Macao vs Tunisia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Macao / Tunisia"
+  },
+  {
+   "value": 5.8,
+   "what": "difference Solar: Macao vs Turkey"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Macao / Turkey"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Solar: Tunisia vs Turkey"
+  },
+  {
+   "value": 0.396552,
+   "what": "ratio Solar: Tunisia / Turkey"
+  },
+  {
+   "value": 2.521739,
+   "what": "ratio Solar: Turkey / Tunisia"
+  },
+  {
+   "value": 5.6,
+   "what": "total at Antigua and Barbuda"
+  },
+  {
+   "value": 5.6,
+   "what": "difference at Antigua and Barbuda: Gas vs Solar"
+  },
+  {
+   "value": 40.0,
+   "what": "total at Hungary"
+  },
+  {
+   "value": 1.0,
+   "what": "difference at Hungary: Gas vs Solar"
+  },
+  {
+   "value": 56.1,
+   "what": "total at Macao"
+  },
+  {
+   "value": 56.1,
+   "what": "difference at Macao: Gas vs Solar"
+  },
+  {
+   "value": 97.4,
+   "what": "total at Tunisia"
+  },
+  {
+   "value": 92.8,
+   "what": "difference at Tunisia: Gas vs Solar"
+  },
+  {
+   "value": 26.6,
+   "what": "total at Turkey"
+  },
+  {
+   "value": 15.0,
+   "what": "difference at Turkey: Gas vs Solar"
+  },
+  {
+   "value": 41.3,
+   "what": "difference in total: Tunisia vs Macao"
+  },
+  {
+   "value": 57.4,
+   "what": "difference in total: Tunisia vs Hungary"
+  },
+  {
+   "value": 70.8,
+   "what": "difference in total: Tunisia vs Turkey"
+  },
+  {
+   "value": 91.8,
+   "what": "difference in total: Tunisia vs Antigua and Barbuda"
+  },
+  {
+   "value": 16.1,
+   "what": "difference in total: Macao vs Hungary"
+  },
+  {
+   "value": 29.5,
+   "what": "difference in total: Macao vs Turkey"
+  },
+  {
+   "value": 50.5,
+   "what": "difference in total: Macao vs Antigua and Barbuda"
+  },
+  {
+   "value": 13.4,
+   "what": "difference in total: Hungary vs Turkey"
+  },
+  {
+   "value": 34.4,
+   "what": "difference in total: Hungary vs Antigua and Barbuda"
+  },
+  {
+   "value": 21.0,
+   "what": "difference in total: Turkey vs Antigua and Barbuda"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Antigua and Barbuda",
+   "Hungary",
+   "Macao",
+   "Tunisia",
+   "Turkey"
+  ],
+  "series": [
+   "Gas",
+   "Solar"
+  ]
+ }
+}

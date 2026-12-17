@@ -1,0 +1,457 @@
+{
+ "id": "c001",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of people living in cities by country, 1994",
+ "x_label": "Country",
+ "y_label": "Share of people living in cities (%)",
+ "values": [
+  {
+   "x": "Comoros",
+   "series": "Share of people living in cities",
+   "value": 28.4
+  },
+  {
+   "x": "Gabon",
+   "series": "Share of people living in cities",
+   "value": 74.0
+  },
+  {
+   "x": "North Macedonia",
+   "series": "Share of people living in cities",
+   "value": 59.8
+  },
+  {
+   "x": "Palau",
+   "series": "Share of people living in cities",
+   "value": 71.2
+  },
+  {
+   "x": "Sierra Leone",
+   "series": "Share of people living in cities",
+   "value": 34.3
+  },
+  {
+   "x": "Solomon Islands",
+   "series": "Share of people living in cities",
+   "value": 14.4
+  },
+  {
+   "x": "United States Virgin Islands",
+   "series": "Share of people living in cities",
+   "value": 83.0
+  }
+ ],
+ "series": {
+  "Share of people living in cities": {
+   "max": {
+    "at": "United States Virgin Islands",
+    "value": 83.0
+   },
+   "min": {
+    "at": "Solomon Islands",
+    "value": 14.4
+   },
+   "mean": 52.15714285714286
+  }
+ },
+ "categories": {
+  "Comoros": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 28.4
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 28.4
+   }
+  },
+  "Gabon": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 74.0
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 74.0
+   }
+  },
+  "North Macedonia": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 59.8
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 59.8
+   }
+  },
+  "Palau": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 71.2
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 71.2
+   }
+  },
+  "Sierra Leone": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 34.3
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 34.3
+   }
+  },
+  "Solomon Islands": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 14.4
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 14.4
+   }
+  },
+  "United States Virgin Islands": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 83.0
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 83.0
+   }
+  }
+ },
+ "ranks": {
+  "Share of people living in cities": [
+   "United States Virgin Islands",
+   "Gabon",
+   "Palau",
+   "North Macedonia",
+   "Sierra Leone",
+   "Comoros",
+   "Solomon Islands"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "United States Virgin Islands",
+   "series": "Share of people living in cities",
+   "value": 83.0
+  },
+  "min": {
+   "x": "Solomon Islands",
+   "series": "Share of people living in cities",
+   "value": 14.4
+  }
+ },
+ "numbers": [
+  {
+   "value": 28.4,
+   "what": "value Share of people living in cities at Comoros"
+  },
+  {
+   "value": 74.0,
+   "what": "value Share of people living in cities at Gabon"
+  },
+  {
+   "value": 59.8,
+   "what": "value Share of people living in cities at North Macedonia"
+  },
+  {
+   "value": 71.2,
+   "what": "value Share of people living in cities at Palau"
+  },
+  {
+   "value": 34.3,
+   "what": "value Share of people living in cities at Sierra Leone"
+  },
+  {
+   "value": 14.4,
+   "what": "value Share of people living in cities at Solomon Islands"
+  },
+  {
+   "value": 83.0,
+   "what": "value Share of people living in cities at United States Virgin Islands"
+  },
+  {
+   "value": 52.157143,
+   "what": "mean Share of people living in cities"
+  },
+  {
+   "value": 45.6,
+   "what": "difference Share of people living in cities: Comoros vs Gabon"
+  },
+  {
+   "value": 0.383784,
+   "what": "ratio Share of people living in cities: Comoros / Gabon"
+  },
+  {
+   "value": 2.605634,
+   "what": "ratio Share of people living in cities: Gabon / Comoros"
+  },
+  {
+   "value": 31.4,
+   "what": "difference Share of people living in cities: Comoros vs North Macedonia"
+  },
+  {
+   "value": 0.474916,
+   "what": "ratio Share of people living in cities: Comoros / North Macedonia"
+  },
+  {
+   "value": 2.105634,
+   "what": "ratio Share of people living in cities: North Macedonia / Comoros"
+  },
+  {
+   "value": 42.8,
+   "what": "difference Share of people living in cities: Comoros vs Palau"
+  },
+  {
+   "value": 0.398876,
+   "what": "ratio Share of people living in cities: Comoros / Palau"
+  },
+  {
+   "value": 2.507042,
+   "what": "ratio Share of people living in cities: Palau / Comoros"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Share of people living in cities: Comoros vs Sierra Leone"
+  },
+  {
+   "value": 0.827988,
+   "what": "ratio Share of people living in cities: Comoros / Sierra Leone"
+  },
+  {
+   "value": 1.207746,
+   "what": "ratio Share of people living in cities: Sierra Leone / Comoros"
+  },
+  {
+   "value": 14.0,
+   "what": "difference Share of people living in cities: Comoros vs Solomon Islands"
+  },
+  {
+   "value": 1.972222,
+   "what": "ratio Share of people living in cities: Comoros / Solomon Islands"
+  },
+  {
+   "value": 0.507042,
+   "what": "ratio Share of people living in cities: Solomon Islands / Comoros"
+  },
+  {
+   "value": 54.6,
+   "what": "difference Share of people living in cities: Comoros vs United States Virgin Islands"
+  },
+  {
+   "value": 0.342169,
+   "what": "ratio Share of people living in cities: Comoros / United States Virgin Islands"
+  },
+  {
+   "value": 2.922535,
+   "what": "ratio Share of people living in cities: United States Virgin Islands / Comoros"
+  },
+  {
+   "value": 14.2,
+   "what": "difference Share of people living in cities: Gabon vs North Macedonia"
+  },
+  {
+   "value": 1.237458,
+   "what": "ratio Share of people living in cities: Gabon / North Macedonia"
+  },
+  {
+   "value": 0.808108,
+   "what": "ratio Share of people living in cities: North Macedonia / Gabon"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Share of people living in cities: Gabon vs Palau"
+  },
+  {
+   "value": 1.039326,
+   "what": "ratio Share of people living in cities: Gabon / Palau"
+  },
+  {
+   "value": 0.962162,
+   "what": "ratio Share of people living in cities: Palau / Gabon"
+  },
+  {
+   "value": 39.7,
+   "what": "difference Share of people living in cities: Gabon vs Sierra Leone"
+  },
+  {
+   "value": 2.157434,
+   "what": "ratio Share of people living in cities: Gabon / Sierra Leone"
+  },
+  {
+   "value": 0.463514,
+   "what": "ratio Share of people living in cities: Sierra Leone / Gabon"
+  },
+  {
+   "value": 59.6,
+   "what": "difference Share of people living in cities: Gabon vs Solomon Islands"
+  },
+  {
+   "value": 5.138889,
+   "what": "ratio Share of people living in cities: Gabon / Solomon Islands"
+  },
+  {
+   "value": 0.194595,
+   "what": "ratio Share of people living in cities: Solomon Islands / Gabon"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Share of people living in cities: Gabon vs United States Virgin Islands"
+  },
+  {
+   "value": 0.891566,
+   "what": "ratio Share of people living in cities: Gabon / United States Virgin Islands"
+  },
+  {
+   "value": 1.121622,
+   "what": "ratio Share of people living in cities: United States Virgin Islands / Gabon"
+  },
+  {
+   "value": 11.4,
+   "what": "difference Share of people living in cities: North Macedonia vs Palau"
+  },
+  {
+   "value": 0.839888,
+   "what": "ratio Share of people living in cities: North Macedonia / Palau"
+  },
+  {
+   "value": 1.190635,
+   "what": "ratio Share of people living in cities: Palau / North Macedonia"
+  },
+  {
+   "value": 25.5,
+   "what": "difference Share of people living in cities: North Macedonia vs Sierra Leone"
+  },
+  {
+   "value": 1.74344,
+   "what": "ratio Share of people living in cities: North Macedonia / Sierra Leone"
+  },
+  {
+   "value": 0.573579,
+   "what": "ratio Share of people living in cities: Sierra Leone / North Macedonia"
+  },
+  {
+   "value": 45.4,
+   "what": "difference Share of people living in cities: North Macedonia vs Solomon Islands"
+  },
+  {
+   "value": 4.152778,
+   "what": "ratio Share of people living in cities: North Macedonia / Solomon Islands"
+  },
+  {
+   "value": 0.240803,
+   "what": "ratio Share of people living in cities: Solomon Islands / North Macedonia"
+  },
+  {
+   "value": 23.2,
+   "what": "difference Share of people living in cities: North Macedonia vs United States Virgin Islands"
+  },
+  {
+   "value": 0.720482,
+   "what": "ratio Share of people living in cities: North Macedonia / United States Virgin Islands"
+  },
+  {
+   "value": 1.38796,
+   "what": "ratio Share of people living in cities: United States Virgin Islands / North Macedonia"
+  },
+  {
+   "value": 36.9,
+   "what": "difference Share of people living in cities: Palau vs Sierra Leone"
+  },
+  {
+   "value": 2.075802,
+   "what": "ratio Share of people living in cities: Palau / Sierra Leone"
+  },
+  {
+   "value": 0.481742,
+   "what": "ratio Share of people living in cities: Sierra Leone / Palau"
+  },
+  {
+   "value": 56.8,
+   "what": "difference Share of people living in cities: Palau vs Solomon Islands"
+  },
+  {
+   "value": 4.944444,
+   "what": "ratio Share of people living in cities: Palau / Solomon Islands"
+  },
+  {
+   "value": 0.202247,
+   "what": "ratio Share of people living in cities: Solomon Islands / Palau"
+  },
+  {
+   "value": 11.8,
+   "what": "difference Share of people living in cities: Palau vs United States Virgin Islands"
+  },
+  {
+   "value": 0.857831,
+   "what": "ratio Share of people living in cities: Palau / United States Virgin Islands"
+  },
+  {
+   "value": 1.16573,
+   "what": "ratio Share of people living in cities: United States Virgin Islands / Palau"
+  },
+  {
+   "value": 19.9,
+   "what": "difference Share of people living in cities: Sierra Leone vs Solomon Islands"
+  },
+  {
+   "value": 2.381944,
+   "what": "ratio Share of people living in cities: Sierra Leone / Solomon Islands"
+  },
+  {
+   "value": 0.419825,
+   "what": "ratio Share of people living in cities: Solomon Islands / Sierra Leone"
+  },
+  {
+   "value": 48.7,
+   "what": "difference Share of people living in cities: Sierra Leone vs United States Virgin Islands"
+  },
+  {
+   "value": 0.413253,
+   "what": "ratio Share of people living in cities: Sierra Leone / United States Virgin Islands"
+  },
+  {
+   "value": 2.419825,
+   "what": "ratio Share of people living in cities: United States Virgin Islands / Sierra Leone"
+  },
+  {
+   "value": 68.6,
+   "what": "difference Share of people living in cities: Solomon Islands vs United States Virgin Islands"
+  },
+  {
+   "value": 0.173494,
+   "what": "ratio Share of people living in cities: Solomon Islands / United States Virgin Islands"
+  },
+  {
+   "value": 5.763889,
+   "what": "ratio Share of people living in cities: United States Virgin Islands / Solomon Islands"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Comoros",
+   "Gabon",
+   "North Macedonia",
+   "Palau",
+   "Sierra Leone",
+   "Solomon Islands",
+   "United States Virgin Islands"
+  ],
+  "series": [
+   "Share of people living in cities"
+  ]
+ }
+}

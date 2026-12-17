@@ -1,0 +1,4953 @@
+{
+ "id": "c116",
+ "type": "line",
+ "complexity": "5+",
+ "unit": "births per woman",
+ "decimals": 2,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Children born per woman, 5 countries, 1979-1995",
+ "x_label": "Year",
+ "y_label": "Children born per woman (births per woman)",
+ "values": [
+  {
+   "x": "1979",
+   "series": "American Samoa",
+   "value": 4.76
+  },
+  {
+   "x": "1981",
+   "series": "American Samoa",
+   "value": 4.5
+  },
+  {
+   "x": "1983",
+   "series": "American Samoa",
+   "value": 4.27
+  },
+  {
+   "x": "1985",
+   "series": "American Samoa",
+   "value": 4.25
+  },
+  {
+   "x": "1987",
+   "series": "American Samoa",
+   "value": 4.3
+  },
+  {
+   "x": "1989",
+   "series": "American Samoa",
+   "value": 4.41
+  },
+  {
+   "x": "1991",
+   "series": "American Samoa",
+   "value": 4.53
+  },
+  {
+   "x": "1993",
+   "series": "American Samoa",
+   "value": 4.61
+  },
+  {
+   "x": "1995",
+   "series": "American Samoa",
+   "value": 4.12
+  },
+  {
+   "x": "1979",
+   "series": "France",
+   "value": 1.86
+  },
+  {
+   "x": "1981",
+   "series": "France",
+   "value": 1.95
+  },
+  {
+   "x": "1983",
+   "series": "France",
+   "value": 1.79
+  },
+  {
+   "x": "1985",
+   "series": "France",
+   "value": 1.82
+  },
+  {
+   "x": "1987",
+   "series": "France",
+   "value": 1.8
+  },
+  {
+   "x": "1989",
+   "series": "France",
+   "value": 1.79
+  },
+  {
+   "x": "1991",
+   "series": "France",
+   "value": 1.77
+  },
+  {
+   "x": "1993",
+   "series": "France",
+   "value": 1.66
+  },
+  {
+   "x": "1995",
+   "series": "France",
+   "value": 1.72
+  },
+  {
+   "x": "1979",
+   "series": "Martinique",
+   "value": 2.25
+  },
+  {
+   "x": "1981",
+   "series": "Martinique",
+   "value": 2.18
+  },
+  {
+   "x": "1983",
+   "series": "Martinique",
+   "value": 2.14
+  },
+  {
+   "x": "1985",
+   "series": "Martinique",
+   "value": 2.08
+  },
+  {
+   "x": "1987",
+   "series": "Martinique",
+   "value": 2.08
+  },
+  {
+   "x": "1989",
+   "series": "Martinique",
+   "value": 2.04
+  },
+  {
+   "x": "1991",
+   "series": "Martinique",
+   "value": 2.0
+  },
+  {
+   "x": "1993",
+   "series": "Martinique",
+   "value": 1.97
+  },
+  {
+   "x": "1995",
+   "series": "Martinique",
+   "value": 1.92
+  },
+  {
+   "x": "1979",
+   "series": "Senegal",
+   "value": 7.29
+  },
+  {
+   "x": "1981",
+   "series": "Senegal",
+   "value": 7.28
+  },
+  {
+   "x": "1983",
+   "series": "Senegal",
+   "value": 7.19
+  },
+  {
+   "x": "1985",
+   "series": "Senegal",
+   "value": 7.01
+  },
+  {
+   "x": "1987",
+   "series": "Senegal",
+   "value": 6.79
+  },
+  {
+   "x": "1989",
+   "series": "Senegal",
+   "value": 6.48
+  },
+  {
+   "x": "1991",
+   "series": "Senegal",
+   "value": 6.27
+  },
+  {
+   "x": "1993",
+   "series": "Senegal",
+   "value": 6.05
+  },
+  {
+   "x": "1995",
+   "series": "Senegal",
+   "value": 5.82
+  },
+  {
+   "x": "1979",
+   "series": "Solomon Islands",
+   "value": 6.82
+  },
+  {
+   "x": "1981",
+   "series": "Solomon Islands",
+   "value": 6.71
+  },
+  {
+   "x": "1983",
+   "series": "Solomon Islands",
+   "value": 6.57
+  },
+  {
+   "x": "1985",
+   "series": "Solomon Islands",
+   "value": 6.38
+  },
+  {
+   "x": "1987",
+   "series": "Solomon Islands",
+   "value": 6.12
+  },
+  {
+   "x": "1989",
+   "series": "Solomon Islands",
+   "value": 5.87
+  },
+  {
+   "x": "1991",
+   "series": "Solomon Islands",
+   "value": 5.62
+  },
+  {
+   "x": "1993",
+   "series": "Solomon Islands",
+   "value": 5.45
+  },
+  {
+   "x": "1995",
+   "series": "Solomon Islands",
+   "value": 5.33
+  }
+ ],
+ "series": {
+  "American Samoa": {
+   "first": {
+    "at": "1979",
+    "value": 4.76
+   },
+   "last": {
+    "at": "1995",
+    "value": 4.12
+   },
+   "change": -0.6399999999999997,
+   "direction": "down",
+   "pct_change": -13.445378151260497,
+   "max": {
+    "at": "1979",
+    "value": 4.76
+   },
+   "min": {
+    "at": "1995",
+    "value": 4.12
+   },
+   "mean": 4.416666666666667,
+   "largest_step": {
+    "from": "1993",
+    "to": "1995",
+    "change": -0.4900000000000002
+   },
+   "steps": [
+    {
+     "from": "1979",
+     "to": "1981",
+     "change": -0.2599999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "1981",
+     "to": "1983",
+     "change": -0.23000000000000043,
+     "direction": "down"
+    },
+    {
+     "from": "1983",
+     "to": "1985",
+     "change": -0.019999999999999574,
+     "direction": "down"
+    },
+    {
+     "from": "1985",
+     "to": "1987",
+     "change": 0.04999999999999982,
+     "direction": "up"
+    },
+    {
+     "from": "1987",
+     "to": "1989",
+     "change": 0.11000000000000032,
+     "direction": "up"
+    },
+    {
+     "from": "1989",
+     "to": "1991",
+     "change": 0.1200000000000001,
+     "direction": "up"
+    },
+    {
+     "from": "1991",
+     "to": "1993",
+     "change": 0.08000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "1993",
+     "to": "1995",
+     "change": -0.4900000000000002,
+     "direction": "down"
+    }
+   ]
+  },
+  "France": {
+   "first": {
+    "at": "1979",
+    "value": 1.86
+   },
+   "last": {
+    "at": "1995",
+    "value": 1.72
+   },
+   "change": -0.14000000000000012,
+   "direction": "down",
+   "pct_change": -7.526881720430113,
+   "max": {
+    "at": "1981",
+    "value": 1.95
+   },
+   "min": {
+    "at": "1993",
+    "value": 1.66
+   },
+   "mean": 1.7955555555555556,
+   "largest_step": {
+    "from": "1981",
+    "to": "1983",
+    "change": -0.15999999999999992
+   },
+   "steps": [
+    {
+     "from": "1979",
+     "to": "1981",
+     "change": 0.08999999999999986,
+     "direction": "up"
+    },
+    {
+     "from": "1981",
+     "to": "1983",
+     "change": -0.15999999999999992,
+     "direction": "down"
+    },
+    {
+     "from": "1983",
+     "to": "1985",
+     "change": 0.030000000000000027,
+     "direction": "up"
+    },
+    {
+     "from": "1985",
+     "to": "1987",
+     "change": -0.020000000000000018,
+     "direction": "down"
+    },
+    {
+     "from": "1987",
+     "to": "1989",
+     "change": -0.010000000000000009,
+     "direction": "down"
+    },
+    {
+     "from": "1989",
+     "to": "1991",
+     "change": -0.020000000000000018,
+     "direction": "down"
+    },
+    {
+     "from": "1991",
+     "to": "1993",
+     "change": -0.1100000000000001,
+     "direction": "down"
+    },
+    {
+     "from": "1993",
+     "to": "1995",
+     "change": 0.06000000000000005,
+     "direction": "up"
+    }
+   ]
+  },
+  "Martinique": {
+   "first": {
+    "at": "1979",
+    "value": 2.25
+   },
+   "last": {
+    "at": "1995",
+    "value": 1.92
+   },
+   "change": -0.33000000000000007,
+   "direction": "down",
+   "pct_change": -14.66666666666667,
+   "max": {
+    "at": "1979",
+    "value": 2.25
+   },
+   "min": {
+    "at": "1995",
+    "value": 1.92
+   },
+   "mean": 2.0733333333333333,
+   "largest_step": {
+    "from": "1979",
+    "to": "1981",
+    "change": -0.06999999999999984
+   },
+   "steps": [
+    {
+     "from": "1979",
+     "to": "1981",
+     "change": -0.06999999999999984,
+     "direction": "down"
+    },
+    {
+     "from": "1981",
+     "to": "1983",
+     "change": -0.040000000000000036,
+     "direction": "down"
+    },
+    {
+     "from": "1983",
+     "to": "1985",
+     "change": -0.06000000000000005,
+     "direction": "down"
+    },
+    {
+     "from": "1985",
+     "to": "1987",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1987",
+     "to": "1989",
+     "change": -0.040000000000000036,
+     "direction": "down"
+    },
+    {
+     "from": "1989",
+     "to": "1991",
+     "change": -0.040000000000000036,
+     "direction": "down"
+    },
+    {
+     "from": "1991",
+     "to": "1993",
+     "change": -0.030000000000000027,
+     "direction": "down"
+    },
+    {
+     "from": "1993",
+     "to": "1995",
+     "change": -0.050000000000000044,
+     "direction": "down"
+    }
+   ]
+  },
+  "Senegal": {
+   "first": {
+    "at": "1979",
+    "value": 7.29
+   },
+   "last": {
+    "at": "1995",
+    "value": 5.82
+   },
+   "change": -1.4699999999999998,
+   "direction": "down",
+   "pct_change": -20.16460905349794,
+   "max": {
+    "at": "1979",
+    "value": 7.29
+   },
+   "min": {
+    "at": "1995",
+    "value": 5.82
+   },
+   "mean": 6.6866666666666665,
+   "largest_step": {
+    "from": "1987",
+    "to": "1989",
+    "change": -0.3099999999999996
+   },
+   "steps": [
+    {
+     "from": "1979",
+     "to": "1981",
+     "change": -0.009999999999999787,
+     "direction": "down"
+    },
+    {
+     "from": "1981",
+     "to": "1983",
+     "change": -0.08999999999999986,
+     "direction": "down"
+    },
+    {
+     "from": "1983",
+     "to": "1985",
+     "change": -0.1800000000000006,
+     "direction": "down"
+    },
+    {
+     "from": "1985",
+     "to": "1987",
+     "change": -0.21999999999999975,
+     "direction": "down"
+    },
+    {
+     "from": "1987",
+     "to": "1989",
+     "change": -0.3099999999999996,
+     "direction": "down"
+    },
+    {
+     "from": "1989",
+     "to": "1991",
+     "change": -0.21000000000000085,
+     "direction": "down"
+    },
+    {
+     "from": "1991",
+     "to": "1993",
+     "change": -0.21999999999999975,
+     "direction": "down"
+    },
+    {
+     "from": "1993",
+     "to": "1995",
+     "change": -0.22999999999999954,
+     "direction": "down"
+    }
+   ]
+  },
+  "Solomon Islands": {
+   "first": {
+    "at": "1979",
+    "value": 6.82
+   },
+   "last": {
+    "at": "1995",
+    "value": 5.33
+   },
+   "change": -1.4900000000000002,
+   "direction": "down",
+   "pct_change": -21.847507331378303,
+   "max": {
+    "at": "1979",
+    "value": 6.82
+   },
+   "min": {
+    "at": "1995",
+    "value": 5.33
+   },
+   "mean": 6.096666666666668,
+   "largest_step": {
+    "from": "1985",
+    "to": "1987",
+    "change": -0.2599999999999998
+   },
+   "steps": [
+    {
+     "from": "1979",
+     "to": "1981",
+     "change": -0.11000000000000032,
+     "direction": "down"
+    },
+    {
+     "from": "1981",
+     "to": "1983",
+     "change": -0.13999999999999968,
+     "direction": "down"
+    },
+    {
+     "from": "1983",
+     "to": "1985",
+     "change": -0.1900000000000004,
+     "direction": "down"
+    },
+    {
+     "from": "1985",
+     "to": "1987",
+     "change": -0.2599999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "1987",
+     "to": "1989",
+     "change": -0.25,
+     "direction": "down"
+    },
+    {
+     "from": "1989",
+     "to": "1991",
+     "change": -0.25,
+     "direction": "down"
+    },
+    {
+     "from": "1991",
+     "to": "1993",
+     "change": -0.16999999999999993,
+     "direction": "down"
+    },
+    {
+     "from": "1993",
+     "to": "1995",
+     "change": -0.1200000000000001,
+     "direction": "down"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1979": {
+   "max": {
+    "series": "Senegal",
+    "value": 7.29
+   },
+   "min": {
+    "series": "France",
+    "value": 1.86
+   }
+  },
+  "1981": {
+   "max": {
+    "series": "Senegal",
+    "value": 7.28
+   },
+   "min": {
+    "series": "France",
+    "value": 1.95
+   }
+  },
+  "1983": {
+   "max": {
+    "series": "Senegal",
+    "value": 7.19
+   },
+   "min": {
+    "series": "France",
+    "value": 1.79
+   }
+  },
+  "1985": {
+   "max": {
+    "series": "Senegal",
+    "value": 7.01
+   },
+   "min": {
+    "series": "France",
+    "value": 1.82
+   }
+  },
+  "1987": {
+   "max": {
+    "series": "Senegal",
+    "value": 6.79
+   },
+   "min": {
+    "series": "France",
+    "value": 1.8
+   }
+  },
+  "1989": {
+   "max": {
+    "series": "Senegal",
+    "value": 6.48
+   },
+   "min": {
+    "series": "France",
+    "value": 1.79
+   }
+  },
+  "1991": {
+   "max": {
+    "series": "Senegal",
+    "value": 6.27
+   },
+   "min": {
+    "series": "France",
+    "value": 1.77
+   }
+  },
+  "1993": {
+   "max": {
+    "series": "Senegal",
+    "value": 6.05
+   },
+   "min": {
+    "series": "France",
+    "value": 1.66
+   }
+  },
+  "1995": {
+   "max": {
+    "series": "Senegal",
+    "value": 5.82
+   },
+   "min": {
+    "series": "France",
+    "value": 1.72
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1979",
+   "series": "Senegal",
+   "value": 7.29
+  },
+  "min": {
+   "x": "1993",
+   "series": "France",
+   "value": 1.66
+  }
+ },
+ "numbers": [
+  {
+   "value": 4.76,
+   "what": "value American Samoa at 1979"
+  },
+  {
+   "value": 4.5,
+   "what": "value American Samoa at 1981"
+  },
+  {
+   "value": 4.27,
+   "what": "value American Samoa at 1983"
+  },
+  {
+   "value": 4.25,
+   "what": "value American Samoa at 1985"
+  },
+  {
+   "value": 4.3,
+   "what": "value American Samoa at 1987"
+  },
+  {
+   "value": 4.41,
+   "what": "value American Samoa at 1989"
+  },
+  {
+   "value": 4.53,
+   "what": "value American Samoa at 1991"
+  },
+  {
+   "value": 4.61,
+   "what": "value American Samoa at 1993"
+  },
+  {
+   "value": 4.12,
+   "what": "value American Samoa at 1995"
+  },
+  {
+   "value": 1.86,
+   "what": "value France at 1979"
+  },
+  {
+   "value": 1.95,
+   "what": "value France at 1981"
+  },
+  {
+   "value": 1.79,
+   "what": "value France at 1983"
+  },
+  {
+   "value": 1.82,
+   "what": "value France at 1985"
+  },
+  {
+   "value": 1.8,
+   "what": "value France at 1987"
+  },
+  {
+   "value": 1.79,
+   "what": "value France at 1989"
+  },
+  {
+   "value": 1.77,
+   "what": "value France at 1991"
+  },
+  {
+   "value": 1.66,
+   "what": "value France at 1993"
+  },
+  {
+   "value": 1.72,
+   "what": "value France at 1995"
+  },
+  {
+   "value": 2.25,
+   "what": "value Martinique at 1979"
+  },
+  {
+   "value": 2.18,
+   "what": "value Martinique at 1981"
+  },
+  {
+   "value": 2.14,
+   "what": "value Martinique at 1983"
+  },
+  {
+   "value": 2.08,
+   "what": "value Martinique at 1985"
+  },
+  {
+   "value": 2.08,
+   "what": "value Martinique at 1987"
+  },
+  {
+   "value": 2.04,
+   "what": "value Martinique at 1989"
+  },
+  {
+   "value": 2.0,
+   "what": "value Martinique at 1991"
+  },
+  {
+   "value": 1.97,
+   "what": "value Martinique at 1993"
+  },
+  {
+   "value": 1.92,
+   "what": "value Martinique at 1995"
+  },
+  {
+   "value": 7.29,
+   "what": "value Senegal at 1979"
+  },
+  {
+   "value": 7.28,
+   "what": "value Senegal at 1981"
+  },
+  {
+   "value": 7.19,
+   "what": "value Senegal at 1983"
+  },
+  {
+   "value": 7.01,
+   "what": "value Senegal at 1985"
+  },
+  {
+   "value": 6.79,
+   "what": "value Senegal at 1987"
+  },
+  {
+   "value": 6.48,
+   "what": "value Senegal at 1989"
+  },
+  {
+   "value": 6.27,
+   "what": "value Senegal at 1991"
+  },
+  {
+   "value": 6.05,
+   "what": "value Senegal at 1993"
+  },
+  {
+   "value": 5.82,
+   "what": "value Senegal at 1995"
+  },
+  {
+   "value": 6.82,
+   "what": "value Solomon Islands at 1979"
+  },
+  {
+   "value": 6.71,
+   "what": "value Solomon Islands at 1981"
+  },
+  {
+   "value": 6.57,
+   "what": "value Solomon Islands at 1983"
+  },
+  {
+   "value": 6.38,
+   "what": "value Solomon Islands at 1985"
+  },
+  {
+   "value": 6.12,
+   "what": "value Solomon Islands at 1987"
+  },
+  {
+   "value": 5.87,
+   "what": "value Solomon Islands at 1989"
+  },
+  {
+   "value": 5.62,
+   "what": "value Solomon Islands at 1991"
+  },
+  {
+   "value": 5.45,
+   "what": "value Solomon Islands at 1993"
+  },
+  {
+   "value": 5.33,
+   "what": "value Solomon Islands at 1995"
+  },
+  {
+   "value": 0.64,
+   "what": "change American Samoa 1979 to 1995"
+  },
+  {
+   "value": 4.416667,
+   "what": "mean American Samoa"
+  },
+  {
+   "value": 13.445378,
+   "what": "percent change American Samoa"
+  },
+  {
+   "value": 0.26,
+   "what": "change American Samoa 1979 to 1981"
+  },
+  {
+   "value": 5.462185,
+   "what": "percent change American Samoa 1979 to 1981"
+  },
+  {
+   "value": 0.49,
+   "what": "change American Samoa 1979 to 1983"
+  },
+  {
+   "value": 10.294118,
+   "what": "percent change American Samoa 1979 to 1983"
+  },
+  {
+   "value": 0.51,
+   "what": "change American Samoa 1979 to 1985"
+  },
+  {
+   "value": 10.714286,
+   "what": "percent change American Samoa 1979 to 1985"
+  },
+  {
+   "value": 0.46,
+   "what": "change American Samoa 1979 to 1987"
+  },
+  {
+   "value": 9.663866,
+   "what": "percent change American Samoa 1979 to 1987"
+  },
+  {
+   "value": 0.35,
+   "what": "change American Samoa 1979 to 1989"
+  },
+  {
+   "value": 7.352941,
+   "what": "percent change American Samoa 1979 to 1989"
+  },
+  {
+   "value": 0.23,
+   "what": "change American Samoa 1979 to 1991"
+  },
+  {
+   "value": 4.831933,
+   "what": "percent change American Samoa 1979 to 1991"
+  },
+  {
+   "value": 0.15,
+   "what": "change American Samoa 1979 to 1993"
+  },
+  {
+   "value": 3.151261,
+   "what": "percent change American Samoa 1979 to 1993"
+  },
+  {
+   "value": 0.64,
+   "what": "change American Samoa 1979 to 1995"
+  },
+  {
+   "value": 13.445378,
+   "what": "percent change American Samoa 1979 to 1995"
+  },
+  {
+   "value": 0.23,
+   "what": "change American Samoa 1981 to 1983"
+  },
+  {
+   "value": 5.111111,
+   "what": "percent change American Samoa 1981 to 1983"
+  },
+  {
+   "value": 0.25,
+   "what": "change American Samoa 1981 to 1985"
+  },
+  {
+   "value": 5.555556,
+   "what": "percent change American Samoa 1981 to 1985"
+  },
+  {
+   "value": 0.2,
+   "what": "change American Samoa 1981 to 1987"
+  },
+  {
+   "value": 4.444444,
+   "what": "percent change American Samoa 1981 to 1987"
+  },
+  {
+   "value": 0.09,
+   "what": "change American Samoa 1981 to 1989"
+  },
+  {
+   "value": 2.0,
+   "what": "percent change American Samoa 1981 to 1989"
+  },
+  {
+   "value": 0.03,
+   "what": "change American Samoa 1981 to 1991"
+  },
+  {
+   "value": 0.666667,
+   "what": "percent change American Samoa 1981 to 1991"
+  },
+  {
+   "value": 0.11,
+   "what": "change American Samoa 1981 to 1993"
+  },
+  {
+   "value": 2.444444,
+   "what": "percent change American Samoa 1981 to 1993"
+  },
+  {
+   "value": 0.38,
+   "what": "change American Samoa 1981 to 1995"
+  },
+  {
+   "value": 8.444444,
+   "what": "percent change American Samoa 1981 to 1995"
+  },
+  {
+   "value": 0.02,
+   "what": "change American Samoa 1983 to 1985"
+  },
+  {
+   "value": 0.468384,
+   "what": "percent change American Samoa 1983 to 1985"
+  },
+  {
+   "value": 0.03,
+   "what": "change American Samoa 1983 to 1987"
+  },
+  {
+   "value": 0.702576,
+   "what": "percent change American Samoa 1983 to 1987"
+  },
+  {
+   "value": 0.14,
+   "what": "change American Samoa 1983 to 1989"
+  },
+  {
+   "value": 3.278689,
+   "what": "percent change American Samoa 1983 to 1989"
+  },
+  {
+   "value": 0.26,
+   "what": "change American Samoa 1983 to 1991"
+  },
+  {
+   "value": 6.088993,
+   "what": "percent change American Samoa 1983 to 1991"
+  },
+  {
+   "value": 0.34,
+   "what": "change American Samoa 1983 to 1993"
+  },
+  {
+   "value": 7.962529,
+   "what": "percent change American Samoa 1983 to 1993"
+  },
+  {
+   "value": 0.15,
+   "what": "change American Samoa 1983 to 1995"
+  },
+  {
+   "value": 3.512881,
+   "what": "percent change American Samoa 1983 to 1995"
+  },
+  {
+   "value": 0.05,
+   "what": "change American Samoa 1985 to 1987"
+  },
+  {
+   "value": 1.176471,
+   "what": "percent change American Samoa 1985 to 1987"
+  },
+  {
+   "value": 0.16,
+   "what": "change American Samoa 1985 to 1989"
+  },
+  {
+   "value": 3.764706,
+   "what": "percent change American Samoa 1985 to 1989"
+  },
+  {
+   "value": 0.28,
+   "what": "change American Samoa 1985 to 1991"
+  },
+  {
+   "value": 6.588235,
+   "what": "percent change American Samoa 1985 to 1991"
+  },
+  {
+   "value": 0.36,
+   "what": "change American Samoa 1985 to 1993"
+  },
+  {
+   "value": 8.470588,
+   "what": "percent change American Samoa 1985 to 1993"
+  },
+  {
+   "value": 0.13,
+   "what": "change American Samoa 1985 to 1995"
+  },
+  {
+   "value": 3.058824,
+   "what": "percent change American Samoa 1985 to 1995"
+  },
+  {
+   "value": 0.11,
+   "what": "change American Samoa 1987 to 1989"
+  },
+  {
+   "value": 2.55814,
+   "what": "percent change American Samoa 1987 to 1989"
+  },
+  {
+   "value": 0.23,
+   "what": "change American Samoa 1987 to 1991"
+  },
+  {
+   "value": 5.348837,
+   "what": "percent change American Samoa 1987 to 1991"
+  },
+  {
+   "value": 0.31,
+   "what": "change American Samoa 1987 to 1993"
+  },
+  {
+   "value": 7.209302,
+   "what": "percent change American Samoa 1987 to 1993"
+  },
+  {
+   "value": 0.18,
+   "what": "change American Samoa 1987 to 1995"
+  },
+  {
+   "value": 4.186047,
+   "what": "percent change American Samoa 1987 to 1995"
+  },
+  {
+   "value": 0.12,
+   "what": "change American Samoa 1989 to 1991"
+  },
+  {
+   "value": 2.721088,
+   "what": "percent change American Samoa 1989 to 1991"
+  },
+  {
+   "value": 0.2,
+   "what": "change American Samoa 1989 to 1993"
+  },
+  {
+   "value": 4.535147,
+   "what": "percent change American Samoa 1989 to 1993"
+  },
+  {
+   "value": 0.29,
+   "what": "change American Samoa 1989 to 1995"
+  },
+  {
+   "value": 6.575964,
+   "what": "percent change American Samoa 1989 to 1995"
+  },
+  {
+   "value": 0.08,
+   "what": "change American Samoa 1991 to 1993"
+  },
+  {
+   "value": 1.766004,
+   "what": "percent change American Samoa 1991 to 1993"
+  },
+  {
+   "value": 0.41,
+   "what": "change American Samoa 1991 to 1995"
+  },
+  {
+   "value": 9.050773,
+   "what": "percent change American Samoa 1991 to 1995"
+  },
+  {
+   "value": 0.49,
+   "what": "change American Samoa 1993 to 1995"
+  },
+  {
+   "value": 10.629067,
+   "what": "percent change American Samoa 1993 to 1995"
+  },
+  {
+   "value": 0.14,
+   "what": "change France 1979 to 1995"
+  },
+  {
+   "value": 1.795556,
+   "what": "mean France"
+  },
+  {
+   "value": 7.526882,
+   "what": "percent change France"
+  },
+  {
+   "value": 0.09,
+   "what": "change France 1979 to 1981"
+  },
+  {
+   "value": 4.83871,
+   "what": "percent change France 1979 to 1981"
+  },
+  {
+   "value": 0.07,
+   "what": "change France 1979 to 1983"
+  },
+  {
+   "value": 3.763441,
+   "what": "percent change France 1979 to 1983"
+  },
+  {
+   "value": 0.04,
+   "what": "change France 1979 to 1985"
+  },
+  {
+   "value": 2.150538,
+   "what": "percent change France 1979 to 1985"
+  },
+  {
+   "value": 0.06,
+   "what": "change France 1979 to 1987"
+  },
+  {
+   "value": 3.225806,
+   "what": "percent change France 1979 to 1987"
+  },
+  {
+   "value": 0.07,
+   "what": "change France 1979 to 1989"
+  },
+  {
+   "value": 3.763441,
+   "what": "percent change France 1979 to 1989"
+  },
+  {
+   "value": 0.09,
+   "what": "change France 1979 to 1991"
+  },
+  {
+   "value": 4.83871,
+   "what": "percent change France 1979 to 1991"
+  },
+  {
+   "value": 0.2,
+   "what": "change France 1979 to 1993"
+  },
+  {
+   "value": 10.752688,
+   "what": "percent change France 1979 to 1993"
+  },
+  {
+   "value": 0.14,
+   "what": "change France 1979 to 1995"
+  },
+  {
+   "value": 7.526882,
+   "what": "percent change France 1979 to 1995"
+  },
+  {
+   "value": 0.16,
+   "what": "change France 1981 to 1983"
+  },
+  {
+   "value": 8.205128,
+   "what": "percent change France 1981 to 1983"
+  },
+  {
+   "value": 0.13,
+   "what": "change France 1981 to 1985"
+  },
+  {
+   "value": 6.666667,
+   "what": "percent change France 1981 to 1985"
+  },
+  {
+   "value": 0.15,
+   "what": "change France 1981 to 1987"
+  },
+  {
+   "value": 7.692308,
+   "what": "percent change France 1981 to 1987"
+  },
+  {
+   "value": 0.16,
+   "what": "change France 1981 to 1989"
+  },
+  {
+   "value": 8.205128,
+   "what": "percent change France 1981 to 1989"
+  },
+  {
+   "value": 0.18,
+   "what": "change France 1981 to 1991"
+  },
+  {
+   "value": 9.230769,
+   "what": "percent change France 1981 to 1991"
+  },
+  {
+   "value": 0.29,
+   "what": "change France 1981 to 1993"
+  },
+  {
+   "value": 14.871795,
+   "what": "percent change France 1981 to 1993"
+  },
+  {
+   "value": 0.23,
+   "what": "change France 1981 to 1995"
+  },
+  {
+   "value": 11.794872,
+   "what": "percent change France 1981 to 1995"
+  },
+  {
+   "value": 0.03,
+   "what": "change France 1983 to 1985"
+  },
+  {
+   "value": 1.675978,
+   "what": "percent change France 1983 to 1985"
+  },
+  {
+   "value": 0.01,
+   "what": "change France 1983 to 1987"
+  },
+  {
+   "value": 0.558659,
+   "what": "percent change France 1983 to 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "change France 1983 to 1989"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change France 1983 to 1989"
+  },
+  {
+   "value": 0.02,
+   "what": "change France 1983 to 1991"
+  },
+  {
+   "value": 1.117318,
+   "what": "percent change France 1983 to 1991"
+  },
+  {
+   "value": 0.13,
+   "what": "change France 1983 to 1993"
+  },
+  {
+   "value": 7.26257,
+   "what": "percent change France 1983 to 1993"
+  },
+  {
+   "value": 0.07,
+   "what": "change France 1983 to 1995"
+  },
+  {
+   "value": 3.910615,
+   "what": "percent change France 1983 to 1995"
+  },
+  {
+   "value": 0.02,
+   "what": "change France 1985 to 1987"
+  },
+  {
+   "value": 1.098901,
+   "what": "percent change France 1985 to 1987"
+  },
+  {
+   "value": 0.03,
+   "what": "change France 1985 to 1989"
+  },
+  {
+   "value": 1.648352,
+   "what": "percent change France 1985 to 1989"
+  },
+  {
+   "value": 0.05,
+   "what": "change France 1985 to 1991"
+  },
+  {
+   "value": 2.747253,
+   "what": "percent change France 1985 to 1991"
+  },
+  {
+   "value": 0.16,
+   "what": "change France 1985 to 1993"
+  },
+  {
+   "value": 8.791209,
+   "what": "percent change France 1985 to 1993"
+  },
+  {
+   "value": 0.1,
+   "what": "change France 1985 to 1995"
+  },
+  {
+   "value": 5.494505,
+   "what": "percent change France 1985 to 1995"
+  },
+  {
+   "value": 0.01,
+   "what": "change France 1987 to 1989"
+  },
+  {
+   "value": 0.555556,
+   "what": "percent change France 1987 to 1989"
+  },
+  {
+   "value": 0.03,
+   "what": "change France 1987 to 1991"
+  },
+  {
+   "value": 1.666667,
+   "what": "percent change France 1987 to 1991"
+  },
+  {
+   "value": 0.14,
+   "what": "change France 1987 to 1993"
+  },
+  {
+   "value": 7.777778,
+   "what": "percent change France 1987 to 1993"
+  },
+  {
+   "value": 0.08,
+   "what": "change France 1987 to 1995"
+  },
+  {
+   "value": 4.444444,
+   "what": "percent change France 1987 to 1995"
+  },
+  {
+   "value": 0.02,
+   "what": "change France 1989 to 1991"
+  },
+  {
+   "value": 1.117318,
+   "what": "percent change France 1989 to 1991"
+  },
+  {
+   "value": 0.13,
+   "what": "change France 1989 to 1993"
+  },
+  {
+   "value": 7.26257,
+   "what": "percent change France 1989 to 1993"
+  },
+  {
+   "value": 0.07,
+   "what": "change France 1989 to 1995"
+  },
+  {
+   "value": 3.910615,
+   "what": "percent change France 1989 to 1995"
+  },
+  {
+   "value": 0.11,
+   "what": "change France 1991 to 1993"
+  },
+  {
+   "value": 6.214689,
+   "what": "percent change France 1991 to 1993"
+  },
+  {
+   "value": 0.05,
+   "what": "change France 1991 to 1995"
+  },
+  {
+   "value": 2.824859,
+   "what": "percent change France 1991 to 1995"
+  },
+  {
+   "value": 0.06,
+   "what": "change France 1993 to 1995"
+  },
+  {
+   "value": 3.614458,
+   "what": "percent change France 1993 to 1995"
+  },
+  {
+   "value": 0.33,
+   "what": "change Martinique 1979 to 1995"
+  },
+  {
+   "value": 2.073333,
+   "what": "mean Martinique"
+  },
+  {
+   "value": 14.666667,
+   "what": "percent change Martinique"
+  },
+  {
+   "value": 0.07,
+   "what": "change Martinique 1979 to 1981"
+  },
+  {
+   "value": 3.111111,
+   "what": "percent change Martinique 1979 to 1981"
+  },
+  {
+   "value": 0.11,
+   "what": "change Martinique 1979 to 1983"
+  },
+  {
+   "value": 4.888889,
+   "what": "percent change Martinique 1979 to 1983"
+  },
+  {
+   "value": 0.17,
+   "what": "change Martinique 1979 to 1985"
+  },
+  {
+   "value": 7.555556,
+   "what": "percent change Martinique 1979 to 1985"
+  },
+  {
+   "value": 0.17,
+   "what": "change Martinique 1979 to 1987"
+  },
+  {
+   "value": 7.555556,
+   "what": "percent change Martinique 1979 to 1987"
+  },
+  {
+   "value": 0.21,
+   "what": "change Martinique 1979 to 1989"
+  },
+  {
+   "value": 9.333333,
+   "what": "percent change Martinique 1979 to 1989"
+  },
+  {
+   "value": 0.25,
+   "what": "change Martinique 1979 to 1991"
+  },
+  {
+   "value": 11.111111,
+   "what": "percent change Martinique 1979 to 1991"
+  },
+  {
+   "value": 0.28,
+   "what": "change Martinique 1979 to 1993"
+  },
+  {
+   "value": 12.444444,
+   "what": "percent change Martinique 1979 to 1993"
+  },
+  {
+   "value": 0.33,
+   "what": "change Martinique 1979 to 1995"
+  },
+  {
+   "value": 14.666667,
+   "what": "percent change Martinique 1979 to 1995"
+  },
+  {
+   "value": 0.04,
+   "what": "change Martinique 1981 to 1983"
+  },
+  {
+   "value": 1.834862,
+   "what": "percent change Martinique 1981 to 1983"
+  },
+  {
+   "value": 0.1,
+   "what": "change Martinique 1981 to 1985"
+  },
+  {
+   "value": 4.587156,
+   "what": "percent change Martinique 1981 to 1985"
+  },
+  {
+   "value": 0.1,
+   "what": "change Martinique 1981 to 1987"
+  },
+  {
+   "value": 4.587156,
+   "what": "percent change Martinique 1981 to 1987"
+  },
+  {
+   "value": 0.14,
+   "what": "change Martinique 1981 to 1989"
+  },
+  {
+   "value": 6.422018,
+   "what": "percent change Martinique 1981 to 1989"
+  },
+  {
+   "value": 0.18,
+   "what": "change Martinique 1981 to 1991"
+  },
+  {
+   "value": 8.256881,
+   "what": "percent change Martinique 1981 to 1991"
+  },
+  {
+   "value": 0.21,
+   "what": "change Martinique 1981 to 1993"
+  },
+  {
+   "value": 9.633028,
+   "what": "percent change Martinique 1981 to 1993"
+  },
+  {
+   "value": 0.26,
+   "what": "change Martinique 1981 to 1995"
+  },
+  {
+   "value": 11.926606,
+   "what": "percent change Martinique 1981 to 1995"
+  },
+  {
+   "value": 0.06,
+   "what": "change Martinique 1983 to 1985"
+  },
+  {
+   "value": 2.803738,
+   "what": "percent change Martinique 1983 to 1985"
+  },
+  {
+   "value": 0.06,
+   "what": "change Martinique 1983 to 1987"
+  },
+  {
+   "value": 2.803738,
+   "what": "percent change Martinique 1983 to 1987"
+  },
+  {
+   "value": 0.1,
+   "what": "change Martinique 1983 to 1989"
+  },
+  {
+   "value": 4.672897,
+   "what": "percent change Martinique 1983 to 1989"
+  },
+  {
+   "value": 0.14,
+   "what": "change Martinique 1983 to 1991"
+  },
+  {
+   "value": 6.542056,
+   "what": "percent change Martinique 1983 to 1991"
+  },
+  {
+   "value": 0.17,
+   "what": "change Martinique 1983 to 1993"
+  },
+  {
+   "value": 7.943925,
+   "what": "percent change Martinique 1983 to 1993"
+  },
+  {
+   "value": 0.22,
+   "what": "change Martinique 1983 to 1995"
+  },
+  {
+   "value": 10.280374,
+   "what": "percent change Martinique 1983 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "change Martinique 1985 to 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Martinique 1985 to 1987"
+  },
+  {
+   "value": 0.04,
+   "what": "change Martinique 1985 to 1989"
+  },
+  {
+   "value": 1.923077,
+   "what": "percent change Martinique 1985 to 1989"
+  },
+  {
+   "value": 0.08,
+   "what": "change Martinique 1985 to 1991"
+  },
+  {
+   "value": 3.846154,
+   "what": "percent change Martinique 1985 to 1991"
+  },
+  {
+   "value": 0.11,
+   "what": "change Martinique 1985 to 1993"
+  },
+  {
+   "value": 5.288462,
+   "what": "percent change Martinique 1985 to 1993"
+  },
+  {
+   "value": 0.16,
+   "what": "change Martinique 1985 to 1995"
+  },
+  {
+   "value": 7.692308,
+   "what": "percent change Martinique 1985 to 1995"
+  },
+  {
+   "value": 0.04,
+   "what": "change Martinique 1987 to 1989"
+  },
+  {
+   "value": 1.923077,
+   "what": "percent change Martinique 1987 to 1989"
+  },
+  {
+   "value": 0.08,
+   "what": "change Martinique 1987 to 1991"
+  },
+  {
+   "value": 3.846154,
+   "what": "percent change Martinique 1987 to 1991"
+  },
+  {
+   "value": 0.11,
+   "what": "change Martinique 1987 to 1993"
+  },
+  {
+   "value": 5.288462,
+   "what": "percent change Martinique 1987 to 1993"
+  },
+  {
+   "value": 0.16,
+   "what": "change Martinique 1987 to 1995"
+  },
+  {
+   "value": 7.692308,
+   "what": "percent change Martinique 1987 to 1995"
+  },
+  {
+   "value": 0.04,
+   "what": "change Martinique 1989 to 1991"
+  },
+  {
+   "value": 1.960784,
+   "what": "percent change Martinique 1989 to 1991"
+  },
+  {
+   "value": 0.07,
+   "what": "change Martinique 1989 to 1993"
+  },
+  {
+   "value": 3.431373,
+   "what": "percent change Martinique 1989 to 1993"
+  },
+  {
+   "value": 0.12,
+   "what": "change Martinique 1989 to 1995"
+  },
+  {
+   "value": 5.882353,
+   "what": "percent change Martinique 1989 to 1995"
+  },
+  {
+   "value": 0.03,
+   "what": "change Martinique 1991 to 1993"
+  },
+  {
+   "value": 1.5,
+   "what": "percent change Martinique 1991 to 1993"
+  },
+  {
+   "value": 0.08,
+   "what": "change Martinique 1991 to 1995"
+  },
+  {
+   "value": 4.0,
+   "what": "percent change Martinique 1991 to 1995"
+  },
+  {
+   "value": 0.05,
+   "what": "change Martinique 1993 to 1995"
+  },
+  {
+   "value": 2.538071,
+   "what": "percent change Martinique 1993 to 1995"
+  },
+  {
+   "value": 1.47,
+   "what": "change Senegal 1979 to 1995"
+  },
+  {
+   "value": 6.686667,
+   "what": "mean Senegal"
+  },
+  {
+   "value": 20.164609,
+   "what": "percent change Senegal"
+  },
+  {
+   "value": 0.01,
+   "what": "change Senegal 1979 to 1981"
+  },
+  {
+   "value": 0.137174,
+   "what": "percent change Senegal 1979 to 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "change Senegal 1979 to 1983"
+  },
+  {
+   "value": 1.371742,
+   "what": "percent change Senegal 1979 to 1983"
+  },
+  {
+   "value": 0.28,
+   "what": "change Senegal 1979 to 1985"
+  },
+  {
+   "value": 3.840878,
+   "what": "percent change Senegal 1979 to 1985"
+  },
+  {
+   "value": 0.5,
+   "what": "change Senegal 1979 to 1987"
+  },
+  {
+   "value": 6.858711,
+   "what": "percent change Senegal 1979 to 1987"
+  },
+  {
+   "value": 0.81,
+   "what": "change Senegal 1979 to 1989"
+  },
+  {
+   "value": 11.111111,
+   "what": "percent change Senegal 1979 to 1989"
+  },
+  {
+   "value": 1.02,
+   "what": "change Senegal 1979 to 1991"
+  },
+  {
+   "value": 13.99177,
+   "what": "percent change Senegal 1979 to 1991"
+  },
+  {
+   "value": 1.24,
+   "what": "change Senegal 1979 to 1993"
+  },
+  {
+   "value": 17.009602,
+   "what": "percent change Senegal 1979 to 1993"
+  },
+  {
+   "value": 1.47,
+   "what": "change Senegal 1979 to 1995"
+  },
+  {
+   "value": 20.164609,
+   "what": "percent change Senegal 1979 to 1995"
+  },
+  {
+   "value": 0.09,
+   "what": "change Senegal 1981 to 1983"
+  },
+  {
+   "value": 1.236264,
+   "what": "percent change Senegal 1981 to 1983"
+  },
+  {
+   "value": 0.27,
+   "what": "change Senegal 1981 to 1985"
+  },
+  {
+   "value": 3.708791,
+   "what": "percent change Senegal 1981 to 1985"
+  },
+  {
+   "value": 0.49,
+   "what": "change Senegal 1981 to 1987"
+  },
+  {
+   "value": 6.730769,
+   "what": "percent change Senegal 1981 to 1987"
+  },
+  {
+   "value": 0.8,
+   "what": "change Senegal 1981 to 1989"
+  },
+  {
+   "value": 10.989011,
+   "what": "percent change Senegal 1981 to 1989"
+  },
+  {
+   "value": 1.01,
+   "what": "change Senegal 1981 to 1991"
+  },
+  {
+   "value": 13.873626,
+   "what": "percent change Senegal 1981 to 1991"
+  },
+  {
+   "value": 1.23,
+   "what": "change Senegal 1981 to 1993"
+  },
+  {
+   "value": 16.895604,
+   "what": "percent change Senegal 1981 to 1993"
+  },
+  {
+   "value": 1.46,
+   "what": "change Senegal 1981 to 1995"
+  },
+  {
+   "value": 20.054945,
+   "what": "percent change Senegal 1981 to 1995"
+  },
+  {
+   "value": 0.18,
+   "what": "change Senegal 1983 to 1985"
+  },
+  {
+   "value": 2.503477,
+   "what": "percent change Senegal 1983 to 1985"
+  },
+  {
+   "value": 0.4,
+   "what": "change Senegal 1983 to 1987"
+  },
+  {
+   "value": 5.563282,
+   "what": "percent change Senegal 1983 to 1987"
+  },
+  {
+   "value": 0.71,
+   "what": "change Senegal 1983 to 1989"
+  },
+  {
+   "value": 9.874826,
+   "what": "percent change Senegal 1983 to 1989"
+  },
+  {
+   "value": 0.92,
+   "what": "change Senegal 1983 to 1991"
+  },
+  {
+   "value": 12.795549,
+   "what": "percent change Senegal 1983 to 1991"
+  },
+  {
+   "value": 1.14,
+   "what": "change Senegal 1983 to 1993"
+  },
+  {
+   "value": 15.855355,
+   "what": "percent change Senegal 1983 to 1993"
+  },
+  {
+   "value": 1.37,
+   "what": "change Senegal 1983 to 1995"
+  },
+  {
+   "value": 19.054242,
+   "what": "percent change Senegal 1983 to 1995"
+  },
+  {
+   "value": 0.22,
+   "what": "change Senegal 1985 to 1987"
+  },
+  {
+   "value": 3.138374,
+   "what": "percent change Senegal 1985 to 1987"
+  },
+  {
+   "value": 0.53,
+   "what": "change Senegal 1985 to 1989"
+  },
+  {
+   "value": 7.560628,
+   "what": "percent change Senegal 1985 to 1989"
+  },
+  {
+   "value": 0.74,
+   "what": "change Senegal 1985 to 1991"
+  },
+  {
+   "value": 10.556348,
+   "what": "percent change Senegal 1985 to 1991"
+  },
+  {
+   "value": 0.96,
+   "what": "change Senegal 1985 to 1993"
+  },
+  {
+   "value": 13.694722,
+   "what": "percent change Senegal 1985 to 1993"
+  },
+  {
+   "value": 1.19,
+   "what": "change Senegal 1985 to 1995"
+  },
+  {
+   "value": 16.975749,
+   "what": "percent change Senegal 1985 to 1995"
+  },
+  {
+   "value": 0.31,
+   "what": "change Senegal 1987 to 1989"
+  },
+  {
+   "value": 4.565538,
+   "what": "percent change Senegal 1987 to 1989"
+  },
+  {
+   "value": 0.52,
+   "what": "change Senegal 1987 to 1991"
+  },
+  {
+   "value": 7.658321,
+   "what": "percent change Senegal 1987 to 1991"
+  },
+  {
+   "value": 0.74,
+   "what": "change Senegal 1987 to 1993"
+  },
+  {
+   "value": 10.89838,
+   "what": "percent change Senegal 1987 to 1993"
+  },
+  {
+   "value": 0.97,
+   "what": "change Senegal 1987 to 1995"
+  },
+  {
+   "value": 14.285714,
+   "what": "percent change Senegal 1987 to 1995"
+  },
+  {
+   "value": 0.21,
+   "what": "change Senegal 1989 to 1991"
+  },
+  {
+   "value": 3.240741,
+   "what": "percent change Senegal 1989 to 1991"
+  },
+  {
+   "value": 0.43,
+   "what": "change Senegal 1989 to 1993"
+  },
+  {
+   "value": 6.635802,
+   "what": "percent change Senegal 1989 to 1993"
+  },
+  {
+   "value": 0.66,
+   "what": "change Senegal 1989 to 1995"
+  },
+  {
+   "value": 10.185185,
+   "what": "percent change Senegal 1989 to 1995"
+  },
+  {
+   "value": 0.22,
+   "what": "change Senegal 1991 to 1993"
+  },
+  {
+   "value": 3.508772,
+   "what": "percent change Senegal 1991 to 1993"
+  },
+  {
+   "value": 0.45,
+   "what": "change Senegal 1991 to 1995"
+  },
+  {
+   "value": 7.177033,
+   "what": "percent change Senegal 1991 to 1995"
+  },
+  {
+   "value": 0.23,
+   "what": "change Senegal 1993 to 1995"
+  },
+  {
+   "value": 3.801653,
+   "what": "percent change Senegal 1993 to 1995"
+  },
+  {
+   "value": 1.49,
+   "what": "change Solomon Islands 1979 to 1995"
+  },
+  {
+   "value": 6.096667,
+   "what": "mean Solomon Islands"
+  },
+  {
+   "value": 21.847507,
+   "what": "percent change Solomon Islands"
+  },
+  {
+   "value": 0.11,
+   "what": "change Solomon Islands 1979 to 1981"
+  },
+  {
+   "value": 1.612903,
+   "what": "percent change Solomon Islands 1979 to 1981"
+  },
+  {
+   "value": 0.25,
+   "what": "change Solomon Islands 1979 to 1983"
+  },
+  {
+   "value": 3.665689,
+   "what": "percent change Solomon Islands 1979 to 1983"
+  },
+  {
+   "value": 0.44,
+   "what": "change Solomon Islands 1979 to 1985"
+  },
+  {
+   "value": 6.451613,
+   "what": "percent change Solomon Islands 1979 to 1985"
+  },
+  {
+   "value": 0.7,
+   "what": "change Solomon Islands 1979 to 1987"
+  },
+  {
+   "value": 10.26393,
+   "what": "percent change Solomon Islands 1979 to 1987"
+  },
+  {
+   "value": 0.95,
+   "what": "change Solomon Islands 1979 to 1989"
+  },
+  {
+   "value": 13.929619,
+   "what": "percent change Solomon Islands 1979 to 1989"
+  },
+  {
+   "value": 1.2,
+   "what": "change Solomon Islands 1979 to 1991"
+  },
+  {
+   "value": 17.595308,
+   "what": "percent change Solomon Islands 1979 to 1991"
+  },
+  {
+   "value": 1.37,
+   "what": "change Solomon Islands 1979 to 1993"
+  },
+  {
+   "value": 20.087977,
+   "what": "percent change Solomon Islands 1979 to 1993"
+  },
+  {
+   "value": 1.49,
+   "what": "change Solomon Islands 1979 to 1995"
+  },
+  {
+   "value": 21.847507,
+   "what": "percent change Solomon Islands 1979 to 1995"
+  },
+  {
+   "value": 0.14,
+   "what": "change Solomon Islands 1981 to 1983"
+  },
+  {
+   "value": 2.086438,
+   "what": "percent change Solomon Islands 1981 to 1983"
+  },
+  {
+   "value": 0.33,
+   "what": "change Solomon Islands 1981 to 1985"
+  },
+  {
+   "value": 4.918033,
+   "what": "percent change Solomon Islands 1981 to 1985"
+  },
+  {
+   "value": 0.59,
+   "what": "change Solomon Islands 1981 to 1987"
+  },
+  {
+   "value": 8.792846,
+   "what": "percent change Solomon Islands 1981 to 1987"
+  },
+  {
+   "value": 0.84,
+   "what": "change Solomon Islands 1981 to 1989"
+  },
+  {
+   "value": 12.518629,
+   "what": "percent change Solomon Islands 1981 to 1989"
+  },
+  {
+   "value": 1.09,
+   "what": "change Solomon Islands 1981 to 1991"
+  },
+  {
+   "value": 16.244411,
+   "what": "percent change Solomon Islands 1981 to 1991"
+  },
+  {
+   "value": 1.26,
+   "what": "change Solomon Islands 1981 to 1993"
+  },
+  {
+   "value": 18.777943,
+   "what": "percent change Solomon Islands 1981 to 1993"
+  },
+  {
+   "value": 1.38,
+   "what": "change Solomon Islands 1981 to 1995"
+  },
+  {
+   "value": 20.566319,
+   "what": "percent change Solomon Islands 1981 to 1995"
+  },
+  {
+   "value": 0.19,
+   "what": "change Solomon Islands 1983 to 1985"
+  },
+  {
+   "value": 2.891933,
+   "what": "percent change Solomon Islands 1983 to 1985"
+  },
+  {
+   "value": 0.45,
+   "what": "change Solomon Islands 1983 to 1987"
+  },
+  {
+   "value": 6.849315,
+   "what": "percent change Solomon Islands 1983 to 1987"
+  },
+  {
+   "value": 0.7,
+   "what": "change Solomon Islands 1983 to 1989"
+  },
+  {
+   "value": 10.65449,
+   "what": "percent change Solomon Islands 1983 to 1989"
+  },
+  {
+   "value": 0.95,
+   "what": "change Solomon Islands 1983 to 1991"
+  },
+  {
+   "value": 14.459665,
+   "what": "percent change Solomon Islands 1983 to 1991"
+  },
+  {
+   "value": 1.12,
+   "what": "change Solomon Islands 1983 to 1993"
+  },
+  {
+   "value": 17.047184,
+   "what": "percent change Solomon Islands 1983 to 1993"
+  },
+  {
+   "value": 1.24,
+   "what": "change Solomon Islands 1983 to 1995"
+  },
+  {
+   "value": 18.873668,
+   "what": "percent change Solomon Islands 1983 to 1995"
+  },
+  {
+   "value": 0.26,
+   "what": "change Solomon Islands 1985 to 1987"
+  },
+  {
+   "value": 4.075235,
+   "what": "percent change Solomon Islands 1985 to 1987"
+  },
+  {
+   "value": 0.51,
+   "what": "change Solomon Islands 1985 to 1989"
+  },
+  {
+   "value": 7.99373,
+   "what": "percent change Solomon Islands 1985 to 1989"
+  },
+  {
+   "value": 0.76,
+   "what": "change Solomon Islands 1985 to 1991"
+  },
+  {
+   "value": 11.912226,
+   "what": "percent change Solomon Islands 1985 to 1991"
+  },
+  {
+   "value": 0.93,
+   "what": "change Solomon Islands 1985 to 1993"
+  },
+  {
+   "value": 14.576803,
+   "what": "percent change Solomon Islands 1985 to 1993"
+  },
+  {
+   "value": 1.05,
+   "what": "change Solomon Islands 1985 to 1995"
+  },
+  {
+   "value": 16.45768,
+   "what": "percent change Solomon Islands 1985 to 1995"
+  },
+  {
+   "value": 0.25,
+   "what": "change Solomon Islands 1987 to 1989"
+  },
+  {
+   "value": 4.084967,
+   "what": "percent change Solomon Islands 1987 to 1989"
+  },
+  {
+   "value": 0.5,
+   "what": "change Solomon Islands 1987 to 1991"
+  },
+  {
+   "value": 8.169935,
+   "what": "percent change Solomon Islands 1987 to 1991"
+  },
+  {
+   "value": 0.67,
+   "what": "change Solomon Islands 1987 to 1993"
+  },
+  {
+   "value": 10.947712,
+   "what": "percent change Solomon Islands 1987 to 1993"
+  },
+  {
+   "value": 0.79,
+   "what": "change Solomon Islands 1987 to 1995"
+  },
+  {
+   "value": 12.908497,
+   "what": "percent change Solomon Islands 1987 to 1995"
+  },
+  {
+   "value": 0.25,
+   "what": "change Solomon Islands 1989 to 1991"
+  },
+  {
+   "value": 4.258944,
+   "what": "percent change Solomon Islands 1989 to 1991"
+  },
+  {
+   "value": 0.42,
+   "what": "change Solomon Islands 1989 to 1993"
+  },
+  {
+   "value": 7.155026,
+   "what": "percent change Solomon Islands 1989 to 1993"
+  },
+  {
+   "value": 0.54,
+   "what": "change Solomon Islands 1989 to 1995"
+  },
+  {
+   "value": 9.199319,
+   "what": "percent change Solomon Islands 1989 to 1995"
+  },
+  {
+   "value": 0.17,
+   "what": "change Solomon Islands 1991 to 1993"
+  },
+  {
+   "value": 3.024911,
+   "what": "percent change Solomon Islands 1991 to 1993"
+  },
+  {
+   "value": 0.29,
+   "what": "change Solomon Islands 1991 to 1995"
+  },
+  {
+   "value": 5.160142,
+   "what": "percent change Solomon Islands 1991 to 1995"
+  },
+  {
+   "value": 0.12,
+   "what": "change Solomon Islands 1993 to 1995"
+  },
+  {
+   "value": 2.201835,
+   "what": "percent change Solomon Islands 1993 to 1995"
+  },
+  {
+   "value": 0.26,
+   "what": "difference American Samoa: 1979 vs 1981"
+  },
+  {
+   "value": 1.057778,
+   "what": "ratio American Samoa: 1979 / 1981"
+  },
+  {
+   "value": 0.945378,
+   "what": "ratio American Samoa: 1981 / 1979"
+  },
+  {
+   "value": 0.49,
+   "what": "difference American Samoa: 1979 vs 1983"
+  },
+  {
+   "value": 1.114754,
+   "what": "ratio American Samoa: 1979 / 1983"
+  },
+  {
+   "value": 0.897059,
+   "what": "ratio American Samoa: 1983 / 1979"
+  },
+  {
+   "value": 0.51,
+   "what": "difference American Samoa: 1979 vs 1985"
+  },
+  {
+   "value": 1.12,
+   "what": "ratio American Samoa: 1979 / 1985"
+  },
+  {
+   "value": 0.892857,
+   "what": "ratio American Samoa: 1985 / 1979"
+  },
+  {
+   "value": 0.46,
+   "what": "difference American Samoa: 1979 vs 1987"
+  },
+  {
+   "value": 1.106977,
+   "what": "ratio American Samoa: 1979 / 1987"
+  },
+  {
+   "value": 0.903361,
+   "what": "ratio American Samoa: 1987 / 1979"
+  },
+  {
+   "value": 0.35,
+   "what": "difference American Samoa: 1979 vs 1989"
+  },
+  {
+   "value": 1.079365,
+   "what": "ratio American Samoa: 1979 / 1989"
+  },
+  {
+   "value": 0.926471,
+   "what": "ratio American Samoa: 1989 / 1979"
+  },
+  {
+   "value": 0.23,
+   "what": "difference American Samoa: 1979 vs 1991"
+  },
+  {
+   "value": 1.050773,
+   "what": "ratio American Samoa: 1979 / 1991"
+  },
+  {
+   "value": 0.951681,
+   "what": "ratio American Samoa: 1991 / 1979"
+  },
+  {
+   "value": 0.15,
+   "what": "difference American Samoa: 1979 vs 1993"
+  },
+  {
+   "value": 1.032538,
+   "what": "ratio American Samoa: 1979 / 1993"
+  },
+  {
+   "value": 0.968487,
+   "what": "ratio American Samoa: 1993 / 1979"
+  },
+  {
+   "value": 0.64,
+   "what": "difference American Samoa: 1979 vs 1995"
+  },
+  {
+   "value": 1.15534,
+   "what": "ratio American Samoa: 1979 / 1995"
+  },
+  {
+   "value": 0.865546,
+   "what": "ratio American Samoa: 1995 / 1979"
+  },
+  {
+   "value": 0.23,
+   "what": "difference American Samoa: 1981 vs 1983"
+  },
+  {
+   "value": 1.053864,
+   "what": "ratio American Samoa: 1981 / 1983"
+  },
+  {
+   "value": 0.948889,
+   "what": "ratio American Samoa: 1983 / 1981"
+  },
+  {
+   "value": 0.25,
+   "what": "difference American Samoa: 1981 vs 1985"
+  },
+  {
+   "value": 1.058824,
+   "what": "ratio American Samoa: 1981 / 1985"
+  },
+  {
+   "value": 0.944444,
+   "what": "ratio American Samoa: 1985 / 1981"
+  },
+  {
+   "value": 0.2,
+   "what": "difference American Samoa: 1981 vs 1987"
+  },
+  {
+   "value": 1.046512,
+   "what": "ratio American Samoa: 1981 / 1987"
+  },
+  {
+   "value": 0.955556,
+   "what": "ratio American Samoa: 1987 / 1981"
+  },
+  {
+   "value": 0.09,
+   "what": "difference American Samoa: 1981 vs 1989"
+  },
+  {
+   "value": 1.020408,
+   "what": "ratio American Samoa: 1981 / 1989"
+  },
+  {
+   "value": 0.98,
+   "what": "ratio American Samoa: 1989 / 1981"
+  },
+  {
+   "value": 0.03,
+   "what": "difference American Samoa: 1981 vs 1991"
+  },
+  {
+   "value": 0.993377,
+   "what": "ratio American Samoa: 1981 / 1991"
+  },
+  {
+   "value": 1.006667,
+   "what": "ratio American Samoa: 1991 / 1981"
+  },
+  {
+   "value": 0.11,
+   "what": "difference American Samoa: 1981 vs 1993"
+  },
+  {
+   "value": 0.976139,
+   "what": "ratio American Samoa: 1981 / 1993"
+  },
+  {
+   "value": 1.024444,
+   "what": "ratio American Samoa: 1993 / 1981"
+  },
+  {
+   "value": 0.38,
+   "what": "difference American Samoa: 1981 vs 1995"
+  },
+  {
+   "value": 1.092233,
+   "what": "ratio American Samoa: 1981 / 1995"
+  },
+  {
+   "value": 0.915556,
+   "what": "ratio American Samoa: 1995 / 1981"
+  },
+  {
+   "value": 0.02,
+   "what": "difference American Samoa: 1983 vs 1985"
+  },
+  {
+   "value": 1.004706,
+   "what": "ratio American Samoa: 1983 / 1985"
+  },
+  {
+   "value": 0.995316,
+   "what": "ratio American Samoa: 1985 / 1983"
+  },
+  {
+   "value": 0.03,
+   "what": "difference American Samoa: 1983 vs 1987"
+  },
+  {
+   "value": 0.993023,
+   "what": "ratio American Samoa: 1983 / 1987"
+  },
+  {
+   "value": 1.007026,
+   "what": "ratio American Samoa: 1987 / 1983"
+  },
+  {
+   "value": 0.14,
+   "what": "difference American Samoa: 1983 vs 1989"
+  },
+  {
+   "value": 0.968254,
+   "what": "ratio American Samoa: 1983 / 1989"
+  },
+  {
+   "value": 1.032787,
+   "what": "ratio American Samoa: 1989 / 1983"
+  },
+  {
+   "value": 0.26,
+   "what": "difference American Samoa: 1983 vs 1991"
+  },
+  {
+   "value": 0.942605,
+   "what": "ratio American Samoa: 1983 / 1991"
+  },
+  {
+   "value": 1.06089,
+   "what": "ratio American Samoa: 1991 / 1983"
+  },
+  {
+   "value": 0.34,
+   "what": "difference American Samoa: 1983 vs 1993"
+  },
+  {
+   "value": 0.926247,
+   "what": "ratio American Samoa: 1983 / 1993"
+  },
+  {
+   "value": 1.079625,
+   "what": "ratio American Samoa: 1993 / 1983"
+  },
+  {
+   "value": 0.15,
+   "what": "difference American Samoa: 1983 vs 1995"
+  },
+  {
+   "value": 1.036408,
+   "what": "ratio American Samoa: 1983 / 1995"
+  },
+  {
+   "value": 0.964871,
+   "what": "ratio American Samoa: 1995 / 1983"
+  },
+  {
+   "value": 0.05,
+   "what": "difference American Samoa: 1985 vs 1987"
+  },
+  {
+   "value": 0.988372,
+   "what": "ratio American Samoa: 1985 / 1987"
+  },
+  {
+   "value": 1.011765,
+   "what": "ratio American Samoa: 1987 / 1985"
+  },
+  {
+   "value": 0.16,
+   "what": "difference American Samoa: 1985 vs 1989"
+  },
+  {
+   "value": 0.963719,
+   "what": "ratio American Samoa: 1985 / 1989"
+  },
+  {
+   "value": 1.037647,
+   "what": "ratio American Samoa: 1989 / 1985"
+  },
+  {
+   "value": 0.28,
+   "what": "difference American Samoa: 1985 vs 1991"
+  },
+  {
+   "value": 0.93819,
+   "what": "ratio American Samoa: 1985 / 1991"
+  },
+  {
+   "value": 1.065882,
+   "what": "ratio American Samoa: 1991 / 1985"
+  },
+  {
+   "value": 0.36,
+   "what": "difference American Samoa: 1985 vs 1993"
+  },
+  {
+   "value": 0.921909,
+   "what": "ratio American Samoa: 1985 / 1993"
+  },
+  {
+   "value": 1.084706,
+   "what": "ratio American Samoa: 1993 / 1985"
+  },
+  {
+   "value": 0.13,
+   "what": "difference American Samoa: 1985 vs 1995"
+  },
+  {
+   "value": 1.031553,
+   "what": "ratio American Samoa: 1985 / 1995"
+  },
+  {
+   "value": 0.969412,
+   "what": "ratio American Samoa: 1995 / 1985"
+  },
+  {
+   "value": 0.11,
+   "what": "difference American Samoa: 1987 vs 1989"
+  },
+  {
+   "value": 0.975057,
+   "what": "ratio American Samoa: 1987 / 1989"
+  },
+  {
+   "value": 1.025581,
+   "what": "ratio American Samoa: 1989 / 1987"
+  },
+  {
+   "value": 0.23,
+   "what": "difference American Samoa: 1987 vs 1991"
+  },
+  {
+   "value": 0.949227,
+   "what": "ratio American Samoa: 1987 / 1991"
+  },
+  {
+   "value": 1.053488,
+   "what": "ratio American Samoa: 1991 / 1987"
+  },
+  {
+   "value": 0.31,
+   "what": "difference American Samoa: 1987 vs 1993"
+  },
+  {
+   "value": 0.932755,
+   "what": "ratio American Samoa: 1987 / 1993"
+  },
+  {
+   "value": 1.072093,
+   "what": "ratio American Samoa: 1993 / 1987"
+  },
+  {
+   "value": 0.18,
+   "what": "difference American Samoa: 1987 vs 1995"
+  },
+  {
+   "value": 1.043689,
+   "what": "ratio American Samoa: 1987 / 1995"
+  },
+  {
+   "value": 0.95814,
+   "what": "ratio American Samoa: 1995 / 1987"
+  },
+  {
+   "value": 0.12,
+   "what": "difference American Samoa: 1989 vs 1991"
+  },
+  {
+   "value": 0.97351,
+   "what": "ratio American Samoa: 1989 / 1991"
+  },
+  {
+   "value": 1.027211,
+   "what": "ratio American Samoa: 1991 / 1989"
+  },
+  {
+   "value": 0.2,
+   "what": "difference American Samoa: 1989 vs 1993"
+  },
+  {
+   "value": 0.956616,
+   "what": "ratio American Samoa: 1989 / 1993"
+  },
+  {
+   "value": 1.045351,
+   "what": "ratio American Samoa: 1993 / 1989"
+  },
+  {
+   "value": 0.29,
+   "what": "difference American Samoa: 1989 vs 1995"
+  },
+  {
+   "value": 1.070388,
+   "what": "ratio American Samoa: 1989 / 1995"
+  },
+  {
+   "value": 0.93424,
+   "what": "ratio American Samoa: 1995 / 1989"
+  },
+  {
+   "value": 0.08,
+   "what": "difference American Samoa: 1991 vs 1993"
+  },
+  {
+   "value": 0.982646,
+   "what": "ratio American Samoa: 1991 / 1993"
+  },
+  {
+   "value": 1.01766,
+   "what": "ratio American Samoa: 1993 / 1991"
+  },
+  {
+   "value": 0.41,
+   "what": "difference American Samoa: 1991 vs 1995"
+  },
+  {
+   "value": 1.099515,
+   "what": "ratio American Samoa: 1991 / 1995"
+  },
+  {
+   "value": 0.909492,
+   "what": "ratio American Samoa: 1995 / 1991"
+  },
+  {
+   "value": 0.49,
+   "what": "difference American Samoa: 1993 vs 1995"
+  },
+  {
+   "value": 1.118932,
+   "what": "ratio American Samoa: 1993 / 1995"
+  },
+  {
+   "value": 0.893709,
+   "what": "ratio American Samoa: 1995 / 1993"
+  },
+  {
+   "value": 0.09,
+   "what": "difference France: 1979 vs 1981"
+  },
+  {
+   "value": 0.953846,
+   "what": "ratio France: 1979 / 1981"
+  },
+  {
+   "value": 1.048387,
+   "what": "ratio France: 1981 / 1979"
+  },
+  {
+   "value": 0.07,
+   "what": "difference France: 1979 vs 1983"
+  },
+  {
+   "value": 1.039106,
+   "what": "ratio France: 1979 / 1983"
+  },
+  {
+   "value": 0.962366,
+   "what": "ratio France: 1983 / 1979"
+  },
+  {
+   "value": 0.04,
+   "what": "difference France: 1979 vs 1985"
+  },
+  {
+   "value": 1.021978,
+   "what": "ratio France: 1979 / 1985"
+  },
+  {
+   "value": 0.978495,
+   "what": "ratio France: 1985 / 1979"
+  },
+  {
+   "value": 0.06,
+   "what": "difference France: 1979 vs 1987"
+  },
+  {
+   "value": 1.033333,
+   "what": "ratio France: 1979 / 1987"
+  },
+  {
+   "value": 0.967742,
+   "what": "ratio France: 1987 / 1979"
+  },
+  {
+   "value": 0.07,
+   "what": "difference France: 1979 vs 1989"
+  },
+  {
+   "value": 1.039106,
+   "what": "ratio France: 1979 / 1989"
+  },
+  {
+   "value": 0.962366,
+   "what": "ratio France: 1989 / 1979"
+  },
+  {
+   "value": 0.09,
+   "what": "difference France: 1979 vs 1991"
+  },
+  {
+   "value": 1.050847,
+   "what": "ratio France: 1979 / 1991"
+  },
+  {
+   "value": 0.951613,
+   "what": "ratio France: 1991 / 1979"
+  },
+  {
+   "value": 0.2,
+   "what": "difference France: 1979 vs 1993"
+  },
+  {
+   "value": 1.120482,
+   "what": "ratio France: 1979 / 1993"
+  },
+  {
+   "value": 0.892473,
+   "what": "ratio France: 1993 / 1979"
+  },
+  {
+   "value": 0.14,
+   "what": "difference France: 1979 vs 1995"
+  },
+  {
+   "value": 1.081395,
+   "what": "ratio France: 1979 / 1995"
+  },
+  {
+   "value": 0.924731,
+   "what": "ratio France: 1995 / 1979"
+  },
+  {
+   "value": 0.16,
+   "what": "difference France: 1981 vs 1983"
+  },
+  {
+   "value": 1.089385,
+   "what": "ratio France: 1981 / 1983"
+  },
+  {
+   "value": 0.917949,
+   "what": "ratio France: 1983 / 1981"
+  },
+  {
+   "value": 0.13,
+   "what": "difference France: 1981 vs 1985"
+  },
+  {
+   "value": 1.071429,
+   "what": "ratio France: 1981 / 1985"
+  },
+  {
+   "value": 0.933333,
+   "what": "ratio France: 1985 / 1981"
+  },
+  {
+   "value": 0.15,
+   "what": "difference France: 1981 vs 1987"
+  },
+  {
+   "value": 1.083333,
+   "what": "ratio France: 1981 / 1987"
+  },
+  {
+   "value": 0.923077,
+   "what": "ratio France: 1987 / 1981"
+  },
+  {
+   "value": 0.16,
+   "what": "difference France: 1981 vs 1989"
+  },
+  {
+   "value": 1.089385,
+   "what": "ratio France: 1981 / 1989"
+  },
+  {
+   "value": 0.917949,
+   "what": "ratio France: 1989 / 1981"
+  },
+  {
+   "value": 0.18,
+   "what": "difference France: 1981 vs 1991"
+  },
+  {
+   "value": 1.101695,
+   "what": "ratio France: 1981 / 1991"
+  },
+  {
+   "value": 0.907692,
+   "what": "ratio France: 1991 / 1981"
+  },
+  {
+   "value": 0.29,
+   "what": "difference France: 1981 vs 1993"
+  },
+  {
+   "value": 1.174699,
+   "what": "ratio France: 1981 / 1993"
+  },
+  {
+   "value": 0.851282,
+   "what": "ratio France: 1993 / 1981"
+  },
+  {
+   "value": 0.23,
+   "what": "difference France: 1981 vs 1995"
+  },
+  {
+   "value": 1.133721,
+   "what": "ratio France: 1981 / 1995"
+  },
+  {
+   "value": 0.882051,
+   "what": "ratio France: 1995 / 1981"
+  },
+  {
+   "value": 0.03,
+   "what": "difference France: 1983 vs 1985"
+  },
+  {
+   "value": 0.983516,
+   "what": "ratio France: 1983 / 1985"
+  },
+  {
+   "value": 1.01676,
+   "what": "ratio France: 1985 / 1983"
+  },
+  {
+   "value": 0.01,
+   "what": "difference France: 1983 vs 1987"
+  },
+  {
+   "value": 0.994444,
+   "what": "ratio France: 1983 / 1987"
+  },
+  {
+   "value": 1.005587,
+   "what": "ratio France: 1987 / 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "difference France: 1983 vs 1989"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio France: 1983 / 1989"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio France: 1989 / 1983"
+  },
+  {
+   "value": 0.02,
+   "what": "difference France: 1983 vs 1991"
+  },
+  {
+   "value": 1.011299,
+   "what": "ratio France: 1983 / 1991"
+  },
+  {
+   "value": 0.988827,
+   "what": "ratio France: 1991 / 1983"
+  },
+  {
+   "value": 0.13,
+   "what": "difference France: 1983 vs 1993"
+  },
+  {
+   "value": 1.078313,
+   "what": "ratio France: 1983 / 1993"
+  },
+  {
+   "value": 0.927374,
+   "what": "ratio France: 1993 / 1983"
+  },
+  {
+   "value": 0.07,
+   "what": "difference France: 1983 vs 1995"
+  },
+  {
+   "value": 1.040698,
+   "what": "ratio France: 1983 / 1995"
+  },
+  {
+   "value": 0.960894,
+   "what": "ratio France: 1995 / 1983"
+  },
+  {
+   "value": 0.02,
+   "what": "difference France: 1985 vs 1987"
+  },
+  {
+   "value": 1.011111,
+   "what": "ratio France: 1985 / 1987"
+  },
+  {
+   "value": 0.989011,
+   "what": "ratio France: 1987 / 1985"
+  },
+  {
+   "value": 0.03,
+   "what": "difference France: 1985 vs 1989"
+  },
+  {
+   "value": 1.01676,
+   "what": "ratio France: 1985 / 1989"
+  },
+  {
+   "value": 0.983516,
+   "what": "ratio France: 1989 / 1985"
+  },
+  {
+   "value": 0.05,
+   "what": "difference France: 1985 vs 1991"
+  },
+  {
+   "value": 1.028249,
+   "what": "ratio France: 1985 / 1991"
+  },
+  {
+   "value": 0.972527,
+   "what": "ratio France: 1991 / 1985"
+  },
+  {
+   "value": 0.16,
+   "what": "difference France: 1985 vs 1993"
+  },
+  {
+   "value": 1.096386,
+   "what": "ratio France: 1985 / 1993"
+  },
+  {
+   "value": 0.912088,
+   "what": "ratio France: 1993 / 1985"
+  },
+  {
+   "value": 0.1,
+   "what": "difference France: 1985 vs 1995"
+  },
+  {
+   "value": 1.05814,
+   "what": "ratio France: 1985 / 1995"
+  },
+  {
+   "value": 0.945055,
+   "what": "ratio France: 1995 / 1985"
+  },
+  {
+   "value": 0.01,
+   "what": "difference France: 1987 vs 1989"
+  },
+  {
+   "value": 1.005587,
+   "what": "ratio France: 1987 / 1989"
+  },
+  {
+   "value": 0.994444,
+   "what": "ratio France: 1989 / 1987"
+  },
+  {
+   "value": 0.03,
+   "what": "difference France: 1987 vs 1991"
+  },
+  {
+   "value": 1.016949,
+   "what": "ratio France: 1987 / 1991"
+  },
+  {
+   "value": 0.983333,
+   "what": "ratio France: 1991 / 1987"
+  },
+  {
+   "value": 0.14,
+   "what": "difference France: 1987 vs 1993"
+  },
+  {
+   "value": 1.084337,
+   "what": "ratio France: 1987 / 1993"
+  },
+  {
+   "value": 0.922222,
+   "what": "ratio France: 1993 / 1987"
+  },
+  {
+   "value": 0.08,
+   "what": "difference France: 1987 vs 1995"
+  },
+  {
+   "value": 1.046512,
+   "what": "ratio France: 1987 / 1995"
+  },
+  {
+   "value": 0.955556,
+   "what": "ratio France: 1995 / 1987"
+  },
+  {
+   "value": 0.02,
+   "what": "difference France: 1989 vs 1991"
+  },
+  {
+   "value": 1.011299,
+   "what": "ratio France: 1989 / 1991"
+  },
+  {
+   "value": 0.988827,
+   "what": "ratio France: 1991 / 1989"
+  },
+  {
+   "value": 0.13,
+   "what": "difference France: 1989 vs 1993"
+  },
+  {
+   "value": 1.078313,
+   "what": "ratio France: 1989 / 1993"
+  },
+  {
+   "value": 0.927374,
+   "what": "ratio France: 1993 / 1989"
+  },
+  {
+   "value": 0.07,
+   "what": "difference France: 1989 vs 1995"
+  },
+  {
+   "value": 1.040698,
+   "what": "ratio France: 1989 / 1995"
+  },
+  {
+   "value": 0.960894,
+   "what": "ratio France: 1995 / 1989"
+  },
+  {
+   "value": 0.11,
+   "what": "difference France: 1991 vs 1993"
+  },
+  {
+   "value": 1.066265,
+   "what": "ratio France: 1991 / 1993"
+  },
+  {
+   "value": 0.937853,
+   "what": "ratio France: 1993 / 1991"
+  },
+  {
+   "value": 0.05,
+   "what": "difference France: 1991 vs 1995"
+  },
+  {
+   "value": 1.02907,
+   "what": "ratio France: 1991 / 1995"
+  },
+  {
+   "value": 0.971751,
+   "what": "ratio France: 1995 / 1991"
+  },
+  {
+   "value": 0.06,
+   "what": "difference France: 1993 vs 1995"
+  },
+  {
+   "value": 0.965116,
+   "what": "ratio France: 1993 / 1995"
+  },
+  {
+   "value": 1.036145,
+   "what": "ratio France: 1995 / 1993"
+  },
+  {
+   "value": 0.07,
+   "what": "difference Martinique: 1979 vs 1981"
+  },
+  {
+   "value": 1.03211,
+   "what": "ratio Martinique: 1979 / 1981"
+  },
+  {
+   "value": 0.968889,
+   "what": "ratio Martinique: 1981 / 1979"
+  },
+  {
+   "value": 0.11,
+   "what": "difference Martinique: 1979 vs 1983"
+  },
+  {
+   "value": 1.051402,
+   "what": "ratio Martinique: 1979 / 1983"
+  },
+  {
+   "value": 0.951111,
+   "what": "ratio Martinique: 1983 / 1979"
+  },
+  {
+   "value": 0.17,
+   "what": "difference Martinique: 1979 vs 1985"
+  },
+  {
+   "value": 1.081731,
+   "what": "ratio Martinique: 1979 / 1985"
+  },
+  {
+   "value": 0.924444,
+   "what": "ratio Martinique: 1985 / 1979"
+  },
+  {
+   "value": 0.17,
+   "what": "difference Martinique: 1979 vs 1987"
+  },
+  {
+   "value": 1.081731,
+   "what": "ratio Martinique: 1979 / 1987"
+  },
+  {
+   "value": 0.924444,
+   "what": "ratio Martinique: 1987 / 1979"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Martinique: 1979 vs 1989"
+  },
+  {
+   "value": 1.102941,
+   "what": "ratio Martinique: 1979 / 1989"
+  },
+  {
+   "value": 0.906667,
+   "what": "ratio Martinique: 1989 / 1979"
+  },
+  {
+   "value": 0.25,
+   "what": "difference Martinique: 1979 vs 1991"
+  },
+  {
+   "value": 1.125,
+   "what": "ratio Martinique: 1979 / 1991"
+  },
+  {
+   "value": 0.888889,
+   "what": "ratio Martinique: 1991 / 1979"
+  },
+  {
+   "value": 0.28,
+   "what": "difference Martinique: 1979 vs 1993"
+  },
+  {
+   "value": 1.142132,
+   "what": "ratio Martinique: 1979 / 1993"
+  },
+  {
+   "value": 0.875556,
+   "what": "ratio Martinique: 1993 / 1979"
+  },
+  {
+   "value": 0.33,
+   "what": "difference Martinique: 1979 vs 1995"
+  },
+  {
+   "value": 1.171875,
+   "what": "ratio Martinique: 1979 / 1995"
+  },
+  {
+   "value": 0.853333,
+   "what": "ratio Martinique: 1995 / 1979"
+  },
+  {
+   "value": 0.04,
+   "what": "difference Martinique: 1981 vs 1983"
+  },
+  {
+   "value": 1.018692,
+   "what": "ratio Martinique: 1981 / 1983"
+  },
+  {
+   "value": 0.981651,
+   "what": "ratio Martinique: 1983 / 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Martinique: 1981 vs 1985"
+  },
+  {
+   "value": 1.048077,
+   "what": "ratio Martinique: 1981 / 1985"
+  },
+  {
+   "value": 0.954128,
+   "what": "ratio Martinique: 1985 / 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Martinique: 1981 vs 1987"
+  },
+  {
+   "value": 1.048077,
+   "what": "ratio Martinique: 1981 / 1987"
+  },
+  {
+   "value": 0.954128,
+   "what": "ratio Martinique: 1987 / 1981"
+  },
+  {
+   "value": 0.14,
+   "what": "difference Martinique: 1981 vs 1989"
+  },
+  {
+   "value": 1.068627,
+   "what": "ratio Martinique: 1981 / 1989"
+  },
+  {
+   "value": 0.93578,
+   "what": "ratio Martinique: 1989 / 1981"
+  },
+  {
+   "value": 0.18,
+   "what": "difference Martinique: 1981 vs 1991"
+  },
+  {
+   "value": 1.09,
+   "what": "ratio Martinique: 1981 / 1991"
+  },
+  {
+   "value": 0.917431,
+   "what": "ratio Martinique: 1991 / 1981"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Martinique: 1981 vs 1993"
+  },
+  {
+   "value": 1.106599,
+   "what": "ratio Martinique: 1981 / 1993"
+  },
+  {
+   "value": 0.90367,
+   "what": "ratio Martinique: 1993 / 1981"
+  },
+  {
+   "value": 0.26,
+   "what": "difference Martinique: 1981 vs 1995"
+  },
+  {
+   "value": 1.135417,
+   "what": "ratio Martinique: 1981 / 1995"
+  },
+  {
+   "value": 0.880734,
+   "what": "ratio Martinique: 1995 / 1981"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Martinique: 1983 vs 1985"
+  },
+  {
+   "value": 1.028846,
+   "what": "ratio Martinique: 1983 / 1985"
+  },
+  {
+   "value": 0.971963,
+   "what": "ratio Martinique: 1985 / 1983"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Martinique: 1983 vs 1987"
+  },
+  {
+   "value": 1.028846,
+   "what": "ratio Martinique: 1983 / 1987"
+  },
+  {
+   "value": 0.971963,
+   "what": "ratio Martinique: 1987 / 1983"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Martinique: 1983 vs 1989"
+  },
+  {
+   "value": 1.04902,
+   "what": "ratio Martinique: 1983 / 1989"
+  },
+  {
+   "value": 0.953271,
+   "what": "ratio Martinique: 1989 / 1983"
+  },
+  {
+   "value": 0.14,
+   "what": "difference Martinique: 1983 vs 1991"
+  },
+  {
+   "value": 1.07,
+   "what": "ratio Martinique: 1983 / 1991"
+  },
+  {
+   "value": 0.934579,
+   "what": "ratio Martinique: 1991 / 1983"
+  },
+  {
+   "value": 0.17,
+   "what": "difference Martinique: 1983 vs 1993"
+  },
+  {
+   "value": 1.086294,
+   "what": "ratio Martinique: 1983 / 1993"
+  },
+  {
+   "value": 0.920561,
+   "what": "ratio Martinique: 1993 / 1983"
+  },
+  {
+   "value": 0.22,
+   "what": "difference Martinique: 1983 vs 1995"
+  },
+  {
+   "value": 1.114583,
+   "what": "ratio Martinique: 1983 / 1995"
+  },
+  {
+   "value": 0.897196,
+   "what": "ratio Martinique: 1995 / 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Martinique: 1985 vs 1987"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Martinique: 1985 / 1987"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Martinique: 1987 / 1985"
+  },
+  {
+   "value": 0.04,
+   "what": "difference Martinique: 1985 vs 1989"
+  },
+  {
+   "value": 1.019608,
+   "what": "ratio Martinique: 1985 / 1989"
+  },
+  {
+   "value": 0.980769,
+   "what": "ratio Martinique: 1989 / 1985"
+  },
+  {
+   "value": 0.08,
+   "what": "difference Martinique: 1985 vs 1991"
+  },
+  {
+   "value": 1.04,
+   "what": "ratio Martinique: 1985 / 1991"
+  },
+  {
+   "value": 0.961538,
+   "what": "ratio Martinique: 1991 / 1985"
+  },
+  {
+   "value": 0.11,
+   "what": "difference Martinique: 1985 vs 1993"
+  },
+  {
+   "value": 1.055838,
+   "what": "ratio Martinique: 1985 / 1993"
+  },
+  {
+   "value": 0.947115,
+   "what": "ratio Martinique: 1993 / 1985"
+  },
+  {
+   "value": 0.16,
+   "what": "difference Martinique: 1985 vs 1995"
+  },
+  {
+   "value": 1.083333,
+   "what": "ratio Martinique: 1985 / 1995"
+  },
+  {
+   "value": 0.923077,
+   "what": "ratio Martinique: 1995 / 1985"
+  },
+  {
+   "value": 0.04,
+   "what": "difference Martinique: 1987 vs 1989"
+  },
+  {
+   "value": 1.019608,
+   "what": "ratio Martinique: 1987 / 1989"
+  },
+  {
+   "value": 0.980769,
+   "what": "ratio Martinique: 1989 / 1987"
+  },
+  {
+   "value": 0.08,
+   "what": "difference Martinique: 1987 vs 1991"
+  },
+  {
+   "value": 1.04,
+   "what": "ratio Martinique: 1987 / 1991"
+  },
+  {
+   "value": 0.961538,
+   "what": "ratio Martinique: 1991 / 1987"
+  },
+  {
+   "value": 0.11,
+   "what": "difference Martinique: 1987 vs 1993"
+  },
+  {
+   "value": 1.055838,
+   "what": "ratio Martinique: 1987 / 1993"
+  },
+  {
+   "value": 0.947115,
+   "what": "ratio Martinique: 1993 / 1987"
+  },
+  {
+   "value": 0.16,
+   "what": "difference Martinique: 1987 vs 1995"
+  },
+  {
+   "value": 1.083333,
+   "what": "ratio Martinique: 1987 / 1995"
+  },
+  {
+   "value": 0.923077,
+   "what": "ratio Martinique: 1995 / 1987"
+  },
+  {
+   "value": 0.04,
+   "what": "difference Martinique: 1989 vs 1991"
+  },
+  {
+   "value": 1.02,
+   "what": "ratio Martinique: 1989 / 1991"
+  },
+  {
+   "value": 0.980392,
+   "what": "ratio Martinique: 1991 / 1989"
+  },
+  {
+   "value": 0.07,
+   "what": "difference Martinique: 1989 vs 1993"
+  },
+  {
+   "value": 1.035533,
+   "what": "ratio Martinique: 1989 / 1993"
+  },
+  {
+   "value": 0.965686,
+   "what": "ratio Martinique: 1993 / 1989"
+  },
+  {
+   "value": 0.12,
+   "what": "difference Martinique: 1989 vs 1995"
+  },
+  {
+   "value": 1.0625,
+   "what": "ratio Martinique: 1989 / 1995"
+  },
+  {
+   "value": 0.941176,
+   "what": "ratio Martinique: 1995 / 1989"
+  },
+  {
+   "value": 0.03,
+   "what": "difference Martinique: 1991 vs 1993"
+  },
+  {
+   "value": 1.015228,
+   "what": "ratio Martinique: 1991 / 1993"
+  },
+  {
+   "value": 0.985,
+   "what": "ratio Martinique: 1993 / 1991"
+  },
+  {
+   "value": 0.08,
+   "what": "difference Martinique: 1991 vs 1995"
+  },
+  {
+   "value": 1.041667,
+   "what": "ratio Martinique: 1991 / 1995"
+  },
+  {
+   "value": 0.96,
+   "what": "ratio Martinique: 1995 / 1991"
+  },
+  {
+   "value": 0.05,
+   "what": "difference Martinique: 1993 vs 1995"
+  },
+  {
+   "value": 1.026042,
+   "what": "ratio Martinique: 1993 / 1995"
+  },
+  {
+   "value": 0.974619,
+   "what": "ratio Martinique: 1995 / 1993"
+  },
+  {
+   "value": 0.01,
+   "what": "difference Senegal: 1979 vs 1981"
+  },
+  {
+   "value": 1.001374,
+   "what": "ratio Senegal: 1979 / 1981"
+  },
+  {
+   "value": 0.998628,
+   "what": "ratio Senegal: 1981 / 1979"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Senegal: 1979 vs 1983"
+  },
+  {
+   "value": 1.013908,
+   "what": "ratio Senegal: 1979 / 1983"
+  },
+  {
+   "value": 0.986283,
+   "what": "ratio Senegal: 1983 / 1979"
+  },
+  {
+   "value": 0.28,
+   "what": "difference Senegal: 1979 vs 1985"
+  },
+  {
+   "value": 1.039943,
+   "what": "ratio Senegal: 1979 / 1985"
+  },
+  {
+   "value": 0.961591,
+   "what": "ratio Senegal: 1985 / 1979"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Senegal: 1979 vs 1987"
+  },
+  {
+   "value": 1.073638,
+   "what": "ratio Senegal: 1979 / 1987"
+  },
+  {
+   "value": 0.931413,
+   "what": "ratio Senegal: 1987 / 1979"
+  },
+  {
+   "value": 0.81,
+   "what": "difference Senegal: 1979 vs 1989"
+  },
+  {
+   "value": 1.125,
+   "what": "ratio Senegal: 1979 / 1989"
+  },
+  {
+   "value": 0.888889,
+   "what": "ratio Senegal: 1989 / 1979"
+  },
+  {
+   "value": 1.02,
+   "what": "difference Senegal: 1979 vs 1991"
+  },
+  {
+   "value": 1.162679,
+   "what": "ratio Senegal: 1979 / 1991"
+  },
+  {
+   "value": 0.860082,
+   "what": "ratio Senegal: 1991 / 1979"
+  },
+  {
+   "value": 1.24,
+   "what": "difference Senegal: 1979 vs 1993"
+  },
+  {
+   "value": 1.204959,
+   "what": "ratio Senegal: 1979 / 1993"
+  },
+  {
+   "value": 0.829904,
+   "what": "ratio Senegal: 1993 / 1979"
+  },
+  {
+   "value": 1.47,
+   "what": "difference Senegal: 1979 vs 1995"
+  },
+  {
+   "value": 1.252577,
+   "what": "ratio Senegal: 1979 / 1995"
+  },
+  {
+   "value": 0.798354,
+   "what": "ratio Senegal: 1995 / 1979"
+  },
+  {
+   "value": 0.09,
+   "what": "difference Senegal: 1981 vs 1983"
+  },
+  {
+   "value": 1.012517,
+   "what": "ratio Senegal: 1981 / 1983"
+  },
+  {
+   "value": 0.987637,
+   "what": "ratio Senegal: 1983 / 1981"
+  },
+  {
+   "value": 0.27,
+   "what": "difference Senegal: 1981 vs 1985"
+  },
+  {
+   "value": 1.038516,
+   "what": "ratio Senegal: 1981 / 1985"
+  },
+  {
+   "value": 0.962912,
+   "what": "ratio Senegal: 1985 / 1981"
+  },
+  {
+   "value": 0.49,
+   "what": "difference Senegal: 1981 vs 1987"
+  },
+  {
+   "value": 1.072165,
+   "what": "ratio Senegal: 1981 / 1987"
+  },
+  {
+   "value": 0.932692,
+   "what": "ratio Senegal: 1987 / 1981"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Senegal: 1981 vs 1989"
+  },
+  {
+   "value": 1.123457,
+   "what": "ratio Senegal: 1981 / 1989"
+  },
+  {
+   "value": 0.89011,
+   "what": "ratio Senegal: 1989 / 1981"
+  },
+  {
+   "value": 1.01,
+   "what": "difference Senegal: 1981 vs 1991"
+  },
+  {
+   "value": 1.161085,
+   "what": "ratio Senegal: 1981 / 1991"
+  },
+  {
+   "value": 0.861264,
+   "what": "ratio Senegal: 1991 / 1981"
+  },
+  {
+   "value": 1.23,
+   "what": "difference Senegal: 1981 vs 1993"
+  },
+  {
+   "value": 1.203306,
+   "what": "ratio Senegal: 1981 / 1993"
+  },
+  {
+   "value": 0.831044,
+   "what": "ratio Senegal: 1993 / 1981"
+  },
+  {
+   "value": 1.46,
+   "what": "difference Senegal: 1981 vs 1995"
+  },
+  {
+   "value": 1.250859,
+   "what": "ratio Senegal: 1981 / 1995"
+  },
+  {
+   "value": 0.799451,
+   "what": "ratio Senegal: 1995 / 1981"
+  },
+  {
+   "value": 0.18,
+   "what": "difference Senegal: 1983 vs 1985"
+  },
+  {
+   "value": 1.025678,
+   "what": "ratio Senegal: 1983 / 1985"
+  },
+  {
+   "value": 0.974965,
+   "what": "ratio Senegal: 1985 / 1983"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Senegal: 1983 vs 1987"
+  },
+  {
+   "value": 1.05891,
+   "what": "ratio Senegal: 1983 / 1987"
+  },
+  {
+   "value": 0.944367,
+   "what": "ratio Senegal: 1987 / 1983"
+  },
+  {
+   "value": 0.71,
+   "what": "difference Senegal: 1983 vs 1989"
+  },
+  {
+   "value": 1.109568,
+   "what": "ratio Senegal: 1983 / 1989"
+  },
+  {
+   "value": 0.901252,
+   "what": "ratio Senegal: 1989 / 1983"
+  },
+  {
+   "value": 0.92,
+   "what": "difference Senegal: 1983 vs 1991"
+  },
+  {
+   "value": 1.14673,
+   "what": "ratio Senegal: 1983 / 1991"
+  },
+  {
+   "value": 0.872045,
+   "what": "ratio Senegal: 1991 / 1983"
+  },
+  {
+   "value": 1.14,
+   "what": "difference Senegal: 1983 vs 1993"
+  },
+  {
+   "value": 1.18843,
+   "what": "ratio Senegal: 1983 / 1993"
+  },
+  {
+   "value": 0.841446,
+   "what": "ratio Senegal: 1993 / 1983"
+  },
+  {
+   "value": 1.37,
+   "what": "difference Senegal: 1983 vs 1995"
+  },
+  {
+   "value": 1.235395,
+   "what": "ratio Senegal: 1983 / 1995"
+  },
+  {
+   "value": 0.809458,
+   "what": "ratio Senegal: 1995 / 1983"
+  },
+  {
+   "value": 0.22,
+   "what": "difference Senegal: 1985 vs 1987"
+  },
+  {
+   "value": 1.032401,
+   "what": "ratio Senegal: 1985 / 1987"
+  },
+  {
+   "value": 0.968616,
+   "what": "ratio Senegal: 1987 / 1985"
+  },
+  {
+   "value": 0.53,
+   "what": "difference Senegal: 1985 vs 1989"
+  },
+  {
+   "value": 1.08179,
+   "what": "ratio Senegal: 1985 / 1989"
+  },
+  {
+   "value": 0.924394,
+   "what": "ratio Senegal: 1989 / 1985"
+  },
+  {
+   "value": 0.74,
+   "what": "difference Senegal: 1985 vs 1991"
+  },
+  {
+   "value": 1.118022,
+   "what": "ratio Senegal: 1985 / 1991"
+  },
+  {
+   "value": 0.894437,
+   "what": "ratio Senegal: 1991 / 1985"
+  },
+  {
+   "value": 0.96,
+   "what": "difference Senegal: 1985 vs 1993"
+  },
+  {
+   "value": 1.158678,
+   "what": "ratio Senegal: 1985 / 1993"
+  },
+  {
+   "value": 0.863053,
+   "what": "ratio Senegal: 1993 / 1985"
+  },
+  {
+   "value": 1.19,
+   "what": "difference Senegal: 1985 vs 1995"
+  },
+  {
+   "value": 1.204467,
+   "what": "ratio Senegal: 1985 / 1995"
+  },
+  {
+   "value": 0.830243,
+   "what": "ratio Senegal: 1995 / 1985"
+  },
+  {
+   "value": 0.31,
+   "what": "difference Senegal: 1987 vs 1989"
+  },
+  {
+   "value": 1.04784,
+   "what": "ratio Senegal: 1987 / 1989"
+  },
+  {
+   "value": 0.954345,
+   "what": "ratio Senegal: 1989 / 1987"
+  },
+  {
+   "value": 0.52,
+   "what": "difference Senegal: 1987 vs 1991"
+  },
+  {
+   "value": 1.082935,
+   "what": "ratio Senegal: 1987 / 1991"
+  },
+  {
+   "value": 0.923417,
+   "what": "ratio Senegal: 1991 / 1987"
+  },
+  {
+   "value": 0.74,
+   "what": "difference Senegal: 1987 vs 1993"
+  },
+  {
+   "value": 1.122314,
+   "what": "ratio Senegal: 1987 / 1993"
+  },
+  {
+   "value": 0.891016,
+   "what": "ratio Senegal: 1993 / 1987"
+  },
+  {
+   "value": 0.97,
+   "what": "difference Senegal: 1987 vs 1995"
+  },
+  {
+   "value": 1.166667,
+   "what": "ratio Senegal: 1987 / 1995"
+  },
+  {
+   "value": 0.857143,
+   "what": "ratio Senegal: 1995 / 1987"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Senegal: 1989 vs 1991"
+  },
+  {
+   "value": 1.033493,
+   "what": "ratio Senegal: 1989 / 1991"
+  },
+  {
+   "value": 0.967593,
+   "what": "ratio Senegal: 1991 / 1989"
+  },
+  {
+   "value": 0.43,
+   "what": "difference Senegal: 1989 vs 1993"
+  },
+  {
+   "value": 1.071074,
+   "what": "ratio Senegal: 1989 / 1993"
+  },
+  {
+   "value": 0.933642,
+   "what": "ratio Senegal: 1993 / 1989"
+  },
+  {
+   "value": 0.66,
+   "what": "difference Senegal: 1989 vs 1995"
+  },
+  {
+   "value": 1.113402,
+   "what": "ratio Senegal: 1989 / 1995"
+  },
+  {
+   "value": 0.898148,
+   "what": "ratio Senegal: 1995 / 1989"
+  },
+  {
+   "value": 0.22,
+   "what": "difference Senegal: 1991 vs 1993"
+  },
+  {
+   "value": 1.036364,
+   "what": "ratio Senegal: 1991 / 1993"
+  },
+  {
+   "value": 0.964912,
+   "what": "ratio Senegal: 1993 / 1991"
+  },
+  {
+   "value": 0.45,
+   "what": "difference Senegal: 1991 vs 1995"
+  },
+  {
+   "value": 1.07732,
+   "what": "ratio Senegal: 1991 / 1995"
+  },
+  {
+   "value": 0.92823,
+   "what": "ratio Senegal: 1995 / 1991"
+  },
+  {
+   "value": 0.23,
+   "what": "difference Senegal: 1993 vs 1995"
+  },
+  {
+   "value": 1.039519,
+   "what": "ratio Senegal: 1993 / 1995"
+  },
+  {
+   "value": 0.961983,
+   "what": "ratio Senegal: 1995 / 1993"
+  },
+  {
+   "value": 0.11,
+   "what": "difference Solomon Islands: 1979 vs 1981"
+  },
+  {
+   "value": 1.016393,
+   "what": "ratio Solomon Islands: 1979 / 1981"
+  },
+  {
+   "value": 0.983871,
+   "what": "ratio Solomon Islands: 1981 / 1979"
+  },
+  {
+   "value": 0.25,
+   "what": "difference Solomon Islands: 1979 vs 1983"
+  },
+  {
+   "value": 1.038052,
+   "what": "ratio Solomon Islands: 1979 / 1983"
+  },
+  {
+   "value": 0.963343,
+   "what": "ratio Solomon Islands: 1983 / 1979"
+  },
+  {
+   "value": 0.44,
+   "what": "difference Solomon Islands: 1979 vs 1985"
+  },
+  {
+   "value": 1.068966,
+   "what": "ratio Solomon Islands: 1979 / 1985"
+  },
+  {
+   "value": 0.935484,
+   "what": "ratio Solomon Islands: 1985 / 1979"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Solomon Islands: 1979 vs 1987"
+  },
+  {
+   "value": 1.114379,
+   "what": "ratio Solomon Islands: 1979 / 1987"
+  },
+  {
+   "value": 0.897361,
+   "what": "ratio Solomon Islands: 1987 / 1979"
+  },
+  {
+   "value": 0.95,
+   "what": "difference Solomon Islands: 1979 vs 1989"
+  },
+  {
+   "value": 1.16184,
+   "what": "ratio Solomon Islands: 1979 / 1989"
+  },
+  {
+   "value": 0.860704,
+   "what": "ratio Solomon Islands: 1989 / 1979"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Solomon Islands: 1979 vs 1991"
+  },
+  {
+   "value": 1.213523,
+   "what": "ratio Solomon Islands: 1979 / 1991"
+  },
+  {
+   "value": 0.824047,
+   "what": "ratio Solomon Islands: 1991 / 1979"
+  },
+  {
+   "value": 1.37,
+   "what": "difference Solomon Islands: 1979 vs 1993"
+  },
+  {
+   "value": 1.251376,
+   "what": "ratio Solomon Islands: 1979 / 1993"
+  },
+  {
+   "value": 0.79912,
+   "what": "ratio Solomon Islands: 1993 / 1979"
+  },
+  {
+   "value": 1.49,
+   "what": "difference Solomon Islands: 1979 vs 1995"
+  },
+  {
+   "value": 1.27955,
+   "what": "ratio Solomon Islands: 1979 / 1995"
+  },
+  {
+   "value": 0.781525,
+   "what": "ratio Solomon Islands: 1995 / 1979"
+  },
+  {
+   "value": 0.14,
+   "what": "difference Solomon Islands: 1981 vs 1983"
+  },
+  {
+   "value": 1.021309,
+   "what": "ratio Solomon Islands: 1981 / 1983"
+  },
+  {
+   "value": 0.979136,
+   "what": "ratio Solomon Islands: 1983 / 1981"
+  },
+  {
+   "value": 0.33,
+   "what": "difference Solomon Islands: 1981 vs 1985"
+  },
+  {
+   "value": 1.051724,
+   "what": "ratio Solomon Islands: 1981 / 1985"
+  },
+  {
+   "value": 0.95082,
+   "what": "ratio Solomon Islands: 1985 / 1981"
+  },
+  {
+   "value": 0.59,
+   "what": "difference Solomon Islands: 1981 vs 1987"
+  },
+  {
+   "value": 1.096405,
+   "what": "ratio Solomon Islands: 1981 / 1987"
+  },
+  {
+   "value": 0.912072,
+   "what": "ratio Solomon Islands: 1987 / 1981"
+  },
+  {
+   "value": 0.84,
+   "what": "difference Solomon Islands: 1981 vs 1989"
+  },
+  {
+   "value": 1.143101,
+   "what": "ratio Solomon Islands: 1981 / 1989"
+  },
+  {
+   "value": 0.874814,
+   "what": "ratio Solomon Islands: 1989 / 1981"
+  },
+  {
+   "value": 1.09,
+   "what": "difference Solomon Islands: 1981 vs 1991"
+  },
+  {
+   "value": 1.19395,
+   "what": "ratio Solomon Islands: 1981 / 1991"
+  },
+  {
+   "value": 0.837556,
+   "what": "ratio Solomon Islands: 1991 / 1981"
+  },
+  {
+   "value": 1.26,
+   "what": "difference Solomon Islands: 1981 vs 1993"
+  },
+  {
+   "value": 1.231193,
+   "what": "ratio Solomon Islands: 1981 / 1993"
+  },
+  {
+   "value": 0.812221,
+   "what": "ratio Solomon Islands: 1993 / 1981"
+  },
+  {
+   "value": 1.38,
+   "what": "difference Solomon Islands: 1981 vs 1995"
+  },
+  {
+   "value": 1.258912,
+   "what": "ratio Solomon Islands: 1981 / 1995"
+  },
+  {
+   "value": 0.794337,
+   "what": "ratio Solomon Islands: 1995 / 1981"
+  },
+  {
+   "value": 0.19,
+   "what": "difference Solomon Islands: 1983 vs 1985"
+  },
+  {
+   "value": 1.029781,
+   "what": "ratio Solomon Islands: 1983 / 1985"
+  },
+  {
+   "value": 0.971081,
+   "what": "ratio Solomon Islands: 1985 / 1983"
+  },
+  {
+   "value": 0.45,
+   "what": "difference Solomon Islands: 1983 vs 1987"
+  },
+  {
+   "value": 1.073529,
+   "what": "ratio Solomon Islands: 1983 / 1987"
+  },
+  {
+   "value": 0.931507,
+   "what": "ratio Solomon Islands: 1987 / 1983"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Solomon Islands: 1983 vs 1989"
+  },
+  {
+   "value": 1.11925,
+   "what": "ratio Solomon Islands: 1983 / 1989"
+  },
+  {
+   "value": 0.893455,
+   "what": "ratio Solomon Islands: 1989 / 1983"
+  },
+  {
+   "value": 0.95,
+   "what": "difference Solomon Islands: 1983 vs 1991"
+  },
+  {
+   "value": 1.169039,
+   "what": "ratio Solomon Islands: 1983 / 1991"
+  },
+  {
+   "value": 0.855403,
+   "what": "ratio Solomon Islands: 1991 / 1983"
+  },
+  {
+   "value": 1.12,
+   "what": "difference Solomon Islands: 1983 vs 1993"
+  },
+  {
+   "value": 1.205505,
+   "what": "ratio Solomon Islands: 1983 / 1993"
+  },
+  {
+   "value": 0.829528,
+   "what": "ratio Solomon Islands: 1993 / 1983"
+  },
+  {
+   "value": 1.24,
+   "what": "difference Solomon Islands: 1983 vs 1995"
+  },
+  {
+   "value": 1.232645,
+   "what": "ratio Solomon Islands: 1983 / 1995"
+  },
+  {
+   "value": 0.811263,
+   "what": "ratio Solomon Islands: 1995 / 1983"
+  },
+  {
+   "value": 0.26,
+   "what": "difference Solomon Islands: 1985 vs 1987"
+  },
+  {
+   "value": 1.042484,
+   "what": "ratio Solomon Islands: 1985 / 1987"
+  },
+  {
+   "value": 0.959248,
+   "what": "ratio Solomon Islands: 1987 / 1985"
+  },
+  {
+   "value": 0.51,
+   "what": "difference Solomon Islands: 1985 vs 1989"
+  },
+  {
+   "value": 1.086882,
+   "what": "ratio Solomon Islands: 1985 / 1989"
+  },
+  {
+   "value": 0.920063,
+   "what": "ratio Solomon Islands: 1989 / 1985"
+  },
+  {
+   "value": 0.76,
+   "what": "difference Solomon Islands: 1985 vs 1991"
+  },
+  {
+   "value": 1.135231,
+   "what": "ratio Solomon Islands: 1985 / 1991"
+  },
+  {
+   "value": 0.880878,
+   "what": "ratio Solomon Islands: 1991 / 1985"
+  },
+  {
+   "value": 0.93,
+   "what": "difference Solomon Islands: 1985 vs 1993"
+  },
+  {
+   "value": 1.170642,
+   "what": "ratio Solomon Islands: 1985 / 1993"
+  },
+  {
+   "value": 0.854232,
+   "what": "ratio Solomon Islands: 1993 / 1985"
+  },
+  {
+   "value": 1.05,
+   "what": "difference Solomon Islands: 1985 vs 1995"
+  },
+  {
+   "value": 1.196998,
+   "what": "ratio Solomon Islands: 1985 / 1995"
+  },
+  {
+   "value": 0.835423,
+   "what": "ratio Solomon Islands: 1995 / 1985"
+  },
+  {
+   "value": 0.25,
+   "what": "difference Solomon Islands: 1987 vs 1989"
+  },
+  {
+   "value": 1.042589,
+   "what": "ratio Solomon Islands: 1987 / 1989"
+  },
+  {
+   "value": 0.95915,
+   "what": "ratio Solomon Islands: 1989 / 1987"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Solomon Islands: 1987 vs 1991"
+  },
+  {
+   "value": 1.088968,
+   "what": "ratio Solomon Islands: 1987 / 1991"
+  },
+  {
+   "value": 0.918301,
+   "what": "ratio Solomon Islands: 1991 / 1987"
+  },
+  {
+   "value": 0.67,
+   "what": "difference Solomon Islands: 1987 vs 1993"
+  },
+  {
+   "value": 1.122936,
+   "what": "ratio Solomon Islands: 1987 / 1993"
+  },
+  {
+   "value": 0.890523,
+   "what": "ratio Solomon Islands: 1993 / 1987"
+  },
+  {
+   "value": 0.79,
+   "what": "difference Solomon Islands: 1987 vs 1995"
+  },
+  {
+   "value": 1.148218,
+   "what": "ratio Solomon Islands: 1987 / 1995"
+  },
+  {
+   "value": 0.870915,
+   "what": "ratio Solomon Islands: 1995 / 1987"
+  },
+  {
+   "value": 0.25,
+   "what": "difference Solomon Islands: 1989 vs 1991"
+  },
+  {
+   "value": 1.044484,
+   "what": "ratio Solomon Islands: 1989 / 1991"
+  },
+  {
+   "value": 0.957411,
+   "what": "ratio Solomon Islands: 1991 / 1989"
+  },
+  {
+   "value": 0.42,
+   "what": "difference Solomon Islands: 1989 vs 1993"
+  },
+  {
+   "value": 1.077064,
+   "what": "ratio Solomon Islands: 1989 / 1993"
+  },
+  {
+   "value": 0.92845,
+   "what": "ratio Solomon Islands: 1993 / 1989"
+  },
+  {
+   "value": 0.54,
+   "what": "difference Solomon Islands: 1989 vs 1995"
+  },
+  {
+   "value": 1.101313,
+   "what": "ratio Solomon Islands: 1989 / 1995"
+  },
+  {
+   "value": 0.908007,
+   "what": "ratio Solomon Islands: 1995 / 1989"
+  },
+  {
+   "value": 0.17,
+   "what": "difference Solomon Islands: 1991 vs 1993"
+  },
+  {
+   "value": 1.031193,
+   "what": "ratio Solomon Islands: 1991 / 1993"
+  },
+  {
+   "value": 0.969751,
+   "what": "ratio Solomon Islands: 1993 / 1991"
+  },
+  {
+   "value": 0.29,
+   "what": "difference Solomon Islands: 1991 vs 1995"
+  },
+  {
+   "value": 1.054409,
+   "what": "ratio Solomon Islands: 1991 / 1995"
+  },
+  {
+   "value": 0.948399,
+   "what": "ratio Solomon Islands: 1995 / 1991"
+  },
+  {
+   "value": 0.12,
+   "what": "difference Solomon Islands: 1993 vs 1995"
+  },
+  {
+   "value": 1.022514,
+   "what": "ratio Solomon Islands: 1993 / 1995"
+  },
+  {
+   "value": 0.977982,
+   "what": "ratio Solomon Islands: 1995 / 1993"
+  },
+  {
+   "value": 2.9,
+   "what": "difference at 1979: American Samoa vs France"
+  },
+  {
+   "value": 2.51,
+   "what": "difference at 1979: American Samoa vs Martinique"
+  },
+  {
+   "value": 2.53,
+   "what": "difference at 1979: American Samoa vs Senegal"
+  },
+  {
+   "value": 2.06,
+   "what": "difference at 1979: American Samoa vs Solomon Islands"
+  },
+  {
+   "value": 0.39,
+   "what": "difference at 1979: France vs Martinique"
+  },
+  {
+   "value": 5.43,
+   "what": "difference at 1979: France vs Senegal"
+  },
+  {
+   "value": 4.96,
+   "what": "difference at 1979: France vs Solomon Islands"
+  },
+  {
+   "value": 5.04,
+   "what": "difference at 1979: Martinique vs Senegal"
+  },
+  {
+   "value": 4.57,
+   "what": "difference at 1979: Martinique vs Solomon Islands"
+  },
+  {
+   "value": 0.47,
+   "what": "difference at 1979: Senegal vs Solomon Islands"
+  },
+  {
+   "value": 2.55,
+   "what": "difference at 1981: American Samoa vs France"
+  },
+  {
+   "value": 2.32,
+   "what": "difference at 1981: American Samoa vs Martinique"
+  },
+  {
+   "value": 2.78,
+   "what": "difference at 1981: American Samoa vs Senegal"
+  },
+  {
+   "value": 2.21,
+   "what": "difference at 1981: American Samoa vs Solomon Islands"
+  },
+  {
+   "value": 0.23,
+   "what": "difference at 1981: France vs Martinique"
+  },
+  {
+   "value": 5.33,
+   "what": "difference at 1981: France vs Senegal"
+  },
+  {
+   "value": 4.76,
+   "what": "difference at 1981: France vs Solomon Islands"
+  },
+  {
+   "value": 5.1,
+   "what": "difference at 1981: Martinique vs Senegal"
+  },
+  {
+   "value": 4.53,
+   "what": "difference at 1981: Martinique vs Solomon Islands"
+  },
+  {
+   "value": 0.57,
+   "what": "difference at 1981: Senegal vs Solomon Islands"
+  },
+  {
+   "value": 2.48,
+   "what": "difference at 1983: American Samoa vs France"
+  },
+  {
+   "value": 2.13,
+   "what": "difference at 1983: American Samoa vs Martinique"
+  },
+  {
+   "value": 2.92,
+   "what": "difference at 1983: American Samoa vs Senegal"
+  },
+  {
+   "value": 2.3,
+   "what": "difference at 1983: American Samoa vs Solomon Islands"
+  },
+  {
+   "value": 0.35,
+   "what": "difference at 1983: France vs Martinique"
+  },
+  {
+   "value": 5.4,
+   "what": "difference at 1983: France vs Senegal"
+  },
+  {
+   "value": 4.78,
+   "what": "difference at 1983: France vs Solomon Islands"
+  },
+  {
+   "value": 5.05,
+   "what": "difference at 1983: Martinique vs Senegal"
+  },
+  {
+   "value": 4.43,
+   "what": "difference at 1983: Martinique vs Solomon Islands"
+  },
+  {
+   "value": 0.62,
+   "what": "difference at 1983: Senegal vs Solomon Islands"
+  },
+  {
+   "value": 2.43,
+   "what": "difference at 1985: American Samoa vs France"
+  },
+  {
+   "value": 2.17,
+   "what": "difference at 1985: American Samoa vs Martinique"
+  },
+  {
+   "value": 2.76,
+   "what": "difference at 1985: American Samoa vs Senegal"
+  },
+  {
+   "value": 2.13,
+   "what": "difference at 1985: American Samoa vs Solomon Islands"
+  },
+  {
+   "value": 0.26,
+   "what": "difference at 1985: France vs Martinique"
+  },
+  {
+   "value": 5.19,
+   "what": "difference at 1985: France vs Senegal"
+  },
+  {
+   "value": 4.56,
+   "what": "difference at 1985: France vs Solomon Islands"
+  },
+  {
+   "value": 4.93,
+   "what": "difference at 1985: Martinique vs Senegal"
+  },
+  {
+   "value": 4.3,
+   "what": "difference at 1985: Martinique vs Solomon Islands"
+  },
+  {
+   "value": 0.63,
+   "what": "difference at 1985: Senegal vs Solomon Islands"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at 1987: American Samoa vs France"
+  },
+  {
+   "value": 2.22,
+   "what": "difference at 1987: American Samoa vs Martinique"
+  },
+  {
+   "value": 2.49,
+   "what": "difference at 1987: American Samoa vs Senegal"
+  },
+  {
+   "value": 1.82,
+   "what": "difference at 1987: American Samoa vs Solomon Islands"
+  },
+  {
+   "value": 0.28,
+   "what": "difference at 1987: France vs Martinique"
+  },
+  {
+   "value": 4.99,
+   "what": "difference at 1987: France vs Senegal"
+  },
+  {
+   "value": 4.32,
+   "what": "difference at 1987: France vs Solomon Islands"
+  },
+  {
+   "value": 4.71,
+   "what": "difference at 1987: Martinique vs Senegal"
+  },
+  {
+   "value": 4.04,
+   "what": "difference at 1987: Martinique vs Solomon Islands"
+  },
+  {
+   "value": 0.67,
+   "what": "difference at 1987: Senegal vs Solomon Islands"
+  },
+  {
+   "value": 2.62,
+   "what": "difference at 1989: American Samoa vs France"
+  },
+  {
+   "value": 2.37,
+   "what": "difference at 1989: American Samoa vs Martinique"
+  },
+  {
+   "value": 2.07,
+   "what": "difference at 1989: American Samoa vs Senegal"
+  },
+  {
+   "value": 1.46,
+   "what": "difference at 1989: American Samoa vs Solomon Islands"
+  },
+  {
+   "value": 0.25,
+   "what": "difference at 1989: France vs Martinique"
+  },
+  {
+   "value": 4.69,
+   "what": "difference at 1989: France vs Senegal"
+  },
+  {
+   "value": 4.08,
+   "what": "difference at 1989: France vs Solomon Islands"
+  },
+  {
+   "value": 4.44,
+   "what": "difference at 1989: Martinique vs Senegal"
+  },
+  {
+   "value": 3.83,
+   "what": "difference at 1989: Martinique vs Solomon Islands"
+  },
+  {
+   "value": 0.61,
+   "what": "difference at 1989: Senegal vs Solomon Islands"
+  },
+  {
+   "value": 2.76,
+   "what": "difference at 1991: American Samoa vs France"
+  },
+  {
+   "value": 2.53,
+   "what": "difference at 1991: American Samoa vs Martinique"
+  },
+  {
+   "value": 1.74,
+   "what": "difference at 1991: American Samoa vs Senegal"
+  },
+  {
+   "value": 1.09,
+   "what": "difference at 1991: American Samoa vs Solomon Islands"
+  },
+  {
+   "value": 0.23,
+   "what": "difference at 1991: France vs Martinique"
+  },
+  {
+   "value": 4.5,
+   "what": "difference at 1991: France vs Senegal"
+  },
+  {
+   "value": 3.85,
+   "what": "difference at 1991: France vs Solomon Islands"
+  },
+  {
+   "value": 4.27,
+   "what": "difference at 1991: Martinique vs Senegal"
+  },
+  {
+   "value": 3.62,
+   "what": "difference at 1991: Martinique vs Solomon Islands"
+  },
+  {
+   "value": 0.65,
+   "what": "difference at 1991: Senegal vs Solomon Islands"
+  },
+  {
+   "value": 2.95,
+   "what": "difference at 1993: American Samoa vs France"
+  },
+  {
+   "value": 2.64,
+   "what": "difference at 1993: American Samoa vs Martinique"
+  },
+  {
+   "value": 1.44,
+   "what": "difference at 1993: American Samoa vs Senegal"
+  },
+  {
+   "value": 0.84,
+   "what": "difference at 1993: American Samoa vs Solomon Islands"
+  },
+  {
+   "value": 0.31,
+   "what": "difference at 1993: France vs Martinique"
+  },
+  {
+   "value": 4.39,
+   "what": "difference at 1993: France vs Senegal"
+  },
+  {
+   "value": 3.79,
+   "what": "difference at 1993: France vs Solomon Islands"
+  },
+  {
+   "value": 4.08,
+   "what": "difference at 1993: Martinique vs Senegal"
+  },
+  {
+   "value": 3.48,
+   "what": "difference at 1993: Martinique vs Solomon Islands"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 1993: Senegal vs Solomon Islands"
+  },
+  {
+   "value": 2.4,
+   "what": "difference at 1995: American Samoa vs France"
+  },
+  {
+   "value": 2.2,
+   "what": "difference at 1995: American Samoa vs Martinique"
+  },
+  {
+   "value": 1.7,
+   "what": "difference at 1995: American Samoa vs Senegal"
+  },
+  {
+   "value": 1.21,
+   "what": "difference at 1995: American Samoa vs Solomon Islands"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at 1995: France vs Martinique"
+  },
+  {
+   "value": 4.1,
+   "what": "difference at 1995: France vs Senegal"
+  },
+  {
+   "value": 3.61,
+   "what": "difference at 1995: France vs Solomon Islands"
+  },
+  {
+   "value": 3.9,
+   "what": "difference at 1995: Martinique vs Senegal"
+  },
+  {
+   "value": 3.41,
+   "what": "difference at 1995: Martinique vs Solomon Islands"
+  },
+  {
+   "value": 0.49,
+   "what": "difference at 1995: Senegal vs Solomon Islands"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1979",
+   "1981",
+   "1983",
+   "1985",
+   "1987",
+   "1989",
+   "1991",
+   "1993",
+   "1995"
+  ],
+  "series": [
+   "American Samoa",
+   "France",
+   "Martinique",
+   "Senegal",
+   "Solomon Islands"
+  ]
+ }
+}

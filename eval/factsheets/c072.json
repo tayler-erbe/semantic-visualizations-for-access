@@ -1,0 +1,3715 @@
+{
+ "id": "c072",
+ "type": "line",
+ "complexity": "5+",
+ "unit": "million tonnes",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Annual CO2 emissions, 5 countries, 1975-2010",
+ "x_label": "Year",
+ "y_label": "Annual CO2 emissions (million tonnes)",
+ "values": [
+  {
+   "x": "1975",
+   "series": "Democratic Republic of Congo",
+   "value": 3.1
+  },
+  {
+   "x": "1980",
+   "series": "Democratic Republic of Congo",
+   "value": 3.3
+  },
+  {
+   "x": "1985",
+   "series": "Democratic Republic of Congo",
+   "value": 3.4
+  },
+  {
+   "x": "1990",
+   "series": "Democratic Republic of Congo",
+   "value": 4.3
+  },
+  {
+   "x": "1995",
+   "series": "Democratic Republic of Congo",
+   "value": 3.1
+  },
+  {
+   "x": "2000",
+   "series": "Democratic Republic of Congo",
+   "value": 1.7
+  },
+  {
+   "x": "2005",
+   "series": "Democratic Republic of Congo",
+   "value": 2.3
+  },
+  {
+   "x": "2010",
+   "series": "Democratic Republic of Congo",
+   "value": 2.7
+  },
+  {
+   "x": "1975",
+   "series": "Israel",
+   "value": 19.3
+  },
+  {
+   "x": "1980",
+   "series": "Israel",
+   "value": 21.4
+  },
+  {
+   "x": "1985",
+   "series": "Israel",
+   "value": 25.2
+  },
+  {
+   "x": "1990",
+   "series": "Israel",
+   "value": 36.5
+  },
+  {
+   "x": "1995",
+   "series": "Israel",
+   "value": 50.9
+  },
+  {
+   "x": "2000",
+   "series": "Israel",
+   "value": 61.2
+  },
+  {
+   "x": "2005",
+   "series": "Israel",
+   "value": 58.4
+  },
+  {
+   "x": "2010",
+   "series": "Israel",
+   "value": 69.3
+  },
+  {
+   "x": "1975",
+   "series": "Mauritania",
+   "value": 0.5
+  },
+  {
+   "x": "1980",
+   "series": "Mauritania",
+   "value": 0.6
+  },
+  {
+   "x": "1985",
+   "series": "Mauritania",
+   "value": 0.6
+  },
+  {
+   "x": "1990",
+   "series": "Mauritania",
+   "value": 0.9
+  },
+  {
+   "x": "1995",
+   "series": "Mauritania",
+   "value": 1.0
+  },
+  {
+   "x": "2000",
+   "series": "Mauritania",
+   "value": 1.1
+  },
+  {
+   "x": "2005",
+   "series": "Mauritania",
+   "value": 1.4
+  },
+  {
+   "x": "2010",
+   "series": "Mauritania",
+   "value": 2.1
+  },
+  {
+   "x": "1975",
+   "series": "Montserrat",
+   "value": 0.0
+  },
+  {
+   "x": "1980",
+   "series": "Montserrat",
+   "value": 0.0
+  },
+  {
+   "x": "1985",
+   "series": "Montserrat",
+   "value": 0.0
+  },
+  {
+   "x": "1990",
+   "series": "Montserrat",
+   "value": 0.0
+  },
+  {
+   "x": "1995",
+   "series": "Montserrat",
+   "value": 0.0
+  },
+  {
+   "x": "2000",
+   "series": "Montserrat",
+   "value": 0.0
+  },
+  {
+   "x": "2005",
+   "series": "Montserrat",
+   "value": 0.0
+  },
+  {
+   "x": "2010",
+   "series": "Montserrat",
+   "value": 0.1
+  },
+  {
+   "x": "1975",
+   "series": "Ukraine",
+   "value": 567.3
+  },
+  {
+   "x": "1980",
+   "series": "Ukraine",
+   "value": 660.1
+  },
+  {
+   "x": "1985",
+   "series": "Ukraine",
+   "value": 729.6
+  },
+  {
+   "x": "1990",
+   "series": "Ukraine",
+   "value": 706.5
+  },
+  {
+   "x": "1995",
+   "series": "Ukraine",
+   "value": 390.2
+  },
+  {
+   "x": "2000",
+   "series": "Ukraine",
+   "value": 285.7
+  },
+  {
+   "x": "2005",
+   "series": "Ukraine",
+   "value": 313.5
+  },
+  {
+   "x": "2010",
+   "series": "Ukraine",
+   "value": 294.4
+  }
+ ],
+ "series": {
+  "Democratic Republic of Congo": {
+   "first": {
+    "at": "1975",
+    "value": 3.1
+   },
+   "last": {
+    "at": "2010",
+    "value": 2.7
+   },
+   "change": -0.3999999999999999,
+   "direction": "down",
+   "pct_change": -12.90322580645161,
+   "max": {
+    "at": "1990",
+    "value": 4.3
+   },
+   "min": {
+    "at": "2000",
+    "value": 1.7
+   },
+   "mean": 2.9875,
+   "largest_step": {
+    "from": "1995",
+    "to": "2000",
+    "change": -1.4000000000000001
+   },
+   "steps": [
+    {
+     "from": "1975",
+     "to": "1980",
+     "change": 0.19999999999999973,
+     "direction": "up"
+    },
+    {
+     "from": "1980",
+     "to": "1985",
+     "change": 0.10000000000000009,
+     "direction": "up"
+    },
+    {
+     "from": "1985",
+     "to": "1990",
+     "change": 0.8999999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "1990",
+     "to": "1995",
+     "change": -1.1999999999999997,
+     "direction": "down"
+    },
+    {
+     "from": "1995",
+     "to": "2000",
+     "change": -1.4000000000000001,
+     "direction": "down"
+    },
+    {
+     "from": "2000",
+     "to": "2005",
+     "change": 0.5999999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": 0.40000000000000036,
+     "direction": "up"
+    }
+   ]
+  },
+  "Israel": {
+   "first": {
+    "at": "1975",
+    "value": 19.3
+   },
+   "last": {
+    "at": "2010",
+    "value": 69.3
+   },
+   "change": 50.0,
+   "direction": "up",
+   "pct_change": 259.0673575129534,
+   "max": {
+    "at": "2010",
+    "value": 69.3
+   },
+   "min": {
+    "at": "1975",
+    "value": 19.3
+   },
+   "mean": 42.775,
+   "largest_step": {
+    "from": "1990",
+    "to": "1995",
+    "change": 14.399999999999999
+   },
+   "steps": [
+    {
+     "from": "1975",
+     "to": "1980",
+     "change": 2.099999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "1980",
+     "to": "1985",
+     "change": 3.8000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "1985",
+     "to": "1990",
+     "change": 11.3,
+     "direction": "up"
+    },
+    {
+     "from": "1990",
+     "to": "1995",
+     "change": 14.399999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "2000",
+     "change": 10.300000000000004,
+     "direction": "up"
+    },
+    {
+     "from": "2000",
+     "to": "2005",
+     "change": -2.8000000000000043,
+     "direction": "down"
+    },
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": 10.899999999999999,
+     "direction": "up"
+    }
+   ]
+  },
+  "Mauritania": {
+   "first": {
+    "at": "1975",
+    "value": 0.5
+   },
+   "last": {
+    "at": "2010",
+    "value": 2.1
+   },
+   "change": 1.6,
+   "direction": "up",
+   "pct_change": 320.0,
+   "max": {
+    "at": "2010",
+    "value": 2.1
+   },
+   "min": {
+    "at": "1975",
+    "value": 0.5
+   },
+   "mean": 1.025,
+   "largest_step": {
+    "from": "2005",
+    "to": "2010",
+    "change": 0.7000000000000002
+   },
+   "steps": [
+    {
+     "from": "1975",
+     "to": "1980",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "1980",
+     "to": "1985",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1985",
+     "to": "1990",
+     "change": 0.30000000000000004,
+     "direction": "up"
+    },
+    {
+     "from": "1990",
+     "to": "1995",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "2000",
+     "change": 0.10000000000000009,
+     "direction": "up"
+    },
+    {
+     "from": "2000",
+     "to": "2005",
+     "change": 0.2999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": 0.7000000000000002,
+     "direction": "up"
+    }
+   ]
+  },
+  "Montserrat": {
+   "first": {
+    "at": "1975",
+    "value": 0.0
+   },
+   "last": {
+    "at": "2010",
+    "value": 0.1
+   },
+   "change": 0.1,
+   "direction": "up",
+   "pct_change": null,
+   "max": {
+    "at": "2010",
+    "value": 0.1
+   },
+   "min": {
+    "at": "1975",
+    "value": 0.0
+   },
+   "mean": 0.0125,
+   "largest_step": {
+    "from": "2005",
+    "to": "2010",
+    "change": 0.1
+   },
+   "steps": [
+    {
+     "from": "1975",
+     "to": "1980",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1980",
+     "to": "1985",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1985",
+     "to": "1990",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1990",
+     "to": "1995",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1995",
+     "to": "2000",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2000",
+     "to": "2005",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": 0.1,
+     "direction": "up"
+    }
+   ]
+  },
+  "Ukraine": {
+   "first": {
+    "at": "1975",
+    "value": 567.3
+   },
+   "last": {
+    "at": "2010",
+    "value": 294.4
+   },
+   "change": -272.9,
+   "direction": "down",
+   "pct_change": -48.105059051648155,
+   "max": {
+    "at": "1985",
+    "value": 729.6
+   },
+   "min": {
+    "at": "2000",
+    "value": 285.7
+   },
+   "mean": 493.4125,
+   "largest_step": {
+    "from": "1990",
+    "to": "1995",
+    "change": -316.3
+   },
+   "steps": [
+    {
+     "from": "1975",
+     "to": "1980",
+     "change": 92.80000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "1980",
+     "to": "1985",
+     "change": 69.5,
+     "direction": "up"
+    },
+    {
+     "from": "1985",
+     "to": "1990",
+     "change": -23.100000000000023,
+     "direction": "down"
+    },
+    {
+     "from": "1990",
+     "to": "1995",
+     "change": -316.3,
+     "direction": "down"
+    },
+    {
+     "from": "1995",
+     "to": "2000",
+     "change": -104.5,
+     "direction": "down"
+    },
+    {
+     "from": "2000",
+     "to": "2005",
+     "change": 27.80000000000001,
+     "direction": "up"
+    },
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": -19.100000000000023,
+     "direction": "down"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1975": {
+   "max": {
+    "series": "Ukraine",
+    "value": 567.3
+   },
+   "min": {
+    "series": "Montserrat",
+    "value": 0.0
+   }
+  },
+  "1980": {
+   "max": {
+    "series": "Ukraine",
+    "value": 660.1
+   },
+   "min": {
+    "series": "Montserrat",
+    "value": 0.0
+   }
+  },
+  "1985": {
+   "max": {
+    "series": "Ukraine",
+    "value": 729.6
+   },
+   "min": {
+    "series": "Montserrat",
+    "value": 0.0
+   }
+  },
+  "1990": {
+   "max": {
+    "series": "Ukraine",
+    "value": 706.5
+   },
+   "min": {
+    "series": "Montserrat",
+    "value": 0.0
+   }
+  },
+  "1995": {
+   "max": {
+    "series": "Ukraine",
+    "value": 390.2
+   },
+   "min": {
+    "series": "Montserrat",
+    "value": 0.0
+   }
+  },
+  "2000": {
+   "max": {
+    "series": "Ukraine",
+    "value": 285.7
+   },
+   "min": {
+    "series": "Montserrat",
+    "value": 0.0
+   }
+  },
+  "2005": {
+   "max": {
+    "series": "Ukraine",
+    "value": 313.5
+   },
+   "min": {
+    "series": "Montserrat",
+    "value": 0.0
+   }
+  },
+  "2010": {
+   "max": {
+    "series": "Ukraine",
+    "value": 294.4
+   },
+   "min": {
+    "series": "Montserrat",
+    "value": 0.1
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1985",
+   "series": "Ukraine",
+   "value": 729.6
+  },
+  "min": {
+   "x": "1975",
+   "series": "Montserrat",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 3.1,
+   "what": "value Democratic Republic of Congo at 1975"
+  },
+  {
+   "value": 3.3,
+   "what": "value Democratic Republic of Congo at 1980"
+  },
+  {
+   "value": 3.4,
+   "what": "value Democratic Republic of Congo at 1985"
+  },
+  {
+   "value": 4.3,
+   "what": "value Democratic Republic of Congo at 1990"
+  },
+  {
+   "value": 3.1,
+   "what": "value Democratic Republic of Congo at 1995"
+  },
+  {
+   "value": 1.7,
+   "what": "value Democratic Republic of Congo at 2000"
+  },
+  {
+   "value": 2.3,
+   "what": "value Democratic Republic of Congo at 2005"
+  },
+  {
+   "value": 2.7,
+   "what": "value Democratic Republic of Congo at 2010"
+  },
+  {
+   "value": 19.3,
+   "what": "value Israel at 1975"
+  },
+  {
+   "value": 21.4,
+   "what": "value Israel at 1980"
+  },
+  {
+   "value": 25.2,
+   "what": "value Israel at 1985"
+  },
+  {
+   "value": 36.5,
+   "what": "value Israel at 1990"
+  },
+  {
+   "value": 50.9,
+   "what": "value Israel at 1995"
+  },
+  {
+   "value": 61.2,
+   "what": "value Israel at 2000"
+  },
+  {
+   "value": 58.4,
+   "what": "value Israel at 2005"
+  },
+  {
+   "value": 69.3,
+   "what": "value Israel at 2010"
+  },
+  {
+   "value": 0.5,
+   "what": "value Mauritania at 1975"
+  },
+  {
+   "value": 0.6,
+   "what": "value Mauritania at 1980"
+  },
+  {
+   "value": 0.6,
+   "what": "value Mauritania at 1985"
+  },
+  {
+   "value": 0.9,
+   "what": "value Mauritania at 1990"
+  },
+  {
+   "value": 1.0,
+   "what": "value Mauritania at 1995"
+  },
+  {
+   "value": 1.1,
+   "what": "value Mauritania at 2000"
+  },
+  {
+   "value": 1.4,
+   "what": "value Mauritania at 2005"
+  },
+  {
+   "value": 2.1,
+   "what": "value Mauritania at 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "value Montserrat at 1975"
+  },
+  {
+   "value": 0.0,
+   "what": "value Montserrat at 1980"
+  },
+  {
+   "value": 0.0,
+   "what": "value Montserrat at 1985"
+  },
+  {
+   "value": 0.0,
+   "what": "value Montserrat at 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "value Montserrat at 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "value Montserrat at 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "value Montserrat at 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "value Montserrat at 2010"
+  },
+  {
+   "value": 567.3,
+   "what": "value Ukraine at 1975"
+  },
+  {
+   "value": 660.1,
+   "what": "value Ukraine at 1980"
+  },
+  {
+   "value": 729.6,
+   "what": "value Ukraine at 1985"
+  },
+  {
+   "value": 706.5,
+   "what": "value Ukraine at 1990"
+  },
+  {
+   "value": 390.2,
+   "what": "value Ukraine at 1995"
+  },
+  {
+   "value": 285.7,
+   "what": "value Ukraine at 2000"
+  },
+  {
+   "value": 313.5,
+   "what": "value Ukraine at 2005"
+  },
+  {
+   "value": 294.4,
+   "what": "value Ukraine at 2010"
+  },
+  {
+   "value": 0.4,
+   "what": "change Democratic Republic of Congo 1975 to 2010"
+  },
+  {
+   "value": 2.9875,
+   "what": "mean Democratic Republic of Congo"
+  },
+  {
+   "value": 12.903226,
+   "what": "percent change Democratic Republic of Congo"
+  },
+  {
+   "value": 0.2,
+   "what": "change Democratic Republic of Congo 1975 to 1980"
+  },
+  {
+   "value": 6.451613,
+   "what": "percent change Democratic Republic of Congo 1975 to 1980"
+  },
+  {
+   "value": 0.3,
+   "what": "change Democratic Republic of Congo 1975 to 1985"
+  },
+  {
+   "value": 9.677419,
+   "what": "percent change Democratic Republic of Congo 1975 to 1985"
+  },
+  {
+   "value": 1.2,
+   "what": "change Democratic Republic of Congo 1975 to 1990"
+  },
+  {
+   "value": 38.709677,
+   "what": "percent change Democratic Republic of Congo 1975 to 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "change Democratic Republic of Congo 1975 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Democratic Republic of Congo 1975 to 1995"
+  },
+  {
+   "value": 1.4,
+   "what": "change Democratic Republic of Congo 1975 to 2000"
+  },
+  {
+   "value": 45.16129,
+   "what": "percent change Democratic Republic of Congo 1975 to 2000"
+  },
+  {
+   "value": 0.8,
+   "what": "change Democratic Republic of Congo 1975 to 2005"
+  },
+  {
+   "value": 25.806452,
+   "what": "percent change Democratic Republic of Congo 1975 to 2005"
+  },
+  {
+   "value": 0.4,
+   "what": "change Democratic Republic of Congo 1975 to 2010"
+  },
+  {
+   "value": 12.903226,
+   "what": "percent change Democratic Republic of Congo 1975 to 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "change Democratic Republic of Congo 1980 to 1985"
+  },
+  {
+   "value": 3.030303,
+   "what": "percent change Democratic Republic of Congo 1980 to 1985"
+  },
+  {
+   "value": 1.0,
+   "what": "change Democratic Republic of Congo 1980 to 1990"
+  },
+  {
+   "value": 30.30303,
+   "what": "percent change Democratic Republic of Congo 1980 to 1990"
+  },
+  {
+   "value": 0.2,
+   "what": "change Democratic Republic of Congo 1980 to 1995"
+  },
+  {
+   "value": 6.060606,
+   "what": "percent change Democratic Republic of Congo 1980 to 1995"
+  },
+  {
+   "value": 1.6,
+   "what": "change Democratic Republic of Congo 1980 to 2000"
+  },
+  {
+   "value": 48.484848,
+   "what": "percent change Democratic Republic of Congo 1980 to 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "change Democratic Republic of Congo 1980 to 2005"
+  },
+  {
+   "value": 30.30303,
+   "what": "percent change Democratic Republic of Congo 1980 to 2005"
+  },
+  {
+   "value": 0.6,
+   "what": "change Democratic Republic of Congo 1980 to 2010"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Democratic Republic of Congo 1980 to 2010"
+  },
+  {
+   "value": 0.9,
+   "what": "change Democratic Republic of Congo 1985 to 1990"
+  },
+  {
+   "value": 26.470588,
+   "what": "percent change Democratic Republic of Congo 1985 to 1990"
+  },
+  {
+   "value": 0.3,
+   "what": "change Democratic Republic of Congo 1985 to 1995"
+  },
+  {
+   "value": 8.823529,
+   "what": "percent change Democratic Republic of Congo 1985 to 1995"
+  },
+  {
+   "value": 1.7,
+   "what": "change Democratic Republic of Congo 1985 to 2000"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Democratic Republic of Congo 1985 to 2000"
+  },
+  {
+   "value": 1.1,
+   "what": "change Democratic Republic of Congo 1985 to 2005"
+  },
+  {
+   "value": 32.352941,
+   "what": "percent change Democratic Republic of Congo 1985 to 2005"
+  },
+  {
+   "value": 0.7,
+   "what": "change Democratic Republic of Congo 1985 to 2010"
+  },
+  {
+   "value": 20.588235,
+   "what": "percent change Democratic Republic of Congo 1985 to 2010"
+  },
+  {
+   "value": 1.2,
+   "what": "change Democratic Republic of Congo 1990 to 1995"
+  },
+  {
+   "value": 27.906977,
+   "what": "percent change Democratic Republic of Congo 1990 to 1995"
+  },
+  {
+   "value": 2.6,
+   "what": "change Democratic Republic of Congo 1990 to 2000"
+  },
+  {
+   "value": 60.465116,
+   "what": "percent change Democratic Republic of Congo 1990 to 2000"
+  },
+  {
+   "value": 2.0,
+   "what": "change Democratic Republic of Congo 1990 to 2005"
+  },
+  {
+   "value": 46.511628,
+   "what": "percent change Democratic Republic of Congo 1990 to 2005"
+  },
+  {
+   "value": 1.6,
+   "what": "change Democratic Republic of Congo 1990 to 2010"
+  },
+  {
+   "value": 37.209302,
+   "what": "percent change Democratic Republic of Congo 1990 to 2010"
+  },
+  {
+   "value": 1.4,
+   "what": "change Democratic Republic of Congo 1995 to 2000"
+  },
+  {
+   "value": 45.16129,
+   "what": "percent change Democratic Republic of Congo 1995 to 2000"
+  },
+  {
+   "value": 0.8,
+   "what": "change Democratic Republic of Congo 1995 to 2005"
+  },
+  {
+   "value": 25.806452,
+   "what": "percent change Democratic Republic of Congo 1995 to 2005"
+  },
+  {
+   "value": 0.4,
+   "what": "change Democratic Republic of Congo 1995 to 2010"
+  },
+  {
+   "value": 12.903226,
+   "what": "percent change Democratic Republic of Congo 1995 to 2010"
+  },
+  {
+   "value": 0.6,
+   "what": "change Democratic Republic of Congo 2000 to 2005"
+  },
+  {
+   "value": 35.294118,
+   "what": "percent change Democratic Republic of Congo 2000 to 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "change Democratic Republic of Congo 2000 to 2010"
+  },
+  {
+   "value": 58.823529,
+   "what": "percent change Democratic Republic of Congo 2000 to 2010"
+  },
+  {
+   "value": 0.4,
+   "what": "change Democratic Republic of Congo 2005 to 2010"
+  },
+  {
+   "value": 17.391304,
+   "what": "percent change Democratic Republic of Congo 2005 to 2010"
+  },
+  {
+   "value": 50.0,
+   "what": "change Israel 1975 to 2010"
+  },
+  {
+   "value": 42.775,
+   "what": "mean Israel"
+  },
+  {
+   "value": 259.067358,
+   "what": "percent change Israel"
+  },
+  {
+   "value": 2.1,
+   "what": "change Israel 1975 to 1980"
+  },
+  {
+   "value": 10.880829,
+   "what": "percent change Israel 1975 to 1980"
+  },
+  {
+   "value": 5.9,
+   "what": "change Israel 1975 to 1985"
+  },
+  {
+   "value": 30.569948,
+   "what": "percent change Israel 1975 to 1985"
+  },
+  {
+   "value": 17.2,
+   "what": "change Israel 1975 to 1990"
+  },
+  {
+   "value": 89.119171,
+   "what": "percent change Israel 1975 to 1990"
+  },
+  {
+   "value": 31.6,
+   "what": "change Israel 1975 to 1995"
+  },
+  {
+   "value": 163.73057,
+   "what": "percent change Israel 1975 to 1995"
+  },
+  {
+   "value": 41.9,
+   "what": "change Israel 1975 to 2000"
+  },
+  {
+   "value": 217.098446,
+   "what": "percent change Israel 1975 to 2000"
+  },
+  {
+   "value": 39.1,
+   "what": "change Israel 1975 to 2005"
+  },
+  {
+   "value": 202.590674,
+   "what": "percent change Israel 1975 to 2005"
+  },
+  {
+   "value": 50.0,
+   "what": "change Israel 1975 to 2010"
+  },
+  {
+   "value": 259.067358,
+   "what": "percent change Israel 1975 to 2010"
+  },
+  {
+   "value": 3.8,
+   "what": "change Israel 1980 to 1985"
+  },
+  {
+   "value": 17.757009,
+   "what": "percent change Israel 1980 to 1985"
+  },
+  {
+   "value": 15.1,
+   "what": "change Israel 1980 to 1990"
+  },
+  {
+   "value": 70.560748,
+   "what": "percent change Israel 1980 to 1990"
+  },
+  {
+   "value": 29.5,
+   "what": "change Israel 1980 to 1995"
+  },
+  {
+   "value": 137.850467,
+   "what": "percent change Israel 1980 to 1995"
+  },
+  {
+   "value": 39.8,
+   "what": "change Israel 1980 to 2000"
+  },
+  {
+   "value": 185.981308,
+   "what": "percent change Israel 1980 to 2000"
+  },
+  {
+   "value": 37.0,
+   "what": "change Israel 1980 to 2005"
+  },
+  {
+   "value": 172.897196,
+   "what": "percent change Israel 1980 to 2005"
+  },
+  {
+   "value": 47.9,
+   "what": "change Israel 1980 to 2010"
+  },
+  {
+   "value": 223.831776,
+   "what": "percent change Israel 1980 to 2010"
+  },
+  {
+   "value": 11.3,
+   "what": "change Israel 1985 to 1990"
+  },
+  {
+   "value": 44.84127,
+   "what": "percent change Israel 1985 to 1990"
+  },
+  {
+   "value": 25.7,
+   "what": "change Israel 1985 to 1995"
+  },
+  {
+   "value": 101.984127,
+   "what": "percent change Israel 1985 to 1995"
+  },
+  {
+   "value": 36.0,
+   "what": "change Israel 1985 to 2000"
+  },
+  {
+   "value": 142.857143,
+   "what": "percent change Israel 1985 to 2000"
+  },
+  {
+   "value": 33.2,
+   "what": "change Israel 1985 to 2005"
+  },
+  {
+   "value": 131.746032,
+   "what": "percent change Israel 1985 to 2005"
+  },
+  {
+   "value": 44.1,
+   "what": "change Israel 1985 to 2010"
+  },
+  {
+   "value": 175.0,
+   "what": "percent change Israel 1985 to 2010"
+  },
+  {
+   "value": 14.4,
+   "what": "change Israel 1990 to 1995"
+  },
+  {
+   "value": 39.452055,
+   "what": "percent change Israel 1990 to 1995"
+  },
+  {
+   "value": 24.7,
+   "what": "change Israel 1990 to 2000"
+  },
+  {
+   "value": 67.671233,
+   "what": "percent change Israel 1990 to 2000"
+  },
+  {
+   "value": 21.9,
+   "what": "change Israel 1990 to 2005"
+  },
+  {
+   "value": 60.0,
+   "what": "percent change Israel 1990 to 2005"
+  },
+  {
+   "value": 32.8,
+   "what": "change Israel 1990 to 2010"
+  },
+  {
+   "value": 89.863014,
+   "what": "percent change Israel 1990 to 2010"
+  },
+  {
+   "value": 10.3,
+   "what": "change Israel 1995 to 2000"
+  },
+  {
+   "value": 20.235756,
+   "what": "percent change Israel 1995 to 2000"
+  },
+  {
+   "value": 7.5,
+   "what": "change Israel 1995 to 2005"
+  },
+  {
+   "value": 14.734774,
+   "what": "percent change Israel 1995 to 2005"
+  },
+  {
+   "value": 18.4,
+   "what": "change Israel 1995 to 2010"
+  },
+  {
+   "value": 36.149312,
+   "what": "percent change Israel 1995 to 2010"
+  },
+  {
+   "value": 2.8,
+   "what": "change Israel 2000 to 2005"
+  },
+  {
+   "value": 4.575163,
+   "what": "percent change Israel 2000 to 2005"
+  },
+  {
+   "value": 8.1,
+   "what": "change Israel 2000 to 2010"
+  },
+  {
+   "value": 13.235294,
+   "what": "percent change Israel 2000 to 2010"
+  },
+  {
+   "value": 10.9,
+   "what": "change Israel 2005 to 2010"
+  },
+  {
+   "value": 18.664384,
+   "what": "percent change Israel 2005 to 2010"
+  },
+  {
+   "value": 1.6,
+   "what": "change Mauritania 1975 to 2010"
+  },
+  {
+   "value": 1.025,
+   "what": "mean Mauritania"
+  },
+  {
+   "value": 320.0,
+   "what": "percent change Mauritania"
+  },
+  {
+   "value": 0.1,
+   "what": "change Mauritania 1975 to 1980"
+  },
+  {
+   "value": 20.0,
+   "what": "percent change Mauritania 1975 to 1980"
+  },
+  {
+   "value": 0.1,
+   "what": "change Mauritania 1975 to 1985"
+  },
+  {
+   "value": 20.0,
+   "what": "percent change Mauritania 1975 to 1985"
+  },
+  {
+   "value": 0.4,
+   "what": "change Mauritania 1975 to 1990"
+  },
+  {
+   "value": 80.0,
+   "what": "percent change Mauritania 1975 to 1990"
+  },
+  {
+   "value": 0.5,
+   "what": "change Mauritania 1975 to 1995"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Mauritania 1975 to 1995"
+  },
+  {
+   "value": 0.6,
+   "what": "change Mauritania 1975 to 2000"
+  },
+  {
+   "value": 120.0,
+   "what": "percent change Mauritania 1975 to 2000"
+  },
+  {
+   "value": 0.9,
+   "what": "change Mauritania 1975 to 2005"
+  },
+  {
+   "value": 180.0,
+   "what": "percent change Mauritania 1975 to 2005"
+  },
+  {
+   "value": 1.6,
+   "what": "change Mauritania 1975 to 2010"
+  },
+  {
+   "value": 320.0,
+   "what": "percent change Mauritania 1975 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Mauritania 1980 to 1985"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Mauritania 1980 to 1985"
+  },
+  {
+   "value": 0.3,
+   "what": "change Mauritania 1980 to 1990"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Mauritania 1980 to 1990"
+  },
+  {
+   "value": 0.4,
+   "what": "change Mauritania 1980 to 1995"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change Mauritania 1980 to 1995"
+  },
+  {
+   "value": 0.5,
+   "what": "change Mauritania 1980 to 2000"
+  },
+  {
+   "value": 83.333333,
+   "what": "percent change Mauritania 1980 to 2000"
+  },
+  {
+   "value": 0.8,
+   "what": "change Mauritania 1980 to 2005"
+  },
+  {
+   "value": 133.333333,
+   "what": "percent change Mauritania 1980 to 2005"
+  },
+  {
+   "value": 1.5,
+   "what": "change Mauritania 1980 to 2010"
+  },
+  {
+   "value": 250.0,
+   "what": "percent change Mauritania 1980 to 2010"
+  },
+  {
+   "value": 0.3,
+   "what": "change Mauritania 1985 to 1990"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Mauritania 1985 to 1990"
+  },
+  {
+   "value": 0.4,
+   "what": "change Mauritania 1985 to 1995"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change Mauritania 1985 to 1995"
+  },
+  {
+   "value": 0.5,
+   "what": "change Mauritania 1985 to 2000"
+  },
+  {
+   "value": 83.333333,
+   "what": "percent change Mauritania 1985 to 2000"
+  },
+  {
+   "value": 0.8,
+   "what": "change Mauritania 1985 to 2005"
+  },
+  {
+   "value": 133.333333,
+   "what": "percent change Mauritania 1985 to 2005"
+  },
+  {
+   "value": 1.5,
+   "what": "change Mauritania 1985 to 2010"
+  },
+  {
+   "value": 250.0,
+   "what": "percent change Mauritania 1985 to 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "change Mauritania 1990 to 1995"
+  },
+  {
+   "value": 11.111111,
+   "what": "percent change Mauritania 1990 to 1995"
+  },
+  {
+   "value": 0.2,
+   "what": "change Mauritania 1990 to 2000"
+  },
+  {
+   "value": 22.222222,
+   "what": "percent change Mauritania 1990 to 2000"
+  },
+  {
+   "value": 0.5,
+   "what": "change Mauritania 1990 to 2005"
+  },
+  {
+   "value": 55.555556,
+   "what": "percent change Mauritania 1990 to 2005"
+  },
+  {
+   "value": 1.2,
+   "what": "change Mauritania 1990 to 2010"
+  },
+  {
+   "value": 133.333333,
+   "what": "percent change Mauritania 1990 to 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "change Mauritania 1995 to 2000"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Mauritania 1995 to 2000"
+  },
+  {
+   "value": 0.4,
+   "what": "change Mauritania 1995 to 2005"
+  },
+  {
+   "value": 40.0,
+   "what": "percent change Mauritania 1995 to 2005"
+  },
+  {
+   "value": 1.1,
+   "what": "change Mauritania 1995 to 2010"
+  },
+  {
+   "value": 110.0,
+   "what": "percent change Mauritania 1995 to 2010"
+  },
+  {
+   "value": 0.3,
+   "what": "change Mauritania 2000 to 2005"
+  },
+  {
+   "value": 27.272727,
+   "what": "percent change Mauritania 2000 to 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "change Mauritania 2000 to 2010"
+  },
+  {
+   "value": 90.909091,
+   "what": "percent change Mauritania 2000 to 2010"
+  },
+  {
+   "value": 0.7,
+   "what": "change Mauritania 2005 to 2010"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Mauritania 2005 to 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "change Montserrat 1975 to 2010"
+  },
+  {
+   "value": 0.0125,
+   "what": "mean Montserrat"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1975 to 1980"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1975 to 1985"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1975 to 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1975 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1975 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1975 to 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "change Montserrat 1975 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1980 to 1985"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1980 to 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1980 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1980 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1980 to 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "change Montserrat 1980 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1985 to 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1985 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1985 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1985 to 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "change Montserrat 1985 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1990 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1990 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1990 to 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "change Montserrat 1990 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1995 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 1995 to 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "change Montserrat 1995 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 2000 to 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "change Montserrat 2000 to 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "change Montserrat 2005 to 2010"
+  },
+  {
+   "value": 272.9,
+   "what": "change Ukraine 1975 to 2010"
+  },
+  {
+   "value": 493.4125,
+   "what": "mean Ukraine"
+  },
+  {
+   "value": 48.105059,
+   "what": "percent change Ukraine"
+  },
+  {
+   "value": 92.8,
+   "what": "change Ukraine 1975 to 1980"
+  },
+  {
+   "value": 16.358188,
+   "what": "percent change Ukraine 1975 to 1980"
+  },
+  {
+   "value": 162.3,
+   "what": "change Ukraine 1975 to 1985"
+  },
+  {
+   "value": 28.609201,
+   "what": "percent change Ukraine 1975 to 1985"
+  },
+  {
+   "value": 139.2,
+   "what": "change Ukraine 1975 to 1990"
+  },
+  {
+   "value": 24.537282,
+   "what": "percent change Ukraine 1975 to 1990"
+  },
+  {
+   "value": 177.1,
+   "what": "change Ukraine 1975 to 1995"
+  },
+  {
+   "value": 31.21805,
+   "what": "percent change Ukraine 1975 to 1995"
+  },
+  {
+   "value": 281.6,
+   "what": "change Ukraine 1975 to 2000"
+  },
+  {
+   "value": 49.638639,
+   "what": "percent change Ukraine 1975 to 2000"
+  },
+  {
+   "value": 253.8,
+   "what": "change Ukraine 1975 to 2005"
+  },
+  {
+   "value": 44.738234,
+   "what": "percent change Ukraine 1975 to 2005"
+  },
+  {
+   "value": 272.9,
+   "what": "change Ukraine 1975 to 2010"
+  },
+  {
+   "value": 48.105059,
+   "what": "percent change Ukraine 1975 to 2010"
+  },
+  {
+   "value": 69.5,
+   "what": "change Ukraine 1980 to 1985"
+  },
+  {
+   "value": 10.528708,
+   "what": "percent change Ukraine 1980 to 1985"
+  },
+  {
+   "value": 46.4,
+   "what": "change Ukraine 1980 to 1990"
+  },
+  {
+   "value": 7.029238,
+   "what": "percent change Ukraine 1980 to 1990"
+  },
+  {
+   "value": 269.9,
+   "what": "change Ukraine 1980 to 1995"
+  },
+  {
+   "value": 40.887744,
+   "what": "percent change Ukraine 1980 to 1995"
+  },
+  {
+   "value": 374.4,
+   "what": "change Ukraine 1980 to 2000"
+  },
+  {
+   "value": 56.718679,
+   "what": "percent change Ukraine 1980 to 2000"
+  },
+  {
+   "value": 346.6,
+   "what": "change Ukraine 1980 to 2005"
+  },
+  {
+   "value": 52.507196,
+   "what": "percent change Ukraine 1980 to 2005"
+  },
+  {
+   "value": 365.7,
+   "what": "change Ukraine 1980 to 2010"
+  },
+  {
+   "value": 55.400697,
+   "what": "percent change Ukraine 1980 to 2010"
+  },
+  {
+   "value": 23.1,
+   "what": "change Ukraine 1985 to 1990"
+  },
+  {
+   "value": 3.166118,
+   "what": "percent change Ukraine 1985 to 1990"
+  },
+  {
+   "value": 339.4,
+   "what": "change Ukraine 1985 to 1995"
+  },
+  {
+   "value": 46.51864,
+   "what": "percent change Ukraine 1985 to 1995"
+  },
+  {
+   "value": 443.9,
+   "what": "change Ukraine 1985 to 2000"
+  },
+  {
+   "value": 60.841557,
+   "what": "percent change Ukraine 1985 to 2000"
+  },
+  {
+   "value": 416.1,
+   "what": "change Ukraine 1985 to 2005"
+  },
+  {
+   "value": 57.03125,
+   "what": "percent change Ukraine 1985 to 2005"
+  },
+  {
+   "value": 435.2,
+   "what": "change Ukraine 1985 to 2010"
+  },
+  {
+   "value": 59.649123,
+   "what": "percent change Ukraine 1985 to 2010"
+  },
+  {
+   "value": 316.3,
+   "what": "change Ukraine 1990 to 1995"
+  },
+  {
+   "value": 44.769993,
+   "what": "percent change Ukraine 1990 to 1995"
+  },
+  {
+   "value": 420.8,
+   "what": "change Ukraine 1990 to 2000"
+  },
+  {
+   "value": 59.561217,
+   "what": "percent change Ukraine 1990 to 2000"
+  },
+  {
+   "value": 393.0,
+   "what": "change Ukraine 1990 to 2005"
+  },
+  {
+   "value": 55.626327,
+   "what": "percent change Ukraine 1990 to 2005"
+  },
+  {
+   "value": 412.1,
+   "what": "change Ukraine 1990 to 2010"
+  },
+  {
+   "value": 58.329795,
+   "what": "percent change Ukraine 1990 to 2010"
+  },
+  {
+   "value": 104.5,
+   "what": "change Ukraine 1995 to 2000"
+  },
+  {
+   "value": 26.781138,
+   "what": "percent change Ukraine 1995 to 2000"
+  },
+  {
+   "value": 76.7,
+   "what": "change Ukraine 1995 to 2005"
+  },
+  {
+   "value": 19.656586,
+   "what": "percent change Ukraine 1995 to 2005"
+  },
+  {
+   "value": 95.8,
+   "what": "change Ukraine 1995 to 2010"
+  },
+  {
+   "value": 24.551512,
+   "what": "percent change Ukraine 1995 to 2010"
+  },
+  {
+   "value": 27.8,
+   "what": "change Ukraine 2000 to 2005"
+  },
+  {
+   "value": 9.730487,
+   "what": "percent change Ukraine 2000 to 2005"
+  },
+  {
+   "value": 8.7,
+   "what": "change Ukraine 2000 to 2010"
+  },
+  {
+   "value": 3.045152,
+   "what": "percent change Ukraine 2000 to 2010"
+  },
+  {
+   "value": 19.1,
+   "what": "change Ukraine 2005 to 2010"
+  },
+  {
+   "value": 6.092504,
+   "what": "percent change Ukraine 2005 to 2010"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Democratic Republic of Congo: 1975 vs 1980"
+  },
+  {
+   "value": 0.939394,
+   "what": "ratio Democratic Republic of Congo: 1975 / 1980"
+  },
+  {
+   "value": 1.064516,
+   "what": "ratio Democratic Republic of Congo: 1980 / 1975"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Democratic Republic of Congo: 1975 vs 1985"
+  },
+  {
+   "value": 0.911765,
+   "what": "ratio Democratic Republic of Congo: 1975 / 1985"
+  },
+  {
+   "value": 1.096774,
+   "what": "ratio Democratic Republic of Congo: 1985 / 1975"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Democratic Republic of Congo: 1975 vs 1990"
+  },
+  {
+   "value": 0.72093,
+   "what": "ratio Democratic Republic of Congo: 1975 / 1990"
+  },
+  {
+   "value": 1.387097,
+   "what": "ratio Democratic Republic of Congo: 1990 / 1975"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Democratic Republic of Congo: 1975 vs 1995"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Democratic Republic of Congo: 1975 / 1995"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Democratic Republic of Congo: 1995 / 1975"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Democratic Republic of Congo: 1975 vs 2000"
+  },
+  {
+   "value": 1.823529,
+   "what": "ratio Democratic Republic of Congo: 1975 / 2000"
+  },
+  {
+   "value": 0.548387,
+   "what": "ratio Democratic Republic of Congo: 2000 / 1975"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Democratic Republic of Congo: 1975 vs 2005"
+  },
+  {
+   "value": 1.347826,
+   "what": "ratio Democratic Republic of Congo: 1975 / 2005"
+  },
+  {
+   "value": 0.741935,
+   "what": "ratio Democratic Republic of Congo: 2005 / 1975"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Democratic Republic of Congo: 1975 vs 2010"
+  },
+  {
+   "value": 1.148148,
+   "what": "ratio Democratic Republic of Congo: 1975 / 2010"
+  },
+  {
+   "value": 0.870968,
+   "what": "ratio Democratic Republic of Congo: 2010 / 1975"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Democratic Republic of Congo: 1980 vs 1985"
+  },
+  {
+   "value": 0.970588,
+   "what": "ratio Democratic Republic of Congo: 1980 / 1985"
+  },
+  {
+   "value": 1.030303,
+   "what": "ratio Democratic Republic of Congo: 1985 / 1980"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Democratic Republic of Congo: 1980 vs 1990"
+  },
+  {
+   "value": 0.767442,
+   "what": "ratio Democratic Republic of Congo: 1980 / 1990"
+  },
+  {
+   "value": 1.30303,
+   "what": "ratio Democratic Republic of Congo: 1990 / 1980"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Democratic Republic of Congo: 1980 vs 1995"
+  },
+  {
+   "value": 1.064516,
+   "what": "ratio Democratic Republic of Congo: 1980 / 1995"
+  },
+  {
+   "value": 0.939394,
+   "what": "ratio Democratic Republic of Congo: 1995 / 1980"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Democratic Republic of Congo: 1980 vs 2000"
+  },
+  {
+   "value": 1.941176,
+   "what": "ratio Democratic Republic of Congo: 1980 / 2000"
+  },
+  {
+   "value": 0.515152,
+   "what": "ratio Democratic Republic of Congo: 2000 / 1980"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Democratic Republic of Congo: 1980 vs 2005"
+  },
+  {
+   "value": 1.434783,
+   "what": "ratio Democratic Republic of Congo: 1980 / 2005"
+  },
+  {
+   "value": 0.69697,
+   "what": "ratio Democratic Republic of Congo: 2005 / 1980"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Democratic Republic of Congo: 1980 vs 2010"
+  },
+  {
+   "value": 1.222222,
+   "what": "ratio Democratic Republic of Congo: 1980 / 2010"
+  },
+  {
+   "value": 0.818182,
+   "what": "ratio Democratic Republic of Congo: 2010 / 1980"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Democratic Republic of Congo: 1985 vs 1990"
+  },
+  {
+   "value": 0.790698,
+   "what": "ratio Democratic Republic of Congo: 1985 / 1990"
+  },
+  {
+   "value": 1.264706,
+   "what": "ratio Democratic Republic of Congo: 1990 / 1985"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Democratic Republic of Congo: 1985 vs 1995"
+  },
+  {
+   "value": 1.096774,
+   "what": "ratio Democratic Republic of Congo: 1985 / 1995"
+  },
+  {
+   "value": 0.911765,
+   "what": "ratio Democratic Republic of Congo: 1995 / 1985"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Democratic Republic of Congo: 1985 vs 2000"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Democratic Republic of Congo: 1985 / 2000"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Democratic Republic of Congo: 2000 / 1985"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Democratic Republic of Congo: 1985 vs 2005"
+  },
+  {
+   "value": 1.478261,
+   "what": "ratio Democratic Republic of Congo: 1985 / 2005"
+  },
+  {
+   "value": 0.676471,
+   "what": "ratio Democratic Republic of Congo: 2005 / 1985"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Democratic Republic of Congo: 1985 vs 2010"
+  },
+  {
+   "value": 1.259259,
+   "what": "ratio Democratic Republic of Congo: 1985 / 2010"
+  },
+  {
+   "value": 0.794118,
+   "what": "ratio Democratic Republic of Congo: 2010 / 1985"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Democratic Republic of Congo: 1990 vs 1995"
+  },
+  {
+   "value": 1.387097,
+   "what": "ratio Democratic Republic of Congo: 1990 / 1995"
+  },
+  {
+   "value": 0.72093,
+   "what": "ratio Democratic Republic of Congo: 1995 / 1990"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Democratic Republic of Congo: 1990 vs 2000"
+  },
+  {
+   "value": 2.529412,
+   "what": "ratio Democratic Republic of Congo: 1990 / 2000"
+  },
+  {
+   "value": 0.395349,
+   "what": "ratio Democratic Republic of Congo: 2000 / 1990"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Democratic Republic of Congo: 1990 vs 2005"
+  },
+  {
+   "value": 1.869565,
+   "what": "ratio Democratic Republic of Congo: 1990 / 2005"
+  },
+  {
+   "value": 0.534884,
+   "what": "ratio Democratic Republic of Congo: 2005 / 1990"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Democratic Republic of Congo: 1990 vs 2010"
+  },
+  {
+   "value": 1.592593,
+   "what": "ratio Democratic Republic of Congo: 1990 / 2010"
+  },
+  {
+   "value": 0.627907,
+   "what": "ratio Democratic Republic of Congo: 2010 / 1990"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Democratic Republic of Congo: 1995 vs 2000"
+  },
+  {
+   "value": 1.823529,
+   "what": "ratio Democratic Republic of Congo: 1995 / 2000"
+  },
+  {
+   "value": 0.548387,
+   "what": "ratio Democratic Republic of Congo: 2000 / 1995"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Democratic Republic of Congo: 1995 vs 2005"
+  },
+  {
+   "value": 1.347826,
+   "what": "ratio Democratic Republic of Congo: 1995 / 2005"
+  },
+  {
+   "value": 0.741935,
+   "what": "ratio Democratic Republic of Congo: 2005 / 1995"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Democratic Republic of Congo: 1995 vs 2010"
+  },
+  {
+   "value": 1.148148,
+   "what": "ratio Democratic Republic of Congo: 1995 / 2010"
+  },
+  {
+   "value": 0.870968,
+   "what": "ratio Democratic Republic of Congo: 2010 / 1995"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Democratic Republic of Congo: 2000 vs 2005"
+  },
+  {
+   "value": 0.73913,
+   "what": "ratio Democratic Republic of Congo: 2000 / 2005"
+  },
+  {
+   "value": 1.352941,
+   "what": "ratio Democratic Republic of Congo: 2005 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Democratic Republic of Congo: 2000 vs 2010"
+  },
+  {
+   "value": 0.62963,
+   "what": "ratio Democratic Republic of Congo: 2000 / 2010"
+  },
+  {
+   "value": 1.588235,
+   "what": "ratio Democratic Republic of Congo: 2010 / 2000"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Democratic Republic of Congo: 2005 vs 2010"
+  },
+  {
+   "value": 0.851852,
+   "what": "ratio Democratic Republic of Congo: 2005 / 2010"
+  },
+  {
+   "value": 1.173913,
+   "what": "ratio Democratic Republic of Congo: 2010 / 2005"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Israel: 1975 vs 1980"
+  },
+  {
+   "value": 0.901869,
+   "what": "ratio Israel: 1975 / 1980"
+  },
+  {
+   "value": 1.108808,
+   "what": "ratio Israel: 1980 / 1975"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Israel: 1975 vs 1985"
+  },
+  {
+   "value": 0.765873,
+   "what": "ratio Israel: 1975 / 1985"
+  },
+  {
+   "value": 1.305699,
+   "what": "ratio Israel: 1985 / 1975"
+  },
+  {
+   "value": 17.2,
+   "what": "difference Israel: 1975 vs 1990"
+  },
+  {
+   "value": 0.528767,
+   "what": "ratio Israel: 1975 / 1990"
+  },
+  {
+   "value": 1.891192,
+   "what": "ratio Israel: 1990 / 1975"
+  },
+  {
+   "value": 31.6,
+   "what": "difference Israel: 1975 vs 1995"
+  },
+  {
+   "value": 0.379175,
+   "what": "ratio Israel: 1975 / 1995"
+  },
+  {
+   "value": 2.637306,
+   "what": "ratio Israel: 1995 / 1975"
+  },
+  {
+   "value": 41.9,
+   "what": "difference Israel: 1975 vs 2000"
+  },
+  {
+   "value": 0.315359,
+   "what": "ratio Israel: 1975 / 2000"
+  },
+  {
+   "value": 3.170984,
+   "what": "ratio Israel: 2000 / 1975"
+  },
+  {
+   "value": 39.1,
+   "what": "difference Israel: 1975 vs 2005"
+  },
+  {
+   "value": 0.330479,
+   "what": "ratio Israel: 1975 / 2005"
+  },
+  {
+   "value": 3.025907,
+   "what": "ratio Israel: 2005 / 1975"
+  },
+  {
+   "value": 50.0,
+   "what": "difference Israel: 1975 vs 2010"
+  },
+  {
+   "value": 0.278499,
+   "what": "ratio Israel: 1975 / 2010"
+  },
+  {
+   "value": 3.590674,
+   "what": "ratio Israel: 2010 / 1975"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Israel: 1980 vs 1985"
+  },
+  {
+   "value": 0.849206,
+   "what": "ratio Israel: 1980 / 1985"
+  },
+  {
+   "value": 1.17757,
+   "what": "ratio Israel: 1985 / 1980"
+  },
+  {
+   "value": 15.1,
+   "what": "difference Israel: 1980 vs 1990"
+  },
+  {
+   "value": 0.586301,
+   "what": "ratio Israel: 1980 / 1990"
+  },
+  {
+   "value": 1.705607,
+   "what": "ratio Israel: 1990 / 1980"
+  },
+  {
+   "value": 29.5,
+   "what": "difference Israel: 1980 vs 1995"
+  },
+  {
+   "value": 0.420432,
+   "what": "ratio Israel: 1980 / 1995"
+  },
+  {
+   "value": 2.378505,
+   "what": "ratio Israel: 1995 / 1980"
+  },
+  {
+   "value": 39.8,
+   "what": "difference Israel: 1980 vs 2000"
+  },
+  {
+   "value": 0.349673,
+   "what": "ratio Israel: 1980 / 2000"
+  },
+  {
+   "value": 2.859813,
+   "what": "ratio Israel: 2000 / 1980"
+  },
+  {
+   "value": 37.0,
+   "what": "difference Israel: 1980 vs 2005"
+  },
+  {
+   "value": 0.366438,
+   "what": "ratio Israel: 1980 / 2005"
+  },
+  {
+   "value": 2.728972,
+   "what": "ratio Israel: 2005 / 1980"
+  },
+  {
+   "value": 47.9,
+   "what": "difference Israel: 1980 vs 2010"
+  },
+  {
+   "value": 0.308802,
+   "what": "ratio Israel: 1980 / 2010"
+  },
+  {
+   "value": 3.238318,
+   "what": "ratio Israel: 2010 / 1980"
+  },
+  {
+   "value": 11.3,
+   "what": "difference Israel: 1985 vs 1990"
+  },
+  {
+   "value": 0.690411,
+   "what": "ratio Israel: 1985 / 1990"
+  },
+  {
+   "value": 1.448413,
+   "what": "ratio Israel: 1990 / 1985"
+  },
+  {
+   "value": 25.7,
+   "what": "difference Israel: 1985 vs 1995"
+  },
+  {
+   "value": 0.495088,
+   "what": "ratio Israel: 1985 / 1995"
+  },
+  {
+   "value": 2.019841,
+   "what": "ratio Israel: 1995 / 1985"
+  },
+  {
+   "value": 36.0,
+   "what": "difference Israel: 1985 vs 2000"
+  },
+  {
+   "value": 0.411765,
+   "what": "ratio Israel: 1985 / 2000"
+  },
+  {
+   "value": 2.428571,
+   "what": "ratio Israel: 2000 / 1985"
+  },
+  {
+   "value": 33.2,
+   "what": "difference Israel: 1985 vs 2005"
+  },
+  {
+   "value": 0.431507,
+   "what": "ratio Israel: 1985 / 2005"
+  },
+  {
+   "value": 2.31746,
+   "what": "ratio Israel: 2005 / 1985"
+  },
+  {
+   "value": 44.1,
+   "what": "difference Israel: 1985 vs 2010"
+  },
+  {
+   "value": 0.363636,
+   "what": "ratio Israel: 1985 / 2010"
+  },
+  {
+   "value": 2.75,
+   "what": "ratio Israel: 2010 / 1985"
+  },
+  {
+   "value": 14.4,
+   "what": "difference Israel: 1990 vs 1995"
+  },
+  {
+   "value": 0.717092,
+   "what": "ratio Israel: 1990 / 1995"
+  },
+  {
+   "value": 1.394521,
+   "what": "ratio Israel: 1995 / 1990"
+  },
+  {
+   "value": 24.7,
+   "what": "difference Israel: 1990 vs 2000"
+  },
+  {
+   "value": 0.596405,
+   "what": "ratio Israel: 1990 / 2000"
+  },
+  {
+   "value": 1.676712,
+   "what": "ratio Israel: 2000 / 1990"
+  },
+  {
+   "value": 21.9,
+   "what": "difference Israel: 1990 vs 2005"
+  },
+  {
+   "value": 0.625,
+   "what": "ratio Israel: 1990 / 2005"
+  },
+  {
+   "value": 1.6,
+   "what": "ratio Israel: 2005 / 1990"
+  },
+  {
+   "value": 32.8,
+   "what": "difference Israel: 1990 vs 2010"
+  },
+  {
+   "value": 0.526696,
+   "what": "ratio Israel: 1990 / 2010"
+  },
+  {
+   "value": 1.89863,
+   "what": "ratio Israel: 2010 / 1990"
+  },
+  {
+   "value": 10.3,
+   "what": "difference Israel: 1995 vs 2000"
+  },
+  {
+   "value": 0.831699,
+   "what": "ratio Israel: 1995 / 2000"
+  },
+  {
+   "value": 1.202358,
+   "what": "ratio Israel: 2000 / 1995"
+  },
+  {
+   "value": 7.5,
+   "what": "difference Israel: 1995 vs 2005"
+  },
+  {
+   "value": 0.871575,
+   "what": "ratio Israel: 1995 / 2005"
+  },
+  {
+   "value": 1.147348,
+   "what": "ratio Israel: 2005 / 1995"
+  },
+  {
+   "value": 18.4,
+   "what": "difference Israel: 1995 vs 2010"
+  },
+  {
+   "value": 0.734488,
+   "what": "ratio Israel: 1995 / 2010"
+  },
+  {
+   "value": 1.361493,
+   "what": "ratio Israel: 2010 / 1995"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Israel: 2000 vs 2005"
+  },
+  {
+   "value": 1.047945,
+   "what": "ratio Israel: 2000 / 2005"
+  },
+  {
+   "value": 0.954248,
+   "what": "ratio Israel: 2005 / 2000"
+  },
+  {
+   "value": 8.1,
+   "what": "difference Israel: 2000 vs 2010"
+  },
+  {
+   "value": 0.883117,
+   "what": "ratio Israel: 2000 / 2010"
+  },
+  {
+   "value": 1.132353,
+   "what": "ratio Israel: 2010 / 2000"
+  },
+  {
+   "value": 10.9,
+   "what": "difference Israel: 2005 vs 2010"
+  },
+  {
+   "value": 0.842713,
+   "what": "ratio Israel: 2005 / 2010"
+  },
+  {
+   "value": 1.186644,
+   "what": "ratio Israel: 2010 / 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Mauritania: 1975 vs 1980"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Mauritania: 1975 / 1980"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Mauritania: 1980 / 1975"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Mauritania: 1975 vs 1985"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Mauritania: 1975 / 1985"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Mauritania: 1985 / 1975"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Mauritania: 1975 vs 1990"
+  },
+  {
+   "value": 0.555556,
+   "what": "ratio Mauritania: 1975 / 1990"
+  },
+  {
+   "value": 1.8,
+   "what": "ratio Mauritania: 1990 / 1975"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Mauritania: 1975 vs 1995"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Mauritania: 1975 / 1995"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Mauritania: 1995 / 1975"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Mauritania: 1975 vs 2000"
+  },
+  {
+   "value": 0.454545,
+   "what": "ratio Mauritania: 1975 / 2000"
+  },
+  {
+   "value": 2.2,
+   "what": "ratio Mauritania: 2000 / 1975"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Mauritania: 1975 vs 2005"
+  },
+  {
+   "value": 0.357143,
+   "what": "ratio Mauritania: 1975 / 2005"
+  },
+  {
+   "value": 2.8,
+   "what": "ratio Mauritania: 2005 / 1975"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Mauritania: 1975 vs 2010"
+  },
+  {
+   "value": 0.238095,
+   "what": "ratio Mauritania: 1975 / 2010"
+  },
+  {
+   "value": 4.2,
+   "what": "ratio Mauritania: 2010 / 1975"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Mauritania: 1980 vs 1985"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Mauritania: 1980 / 1985"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Mauritania: 1985 / 1980"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Mauritania: 1980 vs 1990"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Mauritania: 1980 / 1990"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Mauritania: 1990 / 1980"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Mauritania: 1980 vs 1995"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Mauritania: 1980 / 1995"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Mauritania: 1995 / 1980"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Mauritania: 1980 vs 2000"
+  },
+  {
+   "value": 0.545455,
+   "what": "ratio Mauritania: 1980 / 2000"
+  },
+  {
+   "value": 1.833333,
+   "what": "ratio Mauritania: 2000 / 1980"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Mauritania: 1980 vs 2005"
+  },
+  {
+   "value": 0.428571,
+   "what": "ratio Mauritania: 1980 / 2005"
+  },
+  {
+   "value": 2.333333,
+   "what": "ratio Mauritania: 2005 / 1980"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Mauritania: 1980 vs 2010"
+  },
+  {
+   "value": 0.285714,
+   "what": "ratio Mauritania: 1980 / 2010"
+  },
+  {
+   "value": 3.5,
+   "what": "ratio Mauritania: 2010 / 1980"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Mauritania: 1985 vs 1990"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Mauritania: 1985 / 1990"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Mauritania: 1990 / 1985"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Mauritania: 1985 vs 1995"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Mauritania: 1985 / 1995"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Mauritania: 1995 / 1985"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Mauritania: 1985 vs 2000"
+  },
+  {
+   "value": 0.545455,
+   "what": "ratio Mauritania: 1985 / 2000"
+  },
+  {
+   "value": 1.833333,
+   "what": "ratio Mauritania: 2000 / 1985"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Mauritania: 1985 vs 2005"
+  },
+  {
+   "value": 0.428571,
+   "what": "ratio Mauritania: 1985 / 2005"
+  },
+  {
+   "value": 2.333333,
+   "what": "ratio Mauritania: 2005 / 1985"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Mauritania: 1985 vs 2010"
+  },
+  {
+   "value": 0.285714,
+   "what": "ratio Mauritania: 1985 / 2010"
+  },
+  {
+   "value": 3.5,
+   "what": "ratio Mauritania: 2010 / 1985"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Mauritania: 1990 vs 1995"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Mauritania: 1990 / 1995"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Mauritania: 1995 / 1990"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Mauritania: 1990 vs 2000"
+  },
+  {
+   "value": 0.818182,
+   "what": "ratio Mauritania: 1990 / 2000"
+  },
+  {
+   "value": 1.222222,
+   "what": "ratio Mauritania: 2000 / 1990"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Mauritania: 1990 vs 2005"
+  },
+  {
+   "value": 0.642857,
+   "what": "ratio Mauritania: 1990 / 2005"
+  },
+  {
+   "value": 1.555556,
+   "what": "ratio Mauritania: 2005 / 1990"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Mauritania: 1990 vs 2010"
+  },
+  {
+   "value": 0.428571,
+   "what": "ratio Mauritania: 1990 / 2010"
+  },
+  {
+   "value": 2.333333,
+   "what": "ratio Mauritania: 2010 / 1990"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Mauritania: 1995 vs 2000"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Mauritania: 1995 / 2000"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Mauritania: 2000 / 1995"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Mauritania: 1995 vs 2005"
+  },
+  {
+   "value": 0.714286,
+   "what": "ratio Mauritania: 1995 / 2005"
+  },
+  {
+   "value": 1.4,
+   "what": "ratio Mauritania: 2005 / 1995"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Mauritania: 1995 vs 2010"
+  },
+  {
+   "value": 0.47619,
+   "what": "ratio Mauritania: 1995 / 2010"
+  },
+  {
+   "value": 2.1,
+   "what": "ratio Mauritania: 2010 / 1995"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Mauritania: 2000 vs 2005"
+  },
+  {
+   "value": 0.785714,
+   "what": "ratio Mauritania: 2000 / 2005"
+  },
+  {
+   "value": 1.272727,
+   "what": "ratio Mauritania: 2005 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Mauritania: 2000 vs 2010"
+  },
+  {
+   "value": 0.52381,
+   "what": "ratio Mauritania: 2000 / 2010"
+  },
+  {
+   "value": 1.909091,
+   "what": "ratio Mauritania: 2010 / 2000"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Mauritania: 2005 vs 2010"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Mauritania: 2005 / 2010"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Mauritania: 2010 / 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1975 vs 1980"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1975 vs 1985"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1975 vs 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1975 vs 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1975 vs 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1975 vs 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Montserrat: 1975 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Montserrat: 1975 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1980 vs 1985"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1980 vs 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1980 vs 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1980 vs 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1980 vs 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Montserrat: 1980 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Montserrat: 1980 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1985 vs 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1985 vs 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1985 vs 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1985 vs 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Montserrat: 1985 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Montserrat: 1985 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1990 vs 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1990 vs 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1990 vs 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Montserrat: 1990 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Montserrat: 1990 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1995 vs 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 1995 vs 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Montserrat: 1995 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Montserrat: 1995 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montserrat: 2000 vs 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Montserrat: 2000 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Montserrat: 2000 / 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Montserrat: 2005 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Montserrat: 2005 / 2010"
+  },
+  {
+   "value": 92.8,
+   "what": "difference Ukraine: 1975 vs 1980"
+  },
+  {
+   "value": 0.859415,
+   "what": "ratio Ukraine: 1975 / 1980"
+  },
+  {
+   "value": 1.163582,
+   "what": "ratio Ukraine: 1980 / 1975"
+  },
+  {
+   "value": 162.3,
+   "what": "difference Ukraine: 1975 vs 1985"
+  },
+  {
+   "value": 0.777549,
+   "what": "ratio Ukraine: 1975 / 1985"
+  },
+  {
+   "value": 1.286092,
+   "what": "ratio Ukraine: 1985 / 1975"
+  },
+  {
+   "value": 139.2,
+   "what": "difference Ukraine: 1975 vs 1990"
+  },
+  {
+   "value": 0.802972,
+   "what": "ratio Ukraine: 1975 / 1990"
+  },
+  {
+   "value": 1.245373,
+   "what": "ratio Ukraine: 1990 / 1975"
+  },
+  {
+   "value": 177.1,
+   "what": "difference Ukraine: 1975 vs 1995"
+  },
+  {
+   "value": 1.45387,
+   "what": "ratio Ukraine: 1975 / 1995"
+  },
+  {
+   "value": 0.687819,
+   "what": "ratio Ukraine: 1995 / 1975"
+  },
+  {
+   "value": 281.6,
+   "what": "difference Ukraine: 1975 vs 2000"
+  },
+  {
+   "value": 1.985649,
+   "what": "ratio Ukraine: 1975 / 2000"
+  },
+  {
+   "value": 0.503614,
+   "what": "ratio Ukraine: 2000 / 1975"
+  },
+  {
+   "value": 253.8,
+   "what": "difference Ukraine: 1975 vs 2005"
+  },
+  {
+   "value": 1.809569,
+   "what": "ratio Ukraine: 1975 / 2005"
+  },
+  {
+   "value": 0.552618,
+   "what": "ratio Ukraine: 2005 / 1975"
+  },
+  {
+   "value": 272.9,
+   "what": "difference Ukraine: 1975 vs 2010"
+  },
+  {
+   "value": 1.92697,
+   "what": "ratio Ukraine: 1975 / 2010"
+  },
+  {
+   "value": 0.518949,
+   "what": "ratio Ukraine: 2010 / 1975"
+  },
+  {
+   "value": 69.5,
+   "what": "difference Ukraine: 1980 vs 1985"
+  },
+  {
+   "value": 0.904742,
+   "what": "ratio Ukraine: 1980 / 1985"
+  },
+  {
+   "value": 1.105287,
+   "what": "ratio Ukraine: 1985 / 1980"
+  },
+  {
+   "value": 46.4,
+   "what": "difference Ukraine: 1980 vs 1990"
+  },
+  {
+   "value": 0.934324,
+   "what": "ratio Ukraine: 1980 / 1990"
+  },
+  {
+   "value": 1.070292,
+   "what": "ratio Ukraine: 1990 / 1980"
+  },
+  {
+   "value": 269.9,
+   "what": "difference Ukraine: 1980 vs 1995"
+  },
+  {
+   "value": 1.691697,
+   "what": "ratio Ukraine: 1980 / 1995"
+  },
+  {
+   "value": 0.591123,
+   "what": "ratio Ukraine: 1995 / 1980"
+  },
+  {
+   "value": 374.4,
+   "what": "difference Ukraine: 1980 vs 2000"
+  },
+  {
+   "value": 2.310466,
+   "what": "ratio Ukraine: 1980 / 2000"
+  },
+  {
+   "value": 0.432813,
+   "what": "ratio Ukraine: 2000 / 1980"
+  },
+  {
+   "value": 346.6,
+   "what": "difference Ukraine: 1980 vs 2005"
+  },
+  {
+   "value": 2.105582,
+   "what": "ratio Ukraine: 1980 / 2005"
+  },
+  {
+   "value": 0.474928,
+   "what": "ratio Ukraine: 2005 / 1980"
+  },
+  {
+   "value": 365.7,
+   "what": "difference Ukraine: 1980 vs 2010"
+  },
+  {
+   "value": 2.242188,
+   "what": "ratio Ukraine: 1980 / 2010"
+  },
+  {
+   "value": 0.445993,
+   "what": "ratio Ukraine: 2010 / 1980"
+  },
+  {
+   "value": 23.1,
+   "what": "difference Ukraine: 1985 vs 1990"
+  },
+  {
+   "value": 1.032696,
+   "what": "ratio Ukraine: 1985 / 1990"
+  },
+  {
+   "value": 0.968339,
+   "what": "ratio Ukraine: 1990 / 1985"
+  },
+  {
+   "value": 339.4,
+   "what": "difference Ukraine: 1985 vs 1995"
+  },
+  {
+   "value": 1.86981,
+   "what": "ratio Ukraine: 1985 / 1995"
+  },
+  {
+   "value": 0.534814,
+   "what": "ratio Ukraine: 1995 / 1985"
+  },
+  {
+   "value": 443.9,
+   "what": "difference Ukraine: 1985 vs 2000"
+  },
+  {
+   "value": 2.553728,
+   "what": "ratio Ukraine: 1985 / 2000"
+  },
+  {
+   "value": 0.391584,
+   "what": "ratio Ukraine: 2000 / 1985"
+  },
+  {
+   "value": 416.1,
+   "what": "difference Ukraine: 1985 vs 2005"
+  },
+  {
+   "value": 2.327273,
+   "what": "ratio Ukraine: 1985 / 2005"
+  },
+  {
+   "value": 0.429688,
+   "what": "ratio Ukraine: 2005 / 1985"
+  },
+  {
+   "value": 435.2,
+   "what": "difference Ukraine: 1985 vs 2010"
+  },
+  {
+   "value": 2.478261,
+   "what": "ratio Ukraine: 1985 / 2010"
+  },
+  {
+   "value": 0.403509,
+   "what": "ratio Ukraine: 2010 / 1985"
+  },
+  {
+   "value": 316.3,
+   "what": "difference Ukraine: 1990 vs 1995"
+  },
+  {
+   "value": 1.81061,
+   "what": "ratio Ukraine: 1990 / 1995"
+  },
+  {
+   "value": 0.5523,
+   "what": "ratio Ukraine: 1995 / 1990"
+  },
+  {
+   "value": 420.8,
+   "what": "difference Ukraine: 1990 vs 2000"
+  },
+  {
+   "value": 2.472874,
+   "what": "ratio Ukraine: 1990 / 2000"
+  },
+  {
+   "value": 0.404388,
+   "what": "ratio Ukraine: 2000 / 1990"
+  },
+  {
+   "value": 393.0,
+   "what": "difference Ukraine: 1990 vs 2005"
+  },
+  {
+   "value": 2.253589,
+   "what": "ratio Ukraine: 1990 / 2005"
+  },
+  {
+   "value": 0.443737,
+   "what": "ratio Ukraine: 2005 / 1990"
+  },
+  {
+   "value": 412.1,
+   "what": "difference Ukraine: 1990 vs 2010"
+  },
+  {
+   "value": 2.399796,
+   "what": "ratio Ukraine: 1990 / 2010"
+  },
+  {
+   "value": 0.416702,
+   "what": "ratio Ukraine: 2010 / 1990"
+  },
+  {
+   "value": 104.5,
+   "what": "difference Ukraine: 1995 vs 2000"
+  },
+  {
+   "value": 1.365768,
+   "what": "ratio Ukraine: 1995 / 2000"
+  },
+  {
+   "value": 0.732189,
+   "what": "ratio Ukraine: 2000 / 1995"
+  },
+  {
+   "value": 76.7,
+   "what": "difference Ukraine: 1995 vs 2005"
+  },
+  {
+   "value": 1.244657,
+   "what": "ratio Ukraine: 1995 / 2005"
+  },
+  {
+   "value": 0.803434,
+   "what": "ratio Ukraine: 2005 / 1995"
+  },
+  {
+   "value": 95.8,
+   "what": "difference Ukraine: 1995 vs 2010"
+  },
+  {
+   "value": 1.325408,
+   "what": "ratio Ukraine: 1995 / 2010"
+  },
+  {
+   "value": 0.754485,
+   "what": "ratio Ukraine: 2010 / 1995"
+  },
+  {
+   "value": 27.8,
+   "what": "difference Ukraine: 2000 vs 2005"
+  },
+  {
+   "value": 0.911324,
+   "what": "ratio Ukraine: 2000 / 2005"
+  },
+  {
+   "value": 1.097305,
+   "what": "ratio Ukraine: 2005 / 2000"
+  },
+  {
+   "value": 8.7,
+   "what": "difference Ukraine: 2000 vs 2010"
+  },
+  {
+   "value": 0.970448,
+   "what": "ratio Ukraine: 2000 / 2010"
+  },
+  {
+   "value": 1.030452,
+   "what": "ratio Ukraine: 2010 / 2000"
+  },
+  {
+   "value": 19.1,
+   "what": "difference Ukraine: 2005 vs 2010"
+  },
+  {
+   "value": 1.064878,
+   "what": "ratio Ukraine: 2005 / 2010"
+  },
+  {
+   "value": 0.939075,
+   "what": "ratio Ukraine: 2010 / 2005"
+  },
+  {
+   "value": 16.2,
+   "what": "difference at 1975: Democratic Republic of Congo vs Israel"
+  },
+  {
+   "value": 2.6,
+   "what": "difference at 1975: Democratic Republic of Congo vs Mauritania"
+  },
+  {
+   "value": 3.1,
+   "what": "difference at 1975: Democratic Republic of Congo vs Montserrat"
+  },
+  {
+   "value": 564.2,
+   "what": "difference at 1975: Democratic Republic of Congo vs Ukraine"
+  },
+  {
+   "value": 18.8,
+   "what": "difference at 1975: Israel vs Mauritania"
+  },
+  {
+   "value": 19.3,
+   "what": "difference at 1975: Israel vs Montserrat"
+  },
+  {
+   "value": 548.0,
+   "what": "difference at 1975: Israel vs Ukraine"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 1975: Mauritania vs Montserrat"
+  },
+  {
+   "value": 566.8,
+   "what": "difference at 1975: Mauritania vs Ukraine"
+  },
+  {
+   "value": 567.3,
+   "what": "difference at 1975: Montserrat vs Ukraine"
+  },
+  {
+   "value": 18.1,
+   "what": "difference at 1980: Democratic Republic of Congo vs Israel"
+  },
+  {
+   "value": 2.7,
+   "what": "difference at 1980: Democratic Republic of Congo vs Mauritania"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 1980: Democratic Republic of Congo vs Montserrat"
+  },
+  {
+   "value": 656.8,
+   "what": "difference at 1980: Democratic Republic of Congo vs Ukraine"
+  },
+  {
+   "value": 20.8,
+   "what": "difference at 1980: Israel vs Mauritania"
+  },
+  {
+   "value": 21.4,
+   "what": "difference at 1980: Israel vs Montserrat"
+  },
+  {
+   "value": 638.7,
+   "what": "difference at 1980: Israel vs Ukraine"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 1980: Mauritania vs Montserrat"
+  },
+  {
+   "value": 659.5,
+   "what": "difference at 1980: Mauritania vs Ukraine"
+  },
+  {
+   "value": 660.1,
+   "what": "difference at 1980: Montserrat vs Ukraine"
+  },
+  {
+   "value": 21.8,
+   "what": "difference at 1985: Democratic Republic of Congo vs Israel"
+  },
+  {
+   "value": 2.8,
+   "what": "difference at 1985: Democratic Republic of Congo vs Mauritania"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at 1985: Democratic Republic of Congo vs Montserrat"
+  },
+  {
+   "value": 726.2,
+   "what": "difference at 1985: Democratic Republic of Congo vs Ukraine"
+  },
+  {
+   "value": 24.6,
+   "what": "difference at 1985: Israel vs Mauritania"
+  },
+  {
+   "value": 25.2,
+   "what": "difference at 1985: Israel vs Montserrat"
+  },
+  {
+   "value": 704.4,
+   "what": "difference at 1985: Israel vs Ukraine"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 1985: Mauritania vs Montserrat"
+  },
+  {
+   "value": 729.0,
+   "what": "difference at 1985: Mauritania vs Ukraine"
+  },
+  {
+   "value": 729.6,
+   "what": "difference at 1985: Montserrat vs Ukraine"
+  },
+  {
+   "value": 32.2,
+   "what": "difference at 1990: Democratic Republic of Congo vs Israel"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at 1990: Democratic Republic of Congo vs Mauritania"
+  },
+  {
+   "value": 4.3,
+   "what": "difference at 1990: Democratic Republic of Congo vs Montserrat"
+  },
+  {
+   "value": 702.2,
+   "what": "difference at 1990: Democratic Republic of Congo vs Ukraine"
+  },
+  {
+   "value": 35.6,
+   "what": "difference at 1990: Israel vs Mauritania"
+  },
+  {
+   "value": 36.5,
+   "what": "difference at 1990: Israel vs Montserrat"
+  },
+  {
+   "value": 670.0,
+   "what": "difference at 1990: Israel vs Ukraine"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 1990: Mauritania vs Montserrat"
+  },
+  {
+   "value": 705.6,
+   "what": "difference at 1990: Mauritania vs Ukraine"
+  },
+  {
+   "value": 706.5,
+   "what": "difference at 1990: Montserrat vs Ukraine"
+  },
+  {
+   "value": 47.8,
+   "what": "difference at 1995: Democratic Republic of Congo vs Israel"
+  },
+  {
+   "value": 2.1,
+   "what": "difference at 1995: Democratic Republic of Congo vs Mauritania"
+  },
+  {
+   "value": 3.1,
+   "what": "difference at 1995: Democratic Republic of Congo vs Montserrat"
+  },
+  {
+   "value": 387.1,
+   "what": "difference at 1995: Democratic Republic of Congo vs Ukraine"
+  },
+  {
+   "value": 49.9,
+   "what": "difference at 1995: Israel vs Mauritania"
+  },
+  {
+   "value": 50.9,
+   "what": "difference at 1995: Israel vs Montserrat"
+  },
+  {
+   "value": 339.3,
+   "what": "difference at 1995: Israel vs Ukraine"
+  },
+  {
+   "value": 1.0,
+   "what": "difference at 1995: Mauritania vs Montserrat"
+  },
+  {
+   "value": 389.2,
+   "what": "difference at 1995: Mauritania vs Ukraine"
+  },
+  {
+   "value": 390.2,
+   "what": "difference at 1995: Montserrat vs Ukraine"
+  },
+  {
+   "value": 59.5,
+   "what": "difference at 2000: Democratic Republic of Congo vs Israel"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 2000: Democratic Republic of Congo vs Mauritania"
+  },
+  {
+   "value": 1.7,
+   "what": "difference at 2000: Democratic Republic of Congo vs Montserrat"
+  },
+  {
+   "value": 284.0,
+   "what": "difference at 2000: Democratic Republic of Congo vs Ukraine"
+  },
+  {
+   "value": 60.1,
+   "what": "difference at 2000: Israel vs Mauritania"
+  },
+  {
+   "value": 61.2,
+   "what": "difference at 2000: Israel vs Montserrat"
+  },
+  {
+   "value": 224.5,
+   "what": "difference at 2000: Israel vs Ukraine"
+  },
+  {
+   "value": 1.1,
+   "what": "difference at 2000: Mauritania vs Montserrat"
+  },
+  {
+   "value": 284.6,
+   "what": "difference at 2000: Mauritania vs Ukraine"
+  },
+  {
+   "value": 285.7,
+   "what": "difference at 2000: Montserrat vs Ukraine"
+  },
+  {
+   "value": 56.1,
+   "what": "difference at 2005: Democratic Republic of Congo vs Israel"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 2005: Democratic Republic of Congo vs Mauritania"
+  },
+  {
+   "value": 2.3,
+   "what": "difference at 2005: Democratic Republic of Congo vs Montserrat"
+  },
+  {
+   "value": 311.2,
+   "what": "difference at 2005: Democratic Republic of Congo vs Ukraine"
+  },
+  {
+   "value": 57.0,
+   "what": "difference at 2005: Israel vs Mauritania"
+  },
+  {
+   "value": 58.4,
+   "what": "difference at 2005: Israel vs Montserrat"
+  },
+  {
+   "value": 255.1,
+   "what": "difference at 2005: Israel vs Ukraine"
+  },
+  {
+   "value": 1.4,
+   "what": "difference at 2005: Mauritania vs Montserrat"
+  },
+  {
+   "value": 312.1,
+   "what": "difference at 2005: Mauritania vs Ukraine"
+  },
+  {
+   "value": 313.5,
+   "what": "difference at 2005: Montserrat vs Ukraine"
+  },
+  {
+   "value": 66.6,
+   "what": "difference at 2010: Democratic Republic of Congo vs Israel"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 2010: Democratic Republic of Congo vs Mauritania"
+  },
+  {
+   "value": 2.6,
+   "what": "difference at 2010: Democratic Republic of Congo vs Montserrat"
+  },
+  {
+   "value": 291.7,
+   "what": "difference at 2010: Democratic Republic of Congo vs Ukraine"
+  },
+  {
+   "value": 67.2,
+   "what": "difference at 2010: Israel vs Mauritania"
+  },
+  {
+   "value": 69.2,
+   "what": "difference at 2010: Israel vs Montserrat"
+  },
+  {
+   "value": 225.1,
+   "what": "difference at 2010: Israel vs Ukraine"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at 2010: Mauritania vs Montserrat"
+  },
+  {
+   "value": 292.3,
+   "what": "difference at 2010: Mauritania vs Ukraine"
+  },
+  {
+   "value": 294.3,
+   "what": "difference at 2010: Montserrat vs Ukraine"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1975",
+   "1980",
+   "1985",
+   "1990",
+   "1995",
+   "2000",
+   "2005",
+   "2010"
+  ],
+  "series": [
+   "Democratic Republic of Congo",
+   "Israel",
+   "Mauritania",
+   "Montserrat",
+   "Ukraine"
+  ]
+ }
+}

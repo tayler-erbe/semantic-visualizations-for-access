@@ -1,0 +1,843 @@
+{
+ "id": "c102",
+ "type": "line",
+ "complexity": "1",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Life expectancy at birth, Greece, 2006-2013",
+ "x_label": "Year",
+ "y_label": "Life expectancy at birth (years)",
+ "values": [
+  {
+   "x": "2006",
+   "series": "Greece",
+   "value": 79.8
+  },
+  {
+   "x": "2007",
+   "series": "Greece",
+   "value": 79.7
+  },
+  {
+   "x": "2008",
+   "series": "Greece",
+   "value": 80.1
+  },
+  {
+   "x": "2009",
+   "series": "Greece",
+   "value": 80.4
+  },
+  {
+   "x": "2010",
+   "series": "Greece",
+   "value": 80.6
+  },
+  {
+   "x": "2011",
+   "series": "Greece",
+   "value": 80.6
+  },
+  {
+   "x": "2012",
+   "series": "Greece",
+   "value": 80.4
+  },
+  {
+   "x": "2013",
+   "series": "Greece",
+   "value": 81.1
+  }
+ ],
+ "series": {
+  "Greece": {
+   "first": {
+    "at": "2006",
+    "value": 79.8
+   },
+   "last": {
+    "at": "2013",
+    "value": 81.1
+   },
+   "change": 1.2999999999999972,
+   "direction": "up",
+   "pct_change": 1.6290726817042571,
+   "max": {
+    "at": "2013",
+    "value": 81.1
+   },
+   "min": {
+    "at": "2007",
+    "value": 79.7
+   },
+   "mean": 80.3375,
+   "largest_step": {
+    "from": "2012",
+    "to": "2013",
+    "change": 0.6999999999999886
+   },
+   "steps": [
+    {
+     "from": "2006",
+     "to": "2007",
+     "change": -0.09999999999999432,
+     "direction": "down"
+    },
+    {
+     "from": "2007",
+     "to": "2008",
+     "change": 0.3999999999999915,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2009",
+     "change": 0.30000000000001137,
+     "direction": "up"
+    },
+    {
+     "from": "2009",
+     "to": "2010",
+     "change": 0.19999999999998863,
+     "direction": "up"
+    },
+    {
+     "from": "2010",
+     "to": "2011",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2011",
+     "to": "2012",
+     "change": -0.19999999999998863,
+     "direction": "down"
+    },
+    {
+     "from": "2012",
+     "to": "2013",
+     "change": 0.6999999999999886,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "2006": {
+   "max": {
+    "series": "Greece",
+    "value": 79.8
+   },
+   "min": {
+    "series": "Greece",
+    "value": 79.8
+   }
+  },
+  "2007": {
+   "max": {
+    "series": "Greece",
+    "value": 79.7
+   },
+   "min": {
+    "series": "Greece",
+    "value": 79.7
+   }
+  },
+  "2008": {
+   "max": {
+    "series": "Greece",
+    "value": 80.1
+   },
+   "min": {
+    "series": "Greece",
+    "value": 80.1
+   }
+  },
+  "2009": {
+   "max": {
+    "series": "Greece",
+    "value": 80.4
+   },
+   "min": {
+    "series": "Greece",
+    "value": 80.4
+   }
+  },
+  "2010": {
+   "max": {
+    "series": "Greece",
+    "value": 80.6
+   },
+   "min": {
+    "series": "Greece",
+    "value": 80.6
+   }
+  },
+  "2011": {
+   "max": {
+    "series": "Greece",
+    "value": 80.6
+   },
+   "min": {
+    "series": "Greece",
+    "value": 80.6
+   }
+  },
+  "2012": {
+   "max": {
+    "series": "Greece",
+    "value": 80.4
+   },
+   "min": {
+    "series": "Greece",
+    "value": 80.4
+   }
+  },
+  "2013": {
+   "max": {
+    "series": "Greece",
+    "value": 81.1
+   },
+   "min": {
+    "series": "Greece",
+    "value": 81.1
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2013",
+   "series": "Greece",
+   "value": 81.1
+  },
+  "min": {
+   "x": "2007",
+   "series": "Greece",
+   "value": 79.7
+  }
+ },
+ "numbers": [
+  {
+   "value": 79.8,
+   "what": "value Greece at 2006"
+  },
+  {
+   "value": 79.7,
+   "what": "value Greece at 2007"
+  },
+  {
+   "value": 80.1,
+   "what": "value Greece at 2008"
+  },
+  {
+   "value": 80.4,
+   "what": "value Greece at 2009"
+  },
+  {
+   "value": 80.6,
+   "what": "value Greece at 2010"
+  },
+  {
+   "value": 80.6,
+   "what": "value Greece at 2011"
+  },
+  {
+   "value": 80.4,
+   "what": "value Greece at 2012"
+  },
+  {
+   "value": 81.1,
+   "what": "value Greece at 2013"
+  },
+  {
+   "value": 1.3,
+   "what": "change Greece 2006 to 2013"
+  },
+  {
+   "value": 80.3375,
+   "what": "mean Greece"
+  },
+  {
+   "value": 1.629073,
+   "what": "percent change Greece"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greece 2006 to 2007"
+  },
+  {
+   "value": 0.125313,
+   "what": "percent change Greece 2006 to 2007"
+  },
+  {
+   "value": 0.3,
+   "what": "change Greece 2006 to 2008"
+  },
+  {
+   "value": 0.37594,
+   "what": "percent change Greece 2006 to 2008"
+  },
+  {
+   "value": 0.6,
+   "what": "change Greece 2006 to 2009"
+  },
+  {
+   "value": 0.75188,
+   "what": "percent change Greece 2006 to 2009"
+  },
+  {
+   "value": 0.8,
+   "what": "change Greece 2006 to 2010"
+  },
+  {
+   "value": 1.002506,
+   "what": "percent change Greece 2006 to 2010"
+  },
+  {
+   "value": 0.8,
+   "what": "change Greece 2006 to 2011"
+  },
+  {
+   "value": 1.002506,
+   "what": "percent change Greece 2006 to 2011"
+  },
+  {
+   "value": 0.6,
+   "what": "change Greece 2006 to 2012"
+  },
+  {
+   "value": 0.75188,
+   "what": "percent change Greece 2006 to 2012"
+  },
+  {
+   "value": 1.3,
+   "what": "change Greece 2006 to 2013"
+  },
+  {
+   "value": 1.629073,
+   "what": "percent change Greece 2006 to 2013"
+  },
+  {
+   "value": 0.4,
+   "what": "change Greece 2007 to 2008"
+  },
+  {
+   "value": 0.501882,
+   "what": "percent change Greece 2007 to 2008"
+  },
+  {
+   "value": 0.7,
+   "what": "change Greece 2007 to 2009"
+  },
+  {
+   "value": 0.878294,
+   "what": "percent change Greece 2007 to 2009"
+  },
+  {
+   "value": 0.9,
+   "what": "change Greece 2007 to 2010"
+  },
+  {
+   "value": 1.129235,
+   "what": "percent change Greece 2007 to 2010"
+  },
+  {
+   "value": 0.9,
+   "what": "change Greece 2007 to 2011"
+  },
+  {
+   "value": 1.129235,
+   "what": "percent change Greece 2007 to 2011"
+  },
+  {
+   "value": 0.7,
+   "what": "change Greece 2007 to 2012"
+  },
+  {
+   "value": 0.878294,
+   "what": "percent change Greece 2007 to 2012"
+  },
+  {
+   "value": 1.4,
+   "what": "change Greece 2007 to 2013"
+  },
+  {
+   "value": 1.756587,
+   "what": "percent change Greece 2007 to 2013"
+  },
+  {
+   "value": 0.3,
+   "what": "change Greece 2008 to 2009"
+  },
+  {
+   "value": 0.374532,
+   "what": "percent change Greece 2008 to 2009"
+  },
+  {
+   "value": 0.5,
+   "what": "change Greece 2008 to 2010"
+  },
+  {
+   "value": 0.62422,
+   "what": "percent change Greece 2008 to 2010"
+  },
+  {
+   "value": 0.5,
+   "what": "change Greece 2008 to 2011"
+  },
+  {
+   "value": 0.62422,
+   "what": "percent change Greece 2008 to 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "change Greece 2008 to 2012"
+  },
+  {
+   "value": 0.374532,
+   "what": "percent change Greece 2008 to 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "change Greece 2008 to 2013"
+  },
+  {
+   "value": 1.248439,
+   "what": "percent change Greece 2008 to 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "change Greece 2009 to 2010"
+  },
+  {
+   "value": 0.248756,
+   "what": "percent change Greece 2009 to 2010"
+  },
+  {
+   "value": 0.2,
+   "what": "change Greece 2009 to 2011"
+  },
+  {
+   "value": 0.248756,
+   "what": "percent change Greece 2009 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Greece 2009 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Greece 2009 to 2012"
+  },
+  {
+   "value": 0.7,
+   "what": "change Greece 2009 to 2013"
+  },
+  {
+   "value": 0.870647,
+   "what": "percent change Greece 2009 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Greece 2010 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Greece 2010 to 2011"
+  },
+  {
+   "value": 0.2,
+   "what": "change Greece 2010 to 2012"
+  },
+  {
+   "value": 0.248139,
+   "what": "percent change Greece 2010 to 2012"
+  },
+  {
+   "value": 0.5,
+   "what": "change Greece 2010 to 2013"
+  },
+  {
+   "value": 0.620347,
+   "what": "percent change Greece 2010 to 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "change Greece 2011 to 2012"
+  },
+  {
+   "value": 0.248139,
+   "what": "percent change Greece 2011 to 2012"
+  },
+  {
+   "value": 0.5,
+   "what": "change Greece 2011 to 2013"
+  },
+  {
+   "value": 0.620347,
+   "what": "percent change Greece 2011 to 2013"
+  },
+  {
+   "value": 0.7,
+   "what": "change Greece 2012 to 2013"
+  },
+  {
+   "value": 0.870647,
+   "what": "percent change Greece 2012 to 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greece: 2006 vs 2007"
+  },
+  {
+   "value": 1.001255,
+   "what": "ratio Greece: 2006 / 2007"
+  },
+  {
+   "value": 0.998747,
+   "what": "ratio Greece: 2007 / 2006"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Greece: 2006 vs 2008"
+  },
+  {
+   "value": 0.996255,
+   "what": "ratio Greece: 2006 / 2008"
+  },
+  {
+   "value": 1.003759,
+   "what": "ratio Greece: 2008 / 2006"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Greece: 2006 vs 2009"
+  },
+  {
+   "value": 0.992537,
+   "what": "ratio Greece: 2006 / 2009"
+  },
+  {
+   "value": 1.007519,
+   "what": "ratio Greece: 2009 / 2006"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Greece: 2006 vs 2010"
+  },
+  {
+   "value": 0.990074,
+   "what": "ratio Greece: 2006 / 2010"
+  },
+  {
+   "value": 1.010025,
+   "what": "ratio Greece: 2010 / 2006"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Greece: 2006 vs 2011"
+  },
+  {
+   "value": 0.990074,
+   "what": "ratio Greece: 2006 / 2011"
+  },
+  {
+   "value": 1.010025,
+   "what": "ratio Greece: 2011 / 2006"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Greece: 2006 vs 2012"
+  },
+  {
+   "value": 0.992537,
+   "what": "ratio Greece: 2006 / 2012"
+  },
+  {
+   "value": 1.007519,
+   "what": "ratio Greece: 2012 / 2006"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Greece: 2006 vs 2013"
+  },
+  {
+   "value": 0.98397,
+   "what": "ratio Greece: 2006 / 2013"
+  },
+  {
+   "value": 1.016291,
+   "what": "ratio Greece: 2013 / 2006"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Greece: 2007 vs 2008"
+  },
+  {
+   "value": 0.995006,
+   "what": "ratio Greece: 2007 / 2008"
+  },
+  {
+   "value": 1.005019,
+   "what": "ratio Greece: 2008 / 2007"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Greece: 2007 vs 2009"
+  },
+  {
+   "value": 0.991294,
+   "what": "ratio Greece: 2007 / 2009"
+  },
+  {
+   "value": 1.008783,
+   "what": "ratio Greece: 2009 / 2007"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Greece: 2007 vs 2010"
+  },
+  {
+   "value": 0.988834,
+   "what": "ratio Greece: 2007 / 2010"
+  },
+  {
+   "value": 1.011292,
+   "what": "ratio Greece: 2010 / 2007"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Greece: 2007 vs 2011"
+  },
+  {
+   "value": 0.988834,
+   "what": "ratio Greece: 2007 / 2011"
+  },
+  {
+   "value": 1.011292,
+   "what": "ratio Greece: 2011 / 2007"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Greece: 2007 vs 2012"
+  },
+  {
+   "value": 0.991294,
+   "what": "ratio Greece: 2007 / 2012"
+  },
+  {
+   "value": 1.008783,
+   "what": "ratio Greece: 2012 / 2007"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Greece: 2007 vs 2013"
+  },
+  {
+   "value": 0.982737,
+   "what": "ratio Greece: 2007 / 2013"
+  },
+  {
+   "value": 1.017566,
+   "what": "ratio Greece: 2013 / 2007"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Greece: 2008 vs 2009"
+  },
+  {
+   "value": 0.996269,
+   "what": "ratio Greece: 2008 / 2009"
+  },
+  {
+   "value": 1.003745,
+   "what": "ratio Greece: 2009 / 2008"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Greece: 2008 vs 2010"
+  },
+  {
+   "value": 0.993797,
+   "what": "ratio Greece: 2008 / 2010"
+  },
+  {
+   "value": 1.006242,
+   "what": "ratio Greece: 2010 / 2008"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Greece: 2008 vs 2011"
+  },
+  {
+   "value": 0.993797,
+   "what": "ratio Greece: 2008 / 2011"
+  },
+  {
+   "value": 1.006242,
+   "what": "ratio Greece: 2011 / 2008"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Greece: 2008 vs 2012"
+  },
+  {
+   "value": 0.996269,
+   "what": "ratio Greece: 2008 / 2012"
+  },
+  {
+   "value": 1.003745,
+   "what": "ratio Greece: 2012 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Greece: 2008 vs 2013"
+  },
+  {
+   "value": 0.98767,
+   "what": "ratio Greece: 2008 / 2013"
+  },
+  {
+   "value": 1.012484,
+   "what": "ratio Greece: 2013 / 2008"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Greece: 2009 vs 2010"
+  },
+  {
+   "value": 0.997519,
+   "what": "ratio Greece: 2009 / 2010"
+  },
+  {
+   "value": 1.002488,
+   "what": "ratio Greece: 2010 / 2009"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Greece: 2009 vs 2011"
+  },
+  {
+   "value": 0.997519,
+   "what": "ratio Greece: 2009 / 2011"
+  },
+  {
+   "value": 1.002488,
+   "what": "ratio Greece: 2011 / 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Greece: 2009 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greece: 2009 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greece: 2012 / 2009"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Greece: 2009 vs 2013"
+  },
+  {
+   "value": 0.991369,
+   "what": "ratio Greece: 2009 / 2013"
+  },
+  {
+   "value": 1.008706,
+   "what": "ratio Greece: 2013 / 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Greece: 2010 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greece: 2010 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greece: 2011 / 2010"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Greece: 2010 vs 2012"
+  },
+  {
+   "value": 1.002488,
+   "what": "ratio Greece: 2010 / 2012"
+  },
+  {
+   "value": 0.997519,
+   "what": "ratio Greece: 2012 / 2010"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Greece: 2010 vs 2013"
+  },
+  {
+   "value": 0.993835,
+   "what": "ratio Greece: 2010 / 2013"
+  },
+  {
+   "value": 1.006203,
+   "what": "ratio Greece: 2013 / 2010"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Greece: 2011 vs 2012"
+  },
+  {
+   "value": 1.002488,
+   "what": "ratio Greece: 2011 / 2012"
+  },
+  {
+   "value": 0.997519,
+   "what": "ratio Greece: 2012 / 2011"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Greece: 2011 vs 2013"
+  },
+  {
+   "value": 0.993835,
+   "what": "ratio Greece: 2011 / 2013"
+  },
+  {
+   "value": 1.006203,
+   "what": "ratio Greece: 2013 / 2011"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Greece: 2012 vs 2013"
+  },
+  {
+   "value": 0.991369,
+   "what": "ratio Greece: 2012 / 2013"
+  },
+  {
+   "value": 1.008706,
+   "what": "ratio Greece: 2013 / 2012"
+  }
+ ],
+ "entities": {
+  "x": [
+   "2006",
+   "2007",
+   "2008",
+   "2009",
+   "2010",
+   "2011",
+   "2012",
+   "2013"
+  ],
+  "series": [
+   "Greece"
+  ]
+ }
+}

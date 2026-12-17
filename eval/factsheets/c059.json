@@ -1,0 +1,283 @@
+{
+ "id": "c059",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "deaths per 100 births",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Child mortality by country, 1991",
+ "x_label": "Country",
+ "y_label": "Child mortality (deaths per 100 births)",
+ "values": [
+  {
+   "x": "Algeria",
+   "series": "Child mortality",
+   "value": 5.1
+  },
+  {
+   "x": "Canada",
+   "series": "Child mortality",
+   "value": 0.8
+  },
+  {
+   "x": "Cape Verde",
+   "series": "Child mortality",
+   "value": 5.5
+  },
+  {
+   "x": "India",
+   "series": "Child mortality",
+   "value": 12.3
+  },
+  {
+   "x": "Ireland",
+   "series": "Child mortality",
+   "value": 0.9
+  }
+ ],
+ "series": {
+  "Child mortality": {
+   "max": {
+    "at": "India",
+    "value": 12.3
+   },
+   "min": {
+    "at": "Canada",
+    "value": 0.8
+   },
+   "mean": 4.92
+  }
+ },
+ "categories": {
+  "Algeria": {
+   "max": {
+    "series": "Child mortality",
+    "value": 5.1
+   },
+   "min": {
+    "series": "Child mortality",
+    "value": 5.1
+   }
+  },
+  "Canada": {
+   "max": {
+    "series": "Child mortality",
+    "value": 0.8
+   },
+   "min": {
+    "series": "Child mortality",
+    "value": 0.8
+   }
+  },
+  "Cape Verde": {
+   "max": {
+    "series": "Child mortality",
+    "value": 5.5
+   },
+   "min": {
+    "series": "Child mortality",
+    "value": 5.5
+   }
+  },
+  "India": {
+   "max": {
+    "series": "Child mortality",
+    "value": 12.3
+   },
+   "min": {
+    "series": "Child mortality",
+    "value": 12.3
+   }
+  },
+  "Ireland": {
+   "max": {
+    "series": "Child mortality",
+    "value": 0.9
+   },
+   "min": {
+    "series": "Child mortality",
+    "value": 0.9
+   }
+  }
+ },
+ "ranks": {
+  "Child mortality": [
+   "India",
+   "Cape Verde",
+   "Algeria",
+   "Ireland",
+   "Canada"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "India",
+   "series": "Child mortality",
+   "value": 12.3
+  },
+  "min": {
+   "x": "Canada",
+   "series": "Child mortality",
+   "value": 0.8
+  }
+ },
+ "numbers": [
+  {
+   "value": 5.1,
+   "what": "value Child mortality at Algeria"
+  },
+  {
+   "value": 0.8,
+   "what": "value Child mortality at Canada"
+  },
+  {
+   "value": 5.5,
+   "what": "value Child mortality at Cape Verde"
+  },
+  {
+   "value": 12.3,
+   "what": "value Child mortality at India"
+  },
+  {
+   "value": 0.9,
+   "what": "value Child mortality at Ireland"
+  },
+  {
+   "value": 4.92,
+   "what": "mean Child mortality"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Child mortality: Algeria vs Canada"
+  },
+  {
+   "value": 6.375,
+   "what": "ratio Child mortality: Algeria / Canada"
+  },
+  {
+   "value": 0.156863,
+   "what": "ratio Child mortality: Canada / Algeria"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Child mortality: Algeria vs Cape Verde"
+  },
+  {
+   "value": 0.927273,
+   "what": "ratio Child mortality: Algeria / Cape Verde"
+  },
+  {
+   "value": 1.078431,
+   "what": "ratio Child mortality: Cape Verde / Algeria"
+  },
+  {
+   "value": 7.2,
+   "what": "difference Child mortality: Algeria vs India"
+  },
+  {
+   "value": 0.414634,
+   "what": "ratio Child mortality: Algeria / India"
+  },
+  {
+   "value": 2.411765,
+   "what": "ratio Child mortality: India / Algeria"
+  },
+  {
+   "value": 4.2,
+   "what": "difference Child mortality: Algeria vs Ireland"
+  },
+  {
+   "value": 5.666667,
+   "what": "ratio Child mortality: Algeria / Ireland"
+  },
+  {
+   "value": 0.176471,
+   "what": "ratio Child mortality: Ireland / Algeria"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Child mortality: Canada vs Cape Verde"
+  },
+  {
+   "value": 0.145455,
+   "what": "ratio Child mortality: Canada / Cape Verde"
+  },
+  {
+   "value": 6.875,
+   "what": "ratio Child mortality: Cape Verde / Canada"
+  },
+  {
+   "value": 11.5,
+   "what": "difference Child mortality: Canada vs India"
+  },
+  {
+   "value": 0.065041,
+   "what": "ratio Child mortality: Canada / India"
+  },
+  {
+   "value": 15.375,
+   "what": "ratio Child mortality: India / Canada"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Child mortality: Canada vs Ireland"
+  },
+  {
+   "value": 0.888889,
+   "what": "ratio Child mortality: Canada / Ireland"
+  },
+  {
+   "value": 1.125,
+   "what": "ratio Child mortality: Ireland / Canada"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Child mortality: Cape Verde vs India"
+  },
+  {
+   "value": 0.447154,
+   "what": "ratio Child mortality: Cape Verde / India"
+  },
+  {
+   "value": 2.236364,
+   "what": "ratio Child mortality: India / Cape Verde"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Child mortality: Cape Verde vs Ireland"
+  },
+  {
+   "value": 6.111111,
+   "what": "ratio Child mortality: Cape Verde / Ireland"
+  },
+  {
+   "value": 0.163636,
+   "what": "ratio Child mortality: Ireland / Cape Verde"
+  },
+  {
+   "value": 11.4,
+   "what": "difference Child mortality: India vs Ireland"
+  },
+  {
+   "value": 13.666667,
+   "what": "ratio Child mortality: India / Ireland"
+  },
+  {
+   "value": 0.073171,
+   "what": "ratio Child mortality: Ireland / India"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Algeria",
+   "Canada",
+   "Cape Verde",
+   "India",
+   "Ireland"
+  ],
+  "series": [
+   "Child mortality"
+  ]
+ }
+}

@@ -1,0 +1,1048 @@
+{
+ "id": "c002",
+ "type": "grouped_bar",
+ "complexity": "5+",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Share of people with electricity by country, 1990 to 2010",
+ "x_label": "Country",
+ "y_label": "Share of people with electricity (%)",
+ "values": [
+  {
+   "x": "Belgium",
+   "series": "1990",
+   "value": 100.0
+  },
+  {
+   "x": "Belgium",
+   "series": "1995",
+   "value": 100.0
+  },
+  {
+   "x": "Belgium",
+   "series": "2000",
+   "value": 100.0
+  },
+  {
+   "x": "Belgium",
+   "series": "2005",
+   "value": 100.0
+  },
+  {
+   "x": "Belgium",
+   "series": "2010",
+   "value": 100.0
+  },
+  {
+   "x": "Cayman Islands",
+   "series": "1990",
+   "value": 99.8
+  },
+  {
+   "x": "Cayman Islands",
+   "series": "1995",
+   "value": 100.0
+  },
+  {
+   "x": "Cayman Islands",
+   "series": "2000",
+   "value": 100.0
+  },
+  {
+   "x": "Cayman Islands",
+   "series": "2005",
+   "value": 100.0
+  },
+  {
+   "x": "Cayman Islands",
+   "series": "2010",
+   "value": 100.0
+  },
+  {
+   "x": "Guam",
+   "series": "1990",
+   "value": 99.8
+  },
+  {
+   "x": "Guam",
+   "series": "1995",
+   "value": 100.0
+  },
+  {
+   "x": "Guam",
+   "series": "2000",
+   "value": 100.0
+  },
+  {
+   "x": "Guam",
+   "series": "2005",
+   "value": 100.0
+  },
+  {
+   "x": "Guam",
+   "series": "2010",
+   "value": 100.0
+  }
+ ],
+ "series": {
+  "Belgium": {
+   "first": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2010",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "min": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "mean": 100.0,
+   "largest_step": {
+    "from": "1990",
+    "to": "1995",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "1990",
+     "to": "1995",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1995",
+     "to": "2000",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2000",
+     "to": "2005",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Cayman Islands": {
+   "first": {
+    "at": "1990",
+    "value": 99.8
+   },
+   "last": {
+    "at": "2010",
+    "value": 100.0
+   },
+   "change": 0.20000000000000284,
+   "direction": "up",
+   "pct_change": 0.20040080160320925,
+   "max": {
+    "at": "1995",
+    "value": 100.0
+   },
+   "min": {
+    "at": "1990",
+    "value": 99.8
+   },
+   "mean": 99.96000000000001,
+   "largest_step": {
+    "from": "1990",
+    "to": "1995",
+    "change": 0.20000000000000284
+   },
+   "steps": [
+    {
+     "from": "1990",
+     "to": "1995",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "2000",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2000",
+     "to": "2005",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Guam": {
+   "first": {
+    "at": "1990",
+    "value": 99.8
+   },
+   "last": {
+    "at": "2010",
+    "value": 100.0
+   },
+   "change": 0.20000000000000284,
+   "direction": "up",
+   "pct_change": 0.20040080160320925,
+   "max": {
+    "at": "1995",
+    "value": 100.0
+   },
+   "min": {
+    "at": "1990",
+    "value": 99.8
+   },
+   "mean": 99.96000000000001,
+   "largest_step": {
+    "from": "1990",
+    "to": "1995",
+    "change": 0.20000000000000284
+   },
+   "steps": [
+    {
+     "from": "1990",
+     "to": "1995",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "2000",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2000",
+     "to": "2005",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "1990": {
+   "max": {
+    "at": "Belgium",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Cayman Islands",
+    "value": 99.8
+   },
+   "mean": 99.86666666666667
+  },
+  "1995": {
+   "max": {
+    "at": "Belgium",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Belgium",
+    "value": 100.0
+   },
+   "mean": 100.0
+  },
+  "2000": {
+   "max": {
+    "at": "Belgium",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Belgium",
+    "value": 100.0
+   },
+   "mean": 100.0
+  },
+  "2005": {
+   "max": {
+    "at": "Belgium",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Belgium",
+    "value": 100.0
+   },
+   "mean": 100.0
+  },
+  "2010": {
+   "max": {
+    "at": "Belgium",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Belgium",
+    "value": 100.0
+   },
+   "mean": 100.0
+  }
+ },
+ "categories": {
+  "Belgium": {
+   "max": {
+    "series": "1990",
+    "value": 100.0
+   },
+   "min": {
+    "series": "1990",
+    "value": 100.0
+   }
+  },
+  "Cayman Islands": {
+   "max": {
+    "series": "1995",
+    "value": 100.0
+   },
+   "min": {
+    "series": "1990",
+    "value": 99.8
+   }
+  },
+  "Guam": {
+   "max": {
+    "series": "1995",
+    "value": 100.0
+   },
+   "min": {
+    "series": "1990",
+    "value": 99.8
+   }
+  }
+ },
+ "ranks": {
+  "1990": [
+   "Belgium",
+   "Cayman Islands",
+   "Guam"
+  ],
+  "1995": [
+   "Belgium",
+   "Cayman Islands",
+   "Guam"
+  ],
+  "2000": [
+   "Belgium",
+   "Cayman Islands",
+   "Guam"
+  ],
+  "2005": [
+   "Belgium",
+   "Cayman Islands",
+   "Guam"
+  ],
+  "2010": [
+   "Belgium",
+   "Cayman Islands",
+   "Guam"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Guam",
+   "series": "2010",
+   "value": 100.0
+  },
+  "min": {
+   "x": "Cayman Islands",
+   "series": "1990",
+   "value": 99.8
+  }
+ },
+ "numbers": [
+  {
+   "value": 100.0,
+   "what": "value 1990 at Belgium"
+  },
+  {
+   "value": 100.0,
+   "what": "value 1995 at Belgium"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2000 at Belgium"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2005 at Belgium"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2010 at Belgium"
+  },
+  {
+   "value": 99.8,
+   "what": "value 1990 at Cayman Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "value 1995 at Cayman Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2000 at Cayman Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2005 at Cayman Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2010 at Cayman Islands"
+  },
+  {
+   "value": 99.8,
+   "what": "value 1990 at Guam"
+  },
+  {
+   "value": 100.0,
+   "what": "value 1995 at Guam"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2000 at Guam"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2005 at Guam"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2010 at Guam"
+  },
+  {
+   "value": 0.0,
+   "what": "change Belgium 1990 to 2010"
+  },
+  {
+   "value": 100.0,
+   "what": "mean Belgium"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Belgium"
+  },
+  {
+   "value": 0.0,
+   "what": "change Belgium 1990 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Belgium 1990 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "change Belgium 1990 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Belgium 1990 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Belgium 1990 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Belgium 1990 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Belgium 1990 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Belgium 1990 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Belgium 1995 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Belgium 1995 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Belgium 1995 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Belgium 1995 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Belgium 1995 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Belgium 1995 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Belgium 2000 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Belgium 2000 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Belgium 2000 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Belgium 2000 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Belgium 2005 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Belgium 2005 to 2010"
+  },
+  {
+   "value": 0.2,
+   "what": "change Cayman Islands 1990 to 2010"
+  },
+  {
+   "value": 99.96,
+   "what": "mean Cayman Islands"
+  },
+  {
+   "value": 0.200401,
+   "what": "percent change Cayman Islands"
+  },
+  {
+   "value": 0.2,
+   "what": "change Cayman Islands 1990 to 1995"
+  },
+  {
+   "value": 0.200401,
+   "what": "percent change Cayman Islands 1990 to 1995"
+  },
+  {
+   "value": 0.2,
+   "what": "change Cayman Islands 1990 to 2000"
+  },
+  {
+   "value": 0.200401,
+   "what": "percent change Cayman Islands 1990 to 2000"
+  },
+  {
+   "value": 0.2,
+   "what": "change Cayman Islands 1990 to 2005"
+  },
+  {
+   "value": 0.200401,
+   "what": "percent change Cayman Islands 1990 to 2005"
+  },
+  {
+   "value": 0.2,
+   "what": "change Cayman Islands 1990 to 2010"
+  },
+  {
+   "value": 0.200401,
+   "what": "percent change Cayman Islands 1990 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Cayman Islands 1995 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Cayman Islands 1995 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Cayman Islands 1995 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Cayman Islands 1995 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Cayman Islands 1995 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Cayman Islands 1995 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Cayman Islands 2000 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Cayman Islands 2000 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Cayman Islands 2000 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Cayman Islands 2000 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Cayman Islands 2005 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Cayman Islands 2005 to 2010"
+  },
+  {
+   "value": 0.2,
+   "what": "change Guam 1990 to 2010"
+  },
+  {
+   "value": 99.96,
+   "what": "mean Guam"
+  },
+  {
+   "value": 0.200401,
+   "what": "percent change Guam"
+  },
+  {
+   "value": 0.2,
+   "what": "change Guam 1990 to 1995"
+  },
+  {
+   "value": 0.200401,
+   "what": "percent change Guam 1990 to 1995"
+  },
+  {
+   "value": 0.2,
+   "what": "change Guam 1990 to 2000"
+  },
+  {
+   "value": 0.200401,
+   "what": "percent change Guam 1990 to 2000"
+  },
+  {
+   "value": 0.2,
+   "what": "change Guam 1990 to 2005"
+  },
+  {
+   "value": 0.200401,
+   "what": "percent change Guam 1990 to 2005"
+  },
+  {
+   "value": 0.2,
+   "what": "change Guam 1990 to 2010"
+  },
+  {
+   "value": 0.200401,
+   "what": "percent change Guam 1990 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guam 1995 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Guam 1995 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guam 1995 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Guam 1995 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guam 1995 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Guam 1995 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guam 2000 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Guam 2000 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guam 2000 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Guam 2000 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guam 2005 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Guam 2005 to 2010"
+  },
+  {
+   "value": 99.866667,
+   "what": "mean 1990"
+  },
+  {
+   "value": 0.2,
+   "what": "difference 1990: Belgium vs Cayman Islands"
+  },
+  {
+   "value": 1.002004,
+   "what": "ratio 1990: Belgium / Cayman Islands"
+  },
+  {
+   "value": 0.998,
+   "what": "ratio 1990: Cayman Islands / Belgium"
+  },
+  {
+   "value": 0.2,
+   "what": "difference 1990: Belgium vs Guam"
+  },
+  {
+   "value": 1.002004,
+   "what": "ratio 1990: Belgium / Guam"
+  },
+  {
+   "value": 0.998,
+   "what": "ratio 1990: Guam / Belgium"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 1990: Cayman Islands vs Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1990: Cayman Islands / Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1990: Guam / Cayman Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "mean 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 1995: Belgium vs Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1995: Belgium / Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1995: Cayman Islands / Belgium"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 1995: Belgium vs Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1995: Belgium / Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1995: Guam / Belgium"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 1995: Cayman Islands vs Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1995: Cayman Islands / Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1995: Guam / Cayman Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "mean 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2000: Belgium vs Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2000: Belgium / Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2000: Cayman Islands / Belgium"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2000: Belgium vs Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2000: Belgium / Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2000: Guam / Belgium"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2000: Cayman Islands vs Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2000: Cayman Islands / Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2000: Guam / Cayman Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "mean 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2005: Belgium vs Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2005: Belgium / Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2005: Cayman Islands / Belgium"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2005: Belgium vs Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2005: Belgium / Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2005: Guam / Belgium"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2005: Cayman Islands vs Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2005: Cayman Islands / Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2005: Guam / Cayman Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "mean 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2010: Belgium vs Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2010: Belgium / Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2010: Cayman Islands / Belgium"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2010: Belgium vs Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2010: Belgium / Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2010: Guam / Belgium"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2010: Cayman Islands vs Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2010: Cayman Islands / Guam"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2010: Guam / Cayman Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Belgium: 1990 vs 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Belgium: 1990 vs 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Belgium: 1990 vs 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Belgium: 1990 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Belgium: 1995 vs 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Belgium: 1995 vs 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Belgium: 1995 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Belgium: 2000 vs 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Belgium: 2000 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Belgium: 2005 vs 2010"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Cayman Islands: 1990 vs 1995"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Cayman Islands: 1990 vs 2000"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Cayman Islands: 1990 vs 2005"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Cayman Islands: 1990 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Cayman Islands: 1995 vs 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Cayman Islands: 1995 vs 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Cayman Islands: 1995 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Cayman Islands: 2000 vs 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Cayman Islands: 2000 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Cayman Islands: 2005 vs 2010"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Guam: 1990 vs 1995"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Guam: 1990 vs 2000"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Guam: 1990 vs 2005"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Guam: 1990 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Guam: 1995 vs 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Guam: 1995 vs 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Guam: 1995 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Guam: 2000 vs 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Guam: 2000 vs 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Guam: 2005 vs 2010"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Belgium",
+   "Cayman Islands",
+   "Guam"
+  ],
+  "series": [
+   "1990",
+   "1995",
+   "2000",
+   "2005",
+   "2010"
+  ]
+ }
+}

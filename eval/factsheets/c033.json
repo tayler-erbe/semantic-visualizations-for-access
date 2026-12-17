@@ -1,0 +1,664 @@
+{
+ "id": "c033",
+ "type": "stacked_bar",
+ "complexity": "2-4",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from coal and solar, 2019",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Armenia",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Armenia",
+   "series": "Solar",
+   "value": 0.8
+  },
+  {
+   "x": "Aruba",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Aruba",
+   "series": "Solar",
+   "value": 3.0
+  },
+  {
+   "x": "Australia",
+   "series": "Coal",
+   "value": 56.4
+  },
+  {
+   "x": "Australia",
+   "series": "Solar",
+   "value": 6.9
+  },
+  {
+   "x": "East Timor",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "East Timor",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "France",
+   "series": "Coal",
+   "value": 0.6
+  },
+  {
+   "x": "France",
+   "series": "Solar",
+   "value": 2.1
+  },
+  {
+   "x": "Japan",
+   "series": "Coal",
+   "value": 33.5
+  },
+  {
+   "x": "Japan",
+   "series": "Solar",
+   "value": 6.4
+  }
+ ],
+ "series": {
+  "Coal": {
+   "max": {
+    "at": "Australia",
+    "value": 56.4
+   },
+   "min": {
+    "at": "Armenia",
+    "value": 0.0
+   },
+   "mean": 15.083333333333334
+  },
+  "Solar": {
+   "max": {
+    "at": "Australia",
+    "value": 6.9
+   },
+   "min": {
+    "at": "East Timor",
+    "value": 0.0
+   },
+   "mean": 3.1999999999999997
+  }
+ },
+ "categories": {
+  "Armenia": {
+   "max": {
+    "series": "Solar",
+    "value": 0.8
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 0.8
+  },
+  "Aruba": {
+   "max": {
+    "series": "Solar",
+    "value": 3.0
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 3.0
+  },
+  "Australia": {
+   "max": {
+    "series": "Coal",
+    "value": 56.4
+   },
+   "min": {
+    "series": "Solar",
+    "value": 6.9
+   },
+   "total": 63.3
+  },
+  "East Timor": {
+   "max": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 0.0
+  },
+  "France": {
+   "max": {
+    "series": "Solar",
+    "value": 2.1
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.6
+   },
+   "total": 2.7
+  },
+  "Japan": {
+   "max": {
+    "series": "Coal",
+    "value": 33.5
+   },
+   "min": {
+    "series": "Solar",
+    "value": 6.4
+   },
+   "total": 39.9
+  }
+ },
+ "ranks": {
+  "Coal": [
+   "Australia",
+   "Japan",
+   "France",
+   "Armenia",
+   "Aruba",
+   "East Timor"
+  ],
+  "Solar": [
+   "Australia",
+   "Japan",
+   "Aruba",
+   "France",
+   "Armenia",
+   "East Timor"
+  ],
+  "_total": [
+   "Australia",
+   "Japan",
+   "Aruba",
+   "France",
+   "Armenia",
+   "East Timor"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Australia",
+   "series": "Coal",
+   "value": 56.4
+  },
+  "min": {
+   "x": "Armenia",
+   "series": "Coal",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.0,
+   "what": "value Coal at Armenia"
+  },
+  {
+   "value": 0.8,
+   "what": "value Solar at Armenia"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Aruba"
+  },
+  {
+   "value": 3.0,
+   "what": "value Solar at Aruba"
+  },
+  {
+   "value": 56.4,
+   "what": "value Coal at Australia"
+  },
+  {
+   "value": 6.9,
+   "what": "value Solar at Australia"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at East Timor"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at East Timor"
+  },
+  {
+   "value": 0.6,
+   "what": "value Coal at France"
+  },
+  {
+   "value": 2.1,
+   "what": "value Solar at France"
+  },
+  {
+   "value": 33.5,
+   "what": "value Coal at Japan"
+  },
+  {
+   "value": 6.4,
+   "what": "value Solar at Japan"
+  },
+  {
+   "value": 15.083333,
+   "what": "mean Coal"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Armenia vs Aruba"
+  },
+  {
+   "value": 56.4,
+   "what": "difference Coal: Armenia vs Australia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Armenia / Australia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Armenia vs East Timor"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Coal: Armenia vs France"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Armenia / France"
+  },
+  {
+   "value": 33.5,
+   "what": "difference Coal: Armenia vs Japan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Armenia / Japan"
+  },
+  {
+   "value": 56.4,
+   "what": "difference Coal: Aruba vs Australia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Aruba / Australia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Aruba vs East Timor"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Coal: Aruba vs France"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Aruba / France"
+  },
+  {
+   "value": 33.5,
+   "what": "difference Coal: Aruba vs Japan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Aruba / Japan"
+  },
+  {
+   "value": 56.4,
+   "what": "difference Coal: Australia vs East Timor"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: East Timor / Australia"
+  },
+  {
+   "value": 55.8,
+   "what": "difference Coal: Australia vs France"
+  },
+  {
+   "value": 94.0,
+   "what": "ratio Coal: Australia / France"
+  },
+  {
+   "value": 0.010638,
+   "what": "ratio Coal: France / Australia"
+  },
+  {
+   "value": 22.9,
+   "what": "difference Coal: Australia vs Japan"
+  },
+  {
+   "value": 1.683582,
+   "what": "ratio Coal: Australia / Japan"
+  },
+  {
+   "value": 0.593972,
+   "what": "ratio Coal: Japan / Australia"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Coal: East Timor vs France"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: East Timor / France"
+  },
+  {
+   "value": 33.5,
+   "what": "difference Coal: East Timor vs Japan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: East Timor / Japan"
+  },
+  {
+   "value": 32.9,
+   "what": "difference Coal: France vs Japan"
+  },
+  {
+   "value": 0.01791,
+   "what": "ratio Coal: France / Japan"
+  },
+  {
+   "value": 55.833333,
+   "what": "ratio Coal: Japan / France"
+  },
+  {
+   "value": 3.2,
+   "what": "mean Solar"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Solar: Armenia vs Aruba"
+  },
+  {
+   "value": 0.266667,
+   "what": "ratio Solar: Armenia / Aruba"
+  },
+  {
+   "value": 3.75,
+   "what": "ratio Solar: Aruba / Armenia"
+  },
+  {
+   "value": 6.1,
+   "what": "difference Solar: Armenia vs Australia"
+  },
+  {
+   "value": 0.115942,
+   "what": "ratio Solar: Armenia / Australia"
+  },
+  {
+   "value": 8.625,
+   "what": "ratio Solar: Australia / Armenia"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Solar: Armenia vs East Timor"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: East Timor / Armenia"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Solar: Armenia vs France"
+  },
+  {
+   "value": 0.380952,
+   "what": "ratio Solar: Armenia / France"
+  },
+  {
+   "value": 2.625,
+   "what": "ratio Solar: France / Armenia"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Solar: Armenia vs Japan"
+  },
+  {
+   "value": 0.125,
+   "what": "ratio Solar: Armenia / Japan"
+  },
+  {
+   "value": 8.0,
+   "what": "ratio Solar: Japan / Armenia"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Solar: Aruba vs Australia"
+  },
+  {
+   "value": 0.434783,
+   "what": "ratio Solar: Aruba / Australia"
+  },
+  {
+   "value": 2.3,
+   "what": "ratio Solar: Australia / Aruba"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Solar: Aruba vs East Timor"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: East Timor / Aruba"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Solar: Aruba vs France"
+  },
+  {
+   "value": 1.428571,
+   "what": "ratio Solar: Aruba / France"
+  },
+  {
+   "value": 0.7,
+   "what": "ratio Solar: France / Aruba"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Solar: Aruba vs Japan"
+  },
+  {
+   "value": 0.46875,
+   "what": "ratio Solar: Aruba / Japan"
+  },
+  {
+   "value": 2.133333,
+   "what": "ratio Solar: Japan / Aruba"
+  },
+  {
+   "value": 6.9,
+   "what": "difference Solar: Australia vs East Timor"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: East Timor / Australia"
+  },
+  {
+   "value": 4.8,
+   "what": "difference Solar: Australia vs France"
+  },
+  {
+   "value": 3.285714,
+   "what": "ratio Solar: Australia / France"
+  },
+  {
+   "value": 0.304348,
+   "what": "ratio Solar: France / Australia"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Solar: Australia vs Japan"
+  },
+  {
+   "value": 1.078125,
+   "what": "ratio Solar: Australia / Japan"
+  },
+  {
+   "value": 0.927536,
+   "what": "ratio Solar: Japan / Australia"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Solar: East Timor vs France"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: East Timor / France"
+  },
+  {
+   "value": 6.4,
+   "what": "difference Solar: East Timor vs Japan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: East Timor / Japan"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Solar: France vs Japan"
+  },
+  {
+   "value": 0.328125,
+   "what": "ratio Solar: France / Japan"
+  },
+  {
+   "value": 3.047619,
+   "what": "ratio Solar: Japan / France"
+  },
+  {
+   "value": 0.8,
+   "what": "total at Armenia"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at Armenia: Coal vs Solar"
+  },
+  {
+   "value": 3.0,
+   "what": "total at Aruba"
+  },
+  {
+   "value": 3.0,
+   "what": "difference at Aruba: Coal vs Solar"
+  },
+  {
+   "value": 63.3,
+   "what": "total at Australia"
+  },
+  {
+   "value": 49.5,
+   "what": "difference at Australia: Coal vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "total at East Timor"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at East Timor: Coal vs Solar"
+  },
+  {
+   "value": 2.7,
+   "what": "total at France"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at France: Coal vs Solar"
+  },
+  {
+   "value": 39.9,
+   "what": "total at Japan"
+  },
+  {
+   "value": 27.1,
+   "what": "difference at Japan: Coal vs Solar"
+  },
+  {
+   "value": 23.4,
+   "what": "difference in total: Australia vs Japan"
+  },
+  {
+   "value": 60.3,
+   "what": "difference in total: Australia vs Aruba"
+  },
+  {
+   "value": 60.6,
+   "what": "difference in total: Australia vs France"
+  },
+  {
+   "value": 62.5,
+   "what": "difference in total: Australia vs Armenia"
+  },
+  {
+   "value": 63.3,
+   "what": "difference in total: Australia vs East Timor"
+  },
+  {
+   "value": 36.9,
+   "what": "difference in total: Japan vs Aruba"
+  },
+  {
+   "value": 37.2,
+   "what": "difference in total: Japan vs France"
+  },
+  {
+   "value": 39.1,
+   "what": "difference in total: Japan vs Armenia"
+  },
+  {
+   "value": 39.9,
+   "what": "difference in total: Japan vs East Timor"
+  },
+  {
+   "value": 0.3,
+   "what": "difference in total: Aruba vs France"
+  },
+  {
+   "value": 2.2,
+   "what": "difference in total: Aruba vs Armenia"
+  },
+  {
+   "value": 3.0,
+   "what": "difference in total: Aruba vs East Timor"
+  },
+  {
+   "value": 1.9,
+   "what": "difference in total: France vs Armenia"
+  },
+  {
+   "value": 2.7,
+   "what": "difference in total: France vs East Timor"
+  },
+  {
+   "value": 0.8,
+   "what": "difference in total: Armenia vs East Timor"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Armenia",
+   "Aruba",
+   "Australia",
+   "East Timor",
+   "France",
+   "Japan"
+  ],
+  "series": [
+   "Coal",
+   "Solar"
+  ]
+ }
+}

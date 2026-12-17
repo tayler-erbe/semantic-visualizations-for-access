@@ -1,0 +1,4777 @@
+{
+ "id": "c119",
+ "type": "line",
+ "complexity": "5+",
+ "unit": "million tonnes",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Annual CO2 emissions, 5 countries, 1966-2006",
+ "x_label": "Year",
+ "y_label": "Annual CO2 emissions (million tonnes)",
+ "values": [
+  {
+   "x": "1966",
+   "series": "French Polynesia",
+   "value": 0.1
+  },
+  {
+   "x": "1971",
+   "series": "French Polynesia",
+   "value": 0.2
+  },
+  {
+   "x": "1976",
+   "series": "French Polynesia",
+   "value": 0.2
+  },
+  {
+   "x": "1981",
+   "series": "French Polynesia",
+   "value": 0.3
+  },
+  {
+   "x": "1986",
+   "series": "French Polynesia",
+   "value": 0.6
+  },
+  {
+   "x": "1991",
+   "series": "French Polynesia",
+   "value": 0.5
+  },
+  {
+   "x": "1996",
+   "series": "French Polynesia",
+   "value": 0.5
+  },
+  {
+   "x": "2001",
+   "series": "French Polynesia",
+   "value": 0.8
+  },
+  {
+   "x": "2006",
+   "series": "French Polynesia",
+   "value": 0.8
+  },
+  {
+   "x": "1966",
+   "series": "Jamaica",
+   "value": 3.4
+  },
+  {
+   "x": "1971",
+   "series": "Jamaica",
+   "value": 5.5
+  },
+  {
+   "x": "1976",
+   "series": "Jamaica",
+   "value": 6.9
+  },
+  {
+   "x": "1981",
+   "series": "Jamaica",
+   "value": 7.0
+  },
+  {
+   "x": "1986",
+   "series": "Jamaica",
+   "value": 4.3
+  },
+  {
+   "x": "1991",
+   "series": "Jamaica",
+   "value": 7.8
+  },
+  {
+   "x": "1996",
+   "series": "Jamaica",
+   "value": 9.7
+  },
+  {
+   "x": "2001",
+   "series": "Jamaica",
+   "value": 10.6
+  },
+  {
+   "x": "2006",
+   "series": "Jamaica",
+   "value": 11.6
+  },
+  {
+   "x": "1966",
+   "series": "Lebanon",
+   "value": 3.4
+  },
+  {
+   "x": "1971",
+   "series": "Lebanon",
+   "value": 5.0
+  },
+  {
+   "x": "1976",
+   "series": "Lebanon",
+   "value": 5.6
+  },
+  {
+   "x": "1981",
+   "series": "Lebanon",
+   "value": 5.5
+  },
+  {
+   "x": "1986",
+   "series": "Lebanon",
+   "value": 7.0
+  },
+  {
+   "x": "1991",
+   "series": "Lebanon",
+   "value": 8.1
+  },
+  {
+   "x": "1996",
+   "series": "Lebanon",
+   "value": 12.8
+  },
+  {
+   "x": "2001",
+   "series": "Lebanon",
+   "value": 16.4
+  },
+  {
+   "x": "2006",
+   "series": "Lebanon",
+   "value": 14.8
+  },
+  {
+   "x": "1966",
+   "series": "Rwanda",
+   "value": 0.0
+  },
+  {
+   "x": "1971",
+   "series": "Rwanda",
+   "value": 0.1
+  },
+  {
+   "x": "1976",
+   "series": "Rwanda",
+   "value": 0.2
+  },
+  {
+   "x": "1981",
+   "series": "Rwanda",
+   "value": 0.6
+  },
+  {
+   "x": "1986",
+   "series": "Rwanda",
+   "value": 0.6
+  },
+  {
+   "x": "1991",
+   "series": "Rwanda",
+   "value": 0.5
+  },
+  {
+   "x": "1996",
+   "series": "Rwanda",
+   "value": 0.5
+  },
+  {
+   "x": "2001",
+   "series": "Rwanda",
+   "value": 0.5
+  },
+  {
+   "x": "2006",
+   "series": "Rwanda",
+   "value": 0.5
+  },
+  {
+   "x": "1966",
+   "series": "Vanuatu",
+   "value": 0.1
+  },
+  {
+   "x": "1971",
+   "series": "Vanuatu",
+   "value": 0.1
+  },
+  {
+   "x": "1976",
+   "series": "Vanuatu",
+   "value": 0.0
+  },
+  {
+   "x": "1981",
+   "series": "Vanuatu",
+   "value": 0.0
+  },
+  {
+   "x": "1986",
+   "series": "Vanuatu",
+   "value": 0.1
+  },
+  {
+   "x": "1991",
+   "series": "Vanuatu",
+   "value": 0.1
+  },
+  {
+   "x": "1996",
+   "series": "Vanuatu",
+   "value": 0.1
+  },
+  {
+   "x": "2001",
+   "series": "Vanuatu",
+   "value": 0.1
+  },
+  {
+   "x": "2006",
+   "series": "Vanuatu",
+   "value": 0.1
+  }
+ ],
+ "series": {
+  "French Polynesia": {
+   "first": {
+    "at": "1966",
+    "value": 0.1
+   },
+   "last": {
+    "at": "2006",
+    "value": 0.8
+   },
+   "change": 0.7000000000000001,
+   "direction": "up",
+   "pct_change": 700.0,
+   "max": {
+    "at": "2001",
+    "value": 0.8
+   },
+   "min": {
+    "at": "1966",
+    "value": 0.1
+   },
+   "mean": 0.4444444444444444,
+   "largest_step": {
+    "from": "1996",
+    "to": "2001",
+    "change": 0.30000000000000004
+   },
+   "steps": [
+    {
+     "from": "1966",
+     "to": "1971",
+     "change": 0.1,
+     "direction": "up"
+    },
+    {
+     "from": "1971",
+     "to": "1976",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1976",
+     "to": "1981",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "1981",
+     "to": "1986",
+     "change": 0.3,
+     "direction": "up"
+    },
+    {
+     "from": "1986",
+     "to": "1991",
+     "change": -0.09999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 0.30000000000000004,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Jamaica": {
+   "first": {
+    "at": "1966",
+    "value": 3.4
+   },
+   "last": {
+    "at": "2006",
+    "value": 11.6
+   },
+   "change": 8.2,
+   "direction": "up",
+   "pct_change": 241.17647058823528,
+   "max": {
+    "at": "2006",
+    "value": 11.6
+   },
+   "min": {
+    "at": "1966",
+    "value": 3.4
+   },
+   "mean": 7.422222222222222,
+   "largest_step": {
+    "from": "1986",
+    "to": "1991",
+    "change": 3.5
+   },
+   "steps": [
+    {
+     "from": "1966",
+     "to": "1971",
+     "change": 2.1,
+     "direction": "up"
+    },
+    {
+     "from": "1971",
+     "to": "1976",
+     "change": 1.4000000000000004,
+     "direction": "up"
+    },
+    {
+     "from": "1976",
+     "to": "1981",
+     "change": 0.09999999999999964,
+     "direction": "up"
+    },
+    {
+     "from": "1981",
+     "to": "1986",
+     "change": -2.7,
+     "direction": "down"
+    },
+    {
+     "from": "1986",
+     "to": "1991",
+     "change": 3.5,
+     "direction": "up"
+    },
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 1.8999999999999995,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 0.9000000000000004,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 1.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Lebanon": {
+   "first": {
+    "at": "1966",
+    "value": 3.4
+   },
+   "last": {
+    "at": "2006",
+    "value": 14.8
+   },
+   "change": 11.4,
+   "direction": "up",
+   "pct_change": 335.29411764705884,
+   "max": {
+    "at": "2001",
+    "value": 16.4
+   },
+   "min": {
+    "at": "1966",
+    "value": 3.4
+   },
+   "mean": 8.733333333333333,
+   "largest_step": {
+    "from": "1991",
+    "to": "1996",
+    "change": 4.700000000000001
+   },
+   "steps": [
+    {
+     "from": "1966",
+     "to": "1971",
+     "change": 1.6,
+     "direction": "up"
+    },
+    {
+     "from": "1971",
+     "to": "1976",
+     "change": 0.5999999999999996,
+     "direction": "up"
+    },
+    {
+     "from": "1976",
+     "to": "1981",
+     "change": -0.09999999999999964,
+     "direction": "down"
+    },
+    {
+     "from": "1981",
+     "to": "1986",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "1986",
+     "to": "1991",
+     "change": 1.0999999999999996,
+     "direction": "up"
+    },
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 4.700000000000001,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 3.599999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": -1.5999999999999979,
+     "direction": "down"
+    }
+   ]
+  },
+  "Rwanda": {
+   "first": {
+    "at": "1966",
+    "value": 0.0
+   },
+   "last": {
+    "at": "2006",
+    "value": 0.5
+   },
+   "change": 0.5,
+   "direction": "up",
+   "pct_change": null,
+   "max": {
+    "at": "1981",
+    "value": 0.6
+   },
+   "min": {
+    "at": "1966",
+    "value": 0.0
+   },
+   "mean": 0.3888888888888889,
+   "largest_step": {
+    "from": "1976",
+    "to": "1981",
+    "change": 0.39999999999999997
+   },
+   "steps": [
+    {
+     "from": "1966",
+     "to": "1971",
+     "change": 0.1,
+     "direction": "up"
+    },
+    {
+     "from": "1971",
+     "to": "1976",
+     "change": 0.1,
+     "direction": "up"
+    },
+    {
+     "from": "1976",
+     "to": "1981",
+     "change": 0.39999999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "1981",
+     "to": "1986",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1986",
+     "to": "1991",
+     "change": -0.09999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Vanuatu": {
+   "first": {
+    "at": "1966",
+    "value": 0.1
+   },
+   "last": {
+    "at": "2006",
+    "value": 0.1
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "1966",
+    "value": 0.1
+   },
+   "min": {
+    "at": "1976",
+    "value": 0.0
+   },
+   "mean": 0.07777777777777778,
+   "largest_step": {
+    "from": "1971",
+    "to": "1976",
+    "change": -0.1
+   },
+   "steps": [
+    {
+     "from": "1966",
+     "to": "1971",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1971",
+     "to": "1976",
+     "change": -0.1,
+     "direction": "down"
+    },
+    {
+     "from": "1976",
+     "to": "1981",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1981",
+     "to": "1986",
+     "change": 0.1,
+     "direction": "up"
+    },
+    {
+     "from": "1986",
+     "to": "1991",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1966": {
+   "max": {
+    "series": "Jamaica",
+    "value": 3.4
+   },
+   "min": {
+    "series": "Rwanda",
+    "value": 0.0
+   }
+  },
+  "1971": {
+   "max": {
+    "series": "Jamaica",
+    "value": 5.5
+   },
+   "min": {
+    "series": "Rwanda",
+    "value": 0.1
+   }
+  },
+  "1976": {
+   "max": {
+    "series": "Jamaica",
+    "value": 6.9
+   },
+   "min": {
+    "series": "Vanuatu",
+    "value": 0.0
+   }
+  },
+  "1981": {
+   "max": {
+    "series": "Jamaica",
+    "value": 7.0
+   },
+   "min": {
+    "series": "Vanuatu",
+    "value": 0.0
+   }
+  },
+  "1986": {
+   "max": {
+    "series": "Lebanon",
+    "value": 7.0
+   },
+   "min": {
+    "series": "Vanuatu",
+    "value": 0.1
+   }
+  },
+  "1991": {
+   "max": {
+    "series": "Lebanon",
+    "value": 8.1
+   },
+   "min": {
+    "series": "Vanuatu",
+    "value": 0.1
+   }
+  },
+  "1996": {
+   "max": {
+    "series": "Lebanon",
+    "value": 12.8
+   },
+   "min": {
+    "series": "Vanuatu",
+    "value": 0.1
+   }
+  },
+  "2001": {
+   "max": {
+    "series": "Lebanon",
+    "value": 16.4
+   },
+   "min": {
+    "series": "Vanuatu",
+    "value": 0.1
+   }
+  },
+  "2006": {
+   "max": {
+    "series": "Lebanon",
+    "value": 14.8
+   },
+   "min": {
+    "series": "Vanuatu",
+    "value": 0.1
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2001",
+   "series": "Lebanon",
+   "value": 16.4
+  },
+  "min": {
+   "x": "1966",
+   "series": "Rwanda",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.1,
+   "what": "value French Polynesia at 1966"
+  },
+  {
+   "value": 0.2,
+   "what": "value French Polynesia at 1971"
+  },
+  {
+   "value": 0.2,
+   "what": "value French Polynesia at 1976"
+  },
+  {
+   "value": 0.3,
+   "what": "value French Polynesia at 1981"
+  },
+  {
+   "value": 0.6,
+   "what": "value French Polynesia at 1986"
+  },
+  {
+   "value": 0.5,
+   "what": "value French Polynesia at 1991"
+  },
+  {
+   "value": 0.5,
+   "what": "value French Polynesia at 1996"
+  },
+  {
+   "value": 0.8,
+   "what": "value French Polynesia at 2001"
+  },
+  {
+   "value": 0.8,
+   "what": "value French Polynesia at 2006"
+  },
+  {
+   "value": 3.4,
+   "what": "value Jamaica at 1966"
+  },
+  {
+   "value": 5.5,
+   "what": "value Jamaica at 1971"
+  },
+  {
+   "value": 6.9,
+   "what": "value Jamaica at 1976"
+  },
+  {
+   "value": 7.0,
+   "what": "value Jamaica at 1981"
+  },
+  {
+   "value": 4.3,
+   "what": "value Jamaica at 1986"
+  },
+  {
+   "value": 7.8,
+   "what": "value Jamaica at 1991"
+  },
+  {
+   "value": 9.7,
+   "what": "value Jamaica at 1996"
+  },
+  {
+   "value": 10.6,
+   "what": "value Jamaica at 2001"
+  },
+  {
+   "value": 11.6,
+   "what": "value Jamaica at 2006"
+  },
+  {
+   "value": 3.4,
+   "what": "value Lebanon at 1966"
+  },
+  {
+   "value": 5.0,
+   "what": "value Lebanon at 1971"
+  },
+  {
+   "value": 5.6,
+   "what": "value Lebanon at 1976"
+  },
+  {
+   "value": 5.5,
+   "what": "value Lebanon at 1981"
+  },
+  {
+   "value": 7.0,
+   "what": "value Lebanon at 1986"
+  },
+  {
+   "value": 8.1,
+   "what": "value Lebanon at 1991"
+  },
+  {
+   "value": 12.8,
+   "what": "value Lebanon at 1996"
+  },
+  {
+   "value": 16.4,
+   "what": "value Lebanon at 2001"
+  },
+  {
+   "value": 14.8,
+   "what": "value Lebanon at 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "value Rwanda at 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "value Rwanda at 1971"
+  },
+  {
+   "value": 0.2,
+   "what": "value Rwanda at 1976"
+  },
+  {
+   "value": 0.6,
+   "what": "value Rwanda at 1981"
+  },
+  {
+   "value": 0.6,
+   "what": "value Rwanda at 1986"
+  },
+  {
+   "value": 0.5,
+   "what": "value Rwanda at 1991"
+  },
+  {
+   "value": 0.5,
+   "what": "value Rwanda at 1996"
+  },
+  {
+   "value": 0.5,
+   "what": "value Rwanda at 2001"
+  },
+  {
+   "value": 0.5,
+   "what": "value Rwanda at 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "value Vanuatu at 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "value Vanuatu at 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "value Vanuatu at 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "value Vanuatu at 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "value Vanuatu at 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "value Vanuatu at 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "value Vanuatu at 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "value Vanuatu at 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "value Vanuatu at 2006"
+  },
+  {
+   "value": 0.7,
+   "what": "change French Polynesia 1966 to 2006"
+  },
+  {
+   "value": 0.444444,
+   "what": "mean French Polynesia"
+  },
+  {
+   "value": 700.0,
+   "what": "percent change French Polynesia"
+  },
+  {
+   "value": 0.1,
+   "what": "change French Polynesia 1966 to 1971"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change French Polynesia 1966 to 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "change French Polynesia 1966 to 1976"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change French Polynesia 1966 to 1976"
+  },
+  {
+   "value": 0.2,
+   "what": "change French Polynesia 1966 to 1981"
+  },
+  {
+   "value": 200.0,
+   "what": "percent change French Polynesia 1966 to 1981"
+  },
+  {
+   "value": 0.5,
+   "what": "change French Polynesia 1966 to 1986"
+  },
+  {
+   "value": 500.0,
+   "what": "percent change French Polynesia 1966 to 1986"
+  },
+  {
+   "value": 0.4,
+   "what": "change French Polynesia 1966 to 1991"
+  },
+  {
+   "value": 400.0,
+   "what": "percent change French Polynesia 1966 to 1991"
+  },
+  {
+   "value": 0.4,
+   "what": "change French Polynesia 1966 to 1996"
+  },
+  {
+   "value": 400.0,
+   "what": "percent change French Polynesia 1966 to 1996"
+  },
+  {
+   "value": 0.7,
+   "what": "change French Polynesia 1966 to 2001"
+  },
+  {
+   "value": 700.0,
+   "what": "percent change French Polynesia 1966 to 2001"
+  },
+  {
+   "value": 0.7,
+   "what": "change French Polynesia 1966 to 2006"
+  },
+  {
+   "value": 700.0,
+   "what": "percent change French Polynesia 1966 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1971 to 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1971 to 1976"
+  },
+  {
+   "value": 0.1,
+   "what": "change French Polynesia 1971 to 1981"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change French Polynesia 1971 to 1981"
+  },
+  {
+   "value": 0.4,
+   "what": "change French Polynesia 1971 to 1986"
+  },
+  {
+   "value": 200.0,
+   "what": "percent change French Polynesia 1971 to 1986"
+  },
+  {
+   "value": 0.3,
+   "what": "change French Polynesia 1971 to 1991"
+  },
+  {
+   "value": 150.0,
+   "what": "percent change French Polynesia 1971 to 1991"
+  },
+  {
+   "value": 0.3,
+   "what": "change French Polynesia 1971 to 1996"
+  },
+  {
+   "value": 150.0,
+   "what": "percent change French Polynesia 1971 to 1996"
+  },
+  {
+   "value": 0.6,
+   "what": "change French Polynesia 1971 to 2001"
+  },
+  {
+   "value": 300.0,
+   "what": "percent change French Polynesia 1971 to 2001"
+  },
+  {
+   "value": 0.6,
+   "what": "change French Polynesia 1971 to 2006"
+  },
+  {
+   "value": 300.0,
+   "what": "percent change French Polynesia 1971 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change French Polynesia 1976 to 1981"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change French Polynesia 1976 to 1981"
+  },
+  {
+   "value": 0.4,
+   "what": "change French Polynesia 1976 to 1986"
+  },
+  {
+   "value": 200.0,
+   "what": "percent change French Polynesia 1976 to 1986"
+  },
+  {
+   "value": 0.3,
+   "what": "change French Polynesia 1976 to 1991"
+  },
+  {
+   "value": 150.0,
+   "what": "percent change French Polynesia 1976 to 1991"
+  },
+  {
+   "value": 0.3,
+   "what": "change French Polynesia 1976 to 1996"
+  },
+  {
+   "value": 150.0,
+   "what": "percent change French Polynesia 1976 to 1996"
+  },
+  {
+   "value": 0.6,
+   "what": "change French Polynesia 1976 to 2001"
+  },
+  {
+   "value": 300.0,
+   "what": "percent change French Polynesia 1976 to 2001"
+  },
+  {
+   "value": 0.6,
+   "what": "change French Polynesia 1976 to 2006"
+  },
+  {
+   "value": 300.0,
+   "what": "percent change French Polynesia 1976 to 2006"
+  },
+  {
+   "value": 0.3,
+   "what": "change French Polynesia 1981 to 1986"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change French Polynesia 1981 to 1986"
+  },
+  {
+   "value": 0.2,
+   "what": "change French Polynesia 1981 to 1991"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change French Polynesia 1981 to 1991"
+  },
+  {
+   "value": 0.2,
+   "what": "change French Polynesia 1981 to 1996"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change French Polynesia 1981 to 1996"
+  },
+  {
+   "value": 0.5,
+   "what": "change French Polynesia 1981 to 2001"
+  },
+  {
+   "value": 166.666667,
+   "what": "percent change French Polynesia 1981 to 2001"
+  },
+  {
+   "value": 0.5,
+   "what": "change French Polynesia 1981 to 2006"
+  },
+  {
+   "value": 166.666667,
+   "what": "percent change French Polynesia 1981 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change French Polynesia 1986 to 1991"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change French Polynesia 1986 to 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "change French Polynesia 1986 to 1996"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change French Polynesia 1986 to 1996"
+  },
+  {
+   "value": 0.2,
+   "what": "change French Polynesia 1986 to 2001"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change French Polynesia 1986 to 2001"
+  },
+  {
+   "value": 0.2,
+   "what": "change French Polynesia 1986 to 2006"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change French Polynesia 1986 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1991 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1991 to 1996"
+  },
+  {
+   "value": 0.3,
+   "what": "change French Polynesia 1991 to 2001"
+  },
+  {
+   "value": 60.0,
+   "what": "percent change French Polynesia 1991 to 2001"
+  },
+  {
+   "value": 0.3,
+   "what": "change French Polynesia 1991 to 2006"
+  },
+  {
+   "value": 60.0,
+   "what": "percent change French Polynesia 1991 to 2006"
+  },
+  {
+   "value": 0.3,
+   "what": "change French Polynesia 1996 to 2001"
+  },
+  {
+   "value": 60.0,
+   "what": "percent change French Polynesia 1996 to 2001"
+  },
+  {
+   "value": 0.3,
+   "what": "change French Polynesia 1996 to 2006"
+  },
+  {
+   "value": 60.0,
+   "what": "percent change French Polynesia 1996 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2001 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2001 to 2006"
+  },
+  {
+   "value": 8.2,
+   "what": "change Jamaica 1966 to 2006"
+  },
+  {
+   "value": 7.422222,
+   "what": "mean Jamaica"
+  },
+  {
+   "value": 241.176471,
+   "what": "percent change Jamaica"
+  },
+  {
+   "value": 2.1,
+   "what": "change Jamaica 1966 to 1971"
+  },
+  {
+   "value": 61.764706,
+   "what": "percent change Jamaica 1966 to 1971"
+  },
+  {
+   "value": 3.5,
+   "what": "change Jamaica 1966 to 1976"
+  },
+  {
+   "value": 102.941176,
+   "what": "percent change Jamaica 1966 to 1976"
+  },
+  {
+   "value": 3.6,
+   "what": "change Jamaica 1966 to 1981"
+  },
+  {
+   "value": 105.882353,
+   "what": "percent change Jamaica 1966 to 1981"
+  },
+  {
+   "value": 0.9,
+   "what": "change Jamaica 1966 to 1986"
+  },
+  {
+   "value": 26.470588,
+   "what": "percent change Jamaica 1966 to 1986"
+  },
+  {
+   "value": 4.4,
+   "what": "change Jamaica 1966 to 1991"
+  },
+  {
+   "value": 129.411765,
+   "what": "percent change Jamaica 1966 to 1991"
+  },
+  {
+   "value": 6.3,
+   "what": "change Jamaica 1966 to 1996"
+  },
+  {
+   "value": 185.294118,
+   "what": "percent change Jamaica 1966 to 1996"
+  },
+  {
+   "value": 7.2,
+   "what": "change Jamaica 1966 to 2001"
+  },
+  {
+   "value": 211.764706,
+   "what": "percent change Jamaica 1966 to 2001"
+  },
+  {
+   "value": 8.2,
+   "what": "change Jamaica 1966 to 2006"
+  },
+  {
+   "value": 241.176471,
+   "what": "percent change Jamaica 1966 to 2006"
+  },
+  {
+   "value": 1.4,
+   "what": "change Jamaica 1971 to 1976"
+  },
+  {
+   "value": 25.454545,
+   "what": "percent change Jamaica 1971 to 1976"
+  },
+  {
+   "value": 1.5,
+   "what": "change Jamaica 1971 to 1981"
+  },
+  {
+   "value": 27.272727,
+   "what": "percent change Jamaica 1971 to 1981"
+  },
+  {
+   "value": 1.2,
+   "what": "change Jamaica 1971 to 1986"
+  },
+  {
+   "value": 21.818182,
+   "what": "percent change Jamaica 1971 to 1986"
+  },
+  {
+   "value": 2.3,
+   "what": "change Jamaica 1971 to 1991"
+  },
+  {
+   "value": 41.818182,
+   "what": "percent change Jamaica 1971 to 1991"
+  },
+  {
+   "value": 4.2,
+   "what": "change Jamaica 1971 to 1996"
+  },
+  {
+   "value": 76.363636,
+   "what": "percent change Jamaica 1971 to 1996"
+  },
+  {
+   "value": 5.1,
+   "what": "change Jamaica 1971 to 2001"
+  },
+  {
+   "value": 92.727273,
+   "what": "percent change Jamaica 1971 to 2001"
+  },
+  {
+   "value": 6.1,
+   "what": "change Jamaica 1971 to 2006"
+  },
+  {
+   "value": 110.909091,
+   "what": "percent change Jamaica 1971 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Jamaica 1976 to 1981"
+  },
+  {
+   "value": 1.449275,
+   "what": "percent change Jamaica 1976 to 1981"
+  },
+  {
+   "value": 2.6,
+   "what": "change Jamaica 1976 to 1986"
+  },
+  {
+   "value": 37.681159,
+   "what": "percent change Jamaica 1976 to 1986"
+  },
+  {
+   "value": 0.9,
+   "what": "change Jamaica 1976 to 1991"
+  },
+  {
+   "value": 13.043478,
+   "what": "percent change Jamaica 1976 to 1991"
+  },
+  {
+   "value": 2.8,
+   "what": "change Jamaica 1976 to 1996"
+  },
+  {
+   "value": 40.57971,
+   "what": "percent change Jamaica 1976 to 1996"
+  },
+  {
+   "value": 3.7,
+   "what": "change Jamaica 1976 to 2001"
+  },
+  {
+   "value": 53.623188,
+   "what": "percent change Jamaica 1976 to 2001"
+  },
+  {
+   "value": 4.7,
+   "what": "change Jamaica 1976 to 2006"
+  },
+  {
+   "value": 68.115942,
+   "what": "percent change Jamaica 1976 to 2006"
+  },
+  {
+   "value": 2.7,
+   "what": "change Jamaica 1981 to 1986"
+  },
+  {
+   "value": 38.571429,
+   "what": "percent change Jamaica 1981 to 1986"
+  },
+  {
+   "value": 0.8,
+   "what": "change Jamaica 1981 to 1991"
+  },
+  {
+   "value": 11.428571,
+   "what": "percent change Jamaica 1981 to 1991"
+  },
+  {
+   "value": 2.7,
+   "what": "change Jamaica 1981 to 1996"
+  },
+  {
+   "value": 38.571429,
+   "what": "percent change Jamaica 1981 to 1996"
+  },
+  {
+   "value": 3.6,
+   "what": "change Jamaica 1981 to 2001"
+  },
+  {
+   "value": 51.428571,
+   "what": "percent change Jamaica 1981 to 2001"
+  },
+  {
+   "value": 4.6,
+   "what": "change Jamaica 1981 to 2006"
+  },
+  {
+   "value": 65.714286,
+   "what": "percent change Jamaica 1981 to 2006"
+  },
+  {
+   "value": 3.5,
+   "what": "change Jamaica 1986 to 1991"
+  },
+  {
+   "value": 81.395349,
+   "what": "percent change Jamaica 1986 to 1991"
+  },
+  {
+   "value": 5.4,
+   "what": "change Jamaica 1986 to 1996"
+  },
+  {
+   "value": 125.581395,
+   "what": "percent change Jamaica 1986 to 1996"
+  },
+  {
+   "value": 6.3,
+   "what": "change Jamaica 1986 to 2001"
+  },
+  {
+   "value": 146.511628,
+   "what": "percent change Jamaica 1986 to 2001"
+  },
+  {
+   "value": 7.3,
+   "what": "change Jamaica 1986 to 2006"
+  },
+  {
+   "value": 169.767442,
+   "what": "percent change Jamaica 1986 to 2006"
+  },
+  {
+   "value": 1.9,
+   "what": "change Jamaica 1991 to 1996"
+  },
+  {
+   "value": 24.358974,
+   "what": "percent change Jamaica 1991 to 1996"
+  },
+  {
+   "value": 2.8,
+   "what": "change Jamaica 1991 to 2001"
+  },
+  {
+   "value": 35.897436,
+   "what": "percent change Jamaica 1991 to 2001"
+  },
+  {
+   "value": 3.8,
+   "what": "change Jamaica 1991 to 2006"
+  },
+  {
+   "value": 48.717949,
+   "what": "percent change Jamaica 1991 to 2006"
+  },
+  {
+   "value": 0.9,
+   "what": "change Jamaica 1996 to 2001"
+  },
+  {
+   "value": 9.278351,
+   "what": "percent change Jamaica 1996 to 2001"
+  },
+  {
+   "value": 1.9,
+   "what": "change Jamaica 1996 to 2006"
+  },
+  {
+   "value": 19.587629,
+   "what": "percent change Jamaica 1996 to 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "change Jamaica 2001 to 2006"
+  },
+  {
+   "value": 9.433962,
+   "what": "percent change Jamaica 2001 to 2006"
+  },
+  {
+   "value": 11.4,
+   "what": "change Lebanon 1966 to 2006"
+  },
+  {
+   "value": 8.733333,
+   "what": "mean Lebanon"
+  },
+  {
+   "value": 335.294118,
+   "what": "percent change Lebanon"
+  },
+  {
+   "value": 1.6,
+   "what": "change Lebanon 1966 to 1971"
+  },
+  {
+   "value": 47.058824,
+   "what": "percent change Lebanon 1966 to 1971"
+  },
+  {
+   "value": 2.2,
+   "what": "change Lebanon 1966 to 1976"
+  },
+  {
+   "value": 64.705882,
+   "what": "percent change Lebanon 1966 to 1976"
+  },
+  {
+   "value": 2.1,
+   "what": "change Lebanon 1966 to 1981"
+  },
+  {
+   "value": 61.764706,
+   "what": "percent change Lebanon 1966 to 1981"
+  },
+  {
+   "value": 3.6,
+   "what": "change Lebanon 1966 to 1986"
+  },
+  {
+   "value": 105.882353,
+   "what": "percent change Lebanon 1966 to 1986"
+  },
+  {
+   "value": 4.7,
+   "what": "change Lebanon 1966 to 1991"
+  },
+  {
+   "value": 138.235294,
+   "what": "percent change Lebanon 1966 to 1991"
+  },
+  {
+   "value": 9.4,
+   "what": "change Lebanon 1966 to 1996"
+  },
+  {
+   "value": 276.470588,
+   "what": "percent change Lebanon 1966 to 1996"
+  },
+  {
+   "value": 13.0,
+   "what": "change Lebanon 1966 to 2001"
+  },
+  {
+   "value": 382.352941,
+   "what": "percent change Lebanon 1966 to 2001"
+  },
+  {
+   "value": 11.4,
+   "what": "change Lebanon 1966 to 2006"
+  },
+  {
+   "value": 335.294118,
+   "what": "percent change Lebanon 1966 to 2006"
+  },
+  {
+   "value": 0.6,
+   "what": "change Lebanon 1971 to 1976"
+  },
+  {
+   "value": 12.0,
+   "what": "percent change Lebanon 1971 to 1976"
+  },
+  {
+   "value": 0.5,
+   "what": "change Lebanon 1971 to 1981"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Lebanon 1971 to 1981"
+  },
+  {
+   "value": 2.0,
+   "what": "change Lebanon 1971 to 1986"
+  },
+  {
+   "value": 40.0,
+   "what": "percent change Lebanon 1971 to 1986"
+  },
+  {
+   "value": 3.1,
+   "what": "change Lebanon 1971 to 1991"
+  },
+  {
+   "value": 62.0,
+   "what": "percent change Lebanon 1971 to 1991"
+  },
+  {
+   "value": 7.8,
+   "what": "change Lebanon 1971 to 1996"
+  },
+  {
+   "value": 156.0,
+   "what": "percent change Lebanon 1971 to 1996"
+  },
+  {
+   "value": 11.4,
+   "what": "change Lebanon 1971 to 2001"
+  },
+  {
+   "value": 228.0,
+   "what": "percent change Lebanon 1971 to 2001"
+  },
+  {
+   "value": 9.8,
+   "what": "change Lebanon 1971 to 2006"
+  },
+  {
+   "value": 196.0,
+   "what": "percent change Lebanon 1971 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Lebanon 1976 to 1981"
+  },
+  {
+   "value": 1.785714,
+   "what": "percent change Lebanon 1976 to 1981"
+  },
+  {
+   "value": 1.4,
+   "what": "change Lebanon 1976 to 1986"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Lebanon 1976 to 1986"
+  },
+  {
+   "value": 2.5,
+   "what": "change Lebanon 1976 to 1991"
+  },
+  {
+   "value": 44.642857,
+   "what": "percent change Lebanon 1976 to 1991"
+  },
+  {
+   "value": 7.2,
+   "what": "change Lebanon 1976 to 1996"
+  },
+  {
+   "value": 128.571429,
+   "what": "percent change Lebanon 1976 to 1996"
+  },
+  {
+   "value": 10.8,
+   "what": "change Lebanon 1976 to 2001"
+  },
+  {
+   "value": 192.857143,
+   "what": "percent change Lebanon 1976 to 2001"
+  },
+  {
+   "value": 9.2,
+   "what": "change Lebanon 1976 to 2006"
+  },
+  {
+   "value": 164.285714,
+   "what": "percent change Lebanon 1976 to 2006"
+  },
+  {
+   "value": 1.5,
+   "what": "change Lebanon 1981 to 1986"
+  },
+  {
+   "value": 27.272727,
+   "what": "percent change Lebanon 1981 to 1986"
+  },
+  {
+   "value": 2.6,
+   "what": "change Lebanon 1981 to 1991"
+  },
+  {
+   "value": 47.272727,
+   "what": "percent change Lebanon 1981 to 1991"
+  },
+  {
+   "value": 7.3,
+   "what": "change Lebanon 1981 to 1996"
+  },
+  {
+   "value": 132.727273,
+   "what": "percent change Lebanon 1981 to 1996"
+  },
+  {
+   "value": 10.9,
+   "what": "change Lebanon 1981 to 2001"
+  },
+  {
+   "value": 198.181818,
+   "what": "percent change Lebanon 1981 to 2001"
+  },
+  {
+   "value": 9.3,
+   "what": "change Lebanon 1981 to 2006"
+  },
+  {
+   "value": 169.090909,
+   "what": "percent change Lebanon 1981 to 2006"
+  },
+  {
+   "value": 1.1,
+   "what": "change Lebanon 1986 to 1991"
+  },
+  {
+   "value": 15.714286,
+   "what": "percent change Lebanon 1986 to 1991"
+  },
+  {
+   "value": 5.8,
+   "what": "change Lebanon 1986 to 1996"
+  },
+  {
+   "value": 82.857143,
+   "what": "percent change Lebanon 1986 to 1996"
+  },
+  {
+   "value": 9.4,
+   "what": "change Lebanon 1986 to 2001"
+  },
+  {
+   "value": 134.285714,
+   "what": "percent change Lebanon 1986 to 2001"
+  },
+  {
+   "value": 7.8,
+   "what": "change Lebanon 1986 to 2006"
+  },
+  {
+   "value": 111.428571,
+   "what": "percent change Lebanon 1986 to 2006"
+  },
+  {
+   "value": 4.7,
+   "what": "change Lebanon 1991 to 1996"
+  },
+  {
+   "value": 58.024691,
+   "what": "percent change Lebanon 1991 to 1996"
+  },
+  {
+   "value": 8.3,
+   "what": "change Lebanon 1991 to 2001"
+  },
+  {
+   "value": 102.469136,
+   "what": "percent change Lebanon 1991 to 2001"
+  },
+  {
+   "value": 6.7,
+   "what": "change Lebanon 1991 to 2006"
+  },
+  {
+   "value": 82.716049,
+   "what": "percent change Lebanon 1991 to 2006"
+  },
+  {
+   "value": 3.6,
+   "what": "change Lebanon 1996 to 2001"
+  },
+  {
+   "value": 28.125,
+   "what": "percent change Lebanon 1996 to 2001"
+  },
+  {
+   "value": 2.0,
+   "what": "change Lebanon 1996 to 2006"
+  },
+  {
+   "value": 15.625,
+   "what": "percent change Lebanon 1996 to 2006"
+  },
+  {
+   "value": 1.6,
+   "what": "change Lebanon 2001 to 2006"
+  },
+  {
+   "value": 9.756098,
+   "what": "percent change Lebanon 2001 to 2006"
+  },
+  {
+   "value": 0.5,
+   "what": "change Rwanda 1966 to 2006"
+  },
+  {
+   "value": 0.388889,
+   "what": "mean Rwanda"
+  },
+  {
+   "value": 0.1,
+   "what": "change Rwanda 1966 to 1971"
+  },
+  {
+   "value": 0.2,
+   "what": "change Rwanda 1966 to 1976"
+  },
+  {
+   "value": 0.6,
+   "what": "change Rwanda 1966 to 1981"
+  },
+  {
+   "value": 0.6,
+   "what": "change Rwanda 1966 to 1986"
+  },
+  {
+   "value": 0.5,
+   "what": "change Rwanda 1966 to 1991"
+  },
+  {
+   "value": 0.5,
+   "what": "change Rwanda 1966 to 1996"
+  },
+  {
+   "value": 0.5,
+   "what": "change Rwanda 1966 to 2001"
+  },
+  {
+   "value": 0.5,
+   "what": "change Rwanda 1966 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Rwanda 1971 to 1976"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Rwanda 1971 to 1976"
+  },
+  {
+   "value": 0.5,
+   "what": "change Rwanda 1971 to 1981"
+  },
+  {
+   "value": 500.0,
+   "what": "percent change Rwanda 1971 to 1981"
+  },
+  {
+   "value": 0.5,
+   "what": "change Rwanda 1971 to 1986"
+  },
+  {
+   "value": 500.0,
+   "what": "percent change Rwanda 1971 to 1986"
+  },
+  {
+   "value": 0.4,
+   "what": "change Rwanda 1971 to 1991"
+  },
+  {
+   "value": 400.0,
+   "what": "percent change Rwanda 1971 to 1991"
+  },
+  {
+   "value": 0.4,
+   "what": "change Rwanda 1971 to 1996"
+  },
+  {
+   "value": 400.0,
+   "what": "percent change Rwanda 1971 to 1996"
+  },
+  {
+   "value": 0.4,
+   "what": "change Rwanda 1971 to 2001"
+  },
+  {
+   "value": 400.0,
+   "what": "percent change Rwanda 1971 to 2001"
+  },
+  {
+   "value": 0.4,
+   "what": "change Rwanda 1971 to 2006"
+  },
+  {
+   "value": 400.0,
+   "what": "percent change Rwanda 1971 to 2006"
+  },
+  {
+   "value": 0.4,
+   "what": "change Rwanda 1976 to 1981"
+  },
+  {
+   "value": 200.0,
+   "what": "percent change Rwanda 1976 to 1981"
+  },
+  {
+   "value": 0.4,
+   "what": "change Rwanda 1976 to 1986"
+  },
+  {
+   "value": 200.0,
+   "what": "percent change Rwanda 1976 to 1986"
+  },
+  {
+   "value": 0.3,
+   "what": "change Rwanda 1976 to 1991"
+  },
+  {
+   "value": 150.0,
+   "what": "percent change Rwanda 1976 to 1991"
+  },
+  {
+   "value": 0.3,
+   "what": "change Rwanda 1976 to 1996"
+  },
+  {
+   "value": 150.0,
+   "what": "percent change Rwanda 1976 to 1996"
+  },
+  {
+   "value": 0.3,
+   "what": "change Rwanda 1976 to 2001"
+  },
+  {
+   "value": 150.0,
+   "what": "percent change Rwanda 1976 to 2001"
+  },
+  {
+   "value": 0.3,
+   "what": "change Rwanda 1976 to 2006"
+  },
+  {
+   "value": 150.0,
+   "what": "percent change Rwanda 1976 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Rwanda 1981 to 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Rwanda 1981 to 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "change Rwanda 1981 to 1991"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Rwanda 1981 to 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "change Rwanda 1981 to 1996"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Rwanda 1981 to 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "change Rwanda 1981 to 2001"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Rwanda 1981 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Rwanda 1981 to 2006"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Rwanda 1981 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Rwanda 1986 to 1991"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Rwanda 1986 to 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "change Rwanda 1986 to 1996"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Rwanda 1986 to 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "change Rwanda 1986 to 2001"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Rwanda 1986 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Rwanda 1986 to 2006"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Rwanda 1986 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Rwanda 1991 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Rwanda 1991 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Rwanda 1991 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Rwanda 1991 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change Rwanda 1991 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Rwanda 1991 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Rwanda 1996 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Rwanda 1996 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change Rwanda 1996 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Rwanda 1996 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Rwanda 2001 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Rwanda 2001 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1966 to 2006"
+  },
+  {
+   "value": 0.077778,
+   "what": "mean Vanuatu"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1966 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1966 to 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "change Vanuatu 1966 to 1976"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Vanuatu 1966 to 1976"
+  },
+  {
+   "value": 0.1,
+   "what": "change Vanuatu 1966 to 1981"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Vanuatu 1966 to 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1966 to 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1966 to 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1966 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1966 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1966 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1966 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1966 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1966 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1966 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1966 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Vanuatu 1971 to 1976"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Vanuatu 1971 to 1976"
+  },
+  {
+   "value": 0.1,
+   "what": "change Vanuatu 1971 to 1981"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Vanuatu 1971 to 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1971 to 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1971 to 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1971 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1971 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1971 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1971 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1971 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1971 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1971 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1971 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1976 to 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "change Vanuatu 1976 to 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "change Vanuatu 1976 to 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "change Vanuatu 1976 to 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "change Vanuatu 1976 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Vanuatu 1976 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Vanuatu 1981 to 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "change Vanuatu 1981 to 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "change Vanuatu 1981 to 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "change Vanuatu 1981 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Vanuatu 1981 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1986 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1986 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1986 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1986 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1986 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1986 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1986 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1986 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1991 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1991 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1991 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1991 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1991 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1991 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1996 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1996 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 1996 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 1996 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 2001 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 2001 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "difference French Polynesia: 1966 vs 1971"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio French Polynesia: 1966 / 1971"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio French Polynesia: 1971 / 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "difference French Polynesia: 1966 vs 1976"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio French Polynesia: 1966 / 1976"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio French Polynesia: 1976 / 1966"
+  },
+  {
+   "value": 0.2,
+   "what": "difference French Polynesia: 1966 vs 1981"
+  },
+  {
+   "value": 0.333333,
+   "what": "ratio French Polynesia: 1966 / 1981"
+  },
+  {
+   "value": 3.0,
+   "what": "ratio French Polynesia: 1981 / 1966"
+  },
+  {
+   "value": 0.5,
+   "what": "difference French Polynesia: 1966 vs 1986"
+  },
+  {
+   "value": 0.166667,
+   "what": "ratio French Polynesia: 1966 / 1986"
+  },
+  {
+   "value": 6.0,
+   "what": "ratio French Polynesia: 1986 / 1966"
+  },
+  {
+   "value": 0.4,
+   "what": "difference French Polynesia: 1966 vs 1991"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio French Polynesia: 1966 / 1991"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio French Polynesia: 1991 / 1966"
+  },
+  {
+   "value": 0.4,
+   "what": "difference French Polynesia: 1966 vs 1996"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio French Polynesia: 1966 / 1996"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio French Polynesia: 1996 / 1966"
+  },
+  {
+   "value": 0.7,
+   "what": "difference French Polynesia: 1966 vs 2001"
+  },
+  {
+   "value": 0.125,
+   "what": "ratio French Polynesia: 1966 / 2001"
+  },
+  {
+   "value": 8.0,
+   "what": "ratio French Polynesia: 2001 / 1966"
+  },
+  {
+   "value": 0.7,
+   "what": "difference French Polynesia: 1966 vs 2006"
+  },
+  {
+   "value": 0.125,
+   "what": "ratio French Polynesia: 1966 / 2006"
+  },
+  {
+   "value": 8.0,
+   "what": "ratio French Polynesia: 2006 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1971 vs 1976"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1971 / 1976"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1976 / 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "difference French Polynesia: 1971 vs 1981"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio French Polynesia: 1971 / 1981"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio French Polynesia: 1981 / 1971"
+  },
+  {
+   "value": 0.4,
+   "what": "difference French Polynesia: 1971 vs 1986"
+  },
+  {
+   "value": 0.333333,
+   "what": "ratio French Polynesia: 1971 / 1986"
+  },
+  {
+   "value": 3.0,
+   "what": "ratio French Polynesia: 1986 / 1971"
+  },
+  {
+   "value": 0.3,
+   "what": "difference French Polynesia: 1971 vs 1991"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio French Polynesia: 1971 / 1991"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio French Polynesia: 1991 / 1971"
+  },
+  {
+   "value": 0.3,
+   "what": "difference French Polynesia: 1971 vs 1996"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio French Polynesia: 1971 / 1996"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio French Polynesia: 1996 / 1971"
+  },
+  {
+   "value": 0.6,
+   "what": "difference French Polynesia: 1971 vs 2001"
+  },
+  {
+   "value": 0.25,
+   "what": "ratio French Polynesia: 1971 / 2001"
+  },
+  {
+   "value": 4.0,
+   "what": "ratio French Polynesia: 2001 / 1971"
+  },
+  {
+   "value": 0.6,
+   "what": "difference French Polynesia: 1971 vs 2006"
+  },
+  {
+   "value": 0.25,
+   "what": "ratio French Polynesia: 1971 / 2006"
+  },
+  {
+   "value": 4.0,
+   "what": "ratio French Polynesia: 2006 / 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "difference French Polynesia: 1976 vs 1981"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio French Polynesia: 1976 / 1981"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio French Polynesia: 1981 / 1976"
+  },
+  {
+   "value": 0.4,
+   "what": "difference French Polynesia: 1976 vs 1986"
+  },
+  {
+   "value": 0.333333,
+   "what": "ratio French Polynesia: 1976 / 1986"
+  },
+  {
+   "value": 3.0,
+   "what": "ratio French Polynesia: 1986 / 1976"
+  },
+  {
+   "value": 0.3,
+   "what": "difference French Polynesia: 1976 vs 1991"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio French Polynesia: 1976 / 1991"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio French Polynesia: 1991 / 1976"
+  },
+  {
+   "value": 0.3,
+   "what": "difference French Polynesia: 1976 vs 1996"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio French Polynesia: 1976 / 1996"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio French Polynesia: 1996 / 1976"
+  },
+  {
+   "value": 0.6,
+   "what": "difference French Polynesia: 1976 vs 2001"
+  },
+  {
+   "value": 0.25,
+   "what": "ratio French Polynesia: 1976 / 2001"
+  },
+  {
+   "value": 4.0,
+   "what": "ratio French Polynesia: 2001 / 1976"
+  },
+  {
+   "value": 0.6,
+   "what": "difference French Polynesia: 1976 vs 2006"
+  },
+  {
+   "value": 0.25,
+   "what": "ratio French Polynesia: 1976 / 2006"
+  },
+  {
+   "value": 4.0,
+   "what": "ratio French Polynesia: 2006 / 1976"
+  },
+  {
+   "value": 0.3,
+   "what": "difference French Polynesia: 1981 vs 1986"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio French Polynesia: 1981 / 1986"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio French Polynesia: 1986 / 1981"
+  },
+  {
+   "value": 0.2,
+   "what": "difference French Polynesia: 1981 vs 1991"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio French Polynesia: 1981 / 1991"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio French Polynesia: 1991 / 1981"
+  },
+  {
+   "value": 0.2,
+   "what": "difference French Polynesia: 1981 vs 1996"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio French Polynesia: 1981 / 1996"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio French Polynesia: 1996 / 1981"
+  },
+  {
+   "value": 0.5,
+   "what": "difference French Polynesia: 1981 vs 2001"
+  },
+  {
+   "value": 0.375,
+   "what": "ratio French Polynesia: 1981 / 2001"
+  },
+  {
+   "value": 2.666667,
+   "what": "ratio French Polynesia: 2001 / 1981"
+  },
+  {
+   "value": 0.5,
+   "what": "difference French Polynesia: 1981 vs 2006"
+  },
+  {
+   "value": 0.375,
+   "what": "ratio French Polynesia: 1981 / 2006"
+  },
+  {
+   "value": 2.666667,
+   "what": "ratio French Polynesia: 2006 / 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "difference French Polynesia: 1986 vs 1991"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio French Polynesia: 1986 / 1991"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio French Polynesia: 1991 / 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "difference French Polynesia: 1986 vs 1996"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio French Polynesia: 1986 / 1996"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio French Polynesia: 1996 / 1986"
+  },
+  {
+   "value": 0.2,
+   "what": "difference French Polynesia: 1986 vs 2001"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio French Polynesia: 1986 / 2001"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio French Polynesia: 2001 / 1986"
+  },
+  {
+   "value": 0.2,
+   "what": "difference French Polynesia: 1986 vs 2006"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio French Polynesia: 1986 / 2006"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio French Polynesia: 2006 / 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1991 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1991 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1996 / 1991"
+  },
+  {
+   "value": 0.3,
+   "what": "difference French Polynesia: 1991 vs 2001"
+  },
+  {
+   "value": 0.625,
+   "what": "ratio French Polynesia: 1991 / 2001"
+  },
+  {
+   "value": 1.6,
+   "what": "ratio French Polynesia: 2001 / 1991"
+  },
+  {
+   "value": 0.3,
+   "what": "difference French Polynesia: 1991 vs 2006"
+  },
+  {
+   "value": 0.625,
+   "what": "ratio French Polynesia: 1991 / 2006"
+  },
+  {
+   "value": 1.6,
+   "what": "ratio French Polynesia: 2006 / 1991"
+  },
+  {
+   "value": 0.3,
+   "what": "difference French Polynesia: 1996 vs 2001"
+  },
+  {
+   "value": 0.625,
+   "what": "ratio French Polynesia: 1996 / 2001"
+  },
+  {
+   "value": 1.6,
+   "what": "ratio French Polynesia: 2001 / 1996"
+  },
+  {
+   "value": 0.3,
+   "what": "difference French Polynesia: 1996 vs 2006"
+  },
+  {
+   "value": 0.625,
+   "what": "ratio French Polynesia: 1996 / 2006"
+  },
+  {
+   "value": 1.6,
+   "what": "ratio French Polynesia: 2006 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2001 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2001 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2006 / 2001"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Jamaica: 1966 vs 1971"
+  },
+  {
+   "value": 0.618182,
+   "what": "ratio Jamaica: 1966 / 1971"
+  },
+  {
+   "value": 1.617647,
+   "what": "ratio Jamaica: 1971 / 1966"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Jamaica: 1966 vs 1976"
+  },
+  {
+   "value": 0.492754,
+   "what": "ratio Jamaica: 1966 / 1976"
+  },
+  {
+   "value": 2.029412,
+   "what": "ratio Jamaica: 1976 / 1966"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Jamaica: 1966 vs 1981"
+  },
+  {
+   "value": 0.485714,
+   "what": "ratio Jamaica: 1966 / 1981"
+  },
+  {
+   "value": 2.058824,
+   "what": "ratio Jamaica: 1981 / 1966"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Jamaica: 1966 vs 1986"
+  },
+  {
+   "value": 0.790698,
+   "what": "ratio Jamaica: 1966 / 1986"
+  },
+  {
+   "value": 1.264706,
+   "what": "ratio Jamaica: 1986 / 1966"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Jamaica: 1966 vs 1991"
+  },
+  {
+   "value": 0.435897,
+   "what": "ratio Jamaica: 1966 / 1991"
+  },
+  {
+   "value": 2.294118,
+   "what": "ratio Jamaica: 1991 / 1966"
+  },
+  {
+   "value": 6.3,
+   "what": "difference Jamaica: 1966 vs 1996"
+  },
+  {
+   "value": 0.350515,
+   "what": "ratio Jamaica: 1966 / 1996"
+  },
+  {
+   "value": 2.852941,
+   "what": "ratio Jamaica: 1996 / 1966"
+  },
+  {
+   "value": 7.2,
+   "what": "difference Jamaica: 1966 vs 2001"
+  },
+  {
+   "value": 0.320755,
+   "what": "ratio Jamaica: 1966 / 2001"
+  },
+  {
+   "value": 3.117647,
+   "what": "ratio Jamaica: 2001 / 1966"
+  },
+  {
+   "value": 8.2,
+   "what": "difference Jamaica: 1966 vs 2006"
+  },
+  {
+   "value": 0.293103,
+   "what": "ratio Jamaica: 1966 / 2006"
+  },
+  {
+   "value": 3.411765,
+   "what": "ratio Jamaica: 2006 / 1966"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Jamaica: 1971 vs 1976"
+  },
+  {
+   "value": 0.797101,
+   "what": "ratio Jamaica: 1971 / 1976"
+  },
+  {
+   "value": 1.254545,
+   "what": "ratio Jamaica: 1976 / 1971"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Jamaica: 1971 vs 1981"
+  },
+  {
+   "value": 0.785714,
+   "what": "ratio Jamaica: 1971 / 1981"
+  },
+  {
+   "value": 1.272727,
+   "what": "ratio Jamaica: 1981 / 1971"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Jamaica: 1971 vs 1986"
+  },
+  {
+   "value": 1.27907,
+   "what": "ratio Jamaica: 1971 / 1986"
+  },
+  {
+   "value": 0.781818,
+   "what": "ratio Jamaica: 1986 / 1971"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Jamaica: 1971 vs 1991"
+  },
+  {
+   "value": 0.705128,
+   "what": "ratio Jamaica: 1971 / 1991"
+  },
+  {
+   "value": 1.418182,
+   "what": "ratio Jamaica: 1991 / 1971"
+  },
+  {
+   "value": 4.2,
+   "what": "difference Jamaica: 1971 vs 1996"
+  },
+  {
+   "value": 0.56701,
+   "what": "ratio Jamaica: 1971 / 1996"
+  },
+  {
+   "value": 1.763636,
+   "what": "ratio Jamaica: 1996 / 1971"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Jamaica: 1971 vs 2001"
+  },
+  {
+   "value": 0.518868,
+   "what": "ratio Jamaica: 1971 / 2001"
+  },
+  {
+   "value": 1.927273,
+   "what": "ratio Jamaica: 2001 / 1971"
+  },
+  {
+   "value": 6.1,
+   "what": "difference Jamaica: 1971 vs 2006"
+  },
+  {
+   "value": 0.474138,
+   "what": "ratio Jamaica: 1971 / 2006"
+  },
+  {
+   "value": 2.109091,
+   "what": "ratio Jamaica: 2006 / 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Jamaica: 1976 vs 1981"
+  },
+  {
+   "value": 0.985714,
+   "what": "ratio Jamaica: 1976 / 1981"
+  },
+  {
+   "value": 1.014493,
+   "what": "ratio Jamaica: 1981 / 1976"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Jamaica: 1976 vs 1986"
+  },
+  {
+   "value": 1.604651,
+   "what": "ratio Jamaica: 1976 / 1986"
+  },
+  {
+   "value": 0.623188,
+   "what": "ratio Jamaica: 1986 / 1976"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Jamaica: 1976 vs 1991"
+  },
+  {
+   "value": 0.884615,
+   "what": "ratio Jamaica: 1976 / 1991"
+  },
+  {
+   "value": 1.130435,
+   "what": "ratio Jamaica: 1991 / 1976"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Jamaica: 1976 vs 1996"
+  },
+  {
+   "value": 0.71134,
+   "what": "ratio Jamaica: 1976 / 1996"
+  },
+  {
+   "value": 1.405797,
+   "what": "ratio Jamaica: 1996 / 1976"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Jamaica: 1976 vs 2001"
+  },
+  {
+   "value": 0.650943,
+   "what": "ratio Jamaica: 1976 / 2001"
+  },
+  {
+   "value": 1.536232,
+   "what": "ratio Jamaica: 2001 / 1976"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Jamaica: 1976 vs 2006"
+  },
+  {
+   "value": 0.594828,
+   "what": "ratio Jamaica: 1976 / 2006"
+  },
+  {
+   "value": 1.681159,
+   "what": "ratio Jamaica: 2006 / 1976"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Jamaica: 1981 vs 1986"
+  },
+  {
+   "value": 1.627907,
+   "what": "ratio Jamaica: 1981 / 1986"
+  },
+  {
+   "value": 0.614286,
+   "what": "ratio Jamaica: 1986 / 1981"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Jamaica: 1981 vs 1991"
+  },
+  {
+   "value": 0.897436,
+   "what": "ratio Jamaica: 1981 / 1991"
+  },
+  {
+   "value": 1.114286,
+   "what": "ratio Jamaica: 1991 / 1981"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Jamaica: 1981 vs 1996"
+  },
+  {
+   "value": 0.721649,
+   "what": "ratio Jamaica: 1981 / 1996"
+  },
+  {
+   "value": 1.385714,
+   "what": "ratio Jamaica: 1996 / 1981"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Jamaica: 1981 vs 2001"
+  },
+  {
+   "value": 0.660377,
+   "what": "ratio Jamaica: 1981 / 2001"
+  },
+  {
+   "value": 1.514286,
+   "what": "ratio Jamaica: 2001 / 1981"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Jamaica: 1981 vs 2006"
+  },
+  {
+   "value": 0.603448,
+   "what": "ratio Jamaica: 1981 / 2006"
+  },
+  {
+   "value": 1.657143,
+   "what": "ratio Jamaica: 2006 / 1981"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Jamaica: 1986 vs 1991"
+  },
+  {
+   "value": 0.551282,
+   "what": "ratio Jamaica: 1986 / 1991"
+  },
+  {
+   "value": 1.813953,
+   "what": "ratio Jamaica: 1991 / 1986"
+  },
+  {
+   "value": 5.4,
+   "what": "difference Jamaica: 1986 vs 1996"
+  },
+  {
+   "value": 0.443299,
+   "what": "ratio Jamaica: 1986 / 1996"
+  },
+  {
+   "value": 2.255814,
+   "what": "ratio Jamaica: 1996 / 1986"
+  },
+  {
+   "value": 6.3,
+   "what": "difference Jamaica: 1986 vs 2001"
+  },
+  {
+   "value": 0.40566,
+   "what": "ratio Jamaica: 1986 / 2001"
+  },
+  {
+   "value": 2.465116,
+   "what": "ratio Jamaica: 2001 / 1986"
+  },
+  {
+   "value": 7.3,
+   "what": "difference Jamaica: 1986 vs 2006"
+  },
+  {
+   "value": 0.37069,
+   "what": "ratio Jamaica: 1986 / 2006"
+  },
+  {
+   "value": 2.697674,
+   "what": "ratio Jamaica: 2006 / 1986"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Jamaica: 1991 vs 1996"
+  },
+  {
+   "value": 0.804124,
+   "what": "ratio Jamaica: 1991 / 1996"
+  },
+  {
+   "value": 1.24359,
+   "what": "ratio Jamaica: 1996 / 1991"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Jamaica: 1991 vs 2001"
+  },
+  {
+   "value": 0.735849,
+   "what": "ratio Jamaica: 1991 / 2001"
+  },
+  {
+   "value": 1.358974,
+   "what": "ratio Jamaica: 2001 / 1991"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Jamaica: 1991 vs 2006"
+  },
+  {
+   "value": 0.672414,
+   "what": "ratio Jamaica: 1991 / 2006"
+  },
+  {
+   "value": 1.487179,
+   "what": "ratio Jamaica: 2006 / 1991"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Jamaica: 1996 vs 2001"
+  },
+  {
+   "value": 0.915094,
+   "what": "ratio Jamaica: 1996 / 2001"
+  },
+  {
+   "value": 1.092784,
+   "what": "ratio Jamaica: 2001 / 1996"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Jamaica: 1996 vs 2006"
+  },
+  {
+   "value": 0.836207,
+   "what": "ratio Jamaica: 1996 / 2006"
+  },
+  {
+   "value": 1.195876,
+   "what": "ratio Jamaica: 2006 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Jamaica: 2001 vs 2006"
+  },
+  {
+   "value": 0.913793,
+   "what": "ratio Jamaica: 2001 / 2006"
+  },
+  {
+   "value": 1.09434,
+   "what": "ratio Jamaica: 2006 / 2001"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Lebanon: 1966 vs 1971"
+  },
+  {
+   "value": 0.68,
+   "what": "ratio Lebanon: 1966 / 1971"
+  },
+  {
+   "value": 1.470588,
+   "what": "ratio Lebanon: 1971 / 1966"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Lebanon: 1966 vs 1976"
+  },
+  {
+   "value": 0.607143,
+   "what": "ratio Lebanon: 1966 / 1976"
+  },
+  {
+   "value": 1.647059,
+   "what": "ratio Lebanon: 1976 / 1966"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Lebanon: 1966 vs 1981"
+  },
+  {
+   "value": 0.618182,
+   "what": "ratio Lebanon: 1966 / 1981"
+  },
+  {
+   "value": 1.617647,
+   "what": "ratio Lebanon: 1981 / 1966"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Lebanon: 1966 vs 1986"
+  },
+  {
+   "value": 0.485714,
+   "what": "ratio Lebanon: 1966 / 1986"
+  },
+  {
+   "value": 2.058824,
+   "what": "ratio Lebanon: 1986 / 1966"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Lebanon: 1966 vs 1991"
+  },
+  {
+   "value": 0.419753,
+   "what": "ratio Lebanon: 1966 / 1991"
+  },
+  {
+   "value": 2.382353,
+   "what": "ratio Lebanon: 1991 / 1966"
+  },
+  {
+   "value": 9.4,
+   "what": "difference Lebanon: 1966 vs 1996"
+  },
+  {
+   "value": 0.265625,
+   "what": "ratio Lebanon: 1966 / 1996"
+  },
+  {
+   "value": 3.764706,
+   "what": "ratio Lebanon: 1996 / 1966"
+  },
+  {
+   "value": 13.0,
+   "what": "difference Lebanon: 1966 vs 2001"
+  },
+  {
+   "value": 0.207317,
+   "what": "ratio Lebanon: 1966 / 2001"
+  },
+  {
+   "value": 4.823529,
+   "what": "ratio Lebanon: 2001 / 1966"
+  },
+  {
+   "value": 11.4,
+   "what": "difference Lebanon: 1966 vs 2006"
+  },
+  {
+   "value": 0.22973,
+   "what": "ratio Lebanon: 1966 / 2006"
+  },
+  {
+   "value": 4.352941,
+   "what": "ratio Lebanon: 2006 / 1966"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Lebanon: 1971 vs 1976"
+  },
+  {
+   "value": 0.892857,
+   "what": "ratio Lebanon: 1971 / 1976"
+  },
+  {
+   "value": 1.12,
+   "what": "ratio Lebanon: 1976 / 1971"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Lebanon: 1971 vs 1981"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Lebanon: 1971 / 1981"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Lebanon: 1981 / 1971"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Lebanon: 1971 vs 1986"
+  },
+  {
+   "value": 0.714286,
+   "what": "ratio Lebanon: 1971 / 1986"
+  },
+  {
+   "value": 1.4,
+   "what": "ratio Lebanon: 1986 / 1971"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Lebanon: 1971 vs 1991"
+  },
+  {
+   "value": 0.617284,
+   "what": "ratio Lebanon: 1971 / 1991"
+  },
+  {
+   "value": 1.62,
+   "what": "ratio Lebanon: 1991 / 1971"
+  },
+  {
+   "value": 7.8,
+   "what": "difference Lebanon: 1971 vs 1996"
+  },
+  {
+   "value": 0.390625,
+   "what": "ratio Lebanon: 1971 / 1996"
+  },
+  {
+   "value": 2.56,
+   "what": "ratio Lebanon: 1996 / 1971"
+  },
+  {
+   "value": 11.4,
+   "what": "difference Lebanon: 1971 vs 2001"
+  },
+  {
+   "value": 0.304878,
+   "what": "ratio Lebanon: 1971 / 2001"
+  },
+  {
+   "value": 3.28,
+   "what": "ratio Lebanon: 2001 / 1971"
+  },
+  {
+   "value": 9.8,
+   "what": "difference Lebanon: 1971 vs 2006"
+  },
+  {
+   "value": 0.337838,
+   "what": "ratio Lebanon: 1971 / 2006"
+  },
+  {
+   "value": 2.96,
+   "what": "ratio Lebanon: 2006 / 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Lebanon: 1976 vs 1981"
+  },
+  {
+   "value": 1.018182,
+   "what": "ratio Lebanon: 1976 / 1981"
+  },
+  {
+   "value": 0.982143,
+   "what": "ratio Lebanon: 1981 / 1976"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Lebanon: 1976 vs 1986"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Lebanon: 1976 / 1986"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Lebanon: 1986 / 1976"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Lebanon: 1976 vs 1991"
+  },
+  {
+   "value": 0.691358,
+   "what": "ratio Lebanon: 1976 / 1991"
+  },
+  {
+   "value": 1.446429,
+   "what": "ratio Lebanon: 1991 / 1976"
+  },
+  {
+   "value": 7.2,
+   "what": "difference Lebanon: 1976 vs 1996"
+  },
+  {
+   "value": 0.4375,
+   "what": "ratio Lebanon: 1976 / 1996"
+  },
+  {
+   "value": 2.285714,
+   "what": "ratio Lebanon: 1996 / 1976"
+  },
+  {
+   "value": 10.8,
+   "what": "difference Lebanon: 1976 vs 2001"
+  },
+  {
+   "value": 0.341463,
+   "what": "ratio Lebanon: 1976 / 2001"
+  },
+  {
+   "value": 2.928571,
+   "what": "ratio Lebanon: 2001 / 1976"
+  },
+  {
+   "value": 9.2,
+   "what": "difference Lebanon: 1976 vs 2006"
+  },
+  {
+   "value": 0.378378,
+   "what": "ratio Lebanon: 1976 / 2006"
+  },
+  {
+   "value": 2.642857,
+   "what": "ratio Lebanon: 2006 / 1976"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Lebanon: 1981 vs 1986"
+  },
+  {
+   "value": 0.785714,
+   "what": "ratio Lebanon: 1981 / 1986"
+  },
+  {
+   "value": 1.272727,
+   "what": "ratio Lebanon: 1986 / 1981"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Lebanon: 1981 vs 1991"
+  },
+  {
+   "value": 0.679012,
+   "what": "ratio Lebanon: 1981 / 1991"
+  },
+  {
+   "value": 1.472727,
+   "what": "ratio Lebanon: 1991 / 1981"
+  },
+  {
+   "value": 7.3,
+   "what": "difference Lebanon: 1981 vs 1996"
+  },
+  {
+   "value": 0.429688,
+   "what": "ratio Lebanon: 1981 / 1996"
+  },
+  {
+   "value": 2.327273,
+   "what": "ratio Lebanon: 1996 / 1981"
+  },
+  {
+   "value": 10.9,
+   "what": "difference Lebanon: 1981 vs 2001"
+  },
+  {
+   "value": 0.335366,
+   "what": "ratio Lebanon: 1981 / 2001"
+  },
+  {
+   "value": 2.981818,
+   "what": "ratio Lebanon: 2001 / 1981"
+  },
+  {
+   "value": 9.3,
+   "what": "difference Lebanon: 1981 vs 2006"
+  },
+  {
+   "value": 0.371622,
+   "what": "ratio Lebanon: 1981 / 2006"
+  },
+  {
+   "value": 2.690909,
+   "what": "ratio Lebanon: 2006 / 1981"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Lebanon: 1986 vs 1991"
+  },
+  {
+   "value": 0.864198,
+   "what": "ratio Lebanon: 1986 / 1991"
+  },
+  {
+   "value": 1.157143,
+   "what": "ratio Lebanon: 1991 / 1986"
+  },
+  {
+   "value": 5.8,
+   "what": "difference Lebanon: 1986 vs 1996"
+  },
+  {
+   "value": 0.546875,
+   "what": "ratio Lebanon: 1986 / 1996"
+  },
+  {
+   "value": 1.828571,
+   "what": "ratio Lebanon: 1996 / 1986"
+  },
+  {
+   "value": 9.4,
+   "what": "difference Lebanon: 1986 vs 2001"
+  },
+  {
+   "value": 0.426829,
+   "what": "ratio Lebanon: 1986 / 2001"
+  },
+  {
+   "value": 2.342857,
+   "what": "ratio Lebanon: 2001 / 1986"
+  },
+  {
+   "value": 7.8,
+   "what": "difference Lebanon: 1986 vs 2006"
+  },
+  {
+   "value": 0.472973,
+   "what": "ratio Lebanon: 1986 / 2006"
+  },
+  {
+   "value": 2.114286,
+   "what": "ratio Lebanon: 2006 / 1986"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Lebanon: 1991 vs 1996"
+  },
+  {
+   "value": 0.632812,
+   "what": "ratio Lebanon: 1991 / 1996"
+  },
+  {
+   "value": 1.580247,
+   "what": "ratio Lebanon: 1996 / 1991"
+  },
+  {
+   "value": 8.3,
+   "what": "difference Lebanon: 1991 vs 2001"
+  },
+  {
+   "value": 0.493902,
+   "what": "ratio Lebanon: 1991 / 2001"
+  },
+  {
+   "value": 2.024691,
+   "what": "ratio Lebanon: 2001 / 1991"
+  },
+  {
+   "value": 6.7,
+   "what": "difference Lebanon: 1991 vs 2006"
+  },
+  {
+   "value": 0.547297,
+   "what": "ratio Lebanon: 1991 / 2006"
+  },
+  {
+   "value": 1.82716,
+   "what": "ratio Lebanon: 2006 / 1991"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Lebanon: 1996 vs 2001"
+  },
+  {
+   "value": 0.780488,
+   "what": "ratio Lebanon: 1996 / 2001"
+  },
+  {
+   "value": 1.28125,
+   "what": "ratio Lebanon: 2001 / 1996"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Lebanon: 1996 vs 2006"
+  },
+  {
+   "value": 0.864865,
+   "what": "ratio Lebanon: 1996 / 2006"
+  },
+  {
+   "value": 1.15625,
+   "what": "ratio Lebanon: 2006 / 1996"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Lebanon: 2001 vs 2006"
+  },
+  {
+   "value": 1.108108,
+   "what": "ratio Lebanon: 2001 / 2006"
+  },
+  {
+   "value": 0.902439,
+   "what": "ratio Lebanon: 2006 / 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Rwanda: 1966 vs 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Rwanda: 1966 / 1971"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Rwanda: 1966 vs 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Rwanda: 1966 / 1976"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Rwanda: 1966 vs 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Rwanda: 1966 / 1981"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Rwanda: 1966 vs 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Rwanda: 1966 / 1986"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Rwanda: 1966 vs 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Rwanda: 1966 / 1991"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Rwanda: 1966 vs 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Rwanda: 1966 / 1996"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Rwanda: 1966 vs 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Rwanda: 1966 / 2001"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Rwanda: 1966 vs 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Rwanda: 1966 / 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Rwanda: 1971 vs 1976"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Rwanda: 1971 / 1976"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Rwanda: 1976 / 1971"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Rwanda: 1971 vs 1981"
+  },
+  {
+   "value": 0.166667,
+   "what": "ratio Rwanda: 1971 / 1981"
+  },
+  {
+   "value": 6.0,
+   "what": "ratio Rwanda: 1981 / 1971"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Rwanda: 1971 vs 1986"
+  },
+  {
+   "value": 0.166667,
+   "what": "ratio Rwanda: 1971 / 1986"
+  },
+  {
+   "value": 6.0,
+   "what": "ratio Rwanda: 1986 / 1971"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Rwanda: 1971 vs 1991"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio Rwanda: 1971 / 1991"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio Rwanda: 1991 / 1971"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Rwanda: 1971 vs 1996"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio Rwanda: 1971 / 1996"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio Rwanda: 1996 / 1971"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Rwanda: 1971 vs 2001"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio Rwanda: 1971 / 2001"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio Rwanda: 2001 / 1971"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Rwanda: 1971 vs 2006"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio Rwanda: 1971 / 2006"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio Rwanda: 2006 / 1971"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Rwanda: 1976 vs 1981"
+  },
+  {
+   "value": 0.333333,
+   "what": "ratio Rwanda: 1976 / 1981"
+  },
+  {
+   "value": 3.0,
+   "what": "ratio Rwanda: 1981 / 1976"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Rwanda: 1976 vs 1986"
+  },
+  {
+   "value": 0.333333,
+   "what": "ratio Rwanda: 1976 / 1986"
+  },
+  {
+   "value": 3.0,
+   "what": "ratio Rwanda: 1986 / 1976"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Rwanda: 1976 vs 1991"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio Rwanda: 1976 / 1991"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio Rwanda: 1991 / 1976"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Rwanda: 1976 vs 1996"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio Rwanda: 1976 / 1996"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio Rwanda: 1996 / 1976"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Rwanda: 1976 vs 2001"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio Rwanda: 1976 / 2001"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio Rwanda: 2001 / 1976"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Rwanda: 1976 vs 2006"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio Rwanda: 1976 / 2006"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio Rwanda: 2006 / 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Rwanda: 1981 vs 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Rwanda: 1981 / 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Rwanda: 1986 / 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Rwanda: 1981 vs 1991"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Rwanda: 1981 / 1991"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Rwanda: 1991 / 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Rwanda: 1981 vs 1996"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Rwanda: 1981 / 1996"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Rwanda: 1996 / 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Rwanda: 1981 vs 2001"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Rwanda: 1981 / 2001"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Rwanda: 2001 / 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Rwanda: 1981 vs 2006"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Rwanda: 1981 / 2006"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Rwanda: 2006 / 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Rwanda: 1986 vs 1991"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Rwanda: 1986 / 1991"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Rwanda: 1991 / 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Rwanda: 1986 vs 1996"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Rwanda: 1986 / 1996"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Rwanda: 1996 / 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Rwanda: 1986 vs 2001"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Rwanda: 1986 / 2001"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Rwanda: 2001 / 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Rwanda: 1986 vs 2006"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Rwanda: 1986 / 2006"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Rwanda: 2006 / 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Rwanda: 1991 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Rwanda: 1991 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Rwanda: 1996 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Rwanda: 1991 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Rwanda: 1991 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Rwanda: 2001 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Rwanda: 1991 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Rwanda: 1991 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Rwanda: 2006 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Rwanda: 1996 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Rwanda: 1996 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Rwanda: 2001 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Rwanda: 1996 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Rwanda: 1996 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Rwanda: 2006 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Rwanda: 2001 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Rwanda: 2001 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Rwanda: 2006 / 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1966 vs 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1966 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1971 / 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Vanuatu: 1966 vs 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Vanuatu: 1976 / 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Vanuatu: 1966 vs 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Vanuatu: 1981 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1966 vs 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1966 / 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1986 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1966 vs 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1966 / 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1991 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1966 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1966 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1996 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1966 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1966 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 2001 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1966 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1966 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 2006 / 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Vanuatu: 1971 vs 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Vanuatu: 1976 / 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Vanuatu: 1971 vs 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Vanuatu: 1981 / 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1971 vs 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1971 / 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1986 / 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1971 vs 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1971 / 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1991 / 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1971 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1971 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1996 / 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1971 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1971 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 2001 / 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1971 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1971 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 2006 / 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1976 vs 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Vanuatu: 1976 vs 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Vanuatu: 1976 / 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Vanuatu: 1976 vs 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Vanuatu: 1976 / 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Vanuatu: 1976 vs 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Vanuatu: 1976 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Vanuatu: 1976 vs 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Vanuatu: 1976 / 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Vanuatu: 1976 vs 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Vanuatu: 1976 / 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Vanuatu: 1981 vs 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Vanuatu: 1981 / 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Vanuatu: 1981 vs 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Vanuatu: 1981 / 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Vanuatu: 1981 vs 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Vanuatu: 1981 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Vanuatu: 1981 vs 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Vanuatu: 1981 / 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Vanuatu: 1981 vs 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Vanuatu: 1981 / 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1986 vs 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1986 / 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1991 / 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1986 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1986 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1996 / 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1986 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1986 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 2001 / 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1986 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1986 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 2006 / 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1991 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1991 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1996 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1991 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1991 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 2001 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1991 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1991 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 2006 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1996 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1996 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 2001 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 1996 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 1996 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 2006 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 2001 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 2001 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 2006 / 2001"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 1966: French Polynesia vs Jamaica"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 1966: French Polynesia vs Lebanon"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 1966: French Polynesia vs Rwanda"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1966: French Polynesia vs Vanuatu"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1966: Jamaica vs Lebanon"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at 1966: Jamaica vs Rwanda"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 1966: Jamaica vs Vanuatu"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at 1966: Lebanon vs Rwanda"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 1966: Lebanon vs Vanuatu"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 1966: Rwanda vs Vanuatu"
+  },
+  {
+   "value": 5.3,
+   "what": "difference at 1971: French Polynesia vs Jamaica"
+  },
+  {
+   "value": 4.8,
+   "what": "difference at 1971: French Polynesia vs Lebanon"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 1971: French Polynesia vs Rwanda"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 1971: French Polynesia vs Vanuatu"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 1971: Jamaica vs Lebanon"
+  },
+  {
+   "value": 5.4,
+   "what": "difference at 1971: Jamaica vs Rwanda"
+  },
+  {
+   "value": 5.4,
+   "what": "difference at 1971: Jamaica vs Vanuatu"
+  },
+  {
+   "value": 4.9,
+   "what": "difference at 1971: Lebanon vs Rwanda"
+  },
+  {
+   "value": 4.9,
+   "what": "difference at 1971: Lebanon vs Vanuatu"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1971: Rwanda vs Vanuatu"
+  },
+  {
+   "value": 6.7,
+   "what": "difference at 1976: French Polynesia vs Jamaica"
+  },
+  {
+   "value": 5.4,
+   "what": "difference at 1976: French Polynesia vs Lebanon"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1976: French Polynesia vs Rwanda"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at 1976: French Polynesia vs Vanuatu"
+  },
+  {
+   "value": 1.3,
+   "what": "difference at 1976: Jamaica vs Lebanon"
+  },
+  {
+   "value": 6.7,
+   "what": "difference at 1976: Jamaica vs Rwanda"
+  },
+  {
+   "value": 6.9,
+   "what": "difference at 1976: Jamaica vs Vanuatu"
+  },
+  {
+   "value": 5.4,
+   "what": "difference at 1976: Lebanon vs Rwanda"
+  },
+  {
+   "value": 5.6,
+   "what": "difference at 1976: Lebanon vs Vanuatu"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at 1976: Rwanda vs Vanuatu"
+  },
+  {
+   "value": 6.7,
+   "what": "difference at 1981: French Polynesia vs Jamaica"
+  },
+  {
+   "value": 5.2,
+   "what": "difference at 1981: French Polynesia vs Lebanon"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at 1981: French Polynesia vs Rwanda"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at 1981: French Polynesia vs Vanuatu"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at 1981: Jamaica vs Lebanon"
+  },
+  {
+   "value": 6.4,
+   "what": "difference at 1981: Jamaica vs Rwanda"
+  },
+  {
+   "value": 7.0,
+   "what": "difference at 1981: Jamaica vs Vanuatu"
+  },
+  {
+   "value": 4.9,
+   "what": "difference at 1981: Lebanon vs Rwanda"
+  },
+  {
+   "value": 5.5,
+   "what": "difference at 1981: Lebanon vs Vanuatu"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 1981: Rwanda vs Vanuatu"
+  },
+  {
+   "value": 3.7,
+   "what": "difference at 1986: French Polynesia vs Jamaica"
+  },
+  {
+   "value": 6.4,
+   "what": "difference at 1986: French Polynesia vs Lebanon"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1986: French Polynesia vs Rwanda"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 1986: French Polynesia vs Vanuatu"
+  },
+  {
+   "value": 2.7,
+   "what": "difference at 1986: Jamaica vs Lebanon"
+  },
+  {
+   "value": 3.7,
+   "what": "difference at 1986: Jamaica vs Rwanda"
+  },
+  {
+   "value": 4.2,
+   "what": "difference at 1986: Jamaica vs Vanuatu"
+  },
+  {
+   "value": 6.4,
+   "what": "difference at 1986: Lebanon vs Rwanda"
+  },
+  {
+   "value": 6.9,
+   "what": "difference at 1986: Lebanon vs Vanuatu"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 1986: Rwanda vs Vanuatu"
+  },
+  {
+   "value": 7.3,
+   "what": "difference at 1991: French Polynesia vs Jamaica"
+  },
+  {
+   "value": 7.6,
+   "what": "difference at 1991: French Polynesia vs Lebanon"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1991: French Polynesia vs Rwanda"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at 1991: French Polynesia vs Vanuatu"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at 1991: Jamaica vs Lebanon"
+  },
+  {
+   "value": 7.3,
+   "what": "difference at 1991: Jamaica vs Rwanda"
+  },
+  {
+   "value": 7.7,
+   "what": "difference at 1991: Jamaica vs Vanuatu"
+  },
+  {
+   "value": 7.6,
+   "what": "difference at 1991: Lebanon vs Rwanda"
+  },
+  {
+   "value": 8.0,
+   "what": "difference at 1991: Lebanon vs Vanuatu"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at 1991: Rwanda vs Vanuatu"
+  },
+  {
+   "value": 9.2,
+   "what": "difference at 1996: French Polynesia vs Jamaica"
+  },
+  {
+   "value": 12.3,
+   "what": "difference at 1996: French Polynesia vs Lebanon"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1996: French Polynesia vs Rwanda"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at 1996: French Polynesia vs Vanuatu"
+  },
+  {
+   "value": 3.1,
+   "what": "difference at 1996: Jamaica vs Lebanon"
+  },
+  {
+   "value": 9.2,
+   "what": "difference at 1996: Jamaica vs Rwanda"
+  },
+  {
+   "value": 9.6,
+   "what": "difference at 1996: Jamaica vs Vanuatu"
+  },
+  {
+   "value": 12.3,
+   "what": "difference at 1996: Lebanon vs Rwanda"
+  },
+  {
+   "value": 12.7,
+   "what": "difference at 1996: Lebanon vs Vanuatu"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at 1996: Rwanda vs Vanuatu"
+  },
+  {
+   "value": 9.8,
+   "what": "difference at 2001: French Polynesia vs Jamaica"
+  },
+  {
+   "value": 15.6,
+   "what": "difference at 2001: French Polynesia vs Lebanon"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at 2001: French Polynesia vs Rwanda"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 2001: French Polynesia vs Vanuatu"
+  },
+  {
+   "value": 5.8,
+   "what": "difference at 2001: Jamaica vs Lebanon"
+  },
+  {
+   "value": 10.1,
+   "what": "difference at 2001: Jamaica vs Rwanda"
+  },
+  {
+   "value": 10.5,
+   "what": "difference at 2001: Jamaica vs Vanuatu"
+  },
+  {
+   "value": 15.9,
+   "what": "difference at 2001: Lebanon vs Rwanda"
+  },
+  {
+   "value": 16.3,
+   "what": "difference at 2001: Lebanon vs Vanuatu"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at 2001: Rwanda vs Vanuatu"
+  },
+  {
+   "value": 10.8,
+   "what": "difference at 2006: French Polynesia vs Jamaica"
+  },
+  {
+   "value": 14.0,
+   "what": "difference at 2006: French Polynesia vs Lebanon"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at 2006: French Polynesia vs Rwanda"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 2006: French Polynesia vs Vanuatu"
+  },
+  {
+   "value": 3.2,
+   "what": "difference at 2006: Jamaica vs Lebanon"
+  },
+  {
+   "value": 11.1,
+   "what": "difference at 2006: Jamaica vs Rwanda"
+  },
+  {
+   "value": 11.5,
+   "what": "difference at 2006: Jamaica vs Vanuatu"
+  },
+  {
+   "value": 14.3,
+   "what": "difference at 2006: Lebanon vs Rwanda"
+  },
+  {
+   "value": 14.7,
+   "what": "difference at 2006: Lebanon vs Vanuatu"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at 2006: Rwanda vs Vanuatu"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1966",
+   "1971",
+   "1976",
+   "1981",
+   "1986",
+   "1991",
+   "1996",
+   "2001",
+   "2006"
+  ],
+  "series": [
+   "French Polynesia",
+   "Jamaica",
+   "Lebanon",
+   "Rwanda",
+   "Vanuatu"
+  ]
+ }
+}

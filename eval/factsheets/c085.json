@@ -1,0 +1,1235 @@
+{
+ "id": "c085",
+ "type": "line",
+ "complexity": "1",
+ "unit": "births per woman",
+ "decimals": 2,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Children born per woman, Curacao, 1963-1981",
+ "x_label": "Year",
+ "y_label": "Children born per woman (births per woman)",
+ "values": [
+  {
+   "x": "1963",
+   "series": "Curacao",
+   "value": 4.8
+  },
+  {
+   "x": "1965",
+   "series": "Curacao",
+   "value": 4.47
+  },
+  {
+   "x": "1967",
+   "series": "Curacao",
+   "value": 4.06
+  },
+  {
+   "x": "1969",
+   "series": "Curacao",
+   "value": 3.61
+  },
+  {
+   "x": "1971",
+   "series": "Curacao",
+   "value": 3.18
+  },
+  {
+   "x": "1973",
+   "series": "Curacao",
+   "value": 2.87
+  },
+  {
+   "x": "1975",
+   "series": "Curacao",
+   "value": 2.66
+  },
+  {
+   "x": "1977",
+   "series": "Curacao",
+   "value": 2.46
+  },
+  {
+   "x": "1979",
+   "series": "Curacao",
+   "value": 2.31
+  },
+  {
+   "x": "1981",
+   "series": "Curacao",
+   "value": 2.25
+  }
+ ],
+ "series": {
+  "Curacao": {
+   "first": {
+    "at": "1963",
+    "value": 4.8
+   },
+   "last": {
+    "at": "1981",
+    "value": 2.25
+   },
+   "change": -2.55,
+   "direction": "down",
+   "pct_change": -53.125,
+   "max": {
+    "at": "1963",
+    "value": 4.8
+   },
+   "min": {
+    "at": "1981",
+    "value": 2.25
+   },
+   "mean": 3.2670000000000003,
+   "largest_step": {
+    "from": "1967",
+    "to": "1969",
+    "change": -0.44999999999999973
+   },
+   "steps": [
+    {
+     "from": "1963",
+     "to": "1965",
+     "change": -0.33000000000000007,
+     "direction": "down"
+    },
+    {
+     "from": "1965",
+     "to": "1967",
+     "change": -0.41000000000000014,
+     "direction": "down"
+    },
+    {
+     "from": "1967",
+     "to": "1969",
+     "change": -0.44999999999999973,
+     "direction": "down"
+    },
+    {
+     "from": "1969",
+     "to": "1971",
+     "change": -0.4299999999999997,
+     "direction": "down"
+    },
+    {
+     "from": "1971",
+     "to": "1973",
+     "change": -0.31000000000000005,
+     "direction": "down"
+    },
+    {
+     "from": "1973",
+     "to": "1975",
+     "change": -0.20999999999999996,
+     "direction": "down"
+    },
+    {
+     "from": "1975",
+     "to": "1977",
+     "change": -0.20000000000000018,
+     "direction": "down"
+    },
+    {
+     "from": "1977",
+     "to": "1979",
+     "change": -0.1499999999999999,
+     "direction": "down"
+    },
+    {
+     "from": "1979",
+     "to": "1981",
+     "change": -0.06000000000000005,
+     "direction": "down"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1963": {
+   "max": {
+    "series": "Curacao",
+    "value": 4.8
+   },
+   "min": {
+    "series": "Curacao",
+    "value": 4.8
+   }
+  },
+  "1965": {
+   "max": {
+    "series": "Curacao",
+    "value": 4.47
+   },
+   "min": {
+    "series": "Curacao",
+    "value": 4.47
+   }
+  },
+  "1967": {
+   "max": {
+    "series": "Curacao",
+    "value": 4.06
+   },
+   "min": {
+    "series": "Curacao",
+    "value": 4.06
+   }
+  },
+  "1969": {
+   "max": {
+    "series": "Curacao",
+    "value": 3.61
+   },
+   "min": {
+    "series": "Curacao",
+    "value": 3.61
+   }
+  },
+  "1971": {
+   "max": {
+    "series": "Curacao",
+    "value": 3.18
+   },
+   "min": {
+    "series": "Curacao",
+    "value": 3.18
+   }
+  },
+  "1973": {
+   "max": {
+    "series": "Curacao",
+    "value": 2.87
+   },
+   "min": {
+    "series": "Curacao",
+    "value": 2.87
+   }
+  },
+  "1975": {
+   "max": {
+    "series": "Curacao",
+    "value": 2.66
+   },
+   "min": {
+    "series": "Curacao",
+    "value": 2.66
+   }
+  },
+  "1977": {
+   "max": {
+    "series": "Curacao",
+    "value": 2.46
+   },
+   "min": {
+    "series": "Curacao",
+    "value": 2.46
+   }
+  },
+  "1979": {
+   "max": {
+    "series": "Curacao",
+    "value": 2.31
+   },
+   "min": {
+    "series": "Curacao",
+    "value": 2.31
+   }
+  },
+  "1981": {
+   "max": {
+    "series": "Curacao",
+    "value": 2.25
+   },
+   "min": {
+    "series": "Curacao",
+    "value": 2.25
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1963",
+   "series": "Curacao",
+   "value": 4.8
+  },
+  "min": {
+   "x": "1981",
+   "series": "Curacao",
+   "value": 2.25
+  }
+ },
+ "numbers": [
+  {
+   "value": 4.8,
+   "what": "value Curacao at 1963"
+  },
+  {
+   "value": 4.47,
+   "what": "value Curacao at 1965"
+  },
+  {
+   "value": 4.06,
+   "what": "value Curacao at 1967"
+  },
+  {
+   "value": 3.61,
+   "what": "value Curacao at 1969"
+  },
+  {
+   "value": 3.18,
+   "what": "value Curacao at 1971"
+  },
+  {
+   "value": 2.87,
+   "what": "value Curacao at 1973"
+  },
+  {
+   "value": 2.66,
+   "what": "value Curacao at 1975"
+  },
+  {
+   "value": 2.46,
+   "what": "value Curacao at 1977"
+  },
+  {
+   "value": 2.31,
+   "what": "value Curacao at 1979"
+  },
+  {
+   "value": 2.25,
+   "what": "value Curacao at 1981"
+  },
+  {
+   "value": 2.55,
+   "what": "change Curacao 1963 to 1981"
+  },
+  {
+   "value": 3.267,
+   "what": "mean Curacao"
+  },
+  {
+   "value": 53.125,
+   "what": "percent change Curacao"
+  },
+  {
+   "value": 0.33,
+   "what": "change Curacao 1963 to 1965"
+  },
+  {
+   "value": 6.875,
+   "what": "percent change Curacao 1963 to 1965"
+  },
+  {
+   "value": 0.74,
+   "what": "change Curacao 1963 to 1967"
+  },
+  {
+   "value": 15.416667,
+   "what": "percent change Curacao 1963 to 1967"
+  },
+  {
+   "value": 1.19,
+   "what": "change Curacao 1963 to 1969"
+  },
+  {
+   "value": 24.791667,
+   "what": "percent change Curacao 1963 to 1969"
+  },
+  {
+   "value": 1.62,
+   "what": "change Curacao 1963 to 1971"
+  },
+  {
+   "value": 33.75,
+   "what": "percent change Curacao 1963 to 1971"
+  },
+  {
+   "value": 1.93,
+   "what": "change Curacao 1963 to 1973"
+  },
+  {
+   "value": 40.208333,
+   "what": "percent change Curacao 1963 to 1973"
+  },
+  {
+   "value": 2.14,
+   "what": "change Curacao 1963 to 1975"
+  },
+  {
+   "value": 44.583333,
+   "what": "percent change Curacao 1963 to 1975"
+  },
+  {
+   "value": 2.34,
+   "what": "change Curacao 1963 to 1977"
+  },
+  {
+   "value": 48.75,
+   "what": "percent change Curacao 1963 to 1977"
+  },
+  {
+   "value": 2.49,
+   "what": "change Curacao 1963 to 1979"
+  },
+  {
+   "value": 51.875,
+   "what": "percent change Curacao 1963 to 1979"
+  },
+  {
+   "value": 2.55,
+   "what": "change Curacao 1963 to 1981"
+  },
+  {
+   "value": 53.125,
+   "what": "percent change Curacao 1963 to 1981"
+  },
+  {
+   "value": 0.41,
+   "what": "change Curacao 1965 to 1967"
+  },
+  {
+   "value": 9.17226,
+   "what": "percent change Curacao 1965 to 1967"
+  },
+  {
+   "value": 0.86,
+   "what": "change Curacao 1965 to 1969"
+  },
+  {
+   "value": 19.239374,
+   "what": "percent change Curacao 1965 to 1969"
+  },
+  {
+   "value": 1.29,
+   "what": "change Curacao 1965 to 1971"
+  },
+  {
+   "value": 28.85906,
+   "what": "percent change Curacao 1965 to 1971"
+  },
+  {
+   "value": 1.6,
+   "what": "change Curacao 1965 to 1973"
+  },
+  {
+   "value": 35.794183,
+   "what": "percent change Curacao 1965 to 1973"
+  },
+  {
+   "value": 1.81,
+   "what": "change Curacao 1965 to 1975"
+  },
+  {
+   "value": 40.49217,
+   "what": "percent change Curacao 1965 to 1975"
+  },
+  {
+   "value": 2.01,
+   "what": "change Curacao 1965 to 1977"
+  },
+  {
+   "value": 44.966443,
+   "what": "percent change Curacao 1965 to 1977"
+  },
+  {
+   "value": 2.16,
+   "what": "change Curacao 1965 to 1979"
+  },
+  {
+   "value": 48.322148,
+   "what": "percent change Curacao 1965 to 1979"
+  },
+  {
+   "value": 2.22,
+   "what": "change Curacao 1965 to 1981"
+  },
+  {
+   "value": 49.66443,
+   "what": "percent change Curacao 1965 to 1981"
+  },
+  {
+   "value": 0.45,
+   "what": "change Curacao 1967 to 1969"
+  },
+  {
+   "value": 11.083744,
+   "what": "percent change Curacao 1967 to 1969"
+  },
+  {
+   "value": 0.88,
+   "what": "change Curacao 1967 to 1971"
+  },
+  {
+   "value": 21.674877,
+   "what": "percent change Curacao 1967 to 1971"
+  },
+  {
+   "value": 1.19,
+   "what": "change Curacao 1967 to 1973"
+  },
+  {
+   "value": 29.310345,
+   "what": "percent change Curacao 1967 to 1973"
+  },
+  {
+   "value": 1.4,
+   "what": "change Curacao 1967 to 1975"
+  },
+  {
+   "value": 34.482759,
+   "what": "percent change Curacao 1967 to 1975"
+  },
+  {
+   "value": 1.6,
+   "what": "change Curacao 1967 to 1977"
+  },
+  {
+   "value": 39.408867,
+   "what": "percent change Curacao 1967 to 1977"
+  },
+  {
+   "value": 1.75,
+   "what": "change Curacao 1967 to 1979"
+  },
+  {
+   "value": 43.103448,
+   "what": "percent change Curacao 1967 to 1979"
+  },
+  {
+   "value": 1.81,
+   "what": "change Curacao 1967 to 1981"
+  },
+  {
+   "value": 44.581281,
+   "what": "percent change Curacao 1967 to 1981"
+  },
+  {
+   "value": 0.43,
+   "what": "change Curacao 1969 to 1971"
+  },
+  {
+   "value": 11.911357,
+   "what": "percent change Curacao 1969 to 1971"
+  },
+  {
+   "value": 0.74,
+   "what": "change Curacao 1969 to 1973"
+  },
+  {
+   "value": 20.498615,
+   "what": "percent change Curacao 1969 to 1973"
+  },
+  {
+   "value": 0.95,
+   "what": "change Curacao 1969 to 1975"
+  },
+  {
+   "value": 26.315789,
+   "what": "percent change Curacao 1969 to 1975"
+  },
+  {
+   "value": 1.15,
+   "what": "change Curacao 1969 to 1977"
+  },
+  {
+   "value": 31.855956,
+   "what": "percent change Curacao 1969 to 1977"
+  },
+  {
+   "value": 1.3,
+   "what": "change Curacao 1969 to 1979"
+  },
+  {
+   "value": 36.01108,
+   "what": "percent change Curacao 1969 to 1979"
+  },
+  {
+   "value": 1.36,
+   "what": "change Curacao 1969 to 1981"
+  },
+  {
+   "value": 37.67313,
+   "what": "percent change Curacao 1969 to 1981"
+  },
+  {
+   "value": 0.31,
+   "what": "change Curacao 1971 to 1973"
+  },
+  {
+   "value": 9.748428,
+   "what": "percent change Curacao 1971 to 1973"
+  },
+  {
+   "value": 0.52,
+   "what": "change Curacao 1971 to 1975"
+  },
+  {
+   "value": 16.352201,
+   "what": "percent change Curacao 1971 to 1975"
+  },
+  {
+   "value": 0.72,
+   "what": "change Curacao 1971 to 1977"
+  },
+  {
+   "value": 22.641509,
+   "what": "percent change Curacao 1971 to 1977"
+  },
+  {
+   "value": 0.87,
+   "what": "change Curacao 1971 to 1979"
+  },
+  {
+   "value": 27.358491,
+   "what": "percent change Curacao 1971 to 1979"
+  },
+  {
+   "value": 0.93,
+   "what": "change Curacao 1971 to 1981"
+  },
+  {
+   "value": 29.245283,
+   "what": "percent change Curacao 1971 to 1981"
+  },
+  {
+   "value": 0.21,
+   "what": "change Curacao 1973 to 1975"
+  },
+  {
+   "value": 7.317073,
+   "what": "percent change Curacao 1973 to 1975"
+  },
+  {
+   "value": 0.41,
+   "what": "change Curacao 1973 to 1977"
+  },
+  {
+   "value": 14.285714,
+   "what": "percent change Curacao 1973 to 1977"
+  },
+  {
+   "value": 0.56,
+   "what": "change Curacao 1973 to 1979"
+  },
+  {
+   "value": 19.512195,
+   "what": "percent change Curacao 1973 to 1979"
+  },
+  {
+   "value": 0.62,
+   "what": "change Curacao 1973 to 1981"
+  },
+  {
+   "value": 21.602787,
+   "what": "percent change Curacao 1973 to 1981"
+  },
+  {
+   "value": 0.2,
+   "what": "change Curacao 1975 to 1977"
+  },
+  {
+   "value": 7.518797,
+   "what": "percent change Curacao 1975 to 1977"
+  },
+  {
+   "value": 0.35,
+   "what": "change Curacao 1975 to 1979"
+  },
+  {
+   "value": 13.157895,
+   "what": "percent change Curacao 1975 to 1979"
+  },
+  {
+   "value": 0.41,
+   "what": "change Curacao 1975 to 1981"
+  },
+  {
+   "value": 15.413534,
+   "what": "percent change Curacao 1975 to 1981"
+  },
+  {
+   "value": 0.15,
+   "what": "change Curacao 1977 to 1979"
+  },
+  {
+   "value": 6.097561,
+   "what": "percent change Curacao 1977 to 1979"
+  },
+  {
+   "value": 0.21,
+   "what": "change Curacao 1977 to 1981"
+  },
+  {
+   "value": 8.536585,
+   "what": "percent change Curacao 1977 to 1981"
+  },
+  {
+   "value": 0.06,
+   "what": "change Curacao 1979 to 1981"
+  },
+  {
+   "value": 2.597403,
+   "what": "percent change Curacao 1979 to 1981"
+  },
+  {
+   "value": 0.33,
+   "what": "difference Curacao: 1963 vs 1965"
+  },
+  {
+   "value": 1.073826,
+   "what": "ratio Curacao: 1963 / 1965"
+  },
+  {
+   "value": 0.93125,
+   "what": "ratio Curacao: 1965 / 1963"
+  },
+  {
+   "value": 0.74,
+   "what": "difference Curacao: 1963 vs 1967"
+  },
+  {
+   "value": 1.182266,
+   "what": "ratio Curacao: 1963 / 1967"
+  },
+  {
+   "value": 0.845833,
+   "what": "ratio Curacao: 1967 / 1963"
+  },
+  {
+   "value": 1.19,
+   "what": "difference Curacao: 1963 vs 1969"
+  },
+  {
+   "value": 1.32964,
+   "what": "ratio Curacao: 1963 / 1969"
+  },
+  {
+   "value": 0.752083,
+   "what": "ratio Curacao: 1969 / 1963"
+  },
+  {
+   "value": 1.62,
+   "what": "difference Curacao: 1963 vs 1971"
+  },
+  {
+   "value": 1.509434,
+   "what": "ratio Curacao: 1963 / 1971"
+  },
+  {
+   "value": 0.6625,
+   "what": "ratio Curacao: 1971 / 1963"
+  },
+  {
+   "value": 1.93,
+   "what": "difference Curacao: 1963 vs 1973"
+  },
+  {
+   "value": 1.672474,
+   "what": "ratio Curacao: 1963 / 1973"
+  },
+  {
+   "value": 0.597917,
+   "what": "ratio Curacao: 1973 / 1963"
+  },
+  {
+   "value": 2.14,
+   "what": "difference Curacao: 1963 vs 1975"
+  },
+  {
+   "value": 1.804511,
+   "what": "ratio Curacao: 1963 / 1975"
+  },
+  {
+   "value": 0.554167,
+   "what": "ratio Curacao: 1975 / 1963"
+  },
+  {
+   "value": 2.34,
+   "what": "difference Curacao: 1963 vs 1977"
+  },
+  {
+   "value": 1.95122,
+   "what": "ratio Curacao: 1963 / 1977"
+  },
+  {
+   "value": 0.5125,
+   "what": "ratio Curacao: 1977 / 1963"
+  },
+  {
+   "value": 2.49,
+   "what": "difference Curacao: 1963 vs 1979"
+  },
+  {
+   "value": 2.077922,
+   "what": "ratio Curacao: 1963 / 1979"
+  },
+  {
+   "value": 0.48125,
+   "what": "ratio Curacao: 1979 / 1963"
+  },
+  {
+   "value": 2.55,
+   "what": "difference Curacao: 1963 vs 1981"
+  },
+  {
+   "value": 2.133333,
+   "what": "ratio Curacao: 1963 / 1981"
+  },
+  {
+   "value": 0.46875,
+   "what": "ratio Curacao: 1981 / 1963"
+  },
+  {
+   "value": 0.41,
+   "what": "difference Curacao: 1965 vs 1967"
+  },
+  {
+   "value": 1.100985,
+   "what": "ratio Curacao: 1965 / 1967"
+  },
+  {
+   "value": 0.908277,
+   "what": "ratio Curacao: 1967 / 1965"
+  },
+  {
+   "value": 0.86,
+   "what": "difference Curacao: 1965 vs 1969"
+  },
+  {
+   "value": 1.238227,
+   "what": "ratio Curacao: 1965 / 1969"
+  },
+  {
+   "value": 0.807606,
+   "what": "ratio Curacao: 1969 / 1965"
+  },
+  {
+   "value": 1.29,
+   "what": "difference Curacao: 1965 vs 1971"
+  },
+  {
+   "value": 1.40566,
+   "what": "ratio Curacao: 1965 / 1971"
+  },
+  {
+   "value": 0.711409,
+   "what": "ratio Curacao: 1971 / 1965"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Curacao: 1965 vs 1973"
+  },
+  {
+   "value": 1.557491,
+   "what": "ratio Curacao: 1965 / 1973"
+  },
+  {
+   "value": 0.642058,
+   "what": "ratio Curacao: 1973 / 1965"
+  },
+  {
+   "value": 1.81,
+   "what": "difference Curacao: 1965 vs 1975"
+  },
+  {
+   "value": 1.680451,
+   "what": "ratio Curacao: 1965 / 1975"
+  },
+  {
+   "value": 0.595078,
+   "what": "ratio Curacao: 1975 / 1965"
+  },
+  {
+   "value": 2.01,
+   "what": "difference Curacao: 1965 vs 1977"
+  },
+  {
+   "value": 1.817073,
+   "what": "ratio Curacao: 1965 / 1977"
+  },
+  {
+   "value": 0.550336,
+   "what": "ratio Curacao: 1977 / 1965"
+  },
+  {
+   "value": 2.16,
+   "what": "difference Curacao: 1965 vs 1979"
+  },
+  {
+   "value": 1.935065,
+   "what": "ratio Curacao: 1965 / 1979"
+  },
+  {
+   "value": 0.516779,
+   "what": "ratio Curacao: 1979 / 1965"
+  },
+  {
+   "value": 2.22,
+   "what": "difference Curacao: 1965 vs 1981"
+  },
+  {
+   "value": 1.986667,
+   "what": "ratio Curacao: 1965 / 1981"
+  },
+  {
+   "value": 0.503356,
+   "what": "ratio Curacao: 1981 / 1965"
+  },
+  {
+   "value": 0.45,
+   "what": "difference Curacao: 1967 vs 1969"
+  },
+  {
+   "value": 1.124654,
+   "what": "ratio Curacao: 1967 / 1969"
+  },
+  {
+   "value": 0.889163,
+   "what": "ratio Curacao: 1969 / 1967"
+  },
+  {
+   "value": 0.88,
+   "what": "difference Curacao: 1967 vs 1971"
+  },
+  {
+   "value": 1.27673,
+   "what": "ratio Curacao: 1967 / 1971"
+  },
+  {
+   "value": 0.783251,
+   "what": "ratio Curacao: 1971 / 1967"
+  },
+  {
+   "value": 1.19,
+   "what": "difference Curacao: 1967 vs 1973"
+  },
+  {
+   "value": 1.414634,
+   "what": "ratio Curacao: 1967 / 1973"
+  },
+  {
+   "value": 0.706897,
+   "what": "ratio Curacao: 1973 / 1967"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Curacao: 1967 vs 1975"
+  },
+  {
+   "value": 1.526316,
+   "what": "ratio Curacao: 1967 / 1975"
+  },
+  {
+   "value": 0.655172,
+   "what": "ratio Curacao: 1975 / 1967"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Curacao: 1967 vs 1977"
+  },
+  {
+   "value": 1.650407,
+   "what": "ratio Curacao: 1967 / 1977"
+  },
+  {
+   "value": 0.605911,
+   "what": "ratio Curacao: 1977 / 1967"
+  },
+  {
+   "value": 1.75,
+   "what": "difference Curacao: 1967 vs 1979"
+  },
+  {
+   "value": 1.757576,
+   "what": "ratio Curacao: 1967 / 1979"
+  },
+  {
+   "value": 0.568966,
+   "what": "ratio Curacao: 1979 / 1967"
+  },
+  {
+   "value": 1.81,
+   "what": "difference Curacao: 1967 vs 1981"
+  },
+  {
+   "value": 1.804444,
+   "what": "ratio Curacao: 1967 / 1981"
+  },
+  {
+   "value": 0.554187,
+   "what": "ratio Curacao: 1981 / 1967"
+  },
+  {
+   "value": 0.43,
+   "what": "difference Curacao: 1969 vs 1971"
+  },
+  {
+   "value": 1.13522,
+   "what": "ratio Curacao: 1969 / 1971"
+  },
+  {
+   "value": 0.880886,
+   "what": "ratio Curacao: 1971 / 1969"
+  },
+  {
+   "value": 0.74,
+   "what": "difference Curacao: 1969 vs 1973"
+  },
+  {
+   "value": 1.25784,
+   "what": "ratio Curacao: 1969 / 1973"
+  },
+  {
+   "value": 0.795014,
+   "what": "ratio Curacao: 1973 / 1969"
+  },
+  {
+   "value": 0.95,
+   "what": "difference Curacao: 1969 vs 1975"
+  },
+  {
+   "value": 1.357143,
+   "what": "ratio Curacao: 1969 / 1975"
+  },
+  {
+   "value": 0.736842,
+   "what": "ratio Curacao: 1975 / 1969"
+  },
+  {
+   "value": 1.15,
+   "what": "difference Curacao: 1969 vs 1977"
+  },
+  {
+   "value": 1.46748,
+   "what": "ratio Curacao: 1969 / 1977"
+  },
+  {
+   "value": 0.68144,
+   "what": "ratio Curacao: 1977 / 1969"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Curacao: 1969 vs 1979"
+  },
+  {
+   "value": 1.562771,
+   "what": "ratio Curacao: 1969 / 1979"
+  },
+  {
+   "value": 0.639889,
+   "what": "ratio Curacao: 1979 / 1969"
+  },
+  {
+   "value": 1.36,
+   "what": "difference Curacao: 1969 vs 1981"
+  },
+  {
+   "value": 1.604444,
+   "what": "ratio Curacao: 1969 / 1981"
+  },
+  {
+   "value": 0.623269,
+   "what": "ratio Curacao: 1981 / 1969"
+  },
+  {
+   "value": 0.31,
+   "what": "difference Curacao: 1971 vs 1973"
+  },
+  {
+   "value": 1.108014,
+   "what": "ratio Curacao: 1971 / 1973"
+  },
+  {
+   "value": 0.902516,
+   "what": "ratio Curacao: 1973 / 1971"
+  },
+  {
+   "value": 0.52,
+   "what": "difference Curacao: 1971 vs 1975"
+  },
+  {
+   "value": 1.195489,
+   "what": "ratio Curacao: 1971 / 1975"
+  },
+  {
+   "value": 0.836478,
+   "what": "ratio Curacao: 1975 / 1971"
+  },
+  {
+   "value": 0.72,
+   "what": "difference Curacao: 1971 vs 1977"
+  },
+  {
+   "value": 1.292683,
+   "what": "ratio Curacao: 1971 / 1977"
+  },
+  {
+   "value": 0.773585,
+   "what": "ratio Curacao: 1977 / 1971"
+  },
+  {
+   "value": 0.87,
+   "what": "difference Curacao: 1971 vs 1979"
+  },
+  {
+   "value": 1.376623,
+   "what": "ratio Curacao: 1971 / 1979"
+  },
+  {
+   "value": 0.726415,
+   "what": "ratio Curacao: 1979 / 1971"
+  },
+  {
+   "value": 0.93,
+   "what": "difference Curacao: 1971 vs 1981"
+  },
+  {
+   "value": 1.413333,
+   "what": "ratio Curacao: 1971 / 1981"
+  },
+  {
+   "value": 0.707547,
+   "what": "ratio Curacao: 1981 / 1971"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Curacao: 1973 vs 1975"
+  },
+  {
+   "value": 1.078947,
+   "what": "ratio Curacao: 1973 / 1975"
+  },
+  {
+   "value": 0.926829,
+   "what": "ratio Curacao: 1975 / 1973"
+  },
+  {
+   "value": 0.41,
+   "what": "difference Curacao: 1973 vs 1977"
+  },
+  {
+   "value": 1.166667,
+   "what": "ratio Curacao: 1973 / 1977"
+  },
+  {
+   "value": 0.857143,
+   "what": "ratio Curacao: 1977 / 1973"
+  },
+  {
+   "value": 0.56,
+   "what": "difference Curacao: 1973 vs 1979"
+  },
+  {
+   "value": 1.242424,
+   "what": "ratio Curacao: 1973 / 1979"
+  },
+  {
+   "value": 0.804878,
+   "what": "ratio Curacao: 1979 / 1973"
+  },
+  {
+   "value": 0.62,
+   "what": "difference Curacao: 1973 vs 1981"
+  },
+  {
+   "value": 1.275556,
+   "what": "ratio Curacao: 1973 / 1981"
+  },
+  {
+   "value": 0.783972,
+   "what": "ratio Curacao: 1981 / 1973"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Curacao: 1975 vs 1977"
+  },
+  {
+   "value": 1.081301,
+   "what": "ratio Curacao: 1975 / 1977"
+  },
+  {
+   "value": 0.924812,
+   "what": "ratio Curacao: 1977 / 1975"
+  },
+  {
+   "value": 0.35,
+   "what": "difference Curacao: 1975 vs 1979"
+  },
+  {
+   "value": 1.151515,
+   "what": "ratio Curacao: 1975 / 1979"
+  },
+  {
+   "value": 0.868421,
+   "what": "ratio Curacao: 1979 / 1975"
+  },
+  {
+   "value": 0.41,
+   "what": "difference Curacao: 1975 vs 1981"
+  },
+  {
+   "value": 1.182222,
+   "what": "ratio Curacao: 1975 / 1981"
+  },
+  {
+   "value": 0.845865,
+   "what": "ratio Curacao: 1981 / 1975"
+  },
+  {
+   "value": 0.15,
+   "what": "difference Curacao: 1977 vs 1979"
+  },
+  {
+   "value": 1.064935,
+   "what": "ratio Curacao: 1977 / 1979"
+  },
+  {
+   "value": 0.939024,
+   "what": "ratio Curacao: 1979 / 1977"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Curacao: 1977 vs 1981"
+  },
+  {
+   "value": 1.093333,
+   "what": "ratio Curacao: 1977 / 1981"
+  },
+  {
+   "value": 0.914634,
+   "what": "ratio Curacao: 1981 / 1977"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Curacao: 1979 vs 1981"
+  },
+  {
+   "value": 1.026667,
+   "what": "ratio Curacao: 1979 / 1981"
+  },
+  {
+   "value": 0.974026,
+   "what": "ratio Curacao: 1981 / 1979"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1963",
+   "1965",
+   "1967",
+   "1969",
+   "1971",
+   "1973",
+   "1975",
+   "1977",
+   "1979",
+   "1981"
+  ],
+  "series": [
+   "Curacao"
+  ]
+ }
+}

@@ -1,0 +1,3806 @@
+{
+ "id": "c016",
+ "type": "line",
+ "complexity": "5+",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Share of people using the internet, 6 countries, 1994-2000",
+ "x_label": "Year",
+ "y_label": "Share of people using the internet (%)",
+ "values": [
+  {
+   "x": "1994",
+   "series": "Grenada",
+   "value": 0.0
+  },
+  {
+   "x": "1995",
+   "series": "Grenada",
+   "value": 0.0
+  },
+  {
+   "x": "1996",
+   "series": "Grenada",
+   "value": 0.3
+  },
+  {
+   "x": "1997",
+   "series": "Grenada",
+   "value": 1.0
+  },
+  {
+   "x": "1998",
+   "series": "Grenada",
+   "value": 1.5
+  },
+  {
+   "x": "1999",
+   "series": "Grenada",
+   "value": 2.5
+  },
+  {
+   "x": "2000",
+   "series": "Grenada",
+   "value": 4.1
+  },
+  {
+   "x": "1994",
+   "series": "Israel",
+   "value": 0.6
+  },
+  {
+   "x": "1995",
+   "series": "Israel",
+   "value": 0.9
+  },
+  {
+   "x": "1996",
+   "series": "Israel",
+   "value": 2.2
+  },
+  {
+   "x": "1997",
+   "series": "Israel",
+   "value": 4.4
+  },
+  {
+   "x": "1998",
+   "series": "Israel",
+   "value": 10.3
+  },
+  {
+   "x": "1999",
+   "series": "Israel",
+   "value": 13.4
+  },
+  {
+   "x": "2000",
+   "series": "Israel",
+   "value": 20.9
+  },
+  {
+   "x": "1994",
+   "series": "Netherlands",
+   "value": 3.3
+  },
+  {
+   "x": "1995",
+   "series": "Netherlands",
+   "value": 6.5
+  },
+  {
+   "x": "1996",
+   "series": "Netherlands",
+   "value": 9.7
+  },
+  {
+   "x": "1997",
+   "series": "Netherlands",
+   "value": 14.1
+  },
+  {
+   "x": "1998",
+   "series": "Netherlands",
+   "value": 22.2
+  },
+  {
+   "x": "1999",
+   "series": "Netherlands",
+   "value": 39.2
+  },
+  {
+   "x": "2000",
+   "series": "Netherlands",
+   "value": 44.0
+  },
+  {
+   "x": "1994",
+   "series": "New Zealand",
+   "value": 3.2
+  },
+  {
+   "x": "1995",
+   "series": "New Zealand",
+   "value": 4.9
+  },
+  {
+   "x": "1996",
+   "series": "New Zealand",
+   "value": 8.0
+  },
+  {
+   "x": "1997",
+   "series": "New Zealand",
+   "value": 14.6
+  },
+  {
+   "x": "1998",
+   "series": "New Zealand",
+   "value": 31.6
+  },
+  {
+   "x": "1999",
+   "series": "New Zealand",
+   "value": 41.5
+  },
+  {
+   "x": "2000",
+   "series": "New Zealand",
+   "value": 47.4
+  },
+  {
+   "x": "1994",
+   "series": "South Korea",
+   "value": 0.3
+  },
+  {
+   "x": "1995",
+   "series": "South Korea",
+   "value": 0.8
+  },
+  {
+   "x": "1996",
+   "series": "South Korea",
+   "value": 1.6
+  },
+  {
+   "x": "1997",
+   "series": "South Korea",
+   "value": 3.6
+  },
+  {
+   "x": "1998",
+   "series": "South Korea",
+   "value": 6.8
+  },
+  {
+   "x": "1999",
+   "series": "South Korea",
+   "value": 23.6
+  },
+  {
+   "x": "2000",
+   "series": "South Korea",
+   "value": 44.7
+  },
+  {
+   "x": "1994",
+   "series": "United States",
+   "value": 4.9
+  },
+  {
+   "x": "1995",
+   "series": "United States",
+   "value": 9.2
+  },
+  {
+   "x": "1996",
+   "series": "United States",
+   "value": 16.4
+  },
+  {
+   "x": "1997",
+   "series": "United States",
+   "value": 21.6
+  },
+  {
+   "x": "1998",
+   "series": "United States",
+   "value": 30.1
+  },
+  {
+   "x": "1999",
+   "series": "United States",
+   "value": 35.8
+  },
+  {
+   "x": "2000",
+   "series": "United States",
+   "value": 43.1
+  }
+ ],
+ "series": {
+  "Grenada": {
+   "first": {
+    "at": "1994",
+    "value": 0.0
+   },
+   "last": {
+    "at": "2000",
+    "value": 4.1
+   },
+   "change": 4.1,
+   "direction": "up",
+   "pct_change": null,
+   "max": {
+    "at": "2000",
+    "value": 4.1
+   },
+   "min": {
+    "at": "1994",
+    "value": 0.0
+   },
+   "mean": 1.342857142857143,
+   "largest_step": {
+    "from": "1999",
+    "to": "2000",
+    "change": 1.5999999999999996
+   },
+   "steps": [
+    {
+     "from": "1994",
+     "to": "1995",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1995",
+     "to": "1996",
+     "change": 0.3,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": 0.7,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": 0.5,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": 1.0,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": 1.5999999999999996,
+     "direction": "up"
+    }
+   ]
+  },
+  "Israel": {
+   "first": {
+    "at": "1994",
+    "value": 0.6
+   },
+   "last": {
+    "at": "2000",
+    "value": 20.9
+   },
+   "change": 20.299999999999997,
+   "direction": "up",
+   "pct_change": 3383.333333333333,
+   "max": {
+    "at": "2000",
+    "value": 20.9
+   },
+   "min": {
+    "at": "1994",
+    "value": 0.6
+   },
+   "mean": 7.528571428571429,
+   "largest_step": {
+    "from": "1999",
+    "to": "2000",
+    "change": 7.499999999999998
+   },
+   "steps": [
+    {
+     "from": "1994",
+     "to": "1995",
+     "change": 0.30000000000000004,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "1996",
+     "change": 1.3000000000000003,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": 2.2,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": 5.9,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": 3.0999999999999996,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": 7.499999999999998,
+     "direction": "up"
+    }
+   ]
+  },
+  "Netherlands": {
+   "first": {
+    "at": "1994",
+    "value": 3.3
+   },
+   "last": {
+    "at": "2000",
+    "value": 44.0
+   },
+   "change": 40.7,
+   "direction": "up",
+   "pct_change": 1233.3333333333335,
+   "max": {
+    "at": "2000",
+    "value": 44.0
+   },
+   "min": {
+    "at": "1994",
+    "value": 3.3
+   },
+   "mean": 19.857142857142858,
+   "largest_step": {
+    "from": "1998",
+    "to": "1999",
+    "change": 17.000000000000004
+   },
+   "steps": [
+    {
+     "from": "1994",
+     "to": "1995",
+     "change": 3.2,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "1996",
+     "change": 3.1999999999999993,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": 4.4,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": 8.1,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": 17.000000000000004,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": 4.799999999999997,
+     "direction": "up"
+    }
+   ]
+  },
+  "New Zealand": {
+   "first": {
+    "at": "1994",
+    "value": 3.2
+   },
+   "last": {
+    "at": "2000",
+    "value": 47.4
+   },
+   "change": 44.199999999999996,
+   "direction": "up",
+   "pct_change": 1381.2499999999998,
+   "max": {
+    "at": "2000",
+    "value": 47.4
+   },
+   "min": {
+    "at": "1994",
+    "value": 3.2
+   },
+   "mean": 21.599999999999998,
+   "largest_step": {
+    "from": "1997",
+    "to": "1998",
+    "change": 17.0
+   },
+   "steps": [
+    {
+     "from": "1994",
+     "to": "1995",
+     "change": 1.7000000000000002,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "1996",
+     "change": 3.0999999999999996,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": 6.6,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": 17.0,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": 9.899999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": 5.899999999999999,
+     "direction": "up"
+    }
+   ]
+  },
+  "South Korea": {
+   "first": {
+    "at": "1994",
+    "value": 0.3
+   },
+   "last": {
+    "at": "2000",
+    "value": 44.7
+   },
+   "change": 44.400000000000006,
+   "direction": "up",
+   "pct_change": 14800.000000000004,
+   "max": {
+    "at": "2000",
+    "value": 44.7
+   },
+   "min": {
+    "at": "1994",
+    "value": 0.3
+   },
+   "mean": 11.62857142857143,
+   "largest_step": {
+    "from": "1999",
+    "to": "2000",
+    "change": 21.1
+   },
+   "steps": [
+    {
+     "from": "1994",
+     "to": "1995",
+     "change": 0.5,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "1996",
+     "change": 0.8,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": 2.0,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": 3.1999999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": 16.8,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": 21.1,
+     "direction": "up"
+    }
+   ]
+  },
+  "United States": {
+   "first": {
+    "at": "1994",
+    "value": 4.9
+   },
+   "last": {
+    "at": "2000",
+    "value": 43.1
+   },
+   "change": 38.2,
+   "direction": "up",
+   "pct_change": 779.5918367346939,
+   "max": {
+    "at": "2000",
+    "value": 43.1
+   },
+   "min": {
+    "at": "1994",
+    "value": 4.9
+   },
+   "mean": 23.014285714285712,
+   "largest_step": {
+    "from": "1997",
+    "to": "1998",
+    "change": 8.5
+   },
+   "steps": [
+    {
+     "from": "1994",
+     "to": "1995",
+     "change": 4.299999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "1996",
+     "change": 7.199999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": 5.200000000000003,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": 8.5,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": 5.699999999999996,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": 7.300000000000004,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1994": {
+   "max": {
+    "series": "United States",
+    "value": 4.9
+   },
+   "min": {
+    "series": "Grenada",
+    "value": 0.0
+   }
+  },
+  "1995": {
+   "max": {
+    "series": "United States",
+    "value": 9.2
+   },
+   "min": {
+    "series": "Grenada",
+    "value": 0.0
+   }
+  },
+  "1996": {
+   "max": {
+    "series": "United States",
+    "value": 16.4
+   },
+   "min": {
+    "series": "Grenada",
+    "value": 0.3
+   }
+  },
+  "1997": {
+   "max": {
+    "series": "United States",
+    "value": 21.6
+   },
+   "min": {
+    "series": "Grenada",
+    "value": 1.0
+   }
+  },
+  "1998": {
+   "max": {
+    "series": "New Zealand",
+    "value": 31.6
+   },
+   "min": {
+    "series": "Grenada",
+    "value": 1.5
+   }
+  },
+  "1999": {
+   "max": {
+    "series": "New Zealand",
+    "value": 41.5
+   },
+   "min": {
+    "series": "Grenada",
+    "value": 2.5
+   }
+  },
+  "2000": {
+   "max": {
+    "series": "New Zealand",
+    "value": 47.4
+   },
+   "min": {
+    "series": "Grenada",
+    "value": 4.1
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2000",
+   "series": "New Zealand",
+   "value": 47.4
+  },
+  "min": {
+   "x": "1994",
+   "series": "Grenada",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.0,
+   "what": "value Grenada at 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "value Grenada at 1995"
+  },
+  {
+   "value": 0.3,
+   "what": "value Grenada at 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "value Grenada at 1997"
+  },
+  {
+   "value": 1.5,
+   "what": "value Grenada at 1998"
+  },
+  {
+   "value": 2.5,
+   "what": "value Grenada at 1999"
+  },
+  {
+   "value": 4.1,
+   "what": "value Grenada at 2000"
+  },
+  {
+   "value": 0.6,
+   "what": "value Israel at 1994"
+  },
+  {
+   "value": 0.9,
+   "what": "value Israel at 1995"
+  },
+  {
+   "value": 2.2,
+   "what": "value Israel at 1996"
+  },
+  {
+   "value": 4.4,
+   "what": "value Israel at 1997"
+  },
+  {
+   "value": 10.3,
+   "what": "value Israel at 1998"
+  },
+  {
+   "value": 13.4,
+   "what": "value Israel at 1999"
+  },
+  {
+   "value": 20.9,
+   "what": "value Israel at 2000"
+  },
+  {
+   "value": 3.3,
+   "what": "value Netherlands at 1994"
+  },
+  {
+   "value": 6.5,
+   "what": "value Netherlands at 1995"
+  },
+  {
+   "value": 9.7,
+   "what": "value Netherlands at 1996"
+  },
+  {
+   "value": 14.1,
+   "what": "value Netherlands at 1997"
+  },
+  {
+   "value": 22.2,
+   "what": "value Netherlands at 1998"
+  },
+  {
+   "value": 39.2,
+   "what": "value Netherlands at 1999"
+  },
+  {
+   "value": 44.0,
+   "what": "value Netherlands at 2000"
+  },
+  {
+   "value": 3.2,
+   "what": "value New Zealand at 1994"
+  },
+  {
+   "value": 4.9,
+   "what": "value New Zealand at 1995"
+  },
+  {
+   "value": 8.0,
+   "what": "value New Zealand at 1996"
+  },
+  {
+   "value": 14.6,
+   "what": "value New Zealand at 1997"
+  },
+  {
+   "value": 31.6,
+   "what": "value New Zealand at 1998"
+  },
+  {
+   "value": 41.5,
+   "what": "value New Zealand at 1999"
+  },
+  {
+   "value": 47.4,
+   "what": "value New Zealand at 2000"
+  },
+  {
+   "value": 0.3,
+   "what": "value South Korea at 1994"
+  },
+  {
+   "value": 0.8,
+   "what": "value South Korea at 1995"
+  },
+  {
+   "value": 1.6,
+   "what": "value South Korea at 1996"
+  },
+  {
+   "value": 3.6,
+   "what": "value South Korea at 1997"
+  },
+  {
+   "value": 6.8,
+   "what": "value South Korea at 1998"
+  },
+  {
+   "value": 23.6,
+   "what": "value South Korea at 1999"
+  },
+  {
+   "value": 44.7,
+   "what": "value South Korea at 2000"
+  },
+  {
+   "value": 4.9,
+   "what": "value United States at 1994"
+  },
+  {
+   "value": 9.2,
+   "what": "value United States at 1995"
+  },
+  {
+   "value": 16.4,
+   "what": "value United States at 1996"
+  },
+  {
+   "value": 21.6,
+   "what": "value United States at 1997"
+  },
+  {
+   "value": 30.1,
+   "what": "value United States at 1998"
+  },
+  {
+   "value": 35.8,
+   "what": "value United States at 1999"
+  },
+  {
+   "value": 43.1,
+   "what": "value United States at 2000"
+  },
+  {
+   "value": 4.1,
+   "what": "change Grenada 1994 to 2000"
+  },
+  {
+   "value": 1.342857,
+   "what": "mean Grenada"
+  },
+  {
+   "value": 0.0,
+   "what": "change Grenada 1994 to 1995"
+  },
+  {
+   "value": 0.3,
+   "what": "change Grenada 1994 to 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "change Grenada 1994 to 1997"
+  },
+  {
+   "value": 1.5,
+   "what": "change Grenada 1994 to 1998"
+  },
+  {
+   "value": 2.5,
+   "what": "change Grenada 1994 to 1999"
+  },
+  {
+   "value": 4.1,
+   "what": "change Grenada 1994 to 2000"
+  },
+  {
+   "value": 0.3,
+   "what": "change Grenada 1995 to 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "change Grenada 1995 to 1997"
+  },
+  {
+   "value": 1.5,
+   "what": "change Grenada 1995 to 1998"
+  },
+  {
+   "value": 2.5,
+   "what": "change Grenada 1995 to 1999"
+  },
+  {
+   "value": 4.1,
+   "what": "change Grenada 1995 to 2000"
+  },
+  {
+   "value": 0.7,
+   "what": "change Grenada 1996 to 1997"
+  },
+  {
+   "value": 233.333333,
+   "what": "percent change Grenada 1996 to 1997"
+  },
+  {
+   "value": 1.2,
+   "what": "change Grenada 1996 to 1998"
+  },
+  {
+   "value": 400.0,
+   "what": "percent change Grenada 1996 to 1998"
+  },
+  {
+   "value": 2.2,
+   "what": "change Grenada 1996 to 1999"
+  },
+  {
+   "value": 733.333333,
+   "what": "percent change Grenada 1996 to 1999"
+  },
+  {
+   "value": 3.8,
+   "what": "change Grenada 1996 to 2000"
+  },
+  {
+   "value": 1266.666667,
+   "what": "percent change Grenada 1996 to 2000"
+  },
+  {
+   "value": 0.5,
+   "what": "change Grenada 1997 to 1998"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Grenada 1997 to 1998"
+  },
+  {
+   "value": 1.5,
+   "what": "change Grenada 1997 to 1999"
+  },
+  {
+   "value": 150.0,
+   "what": "percent change Grenada 1997 to 1999"
+  },
+  {
+   "value": 3.1,
+   "what": "change Grenada 1997 to 2000"
+  },
+  {
+   "value": 310.0,
+   "what": "percent change Grenada 1997 to 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "change Grenada 1998 to 1999"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change Grenada 1998 to 1999"
+  },
+  {
+   "value": 2.6,
+   "what": "change Grenada 1998 to 2000"
+  },
+  {
+   "value": 173.333333,
+   "what": "percent change Grenada 1998 to 2000"
+  },
+  {
+   "value": 1.6,
+   "what": "change Grenada 1999 to 2000"
+  },
+  {
+   "value": 64.0,
+   "what": "percent change Grenada 1999 to 2000"
+  },
+  {
+   "value": 20.3,
+   "what": "change Israel 1994 to 2000"
+  },
+  {
+   "value": 7.528571,
+   "what": "mean Israel"
+  },
+  {
+   "value": 3383.333333,
+   "what": "percent change Israel"
+  },
+  {
+   "value": 0.3,
+   "what": "change Israel 1994 to 1995"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Israel 1994 to 1995"
+  },
+  {
+   "value": 1.6,
+   "what": "change Israel 1994 to 1996"
+  },
+  {
+   "value": 266.666667,
+   "what": "percent change Israel 1994 to 1996"
+  },
+  {
+   "value": 3.8,
+   "what": "change Israel 1994 to 1997"
+  },
+  {
+   "value": 633.333333,
+   "what": "percent change Israel 1994 to 1997"
+  },
+  {
+   "value": 9.7,
+   "what": "change Israel 1994 to 1998"
+  },
+  {
+   "value": 1616.666667,
+   "what": "percent change Israel 1994 to 1998"
+  },
+  {
+   "value": 12.8,
+   "what": "change Israel 1994 to 1999"
+  },
+  {
+   "value": 2133.333333,
+   "what": "percent change Israel 1994 to 1999"
+  },
+  {
+   "value": 20.3,
+   "what": "change Israel 1994 to 2000"
+  },
+  {
+   "value": 3383.333333,
+   "what": "percent change Israel 1994 to 2000"
+  },
+  {
+   "value": 1.3,
+   "what": "change Israel 1995 to 1996"
+  },
+  {
+   "value": 144.444444,
+   "what": "percent change Israel 1995 to 1996"
+  },
+  {
+   "value": 3.5,
+   "what": "change Israel 1995 to 1997"
+  },
+  {
+   "value": 388.888889,
+   "what": "percent change Israel 1995 to 1997"
+  },
+  {
+   "value": 9.4,
+   "what": "change Israel 1995 to 1998"
+  },
+  {
+   "value": 1044.444444,
+   "what": "percent change Israel 1995 to 1998"
+  },
+  {
+   "value": 12.5,
+   "what": "change Israel 1995 to 1999"
+  },
+  {
+   "value": 1388.888889,
+   "what": "percent change Israel 1995 to 1999"
+  },
+  {
+   "value": 20.0,
+   "what": "change Israel 1995 to 2000"
+  },
+  {
+   "value": 2222.222222,
+   "what": "percent change Israel 1995 to 2000"
+  },
+  {
+   "value": 2.2,
+   "what": "change Israel 1996 to 1997"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Israel 1996 to 1997"
+  },
+  {
+   "value": 8.1,
+   "what": "change Israel 1996 to 1998"
+  },
+  {
+   "value": 368.181818,
+   "what": "percent change Israel 1996 to 1998"
+  },
+  {
+   "value": 11.2,
+   "what": "change Israel 1996 to 1999"
+  },
+  {
+   "value": 509.090909,
+   "what": "percent change Israel 1996 to 1999"
+  },
+  {
+   "value": 18.7,
+   "what": "change Israel 1996 to 2000"
+  },
+  {
+   "value": 850.0,
+   "what": "percent change Israel 1996 to 2000"
+  },
+  {
+   "value": 5.9,
+   "what": "change Israel 1997 to 1998"
+  },
+  {
+   "value": 134.090909,
+   "what": "percent change Israel 1997 to 1998"
+  },
+  {
+   "value": 9.0,
+   "what": "change Israel 1997 to 1999"
+  },
+  {
+   "value": 204.545455,
+   "what": "percent change Israel 1997 to 1999"
+  },
+  {
+   "value": 16.5,
+   "what": "change Israel 1997 to 2000"
+  },
+  {
+   "value": 375.0,
+   "what": "percent change Israel 1997 to 2000"
+  },
+  {
+   "value": 3.1,
+   "what": "change Israel 1998 to 1999"
+  },
+  {
+   "value": 30.097087,
+   "what": "percent change Israel 1998 to 1999"
+  },
+  {
+   "value": 10.6,
+   "what": "change Israel 1998 to 2000"
+  },
+  {
+   "value": 102.912621,
+   "what": "percent change Israel 1998 to 2000"
+  },
+  {
+   "value": 7.5,
+   "what": "change Israel 1999 to 2000"
+  },
+  {
+   "value": 55.970149,
+   "what": "percent change Israel 1999 to 2000"
+  },
+  {
+   "value": 40.7,
+   "what": "change Netherlands 1994 to 2000"
+  },
+  {
+   "value": 19.857143,
+   "what": "mean Netherlands"
+  },
+  {
+   "value": 1233.333333,
+   "what": "percent change Netherlands"
+  },
+  {
+   "value": 3.2,
+   "what": "change Netherlands 1994 to 1995"
+  },
+  {
+   "value": 96.969697,
+   "what": "percent change Netherlands 1994 to 1995"
+  },
+  {
+   "value": 6.4,
+   "what": "change Netherlands 1994 to 1996"
+  },
+  {
+   "value": 193.939394,
+   "what": "percent change Netherlands 1994 to 1996"
+  },
+  {
+   "value": 10.8,
+   "what": "change Netherlands 1994 to 1997"
+  },
+  {
+   "value": 327.272727,
+   "what": "percent change Netherlands 1994 to 1997"
+  },
+  {
+   "value": 18.9,
+   "what": "change Netherlands 1994 to 1998"
+  },
+  {
+   "value": 572.727273,
+   "what": "percent change Netherlands 1994 to 1998"
+  },
+  {
+   "value": 35.9,
+   "what": "change Netherlands 1994 to 1999"
+  },
+  {
+   "value": 1087.878788,
+   "what": "percent change Netherlands 1994 to 1999"
+  },
+  {
+   "value": 40.7,
+   "what": "change Netherlands 1994 to 2000"
+  },
+  {
+   "value": 1233.333333,
+   "what": "percent change Netherlands 1994 to 2000"
+  },
+  {
+   "value": 3.2,
+   "what": "change Netherlands 1995 to 1996"
+  },
+  {
+   "value": 49.230769,
+   "what": "percent change Netherlands 1995 to 1996"
+  },
+  {
+   "value": 7.6,
+   "what": "change Netherlands 1995 to 1997"
+  },
+  {
+   "value": 116.923077,
+   "what": "percent change Netherlands 1995 to 1997"
+  },
+  {
+   "value": 15.7,
+   "what": "change Netherlands 1995 to 1998"
+  },
+  {
+   "value": 241.538462,
+   "what": "percent change Netherlands 1995 to 1998"
+  },
+  {
+   "value": 32.7,
+   "what": "change Netherlands 1995 to 1999"
+  },
+  {
+   "value": 503.076923,
+   "what": "percent change Netherlands 1995 to 1999"
+  },
+  {
+   "value": 37.5,
+   "what": "change Netherlands 1995 to 2000"
+  },
+  {
+   "value": 576.923077,
+   "what": "percent change Netherlands 1995 to 2000"
+  },
+  {
+   "value": 4.4,
+   "what": "change Netherlands 1996 to 1997"
+  },
+  {
+   "value": 45.360825,
+   "what": "percent change Netherlands 1996 to 1997"
+  },
+  {
+   "value": 12.5,
+   "what": "change Netherlands 1996 to 1998"
+  },
+  {
+   "value": 128.865979,
+   "what": "percent change Netherlands 1996 to 1998"
+  },
+  {
+   "value": 29.5,
+   "what": "change Netherlands 1996 to 1999"
+  },
+  {
+   "value": 304.123711,
+   "what": "percent change Netherlands 1996 to 1999"
+  },
+  {
+   "value": 34.3,
+   "what": "change Netherlands 1996 to 2000"
+  },
+  {
+   "value": 353.608247,
+   "what": "percent change Netherlands 1996 to 2000"
+  },
+  {
+   "value": 8.1,
+   "what": "change Netherlands 1997 to 1998"
+  },
+  {
+   "value": 57.446809,
+   "what": "percent change Netherlands 1997 to 1998"
+  },
+  {
+   "value": 25.1,
+   "what": "change Netherlands 1997 to 1999"
+  },
+  {
+   "value": 178.014184,
+   "what": "percent change Netherlands 1997 to 1999"
+  },
+  {
+   "value": 29.9,
+   "what": "change Netherlands 1997 to 2000"
+  },
+  {
+   "value": 212.056738,
+   "what": "percent change Netherlands 1997 to 2000"
+  },
+  {
+   "value": 17.0,
+   "what": "change Netherlands 1998 to 1999"
+  },
+  {
+   "value": 76.576577,
+   "what": "percent change Netherlands 1998 to 1999"
+  },
+  {
+   "value": 21.8,
+   "what": "change Netherlands 1998 to 2000"
+  },
+  {
+   "value": 98.198198,
+   "what": "percent change Netherlands 1998 to 2000"
+  },
+  {
+   "value": 4.8,
+   "what": "change Netherlands 1999 to 2000"
+  },
+  {
+   "value": 12.244898,
+   "what": "percent change Netherlands 1999 to 2000"
+  },
+  {
+   "value": 44.2,
+   "what": "change New Zealand 1994 to 2000"
+  },
+  {
+   "value": 21.6,
+   "what": "mean New Zealand"
+  },
+  {
+   "value": 1381.25,
+   "what": "percent change New Zealand"
+  },
+  {
+   "value": 1.7,
+   "what": "change New Zealand 1994 to 1995"
+  },
+  {
+   "value": 53.125,
+   "what": "percent change New Zealand 1994 to 1995"
+  },
+  {
+   "value": 4.8,
+   "what": "change New Zealand 1994 to 1996"
+  },
+  {
+   "value": 150.0,
+   "what": "percent change New Zealand 1994 to 1996"
+  },
+  {
+   "value": 11.4,
+   "what": "change New Zealand 1994 to 1997"
+  },
+  {
+   "value": 356.25,
+   "what": "percent change New Zealand 1994 to 1997"
+  },
+  {
+   "value": 28.4,
+   "what": "change New Zealand 1994 to 1998"
+  },
+  {
+   "value": 887.5,
+   "what": "percent change New Zealand 1994 to 1998"
+  },
+  {
+   "value": 38.3,
+   "what": "change New Zealand 1994 to 1999"
+  },
+  {
+   "value": 1196.875,
+   "what": "percent change New Zealand 1994 to 1999"
+  },
+  {
+   "value": 44.2,
+   "what": "change New Zealand 1994 to 2000"
+  },
+  {
+   "value": 1381.25,
+   "what": "percent change New Zealand 1994 to 2000"
+  },
+  {
+   "value": 3.1,
+   "what": "change New Zealand 1995 to 1996"
+  },
+  {
+   "value": 63.265306,
+   "what": "percent change New Zealand 1995 to 1996"
+  },
+  {
+   "value": 9.7,
+   "what": "change New Zealand 1995 to 1997"
+  },
+  {
+   "value": 197.959184,
+   "what": "percent change New Zealand 1995 to 1997"
+  },
+  {
+   "value": 26.7,
+   "what": "change New Zealand 1995 to 1998"
+  },
+  {
+   "value": 544.897959,
+   "what": "percent change New Zealand 1995 to 1998"
+  },
+  {
+   "value": 36.6,
+   "what": "change New Zealand 1995 to 1999"
+  },
+  {
+   "value": 746.938776,
+   "what": "percent change New Zealand 1995 to 1999"
+  },
+  {
+   "value": 42.5,
+   "what": "change New Zealand 1995 to 2000"
+  },
+  {
+   "value": 867.346939,
+   "what": "percent change New Zealand 1995 to 2000"
+  },
+  {
+   "value": 6.6,
+   "what": "change New Zealand 1996 to 1997"
+  },
+  {
+   "value": 82.5,
+   "what": "percent change New Zealand 1996 to 1997"
+  },
+  {
+   "value": 23.6,
+   "what": "change New Zealand 1996 to 1998"
+  },
+  {
+   "value": 295.0,
+   "what": "percent change New Zealand 1996 to 1998"
+  },
+  {
+   "value": 33.5,
+   "what": "change New Zealand 1996 to 1999"
+  },
+  {
+   "value": 418.75,
+   "what": "percent change New Zealand 1996 to 1999"
+  },
+  {
+   "value": 39.4,
+   "what": "change New Zealand 1996 to 2000"
+  },
+  {
+   "value": 492.5,
+   "what": "percent change New Zealand 1996 to 2000"
+  },
+  {
+   "value": 17.0,
+   "what": "change New Zealand 1997 to 1998"
+  },
+  {
+   "value": 116.438356,
+   "what": "percent change New Zealand 1997 to 1998"
+  },
+  {
+   "value": 26.9,
+   "what": "change New Zealand 1997 to 1999"
+  },
+  {
+   "value": 184.246575,
+   "what": "percent change New Zealand 1997 to 1999"
+  },
+  {
+   "value": 32.8,
+   "what": "change New Zealand 1997 to 2000"
+  },
+  {
+   "value": 224.657534,
+   "what": "percent change New Zealand 1997 to 2000"
+  },
+  {
+   "value": 9.9,
+   "what": "change New Zealand 1998 to 1999"
+  },
+  {
+   "value": 31.329114,
+   "what": "percent change New Zealand 1998 to 1999"
+  },
+  {
+   "value": 15.8,
+   "what": "change New Zealand 1998 to 2000"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change New Zealand 1998 to 2000"
+  },
+  {
+   "value": 5.9,
+   "what": "change New Zealand 1999 to 2000"
+  },
+  {
+   "value": 14.216867,
+   "what": "percent change New Zealand 1999 to 2000"
+  },
+  {
+   "value": 44.4,
+   "what": "change South Korea 1994 to 2000"
+  },
+  {
+   "value": 11.628571,
+   "what": "mean South Korea"
+  },
+  {
+   "value": 14800.0,
+   "what": "percent change South Korea"
+  },
+  {
+   "value": 0.5,
+   "what": "change South Korea 1994 to 1995"
+  },
+  {
+   "value": 166.666667,
+   "what": "percent change South Korea 1994 to 1995"
+  },
+  {
+   "value": 1.3,
+   "what": "change South Korea 1994 to 1996"
+  },
+  {
+   "value": 433.333333,
+   "what": "percent change South Korea 1994 to 1996"
+  },
+  {
+   "value": 3.3,
+   "what": "change South Korea 1994 to 1997"
+  },
+  {
+   "value": 1100.0,
+   "what": "percent change South Korea 1994 to 1997"
+  },
+  {
+   "value": 6.5,
+   "what": "change South Korea 1994 to 1998"
+  },
+  {
+   "value": 2166.666667,
+   "what": "percent change South Korea 1994 to 1998"
+  },
+  {
+   "value": 23.3,
+   "what": "change South Korea 1994 to 1999"
+  },
+  {
+   "value": 7766.666667,
+   "what": "percent change South Korea 1994 to 1999"
+  },
+  {
+   "value": 44.4,
+   "what": "change South Korea 1994 to 2000"
+  },
+  {
+   "value": 14800.0,
+   "what": "percent change South Korea 1994 to 2000"
+  },
+  {
+   "value": 0.8,
+   "what": "change South Korea 1995 to 1996"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change South Korea 1995 to 1996"
+  },
+  {
+   "value": 2.8,
+   "what": "change South Korea 1995 to 1997"
+  },
+  {
+   "value": 350.0,
+   "what": "percent change South Korea 1995 to 1997"
+  },
+  {
+   "value": 6.0,
+   "what": "change South Korea 1995 to 1998"
+  },
+  {
+   "value": 750.0,
+   "what": "percent change South Korea 1995 to 1998"
+  },
+  {
+   "value": 22.8,
+   "what": "change South Korea 1995 to 1999"
+  },
+  {
+   "value": 2850.0,
+   "what": "percent change South Korea 1995 to 1999"
+  },
+  {
+   "value": 43.9,
+   "what": "change South Korea 1995 to 2000"
+  },
+  {
+   "value": 5487.5,
+   "what": "percent change South Korea 1995 to 2000"
+  },
+  {
+   "value": 2.0,
+   "what": "change South Korea 1996 to 1997"
+  },
+  {
+   "value": 125.0,
+   "what": "percent change South Korea 1996 to 1997"
+  },
+  {
+   "value": 5.2,
+   "what": "change South Korea 1996 to 1998"
+  },
+  {
+   "value": 325.0,
+   "what": "percent change South Korea 1996 to 1998"
+  },
+  {
+   "value": 22.0,
+   "what": "change South Korea 1996 to 1999"
+  },
+  {
+   "value": 1375.0,
+   "what": "percent change South Korea 1996 to 1999"
+  },
+  {
+   "value": 43.1,
+   "what": "change South Korea 1996 to 2000"
+  },
+  {
+   "value": 2693.75,
+   "what": "percent change South Korea 1996 to 2000"
+  },
+  {
+   "value": 3.2,
+   "what": "change South Korea 1997 to 1998"
+  },
+  {
+   "value": 88.888889,
+   "what": "percent change South Korea 1997 to 1998"
+  },
+  {
+   "value": 20.0,
+   "what": "change South Korea 1997 to 1999"
+  },
+  {
+   "value": 555.555556,
+   "what": "percent change South Korea 1997 to 1999"
+  },
+  {
+   "value": 41.1,
+   "what": "change South Korea 1997 to 2000"
+  },
+  {
+   "value": 1141.666667,
+   "what": "percent change South Korea 1997 to 2000"
+  },
+  {
+   "value": 16.8,
+   "what": "change South Korea 1998 to 1999"
+  },
+  {
+   "value": 247.058824,
+   "what": "percent change South Korea 1998 to 1999"
+  },
+  {
+   "value": 37.9,
+   "what": "change South Korea 1998 to 2000"
+  },
+  {
+   "value": 557.352941,
+   "what": "percent change South Korea 1998 to 2000"
+  },
+  {
+   "value": 21.1,
+   "what": "change South Korea 1999 to 2000"
+  },
+  {
+   "value": 89.40678,
+   "what": "percent change South Korea 1999 to 2000"
+  },
+  {
+   "value": 38.2,
+   "what": "change United States 1994 to 2000"
+  },
+  {
+   "value": 23.014286,
+   "what": "mean United States"
+  },
+  {
+   "value": 779.591837,
+   "what": "percent change United States"
+  },
+  {
+   "value": 4.3,
+   "what": "change United States 1994 to 1995"
+  },
+  {
+   "value": 87.755102,
+   "what": "percent change United States 1994 to 1995"
+  },
+  {
+   "value": 11.5,
+   "what": "change United States 1994 to 1996"
+  },
+  {
+   "value": 234.693878,
+   "what": "percent change United States 1994 to 1996"
+  },
+  {
+   "value": 16.7,
+   "what": "change United States 1994 to 1997"
+  },
+  {
+   "value": 340.816327,
+   "what": "percent change United States 1994 to 1997"
+  },
+  {
+   "value": 25.2,
+   "what": "change United States 1994 to 1998"
+  },
+  {
+   "value": 514.285714,
+   "what": "percent change United States 1994 to 1998"
+  },
+  {
+   "value": 30.9,
+   "what": "change United States 1994 to 1999"
+  },
+  {
+   "value": 630.612245,
+   "what": "percent change United States 1994 to 1999"
+  },
+  {
+   "value": 38.2,
+   "what": "change United States 1994 to 2000"
+  },
+  {
+   "value": 779.591837,
+   "what": "percent change United States 1994 to 2000"
+  },
+  {
+   "value": 7.2,
+   "what": "change United States 1995 to 1996"
+  },
+  {
+   "value": 78.26087,
+   "what": "percent change United States 1995 to 1996"
+  },
+  {
+   "value": 12.4,
+   "what": "change United States 1995 to 1997"
+  },
+  {
+   "value": 134.782609,
+   "what": "percent change United States 1995 to 1997"
+  },
+  {
+   "value": 20.9,
+   "what": "change United States 1995 to 1998"
+  },
+  {
+   "value": 227.173913,
+   "what": "percent change United States 1995 to 1998"
+  },
+  {
+   "value": 26.6,
+   "what": "change United States 1995 to 1999"
+  },
+  {
+   "value": 289.130435,
+   "what": "percent change United States 1995 to 1999"
+  },
+  {
+   "value": 33.9,
+   "what": "change United States 1995 to 2000"
+  },
+  {
+   "value": 368.478261,
+   "what": "percent change United States 1995 to 2000"
+  },
+  {
+   "value": 5.2,
+   "what": "change United States 1996 to 1997"
+  },
+  {
+   "value": 31.707317,
+   "what": "percent change United States 1996 to 1997"
+  },
+  {
+   "value": 13.7,
+   "what": "change United States 1996 to 1998"
+  },
+  {
+   "value": 83.536585,
+   "what": "percent change United States 1996 to 1998"
+  },
+  {
+   "value": 19.4,
+   "what": "change United States 1996 to 1999"
+  },
+  {
+   "value": 118.292683,
+   "what": "percent change United States 1996 to 1999"
+  },
+  {
+   "value": 26.7,
+   "what": "change United States 1996 to 2000"
+  },
+  {
+   "value": 162.804878,
+   "what": "percent change United States 1996 to 2000"
+  },
+  {
+   "value": 8.5,
+   "what": "change United States 1997 to 1998"
+  },
+  {
+   "value": 39.351852,
+   "what": "percent change United States 1997 to 1998"
+  },
+  {
+   "value": 14.2,
+   "what": "change United States 1997 to 1999"
+  },
+  {
+   "value": 65.740741,
+   "what": "percent change United States 1997 to 1999"
+  },
+  {
+   "value": 21.5,
+   "what": "change United States 1997 to 2000"
+  },
+  {
+   "value": 99.537037,
+   "what": "percent change United States 1997 to 2000"
+  },
+  {
+   "value": 5.7,
+   "what": "change United States 1998 to 1999"
+  },
+  {
+   "value": 18.936877,
+   "what": "percent change United States 1998 to 1999"
+  },
+  {
+   "value": 13.0,
+   "what": "change United States 1998 to 2000"
+  },
+  {
+   "value": 43.189369,
+   "what": "percent change United States 1998 to 2000"
+  },
+  {
+   "value": 7.3,
+   "what": "change United States 1999 to 2000"
+  },
+  {
+   "value": 20.391061,
+   "what": "percent change United States 1999 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Grenada: 1994 vs 1995"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Grenada: 1994 vs 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Grenada: 1994 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Grenada: 1994 vs 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Grenada: 1994 / 1997"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Grenada: 1994 vs 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Grenada: 1994 / 1998"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Grenada: 1994 vs 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Grenada: 1994 / 1999"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Grenada: 1994 vs 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Grenada: 1994 / 2000"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Grenada: 1995 vs 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Grenada: 1995 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Grenada: 1995 vs 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Grenada: 1995 / 1997"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Grenada: 1995 vs 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Grenada: 1995 / 1998"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Grenada: 1995 vs 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Grenada: 1995 / 1999"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Grenada: 1995 vs 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Grenada: 1995 / 2000"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Grenada: 1996 vs 1997"
+  },
+  {
+   "value": 0.3,
+   "what": "ratio Grenada: 1996 / 1997"
+  },
+  {
+   "value": 3.333333,
+   "what": "ratio Grenada: 1997 / 1996"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Grenada: 1996 vs 1998"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio Grenada: 1996 / 1998"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio Grenada: 1998 / 1996"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Grenada: 1996 vs 1999"
+  },
+  {
+   "value": 0.12,
+   "what": "ratio Grenada: 1996 / 1999"
+  },
+  {
+   "value": 8.333333,
+   "what": "ratio Grenada: 1999 / 1996"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Grenada: 1996 vs 2000"
+  },
+  {
+   "value": 0.073171,
+   "what": "ratio Grenada: 1996 / 2000"
+  },
+  {
+   "value": 13.666667,
+   "what": "ratio Grenada: 2000 / 1996"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Grenada: 1997 vs 1998"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Grenada: 1997 / 1998"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Grenada: 1998 / 1997"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Grenada: 1997 vs 1999"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio Grenada: 1997 / 1999"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio Grenada: 1999 / 1997"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Grenada: 1997 vs 2000"
+  },
+  {
+   "value": 0.243902,
+   "what": "ratio Grenada: 1997 / 2000"
+  },
+  {
+   "value": 4.1,
+   "what": "ratio Grenada: 2000 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Grenada: 1998 vs 1999"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Grenada: 1998 / 1999"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Grenada: 1999 / 1998"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Grenada: 1998 vs 2000"
+  },
+  {
+   "value": 0.365854,
+   "what": "ratio Grenada: 1998 / 2000"
+  },
+  {
+   "value": 2.733333,
+   "what": "ratio Grenada: 2000 / 1998"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Grenada: 1999 vs 2000"
+  },
+  {
+   "value": 0.609756,
+   "what": "ratio Grenada: 1999 / 2000"
+  },
+  {
+   "value": 1.64,
+   "what": "ratio Grenada: 2000 / 1999"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Israel: 1994 vs 1995"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Israel: 1994 / 1995"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Israel: 1995 / 1994"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Israel: 1994 vs 1996"
+  },
+  {
+   "value": 0.272727,
+   "what": "ratio Israel: 1994 / 1996"
+  },
+  {
+   "value": 3.666667,
+   "what": "ratio Israel: 1996 / 1994"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Israel: 1994 vs 1997"
+  },
+  {
+   "value": 0.136364,
+   "what": "ratio Israel: 1994 / 1997"
+  },
+  {
+   "value": 7.333333,
+   "what": "ratio Israel: 1997 / 1994"
+  },
+  {
+   "value": 9.7,
+   "what": "difference Israel: 1994 vs 1998"
+  },
+  {
+   "value": 0.058252,
+   "what": "ratio Israel: 1994 / 1998"
+  },
+  {
+   "value": 17.166667,
+   "what": "ratio Israel: 1998 / 1994"
+  },
+  {
+   "value": 12.8,
+   "what": "difference Israel: 1994 vs 1999"
+  },
+  {
+   "value": 0.044776,
+   "what": "ratio Israel: 1994 / 1999"
+  },
+  {
+   "value": 22.333333,
+   "what": "ratio Israel: 1999 / 1994"
+  },
+  {
+   "value": 20.3,
+   "what": "difference Israel: 1994 vs 2000"
+  },
+  {
+   "value": 0.028708,
+   "what": "ratio Israel: 1994 / 2000"
+  },
+  {
+   "value": 34.833333,
+   "what": "ratio Israel: 2000 / 1994"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Israel: 1995 vs 1996"
+  },
+  {
+   "value": 0.409091,
+   "what": "ratio Israel: 1995 / 1996"
+  },
+  {
+   "value": 2.444444,
+   "what": "ratio Israel: 1996 / 1995"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Israel: 1995 vs 1997"
+  },
+  {
+   "value": 0.204545,
+   "what": "ratio Israel: 1995 / 1997"
+  },
+  {
+   "value": 4.888889,
+   "what": "ratio Israel: 1997 / 1995"
+  },
+  {
+   "value": 9.4,
+   "what": "difference Israel: 1995 vs 1998"
+  },
+  {
+   "value": 0.087379,
+   "what": "ratio Israel: 1995 / 1998"
+  },
+  {
+   "value": 11.444444,
+   "what": "ratio Israel: 1998 / 1995"
+  },
+  {
+   "value": 12.5,
+   "what": "difference Israel: 1995 vs 1999"
+  },
+  {
+   "value": 0.067164,
+   "what": "ratio Israel: 1995 / 1999"
+  },
+  {
+   "value": 14.888889,
+   "what": "ratio Israel: 1999 / 1995"
+  },
+  {
+   "value": 20.0,
+   "what": "difference Israel: 1995 vs 2000"
+  },
+  {
+   "value": 0.043062,
+   "what": "ratio Israel: 1995 / 2000"
+  },
+  {
+   "value": 23.222222,
+   "what": "ratio Israel: 2000 / 1995"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Israel: 1996 vs 1997"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Israel: 1996 / 1997"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Israel: 1997 / 1996"
+  },
+  {
+   "value": 8.1,
+   "what": "difference Israel: 1996 vs 1998"
+  },
+  {
+   "value": 0.213592,
+   "what": "ratio Israel: 1996 / 1998"
+  },
+  {
+   "value": 4.681818,
+   "what": "ratio Israel: 1998 / 1996"
+  },
+  {
+   "value": 11.2,
+   "what": "difference Israel: 1996 vs 1999"
+  },
+  {
+   "value": 0.164179,
+   "what": "ratio Israel: 1996 / 1999"
+  },
+  {
+   "value": 6.090909,
+   "what": "ratio Israel: 1999 / 1996"
+  },
+  {
+   "value": 18.7,
+   "what": "difference Israel: 1996 vs 2000"
+  },
+  {
+   "value": 0.105263,
+   "what": "ratio Israel: 1996 / 2000"
+  },
+  {
+   "value": 9.5,
+   "what": "ratio Israel: 2000 / 1996"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Israel: 1997 vs 1998"
+  },
+  {
+   "value": 0.427184,
+   "what": "ratio Israel: 1997 / 1998"
+  },
+  {
+   "value": 2.340909,
+   "what": "ratio Israel: 1998 / 1997"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Israel: 1997 vs 1999"
+  },
+  {
+   "value": 0.328358,
+   "what": "ratio Israel: 1997 / 1999"
+  },
+  {
+   "value": 3.045455,
+   "what": "ratio Israel: 1999 / 1997"
+  },
+  {
+   "value": 16.5,
+   "what": "difference Israel: 1997 vs 2000"
+  },
+  {
+   "value": 0.210526,
+   "what": "ratio Israel: 1997 / 2000"
+  },
+  {
+   "value": 4.75,
+   "what": "ratio Israel: 2000 / 1997"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Israel: 1998 vs 1999"
+  },
+  {
+   "value": 0.768657,
+   "what": "ratio Israel: 1998 / 1999"
+  },
+  {
+   "value": 1.300971,
+   "what": "ratio Israel: 1999 / 1998"
+  },
+  {
+   "value": 10.6,
+   "what": "difference Israel: 1998 vs 2000"
+  },
+  {
+   "value": 0.492823,
+   "what": "ratio Israel: 1998 / 2000"
+  },
+  {
+   "value": 2.029126,
+   "what": "ratio Israel: 2000 / 1998"
+  },
+  {
+   "value": 7.5,
+   "what": "difference Israel: 1999 vs 2000"
+  },
+  {
+   "value": 0.641148,
+   "what": "ratio Israel: 1999 / 2000"
+  },
+  {
+   "value": 1.559701,
+   "what": "ratio Israel: 2000 / 1999"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Netherlands: 1994 vs 1995"
+  },
+  {
+   "value": 0.507692,
+   "what": "ratio Netherlands: 1994 / 1995"
+  },
+  {
+   "value": 1.969697,
+   "what": "ratio Netherlands: 1995 / 1994"
+  },
+  {
+   "value": 6.4,
+   "what": "difference Netherlands: 1994 vs 1996"
+  },
+  {
+   "value": 0.340206,
+   "what": "ratio Netherlands: 1994 / 1996"
+  },
+  {
+   "value": 2.939394,
+   "what": "ratio Netherlands: 1996 / 1994"
+  },
+  {
+   "value": 10.8,
+   "what": "difference Netherlands: 1994 vs 1997"
+  },
+  {
+   "value": 0.234043,
+   "what": "ratio Netherlands: 1994 / 1997"
+  },
+  {
+   "value": 4.272727,
+   "what": "ratio Netherlands: 1997 / 1994"
+  },
+  {
+   "value": 18.9,
+   "what": "difference Netherlands: 1994 vs 1998"
+  },
+  {
+   "value": 0.148649,
+   "what": "ratio Netherlands: 1994 / 1998"
+  },
+  {
+   "value": 6.727273,
+   "what": "ratio Netherlands: 1998 / 1994"
+  },
+  {
+   "value": 35.9,
+   "what": "difference Netherlands: 1994 vs 1999"
+  },
+  {
+   "value": 0.084184,
+   "what": "ratio Netherlands: 1994 / 1999"
+  },
+  {
+   "value": 11.878788,
+   "what": "ratio Netherlands: 1999 / 1994"
+  },
+  {
+   "value": 40.7,
+   "what": "difference Netherlands: 1994 vs 2000"
+  },
+  {
+   "value": 0.075,
+   "what": "ratio Netherlands: 1994 / 2000"
+  },
+  {
+   "value": 13.333333,
+   "what": "ratio Netherlands: 2000 / 1994"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Netherlands: 1995 vs 1996"
+  },
+  {
+   "value": 0.670103,
+   "what": "ratio Netherlands: 1995 / 1996"
+  },
+  {
+   "value": 1.492308,
+   "what": "ratio Netherlands: 1996 / 1995"
+  },
+  {
+   "value": 7.6,
+   "what": "difference Netherlands: 1995 vs 1997"
+  },
+  {
+   "value": 0.460993,
+   "what": "ratio Netherlands: 1995 / 1997"
+  },
+  {
+   "value": 2.169231,
+   "what": "ratio Netherlands: 1997 / 1995"
+  },
+  {
+   "value": 15.7,
+   "what": "difference Netherlands: 1995 vs 1998"
+  },
+  {
+   "value": 0.292793,
+   "what": "ratio Netherlands: 1995 / 1998"
+  },
+  {
+   "value": 3.415385,
+   "what": "ratio Netherlands: 1998 / 1995"
+  },
+  {
+   "value": 32.7,
+   "what": "difference Netherlands: 1995 vs 1999"
+  },
+  {
+   "value": 0.165816,
+   "what": "ratio Netherlands: 1995 / 1999"
+  },
+  {
+   "value": 6.030769,
+   "what": "ratio Netherlands: 1999 / 1995"
+  },
+  {
+   "value": 37.5,
+   "what": "difference Netherlands: 1995 vs 2000"
+  },
+  {
+   "value": 0.147727,
+   "what": "ratio Netherlands: 1995 / 2000"
+  },
+  {
+   "value": 6.769231,
+   "what": "ratio Netherlands: 2000 / 1995"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Netherlands: 1996 vs 1997"
+  },
+  {
+   "value": 0.687943,
+   "what": "ratio Netherlands: 1996 / 1997"
+  },
+  {
+   "value": 1.453608,
+   "what": "ratio Netherlands: 1997 / 1996"
+  },
+  {
+   "value": 12.5,
+   "what": "difference Netherlands: 1996 vs 1998"
+  },
+  {
+   "value": 0.436937,
+   "what": "ratio Netherlands: 1996 / 1998"
+  },
+  {
+   "value": 2.28866,
+   "what": "ratio Netherlands: 1998 / 1996"
+  },
+  {
+   "value": 29.5,
+   "what": "difference Netherlands: 1996 vs 1999"
+  },
+  {
+   "value": 0.247449,
+   "what": "ratio Netherlands: 1996 / 1999"
+  },
+  {
+   "value": 4.041237,
+   "what": "ratio Netherlands: 1999 / 1996"
+  },
+  {
+   "value": 34.3,
+   "what": "difference Netherlands: 1996 vs 2000"
+  },
+  {
+   "value": 0.220455,
+   "what": "ratio Netherlands: 1996 / 2000"
+  },
+  {
+   "value": 4.536082,
+   "what": "ratio Netherlands: 2000 / 1996"
+  },
+  {
+   "value": 8.1,
+   "what": "difference Netherlands: 1997 vs 1998"
+  },
+  {
+   "value": 0.635135,
+   "what": "ratio Netherlands: 1997 / 1998"
+  },
+  {
+   "value": 1.574468,
+   "what": "ratio Netherlands: 1998 / 1997"
+  },
+  {
+   "value": 25.1,
+   "what": "difference Netherlands: 1997 vs 1999"
+  },
+  {
+   "value": 0.359694,
+   "what": "ratio Netherlands: 1997 / 1999"
+  },
+  {
+   "value": 2.780142,
+   "what": "ratio Netherlands: 1999 / 1997"
+  },
+  {
+   "value": 29.9,
+   "what": "difference Netherlands: 1997 vs 2000"
+  },
+  {
+   "value": 0.320455,
+   "what": "ratio Netherlands: 1997 / 2000"
+  },
+  {
+   "value": 3.120567,
+   "what": "ratio Netherlands: 2000 / 1997"
+  },
+  {
+   "value": 17.0,
+   "what": "difference Netherlands: 1998 vs 1999"
+  },
+  {
+   "value": 0.566327,
+   "what": "ratio Netherlands: 1998 / 1999"
+  },
+  {
+   "value": 1.765766,
+   "what": "ratio Netherlands: 1999 / 1998"
+  },
+  {
+   "value": 21.8,
+   "what": "difference Netherlands: 1998 vs 2000"
+  },
+  {
+   "value": 0.504545,
+   "what": "ratio Netherlands: 1998 / 2000"
+  },
+  {
+   "value": 1.981982,
+   "what": "ratio Netherlands: 2000 / 1998"
+  },
+  {
+   "value": 4.8,
+   "what": "difference Netherlands: 1999 vs 2000"
+  },
+  {
+   "value": 0.890909,
+   "what": "ratio Netherlands: 1999 / 2000"
+  },
+  {
+   "value": 1.122449,
+   "what": "ratio Netherlands: 2000 / 1999"
+  },
+  {
+   "value": 1.7,
+   "what": "difference New Zealand: 1994 vs 1995"
+  },
+  {
+   "value": 0.653061,
+   "what": "ratio New Zealand: 1994 / 1995"
+  },
+  {
+   "value": 1.53125,
+   "what": "ratio New Zealand: 1995 / 1994"
+  },
+  {
+   "value": 4.8,
+   "what": "difference New Zealand: 1994 vs 1996"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio New Zealand: 1994 / 1996"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio New Zealand: 1996 / 1994"
+  },
+  {
+   "value": 11.4,
+   "what": "difference New Zealand: 1994 vs 1997"
+  },
+  {
+   "value": 0.219178,
+   "what": "ratio New Zealand: 1994 / 1997"
+  },
+  {
+   "value": 4.5625,
+   "what": "ratio New Zealand: 1997 / 1994"
+  },
+  {
+   "value": 28.4,
+   "what": "difference New Zealand: 1994 vs 1998"
+  },
+  {
+   "value": 0.101266,
+   "what": "ratio New Zealand: 1994 / 1998"
+  },
+  {
+   "value": 9.875,
+   "what": "ratio New Zealand: 1998 / 1994"
+  },
+  {
+   "value": 38.3,
+   "what": "difference New Zealand: 1994 vs 1999"
+  },
+  {
+   "value": 0.077108,
+   "what": "ratio New Zealand: 1994 / 1999"
+  },
+  {
+   "value": 12.96875,
+   "what": "ratio New Zealand: 1999 / 1994"
+  },
+  {
+   "value": 44.2,
+   "what": "difference New Zealand: 1994 vs 2000"
+  },
+  {
+   "value": 0.067511,
+   "what": "ratio New Zealand: 1994 / 2000"
+  },
+  {
+   "value": 14.8125,
+   "what": "ratio New Zealand: 2000 / 1994"
+  },
+  {
+   "value": 3.1,
+   "what": "difference New Zealand: 1995 vs 1996"
+  },
+  {
+   "value": 0.6125,
+   "what": "ratio New Zealand: 1995 / 1996"
+  },
+  {
+   "value": 1.632653,
+   "what": "ratio New Zealand: 1996 / 1995"
+  },
+  {
+   "value": 9.7,
+   "what": "difference New Zealand: 1995 vs 1997"
+  },
+  {
+   "value": 0.335616,
+   "what": "ratio New Zealand: 1995 / 1997"
+  },
+  {
+   "value": 2.979592,
+   "what": "ratio New Zealand: 1997 / 1995"
+  },
+  {
+   "value": 26.7,
+   "what": "difference New Zealand: 1995 vs 1998"
+  },
+  {
+   "value": 0.155063,
+   "what": "ratio New Zealand: 1995 / 1998"
+  },
+  {
+   "value": 6.44898,
+   "what": "ratio New Zealand: 1998 / 1995"
+  },
+  {
+   "value": 36.6,
+   "what": "difference New Zealand: 1995 vs 1999"
+  },
+  {
+   "value": 0.118072,
+   "what": "ratio New Zealand: 1995 / 1999"
+  },
+  {
+   "value": 8.469388,
+   "what": "ratio New Zealand: 1999 / 1995"
+  },
+  {
+   "value": 42.5,
+   "what": "difference New Zealand: 1995 vs 2000"
+  },
+  {
+   "value": 0.103376,
+   "what": "ratio New Zealand: 1995 / 2000"
+  },
+  {
+   "value": 9.673469,
+   "what": "ratio New Zealand: 2000 / 1995"
+  },
+  {
+   "value": 6.6,
+   "what": "difference New Zealand: 1996 vs 1997"
+  },
+  {
+   "value": 0.547945,
+   "what": "ratio New Zealand: 1996 / 1997"
+  },
+  {
+   "value": 1.825,
+   "what": "ratio New Zealand: 1997 / 1996"
+  },
+  {
+   "value": 23.6,
+   "what": "difference New Zealand: 1996 vs 1998"
+  },
+  {
+   "value": 0.253165,
+   "what": "ratio New Zealand: 1996 / 1998"
+  },
+  {
+   "value": 3.95,
+   "what": "ratio New Zealand: 1998 / 1996"
+  },
+  {
+   "value": 33.5,
+   "what": "difference New Zealand: 1996 vs 1999"
+  },
+  {
+   "value": 0.192771,
+   "what": "ratio New Zealand: 1996 / 1999"
+  },
+  {
+   "value": 5.1875,
+   "what": "ratio New Zealand: 1999 / 1996"
+  },
+  {
+   "value": 39.4,
+   "what": "difference New Zealand: 1996 vs 2000"
+  },
+  {
+   "value": 0.168776,
+   "what": "ratio New Zealand: 1996 / 2000"
+  },
+  {
+   "value": 5.925,
+   "what": "ratio New Zealand: 2000 / 1996"
+  },
+  {
+   "value": 17.0,
+   "what": "difference New Zealand: 1997 vs 1998"
+  },
+  {
+   "value": 0.462025,
+   "what": "ratio New Zealand: 1997 / 1998"
+  },
+  {
+   "value": 2.164384,
+   "what": "ratio New Zealand: 1998 / 1997"
+  },
+  {
+   "value": 26.9,
+   "what": "difference New Zealand: 1997 vs 1999"
+  },
+  {
+   "value": 0.351807,
+   "what": "ratio New Zealand: 1997 / 1999"
+  },
+  {
+   "value": 2.842466,
+   "what": "ratio New Zealand: 1999 / 1997"
+  },
+  {
+   "value": 32.8,
+   "what": "difference New Zealand: 1997 vs 2000"
+  },
+  {
+   "value": 0.308017,
+   "what": "ratio New Zealand: 1997 / 2000"
+  },
+  {
+   "value": 3.246575,
+   "what": "ratio New Zealand: 2000 / 1997"
+  },
+  {
+   "value": 9.9,
+   "what": "difference New Zealand: 1998 vs 1999"
+  },
+  {
+   "value": 0.761446,
+   "what": "ratio New Zealand: 1998 / 1999"
+  },
+  {
+   "value": 1.313291,
+   "what": "ratio New Zealand: 1999 / 1998"
+  },
+  {
+   "value": 15.8,
+   "what": "difference New Zealand: 1998 vs 2000"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio New Zealand: 1998 / 2000"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio New Zealand: 2000 / 1998"
+  },
+  {
+   "value": 5.9,
+   "what": "difference New Zealand: 1999 vs 2000"
+  },
+  {
+   "value": 0.875527,
+   "what": "ratio New Zealand: 1999 / 2000"
+  },
+  {
+   "value": 1.142169,
+   "what": "ratio New Zealand: 2000 / 1999"
+  },
+  {
+   "value": 0.5,
+   "what": "difference South Korea: 1994 vs 1995"
+  },
+  {
+   "value": 0.375,
+   "what": "ratio South Korea: 1994 / 1995"
+  },
+  {
+   "value": 2.666667,
+   "what": "ratio South Korea: 1995 / 1994"
+  },
+  {
+   "value": 1.3,
+   "what": "difference South Korea: 1994 vs 1996"
+  },
+  {
+   "value": 0.1875,
+   "what": "ratio South Korea: 1994 / 1996"
+  },
+  {
+   "value": 5.333333,
+   "what": "ratio South Korea: 1996 / 1994"
+  },
+  {
+   "value": 3.3,
+   "what": "difference South Korea: 1994 vs 1997"
+  },
+  {
+   "value": 0.083333,
+   "what": "ratio South Korea: 1994 / 1997"
+  },
+  {
+   "value": 12.0,
+   "what": "ratio South Korea: 1997 / 1994"
+  },
+  {
+   "value": 6.5,
+   "what": "difference South Korea: 1994 vs 1998"
+  },
+  {
+   "value": 0.044118,
+   "what": "ratio South Korea: 1994 / 1998"
+  },
+  {
+   "value": 22.666667,
+   "what": "ratio South Korea: 1998 / 1994"
+  },
+  {
+   "value": 23.3,
+   "what": "difference South Korea: 1994 vs 1999"
+  },
+  {
+   "value": 0.012712,
+   "what": "ratio South Korea: 1994 / 1999"
+  },
+  {
+   "value": 78.666667,
+   "what": "ratio South Korea: 1999 / 1994"
+  },
+  {
+   "value": 44.4,
+   "what": "difference South Korea: 1994 vs 2000"
+  },
+  {
+   "value": 0.006711,
+   "what": "ratio South Korea: 1994 / 2000"
+  },
+  {
+   "value": 149.0,
+   "what": "ratio South Korea: 2000 / 1994"
+  },
+  {
+   "value": 0.8,
+   "what": "difference South Korea: 1995 vs 1996"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio South Korea: 1995 / 1996"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio South Korea: 1996 / 1995"
+  },
+  {
+   "value": 2.8,
+   "what": "difference South Korea: 1995 vs 1997"
+  },
+  {
+   "value": 0.222222,
+   "what": "ratio South Korea: 1995 / 1997"
+  },
+  {
+   "value": 4.5,
+   "what": "ratio South Korea: 1997 / 1995"
+  },
+  {
+   "value": 6.0,
+   "what": "difference South Korea: 1995 vs 1998"
+  },
+  {
+   "value": 0.117647,
+   "what": "ratio South Korea: 1995 / 1998"
+  },
+  {
+   "value": 8.5,
+   "what": "ratio South Korea: 1998 / 1995"
+  },
+  {
+   "value": 22.8,
+   "what": "difference South Korea: 1995 vs 1999"
+  },
+  {
+   "value": 0.033898,
+   "what": "ratio South Korea: 1995 / 1999"
+  },
+  {
+   "value": 29.5,
+   "what": "ratio South Korea: 1999 / 1995"
+  },
+  {
+   "value": 43.9,
+   "what": "difference South Korea: 1995 vs 2000"
+  },
+  {
+   "value": 0.017897,
+   "what": "ratio South Korea: 1995 / 2000"
+  },
+  {
+   "value": 55.875,
+   "what": "ratio South Korea: 2000 / 1995"
+  },
+  {
+   "value": 2.0,
+   "what": "difference South Korea: 1996 vs 1997"
+  },
+  {
+   "value": 0.444444,
+   "what": "ratio South Korea: 1996 / 1997"
+  },
+  {
+   "value": 2.25,
+   "what": "ratio South Korea: 1997 / 1996"
+  },
+  {
+   "value": 5.2,
+   "what": "difference South Korea: 1996 vs 1998"
+  },
+  {
+   "value": 0.235294,
+   "what": "ratio South Korea: 1996 / 1998"
+  },
+  {
+   "value": 4.25,
+   "what": "ratio South Korea: 1998 / 1996"
+  },
+  {
+   "value": 22.0,
+   "what": "difference South Korea: 1996 vs 1999"
+  },
+  {
+   "value": 0.067797,
+   "what": "ratio South Korea: 1996 / 1999"
+  },
+  {
+   "value": 14.75,
+   "what": "ratio South Korea: 1999 / 1996"
+  },
+  {
+   "value": 43.1,
+   "what": "difference South Korea: 1996 vs 2000"
+  },
+  {
+   "value": 0.035794,
+   "what": "ratio South Korea: 1996 / 2000"
+  },
+  {
+   "value": 27.9375,
+   "what": "ratio South Korea: 2000 / 1996"
+  },
+  {
+   "value": 3.2,
+   "what": "difference South Korea: 1997 vs 1998"
+  },
+  {
+   "value": 0.529412,
+   "what": "ratio South Korea: 1997 / 1998"
+  },
+  {
+   "value": 1.888889,
+   "what": "ratio South Korea: 1998 / 1997"
+  },
+  {
+   "value": 20.0,
+   "what": "difference South Korea: 1997 vs 1999"
+  },
+  {
+   "value": 0.152542,
+   "what": "ratio South Korea: 1997 / 1999"
+  },
+  {
+   "value": 6.555556,
+   "what": "ratio South Korea: 1999 / 1997"
+  },
+  {
+   "value": 41.1,
+   "what": "difference South Korea: 1997 vs 2000"
+  },
+  {
+   "value": 0.080537,
+   "what": "ratio South Korea: 1997 / 2000"
+  },
+  {
+   "value": 12.416667,
+   "what": "ratio South Korea: 2000 / 1997"
+  },
+  {
+   "value": 16.8,
+   "what": "difference South Korea: 1998 vs 1999"
+  },
+  {
+   "value": 0.288136,
+   "what": "ratio South Korea: 1998 / 1999"
+  },
+  {
+   "value": 3.470588,
+   "what": "ratio South Korea: 1999 / 1998"
+  },
+  {
+   "value": 37.9,
+   "what": "difference South Korea: 1998 vs 2000"
+  },
+  {
+   "value": 0.152125,
+   "what": "ratio South Korea: 1998 / 2000"
+  },
+  {
+   "value": 6.573529,
+   "what": "ratio South Korea: 2000 / 1998"
+  },
+  {
+   "value": 21.1,
+   "what": "difference South Korea: 1999 vs 2000"
+  },
+  {
+   "value": 0.527964,
+   "what": "ratio South Korea: 1999 / 2000"
+  },
+  {
+   "value": 1.894068,
+   "what": "ratio South Korea: 2000 / 1999"
+  },
+  {
+   "value": 4.3,
+   "what": "difference United States: 1994 vs 1995"
+  },
+  {
+   "value": 0.532609,
+   "what": "ratio United States: 1994 / 1995"
+  },
+  {
+   "value": 1.877551,
+   "what": "ratio United States: 1995 / 1994"
+  },
+  {
+   "value": 11.5,
+   "what": "difference United States: 1994 vs 1996"
+  },
+  {
+   "value": 0.29878,
+   "what": "ratio United States: 1994 / 1996"
+  },
+  {
+   "value": 3.346939,
+   "what": "ratio United States: 1996 / 1994"
+  },
+  {
+   "value": 16.7,
+   "what": "difference United States: 1994 vs 1997"
+  },
+  {
+   "value": 0.226852,
+   "what": "ratio United States: 1994 / 1997"
+  },
+  {
+   "value": 4.408163,
+   "what": "ratio United States: 1997 / 1994"
+  },
+  {
+   "value": 25.2,
+   "what": "difference United States: 1994 vs 1998"
+  },
+  {
+   "value": 0.162791,
+   "what": "ratio United States: 1994 / 1998"
+  },
+  {
+   "value": 6.142857,
+   "what": "ratio United States: 1998 / 1994"
+  },
+  {
+   "value": 30.9,
+   "what": "difference United States: 1994 vs 1999"
+  },
+  {
+   "value": 0.136872,
+   "what": "ratio United States: 1994 / 1999"
+  },
+  {
+   "value": 7.306122,
+   "what": "ratio United States: 1999 / 1994"
+  },
+  {
+   "value": 38.2,
+   "what": "difference United States: 1994 vs 2000"
+  },
+  {
+   "value": 0.113689,
+   "what": "ratio United States: 1994 / 2000"
+  },
+  {
+   "value": 8.795918,
+   "what": "ratio United States: 2000 / 1994"
+  },
+  {
+   "value": 7.2,
+   "what": "difference United States: 1995 vs 1996"
+  },
+  {
+   "value": 0.560976,
+   "what": "ratio United States: 1995 / 1996"
+  },
+  {
+   "value": 1.782609,
+   "what": "ratio United States: 1996 / 1995"
+  },
+  {
+   "value": 12.4,
+   "what": "difference United States: 1995 vs 1997"
+  },
+  {
+   "value": 0.425926,
+   "what": "ratio United States: 1995 / 1997"
+  },
+  {
+   "value": 2.347826,
+   "what": "ratio United States: 1997 / 1995"
+  },
+  {
+   "value": 20.9,
+   "what": "difference United States: 1995 vs 1998"
+  },
+  {
+   "value": 0.305648,
+   "what": "ratio United States: 1995 / 1998"
+  },
+  {
+   "value": 3.271739,
+   "what": "ratio United States: 1998 / 1995"
+  },
+  {
+   "value": 26.6,
+   "what": "difference United States: 1995 vs 1999"
+  },
+  {
+   "value": 0.256983,
+   "what": "ratio United States: 1995 / 1999"
+  },
+  {
+   "value": 3.891304,
+   "what": "ratio United States: 1999 / 1995"
+  },
+  {
+   "value": 33.9,
+   "what": "difference United States: 1995 vs 2000"
+  },
+  {
+   "value": 0.213457,
+   "what": "ratio United States: 1995 / 2000"
+  },
+  {
+   "value": 4.684783,
+   "what": "ratio United States: 2000 / 1995"
+  },
+  {
+   "value": 5.2,
+   "what": "difference United States: 1996 vs 1997"
+  },
+  {
+   "value": 0.759259,
+   "what": "ratio United States: 1996 / 1997"
+  },
+  {
+   "value": 1.317073,
+   "what": "ratio United States: 1997 / 1996"
+  },
+  {
+   "value": 13.7,
+   "what": "difference United States: 1996 vs 1998"
+  },
+  {
+   "value": 0.54485,
+   "what": "ratio United States: 1996 / 1998"
+  },
+  {
+   "value": 1.835366,
+   "what": "ratio United States: 1998 / 1996"
+  },
+  {
+   "value": 19.4,
+   "what": "difference United States: 1996 vs 1999"
+  },
+  {
+   "value": 0.458101,
+   "what": "ratio United States: 1996 / 1999"
+  },
+  {
+   "value": 2.182927,
+   "what": "ratio United States: 1999 / 1996"
+  },
+  {
+   "value": 26.7,
+   "what": "difference United States: 1996 vs 2000"
+  },
+  {
+   "value": 0.38051,
+   "what": "ratio United States: 1996 / 2000"
+  },
+  {
+   "value": 2.628049,
+   "what": "ratio United States: 2000 / 1996"
+  },
+  {
+   "value": 8.5,
+   "what": "difference United States: 1997 vs 1998"
+  },
+  {
+   "value": 0.717608,
+   "what": "ratio United States: 1997 / 1998"
+  },
+  {
+   "value": 1.393519,
+   "what": "ratio United States: 1998 / 1997"
+  },
+  {
+   "value": 14.2,
+   "what": "difference United States: 1997 vs 1999"
+  },
+  {
+   "value": 0.603352,
+   "what": "ratio United States: 1997 / 1999"
+  },
+  {
+   "value": 1.657407,
+   "what": "ratio United States: 1999 / 1997"
+  },
+  {
+   "value": 21.5,
+   "what": "difference United States: 1997 vs 2000"
+  },
+  {
+   "value": 0.50116,
+   "what": "ratio United States: 1997 / 2000"
+  },
+  {
+   "value": 1.99537,
+   "what": "ratio United States: 2000 / 1997"
+  },
+  {
+   "value": 5.7,
+   "what": "difference United States: 1998 vs 1999"
+  },
+  {
+   "value": 0.840782,
+   "what": "ratio United States: 1998 / 1999"
+  },
+  {
+   "value": 1.189369,
+   "what": "ratio United States: 1999 / 1998"
+  },
+  {
+   "value": 13.0,
+   "what": "difference United States: 1998 vs 2000"
+  },
+  {
+   "value": 0.698376,
+   "what": "ratio United States: 1998 / 2000"
+  },
+  {
+   "value": 1.431894,
+   "what": "ratio United States: 2000 / 1998"
+  },
+  {
+   "value": 7.3,
+   "what": "difference United States: 1999 vs 2000"
+  },
+  {
+   "value": 0.830626,
+   "what": "ratio United States: 1999 / 2000"
+  },
+  {
+   "value": 1.203911,
+   "what": "ratio United States: 2000 / 1999"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 1994: Grenada vs Israel"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 1994: Grenada vs Netherlands"
+  },
+  {
+   "value": 3.2,
+   "what": "difference at 1994: Grenada vs New Zealand"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at 1994: Grenada vs South Korea"
+  },
+  {
+   "value": 4.9,
+   "what": "difference at 1994: Grenada vs United States"
+  },
+  {
+   "value": 2.7,
+   "what": "difference at 1994: Israel vs Netherlands"
+  },
+  {
+   "value": 2.6,
+   "what": "difference at 1994: Israel vs New Zealand"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at 1994: Israel vs South Korea"
+  },
+  {
+   "value": 4.3,
+   "what": "difference at 1994: Israel vs United States"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 1994: Netherlands vs New Zealand"
+  },
+  {
+   "value": 3.0,
+   "what": "difference at 1994: Netherlands vs South Korea"
+  },
+  {
+   "value": 1.6,
+   "what": "difference at 1994: Netherlands vs United States"
+  },
+  {
+   "value": 2.9,
+   "what": "difference at 1994: New Zealand vs South Korea"
+  },
+  {
+   "value": 1.7,
+   "what": "difference at 1994: New Zealand vs United States"
+  },
+  {
+   "value": 4.6,
+   "what": "difference at 1994: South Korea vs United States"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 1995: Grenada vs Israel"
+  },
+  {
+   "value": 6.5,
+   "what": "difference at 1995: Grenada vs Netherlands"
+  },
+  {
+   "value": 4.9,
+   "what": "difference at 1995: Grenada vs New Zealand"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at 1995: Grenada vs South Korea"
+  },
+  {
+   "value": 9.2,
+   "what": "difference at 1995: Grenada vs United States"
+  },
+  {
+   "value": 5.6,
+   "what": "difference at 1995: Israel vs Netherlands"
+  },
+  {
+   "value": 4.0,
+   "what": "difference at 1995: Israel vs New Zealand"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 1995: Israel vs South Korea"
+  },
+  {
+   "value": 8.3,
+   "what": "difference at 1995: Israel vs United States"
+  },
+  {
+   "value": 1.6,
+   "what": "difference at 1995: Netherlands vs New Zealand"
+  },
+  {
+   "value": 5.7,
+   "what": "difference at 1995: Netherlands vs South Korea"
+  },
+  {
+   "value": 2.7,
+   "what": "difference at 1995: Netherlands vs United States"
+  },
+  {
+   "value": 4.1,
+   "what": "difference at 1995: New Zealand vs South Korea"
+  },
+  {
+   "value": 4.3,
+   "what": "difference at 1995: New Zealand vs United States"
+  },
+  {
+   "value": 8.4,
+   "what": "difference at 1995: South Korea vs United States"
+  },
+  {
+   "value": 1.9,
+   "what": "difference at 1996: Grenada vs Israel"
+  },
+  {
+   "value": 9.4,
+   "what": "difference at 1996: Grenada vs Netherlands"
+  },
+  {
+   "value": 7.7,
+   "what": "difference at 1996: Grenada vs New Zealand"
+  },
+  {
+   "value": 1.3,
+   "what": "difference at 1996: Grenada vs South Korea"
+  },
+  {
+   "value": 16.1,
+   "what": "difference at 1996: Grenada vs United States"
+  },
+  {
+   "value": 7.5,
+   "what": "difference at 1996: Israel vs Netherlands"
+  },
+  {
+   "value": 5.8,
+   "what": "difference at 1996: Israel vs New Zealand"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 1996: Israel vs South Korea"
+  },
+  {
+   "value": 14.2,
+   "what": "difference at 1996: Israel vs United States"
+  },
+  {
+   "value": 1.7,
+   "what": "difference at 1996: Netherlands vs New Zealand"
+  },
+  {
+   "value": 8.1,
+   "what": "difference at 1996: Netherlands vs South Korea"
+  },
+  {
+   "value": 6.7,
+   "what": "difference at 1996: Netherlands vs United States"
+  },
+  {
+   "value": 6.4,
+   "what": "difference at 1996: New Zealand vs South Korea"
+  },
+  {
+   "value": 8.4,
+   "what": "difference at 1996: New Zealand vs United States"
+  },
+  {
+   "value": 14.8,
+   "what": "difference at 1996: South Korea vs United States"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at 1997: Grenada vs Israel"
+  },
+  {
+   "value": 13.1,
+   "what": "difference at 1997: Grenada vs Netherlands"
+  },
+  {
+   "value": 13.6,
+   "what": "difference at 1997: Grenada vs New Zealand"
+  },
+  {
+   "value": 2.6,
+   "what": "difference at 1997: Grenada vs South Korea"
+  },
+  {
+   "value": 20.6,
+   "what": "difference at 1997: Grenada vs United States"
+  },
+  {
+   "value": 9.7,
+   "what": "difference at 1997: Israel vs Netherlands"
+  },
+  {
+   "value": 10.2,
+   "what": "difference at 1997: Israel vs New Zealand"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at 1997: Israel vs South Korea"
+  },
+  {
+   "value": 17.2,
+   "what": "difference at 1997: Israel vs United States"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 1997: Netherlands vs New Zealand"
+  },
+  {
+   "value": 10.5,
+   "what": "difference at 1997: Netherlands vs South Korea"
+  },
+  {
+   "value": 7.5,
+   "what": "difference at 1997: Netherlands vs United States"
+  },
+  {
+   "value": 11.0,
+   "what": "difference at 1997: New Zealand vs South Korea"
+  },
+  {
+   "value": 7.0,
+   "what": "difference at 1997: New Zealand vs United States"
+  },
+  {
+   "value": 18.0,
+   "what": "difference at 1997: South Korea vs United States"
+  },
+  {
+   "value": 8.8,
+   "what": "difference at 1998: Grenada vs Israel"
+  },
+  {
+   "value": 20.7,
+   "what": "difference at 1998: Grenada vs Netherlands"
+  },
+  {
+   "value": 30.1,
+   "what": "difference at 1998: Grenada vs New Zealand"
+  },
+  {
+   "value": 5.3,
+   "what": "difference at 1998: Grenada vs South Korea"
+  },
+  {
+   "value": 28.6,
+   "what": "difference at 1998: Grenada vs United States"
+  },
+  {
+   "value": 11.9,
+   "what": "difference at 1998: Israel vs Netherlands"
+  },
+  {
+   "value": 21.3,
+   "what": "difference at 1998: Israel vs New Zealand"
+  },
+  {
+   "value": 3.5,
+   "what": "difference at 1998: Israel vs South Korea"
+  },
+  {
+   "value": 19.8,
+   "what": "difference at 1998: Israel vs United States"
+  },
+  {
+   "value": 9.4,
+   "what": "difference at 1998: Netherlands vs New Zealand"
+  },
+  {
+   "value": 15.4,
+   "what": "difference at 1998: Netherlands vs South Korea"
+  },
+  {
+   "value": 7.9,
+   "what": "difference at 1998: Netherlands vs United States"
+  },
+  {
+   "value": 24.8,
+   "what": "difference at 1998: New Zealand vs South Korea"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at 1998: New Zealand vs United States"
+  },
+  {
+   "value": 23.3,
+   "what": "difference at 1998: South Korea vs United States"
+  },
+  {
+   "value": 10.9,
+   "what": "difference at 1999: Grenada vs Israel"
+  },
+  {
+   "value": 36.7,
+   "what": "difference at 1999: Grenada vs Netherlands"
+  },
+  {
+   "value": 39.0,
+   "what": "difference at 1999: Grenada vs New Zealand"
+  },
+  {
+   "value": 21.1,
+   "what": "difference at 1999: Grenada vs South Korea"
+  },
+  {
+   "value": 33.3,
+   "what": "difference at 1999: Grenada vs United States"
+  },
+  {
+   "value": 25.8,
+   "what": "difference at 1999: Israel vs Netherlands"
+  },
+  {
+   "value": 28.1,
+   "what": "difference at 1999: Israel vs New Zealand"
+  },
+  {
+   "value": 10.2,
+   "what": "difference at 1999: Israel vs South Korea"
+  },
+  {
+   "value": 22.4,
+   "what": "difference at 1999: Israel vs United States"
+  },
+  {
+   "value": 2.3,
+   "what": "difference at 1999: Netherlands vs New Zealand"
+  },
+  {
+   "value": 15.6,
+   "what": "difference at 1999: Netherlands vs South Korea"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at 1999: Netherlands vs United States"
+  },
+  {
+   "value": 17.9,
+   "what": "difference at 1999: New Zealand vs South Korea"
+  },
+  {
+   "value": 5.7,
+   "what": "difference at 1999: New Zealand vs United States"
+  },
+  {
+   "value": 12.2,
+   "what": "difference at 1999: South Korea vs United States"
+  },
+  {
+   "value": 16.8,
+   "what": "difference at 2000: Grenada vs Israel"
+  },
+  {
+   "value": 39.9,
+   "what": "difference at 2000: Grenada vs Netherlands"
+  },
+  {
+   "value": 43.3,
+   "what": "difference at 2000: Grenada vs New Zealand"
+  },
+  {
+   "value": 40.6,
+   "what": "difference at 2000: Grenada vs South Korea"
+  },
+  {
+   "value": 39.0,
+   "what": "difference at 2000: Grenada vs United States"
+  },
+  {
+   "value": 23.1,
+   "what": "difference at 2000: Israel vs Netherlands"
+  },
+  {
+   "value": 26.5,
+   "what": "difference at 2000: Israel vs New Zealand"
+  },
+  {
+   "value": 23.8,
+   "what": "difference at 2000: Israel vs South Korea"
+  },
+  {
+   "value": 22.2,
+   "what": "difference at 2000: Israel vs United States"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at 2000: Netherlands vs New Zealand"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 2000: Netherlands vs South Korea"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 2000: Netherlands vs United States"
+  },
+  {
+   "value": 2.7,
+   "what": "difference at 2000: New Zealand vs South Korea"
+  },
+  {
+   "value": 4.3,
+   "what": "difference at 2000: New Zealand vs United States"
+  },
+  {
+   "value": 1.6,
+   "what": "difference at 2000: South Korea vs United States"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1994",
+   "1995",
+   "1996",
+   "1997",
+   "1998",
+   "1999",
+   "2000"
+  ],
+  "series": [
+   "Grenada",
+   "Israel",
+   "Netherlands",
+   "New Zealand",
+   "South Korea",
+   "United States"
+  ]
+ }
+}

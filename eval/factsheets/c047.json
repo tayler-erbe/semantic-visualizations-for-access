@@ -1,0 +1,6603 @@
+{
+ "id": "c047",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "births per woman",
+ "decimals": 2,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Children born per woman, 4 countries, 1965-2020",
+ "x_label": "Year",
+ "y_label": "Children born per woman (births per woman)",
+ "values": [
+  {
+   "x": "1965",
+   "series": "Colombia",
+   "value": 6.33
+  },
+  {
+   "x": "1970",
+   "series": "Colombia",
+   "value": 5.28
+  },
+  {
+   "x": "1975",
+   "series": "Colombia",
+   "value": 4.4
+  },
+  {
+   "x": "1980",
+   "series": "Colombia",
+   "value": 3.8
+  },
+  {
+   "x": "1985",
+   "series": "Colombia",
+   "value": 3.23
+  },
+  {
+   "x": "1990",
+   "series": "Colombia",
+   "value": 3.0
+  },
+  {
+   "x": "1995",
+   "series": "Colombia",
+   "value": 2.85
+  },
+  {
+   "x": "2000",
+   "series": "Colombia",
+   "value": 2.57
+  },
+  {
+   "x": "2005",
+   "series": "Colombia",
+   "value": 2.31
+  },
+  {
+   "x": "2010",
+   "series": "Colombia",
+   "value": 2.01
+  },
+  {
+   "x": "2015",
+   "series": "Colombia",
+   "value": 1.77
+  },
+  {
+   "x": "2020",
+   "series": "Colombia",
+   "value": 1.69
+  },
+  {
+   "x": "1965",
+   "series": "French Guiana",
+   "value": 5.18
+  },
+  {
+   "x": "1970",
+   "series": "French Guiana",
+   "value": 4.72
+  },
+  {
+   "x": "1975",
+   "series": "French Guiana",
+   "value": 3.57
+  },
+  {
+   "x": "1980",
+   "series": "French Guiana",
+   "value": 3.35
+  },
+  {
+   "x": "1985",
+   "series": "French Guiana",
+   "value": 3.38
+  },
+  {
+   "x": "1990",
+   "series": "French Guiana",
+   "value": 3.74
+  },
+  {
+   "x": "1995",
+   "series": "French Guiana",
+   "value": 3.76
+  },
+  {
+   "x": "2000",
+   "series": "French Guiana",
+   "value": 3.96
+  },
+  {
+   "x": "2005",
+   "series": "French Guiana",
+   "value": 3.78
+  },
+  {
+   "x": "2010",
+   "series": "French Guiana",
+   "value": 3.43
+  },
+  {
+   "x": "2015",
+   "series": "French Guiana",
+   "value": 3.55
+  },
+  {
+   "x": "2020",
+   "series": "French Guiana",
+   "value": 3.66
+  },
+  {
+   "x": "1965",
+   "series": "Jordan",
+   "value": 7.93
+  },
+  {
+   "x": "1970",
+   "series": "Jordan",
+   "value": 8.18
+  },
+  {
+   "x": "1975",
+   "series": "Jordan",
+   "value": 7.92
+  },
+  {
+   "x": "1980",
+   "series": "Jordan",
+   "value": 7.29
+  },
+  {
+   "x": "1985",
+   "series": "Jordan",
+   "value": 6.53
+  },
+  {
+   "x": "1990",
+   "series": "Jordan",
+   "value": 5.54
+  },
+  {
+   "x": "1995",
+   "series": "Jordan",
+   "value": 4.68
+  },
+  {
+   "x": "2000",
+   "series": "Jordan",
+   "value": 3.86
+  },
+  {
+   "x": "2005",
+   "series": "Jordan",
+   "value": 3.65
+  },
+  {
+   "x": "2010",
+   "series": "Jordan",
+   "value": 3.78
+  },
+  {
+   "x": "2015",
+   "series": "Jordan",
+   "value": 3.14
+  },
+  {
+   "x": "2020",
+   "series": "Jordan",
+   "value": 2.79
+  },
+  {
+   "x": "1965",
+   "series": "Vanuatu",
+   "value": 6.52
+  },
+  {
+   "x": "1970",
+   "series": "Vanuatu",
+   "value": 6.35
+  },
+  {
+   "x": "1975",
+   "series": "Vanuatu",
+   "value": 5.98
+  },
+  {
+   "x": "1980",
+   "series": "Vanuatu",
+   "value": 5.69
+  },
+  {
+   "x": "1985",
+   "series": "Vanuatu",
+   "value": 5.43
+  },
+  {
+   "x": "1990",
+   "series": "Vanuatu",
+   "value": 5.17
+  },
+  {
+   "x": "1995",
+   "series": "Vanuatu",
+   "value": 4.85
+  },
+  {
+   "x": "2000",
+   "series": "Vanuatu",
+   "value": 4.54
+  },
+  {
+   "x": "2005",
+   "series": "Vanuatu",
+   "value": 4.13
+  },
+  {
+   "x": "2010",
+   "series": "Vanuatu",
+   "value": 4.13
+  },
+  {
+   "x": "2015",
+   "series": "Vanuatu",
+   "value": 3.95
+  },
+  {
+   "x": "2020",
+   "series": "Vanuatu",
+   "value": 3.74
+  }
+ ],
+ "series": {
+  "Colombia": {
+   "first": {
+    "at": "1965",
+    "value": 6.33
+   },
+   "last": {
+    "at": "2020",
+    "value": 1.69
+   },
+   "change": -4.640000000000001,
+   "direction": "down",
+   "pct_change": -73.30173775671408,
+   "max": {
+    "at": "1965",
+    "value": 6.33
+   },
+   "min": {
+    "at": "2020",
+    "value": 1.69
+   },
+   "mean": 3.27,
+   "largest_step": {
+    "from": "1965",
+    "to": "1970",
+    "change": -1.0499999999999998
+   },
+   "steps": [
+    {
+     "from": "1965",
+     "to": "1970",
+     "change": -1.0499999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "1970",
+     "to": "1975",
+     "change": -0.8799999999999999,
+     "direction": "down"
+    },
+    {
+     "from": "1975",
+     "to": "1980",
+     "change": -0.6000000000000005,
+     "direction": "down"
+    },
+    {
+     "from": "1980",
+     "to": "1985",
+     "change": -0.5699999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "1985",
+     "to": "1990",
+     "change": -0.22999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "1990",
+     "to": "1995",
+     "change": -0.1499999999999999,
+     "direction": "down"
+    },
+    {
+     "from": "1995",
+     "to": "2000",
+     "change": -0.28000000000000025,
+     "direction": "down"
+    },
+    {
+     "from": "2000",
+     "to": "2005",
+     "change": -0.2599999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": -0.30000000000000027,
+     "direction": "down"
+    },
+    {
+     "from": "2010",
+     "to": "2015",
+     "change": -0.23999999999999977,
+     "direction": "down"
+    },
+    {
+     "from": "2015",
+     "to": "2020",
+     "change": -0.08000000000000007,
+     "direction": "down"
+    }
+   ]
+  },
+  "French Guiana": {
+   "first": {
+    "at": "1965",
+    "value": 5.18
+   },
+   "last": {
+    "at": "2020",
+    "value": 3.66
+   },
+   "change": -1.5199999999999996,
+   "direction": "down",
+   "pct_change": -29.343629343629335,
+   "max": {
+    "at": "1965",
+    "value": 5.18
+   },
+   "min": {
+    "at": "1980",
+    "value": 3.35
+   },
+   "mean": 3.84,
+   "largest_step": {
+    "from": "1970",
+    "to": "1975",
+    "change": -1.15
+   },
+   "steps": [
+    {
+     "from": "1965",
+     "to": "1970",
+     "change": -0.45999999999999996,
+     "direction": "down"
+    },
+    {
+     "from": "1970",
+     "to": "1975",
+     "change": -1.15,
+     "direction": "down"
+    },
+    {
+     "from": "1975",
+     "to": "1980",
+     "change": -0.21999999999999975,
+     "direction": "down"
+    },
+    {
+     "from": "1980",
+     "to": "1985",
+     "change": 0.029999999999999805,
+     "direction": "up"
+    },
+    {
+     "from": "1985",
+     "to": "1990",
+     "change": 0.3600000000000003,
+     "direction": "up"
+    },
+    {
+     "from": "1990",
+     "to": "1995",
+     "change": 0.019999999999999574,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "2000",
+     "change": 0.20000000000000018,
+     "direction": "up"
+    },
+    {
+     "from": "2000",
+     "to": "2005",
+     "change": -0.18000000000000016,
+     "direction": "down"
+    },
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": -0.34999999999999964,
+     "direction": "down"
+    },
+    {
+     "from": "2010",
+     "to": "2015",
+     "change": 0.11999999999999966,
+     "direction": "up"
+    },
+    {
+     "from": "2015",
+     "to": "2020",
+     "change": 0.11000000000000032,
+     "direction": "up"
+    }
+   ]
+  },
+  "Jordan": {
+   "first": {
+    "at": "1965",
+    "value": 7.93
+   },
+   "last": {
+    "at": "2020",
+    "value": 2.79
+   },
+   "change": -5.14,
+   "direction": "down",
+   "pct_change": -64.8171500630517,
+   "max": {
+    "at": "1970",
+    "value": 8.18
+   },
+   "min": {
+    "at": "2020",
+    "value": 2.79
+   },
+   "mean": 5.440833333333333,
+   "largest_step": {
+    "from": "1985",
+    "to": "1990",
+    "change": -0.9900000000000002
+   },
+   "steps": [
+    {
+     "from": "1965",
+     "to": "1970",
+     "change": 0.25,
+     "direction": "up"
+    },
+    {
+     "from": "1970",
+     "to": "1975",
+     "change": -0.2599999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "1975",
+     "to": "1980",
+     "change": -0.6299999999999999,
+     "direction": "down"
+    },
+    {
+     "from": "1980",
+     "to": "1985",
+     "change": -0.7599999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "1985",
+     "to": "1990",
+     "change": -0.9900000000000002,
+     "direction": "down"
+    },
+    {
+     "from": "1990",
+     "to": "1995",
+     "change": -0.8600000000000003,
+     "direction": "down"
+    },
+    {
+     "from": "1995",
+     "to": "2000",
+     "change": -0.8199999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "2000",
+     "to": "2005",
+     "change": -0.20999999999999996,
+     "direction": "down"
+    },
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": 0.1299999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "2010",
+     "to": "2015",
+     "change": -0.6399999999999997,
+     "direction": "down"
+    },
+    {
+     "from": "2015",
+     "to": "2020",
+     "change": -0.3500000000000001,
+     "direction": "down"
+    }
+   ]
+  },
+  "Vanuatu": {
+   "first": {
+    "at": "1965",
+    "value": 6.52
+   },
+   "last": {
+    "at": "2020",
+    "value": 3.74
+   },
+   "change": -2.7799999999999994,
+   "direction": "down",
+   "pct_change": -42.638036809815944,
+   "max": {
+    "at": "1965",
+    "value": 6.52
+   },
+   "min": {
+    "at": "2020",
+    "value": 3.74
+   },
+   "mean": 5.04,
+   "largest_step": {
+    "from": "2000",
+    "to": "2005",
+    "change": -0.41000000000000014
+   },
+   "steps": [
+    {
+     "from": "1965",
+     "to": "1970",
+     "change": -0.16999999999999993,
+     "direction": "down"
+    },
+    {
+     "from": "1970",
+     "to": "1975",
+     "change": -0.3699999999999992,
+     "direction": "down"
+    },
+    {
+     "from": "1975",
+     "to": "1980",
+     "change": -0.29000000000000004,
+     "direction": "down"
+    },
+    {
+     "from": "1980",
+     "to": "1985",
+     "change": -0.2600000000000007,
+     "direction": "down"
+    },
+    {
+     "from": "1985",
+     "to": "1990",
+     "change": -0.2599999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "1990",
+     "to": "1995",
+     "change": -0.3200000000000003,
+     "direction": "down"
+    },
+    {
+     "from": "1995",
+     "to": "2000",
+     "change": -0.3099999999999996,
+     "direction": "down"
+    },
+    {
+     "from": "2000",
+     "to": "2005",
+     "change": -0.41000000000000014,
+     "direction": "down"
+    },
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2010",
+     "to": "2015",
+     "change": -0.17999999999999972,
+     "direction": "down"
+    },
+    {
+     "from": "2015",
+     "to": "2020",
+     "change": -0.20999999999999996,
+     "direction": "down"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1965": {
+   "max": {
+    "series": "Jordan",
+    "value": 7.93
+   },
+   "min": {
+    "series": "French Guiana",
+    "value": 5.18
+   }
+  },
+  "1970": {
+   "max": {
+    "series": "Jordan",
+    "value": 8.18
+   },
+   "min": {
+    "series": "French Guiana",
+    "value": 4.72
+   }
+  },
+  "1975": {
+   "max": {
+    "series": "Jordan",
+    "value": 7.92
+   },
+   "min": {
+    "series": "French Guiana",
+    "value": 3.57
+   }
+  },
+  "1980": {
+   "max": {
+    "series": "Jordan",
+    "value": 7.29
+   },
+   "min": {
+    "series": "French Guiana",
+    "value": 3.35
+   }
+  },
+  "1985": {
+   "max": {
+    "series": "Jordan",
+    "value": 6.53
+   },
+   "min": {
+    "series": "Colombia",
+    "value": 3.23
+   }
+  },
+  "1990": {
+   "max": {
+    "series": "Jordan",
+    "value": 5.54
+   },
+   "min": {
+    "series": "Colombia",
+    "value": 3.0
+   }
+  },
+  "1995": {
+   "max": {
+    "series": "Vanuatu",
+    "value": 4.85
+   },
+   "min": {
+    "series": "Colombia",
+    "value": 2.85
+   }
+  },
+  "2000": {
+   "max": {
+    "series": "Vanuatu",
+    "value": 4.54
+   },
+   "min": {
+    "series": "Colombia",
+    "value": 2.57
+   }
+  },
+  "2005": {
+   "max": {
+    "series": "Vanuatu",
+    "value": 4.13
+   },
+   "min": {
+    "series": "Colombia",
+    "value": 2.31
+   }
+  },
+  "2010": {
+   "max": {
+    "series": "Vanuatu",
+    "value": 4.13
+   },
+   "min": {
+    "series": "Colombia",
+    "value": 2.01
+   }
+  },
+  "2015": {
+   "max": {
+    "series": "Vanuatu",
+    "value": 3.95
+   },
+   "min": {
+    "series": "Colombia",
+    "value": 1.77
+   }
+  },
+  "2020": {
+   "max": {
+    "series": "Vanuatu",
+    "value": 3.74
+   },
+   "min": {
+    "series": "Colombia",
+    "value": 1.69
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1970",
+   "series": "Jordan",
+   "value": 8.18
+  },
+  "min": {
+   "x": "2020",
+   "series": "Colombia",
+   "value": 1.69
+  }
+ },
+ "numbers": [
+  {
+   "value": 6.33,
+   "what": "value Colombia at 1965"
+  },
+  {
+   "value": 5.28,
+   "what": "value Colombia at 1970"
+  },
+  {
+   "value": 4.4,
+   "what": "value Colombia at 1975"
+  },
+  {
+   "value": 3.8,
+   "what": "value Colombia at 1980"
+  },
+  {
+   "value": 3.23,
+   "what": "value Colombia at 1985"
+  },
+  {
+   "value": 3.0,
+   "what": "value Colombia at 1990"
+  },
+  {
+   "value": 2.85,
+   "what": "value Colombia at 1995"
+  },
+  {
+   "value": 2.57,
+   "what": "value Colombia at 2000"
+  },
+  {
+   "value": 2.31,
+   "what": "value Colombia at 2005"
+  },
+  {
+   "value": 2.01,
+   "what": "value Colombia at 2010"
+  },
+  {
+   "value": 1.77,
+   "what": "value Colombia at 2015"
+  },
+  {
+   "value": 1.69,
+   "what": "value Colombia at 2020"
+  },
+  {
+   "value": 5.18,
+   "what": "value French Guiana at 1965"
+  },
+  {
+   "value": 4.72,
+   "what": "value French Guiana at 1970"
+  },
+  {
+   "value": 3.57,
+   "what": "value French Guiana at 1975"
+  },
+  {
+   "value": 3.35,
+   "what": "value French Guiana at 1980"
+  },
+  {
+   "value": 3.38,
+   "what": "value French Guiana at 1985"
+  },
+  {
+   "value": 3.74,
+   "what": "value French Guiana at 1990"
+  },
+  {
+   "value": 3.76,
+   "what": "value French Guiana at 1995"
+  },
+  {
+   "value": 3.96,
+   "what": "value French Guiana at 2000"
+  },
+  {
+   "value": 3.78,
+   "what": "value French Guiana at 2005"
+  },
+  {
+   "value": 3.43,
+   "what": "value French Guiana at 2010"
+  },
+  {
+   "value": 3.55,
+   "what": "value French Guiana at 2015"
+  },
+  {
+   "value": 3.66,
+   "what": "value French Guiana at 2020"
+  },
+  {
+   "value": 7.93,
+   "what": "value Jordan at 1965"
+  },
+  {
+   "value": 8.18,
+   "what": "value Jordan at 1970"
+  },
+  {
+   "value": 7.92,
+   "what": "value Jordan at 1975"
+  },
+  {
+   "value": 7.29,
+   "what": "value Jordan at 1980"
+  },
+  {
+   "value": 6.53,
+   "what": "value Jordan at 1985"
+  },
+  {
+   "value": 5.54,
+   "what": "value Jordan at 1990"
+  },
+  {
+   "value": 4.68,
+   "what": "value Jordan at 1995"
+  },
+  {
+   "value": 3.86,
+   "what": "value Jordan at 2000"
+  },
+  {
+   "value": 3.65,
+   "what": "value Jordan at 2005"
+  },
+  {
+   "value": 3.78,
+   "what": "value Jordan at 2010"
+  },
+  {
+   "value": 3.14,
+   "what": "value Jordan at 2015"
+  },
+  {
+   "value": 2.79,
+   "what": "value Jordan at 2020"
+  },
+  {
+   "value": 6.52,
+   "what": "value Vanuatu at 1965"
+  },
+  {
+   "value": 6.35,
+   "what": "value Vanuatu at 1970"
+  },
+  {
+   "value": 5.98,
+   "what": "value Vanuatu at 1975"
+  },
+  {
+   "value": 5.69,
+   "what": "value Vanuatu at 1980"
+  },
+  {
+   "value": 5.43,
+   "what": "value Vanuatu at 1985"
+  },
+  {
+   "value": 5.17,
+   "what": "value Vanuatu at 1990"
+  },
+  {
+   "value": 4.85,
+   "what": "value Vanuatu at 1995"
+  },
+  {
+   "value": 4.54,
+   "what": "value Vanuatu at 2000"
+  },
+  {
+   "value": 4.13,
+   "what": "value Vanuatu at 2005"
+  },
+  {
+   "value": 4.13,
+   "what": "value Vanuatu at 2010"
+  },
+  {
+   "value": 3.95,
+   "what": "value Vanuatu at 2015"
+  },
+  {
+   "value": 3.74,
+   "what": "value Vanuatu at 2020"
+  },
+  {
+   "value": 4.64,
+   "what": "change Colombia 1965 to 2020"
+  },
+  {
+   "value": 3.27,
+   "what": "mean Colombia"
+  },
+  {
+   "value": 73.301738,
+   "what": "percent change Colombia"
+  },
+  {
+   "value": 1.05,
+   "what": "change Colombia 1965 to 1970"
+  },
+  {
+   "value": 16.587678,
+   "what": "percent change Colombia 1965 to 1970"
+  },
+  {
+   "value": 1.93,
+   "what": "change Colombia 1965 to 1975"
+  },
+  {
+   "value": 30.489731,
+   "what": "percent change Colombia 1965 to 1975"
+  },
+  {
+   "value": 2.53,
+   "what": "change Colombia 1965 to 1980"
+  },
+  {
+   "value": 39.968404,
+   "what": "percent change Colombia 1965 to 1980"
+  },
+  {
+   "value": 3.1,
+   "what": "change Colombia 1965 to 1985"
+  },
+  {
+   "value": 48.973144,
+   "what": "percent change Colombia 1965 to 1985"
+  },
+  {
+   "value": 3.33,
+   "what": "change Colombia 1965 to 1990"
+  },
+  {
+   "value": 52.606635,
+   "what": "percent change Colombia 1965 to 1990"
+  },
+  {
+   "value": 3.48,
+   "what": "change Colombia 1965 to 1995"
+  },
+  {
+   "value": 54.976303,
+   "what": "percent change Colombia 1965 to 1995"
+  },
+  {
+   "value": 3.76,
+   "what": "change Colombia 1965 to 2000"
+  },
+  {
+   "value": 59.399684,
+   "what": "percent change Colombia 1965 to 2000"
+  },
+  {
+   "value": 4.02,
+   "what": "change Colombia 1965 to 2005"
+  },
+  {
+   "value": 63.507109,
+   "what": "percent change Colombia 1965 to 2005"
+  },
+  {
+   "value": 4.32,
+   "what": "change Colombia 1965 to 2010"
+  },
+  {
+   "value": 68.246445,
+   "what": "percent change Colombia 1965 to 2010"
+  },
+  {
+   "value": 4.56,
+   "what": "change Colombia 1965 to 2015"
+  },
+  {
+   "value": 72.037915,
+   "what": "percent change Colombia 1965 to 2015"
+  },
+  {
+   "value": 4.64,
+   "what": "change Colombia 1965 to 2020"
+  },
+  {
+   "value": 73.301738,
+   "what": "percent change Colombia 1965 to 2020"
+  },
+  {
+   "value": 0.88,
+   "what": "change Colombia 1970 to 1975"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Colombia 1970 to 1975"
+  },
+  {
+   "value": 1.48,
+   "what": "change Colombia 1970 to 1980"
+  },
+  {
+   "value": 28.030303,
+   "what": "percent change Colombia 1970 to 1980"
+  },
+  {
+   "value": 2.05,
+   "what": "change Colombia 1970 to 1985"
+  },
+  {
+   "value": 38.825758,
+   "what": "percent change Colombia 1970 to 1985"
+  },
+  {
+   "value": 2.28,
+   "what": "change Colombia 1970 to 1990"
+  },
+  {
+   "value": 43.181818,
+   "what": "percent change Colombia 1970 to 1990"
+  },
+  {
+   "value": 2.43,
+   "what": "change Colombia 1970 to 1995"
+  },
+  {
+   "value": 46.022727,
+   "what": "percent change Colombia 1970 to 1995"
+  },
+  {
+   "value": 2.71,
+   "what": "change Colombia 1970 to 2000"
+  },
+  {
+   "value": 51.325758,
+   "what": "percent change Colombia 1970 to 2000"
+  },
+  {
+   "value": 2.97,
+   "what": "change Colombia 1970 to 2005"
+  },
+  {
+   "value": 56.25,
+   "what": "percent change Colombia 1970 to 2005"
+  },
+  {
+   "value": 3.27,
+   "what": "change Colombia 1970 to 2010"
+  },
+  {
+   "value": 61.931818,
+   "what": "percent change Colombia 1970 to 2010"
+  },
+  {
+   "value": 3.51,
+   "what": "change Colombia 1970 to 2015"
+  },
+  {
+   "value": 66.477273,
+   "what": "percent change Colombia 1970 to 2015"
+  },
+  {
+   "value": 3.59,
+   "what": "change Colombia 1970 to 2020"
+  },
+  {
+   "value": 67.992424,
+   "what": "percent change Colombia 1970 to 2020"
+  },
+  {
+   "value": 0.6,
+   "what": "change Colombia 1975 to 1980"
+  },
+  {
+   "value": 13.636364,
+   "what": "percent change Colombia 1975 to 1980"
+  },
+  {
+   "value": 1.17,
+   "what": "change Colombia 1975 to 1985"
+  },
+  {
+   "value": 26.590909,
+   "what": "percent change Colombia 1975 to 1985"
+  },
+  {
+   "value": 1.4,
+   "what": "change Colombia 1975 to 1990"
+  },
+  {
+   "value": 31.818182,
+   "what": "percent change Colombia 1975 to 1990"
+  },
+  {
+   "value": 1.55,
+   "what": "change Colombia 1975 to 1995"
+  },
+  {
+   "value": 35.227273,
+   "what": "percent change Colombia 1975 to 1995"
+  },
+  {
+   "value": 1.83,
+   "what": "change Colombia 1975 to 2000"
+  },
+  {
+   "value": 41.590909,
+   "what": "percent change Colombia 1975 to 2000"
+  },
+  {
+   "value": 2.09,
+   "what": "change Colombia 1975 to 2005"
+  },
+  {
+   "value": 47.5,
+   "what": "percent change Colombia 1975 to 2005"
+  },
+  {
+   "value": 2.39,
+   "what": "change Colombia 1975 to 2010"
+  },
+  {
+   "value": 54.318182,
+   "what": "percent change Colombia 1975 to 2010"
+  },
+  {
+   "value": 2.63,
+   "what": "change Colombia 1975 to 2015"
+  },
+  {
+   "value": 59.772727,
+   "what": "percent change Colombia 1975 to 2015"
+  },
+  {
+   "value": 2.71,
+   "what": "change Colombia 1975 to 2020"
+  },
+  {
+   "value": 61.590909,
+   "what": "percent change Colombia 1975 to 2020"
+  },
+  {
+   "value": 0.57,
+   "what": "change Colombia 1980 to 1985"
+  },
+  {
+   "value": 15.0,
+   "what": "percent change Colombia 1980 to 1985"
+  },
+  {
+   "value": 0.8,
+   "what": "change Colombia 1980 to 1990"
+  },
+  {
+   "value": 21.052632,
+   "what": "percent change Colombia 1980 to 1990"
+  },
+  {
+   "value": 0.95,
+   "what": "change Colombia 1980 to 1995"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Colombia 1980 to 1995"
+  },
+  {
+   "value": 1.23,
+   "what": "change Colombia 1980 to 2000"
+  },
+  {
+   "value": 32.368421,
+   "what": "percent change Colombia 1980 to 2000"
+  },
+  {
+   "value": 1.49,
+   "what": "change Colombia 1980 to 2005"
+  },
+  {
+   "value": 39.210526,
+   "what": "percent change Colombia 1980 to 2005"
+  },
+  {
+   "value": 1.79,
+   "what": "change Colombia 1980 to 2010"
+  },
+  {
+   "value": 47.105263,
+   "what": "percent change Colombia 1980 to 2010"
+  },
+  {
+   "value": 2.03,
+   "what": "change Colombia 1980 to 2015"
+  },
+  {
+   "value": 53.421053,
+   "what": "percent change Colombia 1980 to 2015"
+  },
+  {
+   "value": 2.11,
+   "what": "change Colombia 1980 to 2020"
+  },
+  {
+   "value": 55.526316,
+   "what": "percent change Colombia 1980 to 2020"
+  },
+  {
+   "value": 0.23,
+   "what": "change Colombia 1985 to 1990"
+  },
+  {
+   "value": 7.120743,
+   "what": "percent change Colombia 1985 to 1990"
+  },
+  {
+   "value": 0.38,
+   "what": "change Colombia 1985 to 1995"
+  },
+  {
+   "value": 11.764706,
+   "what": "percent change Colombia 1985 to 1995"
+  },
+  {
+   "value": 0.66,
+   "what": "change Colombia 1985 to 2000"
+  },
+  {
+   "value": 20.433437,
+   "what": "percent change Colombia 1985 to 2000"
+  },
+  {
+   "value": 0.92,
+   "what": "change Colombia 1985 to 2005"
+  },
+  {
+   "value": 28.482972,
+   "what": "percent change Colombia 1985 to 2005"
+  },
+  {
+   "value": 1.22,
+   "what": "change Colombia 1985 to 2010"
+  },
+  {
+   "value": 37.770898,
+   "what": "percent change Colombia 1985 to 2010"
+  },
+  {
+   "value": 1.46,
+   "what": "change Colombia 1985 to 2015"
+  },
+  {
+   "value": 45.201238,
+   "what": "percent change Colombia 1985 to 2015"
+  },
+  {
+   "value": 1.54,
+   "what": "change Colombia 1985 to 2020"
+  },
+  {
+   "value": 47.678019,
+   "what": "percent change Colombia 1985 to 2020"
+  },
+  {
+   "value": 0.15,
+   "what": "change Colombia 1990 to 1995"
+  },
+  {
+   "value": 5.0,
+   "what": "percent change Colombia 1990 to 1995"
+  },
+  {
+   "value": 0.43,
+   "what": "change Colombia 1990 to 2000"
+  },
+  {
+   "value": 14.333333,
+   "what": "percent change Colombia 1990 to 2000"
+  },
+  {
+   "value": 0.69,
+   "what": "change Colombia 1990 to 2005"
+  },
+  {
+   "value": 23.0,
+   "what": "percent change Colombia 1990 to 2005"
+  },
+  {
+   "value": 0.99,
+   "what": "change Colombia 1990 to 2010"
+  },
+  {
+   "value": 33.0,
+   "what": "percent change Colombia 1990 to 2010"
+  },
+  {
+   "value": 1.23,
+   "what": "change Colombia 1990 to 2015"
+  },
+  {
+   "value": 41.0,
+   "what": "percent change Colombia 1990 to 2015"
+  },
+  {
+   "value": 1.31,
+   "what": "change Colombia 1990 to 2020"
+  },
+  {
+   "value": 43.666667,
+   "what": "percent change Colombia 1990 to 2020"
+  },
+  {
+   "value": 0.28,
+   "what": "change Colombia 1995 to 2000"
+  },
+  {
+   "value": 9.824561,
+   "what": "percent change Colombia 1995 to 2000"
+  },
+  {
+   "value": 0.54,
+   "what": "change Colombia 1995 to 2005"
+  },
+  {
+   "value": 18.947368,
+   "what": "percent change Colombia 1995 to 2005"
+  },
+  {
+   "value": 0.84,
+   "what": "change Colombia 1995 to 2010"
+  },
+  {
+   "value": 29.473684,
+   "what": "percent change Colombia 1995 to 2010"
+  },
+  {
+   "value": 1.08,
+   "what": "change Colombia 1995 to 2015"
+  },
+  {
+   "value": 37.894737,
+   "what": "percent change Colombia 1995 to 2015"
+  },
+  {
+   "value": 1.16,
+   "what": "change Colombia 1995 to 2020"
+  },
+  {
+   "value": 40.701754,
+   "what": "percent change Colombia 1995 to 2020"
+  },
+  {
+   "value": 0.26,
+   "what": "change Colombia 2000 to 2005"
+  },
+  {
+   "value": 10.116732,
+   "what": "percent change Colombia 2000 to 2005"
+  },
+  {
+   "value": 0.56,
+   "what": "change Colombia 2000 to 2010"
+  },
+  {
+   "value": 21.789883,
+   "what": "percent change Colombia 2000 to 2010"
+  },
+  {
+   "value": 0.8,
+   "what": "change Colombia 2000 to 2015"
+  },
+  {
+   "value": 31.128405,
+   "what": "percent change Colombia 2000 to 2015"
+  },
+  {
+   "value": 0.88,
+   "what": "change Colombia 2000 to 2020"
+  },
+  {
+   "value": 34.241245,
+   "what": "percent change Colombia 2000 to 2020"
+  },
+  {
+   "value": 0.3,
+   "what": "change Colombia 2005 to 2010"
+  },
+  {
+   "value": 12.987013,
+   "what": "percent change Colombia 2005 to 2010"
+  },
+  {
+   "value": 0.54,
+   "what": "change Colombia 2005 to 2015"
+  },
+  {
+   "value": 23.376623,
+   "what": "percent change Colombia 2005 to 2015"
+  },
+  {
+   "value": 0.62,
+   "what": "change Colombia 2005 to 2020"
+  },
+  {
+   "value": 26.839827,
+   "what": "percent change Colombia 2005 to 2020"
+  },
+  {
+   "value": 0.24,
+   "what": "change Colombia 2010 to 2015"
+  },
+  {
+   "value": 11.940299,
+   "what": "percent change Colombia 2010 to 2015"
+  },
+  {
+   "value": 0.32,
+   "what": "change Colombia 2010 to 2020"
+  },
+  {
+   "value": 15.920398,
+   "what": "percent change Colombia 2010 to 2020"
+  },
+  {
+   "value": 0.08,
+   "what": "change Colombia 2015 to 2020"
+  },
+  {
+   "value": 4.519774,
+   "what": "percent change Colombia 2015 to 2020"
+  },
+  {
+   "value": 1.52,
+   "what": "change French Guiana 1965 to 2020"
+  },
+  {
+   "value": 3.84,
+   "what": "mean French Guiana"
+  },
+  {
+   "value": 29.343629,
+   "what": "percent change French Guiana"
+  },
+  {
+   "value": 0.46,
+   "what": "change French Guiana 1965 to 1970"
+  },
+  {
+   "value": 8.880309,
+   "what": "percent change French Guiana 1965 to 1970"
+  },
+  {
+   "value": 1.61,
+   "what": "change French Guiana 1965 to 1975"
+  },
+  {
+   "value": 31.081081,
+   "what": "percent change French Guiana 1965 to 1975"
+  },
+  {
+   "value": 1.83,
+   "what": "change French Guiana 1965 to 1980"
+  },
+  {
+   "value": 35.328185,
+   "what": "percent change French Guiana 1965 to 1980"
+  },
+  {
+   "value": 1.8,
+   "what": "change French Guiana 1965 to 1985"
+  },
+  {
+   "value": 34.749035,
+   "what": "percent change French Guiana 1965 to 1985"
+  },
+  {
+   "value": 1.44,
+   "what": "change French Guiana 1965 to 1990"
+  },
+  {
+   "value": 27.799228,
+   "what": "percent change French Guiana 1965 to 1990"
+  },
+  {
+   "value": 1.42,
+   "what": "change French Guiana 1965 to 1995"
+  },
+  {
+   "value": 27.413127,
+   "what": "percent change French Guiana 1965 to 1995"
+  },
+  {
+   "value": 1.22,
+   "what": "change French Guiana 1965 to 2000"
+  },
+  {
+   "value": 23.552124,
+   "what": "percent change French Guiana 1965 to 2000"
+  },
+  {
+   "value": 1.4,
+   "what": "change French Guiana 1965 to 2005"
+  },
+  {
+   "value": 27.027027,
+   "what": "percent change French Guiana 1965 to 2005"
+  },
+  {
+   "value": 1.75,
+   "what": "change French Guiana 1965 to 2010"
+  },
+  {
+   "value": 33.783784,
+   "what": "percent change French Guiana 1965 to 2010"
+  },
+  {
+   "value": 1.63,
+   "what": "change French Guiana 1965 to 2015"
+  },
+  {
+   "value": 31.467181,
+   "what": "percent change French Guiana 1965 to 2015"
+  },
+  {
+   "value": 1.52,
+   "what": "change French Guiana 1965 to 2020"
+  },
+  {
+   "value": 29.343629,
+   "what": "percent change French Guiana 1965 to 2020"
+  },
+  {
+   "value": 1.15,
+   "what": "change French Guiana 1970 to 1975"
+  },
+  {
+   "value": 24.364407,
+   "what": "percent change French Guiana 1970 to 1975"
+  },
+  {
+   "value": 1.37,
+   "what": "change French Guiana 1970 to 1980"
+  },
+  {
+   "value": 29.025424,
+   "what": "percent change French Guiana 1970 to 1980"
+  },
+  {
+   "value": 1.34,
+   "what": "change French Guiana 1970 to 1985"
+  },
+  {
+   "value": 28.389831,
+   "what": "percent change French Guiana 1970 to 1985"
+  },
+  {
+   "value": 0.98,
+   "what": "change French Guiana 1970 to 1990"
+  },
+  {
+   "value": 20.762712,
+   "what": "percent change French Guiana 1970 to 1990"
+  },
+  {
+   "value": 0.96,
+   "what": "change French Guiana 1970 to 1995"
+  },
+  {
+   "value": 20.338983,
+   "what": "percent change French Guiana 1970 to 1995"
+  },
+  {
+   "value": 0.76,
+   "what": "change French Guiana 1970 to 2000"
+  },
+  {
+   "value": 16.101695,
+   "what": "percent change French Guiana 1970 to 2000"
+  },
+  {
+   "value": 0.94,
+   "what": "change French Guiana 1970 to 2005"
+  },
+  {
+   "value": 19.915254,
+   "what": "percent change French Guiana 1970 to 2005"
+  },
+  {
+   "value": 1.29,
+   "what": "change French Guiana 1970 to 2010"
+  },
+  {
+   "value": 27.330508,
+   "what": "percent change French Guiana 1970 to 2010"
+  },
+  {
+   "value": 1.17,
+   "what": "change French Guiana 1970 to 2015"
+  },
+  {
+   "value": 24.788136,
+   "what": "percent change French Guiana 1970 to 2015"
+  },
+  {
+   "value": 1.06,
+   "what": "change French Guiana 1970 to 2020"
+  },
+  {
+   "value": 22.457627,
+   "what": "percent change French Guiana 1970 to 2020"
+  },
+  {
+   "value": 0.22,
+   "what": "change French Guiana 1975 to 1980"
+  },
+  {
+   "value": 6.162465,
+   "what": "percent change French Guiana 1975 to 1980"
+  },
+  {
+   "value": 0.19,
+   "what": "change French Guiana 1975 to 1985"
+  },
+  {
+   "value": 5.322129,
+   "what": "percent change French Guiana 1975 to 1985"
+  },
+  {
+   "value": 0.17,
+   "what": "change French Guiana 1975 to 1990"
+  },
+  {
+   "value": 4.761905,
+   "what": "percent change French Guiana 1975 to 1990"
+  },
+  {
+   "value": 0.19,
+   "what": "change French Guiana 1975 to 1995"
+  },
+  {
+   "value": 5.322129,
+   "what": "percent change French Guiana 1975 to 1995"
+  },
+  {
+   "value": 0.39,
+   "what": "change French Guiana 1975 to 2000"
+  },
+  {
+   "value": 10.92437,
+   "what": "percent change French Guiana 1975 to 2000"
+  },
+  {
+   "value": 0.21,
+   "what": "change French Guiana 1975 to 2005"
+  },
+  {
+   "value": 5.882353,
+   "what": "percent change French Guiana 1975 to 2005"
+  },
+  {
+   "value": 0.14,
+   "what": "change French Guiana 1975 to 2010"
+  },
+  {
+   "value": 3.921569,
+   "what": "percent change French Guiana 1975 to 2010"
+  },
+  {
+   "value": 0.02,
+   "what": "change French Guiana 1975 to 2015"
+  },
+  {
+   "value": 0.560224,
+   "what": "percent change French Guiana 1975 to 2015"
+  },
+  {
+   "value": 0.09,
+   "what": "change French Guiana 1975 to 2020"
+  },
+  {
+   "value": 2.521008,
+   "what": "percent change French Guiana 1975 to 2020"
+  },
+  {
+   "value": 0.03,
+   "what": "change French Guiana 1980 to 1985"
+  },
+  {
+   "value": 0.895522,
+   "what": "percent change French Guiana 1980 to 1985"
+  },
+  {
+   "value": 0.39,
+   "what": "change French Guiana 1980 to 1990"
+  },
+  {
+   "value": 11.641791,
+   "what": "percent change French Guiana 1980 to 1990"
+  },
+  {
+   "value": 0.41,
+   "what": "change French Guiana 1980 to 1995"
+  },
+  {
+   "value": 12.238806,
+   "what": "percent change French Guiana 1980 to 1995"
+  },
+  {
+   "value": 0.61,
+   "what": "change French Guiana 1980 to 2000"
+  },
+  {
+   "value": 18.208955,
+   "what": "percent change French Guiana 1980 to 2000"
+  },
+  {
+   "value": 0.43,
+   "what": "change French Guiana 1980 to 2005"
+  },
+  {
+   "value": 12.835821,
+   "what": "percent change French Guiana 1980 to 2005"
+  },
+  {
+   "value": 0.08,
+   "what": "change French Guiana 1980 to 2010"
+  },
+  {
+   "value": 2.38806,
+   "what": "percent change French Guiana 1980 to 2010"
+  },
+  {
+   "value": 0.2,
+   "what": "change French Guiana 1980 to 2015"
+  },
+  {
+   "value": 5.970149,
+   "what": "percent change French Guiana 1980 to 2015"
+  },
+  {
+   "value": 0.31,
+   "what": "change French Guiana 1980 to 2020"
+  },
+  {
+   "value": 9.253731,
+   "what": "percent change French Guiana 1980 to 2020"
+  },
+  {
+   "value": 0.36,
+   "what": "change French Guiana 1985 to 1990"
+  },
+  {
+   "value": 10.650888,
+   "what": "percent change French Guiana 1985 to 1990"
+  },
+  {
+   "value": 0.38,
+   "what": "change French Guiana 1985 to 1995"
+  },
+  {
+   "value": 11.242604,
+   "what": "percent change French Guiana 1985 to 1995"
+  },
+  {
+   "value": 0.58,
+   "what": "change French Guiana 1985 to 2000"
+  },
+  {
+   "value": 17.159763,
+   "what": "percent change French Guiana 1985 to 2000"
+  },
+  {
+   "value": 0.4,
+   "what": "change French Guiana 1985 to 2005"
+  },
+  {
+   "value": 11.83432,
+   "what": "percent change French Guiana 1985 to 2005"
+  },
+  {
+   "value": 0.05,
+   "what": "change French Guiana 1985 to 2010"
+  },
+  {
+   "value": 1.47929,
+   "what": "percent change French Guiana 1985 to 2010"
+  },
+  {
+   "value": 0.17,
+   "what": "change French Guiana 1985 to 2015"
+  },
+  {
+   "value": 5.029586,
+   "what": "percent change French Guiana 1985 to 2015"
+  },
+  {
+   "value": 0.28,
+   "what": "change French Guiana 1985 to 2020"
+  },
+  {
+   "value": 8.284024,
+   "what": "percent change French Guiana 1985 to 2020"
+  },
+  {
+   "value": 0.02,
+   "what": "change French Guiana 1990 to 1995"
+  },
+  {
+   "value": 0.534759,
+   "what": "percent change French Guiana 1990 to 1995"
+  },
+  {
+   "value": 0.22,
+   "what": "change French Guiana 1990 to 2000"
+  },
+  {
+   "value": 5.882353,
+   "what": "percent change French Guiana 1990 to 2000"
+  },
+  {
+   "value": 0.04,
+   "what": "change French Guiana 1990 to 2005"
+  },
+  {
+   "value": 1.069519,
+   "what": "percent change French Guiana 1990 to 2005"
+  },
+  {
+   "value": 0.31,
+   "what": "change French Guiana 1990 to 2010"
+  },
+  {
+   "value": 8.28877,
+   "what": "percent change French Guiana 1990 to 2010"
+  },
+  {
+   "value": 0.19,
+   "what": "change French Guiana 1990 to 2015"
+  },
+  {
+   "value": 5.080214,
+   "what": "percent change French Guiana 1990 to 2015"
+  },
+  {
+   "value": 0.08,
+   "what": "change French Guiana 1990 to 2020"
+  },
+  {
+   "value": 2.139037,
+   "what": "percent change French Guiana 1990 to 2020"
+  },
+  {
+   "value": 0.2,
+   "what": "change French Guiana 1995 to 2000"
+  },
+  {
+   "value": 5.319149,
+   "what": "percent change French Guiana 1995 to 2000"
+  },
+  {
+   "value": 0.02,
+   "what": "change French Guiana 1995 to 2005"
+  },
+  {
+   "value": 0.531915,
+   "what": "percent change French Guiana 1995 to 2005"
+  },
+  {
+   "value": 0.33,
+   "what": "change French Guiana 1995 to 2010"
+  },
+  {
+   "value": 8.776596,
+   "what": "percent change French Guiana 1995 to 2010"
+  },
+  {
+   "value": 0.21,
+   "what": "change French Guiana 1995 to 2015"
+  },
+  {
+   "value": 5.585106,
+   "what": "percent change French Guiana 1995 to 2015"
+  },
+  {
+   "value": 0.1,
+   "what": "change French Guiana 1995 to 2020"
+  },
+  {
+   "value": 2.659574,
+   "what": "percent change French Guiana 1995 to 2020"
+  },
+  {
+   "value": 0.18,
+   "what": "change French Guiana 2000 to 2005"
+  },
+  {
+   "value": 4.545455,
+   "what": "percent change French Guiana 2000 to 2005"
+  },
+  {
+   "value": 0.53,
+   "what": "change French Guiana 2000 to 2010"
+  },
+  {
+   "value": 13.383838,
+   "what": "percent change French Guiana 2000 to 2010"
+  },
+  {
+   "value": 0.41,
+   "what": "change French Guiana 2000 to 2015"
+  },
+  {
+   "value": 10.353535,
+   "what": "percent change French Guiana 2000 to 2015"
+  },
+  {
+   "value": 0.3,
+   "what": "change French Guiana 2000 to 2020"
+  },
+  {
+   "value": 7.575758,
+   "what": "percent change French Guiana 2000 to 2020"
+  },
+  {
+   "value": 0.35,
+   "what": "change French Guiana 2005 to 2010"
+  },
+  {
+   "value": 9.259259,
+   "what": "percent change French Guiana 2005 to 2010"
+  },
+  {
+   "value": 0.23,
+   "what": "change French Guiana 2005 to 2015"
+  },
+  {
+   "value": 6.084656,
+   "what": "percent change French Guiana 2005 to 2015"
+  },
+  {
+   "value": 0.12,
+   "what": "change French Guiana 2005 to 2020"
+  },
+  {
+   "value": 3.174603,
+   "what": "percent change French Guiana 2005 to 2020"
+  },
+  {
+   "value": 0.12,
+   "what": "change French Guiana 2010 to 2015"
+  },
+  {
+   "value": 3.498542,
+   "what": "percent change French Guiana 2010 to 2015"
+  },
+  {
+   "value": 0.23,
+   "what": "change French Guiana 2010 to 2020"
+  },
+  {
+   "value": 6.705539,
+   "what": "percent change French Guiana 2010 to 2020"
+  },
+  {
+   "value": 0.11,
+   "what": "change French Guiana 2015 to 2020"
+  },
+  {
+   "value": 3.098592,
+   "what": "percent change French Guiana 2015 to 2020"
+  },
+  {
+   "value": 5.14,
+   "what": "change Jordan 1965 to 2020"
+  },
+  {
+   "value": 5.440833,
+   "what": "mean Jordan"
+  },
+  {
+   "value": 64.81715,
+   "what": "percent change Jordan"
+  },
+  {
+   "value": 0.25,
+   "what": "change Jordan 1965 to 1970"
+  },
+  {
+   "value": 3.152585,
+   "what": "percent change Jordan 1965 to 1970"
+  },
+  {
+   "value": 0.01,
+   "what": "change Jordan 1965 to 1975"
+  },
+  {
+   "value": 0.126103,
+   "what": "percent change Jordan 1965 to 1975"
+  },
+  {
+   "value": 0.64,
+   "what": "change Jordan 1965 to 1980"
+  },
+  {
+   "value": 8.070618,
+   "what": "percent change Jordan 1965 to 1980"
+  },
+  {
+   "value": 1.4,
+   "what": "change Jordan 1965 to 1985"
+  },
+  {
+   "value": 17.654477,
+   "what": "percent change Jordan 1965 to 1985"
+  },
+  {
+   "value": 2.39,
+   "what": "change Jordan 1965 to 1990"
+  },
+  {
+   "value": 30.138714,
+   "what": "percent change Jordan 1965 to 1990"
+  },
+  {
+   "value": 3.25,
+   "what": "change Jordan 1965 to 1995"
+  },
+  {
+   "value": 40.983607,
+   "what": "percent change Jordan 1965 to 1995"
+  },
+  {
+   "value": 4.07,
+   "what": "change Jordan 1965 to 2000"
+  },
+  {
+   "value": 51.324086,
+   "what": "percent change Jordan 1965 to 2000"
+  },
+  {
+   "value": 4.28,
+   "what": "change Jordan 1965 to 2005"
+  },
+  {
+   "value": 53.972257,
+   "what": "percent change Jordan 1965 to 2005"
+  },
+  {
+   "value": 4.15,
+   "what": "change Jordan 1965 to 2010"
+  },
+  {
+   "value": 52.332913,
+   "what": "percent change Jordan 1965 to 2010"
+  },
+  {
+   "value": 4.79,
+   "what": "change Jordan 1965 to 2015"
+  },
+  {
+   "value": 60.403531,
+   "what": "percent change Jordan 1965 to 2015"
+  },
+  {
+   "value": 5.14,
+   "what": "change Jordan 1965 to 2020"
+  },
+  {
+   "value": 64.81715,
+   "what": "percent change Jordan 1965 to 2020"
+  },
+  {
+   "value": 0.26,
+   "what": "change Jordan 1970 to 1975"
+  },
+  {
+   "value": 3.178484,
+   "what": "percent change Jordan 1970 to 1975"
+  },
+  {
+   "value": 0.89,
+   "what": "change Jordan 1970 to 1980"
+  },
+  {
+   "value": 10.880196,
+   "what": "percent change Jordan 1970 to 1980"
+  },
+  {
+   "value": 1.65,
+   "what": "change Jordan 1970 to 1985"
+  },
+  {
+   "value": 20.171149,
+   "what": "percent change Jordan 1970 to 1985"
+  },
+  {
+   "value": 2.64,
+   "what": "change Jordan 1970 to 1990"
+  },
+  {
+   "value": 32.273839,
+   "what": "percent change Jordan 1970 to 1990"
+  },
+  {
+   "value": 3.5,
+   "what": "change Jordan 1970 to 1995"
+  },
+  {
+   "value": 42.787286,
+   "what": "percent change Jordan 1970 to 1995"
+  },
+  {
+   "value": 4.32,
+   "what": "change Jordan 1970 to 2000"
+  },
+  {
+   "value": 52.811736,
+   "what": "percent change Jordan 1970 to 2000"
+  },
+  {
+   "value": 4.53,
+   "what": "change Jordan 1970 to 2005"
+  },
+  {
+   "value": 55.378973,
+   "what": "percent change Jordan 1970 to 2005"
+  },
+  {
+   "value": 4.4,
+   "what": "change Jordan 1970 to 2010"
+  },
+  {
+   "value": 53.789731,
+   "what": "percent change Jordan 1970 to 2010"
+  },
+  {
+   "value": 5.04,
+   "what": "change Jordan 1970 to 2015"
+  },
+  {
+   "value": 61.613692,
+   "what": "percent change Jordan 1970 to 2015"
+  },
+  {
+   "value": 5.39,
+   "what": "change Jordan 1970 to 2020"
+  },
+  {
+   "value": 65.892421,
+   "what": "percent change Jordan 1970 to 2020"
+  },
+  {
+   "value": 0.63,
+   "what": "change Jordan 1975 to 1980"
+  },
+  {
+   "value": 7.954545,
+   "what": "percent change Jordan 1975 to 1980"
+  },
+  {
+   "value": 1.39,
+   "what": "change Jordan 1975 to 1985"
+  },
+  {
+   "value": 17.550505,
+   "what": "percent change Jordan 1975 to 1985"
+  },
+  {
+   "value": 2.38,
+   "what": "change Jordan 1975 to 1990"
+  },
+  {
+   "value": 30.050505,
+   "what": "percent change Jordan 1975 to 1990"
+  },
+  {
+   "value": 3.24,
+   "what": "change Jordan 1975 to 1995"
+  },
+  {
+   "value": 40.909091,
+   "what": "percent change Jordan 1975 to 1995"
+  },
+  {
+   "value": 4.06,
+   "what": "change Jordan 1975 to 2000"
+  },
+  {
+   "value": 51.262626,
+   "what": "percent change Jordan 1975 to 2000"
+  },
+  {
+   "value": 4.27,
+   "what": "change Jordan 1975 to 2005"
+  },
+  {
+   "value": 53.914141,
+   "what": "percent change Jordan 1975 to 2005"
+  },
+  {
+   "value": 4.14,
+   "what": "change Jordan 1975 to 2010"
+  },
+  {
+   "value": 52.272727,
+   "what": "percent change Jordan 1975 to 2010"
+  },
+  {
+   "value": 4.78,
+   "what": "change Jordan 1975 to 2015"
+  },
+  {
+   "value": 60.353535,
+   "what": "percent change Jordan 1975 to 2015"
+  },
+  {
+   "value": 5.13,
+   "what": "change Jordan 1975 to 2020"
+  },
+  {
+   "value": 64.772727,
+   "what": "percent change Jordan 1975 to 2020"
+  },
+  {
+   "value": 0.76,
+   "what": "change Jordan 1980 to 1985"
+  },
+  {
+   "value": 10.42524,
+   "what": "percent change Jordan 1980 to 1985"
+  },
+  {
+   "value": 1.75,
+   "what": "change Jordan 1980 to 1990"
+  },
+  {
+   "value": 24.005487,
+   "what": "percent change Jordan 1980 to 1990"
+  },
+  {
+   "value": 2.61,
+   "what": "change Jordan 1980 to 1995"
+  },
+  {
+   "value": 35.802469,
+   "what": "percent change Jordan 1980 to 1995"
+  },
+  {
+   "value": 3.43,
+   "what": "change Jordan 1980 to 2000"
+  },
+  {
+   "value": 47.050754,
+   "what": "percent change Jordan 1980 to 2000"
+  },
+  {
+   "value": 3.64,
+   "what": "change Jordan 1980 to 2005"
+  },
+  {
+   "value": 49.931413,
+   "what": "percent change Jordan 1980 to 2005"
+  },
+  {
+   "value": 3.51,
+   "what": "change Jordan 1980 to 2010"
+  },
+  {
+   "value": 48.148148,
+   "what": "percent change Jordan 1980 to 2010"
+  },
+  {
+   "value": 4.15,
+   "what": "change Jordan 1980 to 2015"
+  },
+  {
+   "value": 56.927298,
+   "what": "percent change Jordan 1980 to 2015"
+  },
+  {
+   "value": 4.5,
+   "what": "change Jordan 1980 to 2020"
+  },
+  {
+   "value": 61.728395,
+   "what": "percent change Jordan 1980 to 2020"
+  },
+  {
+   "value": 0.99,
+   "what": "change Jordan 1985 to 1990"
+  },
+  {
+   "value": 15.160796,
+   "what": "percent change Jordan 1985 to 1990"
+  },
+  {
+   "value": 1.85,
+   "what": "change Jordan 1985 to 1995"
+  },
+  {
+   "value": 28.330781,
+   "what": "percent change Jordan 1985 to 1995"
+  },
+  {
+   "value": 2.67,
+   "what": "change Jordan 1985 to 2000"
+  },
+  {
+   "value": 40.888208,
+   "what": "percent change Jordan 1985 to 2000"
+  },
+  {
+   "value": 2.88,
+   "what": "change Jordan 1985 to 2005"
+  },
+  {
+   "value": 44.104135,
+   "what": "percent change Jordan 1985 to 2005"
+  },
+  {
+   "value": 2.75,
+   "what": "change Jordan 1985 to 2010"
+  },
+  {
+   "value": 42.113323,
+   "what": "percent change Jordan 1985 to 2010"
+  },
+  {
+   "value": 3.39,
+   "what": "change Jordan 1985 to 2015"
+  },
+  {
+   "value": 51.914242,
+   "what": "percent change Jordan 1985 to 2015"
+  },
+  {
+   "value": 3.74,
+   "what": "change Jordan 1985 to 2020"
+  },
+  {
+   "value": 57.274119,
+   "what": "percent change Jordan 1985 to 2020"
+  },
+  {
+   "value": 0.86,
+   "what": "change Jordan 1990 to 1995"
+  },
+  {
+   "value": 15.523466,
+   "what": "percent change Jordan 1990 to 1995"
+  },
+  {
+   "value": 1.68,
+   "what": "change Jordan 1990 to 2000"
+  },
+  {
+   "value": 30.32491,
+   "what": "percent change Jordan 1990 to 2000"
+  },
+  {
+   "value": 1.89,
+   "what": "change Jordan 1990 to 2005"
+  },
+  {
+   "value": 34.115523,
+   "what": "percent change Jordan 1990 to 2005"
+  },
+  {
+   "value": 1.76,
+   "what": "change Jordan 1990 to 2010"
+  },
+  {
+   "value": 31.768953,
+   "what": "percent change Jordan 1990 to 2010"
+  },
+  {
+   "value": 2.4,
+   "what": "change Jordan 1990 to 2015"
+  },
+  {
+   "value": 43.3213,
+   "what": "percent change Jordan 1990 to 2015"
+  },
+  {
+   "value": 2.75,
+   "what": "change Jordan 1990 to 2020"
+  },
+  {
+   "value": 49.638989,
+   "what": "percent change Jordan 1990 to 2020"
+  },
+  {
+   "value": 0.82,
+   "what": "change Jordan 1995 to 2000"
+  },
+  {
+   "value": 17.521368,
+   "what": "percent change Jordan 1995 to 2000"
+  },
+  {
+   "value": 1.03,
+   "what": "change Jordan 1995 to 2005"
+  },
+  {
+   "value": 22.008547,
+   "what": "percent change Jordan 1995 to 2005"
+  },
+  {
+   "value": 0.9,
+   "what": "change Jordan 1995 to 2010"
+  },
+  {
+   "value": 19.230769,
+   "what": "percent change Jordan 1995 to 2010"
+  },
+  {
+   "value": 1.54,
+   "what": "change Jordan 1995 to 2015"
+  },
+  {
+   "value": 32.905983,
+   "what": "percent change Jordan 1995 to 2015"
+  },
+  {
+   "value": 1.89,
+   "what": "change Jordan 1995 to 2020"
+  },
+  {
+   "value": 40.384615,
+   "what": "percent change Jordan 1995 to 2020"
+  },
+  {
+   "value": 0.21,
+   "what": "change Jordan 2000 to 2005"
+  },
+  {
+   "value": 5.440415,
+   "what": "percent change Jordan 2000 to 2005"
+  },
+  {
+   "value": 0.08,
+   "what": "change Jordan 2000 to 2010"
+  },
+  {
+   "value": 2.072539,
+   "what": "percent change Jordan 2000 to 2010"
+  },
+  {
+   "value": 0.72,
+   "what": "change Jordan 2000 to 2015"
+  },
+  {
+   "value": 18.65285,
+   "what": "percent change Jordan 2000 to 2015"
+  },
+  {
+   "value": 1.07,
+   "what": "change Jordan 2000 to 2020"
+  },
+  {
+   "value": 27.720207,
+   "what": "percent change Jordan 2000 to 2020"
+  },
+  {
+   "value": 0.13,
+   "what": "change Jordan 2005 to 2010"
+  },
+  {
+   "value": 3.561644,
+   "what": "percent change Jordan 2005 to 2010"
+  },
+  {
+   "value": 0.51,
+   "what": "change Jordan 2005 to 2015"
+  },
+  {
+   "value": 13.972603,
+   "what": "percent change Jordan 2005 to 2015"
+  },
+  {
+   "value": 0.86,
+   "what": "change Jordan 2005 to 2020"
+  },
+  {
+   "value": 23.561644,
+   "what": "percent change Jordan 2005 to 2020"
+  },
+  {
+   "value": 0.64,
+   "what": "change Jordan 2010 to 2015"
+  },
+  {
+   "value": 16.931217,
+   "what": "percent change Jordan 2010 to 2015"
+  },
+  {
+   "value": 0.99,
+   "what": "change Jordan 2010 to 2020"
+  },
+  {
+   "value": 26.190476,
+   "what": "percent change Jordan 2010 to 2020"
+  },
+  {
+   "value": 0.35,
+   "what": "change Jordan 2015 to 2020"
+  },
+  {
+   "value": 11.146497,
+   "what": "percent change Jordan 2015 to 2020"
+  },
+  {
+   "value": 2.78,
+   "what": "change Vanuatu 1965 to 2020"
+  },
+  {
+   "value": 5.04,
+   "what": "mean Vanuatu"
+  },
+  {
+   "value": 42.638037,
+   "what": "percent change Vanuatu"
+  },
+  {
+   "value": 0.17,
+   "what": "change Vanuatu 1965 to 1970"
+  },
+  {
+   "value": 2.607362,
+   "what": "percent change Vanuatu 1965 to 1970"
+  },
+  {
+   "value": 0.54,
+   "what": "change Vanuatu 1965 to 1975"
+  },
+  {
+   "value": 8.282209,
+   "what": "percent change Vanuatu 1965 to 1975"
+  },
+  {
+   "value": 0.83,
+   "what": "change Vanuatu 1965 to 1980"
+  },
+  {
+   "value": 12.730061,
+   "what": "percent change Vanuatu 1965 to 1980"
+  },
+  {
+   "value": 1.09,
+   "what": "change Vanuatu 1965 to 1985"
+  },
+  {
+   "value": 16.717791,
+   "what": "percent change Vanuatu 1965 to 1985"
+  },
+  {
+   "value": 1.35,
+   "what": "change Vanuatu 1965 to 1990"
+  },
+  {
+   "value": 20.705521,
+   "what": "percent change Vanuatu 1965 to 1990"
+  },
+  {
+   "value": 1.67,
+   "what": "change Vanuatu 1965 to 1995"
+  },
+  {
+   "value": 25.613497,
+   "what": "percent change Vanuatu 1965 to 1995"
+  },
+  {
+   "value": 1.98,
+   "what": "change Vanuatu 1965 to 2000"
+  },
+  {
+   "value": 30.368098,
+   "what": "percent change Vanuatu 1965 to 2000"
+  },
+  {
+   "value": 2.39,
+   "what": "change Vanuatu 1965 to 2005"
+  },
+  {
+   "value": 36.656442,
+   "what": "percent change Vanuatu 1965 to 2005"
+  },
+  {
+   "value": 2.39,
+   "what": "change Vanuatu 1965 to 2010"
+  },
+  {
+   "value": 36.656442,
+   "what": "percent change Vanuatu 1965 to 2010"
+  },
+  {
+   "value": 2.57,
+   "what": "change Vanuatu 1965 to 2015"
+  },
+  {
+   "value": 39.417178,
+   "what": "percent change Vanuatu 1965 to 2015"
+  },
+  {
+   "value": 2.78,
+   "what": "change Vanuatu 1965 to 2020"
+  },
+  {
+   "value": 42.638037,
+   "what": "percent change Vanuatu 1965 to 2020"
+  },
+  {
+   "value": 0.37,
+   "what": "change Vanuatu 1970 to 1975"
+  },
+  {
+   "value": 5.826772,
+   "what": "percent change Vanuatu 1970 to 1975"
+  },
+  {
+   "value": 0.66,
+   "what": "change Vanuatu 1970 to 1980"
+  },
+  {
+   "value": 10.393701,
+   "what": "percent change Vanuatu 1970 to 1980"
+  },
+  {
+   "value": 0.92,
+   "what": "change Vanuatu 1970 to 1985"
+  },
+  {
+   "value": 14.488189,
+   "what": "percent change Vanuatu 1970 to 1985"
+  },
+  {
+   "value": 1.18,
+   "what": "change Vanuatu 1970 to 1990"
+  },
+  {
+   "value": 18.582677,
+   "what": "percent change Vanuatu 1970 to 1990"
+  },
+  {
+   "value": 1.5,
+   "what": "change Vanuatu 1970 to 1995"
+  },
+  {
+   "value": 23.622047,
+   "what": "percent change Vanuatu 1970 to 1995"
+  },
+  {
+   "value": 1.81,
+   "what": "change Vanuatu 1970 to 2000"
+  },
+  {
+   "value": 28.503937,
+   "what": "percent change Vanuatu 1970 to 2000"
+  },
+  {
+   "value": 2.22,
+   "what": "change Vanuatu 1970 to 2005"
+  },
+  {
+   "value": 34.96063,
+   "what": "percent change Vanuatu 1970 to 2005"
+  },
+  {
+   "value": 2.22,
+   "what": "change Vanuatu 1970 to 2010"
+  },
+  {
+   "value": 34.96063,
+   "what": "percent change Vanuatu 1970 to 2010"
+  },
+  {
+   "value": 2.4,
+   "what": "change Vanuatu 1970 to 2015"
+  },
+  {
+   "value": 37.795276,
+   "what": "percent change Vanuatu 1970 to 2015"
+  },
+  {
+   "value": 2.61,
+   "what": "change Vanuatu 1970 to 2020"
+  },
+  {
+   "value": 41.102362,
+   "what": "percent change Vanuatu 1970 to 2020"
+  },
+  {
+   "value": 0.29,
+   "what": "change Vanuatu 1975 to 1980"
+  },
+  {
+   "value": 4.849498,
+   "what": "percent change Vanuatu 1975 to 1980"
+  },
+  {
+   "value": 0.55,
+   "what": "change Vanuatu 1975 to 1985"
+  },
+  {
+   "value": 9.197324,
+   "what": "percent change Vanuatu 1975 to 1985"
+  },
+  {
+   "value": 0.81,
+   "what": "change Vanuatu 1975 to 1990"
+  },
+  {
+   "value": 13.545151,
+   "what": "percent change Vanuatu 1975 to 1990"
+  },
+  {
+   "value": 1.13,
+   "what": "change Vanuatu 1975 to 1995"
+  },
+  {
+   "value": 18.896321,
+   "what": "percent change Vanuatu 1975 to 1995"
+  },
+  {
+   "value": 1.44,
+   "what": "change Vanuatu 1975 to 2000"
+  },
+  {
+   "value": 24.080268,
+   "what": "percent change Vanuatu 1975 to 2000"
+  },
+  {
+   "value": 1.85,
+   "what": "change Vanuatu 1975 to 2005"
+  },
+  {
+   "value": 30.936455,
+   "what": "percent change Vanuatu 1975 to 2005"
+  },
+  {
+   "value": 1.85,
+   "what": "change Vanuatu 1975 to 2010"
+  },
+  {
+   "value": 30.936455,
+   "what": "percent change Vanuatu 1975 to 2010"
+  },
+  {
+   "value": 2.03,
+   "what": "change Vanuatu 1975 to 2015"
+  },
+  {
+   "value": 33.946488,
+   "what": "percent change Vanuatu 1975 to 2015"
+  },
+  {
+   "value": 2.24,
+   "what": "change Vanuatu 1975 to 2020"
+  },
+  {
+   "value": 37.458194,
+   "what": "percent change Vanuatu 1975 to 2020"
+  },
+  {
+   "value": 0.26,
+   "what": "change Vanuatu 1980 to 1985"
+  },
+  {
+   "value": 4.56942,
+   "what": "percent change Vanuatu 1980 to 1985"
+  },
+  {
+   "value": 0.52,
+   "what": "change Vanuatu 1980 to 1990"
+  },
+  {
+   "value": 9.13884,
+   "what": "percent change Vanuatu 1980 to 1990"
+  },
+  {
+   "value": 0.84,
+   "what": "change Vanuatu 1980 to 1995"
+  },
+  {
+   "value": 14.762742,
+   "what": "percent change Vanuatu 1980 to 1995"
+  },
+  {
+   "value": 1.15,
+   "what": "change Vanuatu 1980 to 2000"
+  },
+  {
+   "value": 20.210896,
+   "what": "percent change Vanuatu 1980 to 2000"
+  },
+  {
+   "value": 1.56,
+   "what": "change Vanuatu 1980 to 2005"
+  },
+  {
+   "value": 27.41652,
+   "what": "percent change Vanuatu 1980 to 2005"
+  },
+  {
+   "value": 1.56,
+   "what": "change Vanuatu 1980 to 2010"
+  },
+  {
+   "value": 27.41652,
+   "what": "percent change Vanuatu 1980 to 2010"
+  },
+  {
+   "value": 1.74,
+   "what": "change Vanuatu 1980 to 2015"
+  },
+  {
+   "value": 30.579965,
+   "what": "percent change Vanuatu 1980 to 2015"
+  },
+  {
+   "value": 1.95,
+   "what": "change Vanuatu 1980 to 2020"
+  },
+  {
+   "value": 34.27065,
+   "what": "percent change Vanuatu 1980 to 2020"
+  },
+  {
+   "value": 0.26,
+   "what": "change Vanuatu 1985 to 1990"
+  },
+  {
+   "value": 4.788214,
+   "what": "percent change Vanuatu 1985 to 1990"
+  },
+  {
+   "value": 0.58,
+   "what": "change Vanuatu 1985 to 1995"
+  },
+  {
+   "value": 10.6814,
+   "what": "percent change Vanuatu 1985 to 1995"
+  },
+  {
+   "value": 0.89,
+   "what": "change Vanuatu 1985 to 2000"
+  },
+  {
+   "value": 16.390424,
+   "what": "percent change Vanuatu 1985 to 2000"
+  },
+  {
+   "value": 1.3,
+   "what": "change Vanuatu 1985 to 2005"
+  },
+  {
+   "value": 23.941068,
+   "what": "percent change Vanuatu 1985 to 2005"
+  },
+  {
+   "value": 1.3,
+   "what": "change Vanuatu 1985 to 2010"
+  },
+  {
+   "value": 23.941068,
+   "what": "percent change Vanuatu 1985 to 2010"
+  },
+  {
+   "value": 1.48,
+   "what": "change Vanuatu 1985 to 2015"
+  },
+  {
+   "value": 27.255985,
+   "what": "percent change Vanuatu 1985 to 2015"
+  },
+  {
+   "value": 1.69,
+   "what": "change Vanuatu 1985 to 2020"
+  },
+  {
+   "value": 31.123389,
+   "what": "percent change Vanuatu 1985 to 2020"
+  },
+  {
+   "value": 0.32,
+   "what": "change Vanuatu 1990 to 1995"
+  },
+  {
+   "value": 6.189555,
+   "what": "percent change Vanuatu 1990 to 1995"
+  },
+  {
+   "value": 0.63,
+   "what": "change Vanuatu 1990 to 2000"
+  },
+  {
+   "value": 12.185687,
+   "what": "percent change Vanuatu 1990 to 2000"
+  },
+  {
+   "value": 1.04,
+   "what": "change Vanuatu 1990 to 2005"
+  },
+  {
+   "value": 20.116054,
+   "what": "percent change Vanuatu 1990 to 2005"
+  },
+  {
+   "value": 1.04,
+   "what": "change Vanuatu 1990 to 2010"
+  },
+  {
+   "value": 20.116054,
+   "what": "percent change Vanuatu 1990 to 2010"
+  },
+  {
+   "value": 1.22,
+   "what": "change Vanuatu 1990 to 2015"
+  },
+  {
+   "value": 23.597679,
+   "what": "percent change Vanuatu 1990 to 2015"
+  },
+  {
+   "value": 1.43,
+   "what": "change Vanuatu 1990 to 2020"
+  },
+  {
+   "value": 27.659574,
+   "what": "percent change Vanuatu 1990 to 2020"
+  },
+  {
+   "value": 0.31,
+   "what": "change Vanuatu 1995 to 2000"
+  },
+  {
+   "value": 6.391753,
+   "what": "percent change Vanuatu 1995 to 2000"
+  },
+  {
+   "value": 0.72,
+   "what": "change Vanuatu 1995 to 2005"
+  },
+  {
+   "value": 14.845361,
+   "what": "percent change Vanuatu 1995 to 2005"
+  },
+  {
+   "value": 0.72,
+   "what": "change Vanuatu 1995 to 2010"
+  },
+  {
+   "value": 14.845361,
+   "what": "percent change Vanuatu 1995 to 2010"
+  },
+  {
+   "value": 0.9,
+   "what": "change Vanuatu 1995 to 2015"
+  },
+  {
+   "value": 18.556701,
+   "what": "percent change Vanuatu 1995 to 2015"
+  },
+  {
+   "value": 1.11,
+   "what": "change Vanuatu 1995 to 2020"
+  },
+  {
+   "value": 22.886598,
+   "what": "percent change Vanuatu 1995 to 2020"
+  },
+  {
+   "value": 0.41,
+   "what": "change Vanuatu 2000 to 2005"
+  },
+  {
+   "value": 9.030837,
+   "what": "percent change Vanuatu 2000 to 2005"
+  },
+  {
+   "value": 0.41,
+   "what": "change Vanuatu 2000 to 2010"
+  },
+  {
+   "value": 9.030837,
+   "what": "percent change Vanuatu 2000 to 2010"
+  },
+  {
+   "value": 0.59,
+   "what": "change Vanuatu 2000 to 2015"
+  },
+  {
+   "value": 12.995595,
+   "what": "percent change Vanuatu 2000 to 2015"
+  },
+  {
+   "value": 0.8,
+   "what": "change Vanuatu 2000 to 2020"
+  },
+  {
+   "value": 17.621145,
+   "what": "percent change Vanuatu 2000 to 2020"
+  },
+  {
+   "value": 0.0,
+   "what": "change Vanuatu 2005 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Vanuatu 2005 to 2010"
+  },
+  {
+   "value": 0.18,
+   "what": "change Vanuatu 2005 to 2015"
+  },
+  {
+   "value": 4.358354,
+   "what": "percent change Vanuatu 2005 to 2015"
+  },
+  {
+   "value": 0.39,
+   "what": "change Vanuatu 2005 to 2020"
+  },
+  {
+   "value": 9.443099,
+   "what": "percent change Vanuatu 2005 to 2020"
+  },
+  {
+   "value": 0.18,
+   "what": "change Vanuatu 2010 to 2015"
+  },
+  {
+   "value": 4.358354,
+   "what": "percent change Vanuatu 2010 to 2015"
+  },
+  {
+   "value": 0.39,
+   "what": "change Vanuatu 2010 to 2020"
+  },
+  {
+   "value": 9.443099,
+   "what": "percent change Vanuatu 2010 to 2020"
+  },
+  {
+   "value": 0.21,
+   "what": "change Vanuatu 2015 to 2020"
+  },
+  {
+   "value": 5.316456,
+   "what": "percent change Vanuatu 2015 to 2020"
+  },
+  {
+   "value": 1.05,
+   "what": "difference Colombia: 1965 vs 1970"
+  },
+  {
+   "value": 1.198864,
+   "what": "ratio Colombia: 1965 / 1970"
+  },
+  {
+   "value": 0.834123,
+   "what": "ratio Colombia: 1970 / 1965"
+  },
+  {
+   "value": 1.93,
+   "what": "difference Colombia: 1965 vs 1975"
+  },
+  {
+   "value": 1.438636,
+   "what": "ratio Colombia: 1965 / 1975"
+  },
+  {
+   "value": 0.695103,
+   "what": "ratio Colombia: 1975 / 1965"
+  },
+  {
+   "value": 2.53,
+   "what": "difference Colombia: 1965 vs 1980"
+  },
+  {
+   "value": 1.665789,
+   "what": "ratio Colombia: 1965 / 1980"
+  },
+  {
+   "value": 0.600316,
+   "what": "ratio Colombia: 1980 / 1965"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Colombia: 1965 vs 1985"
+  },
+  {
+   "value": 1.959752,
+   "what": "ratio Colombia: 1965 / 1985"
+  },
+  {
+   "value": 0.510269,
+   "what": "ratio Colombia: 1985 / 1965"
+  },
+  {
+   "value": 3.33,
+   "what": "difference Colombia: 1965 vs 1990"
+  },
+  {
+   "value": 2.11,
+   "what": "ratio Colombia: 1965 / 1990"
+  },
+  {
+   "value": 0.473934,
+   "what": "ratio Colombia: 1990 / 1965"
+  },
+  {
+   "value": 3.48,
+   "what": "difference Colombia: 1965 vs 1995"
+  },
+  {
+   "value": 2.221053,
+   "what": "ratio Colombia: 1965 / 1995"
+  },
+  {
+   "value": 0.450237,
+   "what": "ratio Colombia: 1995 / 1965"
+  },
+  {
+   "value": 3.76,
+   "what": "difference Colombia: 1965 vs 2000"
+  },
+  {
+   "value": 2.463035,
+   "what": "ratio Colombia: 1965 / 2000"
+  },
+  {
+   "value": 0.406003,
+   "what": "ratio Colombia: 2000 / 1965"
+  },
+  {
+   "value": 4.02,
+   "what": "difference Colombia: 1965 vs 2005"
+  },
+  {
+   "value": 2.74026,
+   "what": "ratio Colombia: 1965 / 2005"
+  },
+  {
+   "value": 0.364929,
+   "what": "ratio Colombia: 2005 / 1965"
+  },
+  {
+   "value": 4.32,
+   "what": "difference Colombia: 1965 vs 2010"
+  },
+  {
+   "value": 3.149254,
+   "what": "ratio Colombia: 1965 / 2010"
+  },
+  {
+   "value": 0.317536,
+   "what": "ratio Colombia: 2010 / 1965"
+  },
+  {
+   "value": 4.56,
+   "what": "difference Colombia: 1965 vs 2015"
+  },
+  {
+   "value": 3.576271,
+   "what": "ratio Colombia: 1965 / 2015"
+  },
+  {
+   "value": 0.279621,
+   "what": "ratio Colombia: 2015 / 1965"
+  },
+  {
+   "value": 4.64,
+   "what": "difference Colombia: 1965 vs 2020"
+  },
+  {
+   "value": 3.745562,
+   "what": "ratio Colombia: 1965 / 2020"
+  },
+  {
+   "value": 0.266983,
+   "what": "ratio Colombia: 2020 / 1965"
+  },
+  {
+   "value": 0.88,
+   "what": "difference Colombia: 1970 vs 1975"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Colombia: 1970 / 1975"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Colombia: 1975 / 1970"
+  },
+  {
+   "value": 1.48,
+   "what": "difference Colombia: 1970 vs 1980"
+  },
+  {
+   "value": 1.389474,
+   "what": "ratio Colombia: 1970 / 1980"
+  },
+  {
+   "value": 0.719697,
+   "what": "ratio Colombia: 1980 / 1970"
+  },
+  {
+   "value": 2.05,
+   "what": "difference Colombia: 1970 vs 1985"
+  },
+  {
+   "value": 1.634675,
+   "what": "ratio Colombia: 1970 / 1985"
+  },
+  {
+   "value": 0.611742,
+   "what": "ratio Colombia: 1985 / 1970"
+  },
+  {
+   "value": 2.28,
+   "what": "difference Colombia: 1970 vs 1990"
+  },
+  {
+   "value": 1.76,
+   "what": "ratio Colombia: 1970 / 1990"
+  },
+  {
+   "value": 0.568182,
+   "what": "ratio Colombia: 1990 / 1970"
+  },
+  {
+   "value": 2.43,
+   "what": "difference Colombia: 1970 vs 1995"
+  },
+  {
+   "value": 1.852632,
+   "what": "ratio Colombia: 1970 / 1995"
+  },
+  {
+   "value": 0.539773,
+   "what": "ratio Colombia: 1995 / 1970"
+  },
+  {
+   "value": 2.71,
+   "what": "difference Colombia: 1970 vs 2000"
+  },
+  {
+   "value": 2.054475,
+   "what": "ratio Colombia: 1970 / 2000"
+  },
+  {
+   "value": 0.486742,
+   "what": "ratio Colombia: 2000 / 1970"
+  },
+  {
+   "value": 2.97,
+   "what": "difference Colombia: 1970 vs 2005"
+  },
+  {
+   "value": 2.285714,
+   "what": "ratio Colombia: 1970 / 2005"
+  },
+  {
+   "value": 0.4375,
+   "what": "ratio Colombia: 2005 / 1970"
+  },
+  {
+   "value": 3.27,
+   "what": "difference Colombia: 1970 vs 2010"
+  },
+  {
+   "value": 2.626866,
+   "what": "ratio Colombia: 1970 / 2010"
+  },
+  {
+   "value": 0.380682,
+   "what": "ratio Colombia: 2010 / 1970"
+  },
+  {
+   "value": 3.51,
+   "what": "difference Colombia: 1970 vs 2015"
+  },
+  {
+   "value": 2.983051,
+   "what": "ratio Colombia: 1970 / 2015"
+  },
+  {
+   "value": 0.335227,
+   "what": "ratio Colombia: 2015 / 1970"
+  },
+  {
+   "value": 3.59,
+   "what": "difference Colombia: 1970 vs 2020"
+  },
+  {
+   "value": 3.12426,
+   "what": "ratio Colombia: 1970 / 2020"
+  },
+  {
+   "value": 0.320076,
+   "what": "ratio Colombia: 2020 / 1970"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Colombia: 1975 vs 1980"
+  },
+  {
+   "value": 1.157895,
+   "what": "ratio Colombia: 1975 / 1980"
+  },
+  {
+   "value": 0.863636,
+   "what": "ratio Colombia: 1980 / 1975"
+  },
+  {
+   "value": 1.17,
+   "what": "difference Colombia: 1975 vs 1985"
+  },
+  {
+   "value": 1.362229,
+   "what": "ratio Colombia: 1975 / 1985"
+  },
+  {
+   "value": 0.734091,
+   "what": "ratio Colombia: 1985 / 1975"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Colombia: 1975 vs 1990"
+  },
+  {
+   "value": 1.466667,
+   "what": "ratio Colombia: 1975 / 1990"
+  },
+  {
+   "value": 0.681818,
+   "what": "ratio Colombia: 1990 / 1975"
+  },
+  {
+   "value": 1.55,
+   "what": "difference Colombia: 1975 vs 1995"
+  },
+  {
+   "value": 1.54386,
+   "what": "ratio Colombia: 1975 / 1995"
+  },
+  {
+   "value": 0.647727,
+   "what": "ratio Colombia: 1995 / 1975"
+  },
+  {
+   "value": 1.83,
+   "what": "difference Colombia: 1975 vs 2000"
+  },
+  {
+   "value": 1.712062,
+   "what": "ratio Colombia: 1975 / 2000"
+  },
+  {
+   "value": 0.584091,
+   "what": "ratio Colombia: 2000 / 1975"
+  },
+  {
+   "value": 2.09,
+   "what": "difference Colombia: 1975 vs 2005"
+  },
+  {
+   "value": 1.904762,
+   "what": "ratio Colombia: 1975 / 2005"
+  },
+  {
+   "value": 0.525,
+   "what": "ratio Colombia: 2005 / 1975"
+  },
+  {
+   "value": 2.39,
+   "what": "difference Colombia: 1975 vs 2010"
+  },
+  {
+   "value": 2.189055,
+   "what": "ratio Colombia: 1975 / 2010"
+  },
+  {
+   "value": 0.456818,
+   "what": "ratio Colombia: 2010 / 1975"
+  },
+  {
+   "value": 2.63,
+   "what": "difference Colombia: 1975 vs 2015"
+  },
+  {
+   "value": 2.485876,
+   "what": "ratio Colombia: 1975 / 2015"
+  },
+  {
+   "value": 0.402273,
+   "what": "ratio Colombia: 2015 / 1975"
+  },
+  {
+   "value": 2.71,
+   "what": "difference Colombia: 1975 vs 2020"
+  },
+  {
+   "value": 2.60355,
+   "what": "ratio Colombia: 1975 / 2020"
+  },
+  {
+   "value": 0.384091,
+   "what": "ratio Colombia: 2020 / 1975"
+  },
+  {
+   "value": 0.57,
+   "what": "difference Colombia: 1980 vs 1985"
+  },
+  {
+   "value": 1.176471,
+   "what": "ratio Colombia: 1980 / 1985"
+  },
+  {
+   "value": 0.85,
+   "what": "ratio Colombia: 1985 / 1980"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Colombia: 1980 vs 1990"
+  },
+  {
+   "value": 1.266667,
+   "what": "ratio Colombia: 1980 / 1990"
+  },
+  {
+   "value": 0.789474,
+   "what": "ratio Colombia: 1990 / 1980"
+  },
+  {
+   "value": 0.95,
+   "what": "difference Colombia: 1980 vs 1995"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Colombia: 1980 / 1995"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Colombia: 1995 / 1980"
+  },
+  {
+   "value": 1.23,
+   "what": "difference Colombia: 1980 vs 2000"
+  },
+  {
+   "value": 1.478599,
+   "what": "ratio Colombia: 1980 / 2000"
+  },
+  {
+   "value": 0.676316,
+   "what": "ratio Colombia: 2000 / 1980"
+  },
+  {
+   "value": 1.49,
+   "what": "difference Colombia: 1980 vs 2005"
+  },
+  {
+   "value": 1.645022,
+   "what": "ratio Colombia: 1980 / 2005"
+  },
+  {
+   "value": 0.607895,
+   "what": "ratio Colombia: 2005 / 1980"
+  },
+  {
+   "value": 1.79,
+   "what": "difference Colombia: 1980 vs 2010"
+  },
+  {
+   "value": 1.890547,
+   "what": "ratio Colombia: 1980 / 2010"
+  },
+  {
+   "value": 0.528947,
+   "what": "ratio Colombia: 2010 / 1980"
+  },
+  {
+   "value": 2.03,
+   "what": "difference Colombia: 1980 vs 2015"
+  },
+  {
+   "value": 2.146893,
+   "what": "ratio Colombia: 1980 / 2015"
+  },
+  {
+   "value": 0.465789,
+   "what": "ratio Colombia: 2015 / 1980"
+  },
+  {
+   "value": 2.11,
+   "what": "difference Colombia: 1980 vs 2020"
+  },
+  {
+   "value": 2.248521,
+   "what": "ratio Colombia: 1980 / 2020"
+  },
+  {
+   "value": 0.444737,
+   "what": "ratio Colombia: 2020 / 1980"
+  },
+  {
+   "value": 0.23,
+   "what": "difference Colombia: 1985 vs 1990"
+  },
+  {
+   "value": 1.076667,
+   "what": "ratio Colombia: 1985 / 1990"
+  },
+  {
+   "value": 0.928793,
+   "what": "ratio Colombia: 1990 / 1985"
+  },
+  {
+   "value": 0.38,
+   "what": "difference Colombia: 1985 vs 1995"
+  },
+  {
+   "value": 1.133333,
+   "what": "ratio Colombia: 1985 / 1995"
+  },
+  {
+   "value": 0.882353,
+   "what": "ratio Colombia: 1995 / 1985"
+  },
+  {
+   "value": 0.66,
+   "what": "difference Colombia: 1985 vs 2000"
+  },
+  {
+   "value": 1.256809,
+   "what": "ratio Colombia: 1985 / 2000"
+  },
+  {
+   "value": 0.795666,
+   "what": "ratio Colombia: 2000 / 1985"
+  },
+  {
+   "value": 0.92,
+   "what": "difference Colombia: 1985 vs 2005"
+  },
+  {
+   "value": 1.398268,
+   "what": "ratio Colombia: 1985 / 2005"
+  },
+  {
+   "value": 0.71517,
+   "what": "ratio Colombia: 2005 / 1985"
+  },
+  {
+   "value": 1.22,
+   "what": "difference Colombia: 1985 vs 2010"
+  },
+  {
+   "value": 1.606965,
+   "what": "ratio Colombia: 1985 / 2010"
+  },
+  {
+   "value": 0.622291,
+   "what": "ratio Colombia: 2010 / 1985"
+  },
+  {
+   "value": 1.46,
+   "what": "difference Colombia: 1985 vs 2015"
+  },
+  {
+   "value": 1.824859,
+   "what": "ratio Colombia: 1985 / 2015"
+  },
+  {
+   "value": 0.547988,
+   "what": "ratio Colombia: 2015 / 1985"
+  },
+  {
+   "value": 1.54,
+   "what": "difference Colombia: 1985 vs 2020"
+  },
+  {
+   "value": 1.911243,
+   "what": "ratio Colombia: 1985 / 2020"
+  },
+  {
+   "value": 0.52322,
+   "what": "ratio Colombia: 2020 / 1985"
+  },
+  {
+   "value": 0.15,
+   "what": "difference Colombia: 1990 vs 1995"
+  },
+  {
+   "value": 1.052632,
+   "what": "ratio Colombia: 1990 / 1995"
+  },
+  {
+   "value": 0.95,
+   "what": "ratio Colombia: 1995 / 1990"
+  },
+  {
+   "value": 0.43,
+   "what": "difference Colombia: 1990 vs 2000"
+  },
+  {
+   "value": 1.167315,
+   "what": "ratio Colombia: 1990 / 2000"
+  },
+  {
+   "value": 0.856667,
+   "what": "ratio Colombia: 2000 / 1990"
+  },
+  {
+   "value": 0.69,
+   "what": "difference Colombia: 1990 vs 2005"
+  },
+  {
+   "value": 1.298701,
+   "what": "ratio Colombia: 1990 / 2005"
+  },
+  {
+   "value": 0.77,
+   "what": "ratio Colombia: 2005 / 1990"
+  },
+  {
+   "value": 0.99,
+   "what": "difference Colombia: 1990 vs 2010"
+  },
+  {
+   "value": 1.492537,
+   "what": "ratio Colombia: 1990 / 2010"
+  },
+  {
+   "value": 0.67,
+   "what": "ratio Colombia: 2010 / 1990"
+  },
+  {
+   "value": 1.23,
+   "what": "difference Colombia: 1990 vs 2015"
+  },
+  {
+   "value": 1.694915,
+   "what": "ratio Colombia: 1990 / 2015"
+  },
+  {
+   "value": 0.59,
+   "what": "ratio Colombia: 2015 / 1990"
+  },
+  {
+   "value": 1.31,
+   "what": "difference Colombia: 1990 vs 2020"
+  },
+  {
+   "value": 1.775148,
+   "what": "ratio Colombia: 1990 / 2020"
+  },
+  {
+   "value": 0.563333,
+   "what": "ratio Colombia: 2020 / 1990"
+  },
+  {
+   "value": 0.28,
+   "what": "difference Colombia: 1995 vs 2000"
+  },
+  {
+   "value": 1.108949,
+   "what": "ratio Colombia: 1995 / 2000"
+  },
+  {
+   "value": 0.901754,
+   "what": "ratio Colombia: 2000 / 1995"
+  },
+  {
+   "value": 0.54,
+   "what": "difference Colombia: 1995 vs 2005"
+  },
+  {
+   "value": 1.233766,
+   "what": "ratio Colombia: 1995 / 2005"
+  },
+  {
+   "value": 0.810526,
+   "what": "ratio Colombia: 2005 / 1995"
+  },
+  {
+   "value": 0.84,
+   "what": "difference Colombia: 1995 vs 2010"
+  },
+  {
+   "value": 1.41791,
+   "what": "ratio Colombia: 1995 / 2010"
+  },
+  {
+   "value": 0.705263,
+   "what": "ratio Colombia: 2010 / 1995"
+  },
+  {
+   "value": 1.08,
+   "what": "difference Colombia: 1995 vs 2015"
+  },
+  {
+   "value": 1.610169,
+   "what": "ratio Colombia: 1995 / 2015"
+  },
+  {
+   "value": 0.621053,
+   "what": "ratio Colombia: 2015 / 1995"
+  },
+  {
+   "value": 1.16,
+   "what": "difference Colombia: 1995 vs 2020"
+  },
+  {
+   "value": 1.686391,
+   "what": "ratio Colombia: 1995 / 2020"
+  },
+  {
+   "value": 0.592982,
+   "what": "ratio Colombia: 2020 / 1995"
+  },
+  {
+   "value": 0.26,
+   "what": "difference Colombia: 2000 vs 2005"
+  },
+  {
+   "value": 1.112554,
+   "what": "ratio Colombia: 2000 / 2005"
+  },
+  {
+   "value": 0.898833,
+   "what": "ratio Colombia: 2005 / 2000"
+  },
+  {
+   "value": 0.56,
+   "what": "difference Colombia: 2000 vs 2010"
+  },
+  {
+   "value": 1.278607,
+   "what": "ratio Colombia: 2000 / 2010"
+  },
+  {
+   "value": 0.782101,
+   "what": "ratio Colombia: 2010 / 2000"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Colombia: 2000 vs 2015"
+  },
+  {
+   "value": 1.451977,
+   "what": "ratio Colombia: 2000 / 2015"
+  },
+  {
+   "value": 0.688716,
+   "what": "ratio Colombia: 2015 / 2000"
+  },
+  {
+   "value": 0.88,
+   "what": "difference Colombia: 2000 vs 2020"
+  },
+  {
+   "value": 1.52071,
+   "what": "ratio Colombia: 2000 / 2020"
+  },
+  {
+   "value": 0.657588,
+   "what": "ratio Colombia: 2020 / 2000"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Colombia: 2005 vs 2010"
+  },
+  {
+   "value": 1.149254,
+   "what": "ratio Colombia: 2005 / 2010"
+  },
+  {
+   "value": 0.87013,
+   "what": "ratio Colombia: 2010 / 2005"
+  },
+  {
+   "value": 0.54,
+   "what": "difference Colombia: 2005 vs 2015"
+  },
+  {
+   "value": 1.305085,
+   "what": "ratio Colombia: 2005 / 2015"
+  },
+  {
+   "value": 0.766234,
+   "what": "ratio Colombia: 2015 / 2005"
+  },
+  {
+   "value": 0.62,
+   "what": "difference Colombia: 2005 vs 2020"
+  },
+  {
+   "value": 1.366864,
+   "what": "ratio Colombia: 2005 / 2020"
+  },
+  {
+   "value": 0.731602,
+   "what": "ratio Colombia: 2020 / 2005"
+  },
+  {
+   "value": 0.24,
+   "what": "difference Colombia: 2010 vs 2015"
+  },
+  {
+   "value": 1.135593,
+   "what": "ratio Colombia: 2010 / 2015"
+  },
+  {
+   "value": 0.880597,
+   "what": "ratio Colombia: 2015 / 2010"
+  },
+  {
+   "value": 0.32,
+   "what": "difference Colombia: 2010 vs 2020"
+  },
+  {
+   "value": 1.189349,
+   "what": "ratio Colombia: 2010 / 2020"
+  },
+  {
+   "value": 0.840796,
+   "what": "ratio Colombia: 2020 / 2010"
+  },
+  {
+   "value": 0.08,
+   "what": "difference Colombia: 2015 vs 2020"
+  },
+  {
+   "value": 1.047337,
+   "what": "ratio Colombia: 2015 / 2020"
+  },
+  {
+   "value": 0.954802,
+   "what": "ratio Colombia: 2020 / 2015"
+  },
+  {
+   "value": 0.46,
+   "what": "difference French Guiana: 1965 vs 1970"
+  },
+  {
+   "value": 1.097458,
+   "what": "ratio French Guiana: 1965 / 1970"
+  },
+  {
+   "value": 0.911197,
+   "what": "ratio French Guiana: 1970 / 1965"
+  },
+  {
+   "value": 1.61,
+   "what": "difference French Guiana: 1965 vs 1975"
+  },
+  {
+   "value": 1.45098,
+   "what": "ratio French Guiana: 1965 / 1975"
+  },
+  {
+   "value": 0.689189,
+   "what": "ratio French Guiana: 1975 / 1965"
+  },
+  {
+   "value": 1.83,
+   "what": "difference French Guiana: 1965 vs 1980"
+  },
+  {
+   "value": 1.546269,
+   "what": "ratio French Guiana: 1965 / 1980"
+  },
+  {
+   "value": 0.646718,
+   "what": "ratio French Guiana: 1980 / 1965"
+  },
+  {
+   "value": 1.8,
+   "what": "difference French Guiana: 1965 vs 1985"
+  },
+  {
+   "value": 1.532544,
+   "what": "ratio French Guiana: 1965 / 1985"
+  },
+  {
+   "value": 0.65251,
+   "what": "ratio French Guiana: 1985 / 1965"
+  },
+  {
+   "value": 1.44,
+   "what": "difference French Guiana: 1965 vs 1990"
+  },
+  {
+   "value": 1.385027,
+   "what": "ratio French Guiana: 1965 / 1990"
+  },
+  {
+   "value": 0.722008,
+   "what": "ratio French Guiana: 1990 / 1965"
+  },
+  {
+   "value": 1.42,
+   "what": "difference French Guiana: 1965 vs 1995"
+  },
+  {
+   "value": 1.37766,
+   "what": "ratio French Guiana: 1965 / 1995"
+  },
+  {
+   "value": 0.725869,
+   "what": "ratio French Guiana: 1995 / 1965"
+  },
+  {
+   "value": 1.22,
+   "what": "difference French Guiana: 1965 vs 2000"
+  },
+  {
+   "value": 1.308081,
+   "what": "ratio French Guiana: 1965 / 2000"
+  },
+  {
+   "value": 0.764479,
+   "what": "ratio French Guiana: 2000 / 1965"
+  },
+  {
+   "value": 1.4,
+   "what": "difference French Guiana: 1965 vs 2005"
+  },
+  {
+   "value": 1.37037,
+   "what": "ratio French Guiana: 1965 / 2005"
+  },
+  {
+   "value": 0.72973,
+   "what": "ratio French Guiana: 2005 / 1965"
+  },
+  {
+   "value": 1.75,
+   "what": "difference French Guiana: 1965 vs 2010"
+  },
+  {
+   "value": 1.510204,
+   "what": "ratio French Guiana: 1965 / 2010"
+  },
+  {
+   "value": 0.662162,
+   "what": "ratio French Guiana: 2010 / 1965"
+  },
+  {
+   "value": 1.63,
+   "what": "difference French Guiana: 1965 vs 2015"
+  },
+  {
+   "value": 1.459155,
+   "what": "ratio French Guiana: 1965 / 2015"
+  },
+  {
+   "value": 0.685328,
+   "what": "ratio French Guiana: 2015 / 1965"
+  },
+  {
+   "value": 1.52,
+   "what": "difference French Guiana: 1965 vs 2020"
+  },
+  {
+   "value": 1.415301,
+   "what": "ratio French Guiana: 1965 / 2020"
+  },
+  {
+   "value": 0.706564,
+   "what": "ratio French Guiana: 2020 / 1965"
+  },
+  {
+   "value": 1.15,
+   "what": "difference French Guiana: 1970 vs 1975"
+  },
+  {
+   "value": 1.322129,
+   "what": "ratio French Guiana: 1970 / 1975"
+  },
+  {
+   "value": 0.756356,
+   "what": "ratio French Guiana: 1975 / 1970"
+  },
+  {
+   "value": 1.37,
+   "what": "difference French Guiana: 1970 vs 1980"
+  },
+  {
+   "value": 1.408955,
+   "what": "ratio French Guiana: 1970 / 1980"
+  },
+  {
+   "value": 0.709746,
+   "what": "ratio French Guiana: 1980 / 1970"
+  },
+  {
+   "value": 1.34,
+   "what": "difference French Guiana: 1970 vs 1985"
+  },
+  {
+   "value": 1.39645,
+   "what": "ratio French Guiana: 1970 / 1985"
+  },
+  {
+   "value": 0.716102,
+   "what": "ratio French Guiana: 1985 / 1970"
+  },
+  {
+   "value": 0.98,
+   "what": "difference French Guiana: 1970 vs 1990"
+  },
+  {
+   "value": 1.262032,
+   "what": "ratio French Guiana: 1970 / 1990"
+  },
+  {
+   "value": 0.792373,
+   "what": "ratio French Guiana: 1990 / 1970"
+  },
+  {
+   "value": 0.96,
+   "what": "difference French Guiana: 1970 vs 1995"
+  },
+  {
+   "value": 1.255319,
+   "what": "ratio French Guiana: 1970 / 1995"
+  },
+  {
+   "value": 0.79661,
+   "what": "ratio French Guiana: 1995 / 1970"
+  },
+  {
+   "value": 0.76,
+   "what": "difference French Guiana: 1970 vs 2000"
+  },
+  {
+   "value": 1.191919,
+   "what": "ratio French Guiana: 1970 / 2000"
+  },
+  {
+   "value": 0.838983,
+   "what": "ratio French Guiana: 2000 / 1970"
+  },
+  {
+   "value": 0.94,
+   "what": "difference French Guiana: 1970 vs 2005"
+  },
+  {
+   "value": 1.248677,
+   "what": "ratio French Guiana: 1970 / 2005"
+  },
+  {
+   "value": 0.800847,
+   "what": "ratio French Guiana: 2005 / 1970"
+  },
+  {
+   "value": 1.29,
+   "what": "difference French Guiana: 1970 vs 2010"
+  },
+  {
+   "value": 1.376093,
+   "what": "ratio French Guiana: 1970 / 2010"
+  },
+  {
+   "value": 0.726695,
+   "what": "ratio French Guiana: 2010 / 1970"
+  },
+  {
+   "value": 1.17,
+   "what": "difference French Guiana: 1970 vs 2015"
+  },
+  {
+   "value": 1.329577,
+   "what": "ratio French Guiana: 1970 / 2015"
+  },
+  {
+   "value": 0.752119,
+   "what": "ratio French Guiana: 2015 / 1970"
+  },
+  {
+   "value": 1.06,
+   "what": "difference French Guiana: 1970 vs 2020"
+  },
+  {
+   "value": 1.289617,
+   "what": "ratio French Guiana: 1970 / 2020"
+  },
+  {
+   "value": 0.775424,
+   "what": "ratio French Guiana: 2020 / 1970"
+  },
+  {
+   "value": 0.22,
+   "what": "difference French Guiana: 1975 vs 1980"
+  },
+  {
+   "value": 1.065672,
+   "what": "ratio French Guiana: 1975 / 1980"
+  },
+  {
+   "value": 0.938375,
+   "what": "ratio French Guiana: 1980 / 1975"
+  },
+  {
+   "value": 0.19,
+   "what": "difference French Guiana: 1975 vs 1985"
+  },
+  {
+   "value": 1.056213,
+   "what": "ratio French Guiana: 1975 / 1985"
+  },
+  {
+   "value": 0.946779,
+   "what": "ratio French Guiana: 1985 / 1975"
+  },
+  {
+   "value": 0.17,
+   "what": "difference French Guiana: 1975 vs 1990"
+  },
+  {
+   "value": 0.954545,
+   "what": "ratio French Guiana: 1975 / 1990"
+  },
+  {
+   "value": 1.047619,
+   "what": "ratio French Guiana: 1990 / 1975"
+  },
+  {
+   "value": 0.19,
+   "what": "difference French Guiana: 1975 vs 1995"
+  },
+  {
+   "value": 0.949468,
+   "what": "ratio French Guiana: 1975 / 1995"
+  },
+  {
+   "value": 1.053221,
+   "what": "ratio French Guiana: 1995 / 1975"
+  },
+  {
+   "value": 0.39,
+   "what": "difference French Guiana: 1975 vs 2000"
+  },
+  {
+   "value": 0.901515,
+   "what": "ratio French Guiana: 1975 / 2000"
+  },
+  {
+   "value": 1.109244,
+   "what": "ratio French Guiana: 2000 / 1975"
+  },
+  {
+   "value": 0.21,
+   "what": "difference French Guiana: 1975 vs 2005"
+  },
+  {
+   "value": 0.944444,
+   "what": "ratio French Guiana: 1975 / 2005"
+  },
+  {
+   "value": 1.058824,
+   "what": "ratio French Guiana: 2005 / 1975"
+  },
+  {
+   "value": 0.14,
+   "what": "difference French Guiana: 1975 vs 2010"
+  },
+  {
+   "value": 1.040816,
+   "what": "ratio French Guiana: 1975 / 2010"
+  },
+  {
+   "value": 0.960784,
+   "what": "ratio French Guiana: 2010 / 1975"
+  },
+  {
+   "value": 0.02,
+   "what": "difference French Guiana: 1975 vs 2015"
+  },
+  {
+   "value": 1.005634,
+   "what": "ratio French Guiana: 1975 / 2015"
+  },
+  {
+   "value": 0.994398,
+   "what": "ratio French Guiana: 2015 / 1975"
+  },
+  {
+   "value": 0.09,
+   "what": "difference French Guiana: 1975 vs 2020"
+  },
+  {
+   "value": 0.97541,
+   "what": "ratio French Guiana: 1975 / 2020"
+  },
+  {
+   "value": 1.02521,
+   "what": "ratio French Guiana: 2020 / 1975"
+  },
+  {
+   "value": 0.03,
+   "what": "difference French Guiana: 1980 vs 1985"
+  },
+  {
+   "value": 0.991124,
+   "what": "ratio French Guiana: 1980 / 1985"
+  },
+  {
+   "value": 1.008955,
+   "what": "ratio French Guiana: 1985 / 1980"
+  },
+  {
+   "value": 0.39,
+   "what": "difference French Guiana: 1980 vs 1990"
+  },
+  {
+   "value": 0.895722,
+   "what": "ratio French Guiana: 1980 / 1990"
+  },
+  {
+   "value": 1.116418,
+   "what": "ratio French Guiana: 1990 / 1980"
+  },
+  {
+   "value": 0.41,
+   "what": "difference French Guiana: 1980 vs 1995"
+  },
+  {
+   "value": 0.890957,
+   "what": "ratio French Guiana: 1980 / 1995"
+  },
+  {
+   "value": 1.122388,
+   "what": "ratio French Guiana: 1995 / 1980"
+  },
+  {
+   "value": 0.61,
+   "what": "difference French Guiana: 1980 vs 2000"
+  },
+  {
+   "value": 0.84596,
+   "what": "ratio French Guiana: 1980 / 2000"
+  },
+  {
+   "value": 1.18209,
+   "what": "ratio French Guiana: 2000 / 1980"
+  },
+  {
+   "value": 0.43,
+   "what": "difference French Guiana: 1980 vs 2005"
+  },
+  {
+   "value": 0.886243,
+   "what": "ratio French Guiana: 1980 / 2005"
+  },
+  {
+   "value": 1.128358,
+   "what": "ratio French Guiana: 2005 / 1980"
+  },
+  {
+   "value": 0.08,
+   "what": "difference French Guiana: 1980 vs 2010"
+  },
+  {
+   "value": 0.976676,
+   "what": "ratio French Guiana: 1980 / 2010"
+  },
+  {
+   "value": 1.023881,
+   "what": "ratio French Guiana: 2010 / 1980"
+  },
+  {
+   "value": 0.2,
+   "what": "difference French Guiana: 1980 vs 2015"
+  },
+  {
+   "value": 0.943662,
+   "what": "ratio French Guiana: 1980 / 2015"
+  },
+  {
+   "value": 1.059701,
+   "what": "ratio French Guiana: 2015 / 1980"
+  },
+  {
+   "value": 0.31,
+   "what": "difference French Guiana: 1980 vs 2020"
+  },
+  {
+   "value": 0.915301,
+   "what": "ratio French Guiana: 1980 / 2020"
+  },
+  {
+   "value": 1.092537,
+   "what": "ratio French Guiana: 2020 / 1980"
+  },
+  {
+   "value": 0.36,
+   "what": "difference French Guiana: 1985 vs 1990"
+  },
+  {
+   "value": 0.903743,
+   "what": "ratio French Guiana: 1985 / 1990"
+  },
+  {
+   "value": 1.106509,
+   "what": "ratio French Guiana: 1990 / 1985"
+  },
+  {
+   "value": 0.38,
+   "what": "difference French Guiana: 1985 vs 1995"
+  },
+  {
+   "value": 0.898936,
+   "what": "ratio French Guiana: 1985 / 1995"
+  },
+  {
+   "value": 1.112426,
+   "what": "ratio French Guiana: 1995 / 1985"
+  },
+  {
+   "value": 0.58,
+   "what": "difference French Guiana: 1985 vs 2000"
+  },
+  {
+   "value": 0.853535,
+   "what": "ratio French Guiana: 1985 / 2000"
+  },
+  {
+   "value": 1.171598,
+   "what": "ratio French Guiana: 2000 / 1985"
+  },
+  {
+   "value": 0.4,
+   "what": "difference French Guiana: 1985 vs 2005"
+  },
+  {
+   "value": 0.89418,
+   "what": "ratio French Guiana: 1985 / 2005"
+  },
+  {
+   "value": 1.118343,
+   "what": "ratio French Guiana: 2005 / 1985"
+  },
+  {
+   "value": 0.05,
+   "what": "difference French Guiana: 1985 vs 2010"
+  },
+  {
+   "value": 0.985423,
+   "what": "ratio French Guiana: 1985 / 2010"
+  },
+  {
+   "value": 1.014793,
+   "what": "ratio French Guiana: 2010 / 1985"
+  },
+  {
+   "value": 0.17,
+   "what": "difference French Guiana: 1985 vs 2015"
+  },
+  {
+   "value": 0.952113,
+   "what": "ratio French Guiana: 1985 / 2015"
+  },
+  {
+   "value": 1.050296,
+   "what": "ratio French Guiana: 2015 / 1985"
+  },
+  {
+   "value": 0.28,
+   "what": "difference French Guiana: 1985 vs 2020"
+  },
+  {
+   "value": 0.923497,
+   "what": "ratio French Guiana: 1985 / 2020"
+  },
+  {
+   "value": 1.08284,
+   "what": "ratio French Guiana: 2020 / 1985"
+  },
+  {
+   "value": 0.02,
+   "what": "difference French Guiana: 1990 vs 1995"
+  },
+  {
+   "value": 0.994681,
+   "what": "ratio French Guiana: 1990 / 1995"
+  },
+  {
+   "value": 1.005348,
+   "what": "ratio French Guiana: 1995 / 1990"
+  },
+  {
+   "value": 0.22,
+   "what": "difference French Guiana: 1990 vs 2000"
+  },
+  {
+   "value": 0.944444,
+   "what": "ratio French Guiana: 1990 / 2000"
+  },
+  {
+   "value": 1.058824,
+   "what": "ratio French Guiana: 2000 / 1990"
+  },
+  {
+   "value": 0.04,
+   "what": "difference French Guiana: 1990 vs 2005"
+  },
+  {
+   "value": 0.989418,
+   "what": "ratio French Guiana: 1990 / 2005"
+  },
+  {
+   "value": 1.010695,
+   "what": "ratio French Guiana: 2005 / 1990"
+  },
+  {
+   "value": 0.31,
+   "what": "difference French Guiana: 1990 vs 2010"
+  },
+  {
+   "value": 1.090379,
+   "what": "ratio French Guiana: 1990 / 2010"
+  },
+  {
+   "value": 0.917112,
+   "what": "ratio French Guiana: 2010 / 1990"
+  },
+  {
+   "value": 0.19,
+   "what": "difference French Guiana: 1990 vs 2015"
+  },
+  {
+   "value": 1.053521,
+   "what": "ratio French Guiana: 1990 / 2015"
+  },
+  {
+   "value": 0.949198,
+   "what": "ratio French Guiana: 2015 / 1990"
+  },
+  {
+   "value": 0.08,
+   "what": "difference French Guiana: 1990 vs 2020"
+  },
+  {
+   "value": 1.021858,
+   "what": "ratio French Guiana: 1990 / 2020"
+  },
+  {
+   "value": 0.97861,
+   "what": "ratio French Guiana: 2020 / 1990"
+  },
+  {
+   "value": 0.2,
+   "what": "difference French Guiana: 1995 vs 2000"
+  },
+  {
+   "value": 0.949495,
+   "what": "ratio French Guiana: 1995 / 2000"
+  },
+  {
+   "value": 1.053191,
+   "what": "ratio French Guiana: 2000 / 1995"
+  },
+  {
+   "value": 0.02,
+   "what": "difference French Guiana: 1995 vs 2005"
+  },
+  {
+   "value": 0.994709,
+   "what": "ratio French Guiana: 1995 / 2005"
+  },
+  {
+   "value": 1.005319,
+   "what": "ratio French Guiana: 2005 / 1995"
+  },
+  {
+   "value": 0.33,
+   "what": "difference French Guiana: 1995 vs 2010"
+  },
+  {
+   "value": 1.09621,
+   "what": "ratio French Guiana: 1995 / 2010"
+  },
+  {
+   "value": 0.912234,
+   "what": "ratio French Guiana: 2010 / 1995"
+  },
+  {
+   "value": 0.21,
+   "what": "difference French Guiana: 1995 vs 2015"
+  },
+  {
+   "value": 1.059155,
+   "what": "ratio French Guiana: 1995 / 2015"
+  },
+  {
+   "value": 0.944149,
+   "what": "ratio French Guiana: 2015 / 1995"
+  },
+  {
+   "value": 0.1,
+   "what": "difference French Guiana: 1995 vs 2020"
+  },
+  {
+   "value": 1.027322,
+   "what": "ratio French Guiana: 1995 / 2020"
+  },
+  {
+   "value": 0.973404,
+   "what": "ratio French Guiana: 2020 / 1995"
+  },
+  {
+   "value": 0.18,
+   "what": "difference French Guiana: 2000 vs 2005"
+  },
+  {
+   "value": 1.047619,
+   "what": "ratio French Guiana: 2000 / 2005"
+  },
+  {
+   "value": 0.954545,
+   "what": "ratio French Guiana: 2005 / 2000"
+  },
+  {
+   "value": 0.53,
+   "what": "difference French Guiana: 2000 vs 2010"
+  },
+  {
+   "value": 1.154519,
+   "what": "ratio French Guiana: 2000 / 2010"
+  },
+  {
+   "value": 0.866162,
+   "what": "ratio French Guiana: 2010 / 2000"
+  },
+  {
+   "value": 0.41,
+   "what": "difference French Guiana: 2000 vs 2015"
+  },
+  {
+   "value": 1.115493,
+   "what": "ratio French Guiana: 2000 / 2015"
+  },
+  {
+   "value": 0.896465,
+   "what": "ratio French Guiana: 2015 / 2000"
+  },
+  {
+   "value": 0.3,
+   "what": "difference French Guiana: 2000 vs 2020"
+  },
+  {
+   "value": 1.081967,
+   "what": "ratio French Guiana: 2000 / 2020"
+  },
+  {
+   "value": 0.924242,
+   "what": "ratio French Guiana: 2020 / 2000"
+  },
+  {
+   "value": 0.35,
+   "what": "difference French Guiana: 2005 vs 2010"
+  },
+  {
+   "value": 1.102041,
+   "what": "ratio French Guiana: 2005 / 2010"
+  },
+  {
+   "value": 0.907407,
+   "what": "ratio French Guiana: 2010 / 2005"
+  },
+  {
+   "value": 0.23,
+   "what": "difference French Guiana: 2005 vs 2015"
+  },
+  {
+   "value": 1.064789,
+   "what": "ratio French Guiana: 2005 / 2015"
+  },
+  {
+   "value": 0.939153,
+   "what": "ratio French Guiana: 2015 / 2005"
+  },
+  {
+   "value": 0.12,
+   "what": "difference French Guiana: 2005 vs 2020"
+  },
+  {
+   "value": 1.032787,
+   "what": "ratio French Guiana: 2005 / 2020"
+  },
+  {
+   "value": 0.968254,
+   "what": "ratio French Guiana: 2020 / 2005"
+  },
+  {
+   "value": 0.12,
+   "what": "difference French Guiana: 2010 vs 2015"
+  },
+  {
+   "value": 0.966197,
+   "what": "ratio French Guiana: 2010 / 2015"
+  },
+  {
+   "value": 1.034985,
+   "what": "ratio French Guiana: 2015 / 2010"
+  },
+  {
+   "value": 0.23,
+   "what": "difference French Guiana: 2010 vs 2020"
+  },
+  {
+   "value": 0.937158,
+   "what": "ratio French Guiana: 2010 / 2020"
+  },
+  {
+   "value": 1.067055,
+   "what": "ratio French Guiana: 2020 / 2010"
+  },
+  {
+   "value": 0.11,
+   "what": "difference French Guiana: 2015 vs 2020"
+  },
+  {
+   "value": 0.969945,
+   "what": "ratio French Guiana: 2015 / 2020"
+  },
+  {
+   "value": 1.030986,
+   "what": "ratio French Guiana: 2020 / 2015"
+  },
+  {
+   "value": 0.25,
+   "what": "difference Jordan: 1965 vs 1970"
+  },
+  {
+   "value": 0.969438,
+   "what": "ratio Jordan: 1965 / 1970"
+  },
+  {
+   "value": 1.031526,
+   "what": "ratio Jordan: 1970 / 1965"
+  },
+  {
+   "value": 0.01,
+   "what": "difference Jordan: 1965 vs 1975"
+  },
+  {
+   "value": 1.001263,
+   "what": "ratio Jordan: 1965 / 1975"
+  },
+  {
+   "value": 0.998739,
+   "what": "ratio Jordan: 1975 / 1965"
+  },
+  {
+   "value": 0.64,
+   "what": "difference Jordan: 1965 vs 1980"
+  },
+  {
+   "value": 1.087791,
+   "what": "ratio Jordan: 1965 / 1980"
+  },
+  {
+   "value": 0.919294,
+   "what": "ratio Jordan: 1980 / 1965"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Jordan: 1965 vs 1985"
+  },
+  {
+   "value": 1.214395,
+   "what": "ratio Jordan: 1965 / 1985"
+  },
+  {
+   "value": 0.823455,
+   "what": "ratio Jordan: 1985 / 1965"
+  },
+  {
+   "value": 2.39,
+   "what": "difference Jordan: 1965 vs 1990"
+  },
+  {
+   "value": 1.431408,
+   "what": "ratio Jordan: 1965 / 1990"
+  },
+  {
+   "value": 0.698613,
+   "what": "ratio Jordan: 1990 / 1965"
+  },
+  {
+   "value": 3.25,
+   "what": "difference Jordan: 1965 vs 1995"
+  },
+  {
+   "value": 1.694444,
+   "what": "ratio Jordan: 1965 / 1995"
+  },
+  {
+   "value": 0.590164,
+   "what": "ratio Jordan: 1995 / 1965"
+  },
+  {
+   "value": 4.07,
+   "what": "difference Jordan: 1965 vs 2000"
+  },
+  {
+   "value": 2.054404,
+   "what": "ratio Jordan: 1965 / 2000"
+  },
+  {
+   "value": 0.486759,
+   "what": "ratio Jordan: 2000 / 1965"
+  },
+  {
+   "value": 4.28,
+   "what": "difference Jordan: 1965 vs 2005"
+  },
+  {
+   "value": 2.172603,
+   "what": "ratio Jordan: 1965 / 2005"
+  },
+  {
+   "value": 0.460277,
+   "what": "ratio Jordan: 2005 / 1965"
+  },
+  {
+   "value": 4.15,
+   "what": "difference Jordan: 1965 vs 2010"
+  },
+  {
+   "value": 2.097884,
+   "what": "ratio Jordan: 1965 / 2010"
+  },
+  {
+   "value": 0.476671,
+   "what": "ratio Jordan: 2010 / 1965"
+  },
+  {
+   "value": 4.79,
+   "what": "difference Jordan: 1965 vs 2015"
+  },
+  {
+   "value": 2.525478,
+   "what": "ratio Jordan: 1965 / 2015"
+  },
+  {
+   "value": 0.395965,
+   "what": "ratio Jordan: 2015 / 1965"
+  },
+  {
+   "value": 5.14,
+   "what": "difference Jordan: 1965 vs 2020"
+  },
+  {
+   "value": 2.842294,
+   "what": "ratio Jordan: 1965 / 2020"
+  },
+  {
+   "value": 0.351828,
+   "what": "ratio Jordan: 2020 / 1965"
+  },
+  {
+   "value": 0.26,
+   "what": "difference Jordan: 1970 vs 1975"
+  },
+  {
+   "value": 1.032828,
+   "what": "ratio Jordan: 1970 / 1975"
+  },
+  {
+   "value": 0.968215,
+   "what": "ratio Jordan: 1975 / 1970"
+  },
+  {
+   "value": 0.89,
+   "what": "difference Jordan: 1970 vs 1980"
+  },
+  {
+   "value": 1.122085,
+   "what": "ratio Jordan: 1970 / 1980"
+  },
+  {
+   "value": 0.891198,
+   "what": "ratio Jordan: 1980 / 1970"
+  },
+  {
+   "value": 1.65,
+   "what": "difference Jordan: 1970 vs 1985"
+  },
+  {
+   "value": 1.25268,
+   "what": "ratio Jordan: 1970 / 1985"
+  },
+  {
+   "value": 0.798289,
+   "what": "ratio Jordan: 1985 / 1970"
+  },
+  {
+   "value": 2.64,
+   "what": "difference Jordan: 1970 vs 1990"
+  },
+  {
+   "value": 1.476534,
+   "what": "ratio Jordan: 1970 / 1990"
+  },
+  {
+   "value": 0.677262,
+   "what": "ratio Jordan: 1990 / 1970"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Jordan: 1970 vs 1995"
+  },
+  {
+   "value": 1.747863,
+   "what": "ratio Jordan: 1970 / 1995"
+  },
+  {
+   "value": 0.572127,
+   "what": "ratio Jordan: 1995 / 1970"
+  },
+  {
+   "value": 4.32,
+   "what": "difference Jordan: 1970 vs 2000"
+  },
+  {
+   "value": 2.119171,
+   "what": "ratio Jordan: 1970 / 2000"
+  },
+  {
+   "value": 0.471883,
+   "what": "ratio Jordan: 2000 / 1970"
+  },
+  {
+   "value": 4.53,
+   "what": "difference Jordan: 1970 vs 2005"
+  },
+  {
+   "value": 2.241096,
+   "what": "ratio Jordan: 1970 / 2005"
+  },
+  {
+   "value": 0.44621,
+   "what": "ratio Jordan: 2005 / 1970"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Jordan: 1970 vs 2010"
+  },
+  {
+   "value": 2.164021,
+   "what": "ratio Jordan: 1970 / 2010"
+  },
+  {
+   "value": 0.462103,
+   "what": "ratio Jordan: 2010 / 1970"
+  },
+  {
+   "value": 5.04,
+   "what": "difference Jordan: 1970 vs 2015"
+  },
+  {
+   "value": 2.605096,
+   "what": "ratio Jordan: 1970 / 2015"
+  },
+  {
+   "value": 0.383863,
+   "what": "ratio Jordan: 2015 / 1970"
+  },
+  {
+   "value": 5.39,
+   "what": "difference Jordan: 1970 vs 2020"
+  },
+  {
+   "value": 2.9319,
+   "what": "ratio Jordan: 1970 / 2020"
+  },
+  {
+   "value": 0.341076,
+   "what": "ratio Jordan: 2020 / 1970"
+  },
+  {
+   "value": 0.63,
+   "what": "difference Jordan: 1975 vs 1980"
+  },
+  {
+   "value": 1.08642,
+   "what": "ratio Jordan: 1975 / 1980"
+  },
+  {
+   "value": 0.920455,
+   "what": "ratio Jordan: 1980 / 1975"
+  },
+  {
+   "value": 1.39,
+   "what": "difference Jordan: 1975 vs 1985"
+  },
+  {
+   "value": 1.212864,
+   "what": "ratio Jordan: 1975 / 1985"
+  },
+  {
+   "value": 0.824495,
+   "what": "ratio Jordan: 1985 / 1975"
+  },
+  {
+   "value": 2.38,
+   "what": "difference Jordan: 1975 vs 1990"
+  },
+  {
+   "value": 1.429603,
+   "what": "ratio Jordan: 1975 / 1990"
+  },
+  {
+   "value": 0.699495,
+   "what": "ratio Jordan: 1990 / 1975"
+  },
+  {
+   "value": 3.24,
+   "what": "difference Jordan: 1975 vs 1995"
+  },
+  {
+   "value": 1.692308,
+   "what": "ratio Jordan: 1975 / 1995"
+  },
+  {
+   "value": 0.590909,
+   "what": "ratio Jordan: 1995 / 1975"
+  },
+  {
+   "value": 4.06,
+   "what": "difference Jordan: 1975 vs 2000"
+  },
+  {
+   "value": 2.051813,
+   "what": "ratio Jordan: 1975 / 2000"
+  },
+  {
+   "value": 0.487374,
+   "what": "ratio Jordan: 2000 / 1975"
+  },
+  {
+   "value": 4.27,
+   "what": "difference Jordan: 1975 vs 2005"
+  },
+  {
+   "value": 2.169863,
+   "what": "ratio Jordan: 1975 / 2005"
+  },
+  {
+   "value": 0.460859,
+   "what": "ratio Jordan: 2005 / 1975"
+  },
+  {
+   "value": 4.14,
+   "what": "difference Jordan: 1975 vs 2010"
+  },
+  {
+   "value": 2.095238,
+   "what": "ratio Jordan: 1975 / 2010"
+  },
+  {
+   "value": 0.477273,
+   "what": "ratio Jordan: 2010 / 1975"
+  },
+  {
+   "value": 4.78,
+   "what": "difference Jordan: 1975 vs 2015"
+  },
+  {
+   "value": 2.522293,
+   "what": "ratio Jordan: 1975 / 2015"
+  },
+  {
+   "value": 0.396465,
+   "what": "ratio Jordan: 2015 / 1975"
+  },
+  {
+   "value": 5.13,
+   "what": "difference Jordan: 1975 vs 2020"
+  },
+  {
+   "value": 2.83871,
+   "what": "ratio Jordan: 1975 / 2020"
+  },
+  {
+   "value": 0.352273,
+   "what": "ratio Jordan: 2020 / 1975"
+  },
+  {
+   "value": 0.76,
+   "what": "difference Jordan: 1980 vs 1985"
+  },
+  {
+   "value": 1.116386,
+   "what": "ratio Jordan: 1980 / 1985"
+  },
+  {
+   "value": 0.895748,
+   "what": "ratio Jordan: 1985 / 1980"
+  },
+  {
+   "value": 1.75,
+   "what": "difference Jordan: 1980 vs 1990"
+  },
+  {
+   "value": 1.315884,
+   "what": "ratio Jordan: 1980 / 1990"
+  },
+  {
+   "value": 0.759945,
+   "what": "ratio Jordan: 1990 / 1980"
+  },
+  {
+   "value": 2.61,
+   "what": "difference Jordan: 1980 vs 1995"
+  },
+  {
+   "value": 1.557692,
+   "what": "ratio Jordan: 1980 / 1995"
+  },
+  {
+   "value": 0.641975,
+   "what": "ratio Jordan: 1995 / 1980"
+  },
+  {
+   "value": 3.43,
+   "what": "difference Jordan: 1980 vs 2000"
+  },
+  {
+   "value": 1.888601,
+   "what": "ratio Jordan: 1980 / 2000"
+  },
+  {
+   "value": 0.529492,
+   "what": "ratio Jordan: 2000 / 1980"
+  },
+  {
+   "value": 3.64,
+   "what": "difference Jordan: 1980 vs 2005"
+  },
+  {
+   "value": 1.99726,
+   "what": "ratio Jordan: 1980 / 2005"
+  },
+  {
+   "value": 0.500686,
+   "what": "ratio Jordan: 2005 / 1980"
+  },
+  {
+   "value": 3.51,
+   "what": "difference Jordan: 1980 vs 2010"
+  },
+  {
+   "value": 1.928571,
+   "what": "ratio Jordan: 1980 / 2010"
+  },
+  {
+   "value": 0.518519,
+   "what": "ratio Jordan: 2010 / 1980"
+  },
+  {
+   "value": 4.15,
+   "what": "difference Jordan: 1980 vs 2015"
+  },
+  {
+   "value": 2.321656,
+   "what": "ratio Jordan: 1980 / 2015"
+  },
+  {
+   "value": 0.430727,
+   "what": "ratio Jordan: 2015 / 1980"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Jordan: 1980 vs 2020"
+  },
+  {
+   "value": 2.612903,
+   "what": "ratio Jordan: 1980 / 2020"
+  },
+  {
+   "value": 0.382716,
+   "what": "ratio Jordan: 2020 / 1980"
+  },
+  {
+   "value": 0.99,
+   "what": "difference Jordan: 1985 vs 1990"
+  },
+  {
+   "value": 1.1787,
+   "what": "ratio Jordan: 1985 / 1990"
+  },
+  {
+   "value": 0.848392,
+   "what": "ratio Jordan: 1990 / 1985"
+  },
+  {
+   "value": 1.85,
+   "what": "difference Jordan: 1985 vs 1995"
+  },
+  {
+   "value": 1.395299,
+   "what": "ratio Jordan: 1985 / 1995"
+  },
+  {
+   "value": 0.716692,
+   "what": "ratio Jordan: 1995 / 1985"
+  },
+  {
+   "value": 2.67,
+   "what": "difference Jordan: 1985 vs 2000"
+  },
+  {
+   "value": 1.69171,
+   "what": "ratio Jordan: 1985 / 2000"
+  },
+  {
+   "value": 0.591118,
+   "what": "ratio Jordan: 2000 / 1985"
+  },
+  {
+   "value": 2.88,
+   "what": "difference Jordan: 1985 vs 2005"
+  },
+  {
+   "value": 1.789041,
+   "what": "ratio Jordan: 1985 / 2005"
+  },
+  {
+   "value": 0.558959,
+   "what": "ratio Jordan: 2005 / 1985"
+  },
+  {
+   "value": 2.75,
+   "what": "difference Jordan: 1985 vs 2010"
+  },
+  {
+   "value": 1.727513,
+   "what": "ratio Jordan: 1985 / 2010"
+  },
+  {
+   "value": 0.578867,
+   "what": "ratio Jordan: 2010 / 1985"
+  },
+  {
+   "value": 3.39,
+   "what": "difference Jordan: 1985 vs 2015"
+  },
+  {
+   "value": 2.079618,
+   "what": "ratio Jordan: 1985 / 2015"
+  },
+  {
+   "value": 0.480858,
+   "what": "ratio Jordan: 2015 / 1985"
+  },
+  {
+   "value": 3.74,
+   "what": "difference Jordan: 1985 vs 2020"
+  },
+  {
+   "value": 2.340502,
+   "what": "ratio Jordan: 1985 / 2020"
+  },
+  {
+   "value": 0.427259,
+   "what": "ratio Jordan: 2020 / 1985"
+  },
+  {
+   "value": 0.86,
+   "what": "difference Jordan: 1990 vs 1995"
+  },
+  {
+   "value": 1.183761,
+   "what": "ratio Jordan: 1990 / 1995"
+  },
+  {
+   "value": 0.844765,
+   "what": "ratio Jordan: 1995 / 1990"
+  },
+  {
+   "value": 1.68,
+   "what": "difference Jordan: 1990 vs 2000"
+  },
+  {
+   "value": 1.435233,
+   "what": "ratio Jordan: 1990 / 2000"
+  },
+  {
+   "value": 0.696751,
+   "what": "ratio Jordan: 2000 / 1990"
+  },
+  {
+   "value": 1.89,
+   "what": "difference Jordan: 1990 vs 2005"
+  },
+  {
+   "value": 1.517808,
+   "what": "ratio Jordan: 1990 / 2005"
+  },
+  {
+   "value": 0.658845,
+   "what": "ratio Jordan: 2005 / 1990"
+  },
+  {
+   "value": 1.76,
+   "what": "difference Jordan: 1990 vs 2010"
+  },
+  {
+   "value": 1.465608,
+   "what": "ratio Jordan: 1990 / 2010"
+  },
+  {
+   "value": 0.68231,
+   "what": "ratio Jordan: 2010 / 1990"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Jordan: 1990 vs 2015"
+  },
+  {
+   "value": 1.764331,
+   "what": "ratio Jordan: 1990 / 2015"
+  },
+  {
+   "value": 0.566787,
+   "what": "ratio Jordan: 2015 / 1990"
+  },
+  {
+   "value": 2.75,
+   "what": "difference Jordan: 1990 vs 2020"
+  },
+  {
+   "value": 1.985663,
+   "what": "ratio Jordan: 1990 / 2020"
+  },
+  {
+   "value": 0.50361,
+   "what": "ratio Jordan: 2020 / 1990"
+  },
+  {
+   "value": 0.82,
+   "what": "difference Jordan: 1995 vs 2000"
+  },
+  {
+   "value": 1.212435,
+   "what": "ratio Jordan: 1995 / 2000"
+  },
+  {
+   "value": 0.824786,
+   "what": "ratio Jordan: 2000 / 1995"
+  },
+  {
+   "value": 1.03,
+   "what": "difference Jordan: 1995 vs 2005"
+  },
+  {
+   "value": 1.282192,
+   "what": "ratio Jordan: 1995 / 2005"
+  },
+  {
+   "value": 0.779915,
+   "what": "ratio Jordan: 2005 / 1995"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Jordan: 1995 vs 2010"
+  },
+  {
+   "value": 1.238095,
+   "what": "ratio Jordan: 1995 / 2010"
+  },
+  {
+   "value": 0.807692,
+   "what": "ratio Jordan: 2010 / 1995"
+  },
+  {
+   "value": 1.54,
+   "what": "difference Jordan: 1995 vs 2015"
+  },
+  {
+   "value": 1.490446,
+   "what": "ratio Jordan: 1995 / 2015"
+  },
+  {
+   "value": 0.67094,
+   "what": "ratio Jordan: 2015 / 1995"
+  },
+  {
+   "value": 1.89,
+   "what": "difference Jordan: 1995 vs 2020"
+  },
+  {
+   "value": 1.677419,
+   "what": "ratio Jordan: 1995 / 2020"
+  },
+  {
+   "value": 0.596154,
+   "what": "ratio Jordan: 2020 / 1995"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Jordan: 2000 vs 2005"
+  },
+  {
+   "value": 1.057534,
+   "what": "ratio Jordan: 2000 / 2005"
+  },
+  {
+   "value": 0.945596,
+   "what": "ratio Jordan: 2005 / 2000"
+  },
+  {
+   "value": 0.08,
+   "what": "difference Jordan: 2000 vs 2010"
+  },
+  {
+   "value": 1.021164,
+   "what": "ratio Jordan: 2000 / 2010"
+  },
+  {
+   "value": 0.979275,
+   "what": "ratio Jordan: 2010 / 2000"
+  },
+  {
+   "value": 0.72,
+   "what": "difference Jordan: 2000 vs 2015"
+  },
+  {
+   "value": 1.229299,
+   "what": "ratio Jordan: 2000 / 2015"
+  },
+  {
+   "value": 0.813472,
+   "what": "ratio Jordan: 2015 / 2000"
+  },
+  {
+   "value": 1.07,
+   "what": "difference Jordan: 2000 vs 2020"
+  },
+  {
+   "value": 1.383513,
+   "what": "ratio Jordan: 2000 / 2020"
+  },
+  {
+   "value": 0.722798,
+   "what": "ratio Jordan: 2020 / 2000"
+  },
+  {
+   "value": 0.13,
+   "what": "difference Jordan: 2005 vs 2010"
+  },
+  {
+   "value": 0.965608,
+   "what": "ratio Jordan: 2005 / 2010"
+  },
+  {
+   "value": 1.035616,
+   "what": "ratio Jordan: 2010 / 2005"
+  },
+  {
+   "value": 0.51,
+   "what": "difference Jordan: 2005 vs 2015"
+  },
+  {
+   "value": 1.16242,
+   "what": "ratio Jordan: 2005 / 2015"
+  },
+  {
+   "value": 0.860274,
+   "what": "ratio Jordan: 2015 / 2005"
+  },
+  {
+   "value": 0.86,
+   "what": "difference Jordan: 2005 vs 2020"
+  },
+  {
+   "value": 1.308244,
+   "what": "ratio Jordan: 2005 / 2020"
+  },
+  {
+   "value": 0.764384,
+   "what": "ratio Jordan: 2020 / 2005"
+  },
+  {
+   "value": 0.64,
+   "what": "difference Jordan: 2010 vs 2015"
+  },
+  {
+   "value": 1.203822,
+   "what": "ratio Jordan: 2010 / 2015"
+  },
+  {
+   "value": 0.830688,
+   "what": "ratio Jordan: 2015 / 2010"
+  },
+  {
+   "value": 0.99,
+   "what": "difference Jordan: 2010 vs 2020"
+  },
+  {
+   "value": 1.354839,
+   "what": "ratio Jordan: 2010 / 2020"
+  },
+  {
+   "value": 0.738095,
+   "what": "ratio Jordan: 2020 / 2010"
+  },
+  {
+   "value": 0.35,
+   "what": "difference Jordan: 2015 vs 2020"
+  },
+  {
+   "value": 1.125448,
+   "what": "ratio Jordan: 2015 / 2020"
+  },
+  {
+   "value": 0.888535,
+   "what": "ratio Jordan: 2020 / 2015"
+  },
+  {
+   "value": 0.17,
+   "what": "difference Vanuatu: 1965 vs 1970"
+  },
+  {
+   "value": 1.026772,
+   "what": "ratio Vanuatu: 1965 / 1970"
+  },
+  {
+   "value": 0.973926,
+   "what": "ratio Vanuatu: 1970 / 1965"
+  },
+  {
+   "value": 0.54,
+   "what": "difference Vanuatu: 1965 vs 1975"
+  },
+  {
+   "value": 1.090301,
+   "what": "ratio Vanuatu: 1965 / 1975"
+  },
+  {
+   "value": 0.917178,
+   "what": "ratio Vanuatu: 1975 / 1965"
+  },
+  {
+   "value": 0.83,
+   "what": "difference Vanuatu: 1965 vs 1980"
+  },
+  {
+   "value": 1.14587,
+   "what": "ratio Vanuatu: 1965 / 1980"
+  },
+  {
+   "value": 0.872699,
+   "what": "ratio Vanuatu: 1980 / 1965"
+  },
+  {
+   "value": 1.09,
+   "what": "difference Vanuatu: 1965 vs 1985"
+  },
+  {
+   "value": 1.200737,
+   "what": "ratio Vanuatu: 1965 / 1985"
+  },
+  {
+   "value": 0.832822,
+   "what": "ratio Vanuatu: 1985 / 1965"
+  },
+  {
+   "value": 1.35,
+   "what": "difference Vanuatu: 1965 vs 1990"
+  },
+  {
+   "value": 1.261122,
+   "what": "ratio Vanuatu: 1965 / 1990"
+  },
+  {
+   "value": 0.792945,
+   "what": "ratio Vanuatu: 1990 / 1965"
+  },
+  {
+   "value": 1.67,
+   "what": "difference Vanuatu: 1965 vs 1995"
+  },
+  {
+   "value": 1.34433,
+   "what": "ratio Vanuatu: 1965 / 1995"
+  },
+  {
+   "value": 0.743865,
+   "what": "ratio Vanuatu: 1995 / 1965"
+  },
+  {
+   "value": 1.98,
+   "what": "difference Vanuatu: 1965 vs 2000"
+  },
+  {
+   "value": 1.436123,
+   "what": "ratio Vanuatu: 1965 / 2000"
+  },
+  {
+   "value": 0.696319,
+   "what": "ratio Vanuatu: 2000 / 1965"
+  },
+  {
+   "value": 2.39,
+   "what": "difference Vanuatu: 1965 vs 2005"
+  },
+  {
+   "value": 1.578692,
+   "what": "ratio Vanuatu: 1965 / 2005"
+  },
+  {
+   "value": 0.633436,
+   "what": "ratio Vanuatu: 2005 / 1965"
+  },
+  {
+   "value": 2.39,
+   "what": "difference Vanuatu: 1965 vs 2010"
+  },
+  {
+   "value": 1.578692,
+   "what": "ratio Vanuatu: 1965 / 2010"
+  },
+  {
+   "value": 0.633436,
+   "what": "ratio Vanuatu: 2010 / 1965"
+  },
+  {
+   "value": 2.57,
+   "what": "difference Vanuatu: 1965 vs 2015"
+  },
+  {
+   "value": 1.650633,
+   "what": "ratio Vanuatu: 1965 / 2015"
+  },
+  {
+   "value": 0.605828,
+   "what": "ratio Vanuatu: 2015 / 1965"
+  },
+  {
+   "value": 2.78,
+   "what": "difference Vanuatu: 1965 vs 2020"
+  },
+  {
+   "value": 1.743316,
+   "what": "ratio Vanuatu: 1965 / 2020"
+  },
+  {
+   "value": 0.57362,
+   "what": "ratio Vanuatu: 2020 / 1965"
+  },
+  {
+   "value": 0.37,
+   "what": "difference Vanuatu: 1970 vs 1975"
+  },
+  {
+   "value": 1.061873,
+   "what": "ratio Vanuatu: 1970 / 1975"
+  },
+  {
+   "value": 0.941732,
+   "what": "ratio Vanuatu: 1975 / 1970"
+  },
+  {
+   "value": 0.66,
+   "what": "difference Vanuatu: 1970 vs 1980"
+  },
+  {
+   "value": 1.115993,
+   "what": "ratio Vanuatu: 1970 / 1980"
+  },
+  {
+   "value": 0.896063,
+   "what": "ratio Vanuatu: 1980 / 1970"
+  },
+  {
+   "value": 0.92,
+   "what": "difference Vanuatu: 1970 vs 1985"
+  },
+  {
+   "value": 1.169429,
+   "what": "ratio Vanuatu: 1970 / 1985"
+  },
+  {
+   "value": 0.855118,
+   "what": "ratio Vanuatu: 1985 / 1970"
+  },
+  {
+   "value": 1.18,
+   "what": "difference Vanuatu: 1970 vs 1990"
+  },
+  {
+   "value": 1.22824,
+   "what": "ratio Vanuatu: 1970 / 1990"
+  },
+  {
+   "value": 0.814173,
+   "what": "ratio Vanuatu: 1990 / 1970"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Vanuatu: 1970 vs 1995"
+  },
+  {
+   "value": 1.309278,
+   "what": "ratio Vanuatu: 1970 / 1995"
+  },
+  {
+   "value": 0.76378,
+   "what": "ratio Vanuatu: 1995 / 1970"
+  },
+  {
+   "value": 1.81,
+   "what": "difference Vanuatu: 1970 vs 2000"
+  },
+  {
+   "value": 1.398678,
+   "what": "ratio Vanuatu: 1970 / 2000"
+  },
+  {
+   "value": 0.714961,
+   "what": "ratio Vanuatu: 2000 / 1970"
+  },
+  {
+   "value": 2.22,
+   "what": "difference Vanuatu: 1970 vs 2005"
+  },
+  {
+   "value": 1.53753,
+   "what": "ratio Vanuatu: 1970 / 2005"
+  },
+  {
+   "value": 0.650394,
+   "what": "ratio Vanuatu: 2005 / 1970"
+  },
+  {
+   "value": 2.22,
+   "what": "difference Vanuatu: 1970 vs 2010"
+  },
+  {
+   "value": 1.53753,
+   "what": "ratio Vanuatu: 1970 / 2010"
+  },
+  {
+   "value": 0.650394,
+   "what": "ratio Vanuatu: 2010 / 1970"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Vanuatu: 1970 vs 2015"
+  },
+  {
+   "value": 1.607595,
+   "what": "ratio Vanuatu: 1970 / 2015"
+  },
+  {
+   "value": 0.622047,
+   "what": "ratio Vanuatu: 2015 / 1970"
+  },
+  {
+   "value": 2.61,
+   "what": "difference Vanuatu: 1970 vs 2020"
+  },
+  {
+   "value": 1.697861,
+   "what": "ratio Vanuatu: 1970 / 2020"
+  },
+  {
+   "value": 0.588976,
+   "what": "ratio Vanuatu: 2020 / 1970"
+  },
+  {
+   "value": 0.29,
+   "what": "difference Vanuatu: 1975 vs 1980"
+  },
+  {
+   "value": 1.050967,
+   "what": "ratio Vanuatu: 1975 / 1980"
+  },
+  {
+   "value": 0.951505,
+   "what": "ratio Vanuatu: 1980 / 1975"
+  },
+  {
+   "value": 0.55,
+   "what": "difference Vanuatu: 1975 vs 1985"
+  },
+  {
+   "value": 1.101289,
+   "what": "ratio Vanuatu: 1975 / 1985"
+  },
+  {
+   "value": 0.908027,
+   "what": "ratio Vanuatu: 1985 / 1975"
+  },
+  {
+   "value": 0.81,
+   "what": "difference Vanuatu: 1975 vs 1990"
+  },
+  {
+   "value": 1.156673,
+   "what": "ratio Vanuatu: 1975 / 1990"
+  },
+  {
+   "value": 0.864548,
+   "what": "ratio Vanuatu: 1990 / 1975"
+  },
+  {
+   "value": 1.13,
+   "what": "difference Vanuatu: 1975 vs 1995"
+  },
+  {
+   "value": 1.23299,
+   "what": "ratio Vanuatu: 1975 / 1995"
+  },
+  {
+   "value": 0.811037,
+   "what": "ratio Vanuatu: 1995 / 1975"
+  },
+  {
+   "value": 1.44,
+   "what": "difference Vanuatu: 1975 vs 2000"
+  },
+  {
+   "value": 1.317181,
+   "what": "ratio Vanuatu: 1975 / 2000"
+  },
+  {
+   "value": 0.759197,
+   "what": "ratio Vanuatu: 2000 / 1975"
+  },
+  {
+   "value": 1.85,
+   "what": "difference Vanuatu: 1975 vs 2005"
+  },
+  {
+   "value": 1.447942,
+   "what": "ratio Vanuatu: 1975 / 2005"
+  },
+  {
+   "value": 0.690635,
+   "what": "ratio Vanuatu: 2005 / 1975"
+  },
+  {
+   "value": 1.85,
+   "what": "difference Vanuatu: 1975 vs 2010"
+  },
+  {
+   "value": 1.447942,
+   "what": "ratio Vanuatu: 1975 / 2010"
+  },
+  {
+   "value": 0.690635,
+   "what": "ratio Vanuatu: 2010 / 1975"
+  },
+  {
+   "value": 2.03,
+   "what": "difference Vanuatu: 1975 vs 2015"
+  },
+  {
+   "value": 1.513924,
+   "what": "ratio Vanuatu: 1975 / 2015"
+  },
+  {
+   "value": 0.660535,
+   "what": "ratio Vanuatu: 2015 / 1975"
+  },
+  {
+   "value": 2.24,
+   "what": "difference Vanuatu: 1975 vs 2020"
+  },
+  {
+   "value": 1.59893,
+   "what": "ratio Vanuatu: 1975 / 2020"
+  },
+  {
+   "value": 0.625418,
+   "what": "ratio Vanuatu: 2020 / 1975"
+  },
+  {
+   "value": 0.26,
+   "what": "difference Vanuatu: 1980 vs 1985"
+  },
+  {
+   "value": 1.047882,
+   "what": "ratio Vanuatu: 1980 / 1985"
+  },
+  {
+   "value": 0.954306,
+   "what": "ratio Vanuatu: 1985 / 1980"
+  },
+  {
+   "value": 0.52,
+   "what": "difference Vanuatu: 1980 vs 1990"
+  },
+  {
+   "value": 1.10058,
+   "what": "ratio Vanuatu: 1980 / 1990"
+  },
+  {
+   "value": 0.908612,
+   "what": "ratio Vanuatu: 1990 / 1980"
+  },
+  {
+   "value": 0.84,
+   "what": "difference Vanuatu: 1980 vs 1995"
+  },
+  {
+   "value": 1.173196,
+   "what": "ratio Vanuatu: 1980 / 1995"
+  },
+  {
+   "value": 0.852373,
+   "what": "ratio Vanuatu: 1995 / 1980"
+  },
+  {
+   "value": 1.15,
+   "what": "difference Vanuatu: 1980 vs 2000"
+  },
+  {
+   "value": 1.253304,
+   "what": "ratio Vanuatu: 1980 / 2000"
+  },
+  {
+   "value": 0.797891,
+   "what": "ratio Vanuatu: 2000 / 1980"
+  },
+  {
+   "value": 1.56,
+   "what": "difference Vanuatu: 1980 vs 2005"
+  },
+  {
+   "value": 1.377724,
+   "what": "ratio Vanuatu: 1980 / 2005"
+  },
+  {
+   "value": 0.725835,
+   "what": "ratio Vanuatu: 2005 / 1980"
+  },
+  {
+   "value": 1.56,
+   "what": "difference Vanuatu: 1980 vs 2010"
+  },
+  {
+   "value": 1.377724,
+   "what": "ratio Vanuatu: 1980 / 2010"
+  },
+  {
+   "value": 0.725835,
+   "what": "ratio Vanuatu: 2010 / 1980"
+  },
+  {
+   "value": 1.74,
+   "what": "difference Vanuatu: 1980 vs 2015"
+  },
+  {
+   "value": 1.440506,
+   "what": "ratio Vanuatu: 1980 / 2015"
+  },
+  {
+   "value": 0.6942,
+   "what": "ratio Vanuatu: 2015 / 1980"
+  },
+  {
+   "value": 1.95,
+   "what": "difference Vanuatu: 1980 vs 2020"
+  },
+  {
+   "value": 1.52139,
+   "what": "ratio Vanuatu: 1980 / 2020"
+  },
+  {
+   "value": 0.657293,
+   "what": "ratio Vanuatu: 2020 / 1980"
+  },
+  {
+   "value": 0.26,
+   "what": "difference Vanuatu: 1985 vs 1990"
+  },
+  {
+   "value": 1.05029,
+   "what": "ratio Vanuatu: 1985 / 1990"
+  },
+  {
+   "value": 0.952118,
+   "what": "ratio Vanuatu: 1990 / 1985"
+  },
+  {
+   "value": 0.58,
+   "what": "difference Vanuatu: 1985 vs 1995"
+  },
+  {
+   "value": 1.119588,
+   "what": "ratio Vanuatu: 1985 / 1995"
+  },
+  {
+   "value": 0.893186,
+   "what": "ratio Vanuatu: 1995 / 1985"
+  },
+  {
+   "value": 0.89,
+   "what": "difference Vanuatu: 1985 vs 2000"
+  },
+  {
+   "value": 1.196035,
+   "what": "ratio Vanuatu: 1985 / 2000"
+  },
+  {
+   "value": 0.836096,
+   "what": "ratio Vanuatu: 2000 / 1985"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Vanuatu: 1985 vs 2005"
+  },
+  {
+   "value": 1.31477,
+   "what": "ratio Vanuatu: 1985 / 2005"
+  },
+  {
+   "value": 0.760589,
+   "what": "ratio Vanuatu: 2005 / 1985"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Vanuatu: 1985 vs 2010"
+  },
+  {
+   "value": 1.31477,
+   "what": "ratio Vanuatu: 1985 / 2010"
+  },
+  {
+   "value": 0.760589,
+   "what": "ratio Vanuatu: 2010 / 1985"
+  },
+  {
+   "value": 1.48,
+   "what": "difference Vanuatu: 1985 vs 2015"
+  },
+  {
+   "value": 1.374684,
+   "what": "ratio Vanuatu: 1985 / 2015"
+  },
+  {
+   "value": 0.72744,
+   "what": "ratio Vanuatu: 2015 / 1985"
+  },
+  {
+   "value": 1.69,
+   "what": "difference Vanuatu: 1985 vs 2020"
+  },
+  {
+   "value": 1.451872,
+   "what": "ratio Vanuatu: 1985 / 2020"
+  },
+  {
+   "value": 0.688766,
+   "what": "ratio Vanuatu: 2020 / 1985"
+  },
+  {
+   "value": 0.32,
+   "what": "difference Vanuatu: 1990 vs 1995"
+  },
+  {
+   "value": 1.065979,
+   "what": "ratio Vanuatu: 1990 / 1995"
+  },
+  {
+   "value": 0.938104,
+   "what": "ratio Vanuatu: 1995 / 1990"
+  },
+  {
+   "value": 0.63,
+   "what": "difference Vanuatu: 1990 vs 2000"
+  },
+  {
+   "value": 1.138767,
+   "what": "ratio Vanuatu: 1990 / 2000"
+  },
+  {
+   "value": 0.878143,
+   "what": "ratio Vanuatu: 2000 / 1990"
+  },
+  {
+   "value": 1.04,
+   "what": "difference Vanuatu: 1990 vs 2005"
+  },
+  {
+   "value": 1.251816,
+   "what": "ratio Vanuatu: 1990 / 2005"
+  },
+  {
+   "value": 0.798839,
+   "what": "ratio Vanuatu: 2005 / 1990"
+  },
+  {
+   "value": 1.04,
+   "what": "difference Vanuatu: 1990 vs 2010"
+  },
+  {
+   "value": 1.251816,
+   "what": "ratio Vanuatu: 1990 / 2010"
+  },
+  {
+   "value": 0.798839,
+   "what": "ratio Vanuatu: 2010 / 1990"
+  },
+  {
+   "value": 1.22,
+   "what": "difference Vanuatu: 1990 vs 2015"
+  },
+  {
+   "value": 1.308861,
+   "what": "ratio Vanuatu: 1990 / 2015"
+  },
+  {
+   "value": 0.764023,
+   "what": "ratio Vanuatu: 2015 / 1990"
+  },
+  {
+   "value": 1.43,
+   "what": "difference Vanuatu: 1990 vs 2020"
+  },
+  {
+   "value": 1.382353,
+   "what": "ratio Vanuatu: 1990 / 2020"
+  },
+  {
+   "value": 0.723404,
+   "what": "ratio Vanuatu: 2020 / 1990"
+  },
+  {
+   "value": 0.31,
+   "what": "difference Vanuatu: 1995 vs 2000"
+  },
+  {
+   "value": 1.068282,
+   "what": "ratio Vanuatu: 1995 / 2000"
+  },
+  {
+   "value": 0.936082,
+   "what": "ratio Vanuatu: 2000 / 1995"
+  },
+  {
+   "value": 0.72,
+   "what": "difference Vanuatu: 1995 vs 2005"
+  },
+  {
+   "value": 1.174334,
+   "what": "ratio Vanuatu: 1995 / 2005"
+  },
+  {
+   "value": 0.851546,
+   "what": "ratio Vanuatu: 2005 / 1995"
+  },
+  {
+   "value": 0.72,
+   "what": "difference Vanuatu: 1995 vs 2010"
+  },
+  {
+   "value": 1.174334,
+   "what": "ratio Vanuatu: 1995 / 2010"
+  },
+  {
+   "value": 0.851546,
+   "what": "ratio Vanuatu: 2010 / 1995"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Vanuatu: 1995 vs 2015"
+  },
+  {
+   "value": 1.227848,
+   "what": "ratio Vanuatu: 1995 / 2015"
+  },
+  {
+   "value": 0.814433,
+   "what": "ratio Vanuatu: 2015 / 1995"
+  },
+  {
+   "value": 1.11,
+   "what": "difference Vanuatu: 1995 vs 2020"
+  },
+  {
+   "value": 1.296791,
+   "what": "ratio Vanuatu: 1995 / 2020"
+  },
+  {
+   "value": 0.771134,
+   "what": "ratio Vanuatu: 2020 / 1995"
+  },
+  {
+   "value": 0.41,
+   "what": "difference Vanuatu: 2000 vs 2005"
+  },
+  {
+   "value": 1.099274,
+   "what": "ratio Vanuatu: 2000 / 2005"
+  },
+  {
+   "value": 0.909692,
+   "what": "ratio Vanuatu: 2005 / 2000"
+  },
+  {
+   "value": 0.41,
+   "what": "difference Vanuatu: 2000 vs 2010"
+  },
+  {
+   "value": 1.099274,
+   "what": "ratio Vanuatu: 2000 / 2010"
+  },
+  {
+   "value": 0.909692,
+   "what": "ratio Vanuatu: 2010 / 2000"
+  },
+  {
+   "value": 0.59,
+   "what": "difference Vanuatu: 2000 vs 2015"
+  },
+  {
+   "value": 1.149367,
+   "what": "ratio Vanuatu: 2000 / 2015"
+  },
+  {
+   "value": 0.870044,
+   "what": "ratio Vanuatu: 2015 / 2000"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Vanuatu: 2000 vs 2020"
+  },
+  {
+   "value": 1.213904,
+   "what": "ratio Vanuatu: 2000 / 2020"
+  },
+  {
+   "value": 0.823789,
+   "what": "ratio Vanuatu: 2020 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Vanuatu: 2005 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 2005 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Vanuatu: 2010 / 2005"
+  },
+  {
+   "value": 0.18,
+   "what": "difference Vanuatu: 2005 vs 2015"
+  },
+  {
+   "value": 1.04557,
+   "what": "ratio Vanuatu: 2005 / 2015"
+  },
+  {
+   "value": 0.956416,
+   "what": "ratio Vanuatu: 2015 / 2005"
+  },
+  {
+   "value": 0.39,
+   "what": "difference Vanuatu: 2005 vs 2020"
+  },
+  {
+   "value": 1.104278,
+   "what": "ratio Vanuatu: 2005 / 2020"
+  },
+  {
+   "value": 0.905569,
+   "what": "ratio Vanuatu: 2020 / 2005"
+  },
+  {
+   "value": 0.18,
+   "what": "difference Vanuatu: 2010 vs 2015"
+  },
+  {
+   "value": 1.04557,
+   "what": "ratio Vanuatu: 2010 / 2015"
+  },
+  {
+   "value": 0.956416,
+   "what": "ratio Vanuatu: 2015 / 2010"
+  },
+  {
+   "value": 0.39,
+   "what": "difference Vanuatu: 2010 vs 2020"
+  },
+  {
+   "value": 1.104278,
+   "what": "ratio Vanuatu: 2010 / 2020"
+  },
+  {
+   "value": 0.905569,
+   "what": "ratio Vanuatu: 2020 / 2010"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Vanuatu: 2015 vs 2020"
+  },
+  {
+   "value": 1.05615,
+   "what": "ratio Vanuatu: 2015 / 2020"
+  },
+  {
+   "value": 0.946835,
+   "what": "ratio Vanuatu: 2020 / 2015"
+  },
+  {
+   "value": 1.15,
+   "what": "difference at 1965: Colombia vs French Guiana"
+  },
+  {
+   "value": 1.6,
+   "what": "difference at 1965: Colombia vs Jordan"
+  },
+  {
+   "value": 0.19,
+   "what": "difference at 1965: Colombia vs Vanuatu"
+  },
+  {
+   "value": 2.75,
+   "what": "difference at 1965: French Guiana vs Jordan"
+  },
+  {
+   "value": 1.34,
+   "what": "difference at 1965: French Guiana vs Vanuatu"
+  },
+  {
+   "value": 1.41,
+   "what": "difference at 1965: Jordan vs Vanuatu"
+  },
+  {
+   "value": 0.56,
+   "what": "difference at 1970: Colombia vs French Guiana"
+  },
+  {
+   "value": 2.9,
+   "what": "difference at 1970: Colombia vs Jordan"
+  },
+  {
+   "value": 1.07,
+   "what": "difference at 1970: Colombia vs Vanuatu"
+  },
+  {
+   "value": 3.46,
+   "what": "difference at 1970: French Guiana vs Jordan"
+  },
+  {
+   "value": 1.63,
+   "what": "difference at 1970: French Guiana vs Vanuatu"
+  },
+  {
+   "value": 1.83,
+   "what": "difference at 1970: Jordan vs Vanuatu"
+  },
+  {
+   "value": 0.83,
+   "what": "difference at 1975: Colombia vs French Guiana"
+  },
+  {
+   "value": 3.52,
+   "what": "difference at 1975: Colombia vs Jordan"
+  },
+  {
+   "value": 1.58,
+   "what": "difference at 1975: Colombia vs Vanuatu"
+  },
+  {
+   "value": 4.35,
+   "what": "difference at 1975: French Guiana vs Jordan"
+  },
+  {
+   "value": 2.41,
+   "what": "difference at 1975: French Guiana vs Vanuatu"
+  },
+  {
+   "value": 1.94,
+   "what": "difference at 1975: Jordan vs Vanuatu"
+  },
+  {
+   "value": 0.45,
+   "what": "difference at 1980: Colombia vs French Guiana"
+  },
+  {
+   "value": 3.49,
+   "what": "difference at 1980: Colombia vs Jordan"
+  },
+  {
+   "value": 1.89,
+   "what": "difference at 1980: Colombia vs Vanuatu"
+  },
+  {
+   "value": 3.94,
+   "what": "difference at 1980: French Guiana vs Jordan"
+  },
+  {
+   "value": 2.34,
+   "what": "difference at 1980: French Guiana vs Vanuatu"
+  },
+  {
+   "value": 1.6,
+   "what": "difference at 1980: Jordan vs Vanuatu"
+  },
+  {
+   "value": 0.15,
+   "what": "difference at 1985: Colombia vs French Guiana"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 1985: Colombia vs Jordan"
+  },
+  {
+   "value": 2.2,
+   "what": "difference at 1985: Colombia vs Vanuatu"
+  },
+  {
+   "value": 3.15,
+   "what": "difference at 1985: French Guiana vs Jordan"
+  },
+  {
+   "value": 2.05,
+   "what": "difference at 1985: French Guiana vs Vanuatu"
+  },
+  {
+   "value": 1.1,
+   "what": "difference at 1985: Jordan vs Vanuatu"
+  },
+  {
+   "value": 0.74,
+   "what": "difference at 1990: Colombia vs French Guiana"
+  },
+  {
+   "value": 2.54,
+   "what": "difference at 1990: Colombia vs Jordan"
+  },
+  {
+   "value": 2.17,
+   "what": "difference at 1990: Colombia vs Vanuatu"
+  },
+  {
+   "value": 1.8,
+   "what": "difference at 1990: French Guiana vs Jordan"
+  },
+  {
+   "value": 1.43,
+   "what": "difference at 1990: French Guiana vs Vanuatu"
+  },
+  {
+   "value": 0.37,
+   "what": "difference at 1990: Jordan vs Vanuatu"
+  },
+  {
+   "value": 0.91,
+   "what": "difference at 1995: Colombia vs French Guiana"
+  },
+  {
+   "value": 1.83,
+   "what": "difference at 1995: Colombia vs Jordan"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at 1995: Colombia vs Vanuatu"
+  },
+  {
+   "value": 0.92,
+   "what": "difference at 1995: French Guiana vs Jordan"
+  },
+  {
+   "value": 1.09,
+   "what": "difference at 1995: French Guiana vs Vanuatu"
+  },
+  {
+   "value": 0.17,
+   "what": "difference at 1995: Jordan vs Vanuatu"
+  },
+  {
+   "value": 1.39,
+   "what": "difference at 2000: Colombia vs French Guiana"
+  },
+  {
+   "value": 1.29,
+   "what": "difference at 2000: Colombia vs Jordan"
+  },
+  {
+   "value": 1.97,
+   "what": "difference at 2000: Colombia vs Vanuatu"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2000: French Guiana vs Jordan"
+  },
+  {
+   "value": 0.58,
+   "what": "difference at 2000: French Guiana vs Vanuatu"
+  },
+  {
+   "value": 0.68,
+   "what": "difference at 2000: Jordan vs Vanuatu"
+  },
+  {
+   "value": 1.47,
+   "what": "difference at 2005: Colombia vs French Guiana"
+  },
+  {
+   "value": 1.34,
+   "what": "difference at 2005: Colombia vs Jordan"
+  },
+  {
+   "value": 1.82,
+   "what": "difference at 2005: Colombia vs Vanuatu"
+  },
+  {
+   "value": 0.13,
+   "what": "difference at 2005: French Guiana vs Jordan"
+  },
+  {
+   "value": 0.35,
+   "what": "difference at 2005: French Guiana vs Vanuatu"
+  },
+  {
+   "value": 0.48,
+   "what": "difference at 2005: Jordan vs Vanuatu"
+  },
+  {
+   "value": 1.42,
+   "what": "difference at 2010: Colombia vs French Guiana"
+  },
+  {
+   "value": 1.77,
+   "what": "difference at 2010: Colombia vs Jordan"
+  },
+  {
+   "value": 2.12,
+   "what": "difference at 2010: Colombia vs Vanuatu"
+  },
+  {
+   "value": 0.35,
+   "what": "difference at 2010: French Guiana vs Jordan"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 2010: French Guiana vs Vanuatu"
+  },
+  {
+   "value": 0.35,
+   "what": "difference at 2010: Jordan vs Vanuatu"
+  },
+  {
+   "value": 1.78,
+   "what": "difference at 2015: Colombia vs French Guiana"
+  },
+  {
+   "value": 1.37,
+   "what": "difference at 2015: Colombia vs Jordan"
+  },
+  {
+   "value": 2.18,
+   "what": "difference at 2015: Colombia vs Vanuatu"
+  },
+  {
+   "value": 0.41,
+   "what": "difference at 2015: French Guiana vs Jordan"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at 2015: French Guiana vs Vanuatu"
+  },
+  {
+   "value": 0.81,
+   "what": "difference at 2015: Jordan vs Vanuatu"
+  },
+  {
+   "value": 1.97,
+   "what": "difference at 2020: Colombia vs French Guiana"
+  },
+  {
+   "value": 1.1,
+   "what": "difference at 2020: Colombia vs Jordan"
+  },
+  {
+   "value": 2.05,
+   "what": "difference at 2020: Colombia vs Vanuatu"
+  },
+  {
+   "value": 0.87,
+   "what": "difference at 2020: French Guiana vs Jordan"
+  },
+  {
+   "value": 0.08,
+   "what": "difference at 2020: French Guiana vs Vanuatu"
+  },
+  {
+   "value": 0.95,
+   "what": "difference at 2020: Jordan vs Vanuatu"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1965",
+   "1970",
+   "1975",
+   "1980",
+   "1985",
+   "1990",
+   "1995",
+   "2000",
+   "2005",
+   "2010",
+   "2015",
+   "2020"
+  ],
+  "series": [
+   "Colombia",
+   "French Guiana",
+   "Jordan",
+   "Vanuatu"
+  ]
+ }
+}

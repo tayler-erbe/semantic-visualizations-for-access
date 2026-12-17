@@ -1,0 +1,592 @@
+{
+ "id": "c067",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Median age by country, 2012 to 2022",
+ "x_label": "Country",
+ "y_label": "Median age (years)",
+ "values": [
+  {
+   "x": "Bhutan",
+   "series": "2012",
+   "value": 23.7
+  },
+  {
+   "x": "Bhutan",
+   "series": "2017",
+   "value": 25.9
+  },
+  {
+   "x": "Bhutan",
+   "series": "2022",
+   "value": 28.8
+  },
+  {
+   "x": "Djibouti",
+   "series": "2012",
+   "value": 21.2
+  },
+  {
+   "x": "Djibouti",
+   "series": "2017",
+   "value": 22.6
+  },
+  {
+   "x": "Djibouti",
+   "series": "2022",
+   "value": 24.1
+  },
+  {
+   "x": "El Salvador",
+   "series": "2012",
+   "value": 23.0
+  },
+  {
+   "x": "El Salvador",
+   "series": "2017",
+   "value": 24.5
+  },
+  {
+   "x": "El Salvador",
+   "series": "2022",
+   "value": 26.5
+  }
+ ],
+ "series": {
+  "Bhutan": {
+   "first": {
+    "at": "2012",
+    "value": 23.7
+   },
+   "last": {
+    "at": "2022",
+    "value": 28.8
+   },
+   "change": 5.100000000000001,
+   "direction": "up",
+   "pct_change": 21.51898734177216,
+   "max": {
+    "at": "2022",
+    "value": 28.8
+   },
+   "min": {
+    "at": "2012",
+    "value": 23.7
+   },
+   "mean": 26.133333333333336,
+   "largest_step": {
+    "from": "2017",
+    "to": "2022",
+    "change": 2.900000000000002
+   },
+   "steps": [
+    {
+     "from": "2012",
+     "to": "2017",
+     "change": 2.1999999999999993,
+     "direction": "up"
+    },
+    {
+     "from": "2017",
+     "to": "2022",
+     "change": 2.900000000000002,
+     "direction": "up"
+    }
+   ]
+  },
+  "Djibouti": {
+   "first": {
+    "at": "2012",
+    "value": 21.2
+   },
+   "last": {
+    "at": "2022",
+    "value": 24.1
+   },
+   "change": 2.900000000000002,
+   "direction": "up",
+   "pct_change": 13.67924528301888,
+   "max": {
+    "at": "2022",
+    "value": 24.1
+   },
+   "min": {
+    "at": "2012",
+    "value": 21.2
+   },
+   "mean": 22.633333333333336,
+   "largest_step": {
+    "from": "2017",
+    "to": "2022",
+    "change": 1.5
+   },
+   "steps": [
+    {
+     "from": "2012",
+     "to": "2017",
+     "change": 1.4000000000000021,
+     "direction": "up"
+    },
+    {
+     "from": "2017",
+     "to": "2022",
+     "change": 1.5,
+     "direction": "up"
+    }
+   ]
+  },
+  "El Salvador": {
+   "first": {
+    "at": "2012",
+    "value": 23.0
+   },
+   "last": {
+    "at": "2022",
+    "value": 26.5
+   },
+   "change": 3.5,
+   "direction": "up",
+   "pct_change": 15.217391304347828,
+   "max": {
+    "at": "2022",
+    "value": 26.5
+   },
+   "min": {
+    "at": "2012",
+    "value": 23.0
+   },
+   "mean": 24.666666666666668,
+   "largest_step": {
+    "from": "2017",
+    "to": "2022",
+    "change": 2.0
+   },
+   "steps": [
+    {
+     "from": "2012",
+     "to": "2017",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "2017",
+     "to": "2022",
+     "change": 2.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "2012": {
+   "max": {
+    "at": "Bhutan",
+    "value": 23.7
+   },
+   "min": {
+    "at": "Djibouti",
+    "value": 21.2
+   },
+   "mean": 22.633333333333336
+  },
+  "2017": {
+   "max": {
+    "at": "Bhutan",
+    "value": 25.9
+   },
+   "min": {
+    "at": "Djibouti",
+    "value": 22.6
+   },
+   "mean": 24.333333333333332
+  },
+  "2022": {
+   "max": {
+    "at": "Bhutan",
+    "value": 28.8
+   },
+   "min": {
+    "at": "Djibouti",
+    "value": 24.1
+   },
+   "mean": 26.46666666666667
+  }
+ },
+ "categories": {
+  "Bhutan": {
+   "max": {
+    "series": "2022",
+    "value": 28.8
+   },
+   "min": {
+    "series": "2012",
+    "value": 23.7
+   }
+  },
+  "Djibouti": {
+   "max": {
+    "series": "2022",
+    "value": 24.1
+   },
+   "min": {
+    "series": "2012",
+    "value": 21.2
+   }
+  },
+  "El Salvador": {
+   "max": {
+    "series": "2022",
+    "value": 26.5
+   },
+   "min": {
+    "series": "2012",
+    "value": 23.0
+   }
+  }
+ },
+ "ranks": {
+  "2012": [
+   "Bhutan",
+   "El Salvador",
+   "Djibouti"
+  ],
+  "2017": [
+   "Bhutan",
+   "El Salvador",
+   "Djibouti"
+  ],
+  "2022": [
+   "Bhutan",
+   "El Salvador",
+   "Djibouti"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Bhutan",
+   "series": "2022",
+   "value": 28.8
+  },
+  "min": {
+   "x": "Djibouti",
+   "series": "2012",
+   "value": 21.2
+  }
+ },
+ "numbers": [
+  {
+   "value": 23.7,
+   "what": "value 2012 at Bhutan"
+  },
+  {
+   "value": 25.9,
+   "what": "value 2017 at Bhutan"
+  },
+  {
+   "value": 28.8,
+   "what": "value 2022 at Bhutan"
+  },
+  {
+   "value": 21.2,
+   "what": "value 2012 at Djibouti"
+  },
+  {
+   "value": 22.6,
+   "what": "value 2017 at Djibouti"
+  },
+  {
+   "value": 24.1,
+   "what": "value 2022 at Djibouti"
+  },
+  {
+   "value": 23.0,
+   "what": "value 2012 at El Salvador"
+  },
+  {
+   "value": 24.5,
+   "what": "value 2017 at El Salvador"
+  },
+  {
+   "value": 26.5,
+   "what": "value 2022 at El Salvador"
+  },
+  {
+   "value": 5.1,
+   "what": "change Bhutan 2012 to 2022"
+  },
+  {
+   "value": 26.133333,
+   "what": "mean Bhutan"
+  },
+  {
+   "value": 21.518987,
+   "what": "percent change Bhutan"
+  },
+  {
+   "value": 2.2,
+   "what": "change Bhutan 2012 to 2017"
+  },
+  {
+   "value": 9.2827,
+   "what": "percent change Bhutan 2012 to 2017"
+  },
+  {
+   "value": 5.1,
+   "what": "change Bhutan 2012 to 2022"
+  },
+  {
+   "value": 21.518987,
+   "what": "percent change Bhutan 2012 to 2022"
+  },
+  {
+   "value": 2.9,
+   "what": "change Bhutan 2017 to 2022"
+  },
+  {
+   "value": 11.196911,
+   "what": "percent change Bhutan 2017 to 2022"
+  },
+  {
+   "value": 2.9,
+   "what": "change Djibouti 2012 to 2022"
+  },
+  {
+   "value": 22.633333,
+   "what": "mean Djibouti"
+  },
+  {
+   "value": 13.679245,
+   "what": "percent change Djibouti"
+  },
+  {
+   "value": 1.4,
+   "what": "change Djibouti 2012 to 2017"
+  },
+  {
+   "value": 6.603774,
+   "what": "percent change Djibouti 2012 to 2017"
+  },
+  {
+   "value": 2.9,
+   "what": "change Djibouti 2012 to 2022"
+  },
+  {
+   "value": 13.679245,
+   "what": "percent change Djibouti 2012 to 2022"
+  },
+  {
+   "value": 1.5,
+   "what": "change Djibouti 2017 to 2022"
+  },
+  {
+   "value": 6.637168,
+   "what": "percent change Djibouti 2017 to 2022"
+  },
+  {
+   "value": 3.5,
+   "what": "change El Salvador 2012 to 2022"
+  },
+  {
+   "value": 24.666667,
+   "what": "mean El Salvador"
+  },
+  {
+   "value": 15.217391,
+   "what": "percent change El Salvador"
+  },
+  {
+   "value": 1.5,
+   "what": "change El Salvador 2012 to 2017"
+  },
+  {
+   "value": 6.521739,
+   "what": "percent change El Salvador 2012 to 2017"
+  },
+  {
+   "value": 3.5,
+   "what": "change El Salvador 2012 to 2022"
+  },
+  {
+   "value": 15.217391,
+   "what": "percent change El Salvador 2012 to 2022"
+  },
+  {
+   "value": 2.0,
+   "what": "change El Salvador 2017 to 2022"
+  },
+  {
+   "value": 8.163265,
+   "what": "percent change El Salvador 2017 to 2022"
+  },
+  {
+   "value": 22.633333,
+   "what": "mean 2012"
+  },
+  {
+   "value": 2.5,
+   "what": "difference 2012: Bhutan vs Djibouti"
+  },
+  {
+   "value": 1.117925,
+   "what": "ratio 2012: Bhutan / Djibouti"
+  },
+  {
+   "value": 0.894515,
+   "what": "ratio 2012: Djibouti / Bhutan"
+  },
+  {
+   "value": 0.7,
+   "what": "difference 2012: Bhutan vs El Salvador"
+  },
+  {
+   "value": 1.030435,
+   "what": "ratio 2012: Bhutan / El Salvador"
+  },
+  {
+   "value": 0.970464,
+   "what": "ratio 2012: El Salvador / Bhutan"
+  },
+  {
+   "value": 1.8,
+   "what": "difference 2012: Djibouti vs El Salvador"
+  },
+  {
+   "value": 0.921739,
+   "what": "ratio 2012: Djibouti / El Salvador"
+  },
+  {
+   "value": 1.084906,
+   "what": "ratio 2012: El Salvador / Djibouti"
+  },
+  {
+   "value": 24.333333,
+   "what": "mean 2017"
+  },
+  {
+   "value": 3.3,
+   "what": "difference 2017: Bhutan vs Djibouti"
+  },
+  {
+   "value": 1.146018,
+   "what": "ratio 2017: Bhutan / Djibouti"
+  },
+  {
+   "value": 0.872587,
+   "what": "ratio 2017: Djibouti / Bhutan"
+  },
+  {
+   "value": 1.4,
+   "what": "difference 2017: Bhutan vs El Salvador"
+  },
+  {
+   "value": 1.057143,
+   "what": "ratio 2017: Bhutan / El Salvador"
+  },
+  {
+   "value": 0.945946,
+   "what": "ratio 2017: El Salvador / Bhutan"
+  },
+  {
+   "value": 1.9,
+   "what": "difference 2017: Djibouti vs El Salvador"
+  },
+  {
+   "value": 0.922449,
+   "what": "ratio 2017: Djibouti / El Salvador"
+  },
+  {
+   "value": 1.084071,
+   "what": "ratio 2017: El Salvador / Djibouti"
+  },
+  {
+   "value": 26.466667,
+   "what": "mean 2022"
+  },
+  {
+   "value": 4.7,
+   "what": "difference 2022: Bhutan vs Djibouti"
+  },
+  {
+   "value": 1.195021,
+   "what": "ratio 2022: Bhutan / Djibouti"
+  },
+  {
+   "value": 0.836806,
+   "what": "ratio 2022: Djibouti / Bhutan"
+  },
+  {
+   "value": 2.3,
+   "what": "difference 2022: Bhutan vs El Salvador"
+  },
+  {
+   "value": 1.086792,
+   "what": "ratio 2022: Bhutan / El Salvador"
+  },
+  {
+   "value": 0.920139,
+   "what": "ratio 2022: El Salvador / Bhutan"
+  },
+  {
+   "value": 2.4,
+   "what": "difference 2022: Djibouti vs El Salvador"
+  },
+  {
+   "value": 0.909434,
+   "what": "ratio 2022: Djibouti / El Salvador"
+  },
+  {
+   "value": 1.099585,
+   "what": "ratio 2022: El Salvador / Djibouti"
+  },
+  {
+   "value": 2.2,
+   "what": "difference at Bhutan: 2012 vs 2017"
+  },
+  {
+   "value": 5.1,
+   "what": "difference at Bhutan: 2012 vs 2022"
+  },
+  {
+   "value": 2.9,
+   "what": "difference at Bhutan: 2017 vs 2022"
+  },
+  {
+   "value": 1.4,
+   "what": "difference at Djibouti: 2012 vs 2017"
+  },
+  {
+   "value": 2.9,
+   "what": "difference at Djibouti: 2012 vs 2022"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at Djibouti: 2017 vs 2022"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at El Salvador: 2012 vs 2017"
+  },
+  {
+   "value": 3.5,
+   "what": "difference at El Salvador: 2012 vs 2022"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at El Salvador: 2017 vs 2022"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Bhutan",
+   "Djibouti",
+   "El Salvador"
+  ],
+  "series": [
+   "2012",
+   "2017",
+   "2022"
+  ]
+ }
+}

@@ -1,0 +1,1058 @@
+{
+ "id": "c100",
+ "type": "horizontal_bar",
+ "complexity": "1",
+ "unit": "million people",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Population by country, 2023",
+ "x_label": "Country",
+ "y_label": "Population (million people)",
+ "values": [
+  {
+   "x": "Botswana",
+   "series": "Population",
+   "value": 2.5
+  },
+  {
+   "x": "Brazil",
+   "series": "Population",
+   "value": 211.1
+  },
+  {
+   "x": "British Virgin Islands",
+   "series": "Population",
+   "value": 0.0
+  },
+  {
+   "x": "Cote d'Ivoire",
+   "series": "Population",
+   "value": 31.2
+  },
+  {
+   "x": "Ecuador",
+   "series": "Population",
+   "value": 18.0
+  },
+  {
+   "x": "French Polynesia",
+   "series": "Population",
+   "value": 0.3
+  },
+  {
+   "x": "Greece",
+   "series": "Population",
+   "value": 10.2
+  },
+  {
+   "x": "Honduras",
+   "series": "Population",
+   "value": 10.6
+  },
+  {
+   "x": "Isle of Man",
+   "series": "Population",
+   "value": 0.1
+  },
+  {
+   "x": "Kyrgyzstan",
+   "series": "Population",
+   "value": 7.1
+  },
+  {
+   "x": "Lithuania",
+   "series": "Population",
+   "value": 2.9
+  },
+  {
+   "x": "Syria",
+   "series": "Population",
+   "value": 23.6
+  }
+ ],
+ "series": {
+  "Population": {
+   "max": {
+    "at": "Brazil",
+    "value": 211.1
+   },
+   "min": {
+    "at": "British Virgin Islands",
+    "value": 0.0
+   },
+   "mean": 26.466666666666665
+  }
+ },
+ "categories": {
+  "Botswana": {
+   "max": {
+    "series": "Population",
+    "value": 2.5
+   },
+   "min": {
+    "series": "Population",
+    "value": 2.5
+   }
+  },
+  "Brazil": {
+   "max": {
+    "series": "Population",
+    "value": 211.1
+   },
+   "min": {
+    "series": "Population",
+    "value": 211.1
+   }
+  },
+  "British Virgin Islands": {
+   "max": {
+    "series": "Population",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Population",
+    "value": 0.0
+   }
+  },
+  "Cote d'Ivoire": {
+   "max": {
+    "series": "Population",
+    "value": 31.2
+   },
+   "min": {
+    "series": "Population",
+    "value": 31.2
+   }
+  },
+  "Ecuador": {
+   "max": {
+    "series": "Population",
+    "value": 18.0
+   },
+   "min": {
+    "series": "Population",
+    "value": 18.0
+   }
+  },
+  "French Polynesia": {
+   "max": {
+    "series": "Population",
+    "value": 0.3
+   },
+   "min": {
+    "series": "Population",
+    "value": 0.3
+   }
+  },
+  "Greece": {
+   "max": {
+    "series": "Population",
+    "value": 10.2
+   },
+   "min": {
+    "series": "Population",
+    "value": 10.2
+   }
+  },
+  "Honduras": {
+   "max": {
+    "series": "Population",
+    "value": 10.6
+   },
+   "min": {
+    "series": "Population",
+    "value": 10.6
+   }
+  },
+  "Isle of Man": {
+   "max": {
+    "series": "Population",
+    "value": 0.1
+   },
+   "min": {
+    "series": "Population",
+    "value": 0.1
+   }
+  },
+  "Kyrgyzstan": {
+   "max": {
+    "series": "Population",
+    "value": 7.1
+   },
+   "min": {
+    "series": "Population",
+    "value": 7.1
+   }
+  },
+  "Lithuania": {
+   "max": {
+    "series": "Population",
+    "value": 2.9
+   },
+   "min": {
+    "series": "Population",
+    "value": 2.9
+   }
+  },
+  "Syria": {
+   "max": {
+    "series": "Population",
+    "value": 23.6
+   },
+   "min": {
+    "series": "Population",
+    "value": 23.6
+   }
+  }
+ },
+ "ranks": {
+  "Population": [
+   "Brazil",
+   "Cote d'Ivoire",
+   "Syria",
+   "Ecuador",
+   "Honduras",
+   "Greece",
+   "Kyrgyzstan",
+   "Lithuania",
+   "Botswana",
+   "French Polynesia",
+   "Isle of Man",
+   "British Virgin Islands"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Brazil",
+   "series": "Population",
+   "value": 211.1
+  },
+  "min": {
+   "x": "British Virgin Islands",
+   "series": "Population",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 2.5,
+   "what": "value Population at Botswana"
+  },
+  {
+   "value": 211.1,
+   "what": "value Population at Brazil"
+  },
+  {
+   "value": 0.0,
+   "what": "value Population at British Virgin Islands"
+  },
+  {
+   "value": 31.2,
+   "what": "value Population at Cote d'Ivoire"
+  },
+  {
+   "value": 18.0,
+   "what": "value Population at Ecuador"
+  },
+  {
+   "value": 0.3,
+   "what": "value Population at French Polynesia"
+  },
+  {
+   "value": 10.2,
+   "what": "value Population at Greece"
+  },
+  {
+   "value": 10.6,
+   "what": "value Population at Honduras"
+  },
+  {
+   "value": 0.1,
+   "what": "value Population at Isle of Man"
+  },
+  {
+   "value": 7.1,
+   "what": "value Population at Kyrgyzstan"
+  },
+  {
+   "value": 2.9,
+   "what": "value Population at Lithuania"
+  },
+  {
+   "value": 23.6,
+   "what": "value Population at Syria"
+  },
+  {
+   "value": 26.466667,
+   "what": "mean Population"
+  },
+  {
+   "value": 208.6,
+   "what": "difference Population: Botswana vs Brazil"
+  },
+  {
+   "value": 0.011843,
+   "what": "ratio Population: Botswana / Brazil"
+  },
+  {
+   "value": 84.44,
+   "what": "ratio Population: Brazil / Botswana"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Population: Botswana vs British Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: British Virgin Islands / Botswana"
+  },
+  {
+   "value": 28.7,
+   "what": "difference Population: Botswana vs Cote d'Ivoire"
+  },
+  {
+   "value": 0.080128,
+   "what": "ratio Population: Botswana / Cote d'Ivoire"
+  },
+  {
+   "value": 12.48,
+   "what": "ratio Population: Cote d'Ivoire / Botswana"
+  },
+  {
+   "value": 15.5,
+   "what": "difference Population: Botswana vs Ecuador"
+  },
+  {
+   "value": 0.138889,
+   "what": "ratio Population: Botswana / Ecuador"
+  },
+  {
+   "value": 7.2,
+   "what": "ratio Population: Ecuador / Botswana"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Population: Botswana vs French Polynesia"
+  },
+  {
+   "value": 8.333333,
+   "what": "ratio Population: Botswana / French Polynesia"
+  },
+  {
+   "value": 0.12,
+   "what": "ratio Population: French Polynesia / Botswana"
+  },
+  {
+   "value": 7.7,
+   "what": "difference Population: Botswana vs Greece"
+  },
+  {
+   "value": 0.245098,
+   "what": "ratio Population: Botswana / Greece"
+  },
+  {
+   "value": 4.08,
+   "what": "ratio Population: Greece / Botswana"
+  },
+  {
+   "value": 8.1,
+   "what": "difference Population: Botswana vs Honduras"
+  },
+  {
+   "value": 0.235849,
+   "what": "ratio Population: Botswana / Honduras"
+  },
+  {
+   "value": 4.24,
+   "what": "ratio Population: Honduras / Botswana"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Population: Botswana vs Isle of Man"
+  },
+  {
+   "value": 25.0,
+   "what": "ratio Population: Botswana / Isle of Man"
+  },
+  {
+   "value": 0.04,
+   "what": "ratio Population: Isle of Man / Botswana"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Population: Botswana vs Kyrgyzstan"
+  },
+  {
+   "value": 0.352113,
+   "what": "ratio Population: Botswana / Kyrgyzstan"
+  },
+  {
+   "value": 2.84,
+   "what": "ratio Population: Kyrgyzstan / Botswana"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Population: Botswana vs Lithuania"
+  },
+  {
+   "value": 0.862069,
+   "what": "ratio Population: Botswana / Lithuania"
+  },
+  {
+   "value": 1.16,
+   "what": "ratio Population: Lithuania / Botswana"
+  },
+  {
+   "value": 21.1,
+   "what": "difference Population: Botswana vs Syria"
+  },
+  {
+   "value": 0.105932,
+   "what": "ratio Population: Botswana / Syria"
+  },
+  {
+   "value": 9.44,
+   "what": "ratio Population: Syria / Botswana"
+  },
+  {
+   "value": 211.1,
+   "what": "difference Population: Brazil vs British Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: British Virgin Islands / Brazil"
+  },
+  {
+   "value": 179.9,
+   "what": "difference Population: Brazil vs Cote d'Ivoire"
+  },
+  {
+   "value": 6.766026,
+   "what": "ratio Population: Brazil / Cote d'Ivoire"
+  },
+  {
+   "value": 0.147797,
+   "what": "ratio Population: Cote d'Ivoire / Brazil"
+  },
+  {
+   "value": 193.1,
+   "what": "difference Population: Brazil vs Ecuador"
+  },
+  {
+   "value": 11.727778,
+   "what": "ratio Population: Brazil / Ecuador"
+  },
+  {
+   "value": 0.085268,
+   "what": "ratio Population: Ecuador / Brazil"
+  },
+  {
+   "value": 210.8,
+   "what": "difference Population: Brazil vs French Polynesia"
+  },
+  {
+   "value": 703.666667,
+   "what": "ratio Population: Brazil / French Polynesia"
+  },
+  {
+   "value": 0.001421,
+   "what": "ratio Population: French Polynesia / Brazil"
+  },
+  {
+   "value": 200.9,
+   "what": "difference Population: Brazil vs Greece"
+  },
+  {
+   "value": 20.696078,
+   "what": "ratio Population: Brazil / Greece"
+  },
+  {
+   "value": 0.048318,
+   "what": "ratio Population: Greece / Brazil"
+  },
+  {
+   "value": 200.5,
+   "what": "difference Population: Brazil vs Honduras"
+  },
+  {
+   "value": 19.915094,
+   "what": "ratio Population: Brazil / Honduras"
+  },
+  {
+   "value": 0.050213,
+   "what": "ratio Population: Honduras / Brazil"
+  },
+  {
+   "value": 211.0,
+   "what": "difference Population: Brazil vs Isle of Man"
+  },
+  {
+   "value": 2111.0,
+   "what": "ratio Population: Brazil / Isle of Man"
+  },
+  {
+   "value": 0.000474,
+   "what": "ratio Population: Isle of Man / Brazil"
+  },
+  {
+   "value": 204.0,
+   "what": "difference Population: Brazil vs Kyrgyzstan"
+  },
+  {
+   "value": 29.732394,
+   "what": "ratio Population: Brazil / Kyrgyzstan"
+  },
+  {
+   "value": 0.033633,
+   "what": "ratio Population: Kyrgyzstan / Brazil"
+  },
+  {
+   "value": 208.2,
+   "what": "difference Population: Brazil vs Lithuania"
+  },
+  {
+   "value": 72.793103,
+   "what": "ratio Population: Brazil / Lithuania"
+  },
+  {
+   "value": 0.013738,
+   "what": "ratio Population: Lithuania / Brazil"
+  },
+  {
+   "value": 187.5,
+   "what": "difference Population: Brazil vs Syria"
+  },
+  {
+   "value": 8.944915,
+   "what": "ratio Population: Brazil / Syria"
+  },
+  {
+   "value": 0.111795,
+   "what": "ratio Population: Syria / Brazil"
+  },
+  {
+   "value": 31.2,
+   "what": "difference Population: British Virgin Islands vs Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: British Virgin Islands / Cote d'Ivoire"
+  },
+  {
+   "value": 18.0,
+   "what": "difference Population: British Virgin Islands vs Ecuador"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: British Virgin Islands / Ecuador"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Population: British Virgin Islands vs French Polynesia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: British Virgin Islands / French Polynesia"
+  },
+  {
+   "value": 10.2,
+   "what": "difference Population: British Virgin Islands vs Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: British Virgin Islands / Greece"
+  },
+  {
+   "value": 10.6,
+   "what": "difference Population: British Virgin Islands vs Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: British Virgin Islands / Honduras"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Population: British Virgin Islands vs Isle of Man"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: British Virgin Islands / Isle of Man"
+  },
+  {
+   "value": 7.1,
+   "what": "difference Population: British Virgin Islands vs Kyrgyzstan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: British Virgin Islands / Kyrgyzstan"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Population: British Virgin Islands vs Lithuania"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: British Virgin Islands / Lithuania"
+  },
+  {
+   "value": 23.6,
+   "what": "difference Population: British Virgin Islands vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: British Virgin Islands / Syria"
+  },
+  {
+   "value": 13.2,
+   "what": "difference Population: Cote d'Ivoire vs Ecuador"
+  },
+  {
+   "value": 1.733333,
+   "what": "ratio Population: Cote d'Ivoire / Ecuador"
+  },
+  {
+   "value": 0.576923,
+   "what": "ratio Population: Ecuador / Cote d'Ivoire"
+  },
+  {
+   "value": 30.9,
+   "what": "difference Population: Cote d'Ivoire vs French Polynesia"
+  },
+  {
+   "value": 104.0,
+   "what": "ratio Population: Cote d'Ivoire / French Polynesia"
+  },
+  {
+   "value": 0.009615,
+   "what": "ratio Population: French Polynesia / Cote d'Ivoire"
+  },
+  {
+   "value": 21.0,
+   "what": "difference Population: Cote d'Ivoire vs Greece"
+  },
+  {
+   "value": 3.058824,
+   "what": "ratio Population: Cote d'Ivoire / Greece"
+  },
+  {
+   "value": 0.326923,
+   "what": "ratio Population: Greece / Cote d'Ivoire"
+  },
+  {
+   "value": 20.6,
+   "what": "difference Population: Cote d'Ivoire vs Honduras"
+  },
+  {
+   "value": 2.943396,
+   "what": "ratio Population: Cote d'Ivoire / Honduras"
+  },
+  {
+   "value": 0.339744,
+   "what": "ratio Population: Honduras / Cote d'Ivoire"
+  },
+  {
+   "value": 31.1,
+   "what": "difference Population: Cote d'Ivoire vs Isle of Man"
+  },
+  {
+   "value": 312.0,
+   "what": "ratio Population: Cote d'Ivoire / Isle of Man"
+  },
+  {
+   "value": 0.003205,
+   "what": "ratio Population: Isle of Man / Cote d'Ivoire"
+  },
+  {
+   "value": 24.1,
+   "what": "difference Population: Cote d'Ivoire vs Kyrgyzstan"
+  },
+  {
+   "value": 4.394366,
+   "what": "ratio Population: Cote d'Ivoire / Kyrgyzstan"
+  },
+  {
+   "value": 0.227564,
+   "what": "ratio Population: Kyrgyzstan / Cote d'Ivoire"
+  },
+  {
+   "value": 28.3,
+   "what": "difference Population: Cote d'Ivoire vs Lithuania"
+  },
+  {
+   "value": 10.758621,
+   "what": "ratio Population: Cote d'Ivoire / Lithuania"
+  },
+  {
+   "value": 0.092949,
+   "what": "ratio Population: Lithuania / Cote d'Ivoire"
+  },
+  {
+   "value": 7.6,
+   "what": "difference Population: Cote d'Ivoire vs Syria"
+  },
+  {
+   "value": 1.322034,
+   "what": "ratio Population: Cote d'Ivoire / Syria"
+  },
+  {
+   "value": 0.75641,
+   "what": "ratio Population: Syria / Cote d'Ivoire"
+  },
+  {
+   "value": 17.7,
+   "what": "difference Population: Ecuador vs French Polynesia"
+  },
+  {
+   "value": 60.0,
+   "what": "ratio Population: Ecuador / French Polynesia"
+  },
+  {
+   "value": 0.016667,
+   "what": "ratio Population: French Polynesia / Ecuador"
+  },
+  {
+   "value": 7.8,
+   "what": "difference Population: Ecuador vs Greece"
+  },
+  {
+   "value": 1.764706,
+   "what": "ratio Population: Ecuador / Greece"
+  },
+  {
+   "value": 0.566667,
+   "what": "ratio Population: Greece / Ecuador"
+  },
+  {
+   "value": 7.4,
+   "what": "difference Population: Ecuador vs Honduras"
+  },
+  {
+   "value": 1.698113,
+   "what": "ratio Population: Ecuador / Honduras"
+  },
+  {
+   "value": 0.588889,
+   "what": "ratio Population: Honduras / Ecuador"
+  },
+  {
+   "value": 17.9,
+   "what": "difference Population: Ecuador vs Isle of Man"
+  },
+  {
+   "value": 180.0,
+   "what": "ratio Population: Ecuador / Isle of Man"
+  },
+  {
+   "value": 0.005556,
+   "what": "ratio Population: Isle of Man / Ecuador"
+  },
+  {
+   "value": 10.9,
+   "what": "difference Population: Ecuador vs Kyrgyzstan"
+  },
+  {
+   "value": 2.535211,
+   "what": "ratio Population: Ecuador / Kyrgyzstan"
+  },
+  {
+   "value": 0.394444,
+   "what": "ratio Population: Kyrgyzstan / Ecuador"
+  },
+  {
+   "value": 15.1,
+   "what": "difference Population: Ecuador vs Lithuania"
+  },
+  {
+   "value": 6.206897,
+   "what": "ratio Population: Ecuador / Lithuania"
+  },
+  {
+   "value": 0.161111,
+   "what": "ratio Population: Lithuania / Ecuador"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Population: Ecuador vs Syria"
+  },
+  {
+   "value": 0.762712,
+   "what": "ratio Population: Ecuador / Syria"
+  },
+  {
+   "value": 1.311111,
+   "what": "ratio Population: Syria / Ecuador"
+  },
+  {
+   "value": 9.9,
+   "what": "difference Population: French Polynesia vs Greece"
+  },
+  {
+   "value": 0.029412,
+   "what": "ratio Population: French Polynesia / Greece"
+  },
+  {
+   "value": 34.0,
+   "what": "ratio Population: Greece / French Polynesia"
+  },
+  {
+   "value": 10.3,
+   "what": "difference Population: French Polynesia vs Honduras"
+  },
+  {
+   "value": 0.028302,
+   "what": "ratio Population: French Polynesia / Honduras"
+  },
+  {
+   "value": 35.333333,
+   "what": "ratio Population: Honduras / French Polynesia"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Population: French Polynesia vs Isle of Man"
+  },
+  {
+   "value": 3.0,
+   "what": "ratio Population: French Polynesia / Isle of Man"
+  },
+  {
+   "value": 0.333333,
+   "what": "ratio Population: Isle of Man / French Polynesia"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Population: French Polynesia vs Kyrgyzstan"
+  },
+  {
+   "value": 0.042254,
+   "what": "ratio Population: French Polynesia / Kyrgyzstan"
+  },
+  {
+   "value": 23.666667,
+   "what": "ratio Population: Kyrgyzstan / French Polynesia"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Population: French Polynesia vs Lithuania"
+  },
+  {
+   "value": 0.103448,
+   "what": "ratio Population: French Polynesia / Lithuania"
+  },
+  {
+   "value": 9.666667,
+   "what": "ratio Population: Lithuania / French Polynesia"
+  },
+  {
+   "value": 23.3,
+   "what": "difference Population: French Polynesia vs Syria"
+  },
+  {
+   "value": 0.012712,
+   "what": "ratio Population: French Polynesia / Syria"
+  },
+  {
+   "value": 78.666667,
+   "what": "ratio Population: Syria / French Polynesia"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Population: Greece vs Honduras"
+  },
+  {
+   "value": 0.962264,
+   "what": "ratio Population: Greece / Honduras"
+  },
+  {
+   "value": 1.039216,
+   "what": "ratio Population: Honduras / Greece"
+  },
+  {
+   "value": 10.1,
+   "what": "difference Population: Greece vs Isle of Man"
+  },
+  {
+   "value": 102.0,
+   "what": "ratio Population: Greece / Isle of Man"
+  },
+  {
+   "value": 0.009804,
+   "what": "ratio Population: Isle of Man / Greece"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Population: Greece vs Kyrgyzstan"
+  },
+  {
+   "value": 1.43662,
+   "what": "ratio Population: Greece / Kyrgyzstan"
+  },
+  {
+   "value": 0.696078,
+   "what": "ratio Population: Kyrgyzstan / Greece"
+  },
+  {
+   "value": 7.3,
+   "what": "difference Population: Greece vs Lithuania"
+  },
+  {
+   "value": 3.517241,
+   "what": "ratio Population: Greece / Lithuania"
+  },
+  {
+   "value": 0.284314,
+   "what": "ratio Population: Lithuania / Greece"
+  },
+  {
+   "value": 13.4,
+   "what": "difference Population: Greece vs Syria"
+  },
+  {
+   "value": 0.432203,
+   "what": "ratio Population: Greece / Syria"
+  },
+  {
+   "value": 2.313725,
+   "what": "ratio Population: Syria / Greece"
+  },
+  {
+   "value": 10.5,
+   "what": "difference Population: Honduras vs Isle of Man"
+  },
+  {
+   "value": 106.0,
+   "what": "ratio Population: Honduras / Isle of Man"
+  },
+  {
+   "value": 0.009434,
+   "what": "ratio Population: Isle of Man / Honduras"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Population: Honduras vs Kyrgyzstan"
+  },
+  {
+   "value": 1.492958,
+   "what": "ratio Population: Honduras / Kyrgyzstan"
+  },
+  {
+   "value": 0.669811,
+   "what": "ratio Population: Kyrgyzstan / Honduras"
+  },
+  {
+   "value": 7.7,
+   "what": "difference Population: Honduras vs Lithuania"
+  },
+  {
+   "value": 3.655172,
+   "what": "ratio Population: Honduras / Lithuania"
+  },
+  {
+   "value": 0.273585,
+   "what": "ratio Population: Lithuania / Honduras"
+  },
+  {
+   "value": 13.0,
+   "what": "difference Population: Honduras vs Syria"
+  },
+  {
+   "value": 0.449153,
+   "what": "ratio Population: Honduras / Syria"
+  },
+  {
+   "value": 2.226415,
+   "what": "ratio Population: Syria / Honduras"
+  },
+  {
+   "value": 7.0,
+   "what": "difference Population: Isle of Man vs Kyrgyzstan"
+  },
+  {
+   "value": 0.014085,
+   "what": "ratio Population: Isle of Man / Kyrgyzstan"
+  },
+  {
+   "value": 71.0,
+   "what": "ratio Population: Kyrgyzstan / Isle of Man"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Population: Isle of Man vs Lithuania"
+  },
+  {
+   "value": 0.034483,
+   "what": "ratio Population: Isle of Man / Lithuania"
+  },
+  {
+   "value": 29.0,
+   "what": "ratio Population: Lithuania / Isle of Man"
+  },
+  {
+   "value": 23.5,
+   "what": "difference Population: Isle of Man vs Syria"
+  },
+  {
+   "value": 0.004237,
+   "what": "ratio Population: Isle of Man / Syria"
+  },
+  {
+   "value": 236.0,
+   "what": "ratio Population: Syria / Isle of Man"
+  },
+  {
+   "value": 4.2,
+   "what": "difference Population: Kyrgyzstan vs Lithuania"
+  },
+  {
+   "value": 2.448276,
+   "what": "ratio Population: Kyrgyzstan / Lithuania"
+  },
+  {
+   "value": 0.408451,
+   "what": "ratio Population: Lithuania / Kyrgyzstan"
+  },
+  {
+   "value": 16.5,
+   "what": "difference Population: Kyrgyzstan vs Syria"
+  },
+  {
+   "value": 0.300847,
+   "what": "ratio Population: Kyrgyzstan / Syria"
+  },
+  {
+   "value": 3.323944,
+   "what": "ratio Population: Syria / Kyrgyzstan"
+  },
+  {
+   "value": 20.7,
+   "what": "difference Population: Lithuania vs Syria"
+  },
+  {
+   "value": 0.122881,
+   "what": "ratio Population: Lithuania / Syria"
+  },
+  {
+   "value": 8.137931,
+   "what": "ratio Population: Syria / Lithuania"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Botswana",
+   "Brazil",
+   "British Virgin Islands",
+   "Cote d'Ivoire",
+   "Ecuador",
+   "French Polynesia",
+   "Greece",
+   "Honduras",
+   "Isle of Man",
+   "Kyrgyzstan",
+   "Lithuania",
+   "Syria"
+  ],
+  "series": [
+   "Population"
+  ]
+ }
+}

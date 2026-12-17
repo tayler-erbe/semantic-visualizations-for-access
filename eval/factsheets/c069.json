@@ -1,0 +1,562 @@
+{
+ "id": "c069",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "births per woman",
+ "decimals": 2,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Children born per woman by country, 2001",
+ "x_label": "Country",
+ "y_label": "Children born per woman (births per woman)",
+ "values": [
+  {
+   "x": "Denmark",
+   "series": "Children born per woman",
+   "value": 1.74
+  },
+  {
+   "x": "Iraq",
+   "series": "Children born per woman",
+   "value": 4.8
+  },
+  {
+   "x": "Latvia",
+   "series": "Children born per woman",
+   "value": 1.22
+  },
+  {
+   "x": "Lithuania",
+   "series": "Children born per woman",
+   "value": 1.28
+  },
+  {
+   "x": "Monaco",
+   "series": "Children born per woman",
+   "value": 2.18
+  },
+  {
+   "x": "South Sudan",
+   "series": "Children born per woman",
+   "value": 6.65
+  },
+  {
+   "x": "Turkey",
+   "series": "Children born per woman",
+   "value": 2.39
+  },
+  {
+   "x": "United Kingdom",
+   "series": "Children born per woman",
+   "value": 1.62
+  }
+ ],
+ "series": {
+  "Children born per woman": {
+   "max": {
+    "at": "South Sudan",
+    "value": 6.65
+   },
+   "min": {
+    "at": "Latvia",
+    "value": 1.22
+   },
+   "mean": 2.735
+  }
+ },
+ "categories": {
+  "Denmark": {
+   "max": {
+    "series": "Children born per woman",
+    "value": 1.74
+   },
+   "min": {
+    "series": "Children born per woman",
+    "value": 1.74
+   }
+  },
+  "Iraq": {
+   "max": {
+    "series": "Children born per woman",
+    "value": 4.8
+   },
+   "min": {
+    "series": "Children born per woman",
+    "value": 4.8
+   }
+  },
+  "Latvia": {
+   "max": {
+    "series": "Children born per woman",
+    "value": 1.22
+   },
+   "min": {
+    "series": "Children born per woman",
+    "value": 1.22
+   }
+  },
+  "Lithuania": {
+   "max": {
+    "series": "Children born per woman",
+    "value": 1.28
+   },
+   "min": {
+    "series": "Children born per woman",
+    "value": 1.28
+   }
+  },
+  "Monaco": {
+   "max": {
+    "series": "Children born per woman",
+    "value": 2.18
+   },
+   "min": {
+    "series": "Children born per woman",
+    "value": 2.18
+   }
+  },
+  "South Sudan": {
+   "max": {
+    "series": "Children born per woman",
+    "value": 6.65
+   },
+   "min": {
+    "series": "Children born per woman",
+    "value": 6.65
+   }
+  },
+  "Turkey": {
+   "max": {
+    "series": "Children born per woman",
+    "value": 2.39
+   },
+   "min": {
+    "series": "Children born per woman",
+    "value": 2.39
+   }
+  },
+  "United Kingdom": {
+   "max": {
+    "series": "Children born per woman",
+    "value": 1.62
+   },
+   "min": {
+    "series": "Children born per woman",
+    "value": 1.62
+   }
+  }
+ },
+ "ranks": {
+  "Children born per woman": [
+   "South Sudan",
+   "Iraq",
+   "Turkey",
+   "Monaco",
+   "Denmark",
+   "United Kingdom",
+   "Lithuania",
+   "Latvia"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "South Sudan",
+   "series": "Children born per woman",
+   "value": 6.65
+  },
+  "min": {
+   "x": "Latvia",
+   "series": "Children born per woman",
+   "value": 1.22
+  }
+ },
+ "numbers": [
+  {
+   "value": 1.74,
+   "what": "value Children born per woman at Denmark"
+  },
+  {
+   "value": 4.8,
+   "what": "value Children born per woman at Iraq"
+  },
+  {
+   "value": 1.22,
+   "what": "value Children born per woman at Latvia"
+  },
+  {
+   "value": 1.28,
+   "what": "value Children born per woman at Lithuania"
+  },
+  {
+   "value": 2.18,
+   "what": "value Children born per woman at Monaco"
+  },
+  {
+   "value": 6.65,
+   "what": "value Children born per woman at South Sudan"
+  },
+  {
+   "value": 2.39,
+   "what": "value Children born per woman at Turkey"
+  },
+  {
+   "value": 1.62,
+   "what": "value Children born per woman at United Kingdom"
+  },
+  {
+   "value": 2.735,
+   "what": "mean Children born per woman"
+  },
+  {
+   "value": 3.06,
+   "what": "difference Children born per woman: Denmark vs Iraq"
+  },
+  {
+   "value": 0.3625,
+   "what": "ratio Children born per woman: Denmark / Iraq"
+  },
+  {
+   "value": 2.758621,
+   "what": "ratio Children born per woman: Iraq / Denmark"
+  },
+  {
+   "value": 0.52,
+   "what": "difference Children born per woman: Denmark vs Latvia"
+  },
+  {
+   "value": 1.42623,
+   "what": "ratio Children born per woman: Denmark / Latvia"
+  },
+  {
+   "value": 0.701149,
+   "what": "ratio Children born per woman: Latvia / Denmark"
+  },
+  {
+   "value": 0.46,
+   "what": "difference Children born per woman: Denmark vs Lithuania"
+  },
+  {
+   "value": 1.359375,
+   "what": "ratio Children born per woman: Denmark / Lithuania"
+  },
+  {
+   "value": 0.735632,
+   "what": "ratio Children born per woman: Lithuania / Denmark"
+  },
+  {
+   "value": 0.44,
+   "what": "difference Children born per woman: Denmark vs Monaco"
+  },
+  {
+   "value": 0.798165,
+   "what": "ratio Children born per woman: Denmark / Monaco"
+  },
+  {
+   "value": 1.252874,
+   "what": "ratio Children born per woman: Monaco / Denmark"
+  },
+  {
+   "value": 4.91,
+   "what": "difference Children born per woman: Denmark vs South Sudan"
+  },
+  {
+   "value": 0.261654,
+   "what": "ratio Children born per woman: Denmark / South Sudan"
+  },
+  {
+   "value": 3.821839,
+   "what": "ratio Children born per woman: South Sudan / Denmark"
+  },
+  {
+   "value": 0.65,
+   "what": "difference Children born per woman: Denmark vs Turkey"
+  },
+  {
+   "value": 0.728033,
+   "what": "ratio Children born per woman: Denmark / Turkey"
+  },
+  {
+   "value": 1.373563,
+   "what": "ratio Children born per woman: Turkey / Denmark"
+  },
+  {
+   "value": 0.12,
+   "what": "difference Children born per woman: Denmark vs United Kingdom"
+  },
+  {
+   "value": 1.074074,
+   "what": "ratio Children born per woman: Denmark / United Kingdom"
+  },
+  {
+   "value": 0.931034,
+   "what": "ratio Children born per woman: United Kingdom / Denmark"
+  },
+  {
+   "value": 3.58,
+   "what": "difference Children born per woman: Iraq vs Latvia"
+  },
+  {
+   "value": 3.934426,
+   "what": "ratio Children born per woman: Iraq / Latvia"
+  },
+  {
+   "value": 0.254167,
+   "what": "ratio Children born per woman: Latvia / Iraq"
+  },
+  {
+   "value": 3.52,
+   "what": "difference Children born per woman: Iraq vs Lithuania"
+  },
+  {
+   "value": 3.75,
+   "what": "ratio Children born per woman: Iraq / Lithuania"
+  },
+  {
+   "value": 0.266667,
+   "what": "ratio Children born per woman: Lithuania / Iraq"
+  },
+  {
+   "value": 2.62,
+   "what": "difference Children born per woman: Iraq vs Monaco"
+  },
+  {
+   "value": 2.201835,
+   "what": "ratio Children born per woman: Iraq / Monaco"
+  },
+  {
+   "value": 0.454167,
+   "what": "ratio Children born per woman: Monaco / Iraq"
+  },
+  {
+   "value": 1.85,
+   "what": "difference Children born per woman: Iraq vs South Sudan"
+  },
+  {
+   "value": 0.721805,
+   "what": "ratio Children born per woman: Iraq / South Sudan"
+  },
+  {
+   "value": 1.385417,
+   "what": "ratio Children born per woman: South Sudan / Iraq"
+  },
+  {
+   "value": 2.41,
+   "what": "difference Children born per woman: Iraq vs Turkey"
+  },
+  {
+   "value": 2.008368,
+   "what": "ratio Children born per woman: Iraq / Turkey"
+  },
+  {
+   "value": 0.497917,
+   "what": "ratio Children born per woman: Turkey / Iraq"
+  },
+  {
+   "value": 3.18,
+   "what": "difference Children born per woman: Iraq vs United Kingdom"
+  },
+  {
+   "value": 2.962963,
+   "what": "ratio Children born per woman: Iraq / United Kingdom"
+  },
+  {
+   "value": 0.3375,
+   "what": "ratio Children born per woman: United Kingdom / Iraq"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Children born per woman: Latvia vs Lithuania"
+  },
+  {
+   "value": 0.953125,
+   "what": "ratio Children born per woman: Latvia / Lithuania"
+  },
+  {
+   "value": 1.04918,
+   "what": "ratio Children born per woman: Lithuania / Latvia"
+  },
+  {
+   "value": 0.96,
+   "what": "difference Children born per woman: Latvia vs Monaco"
+  },
+  {
+   "value": 0.559633,
+   "what": "ratio Children born per woman: Latvia / Monaco"
+  },
+  {
+   "value": 1.786885,
+   "what": "ratio Children born per woman: Monaco / Latvia"
+  },
+  {
+   "value": 5.43,
+   "what": "difference Children born per woman: Latvia vs South Sudan"
+  },
+  {
+   "value": 0.183459,
+   "what": "ratio Children born per woman: Latvia / South Sudan"
+  },
+  {
+   "value": 5.45082,
+   "what": "ratio Children born per woman: South Sudan / Latvia"
+  },
+  {
+   "value": 1.17,
+   "what": "difference Children born per woman: Latvia vs Turkey"
+  },
+  {
+   "value": 0.51046,
+   "what": "ratio Children born per woman: Latvia / Turkey"
+  },
+  {
+   "value": 1.959016,
+   "what": "ratio Children born per woman: Turkey / Latvia"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Children born per woman: Latvia vs United Kingdom"
+  },
+  {
+   "value": 0.753086,
+   "what": "ratio Children born per woman: Latvia / United Kingdom"
+  },
+  {
+   "value": 1.327869,
+   "what": "ratio Children born per woman: United Kingdom / Latvia"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Children born per woman: Lithuania vs Monaco"
+  },
+  {
+   "value": 0.587156,
+   "what": "ratio Children born per woman: Lithuania / Monaco"
+  },
+  {
+   "value": 1.703125,
+   "what": "ratio Children born per woman: Monaco / Lithuania"
+  },
+  {
+   "value": 5.37,
+   "what": "difference Children born per woman: Lithuania vs South Sudan"
+  },
+  {
+   "value": 0.192481,
+   "what": "ratio Children born per woman: Lithuania / South Sudan"
+  },
+  {
+   "value": 5.195312,
+   "what": "ratio Children born per woman: South Sudan / Lithuania"
+  },
+  {
+   "value": 1.11,
+   "what": "difference Children born per woman: Lithuania vs Turkey"
+  },
+  {
+   "value": 0.535565,
+   "what": "ratio Children born per woman: Lithuania / Turkey"
+  },
+  {
+   "value": 1.867188,
+   "what": "ratio Children born per woman: Turkey / Lithuania"
+  },
+  {
+   "value": 0.34,
+   "what": "difference Children born per woman: Lithuania vs United Kingdom"
+  },
+  {
+   "value": 0.790123,
+   "what": "ratio Children born per woman: Lithuania / United Kingdom"
+  },
+  {
+   "value": 1.265625,
+   "what": "ratio Children born per woman: United Kingdom / Lithuania"
+  },
+  {
+   "value": 4.47,
+   "what": "difference Children born per woman: Monaco vs South Sudan"
+  },
+  {
+   "value": 0.32782,
+   "what": "ratio Children born per woman: Monaco / South Sudan"
+  },
+  {
+   "value": 3.050459,
+   "what": "ratio Children born per woman: South Sudan / Monaco"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Children born per woman: Monaco vs Turkey"
+  },
+  {
+   "value": 0.912134,
+   "what": "ratio Children born per woman: Monaco / Turkey"
+  },
+  {
+   "value": 1.09633,
+   "what": "ratio Children born per woman: Turkey / Monaco"
+  },
+  {
+   "value": 0.56,
+   "what": "difference Children born per woman: Monaco vs United Kingdom"
+  },
+  {
+   "value": 1.345679,
+   "what": "ratio Children born per woman: Monaco / United Kingdom"
+  },
+  {
+   "value": 0.743119,
+   "what": "ratio Children born per woman: United Kingdom / Monaco"
+  },
+  {
+   "value": 4.26,
+   "what": "difference Children born per woman: South Sudan vs Turkey"
+  },
+  {
+   "value": 2.782427,
+   "what": "ratio Children born per woman: South Sudan / Turkey"
+  },
+  {
+   "value": 0.359398,
+   "what": "ratio Children born per woman: Turkey / South Sudan"
+  },
+  {
+   "value": 5.03,
+   "what": "difference Children born per woman: South Sudan vs United Kingdom"
+  },
+  {
+   "value": 4.104938,
+   "what": "ratio Children born per woman: South Sudan / United Kingdom"
+  },
+  {
+   "value": 0.243609,
+   "what": "ratio Children born per woman: United Kingdom / South Sudan"
+  },
+  {
+   "value": 0.77,
+   "what": "difference Children born per woman: Turkey vs United Kingdom"
+  },
+  {
+   "value": 1.475309,
+   "what": "ratio Children born per woman: Turkey / United Kingdom"
+  },
+  {
+   "value": 0.677824,
+   "what": "ratio Children born per woman: United Kingdom / Turkey"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Denmark",
+   "Iraq",
+   "Latvia",
+   "Lithuania",
+   "Monaco",
+   "South Sudan",
+   "Turkey",
+   "United Kingdom"
+  ],
+  "series": [
+   "Children born per woman"
+  ]
+ }
+}

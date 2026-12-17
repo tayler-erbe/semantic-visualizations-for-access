@@ -1,0 +1,16 @@
+{
+  "type": "stacked_bar",
+  "complexity": "5+",
+  "dataset": "share-elec-by-source",
+  "title": "Share of electricity from coal, gas, solar, oil and bioenergy, 2020",
+  "x_label": "Country",
+  "y_label": "Share of electricity (%)",
+  "unit": "%",
+  "decimals": 1,
+  "x_is_year": false,
+  "id": "c014",
+  "source": "Our World in Data, grapher/share-elec-by-source; Ember (2026) and other sources - with major processing by Our World in Data",
+  "source_url": "https://ourworldindata.org/grapher/share-elec-by-source",
+  "license": "CC BY 4.0 (Our World in Data)",
+  "retrieved": "2026-12-16"
+}

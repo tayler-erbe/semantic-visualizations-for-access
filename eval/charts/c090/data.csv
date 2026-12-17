@@ -1,0 +1,37 @@
+x,series,value
+Kyrgyzstan,Coal,7.1
+Kyrgyzstan,Gas,0.5
+Kyrgyzstan,Hydro,91.8
+Kyrgyzstan,Solar,0.0
+Kyrgyzstan,Wind,0.0
+Kyrgyzstan,Oil,0.6
+Libya,Coal,0.0
+Libya,Gas,65.6
+Libya,Hydro,0.0
+Libya,Solar,0.0
+Libya,Wind,0.0
+Libya,Oil,34.4
+Palestine,Coal,0.0
+Palestine,Gas,0.0
+Palestine,Hydro,0.0
+Palestine,Solar,14.3
+Palestine,Wind,0.0
+Palestine,Oil,85.7
+Peru,Coal,0.2
+Peru,Gas,37.9
+Peru,Hydro,56.2
+Peru,Solar,1.4
+Peru,Wind,2.7
+Peru,Oil,0.8
+Syria,Coal,0.0
+Syria,Gas,47.0
+Syria,Hydro,3.4
+Syria,Solar,0.0
+Syria,Wind,0.0
+Syria,Oil,49.5
+United States,Coal,27.4
+United States,Gas,35.0
+United States,Hydro,6.8
+United States,Solar,2.2
+United States,Wind,6.5
+United States,Oil,1.0

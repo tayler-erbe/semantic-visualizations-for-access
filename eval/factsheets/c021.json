@@ -1,0 +1,562 @@
+{
+ "id": "c021",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of people living in cities by country, 2001",
+ "x_label": "Country",
+ "y_label": "Share of people living in cities (%)",
+ "values": [
+  {
+   "x": "Algeria",
+   "series": "Share of people living in cities",
+   "value": 60.6
+  },
+  {
+   "x": "Cook Islands",
+   "series": "Share of people living in cities",
+   "value": 66.9
+  },
+  {
+   "x": "Ecuador",
+   "series": "Share of people living in cities",
+   "value": 61.0
+  },
+  {
+   "x": "Grenada",
+   "series": "Share of people living in cities",
+   "value": 35.9
+  },
+  {
+   "x": "Lesotho",
+   "series": "Share of people living in cities",
+   "value": 19.9
+  },
+  {
+   "x": "North Korea",
+   "series": "Share of people living in cities",
+   "value": 59.5
+  },
+  {
+   "x": "Philippines",
+   "series": "Share of people living in cities",
+   "value": 39.5
+  },
+  {
+   "x": "Syria",
+   "series": "Share of people living in cities",
+   "value": 52.3
+  }
+ ],
+ "series": {
+  "Share of people living in cities": {
+   "max": {
+    "at": "Cook Islands",
+    "value": 66.9
+   },
+   "min": {
+    "at": "Lesotho",
+    "value": 19.9
+   },
+   "mean": 49.45
+  }
+ },
+ "categories": {
+  "Algeria": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 60.6
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 60.6
+   }
+  },
+  "Cook Islands": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 66.9
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 66.9
+   }
+  },
+  "Ecuador": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 61.0
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 61.0
+   }
+  },
+  "Grenada": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 35.9
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 35.9
+   }
+  },
+  "Lesotho": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 19.9
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 19.9
+   }
+  },
+  "North Korea": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 59.5
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 59.5
+   }
+  },
+  "Philippines": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 39.5
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 39.5
+   }
+  },
+  "Syria": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 52.3
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 52.3
+   }
+  }
+ },
+ "ranks": {
+  "Share of people living in cities": [
+   "Cook Islands",
+   "Ecuador",
+   "Algeria",
+   "North Korea",
+   "Syria",
+   "Philippines",
+   "Grenada",
+   "Lesotho"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Cook Islands",
+   "series": "Share of people living in cities",
+   "value": 66.9
+  },
+  "min": {
+   "x": "Lesotho",
+   "series": "Share of people living in cities",
+   "value": 19.9
+  }
+ },
+ "numbers": [
+  {
+   "value": 60.6,
+   "what": "value Share of people living in cities at Algeria"
+  },
+  {
+   "value": 66.9,
+   "what": "value Share of people living in cities at Cook Islands"
+  },
+  {
+   "value": 61.0,
+   "what": "value Share of people living in cities at Ecuador"
+  },
+  {
+   "value": 35.9,
+   "what": "value Share of people living in cities at Grenada"
+  },
+  {
+   "value": 19.9,
+   "what": "value Share of people living in cities at Lesotho"
+  },
+  {
+   "value": 59.5,
+   "what": "value Share of people living in cities at North Korea"
+  },
+  {
+   "value": 39.5,
+   "what": "value Share of people living in cities at Philippines"
+  },
+  {
+   "value": 52.3,
+   "what": "value Share of people living in cities at Syria"
+  },
+  {
+   "value": 49.45,
+   "what": "mean Share of people living in cities"
+  },
+  {
+   "value": 6.3,
+   "what": "difference Share of people living in cities: Algeria vs Cook Islands"
+  },
+  {
+   "value": 0.90583,
+   "what": "ratio Share of people living in cities: Algeria / Cook Islands"
+  },
+  {
+   "value": 1.10396,
+   "what": "ratio Share of people living in cities: Cook Islands / Algeria"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Share of people living in cities: Algeria vs Ecuador"
+  },
+  {
+   "value": 0.993443,
+   "what": "ratio Share of people living in cities: Algeria / Ecuador"
+  },
+  {
+   "value": 1.006601,
+   "what": "ratio Share of people living in cities: Ecuador / Algeria"
+  },
+  {
+   "value": 24.7,
+   "what": "difference Share of people living in cities: Algeria vs Grenada"
+  },
+  {
+   "value": 1.688022,
+   "what": "ratio Share of people living in cities: Algeria / Grenada"
+  },
+  {
+   "value": 0.592409,
+   "what": "ratio Share of people living in cities: Grenada / Algeria"
+  },
+  {
+   "value": 40.7,
+   "what": "difference Share of people living in cities: Algeria vs Lesotho"
+  },
+  {
+   "value": 3.045226,
+   "what": "ratio Share of people living in cities: Algeria / Lesotho"
+  },
+  {
+   "value": 0.328383,
+   "what": "ratio Share of people living in cities: Lesotho / Algeria"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Share of people living in cities: Algeria vs North Korea"
+  },
+  {
+   "value": 1.018487,
+   "what": "ratio Share of people living in cities: Algeria / North Korea"
+  },
+  {
+   "value": 0.981848,
+   "what": "ratio Share of people living in cities: North Korea / Algeria"
+  },
+  {
+   "value": 21.1,
+   "what": "difference Share of people living in cities: Algeria vs Philippines"
+  },
+  {
+   "value": 1.534177,
+   "what": "ratio Share of people living in cities: Algeria / Philippines"
+  },
+  {
+   "value": 0.651815,
+   "what": "ratio Share of people living in cities: Philippines / Algeria"
+  },
+  {
+   "value": 8.3,
+   "what": "difference Share of people living in cities: Algeria vs Syria"
+  },
+  {
+   "value": 1.1587,
+   "what": "ratio Share of people living in cities: Algeria / Syria"
+  },
+  {
+   "value": 0.863036,
+   "what": "ratio Share of people living in cities: Syria / Algeria"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Share of people living in cities: Cook Islands vs Ecuador"
+  },
+  {
+   "value": 1.096721,
+   "what": "ratio Share of people living in cities: Cook Islands / Ecuador"
+  },
+  {
+   "value": 0.911809,
+   "what": "ratio Share of people living in cities: Ecuador / Cook Islands"
+  },
+  {
+   "value": 31.0,
+   "what": "difference Share of people living in cities: Cook Islands vs Grenada"
+  },
+  {
+   "value": 1.86351,
+   "what": "ratio Share of people living in cities: Cook Islands / Grenada"
+  },
+  {
+   "value": 0.536622,
+   "what": "ratio Share of people living in cities: Grenada / Cook Islands"
+  },
+  {
+   "value": 47.0,
+   "what": "difference Share of people living in cities: Cook Islands vs Lesotho"
+  },
+  {
+   "value": 3.361809,
+   "what": "ratio Share of people living in cities: Cook Islands / Lesotho"
+  },
+  {
+   "value": 0.297459,
+   "what": "ratio Share of people living in cities: Lesotho / Cook Islands"
+  },
+  {
+   "value": 7.4,
+   "what": "difference Share of people living in cities: Cook Islands vs North Korea"
+  },
+  {
+   "value": 1.12437,
+   "what": "ratio Share of people living in cities: Cook Islands / North Korea"
+  },
+  {
+   "value": 0.889387,
+   "what": "ratio Share of people living in cities: North Korea / Cook Islands"
+  },
+  {
+   "value": 27.4,
+   "what": "difference Share of people living in cities: Cook Islands vs Philippines"
+  },
+  {
+   "value": 1.693671,
+   "what": "ratio Share of people living in cities: Cook Islands / Philippines"
+  },
+  {
+   "value": 0.590433,
+   "what": "ratio Share of people living in cities: Philippines / Cook Islands"
+  },
+  {
+   "value": 14.6,
+   "what": "difference Share of people living in cities: Cook Islands vs Syria"
+  },
+  {
+   "value": 1.279159,
+   "what": "ratio Share of people living in cities: Cook Islands / Syria"
+  },
+  {
+   "value": 0.781764,
+   "what": "ratio Share of people living in cities: Syria / Cook Islands"
+  },
+  {
+   "value": 25.1,
+   "what": "difference Share of people living in cities: Ecuador vs Grenada"
+  },
+  {
+   "value": 1.699164,
+   "what": "ratio Share of people living in cities: Ecuador / Grenada"
+  },
+  {
+   "value": 0.588525,
+   "what": "ratio Share of people living in cities: Grenada / Ecuador"
+  },
+  {
+   "value": 41.1,
+   "what": "difference Share of people living in cities: Ecuador vs Lesotho"
+  },
+  {
+   "value": 3.065327,
+   "what": "ratio Share of people living in cities: Ecuador / Lesotho"
+  },
+  {
+   "value": 0.32623,
+   "what": "ratio Share of people living in cities: Lesotho / Ecuador"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Share of people living in cities: Ecuador vs North Korea"
+  },
+  {
+   "value": 1.02521,
+   "what": "ratio Share of people living in cities: Ecuador / North Korea"
+  },
+  {
+   "value": 0.97541,
+   "what": "ratio Share of people living in cities: North Korea / Ecuador"
+  },
+  {
+   "value": 21.5,
+   "what": "difference Share of people living in cities: Ecuador vs Philippines"
+  },
+  {
+   "value": 1.544304,
+   "what": "ratio Share of people living in cities: Ecuador / Philippines"
+  },
+  {
+   "value": 0.647541,
+   "what": "ratio Share of people living in cities: Philippines / Ecuador"
+  },
+  {
+   "value": 8.7,
+   "what": "difference Share of people living in cities: Ecuador vs Syria"
+  },
+  {
+   "value": 1.166348,
+   "what": "ratio Share of people living in cities: Ecuador / Syria"
+  },
+  {
+   "value": 0.857377,
+   "what": "ratio Share of people living in cities: Syria / Ecuador"
+  },
+  {
+   "value": 16.0,
+   "what": "difference Share of people living in cities: Grenada vs Lesotho"
+  },
+  {
+   "value": 1.80402,
+   "what": "ratio Share of people living in cities: Grenada / Lesotho"
+  },
+  {
+   "value": 0.554318,
+   "what": "ratio Share of people living in cities: Lesotho / Grenada"
+  },
+  {
+   "value": 23.6,
+   "what": "difference Share of people living in cities: Grenada vs North Korea"
+  },
+  {
+   "value": 0.603361,
+   "what": "ratio Share of people living in cities: Grenada / North Korea"
+  },
+  {
+   "value": 1.657382,
+   "what": "ratio Share of people living in cities: North Korea / Grenada"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Share of people living in cities: Grenada vs Philippines"
+  },
+  {
+   "value": 0.908861,
+   "what": "ratio Share of people living in cities: Grenada / Philippines"
+  },
+  {
+   "value": 1.100279,
+   "what": "ratio Share of people living in cities: Philippines / Grenada"
+  },
+  {
+   "value": 16.4,
+   "what": "difference Share of people living in cities: Grenada vs Syria"
+  },
+  {
+   "value": 0.686424,
+   "what": "ratio Share of people living in cities: Grenada / Syria"
+  },
+  {
+   "value": 1.456825,
+   "what": "ratio Share of people living in cities: Syria / Grenada"
+  },
+  {
+   "value": 39.6,
+   "what": "difference Share of people living in cities: Lesotho vs North Korea"
+  },
+  {
+   "value": 0.334454,
+   "what": "ratio Share of people living in cities: Lesotho / North Korea"
+  },
+  {
+   "value": 2.98995,
+   "what": "ratio Share of people living in cities: North Korea / Lesotho"
+  },
+  {
+   "value": 19.6,
+   "what": "difference Share of people living in cities: Lesotho vs Philippines"
+  },
+  {
+   "value": 0.503797,
+   "what": "ratio Share of people living in cities: Lesotho / Philippines"
+  },
+  {
+   "value": 1.984925,
+   "what": "ratio Share of people living in cities: Philippines / Lesotho"
+  },
+  {
+   "value": 32.4,
+   "what": "difference Share of people living in cities: Lesotho vs Syria"
+  },
+  {
+   "value": 0.380497,
+   "what": "ratio Share of people living in cities: Lesotho / Syria"
+  },
+  {
+   "value": 2.628141,
+   "what": "ratio Share of people living in cities: Syria / Lesotho"
+  },
+  {
+   "value": 20.0,
+   "what": "difference Share of people living in cities: North Korea vs Philippines"
+  },
+  {
+   "value": 1.506329,
+   "what": "ratio Share of people living in cities: North Korea / Philippines"
+  },
+  {
+   "value": 0.663866,
+   "what": "ratio Share of people living in cities: Philippines / North Korea"
+  },
+  {
+   "value": 7.2,
+   "what": "difference Share of people living in cities: North Korea vs Syria"
+  },
+  {
+   "value": 1.137667,
+   "what": "ratio Share of people living in cities: North Korea / Syria"
+  },
+  {
+   "value": 0.878992,
+   "what": "ratio Share of people living in cities: Syria / North Korea"
+  },
+  {
+   "value": 12.8,
+   "what": "difference Share of people living in cities: Philippines vs Syria"
+  },
+  {
+   "value": 0.755258,
+   "what": "ratio Share of people living in cities: Philippines / Syria"
+  },
+  {
+   "value": 1.324051,
+   "what": "ratio Share of people living in cities: Syria / Philippines"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Algeria",
+   "Cook Islands",
+   "Ecuador",
+   "Grenada",
+   "Lesotho",
+   "North Korea",
+   "Philippines",
+   "Syria"
+  ],
+  "series": [
+   "Share of people living in cities"
+  ]
+ }
+}

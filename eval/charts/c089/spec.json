@@ -1,0 +1,16 @@
+{
+  "type": "horizontal_bar",
+  "complexity": "1",
+  "dataset": "population",
+  "title": "Population by country, 2001",
+  "x_label": "Country",
+  "y_label": "Population (million people)",
+  "unit": "million people",
+  "decimals": 1,
+  "x_is_year": false,
+  "id": "c089",
+  "source": "Our World in Data, grapher/population; HYDE (2023); Gapminder (2022); UN WPP (2024) - with major processing by Our World in Data",
+  "source_url": "https://ourworldindata.org/grapher/population",
+  "license": "CC BY 4.0 (Our World in Data)",
+  "retrieved": "2026-12-16"
+}

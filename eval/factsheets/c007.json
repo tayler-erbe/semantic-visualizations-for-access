@@ -1,0 +1,830 @@
+{
+ "id": "c007",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "million tonnes",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Annual CO2 emissions by country, 1996 to 2016",
+ "x_label": "Country",
+ "y_label": "Annual CO2 emissions (million tonnes)",
+ "values": [
+  {
+   "x": "Dominican Republic",
+   "series": "1996",
+   "value": 16.5
+  },
+  {
+   "x": "Dominican Republic",
+   "series": "2006",
+   "value": 19.0
+  },
+  {
+   "x": "Dominican Republic",
+   "series": "2016",
+   "value": 24.1
+  },
+  {
+   "x": "New Zealand",
+   "series": "1996",
+   "value": 29.3
+  },
+  {
+   "x": "New Zealand",
+   "series": "2006",
+   "value": 37.3
+  },
+  {
+   "x": "New Zealand",
+   "series": "2016",
+   "value": 34.2
+  },
+  {
+   "x": "Sudan",
+   "series": "1996",
+   "value": 4.2
+  },
+  {
+   "x": "Sudan",
+   "series": "2006",
+   "value": 11.8
+  },
+  {
+   "x": "Sudan",
+   "series": "2016",
+   "value": 19.8
+  },
+  {
+   "x": "United Arab Emirates",
+   "series": "1996",
+   "value": 76.6
+  },
+  {
+   "x": "United Arab Emirates",
+   "series": "2006",
+   "value": 118.3
+  },
+  {
+   "x": "United Arab Emirates",
+   "series": "2016",
+   "value": 217.4
+  }
+ ],
+ "series": {
+  "Dominican Republic": {
+   "first": {
+    "at": "1996",
+    "value": 16.5
+   },
+   "last": {
+    "at": "2016",
+    "value": 24.1
+   },
+   "change": 7.600000000000001,
+   "direction": "up",
+   "pct_change": 46.06060606060607,
+   "max": {
+    "at": "2016",
+    "value": 24.1
+   },
+   "min": {
+    "at": "1996",
+    "value": 16.5
+   },
+   "mean": 19.866666666666667,
+   "largest_step": {
+    "from": "2006",
+    "to": "2016",
+    "change": 5.100000000000001
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2006",
+     "change": 2.5,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2016",
+     "change": 5.100000000000001,
+     "direction": "up"
+    }
+   ]
+  },
+  "New Zealand": {
+   "first": {
+    "at": "1996",
+    "value": 29.3
+   },
+   "last": {
+    "at": "2016",
+    "value": 34.2
+   },
+   "change": 4.900000000000002,
+   "direction": "up",
+   "pct_change": 16.723549488054616,
+   "max": {
+    "at": "2006",
+    "value": 37.3
+   },
+   "min": {
+    "at": "1996",
+    "value": 29.3
+   },
+   "mean": 33.6,
+   "largest_step": {
+    "from": "1996",
+    "to": "2006",
+    "change": 7.9999999999999964
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2006",
+     "change": 7.9999999999999964,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2016",
+     "change": -3.0999999999999943,
+     "direction": "down"
+    }
+   ]
+  },
+  "Sudan": {
+   "first": {
+    "at": "1996",
+    "value": 4.2
+   },
+   "last": {
+    "at": "2016",
+    "value": 19.8
+   },
+   "change": 15.600000000000001,
+   "direction": "up",
+   "pct_change": 371.42857142857144,
+   "max": {
+    "at": "2016",
+    "value": 19.8
+   },
+   "min": {
+    "at": "1996",
+    "value": 4.2
+   },
+   "mean": 11.933333333333335,
+   "largest_step": {
+    "from": "2006",
+    "to": "2016",
+    "change": 8.0
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2006",
+     "change": 7.6000000000000005,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2016",
+     "change": 8.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "United Arab Emirates": {
+   "first": {
+    "at": "1996",
+    "value": 76.6
+   },
+   "last": {
+    "at": "2016",
+    "value": 217.4
+   },
+   "change": 140.8,
+   "direction": "up",
+   "pct_change": 183.81201044386427,
+   "max": {
+    "at": "2016",
+    "value": 217.4
+   },
+   "min": {
+    "at": "1996",
+    "value": 76.6
+   },
+   "mean": 137.43333333333334,
+   "largest_step": {
+    "from": "2006",
+    "to": "2016",
+    "change": 99.10000000000001
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2006",
+     "change": 41.7,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2016",
+     "change": 99.10000000000001,
+     "direction": "up"
+    }
+   ]
+  },
+  "1996": {
+   "max": {
+    "at": "United Arab Emirates",
+    "value": 76.6
+   },
+   "min": {
+    "at": "Sudan",
+    "value": 4.2
+   },
+   "mean": 31.65
+  },
+  "2006": {
+   "max": {
+    "at": "United Arab Emirates",
+    "value": 118.3
+   },
+   "min": {
+    "at": "Sudan",
+    "value": 11.8
+   },
+   "mean": 46.6
+  },
+  "2016": {
+   "max": {
+    "at": "United Arab Emirates",
+    "value": 217.4
+   },
+   "min": {
+    "at": "Sudan",
+    "value": 19.8
+   },
+   "mean": 73.875
+  }
+ },
+ "categories": {
+  "Dominican Republic": {
+   "max": {
+    "series": "2016",
+    "value": 24.1
+   },
+   "min": {
+    "series": "1996",
+    "value": 16.5
+   }
+  },
+  "New Zealand": {
+   "max": {
+    "series": "2006",
+    "value": 37.3
+   },
+   "min": {
+    "series": "1996",
+    "value": 29.3
+   }
+  },
+  "Sudan": {
+   "max": {
+    "series": "2016",
+    "value": 19.8
+   },
+   "min": {
+    "series": "1996",
+    "value": 4.2
+   }
+  },
+  "United Arab Emirates": {
+   "max": {
+    "series": "2016",
+    "value": 217.4
+   },
+   "min": {
+    "series": "1996",
+    "value": 76.6
+   }
+  }
+ },
+ "ranks": {
+  "1996": [
+   "United Arab Emirates",
+   "New Zealand",
+   "Dominican Republic",
+   "Sudan"
+  ],
+  "2006": [
+   "United Arab Emirates",
+   "New Zealand",
+   "Dominican Republic",
+   "Sudan"
+  ],
+  "2016": [
+   "United Arab Emirates",
+   "New Zealand",
+   "Dominican Republic",
+   "Sudan"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "United Arab Emirates",
+   "series": "2016",
+   "value": 217.4
+  },
+  "min": {
+   "x": "Sudan",
+   "series": "1996",
+   "value": 4.2
+  }
+ },
+ "numbers": [
+  {
+   "value": 16.5,
+   "what": "value 1996 at Dominican Republic"
+  },
+  {
+   "value": 19.0,
+   "what": "value 2006 at Dominican Republic"
+  },
+  {
+   "value": 24.1,
+   "what": "value 2016 at Dominican Republic"
+  },
+  {
+   "value": 29.3,
+   "what": "value 1996 at New Zealand"
+  },
+  {
+   "value": 37.3,
+   "what": "value 2006 at New Zealand"
+  },
+  {
+   "value": 34.2,
+   "what": "value 2016 at New Zealand"
+  },
+  {
+   "value": 4.2,
+   "what": "value 1996 at Sudan"
+  },
+  {
+   "value": 11.8,
+   "what": "value 2006 at Sudan"
+  },
+  {
+   "value": 19.8,
+   "what": "value 2016 at Sudan"
+  },
+  {
+   "value": 76.6,
+   "what": "value 1996 at United Arab Emirates"
+  },
+  {
+   "value": 118.3,
+   "what": "value 2006 at United Arab Emirates"
+  },
+  {
+   "value": 217.4,
+   "what": "value 2016 at United Arab Emirates"
+  },
+  {
+   "value": 7.6,
+   "what": "change Dominican Republic 1996 to 2016"
+  },
+  {
+   "value": 19.866667,
+   "what": "mean Dominican Republic"
+  },
+  {
+   "value": 46.060606,
+   "what": "percent change Dominican Republic"
+  },
+  {
+   "value": 2.5,
+   "what": "change Dominican Republic 1996 to 2006"
+  },
+  {
+   "value": 15.151515,
+   "what": "percent change Dominican Republic 1996 to 2006"
+  },
+  {
+   "value": 7.6,
+   "what": "change Dominican Republic 1996 to 2016"
+  },
+  {
+   "value": 46.060606,
+   "what": "percent change Dominican Republic 1996 to 2016"
+  },
+  {
+   "value": 5.1,
+   "what": "change Dominican Republic 2006 to 2016"
+  },
+  {
+   "value": 26.842105,
+   "what": "percent change Dominican Republic 2006 to 2016"
+  },
+  {
+   "value": 4.9,
+   "what": "change New Zealand 1996 to 2016"
+  },
+  {
+   "value": 33.6,
+   "what": "mean New Zealand"
+  },
+  {
+   "value": 16.723549,
+   "what": "percent change New Zealand"
+  },
+  {
+   "value": 8.0,
+   "what": "change New Zealand 1996 to 2006"
+  },
+  {
+   "value": 27.303754,
+   "what": "percent change New Zealand 1996 to 2006"
+  },
+  {
+   "value": 4.9,
+   "what": "change New Zealand 1996 to 2016"
+  },
+  {
+   "value": 16.723549,
+   "what": "percent change New Zealand 1996 to 2016"
+  },
+  {
+   "value": 3.1,
+   "what": "change New Zealand 2006 to 2016"
+  },
+  {
+   "value": 8.310992,
+   "what": "percent change New Zealand 2006 to 2016"
+  },
+  {
+   "value": 15.6,
+   "what": "change Sudan 1996 to 2016"
+  },
+  {
+   "value": 11.933333,
+   "what": "mean Sudan"
+  },
+  {
+   "value": 371.428571,
+   "what": "percent change Sudan"
+  },
+  {
+   "value": 7.6,
+   "what": "change Sudan 1996 to 2006"
+  },
+  {
+   "value": 180.952381,
+   "what": "percent change Sudan 1996 to 2006"
+  },
+  {
+   "value": 15.6,
+   "what": "change Sudan 1996 to 2016"
+  },
+  {
+   "value": 371.428571,
+   "what": "percent change Sudan 1996 to 2016"
+  },
+  {
+   "value": 8.0,
+   "what": "change Sudan 2006 to 2016"
+  },
+  {
+   "value": 67.79661,
+   "what": "percent change Sudan 2006 to 2016"
+  },
+  {
+   "value": 140.8,
+   "what": "change United Arab Emirates 1996 to 2016"
+  },
+  {
+   "value": 137.433333,
+   "what": "mean United Arab Emirates"
+  },
+  {
+   "value": 183.81201,
+   "what": "percent change United Arab Emirates"
+  },
+  {
+   "value": 41.7,
+   "what": "change United Arab Emirates 1996 to 2006"
+  },
+  {
+   "value": 54.438642,
+   "what": "percent change United Arab Emirates 1996 to 2006"
+  },
+  {
+   "value": 140.8,
+   "what": "change United Arab Emirates 1996 to 2016"
+  },
+  {
+   "value": 183.81201,
+   "what": "percent change United Arab Emirates 1996 to 2016"
+  },
+  {
+   "value": 99.1,
+   "what": "change United Arab Emirates 2006 to 2016"
+  },
+  {
+   "value": 83.770076,
+   "what": "percent change United Arab Emirates 2006 to 2016"
+  },
+  {
+   "value": 31.65,
+   "what": "mean 1996"
+  },
+  {
+   "value": 12.8,
+   "what": "difference 1996: Dominican Republic vs New Zealand"
+  },
+  {
+   "value": 0.56314,
+   "what": "ratio 1996: Dominican Republic / New Zealand"
+  },
+  {
+   "value": 1.775758,
+   "what": "ratio 1996: New Zealand / Dominican Republic"
+  },
+  {
+   "value": 12.3,
+   "what": "difference 1996: Dominican Republic vs Sudan"
+  },
+  {
+   "value": 3.928571,
+   "what": "ratio 1996: Dominican Republic / Sudan"
+  },
+  {
+   "value": 0.254545,
+   "what": "ratio 1996: Sudan / Dominican Republic"
+  },
+  {
+   "value": 60.1,
+   "what": "difference 1996: Dominican Republic vs United Arab Emirates"
+  },
+  {
+   "value": 0.215405,
+   "what": "ratio 1996: Dominican Republic / United Arab Emirates"
+  },
+  {
+   "value": 4.642424,
+   "what": "ratio 1996: United Arab Emirates / Dominican Republic"
+  },
+  {
+   "value": 25.1,
+   "what": "difference 1996: New Zealand vs Sudan"
+  },
+  {
+   "value": 6.97619,
+   "what": "ratio 1996: New Zealand / Sudan"
+  },
+  {
+   "value": 0.143345,
+   "what": "ratio 1996: Sudan / New Zealand"
+  },
+  {
+   "value": 47.3,
+   "what": "difference 1996: New Zealand vs United Arab Emirates"
+  },
+  {
+   "value": 0.382507,
+   "what": "ratio 1996: New Zealand / United Arab Emirates"
+  },
+  {
+   "value": 2.614334,
+   "what": "ratio 1996: United Arab Emirates / New Zealand"
+  },
+  {
+   "value": 72.4,
+   "what": "difference 1996: Sudan vs United Arab Emirates"
+  },
+  {
+   "value": 0.05483,
+   "what": "ratio 1996: Sudan / United Arab Emirates"
+  },
+  {
+   "value": 18.238095,
+   "what": "ratio 1996: United Arab Emirates / Sudan"
+  },
+  {
+   "value": 46.6,
+   "what": "mean 2006"
+  },
+  {
+   "value": 18.3,
+   "what": "difference 2006: Dominican Republic vs New Zealand"
+  },
+  {
+   "value": 0.509383,
+   "what": "ratio 2006: Dominican Republic / New Zealand"
+  },
+  {
+   "value": 1.963158,
+   "what": "ratio 2006: New Zealand / Dominican Republic"
+  },
+  {
+   "value": 7.2,
+   "what": "difference 2006: Dominican Republic vs Sudan"
+  },
+  {
+   "value": 1.610169,
+   "what": "ratio 2006: Dominican Republic / Sudan"
+  },
+  {
+   "value": 0.621053,
+   "what": "ratio 2006: Sudan / Dominican Republic"
+  },
+  {
+   "value": 99.3,
+   "what": "difference 2006: Dominican Republic vs United Arab Emirates"
+  },
+  {
+   "value": 0.160609,
+   "what": "ratio 2006: Dominican Republic / United Arab Emirates"
+  },
+  {
+   "value": 6.226316,
+   "what": "ratio 2006: United Arab Emirates / Dominican Republic"
+  },
+  {
+   "value": 25.5,
+   "what": "difference 2006: New Zealand vs Sudan"
+  },
+  {
+   "value": 3.161017,
+   "what": "ratio 2006: New Zealand / Sudan"
+  },
+  {
+   "value": 0.316354,
+   "what": "ratio 2006: Sudan / New Zealand"
+  },
+  {
+   "value": 81.0,
+   "what": "difference 2006: New Zealand vs United Arab Emirates"
+  },
+  {
+   "value": 0.3153,
+   "what": "ratio 2006: New Zealand / United Arab Emirates"
+  },
+  {
+   "value": 3.171582,
+   "what": "ratio 2006: United Arab Emirates / New Zealand"
+  },
+  {
+   "value": 106.5,
+   "what": "difference 2006: Sudan vs United Arab Emirates"
+  },
+  {
+   "value": 0.099746,
+   "what": "ratio 2006: Sudan / United Arab Emirates"
+  },
+  {
+   "value": 10.025424,
+   "what": "ratio 2006: United Arab Emirates / Sudan"
+  },
+  {
+   "value": 73.875,
+   "what": "mean 2016"
+  },
+  {
+   "value": 10.1,
+   "what": "difference 2016: Dominican Republic vs New Zealand"
+  },
+  {
+   "value": 0.704678,
+   "what": "ratio 2016: Dominican Republic / New Zealand"
+  },
+  {
+   "value": 1.419087,
+   "what": "ratio 2016: New Zealand / Dominican Republic"
+  },
+  {
+   "value": 4.3,
+   "what": "difference 2016: Dominican Republic vs Sudan"
+  },
+  {
+   "value": 1.217172,
+   "what": "ratio 2016: Dominican Republic / Sudan"
+  },
+  {
+   "value": 0.821577,
+   "what": "ratio 2016: Sudan / Dominican Republic"
+  },
+  {
+   "value": 193.3,
+   "what": "difference 2016: Dominican Republic vs United Arab Emirates"
+  },
+  {
+   "value": 0.110856,
+   "what": "ratio 2016: Dominican Republic / United Arab Emirates"
+  },
+  {
+   "value": 9.020747,
+   "what": "ratio 2016: United Arab Emirates / Dominican Republic"
+  },
+  {
+   "value": 14.4,
+   "what": "difference 2016: New Zealand vs Sudan"
+  },
+  {
+   "value": 1.727273,
+   "what": "ratio 2016: New Zealand / Sudan"
+  },
+  {
+   "value": 0.578947,
+   "what": "ratio 2016: Sudan / New Zealand"
+  },
+  {
+   "value": 183.2,
+   "what": "difference 2016: New Zealand vs United Arab Emirates"
+  },
+  {
+   "value": 0.157314,
+   "what": "ratio 2016: New Zealand / United Arab Emirates"
+  },
+  {
+   "value": 6.356725,
+   "what": "ratio 2016: United Arab Emirates / New Zealand"
+  },
+  {
+   "value": 197.6,
+   "what": "difference 2016: Sudan vs United Arab Emirates"
+  },
+  {
+   "value": 0.091076,
+   "what": "ratio 2016: Sudan / United Arab Emirates"
+  },
+  {
+   "value": 10.979798,
+   "what": "ratio 2016: United Arab Emirates / Sudan"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at Dominican Republic: 1996 vs 2006"
+  },
+  {
+   "value": 7.6,
+   "what": "difference at Dominican Republic: 1996 vs 2016"
+  },
+  {
+   "value": 5.1,
+   "what": "difference at Dominican Republic: 2006 vs 2016"
+  },
+  {
+   "value": 8.0,
+   "what": "difference at New Zealand: 1996 vs 2006"
+  },
+  {
+   "value": 4.9,
+   "what": "difference at New Zealand: 1996 vs 2016"
+  },
+  {
+   "value": 3.1,
+   "what": "difference at New Zealand: 2006 vs 2016"
+  },
+  {
+   "value": 7.6,
+   "what": "difference at Sudan: 1996 vs 2006"
+  },
+  {
+   "value": 15.6,
+   "what": "difference at Sudan: 1996 vs 2016"
+  },
+  {
+   "value": 8.0,
+   "what": "difference at Sudan: 2006 vs 2016"
+  },
+  {
+   "value": 41.7,
+   "what": "difference at United Arab Emirates: 1996 vs 2006"
+  },
+  {
+   "value": 140.8,
+   "what": "difference at United Arab Emirates: 1996 vs 2016"
+  },
+  {
+   "value": 99.1,
+   "what": "difference at United Arab Emirates: 2006 vs 2016"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Dominican Republic",
+   "New Zealand",
+   "Sudan",
+   "United Arab Emirates"
+  ],
+  "series": [
+   "1996",
+   "2006",
+   "2016"
+  ]
+ }
+}

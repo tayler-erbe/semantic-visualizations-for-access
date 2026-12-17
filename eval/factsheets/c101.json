@@ -1,0 +1,843 @@
+{
+ "id": "c101",
+ "type": "line",
+ "complexity": "1",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Life expectancy at birth, Canada, 1967-2002",
+ "x_label": "Year",
+ "y_label": "Life expectancy at birth (years)",
+ "values": [
+  {
+   "x": "1967",
+   "series": "Canada",
+   "value": 72.1
+  },
+  {
+   "x": "1972",
+   "series": "Canada",
+   "value": 72.8
+  },
+  {
+   "x": "1977",
+   "series": "Canada",
+   "value": 74.2
+  },
+  {
+   "x": "1982",
+   "series": "Canada",
+   "value": 75.7
+  },
+  {
+   "x": "1987",
+   "series": "Canada",
+   "value": 76.8
+  },
+  {
+   "x": "1992",
+   "series": "Canada",
+   "value": 77.9
+  },
+  {
+   "x": "1997",
+   "series": "Canada",
+   "value": 78.5
+  },
+  {
+   "x": "2002",
+   "series": "Canada",
+   "value": 79.6
+  }
+ ],
+ "series": {
+  "Canada": {
+   "first": {
+    "at": "1967",
+    "value": 72.1
+   },
+   "last": {
+    "at": "2002",
+    "value": 79.6
+   },
+   "change": 7.5,
+   "direction": "up",
+   "pct_change": 10.402219140083218,
+   "max": {
+    "at": "2002",
+    "value": 79.6
+   },
+   "min": {
+    "at": "1967",
+    "value": 72.1
+   },
+   "mean": 75.95,
+   "largest_step": {
+    "from": "1977",
+    "to": "1982",
+    "change": 1.5
+   },
+   "steps": [
+    {
+     "from": "1967",
+     "to": "1972",
+     "change": 0.7000000000000028,
+     "direction": "up"
+    },
+    {
+     "from": "1972",
+     "to": "1977",
+     "change": 1.4000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "1977",
+     "to": "1982",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "1982",
+     "to": "1987",
+     "change": 1.0999999999999943,
+     "direction": "up"
+    },
+    {
+     "from": "1987",
+     "to": "1992",
+     "change": 1.1000000000000085,
+     "direction": "up"
+    },
+    {
+     "from": "1992",
+     "to": "1997",
+     "change": 0.5999999999999943,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "2002",
+     "change": 1.0999999999999943,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1967": {
+   "max": {
+    "series": "Canada",
+    "value": 72.1
+   },
+   "min": {
+    "series": "Canada",
+    "value": 72.1
+   }
+  },
+  "1972": {
+   "max": {
+    "series": "Canada",
+    "value": 72.8
+   },
+   "min": {
+    "series": "Canada",
+    "value": 72.8
+   }
+  },
+  "1977": {
+   "max": {
+    "series": "Canada",
+    "value": 74.2
+   },
+   "min": {
+    "series": "Canada",
+    "value": 74.2
+   }
+  },
+  "1982": {
+   "max": {
+    "series": "Canada",
+    "value": 75.7
+   },
+   "min": {
+    "series": "Canada",
+    "value": 75.7
+   }
+  },
+  "1987": {
+   "max": {
+    "series": "Canada",
+    "value": 76.8
+   },
+   "min": {
+    "series": "Canada",
+    "value": 76.8
+   }
+  },
+  "1992": {
+   "max": {
+    "series": "Canada",
+    "value": 77.9
+   },
+   "min": {
+    "series": "Canada",
+    "value": 77.9
+   }
+  },
+  "1997": {
+   "max": {
+    "series": "Canada",
+    "value": 78.5
+   },
+   "min": {
+    "series": "Canada",
+    "value": 78.5
+   }
+  },
+  "2002": {
+   "max": {
+    "series": "Canada",
+    "value": 79.6
+   },
+   "min": {
+    "series": "Canada",
+    "value": 79.6
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2002",
+   "series": "Canada",
+   "value": 79.6
+  },
+  "min": {
+   "x": "1967",
+   "series": "Canada",
+   "value": 72.1
+  }
+ },
+ "numbers": [
+  {
+   "value": 72.1,
+   "what": "value Canada at 1967"
+  },
+  {
+   "value": 72.8,
+   "what": "value Canada at 1972"
+  },
+  {
+   "value": 74.2,
+   "what": "value Canada at 1977"
+  },
+  {
+   "value": 75.7,
+   "what": "value Canada at 1982"
+  },
+  {
+   "value": 76.8,
+   "what": "value Canada at 1987"
+  },
+  {
+   "value": 77.9,
+   "what": "value Canada at 1992"
+  },
+  {
+   "value": 78.5,
+   "what": "value Canada at 1997"
+  },
+  {
+   "value": 79.6,
+   "what": "value Canada at 2002"
+  },
+  {
+   "value": 7.5,
+   "what": "change Canada 1967 to 2002"
+  },
+  {
+   "value": 75.95,
+   "what": "mean Canada"
+  },
+  {
+   "value": 10.402219,
+   "what": "percent change Canada"
+  },
+  {
+   "value": 0.7,
+   "what": "change Canada 1967 to 1972"
+  },
+  {
+   "value": 0.970874,
+   "what": "percent change Canada 1967 to 1972"
+  },
+  {
+   "value": 2.1,
+   "what": "change Canada 1967 to 1977"
+  },
+  {
+   "value": 2.912621,
+   "what": "percent change Canada 1967 to 1977"
+  },
+  {
+   "value": 3.6,
+   "what": "change Canada 1967 to 1982"
+  },
+  {
+   "value": 4.993065,
+   "what": "percent change Canada 1967 to 1982"
+  },
+  {
+   "value": 4.7,
+   "what": "change Canada 1967 to 1987"
+  },
+  {
+   "value": 6.518724,
+   "what": "percent change Canada 1967 to 1987"
+  },
+  {
+   "value": 5.8,
+   "what": "change Canada 1967 to 1992"
+  },
+  {
+   "value": 8.044383,
+   "what": "percent change Canada 1967 to 1992"
+  },
+  {
+   "value": 6.4,
+   "what": "change Canada 1967 to 1997"
+  },
+  {
+   "value": 8.87656,
+   "what": "percent change Canada 1967 to 1997"
+  },
+  {
+   "value": 7.5,
+   "what": "change Canada 1967 to 2002"
+  },
+  {
+   "value": 10.402219,
+   "what": "percent change Canada 1967 to 2002"
+  },
+  {
+   "value": 1.4,
+   "what": "change Canada 1972 to 1977"
+  },
+  {
+   "value": 1.923077,
+   "what": "percent change Canada 1972 to 1977"
+  },
+  {
+   "value": 2.9,
+   "what": "change Canada 1972 to 1982"
+  },
+  {
+   "value": 3.983516,
+   "what": "percent change Canada 1972 to 1982"
+  },
+  {
+   "value": 4.0,
+   "what": "change Canada 1972 to 1987"
+  },
+  {
+   "value": 5.494505,
+   "what": "percent change Canada 1972 to 1987"
+  },
+  {
+   "value": 5.1,
+   "what": "change Canada 1972 to 1992"
+  },
+  {
+   "value": 7.005495,
+   "what": "percent change Canada 1972 to 1992"
+  },
+  {
+   "value": 5.7,
+   "what": "change Canada 1972 to 1997"
+  },
+  {
+   "value": 7.82967,
+   "what": "percent change Canada 1972 to 1997"
+  },
+  {
+   "value": 6.8,
+   "what": "change Canada 1972 to 2002"
+  },
+  {
+   "value": 9.340659,
+   "what": "percent change Canada 1972 to 2002"
+  },
+  {
+   "value": 1.5,
+   "what": "change Canada 1977 to 1982"
+  },
+  {
+   "value": 2.021563,
+   "what": "percent change Canada 1977 to 1982"
+  },
+  {
+   "value": 2.6,
+   "what": "change Canada 1977 to 1987"
+  },
+  {
+   "value": 3.504043,
+   "what": "percent change Canada 1977 to 1987"
+  },
+  {
+   "value": 3.7,
+   "what": "change Canada 1977 to 1992"
+  },
+  {
+   "value": 4.986523,
+   "what": "percent change Canada 1977 to 1992"
+  },
+  {
+   "value": 4.3,
+   "what": "change Canada 1977 to 1997"
+  },
+  {
+   "value": 5.795148,
+   "what": "percent change Canada 1977 to 1997"
+  },
+  {
+   "value": 5.4,
+   "what": "change Canada 1977 to 2002"
+  },
+  {
+   "value": 7.277628,
+   "what": "percent change Canada 1977 to 2002"
+  },
+  {
+   "value": 1.1,
+   "what": "change Canada 1982 to 1987"
+  },
+  {
+   "value": 1.453104,
+   "what": "percent change Canada 1982 to 1987"
+  },
+  {
+   "value": 2.2,
+   "what": "change Canada 1982 to 1992"
+  },
+  {
+   "value": 2.906209,
+   "what": "percent change Canada 1982 to 1992"
+  },
+  {
+   "value": 2.8,
+   "what": "change Canada 1982 to 1997"
+  },
+  {
+   "value": 3.698811,
+   "what": "percent change Canada 1982 to 1997"
+  },
+  {
+   "value": 3.9,
+   "what": "change Canada 1982 to 2002"
+  },
+  {
+   "value": 5.151915,
+   "what": "percent change Canada 1982 to 2002"
+  },
+  {
+   "value": 1.1,
+   "what": "change Canada 1987 to 1992"
+  },
+  {
+   "value": 1.432292,
+   "what": "percent change Canada 1987 to 1992"
+  },
+  {
+   "value": 1.7,
+   "what": "change Canada 1987 to 1997"
+  },
+  {
+   "value": 2.213542,
+   "what": "percent change Canada 1987 to 1997"
+  },
+  {
+   "value": 2.8,
+   "what": "change Canada 1987 to 2002"
+  },
+  {
+   "value": 3.645833,
+   "what": "percent change Canada 1987 to 2002"
+  },
+  {
+   "value": 0.6,
+   "what": "change Canada 1992 to 1997"
+  },
+  {
+   "value": 0.770218,
+   "what": "percent change Canada 1992 to 1997"
+  },
+  {
+   "value": 1.7,
+   "what": "change Canada 1992 to 2002"
+  },
+  {
+   "value": 2.182285,
+   "what": "percent change Canada 1992 to 2002"
+  },
+  {
+   "value": 1.1,
+   "what": "change Canada 1997 to 2002"
+  },
+  {
+   "value": 1.401274,
+   "what": "percent change Canada 1997 to 2002"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Canada: 1967 vs 1972"
+  },
+  {
+   "value": 0.990385,
+   "what": "ratio Canada: 1967 / 1972"
+  },
+  {
+   "value": 1.009709,
+   "what": "ratio Canada: 1972 / 1967"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Canada: 1967 vs 1977"
+  },
+  {
+   "value": 0.971698,
+   "what": "ratio Canada: 1967 / 1977"
+  },
+  {
+   "value": 1.029126,
+   "what": "ratio Canada: 1977 / 1967"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Canada: 1967 vs 1982"
+  },
+  {
+   "value": 0.952444,
+   "what": "ratio Canada: 1967 / 1982"
+  },
+  {
+   "value": 1.049931,
+   "what": "ratio Canada: 1982 / 1967"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Canada: 1967 vs 1987"
+  },
+  {
+   "value": 0.938802,
+   "what": "ratio Canada: 1967 / 1987"
+  },
+  {
+   "value": 1.065187,
+   "what": "ratio Canada: 1987 / 1967"
+  },
+  {
+   "value": 5.8,
+   "what": "difference Canada: 1967 vs 1992"
+  },
+  {
+   "value": 0.925546,
+   "what": "ratio Canada: 1967 / 1992"
+  },
+  {
+   "value": 1.080444,
+   "what": "ratio Canada: 1992 / 1967"
+  },
+  {
+   "value": 6.4,
+   "what": "difference Canada: 1967 vs 1997"
+  },
+  {
+   "value": 0.918471,
+   "what": "ratio Canada: 1967 / 1997"
+  },
+  {
+   "value": 1.088766,
+   "what": "ratio Canada: 1997 / 1967"
+  },
+  {
+   "value": 7.5,
+   "what": "difference Canada: 1967 vs 2002"
+  },
+  {
+   "value": 0.905779,
+   "what": "ratio Canada: 1967 / 2002"
+  },
+  {
+   "value": 1.104022,
+   "what": "ratio Canada: 2002 / 1967"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Canada: 1972 vs 1977"
+  },
+  {
+   "value": 0.981132,
+   "what": "ratio Canada: 1972 / 1977"
+  },
+  {
+   "value": 1.019231,
+   "what": "ratio Canada: 1977 / 1972"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Canada: 1972 vs 1982"
+  },
+  {
+   "value": 0.961691,
+   "what": "ratio Canada: 1972 / 1982"
+  },
+  {
+   "value": 1.039835,
+   "what": "ratio Canada: 1982 / 1972"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Canada: 1972 vs 1987"
+  },
+  {
+   "value": 0.947917,
+   "what": "ratio Canada: 1972 / 1987"
+  },
+  {
+   "value": 1.054945,
+   "what": "ratio Canada: 1987 / 1972"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Canada: 1972 vs 1992"
+  },
+  {
+   "value": 0.934531,
+   "what": "ratio Canada: 1972 / 1992"
+  },
+  {
+   "value": 1.070055,
+   "what": "ratio Canada: 1992 / 1972"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Canada: 1972 vs 1997"
+  },
+  {
+   "value": 0.927389,
+   "what": "ratio Canada: 1972 / 1997"
+  },
+  {
+   "value": 1.078297,
+   "what": "ratio Canada: 1997 / 1972"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Canada: 1972 vs 2002"
+  },
+  {
+   "value": 0.914573,
+   "what": "ratio Canada: 1972 / 2002"
+  },
+  {
+   "value": 1.093407,
+   "what": "ratio Canada: 2002 / 1972"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Canada: 1977 vs 1982"
+  },
+  {
+   "value": 0.980185,
+   "what": "ratio Canada: 1977 / 1982"
+  },
+  {
+   "value": 1.020216,
+   "what": "ratio Canada: 1982 / 1977"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Canada: 1977 vs 1987"
+  },
+  {
+   "value": 0.966146,
+   "what": "ratio Canada: 1977 / 1987"
+  },
+  {
+   "value": 1.03504,
+   "what": "ratio Canada: 1987 / 1977"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Canada: 1977 vs 1992"
+  },
+  {
+   "value": 0.952503,
+   "what": "ratio Canada: 1977 / 1992"
+  },
+  {
+   "value": 1.049865,
+   "what": "ratio Canada: 1992 / 1977"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Canada: 1977 vs 1997"
+  },
+  {
+   "value": 0.945223,
+   "what": "ratio Canada: 1977 / 1997"
+  },
+  {
+   "value": 1.057951,
+   "what": "ratio Canada: 1997 / 1977"
+  },
+  {
+   "value": 5.4,
+   "what": "difference Canada: 1977 vs 2002"
+  },
+  {
+   "value": 0.932161,
+   "what": "ratio Canada: 1977 / 2002"
+  },
+  {
+   "value": 1.072776,
+   "what": "ratio Canada: 2002 / 1977"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Canada: 1982 vs 1987"
+  },
+  {
+   "value": 0.985677,
+   "what": "ratio Canada: 1982 / 1987"
+  },
+  {
+   "value": 1.014531,
+   "what": "ratio Canada: 1987 / 1982"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Canada: 1982 vs 1992"
+  },
+  {
+   "value": 0.971759,
+   "what": "ratio Canada: 1982 / 1992"
+  },
+  {
+   "value": 1.029062,
+   "what": "ratio Canada: 1992 / 1982"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Canada: 1982 vs 1997"
+  },
+  {
+   "value": 0.964331,
+   "what": "ratio Canada: 1982 / 1997"
+  },
+  {
+   "value": 1.036988,
+   "what": "ratio Canada: 1997 / 1982"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Canada: 1982 vs 2002"
+  },
+  {
+   "value": 0.951005,
+   "what": "ratio Canada: 1982 / 2002"
+  },
+  {
+   "value": 1.051519,
+   "what": "ratio Canada: 2002 / 1982"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Canada: 1987 vs 1992"
+  },
+  {
+   "value": 0.985879,
+   "what": "ratio Canada: 1987 / 1992"
+  },
+  {
+   "value": 1.014323,
+   "what": "ratio Canada: 1992 / 1987"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Canada: 1987 vs 1997"
+  },
+  {
+   "value": 0.978344,
+   "what": "ratio Canada: 1987 / 1997"
+  },
+  {
+   "value": 1.022135,
+   "what": "ratio Canada: 1997 / 1987"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Canada: 1987 vs 2002"
+  },
+  {
+   "value": 0.964824,
+   "what": "ratio Canada: 1987 / 2002"
+  },
+  {
+   "value": 1.036458,
+   "what": "ratio Canada: 2002 / 1987"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Canada: 1992 vs 1997"
+  },
+  {
+   "value": 0.992357,
+   "what": "ratio Canada: 1992 / 1997"
+  },
+  {
+   "value": 1.007702,
+   "what": "ratio Canada: 1997 / 1992"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Canada: 1992 vs 2002"
+  },
+  {
+   "value": 0.978643,
+   "what": "ratio Canada: 1992 / 2002"
+  },
+  {
+   "value": 1.021823,
+   "what": "ratio Canada: 2002 / 1992"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Canada: 1997 vs 2002"
+  },
+  {
+   "value": 0.986181,
+   "what": "ratio Canada: 1997 / 2002"
+  },
+  {
+   "value": 1.014013,
+   "what": "ratio Canada: 2002 / 1997"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1967",
+   "1972",
+   "1977",
+   "1982",
+   "1987",
+   "1992",
+   "1997",
+   "2002"
+  ],
+  "series": [
+   "Canada"
+  ]
+ }
+}

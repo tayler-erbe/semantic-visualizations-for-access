@@ -1,0 +1,1048 @@
+{
+ "id": "c063",
+ "type": "grouped_bar",
+ "complexity": "5+",
+ "unit": "million people",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Population by country, 1998 to 2018",
+ "x_label": "Country",
+ "y_label": "Population (million people)",
+ "values": [
+  {
+   "x": "Congo",
+   "series": "1998",
+   "value": 3.0
+  },
+  {
+   "x": "Congo",
+   "series": "2003",
+   "value": 3.4
+  },
+  {
+   "x": "Congo",
+   "series": "2008",
+   "value": 4.1
+  },
+  {
+   "x": "Congo",
+   "series": "2013",
+   "value": 4.9
+  },
+  {
+   "x": "Congo",
+   "series": "2018",
+   "value": 5.5
+  },
+  {
+   "x": "Pakistan",
+   "series": "1998",
+   "value": 146.5
+  },
+  {
+   "x": "Pakistan",
+   "series": "2003",
+   "value": 167.1
+  },
+  {
+   "x": "Pakistan",
+   "series": "2008",
+   "value": 189.5
+  },
+  {
+   "x": "Pakistan",
+   "series": "2013",
+   "value": 211.1
+  },
+  {
+   "x": "Pakistan",
+   "series": "2018",
+   "value": 226.9
+  },
+  {
+   "x": "Portugal",
+   "series": "1998",
+   "value": 10.2
+  },
+  {
+   "x": "Portugal",
+   "series": "2003",
+   "value": 10.5
+  },
+  {
+   "x": "Portugal",
+   "series": "2008",
+   "value": 10.6
+  },
+  {
+   "x": "Portugal",
+   "series": "2013",
+   "value": 10.5
+  },
+  {
+   "x": "Portugal",
+   "series": "2018",
+   "value": 10.3
+  }
+ ],
+ "series": {
+  "Congo": {
+   "first": {
+    "at": "1998",
+    "value": 3.0
+   },
+   "last": {
+    "at": "2018",
+    "value": 5.5
+   },
+   "change": 2.5,
+   "direction": "up",
+   "pct_change": 83.33333333333334,
+   "max": {
+    "at": "2018",
+    "value": 5.5
+   },
+   "min": {
+    "at": "1998",
+    "value": 3.0
+   },
+   "mean": 4.18,
+   "largest_step": {
+    "from": "2008",
+    "to": "2013",
+    "change": 0.8000000000000007
+   },
+   "steps": [
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 0.3999999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 0.6999999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 0.8000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2018",
+     "change": 0.5999999999999996,
+     "direction": "up"
+    }
+   ]
+  },
+  "Pakistan": {
+   "first": {
+    "at": "1998",
+    "value": 146.5
+   },
+   "last": {
+    "at": "2018",
+    "value": 226.9
+   },
+   "change": 80.4,
+   "direction": "up",
+   "pct_change": 54.88054607508532,
+   "max": {
+    "at": "2018",
+    "value": 226.9
+   },
+   "min": {
+    "at": "1998",
+    "value": 146.5
+   },
+   "mean": 188.22,
+   "largest_step": {
+    "from": "2003",
+    "to": "2008",
+    "change": 22.400000000000006
+   },
+   "steps": [
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 20.599999999999994,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 22.400000000000006,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 21.599999999999994,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2018",
+     "change": 15.800000000000011,
+     "direction": "up"
+    }
+   ]
+  },
+  "Portugal": {
+   "first": {
+    "at": "1998",
+    "value": 10.2
+   },
+   "last": {
+    "at": "2018",
+    "value": 10.3
+   },
+   "change": 0.10000000000000142,
+   "direction": "up",
+   "pct_change": 0.9803921568627592,
+   "max": {
+    "at": "2008",
+    "value": 10.6
+   },
+   "min": {
+    "at": "1998",
+    "value": 10.2
+   },
+   "mean": 10.42,
+   "largest_step": {
+    "from": "1998",
+    "to": "2003",
+    "change": 0.3000000000000007
+   },
+   "steps": [
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 0.3000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 0.09999999999999964,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": -0.09999999999999964,
+     "direction": "down"
+    },
+    {
+     "from": "2013",
+     "to": "2018",
+     "change": -0.1999999999999993,
+     "direction": "down"
+    }
+   ]
+  },
+  "1998": {
+   "max": {
+    "at": "Pakistan",
+    "value": 146.5
+   },
+   "min": {
+    "at": "Congo",
+    "value": 3.0
+   },
+   "mean": 53.23333333333333
+  },
+  "2003": {
+   "max": {
+    "at": "Pakistan",
+    "value": 167.1
+   },
+   "min": {
+    "at": "Congo",
+    "value": 3.4
+   },
+   "mean": 60.333333333333336
+  },
+  "2008": {
+   "max": {
+    "at": "Pakistan",
+    "value": 189.5
+   },
+   "min": {
+    "at": "Congo",
+    "value": 4.1
+   },
+   "mean": 68.06666666666666
+  },
+  "2013": {
+   "max": {
+    "at": "Pakistan",
+    "value": 211.1
+   },
+   "min": {
+    "at": "Congo",
+    "value": 4.9
+   },
+   "mean": 75.5
+  },
+  "2018": {
+   "max": {
+    "at": "Pakistan",
+    "value": 226.9
+   },
+   "min": {
+    "at": "Congo",
+    "value": 5.5
+   },
+   "mean": 80.9
+  }
+ },
+ "categories": {
+  "Congo": {
+   "max": {
+    "series": "2018",
+    "value": 5.5
+   },
+   "min": {
+    "series": "1998",
+    "value": 3.0
+   }
+  },
+  "Pakistan": {
+   "max": {
+    "series": "2018",
+    "value": 226.9
+   },
+   "min": {
+    "series": "1998",
+    "value": 146.5
+   }
+  },
+  "Portugal": {
+   "max": {
+    "series": "2008",
+    "value": 10.6
+   },
+   "min": {
+    "series": "1998",
+    "value": 10.2
+   }
+  }
+ },
+ "ranks": {
+  "1998": [
+   "Pakistan",
+   "Portugal",
+   "Congo"
+  ],
+  "2003": [
+   "Pakistan",
+   "Portugal",
+   "Congo"
+  ],
+  "2008": [
+   "Pakistan",
+   "Portugal",
+   "Congo"
+  ],
+  "2013": [
+   "Pakistan",
+   "Portugal",
+   "Congo"
+  ],
+  "2018": [
+   "Pakistan",
+   "Portugal",
+   "Congo"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Pakistan",
+   "series": "2018",
+   "value": 226.9
+  },
+  "min": {
+   "x": "Congo",
+   "series": "1998",
+   "value": 3.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 3.0,
+   "what": "value 1998 at Congo"
+  },
+  {
+   "value": 3.4,
+   "what": "value 2003 at Congo"
+  },
+  {
+   "value": 4.1,
+   "what": "value 2008 at Congo"
+  },
+  {
+   "value": 4.9,
+   "what": "value 2013 at Congo"
+  },
+  {
+   "value": 5.5,
+   "what": "value 2018 at Congo"
+  },
+  {
+   "value": 146.5,
+   "what": "value 1998 at Pakistan"
+  },
+  {
+   "value": 167.1,
+   "what": "value 2003 at Pakistan"
+  },
+  {
+   "value": 189.5,
+   "what": "value 2008 at Pakistan"
+  },
+  {
+   "value": 211.1,
+   "what": "value 2013 at Pakistan"
+  },
+  {
+   "value": 226.9,
+   "what": "value 2018 at Pakistan"
+  },
+  {
+   "value": 10.2,
+   "what": "value 1998 at Portugal"
+  },
+  {
+   "value": 10.5,
+   "what": "value 2003 at Portugal"
+  },
+  {
+   "value": 10.6,
+   "what": "value 2008 at Portugal"
+  },
+  {
+   "value": 10.5,
+   "what": "value 2013 at Portugal"
+  },
+  {
+   "value": 10.3,
+   "what": "value 2018 at Portugal"
+  },
+  {
+   "value": 2.5,
+   "what": "change Congo 1998 to 2018"
+  },
+  {
+   "value": 4.18,
+   "what": "mean Congo"
+  },
+  {
+   "value": 83.333333,
+   "what": "percent change Congo"
+  },
+  {
+   "value": 0.4,
+   "what": "change Congo 1998 to 2003"
+  },
+  {
+   "value": 13.333333,
+   "what": "percent change Congo 1998 to 2003"
+  },
+  {
+   "value": 1.1,
+   "what": "change Congo 1998 to 2008"
+  },
+  {
+   "value": 36.666667,
+   "what": "percent change Congo 1998 to 2008"
+  },
+  {
+   "value": 1.9,
+   "what": "change Congo 1998 to 2013"
+  },
+  {
+   "value": 63.333333,
+   "what": "percent change Congo 1998 to 2013"
+  },
+  {
+   "value": 2.5,
+   "what": "change Congo 1998 to 2018"
+  },
+  {
+   "value": 83.333333,
+   "what": "percent change Congo 1998 to 2018"
+  },
+  {
+   "value": 0.7,
+   "what": "change Congo 2003 to 2008"
+  },
+  {
+   "value": 20.588235,
+   "what": "percent change Congo 2003 to 2008"
+  },
+  {
+   "value": 1.5,
+   "what": "change Congo 2003 to 2013"
+  },
+  {
+   "value": 44.117647,
+   "what": "percent change Congo 2003 to 2013"
+  },
+  {
+   "value": 2.1,
+   "what": "change Congo 2003 to 2018"
+  },
+  {
+   "value": 61.764706,
+   "what": "percent change Congo 2003 to 2018"
+  },
+  {
+   "value": 0.8,
+   "what": "change Congo 2008 to 2013"
+  },
+  {
+   "value": 19.512195,
+   "what": "percent change Congo 2008 to 2013"
+  },
+  {
+   "value": 1.4,
+   "what": "change Congo 2008 to 2018"
+  },
+  {
+   "value": 34.146341,
+   "what": "percent change Congo 2008 to 2018"
+  },
+  {
+   "value": 0.6,
+   "what": "change Congo 2013 to 2018"
+  },
+  {
+   "value": 12.244898,
+   "what": "percent change Congo 2013 to 2018"
+  },
+  {
+   "value": 80.4,
+   "what": "change Pakistan 1998 to 2018"
+  },
+  {
+   "value": 188.22,
+   "what": "mean Pakistan"
+  },
+  {
+   "value": 54.880546,
+   "what": "percent change Pakistan"
+  },
+  {
+   "value": 20.6,
+   "what": "change Pakistan 1998 to 2003"
+  },
+  {
+   "value": 14.061433,
+   "what": "percent change Pakistan 1998 to 2003"
+  },
+  {
+   "value": 43.0,
+   "what": "change Pakistan 1998 to 2008"
+  },
+  {
+   "value": 29.351536,
+   "what": "percent change Pakistan 1998 to 2008"
+  },
+  {
+   "value": 64.6,
+   "what": "change Pakistan 1998 to 2013"
+  },
+  {
+   "value": 44.095563,
+   "what": "percent change Pakistan 1998 to 2013"
+  },
+  {
+   "value": 80.4,
+   "what": "change Pakistan 1998 to 2018"
+  },
+  {
+   "value": 54.880546,
+   "what": "percent change Pakistan 1998 to 2018"
+  },
+  {
+   "value": 22.4,
+   "what": "change Pakistan 2003 to 2008"
+  },
+  {
+   "value": 13.405147,
+   "what": "percent change Pakistan 2003 to 2008"
+  },
+  {
+   "value": 44.0,
+   "what": "change Pakistan 2003 to 2013"
+  },
+  {
+   "value": 26.331538,
+   "what": "percent change Pakistan 2003 to 2013"
+  },
+  {
+   "value": 59.8,
+   "what": "change Pakistan 2003 to 2018"
+  },
+  {
+   "value": 35.786954,
+   "what": "percent change Pakistan 2003 to 2018"
+  },
+  {
+   "value": 21.6,
+   "what": "change Pakistan 2008 to 2013"
+  },
+  {
+   "value": 11.398417,
+   "what": "percent change Pakistan 2008 to 2013"
+  },
+  {
+   "value": 37.4,
+   "what": "change Pakistan 2008 to 2018"
+  },
+  {
+   "value": 19.736148,
+   "what": "percent change Pakistan 2008 to 2018"
+  },
+  {
+   "value": 15.8,
+   "what": "change Pakistan 2013 to 2018"
+  },
+  {
+   "value": 7.484604,
+   "what": "percent change Pakistan 2013 to 2018"
+  },
+  {
+   "value": 0.1,
+   "what": "change Portugal 1998 to 2018"
+  },
+  {
+   "value": 10.42,
+   "what": "mean Portugal"
+  },
+  {
+   "value": 0.980392,
+   "what": "percent change Portugal"
+  },
+  {
+   "value": 0.3,
+   "what": "change Portugal 1998 to 2003"
+  },
+  {
+   "value": 2.941176,
+   "what": "percent change Portugal 1998 to 2003"
+  },
+  {
+   "value": 0.4,
+   "what": "change Portugal 1998 to 2008"
+  },
+  {
+   "value": 3.921569,
+   "what": "percent change Portugal 1998 to 2008"
+  },
+  {
+   "value": 0.3,
+   "what": "change Portugal 1998 to 2013"
+  },
+  {
+   "value": 2.941176,
+   "what": "percent change Portugal 1998 to 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "change Portugal 1998 to 2018"
+  },
+  {
+   "value": 0.980392,
+   "what": "percent change Portugal 1998 to 2018"
+  },
+  {
+   "value": 0.1,
+   "what": "change Portugal 2003 to 2008"
+  },
+  {
+   "value": 0.952381,
+   "what": "percent change Portugal 2003 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Portugal 2003 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Portugal 2003 to 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "change Portugal 2003 to 2018"
+  },
+  {
+   "value": 1.904762,
+   "what": "percent change Portugal 2003 to 2018"
+  },
+  {
+   "value": 0.1,
+   "what": "change Portugal 2008 to 2013"
+  },
+  {
+   "value": 0.943396,
+   "what": "percent change Portugal 2008 to 2013"
+  },
+  {
+   "value": 0.3,
+   "what": "change Portugal 2008 to 2018"
+  },
+  {
+   "value": 2.830189,
+   "what": "percent change Portugal 2008 to 2018"
+  },
+  {
+   "value": 0.2,
+   "what": "change Portugal 2013 to 2018"
+  },
+  {
+   "value": 1.904762,
+   "what": "percent change Portugal 2013 to 2018"
+  },
+  {
+   "value": 53.233333,
+   "what": "mean 1998"
+  },
+  {
+   "value": 143.5,
+   "what": "difference 1998: Congo vs Pakistan"
+  },
+  {
+   "value": 0.020478,
+   "what": "ratio 1998: Congo / Pakistan"
+  },
+  {
+   "value": 48.833333,
+   "what": "ratio 1998: Pakistan / Congo"
+  },
+  {
+   "value": 7.2,
+   "what": "difference 1998: Congo vs Portugal"
+  },
+  {
+   "value": 0.294118,
+   "what": "ratio 1998: Congo / Portugal"
+  },
+  {
+   "value": 3.4,
+   "what": "ratio 1998: Portugal / Congo"
+  },
+  {
+   "value": 136.3,
+   "what": "difference 1998: Pakistan vs Portugal"
+  },
+  {
+   "value": 14.362745,
+   "what": "ratio 1998: Pakistan / Portugal"
+  },
+  {
+   "value": 0.069625,
+   "what": "ratio 1998: Portugal / Pakistan"
+  },
+  {
+   "value": 60.333333,
+   "what": "mean 2003"
+  },
+  {
+   "value": 163.7,
+   "what": "difference 2003: Congo vs Pakistan"
+  },
+  {
+   "value": 0.020347,
+   "what": "ratio 2003: Congo / Pakistan"
+  },
+  {
+   "value": 49.147059,
+   "what": "ratio 2003: Pakistan / Congo"
+  },
+  {
+   "value": 7.1,
+   "what": "difference 2003: Congo vs Portugal"
+  },
+  {
+   "value": 0.32381,
+   "what": "ratio 2003: Congo / Portugal"
+  },
+  {
+   "value": 3.088235,
+   "what": "ratio 2003: Portugal / Congo"
+  },
+  {
+   "value": 156.6,
+   "what": "difference 2003: Pakistan vs Portugal"
+  },
+  {
+   "value": 15.914286,
+   "what": "ratio 2003: Pakistan / Portugal"
+  },
+  {
+   "value": 0.062837,
+   "what": "ratio 2003: Portugal / Pakistan"
+  },
+  {
+   "value": 68.066667,
+   "what": "mean 2008"
+  },
+  {
+   "value": 185.4,
+   "what": "difference 2008: Congo vs Pakistan"
+  },
+  {
+   "value": 0.021636,
+   "what": "ratio 2008: Congo / Pakistan"
+  },
+  {
+   "value": 46.219512,
+   "what": "ratio 2008: Pakistan / Congo"
+  },
+  {
+   "value": 6.5,
+   "what": "difference 2008: Congo vs Portugal"
+  },
+  {
+   "value": 0.386792,
+   "what": "ratio 2008: Congo / Portugal"
+  },
+  {
+   "value": 2.585366,
+   "what": "ratio 2008: Portugal / Congo"
+  },
+  {
+   "value": 178.9,
+   "what": "difference 2008: Pakistan vs Portugal"
+  },
+  {
+   "value": 17.877358,
+   "what": "ratio 2008: Pakistan / Portugal"
+  },
+  {
+   "value": 0.055937,
+   "what": "ratio 2008: Portugal / Pakistan"
+  },
+  {
+   "value": 75.5,
+   "what": "mean 2013"
+  },
+  {
+   "value": 206.2,
+   "what": "difference 2013: Congo vs Pakistan"
+  },
+  {
+   "value": 0.023212,
+   "what": "ratio 2013: Congo / Pakistan"
+  },
+  {
+   "value": 43.081633,
+   "what": "ratio 2013: Pakistan / Congo"
+  },
+  {
+   "value": 5.6,
+   "what": "difference 2013: Congo vs Portugal"
+  },
+  {
+   "value": 0.466667,
+   "what": "ratio 2013: Congo / Portugal"
+  },
+  {
+   "value": 2.142857,
+   "what": "ratio 2013: Portugal / Congo"
+  },
+  {
+   "value": 200.6,
+   "what": "difference 2013: Pakistan vs Portugal"
+  },
+  {
+   "value": 20.104762,
+   "what": "ratio 2013: Pakistan / Portugal"
+  },
+  {
+   "value": 0.049739,
+   "what": "ratio 2013: Portugal / Pakistan"
+  },
+  {
+   "value": 80.9,
+   "what": "mean 2018"
+  },
+  {
+   "value": 221.4,
+   "what": "difference 2018: Congo vs Pakistan"
+  },
+  {
+   "value": 0.02424,
+   "what": "ratio 2018: Congo / Pakistan"
+  },
+  {
+   "value": 41.254545,
+   "what": "ratio 2018: Pakistan / Congo"
+  },
+  {
+   "value": 4.8,
+   "what": "difference 2018: Congo vs Portugal"
+  },
+  {
+   "value": 0.533981,
+   "what": "ratio 2018: Congo / Portugal"
+  },
+  {
+   "value": 1.872727,
+   "what": "ratio 2018: Portugal / Congo"
+  },
+  {
+   "value": 216.6,
+   "what": "difference 2018: Pakistan vs Portugal"
+  },
+  {
+   "value": 22.029126,
+   "what": "ratio 2018: Pakistan / Portugal"
+  },
+  {
+   "value": 0.045394,
+   "what": "ratio 2018: Portugal / Pakistan"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at Congo: 1998 vs 2003"
+  },
+  {
+   "value": 1.1,
+   "what": "difference at Congo: 1998 vs 2008"
+  },
+  {
+   "value": 1.9,
+   "what": "difference at Congo: 1998 vs 2013"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at Congo: 1998 vs 2018"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at Congo: 2003 vs 2008"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at Congo: 2003 vs 2013"
+  },
+  {
+   "value": 2.1,
+   "what": "difference at Congo: 2003 vs 2018"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at Congo: 2008 vs 2013"
+  },
+  {
+   "value": 1.4,
+   "what": "difference at Congo: 2008 vs 2018"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at Congo: 2013 vs 2018"
+  },
+  {
+   "value": 20.6,
+   "what": "difference at Pakistan: 1998 vs 2003"
+  },
+  {
+   "value": 43.0,
+   "what": "difference at Pakistan: 1998 vs 2008"
+  },
+  {
+   "value": 64.6,
+   "what": "difference at Pakistan: 1998 vs 2013"
+  },
+  {
+   "value": 80.4,
+   "what": "difference at Pakistan: 1998 vs 2018"
+  },
+  {
+   "value": 22.4,
+   "what": "difference at Pakistan: 2003 vs 2008"
+  },
+  {
+   "value": 44.0,
+   "what": "difference at Pakistan: 2003 vs 2013"
+  },
+  {
+   "value": 59.8,
+   "what": "difference at Pakistan: 2003 vs 2018"
+  },
+  {
+   "value": 21.6,
+   "what": "difference at Pakistan: 2008 vs 2013"
+  },
+  {
+   "value": 37.4,
+   "what": "difference at Pakistan: 2008 vs 2018"
+  },
+  {
+   "value": 15.8,
+   "what": "difference at Pakistan: 2013 vs 2018"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at Portugal: 1998 vs 2003"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at Portugal: 1998 vs 2008"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at Portugal: 1998 vs 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Portugal: 1998 vs 2018"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Portugal: 2003 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Portugal: 2003 vs 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Portugal: 2003 vs 2018"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Portugal: 2008 vs 2013"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at Portugal: 2008 vs 2018"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Portugal: 2013 vs 2018"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Congo",
+   "Pakistan",
+   "Portugal"
+  ],
+  "series": [
+   "1998",
+   "2003",
+   "2008",
+   "2013",
+   "2018"
+  ]
+ }
+}

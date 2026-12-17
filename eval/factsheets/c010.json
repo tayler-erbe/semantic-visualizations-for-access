@@ -1,0 +1,580 @@
+{
+ "id": "c010",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "million people",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Population by country, 1996 to 2001",
+ "x_label": "Country",
+ "y_label": "Population (million people)",
+ "values": [
+  {
+   "x": "Azerbaijan",
+   "series": "1996",
+   "value": 7.8
+  },
+  {
+   "x": "Azerbaijan",
+   "series": "2001",
+   "value": 8.3
+  },
+  {
+   "x": "Cambodia",
+   "series": "1996",
+   "value": 10.8
+  },
+  {
+   "x": "Cambodia",
+   "series": "2001",
+   "value": 12.7
+  },
+  {
+   "x": "Kyrgyzstan",
+   "series": "1996",
+   "value": 4.8
+  },
+  {
+   "x": "Kyrgyzstan",
+   "series": "2001",
+   "value": 5.1
+  },
+  {
+   "x": "Taiwan",
+   "series": "1996",
+   "value": 21.7
+  },
+  {
+   "x": "Taiwan",
+   "series": "2001",
+   "value": 22.4
+  }
+ ],
+ "series": {
+  "Azerbaijan": {
+   "first": {
+    "at": "1996",
+    "value": 7.8
+   },
+   "last": {
+    "at": "2001",
+    "value": 8.3
+   },
+   "change": 0.5000000000000009,
+   "direction": "up",
+   "pct_change": 6.410256410256422,
+   "max": {
+    "at": "2001",
+    "value": 8.3
+   },
+   "min": {
+    "at": "1996",
+    "value": 7.8
+   },
+   "mean": 8.05,
+   "largest_step": {
+    "from": "1996",
+    "to": "2001",
+    "change": 0.5000000000000009
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 0.5000000000000009,
+     "direction": "up"
+    }
+   ]
+  },
+  "Cambodia": {
+   "first": {
+    "at": "1996",
+    "value": 10.8
+   },
+   "last": {
+    "at": "2001",
+    "value": 12.7
+   },
+   "change": 1.8999999999999986,
+   "direction": "up",
+   "pct_change": 17.592592592592577,
+   "max": {
+    "at": "2001",
+    "value": 12.7
+   },
+   "min": {
+    "at": "1996",
+    "value": 10.8
+   },
+   "mean": 11.75,
+   "largest_step": {
+    "from": "1996",
+    "to": "2001",
+    "change": 1.8999999999999986
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 1.8999999999999986,
+     "direction": "up"
+    }
+   ]
+  },
+  "Kyrgyzstan": {
+   "first": {
+    "at": "1996",
+    "value": 4.8
+   },
+   "last": {
+    "at": "2001",
+    "value": 5.1
+   },
+   "change": 0.2999999999999998,
+   "direction": "up",
+   "pct_change": 6.2499999999999964,
+   "max": {
+    "at": "2001",
+    "value": 5.1
+   },
+   "min": {
+    "at": "1996",
+    "value": 4.8
+   },
+   "mean": 4.949999999999999,
+   "largest_step": {
+    "from": "1996",
+    "to": "2001",
+    "change": 0.2999999999999998
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 0.2999999999999998,
+     "direction": "up"
+    }
+   ]
+  },
+  "Taiwan": {
+   "first": {
+    "at": "1996",
+    "value": 21.7
+   },
+   "last": {
+    "at": "2001",
+    "value": 22.4
+   },
+   "change": 0.6999999999999993,
+   "direction": "up",
+   "pct_change": 3.2258064516129004,
+   "max": {
+    "at": "2001",
+    "value": 22.4
+   },
+   "min": {
+    "at": "1996",
+    "value": 21.7
+   },
+   "mean": 22.049999999999997,
+   "largest_step": {
+    "from": "1996",
+    "to": "2001",
+    "change": 0.6999999999999993
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 0.6999999999999993,
+     "direction": "up"
+    }
+   ]
+  },
+  "1996": {
+   "max": {
+    "at": "Taiwan",
+    "value": 21.7
+   },
+   "min": {
+    "at": "Kyrgyzstan",
+    "value": 4.8
+   },
+   "mean": 11.275
+  },
+  "2001": {
+   "max": {
+    "at": "Taiwan",
+    "value": 22.4
+   },
+   "min": {
+    "at": "Kyrgyzstan",
+    "value": 5.1
+   },
+   "mean": 12.125
+  }
+ },
+ "categories": {
+  "Azerbaijan": {
+   "max": {
+    "series": "2001",
+    "value": 8.3
+   },
+   "min": {
+    "series": "1996",
+    "value": 7.8
+   }
+  },
+  "Cambodia": {
+   "max": {
+    "series": "2001",
+    "value": 12.7
+   },
+   "min": {
+    "series": "1996",
+    "value": 10.8
+   }
+  },
+  "Kyrgyzstan": {
+   "max": {
+    "series": "2001",
+    "value": 5.1
+   },
+   "min": {
+    "series": "1996",
+    "value": 4.8
+   }
+  },
+  "Taiwan": {
+   "max": {
+    "series": "2001",
+    "value": 22.4
+   },
+   "min": {
+    "series": "1996",
+    "value": 21.7
+   }
+  }
+ },
+ "ranks": {
+  "1996": [
+   "Taiwan",
+   "Cambodia",
+   "Azerbaijan",
+   "Kyrgyzstan"
+  ],
+  "2001": [
+   "Taiwan",
+   "Cambodia",
+   "Azerbaijan",
+   "Kyrgyzstan"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Taiwan",
+   "series": "2001",
+   "value": 22.4
+  },
+  "min": {
+   "x": "Kyrgyzstan",
+   "series": "1996",
+   "value": 4.8
+  }
+ },
+ "numbers": [
+  {
+   "value": 7.8,
+   "what": "value 1996 at Azerbaijan"
+  },
+  {
+   "value": 8.3,
+   "what": "value 2001 at Azerbaijan"
+  },
+  {
+   "value": 10.8,
+   "what": "value 1996 at Cambodia"
+  },
+  {
+   "value": 12.7,
+   "what": "value 2001 at Cambodia"
+  },
+  {
+   "value": 4.8,
+   "what": "value 1996 at Kyrgyzstan"
+  },
+  {
+   "value": 5.1,
+   "what": "value 2001 at Kyrgyzstan"
+  },
+  {
+   "value": 21.7,
+   "what": "value 1996 at Taiwan"
+  },
+  {
+   "value": 22.4,
+   "what": "value 2001 at Taiwan"
+  },
+  {
+   "value": 0.5,
+   "what": "change Azerbaijan 1996 to 2001"
+  },
+  {
+   "value": 8.05,
+   "what": "mean Azerbaijan"
+  },
+  {
+   "value": 6.410256,
+   "what": "percent change Azerbaijan"
+  },
+  {
+   "value": 0.5,
+   "what": "change Azerbaijan 1996 to 2001"
+  },
+  {
+   "value": 6.410256,
+   "what": "percent change Azerbaijan 1996 to 2001"
+  },
+  {
+   "value": 1.9,
+   "what": "change Cambodia 1996 to 2001"
+  },
+  {
+   "value": 11.75,
+   "what": "mean Cambodia"
+  },
+  {
+   "value": 17.592593,
+   "what": "percent change Cambodia"
+  },
+  {
+   "value": 1.9,
+   "what": "change Cambodia 1996 to 2001"
+  },
+  {
+   "value": 17.592593,
+   "what": "percent change Cambodia 1996 to 2001"
+  },
+  {
+   "value": 0.3,
+   "what": "change Kyrgyzstan 1996 to 2001"
+  },
+  {
+   "value": 4.95,
+   "what": "mean Kyrgyzstan"
+  },
+  {
+   "value": 6.25,
+   "what": "percent change Kyrgyzstan"
+  },
+  {
+   "value": 0.3,
+   "what": "change Kyrgyzstan 1996 to 2001"
+  },
+  {
+   "value": 6.25,
+   "what": "percent change Kyrgyzstan 1996 to 2001"
+  },
+  {
+   "value": 0.7,
+   "what": "change Taiwan 1996 to 2001"
+  },
+  {
+   "value": 22.05,
+   "what": "mean Taiwan"
+  },
+  {
+   "value": 3.225806,
+   "what": "percent change Taiwan"
+  },
+  {
+   "value": 0.7,
+   "what": "change Taiwan 1996 to 2001"
+  },
+  {
+   "value": 3.225806,
+   "what": "percent change Taiwan 1996 to 2001"
+  },
+  {
+   "value": 11.275,
+   "what": "mean 1996"
+  },
+  {
+   "value": 3.0,
+   "what": "difference 1996: Azerbaijan vs Cambodia"
+  },
+  {
+   "value": 0.722222,
+   "what": "ratio 1996: Azerbaijan / Cambodia"
+  },
+  {
+   "value": 1.384615,
+   "what": "ratio 1996: Cambodia / Azerbaijan"
+  },
+  {
+   "value": 3.0,
+   "what": "difference 1996: Azerbaijan vs Kyrgyzstan"
+  },
+  {
+   "value": 1.625,
+   "what": "ratio 1996: Azerbaijan / Kyrgyzstan"
+  },
+  {
+   "value": 0.615385,
+   "what": "ratio 1996: Kyrgyzstan / Azerbaijan"
+  },
+  {
+   "value": 13.9,
+   "what": "difference 1996: Azerbaijan vs Taiwan"
+  },
+  {
+   "value": 0.359447,
+   "what": "ratio 1996: Azerbaijan / Taiwan"
+  },
+  {
+   "value": 2.782051,
+   "what": "ratio 1996: Taiwan / Azerbaijan"
+  },
+  {
+   "value": 6.0,
+   "what": "difference 1996: Cambodia vs Kyrgyzstan"
+  },
+  {
+   "value": 2.25,
+   "what": "ratio 1996: Cambodia / Kyrgyzstan"
+  },
+  {
+   "value": 0.444444,
+   "what": "ratio 1996: Kyrgyzstan / Cambodia"
+  },
+  {
+   "value": 10.9,
+   "what": "difference 1996: Cambodia vs Taiwan"
+  },
+  {
+   "value": 0.497696,
+   "what": "ratio 1996: Cambodia / Taiwan"
+  },
+  {
+   "value": 2.009259,
+   "what": "ratio 1996: Taiwan / Cambodia"
+  },
+  {
+   "value": 16.9,
+   "what": "difference 1996: Kyrgyzstan vs Taiwan"
+  },
+  {
+   "value": 0.221198,
+   "what": "ratio 1996: Kyrgyzstan / Taiwan"
+  },
+  {
+   "value": 4.520833,
+   "what": "ratio 1996: Taiwan / Kyrgyzstan"
+  },
+  {
+   "value": 12.125,
+   "what": "mean 2001"
+  },
+  {
+   "value": 4.4,
+   "what": "difference 2001: Azerbaijan vs Cambodia"
+  },
+  {
+   "value": 0.653543,
+   "what": "ratio 2001: Azerbaijan / Cambodia"
+  },
+  {
+   "value": 1.53012,
+   "what": "ratio 2001: Cambodia / Azerbaijan"
+  },
+  {
+   "value": 3.2,
+   "what": "difference 2001: Azerbaijan vs Kyrgyzstan"
+  },
+  {
+   "value": 1.627451,
+   "what": "ratio 2001: Azerbaijan / Kyrgyzstan"
+  },
+  {
+   "value": 0.614458,
+   "what": "ratio 2001: Kyrgyzstan / Azerbaijan"
+  },
+  {
+   "value": 14.1,
+   "what": "difference 2001: Azerbaijan vs Taiwan"
+  },
+  {
+   "value": 0.370536,
+   "what": "ratio 2001: Azerbaijan / Taiwan"
+  },
+  {
+   "value": 2.698795,
+   "what": "ratio 2001: Taiwan / Azerbaijan"
+  },
+  {
+   "value": 7.6,
+   "what": "difference 2001: Cambodia vs Kyrgyzstan"
+  },
+  {
+   "value": 2.490196,
+   "what": "ratio 2001: Cambodia / Kyrgyzstan"
+  },
+  {
+   "value": 0.401575,
+   "what": "ratio 2001: Kyrgyzstan / Cambodia"
+  },
+  {
+   "value": 9.7,
+   "what": "difference 2001: Cambodia vs Taiwan"
+  },
+  {
+   "value": 0.566964,
+   "what": "ratio 2001: Cambodia / Taiwan"
+  },
+  {
+   "value": 1.76378,
+   "what": "ratio 2001: Taiwan / Cambodia"
+  },
+  {
+   "value": 17.3,
+   "what": "difference 2001: Kyrgyzstan vs Taiwan"
+  },
+  {
+   "value": 0.227679,
+   "what": "ratio 2001: Kyrgyzstan / Taiwan"
+  },
+  {
+   "value": 4.392157,
+   "what": "ratio 2001: Taiwan / Kyrgyzstan"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at Azerbaijan: 1996 vs 2001"
+  },
+  {
+   "value": 1.9,
+   "what": "difference at Cambodia: 1996 vs 2001"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at Kyrgyzstan: 1996 vs 2001"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at Taiwan: 1996 vs 2001"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Azerbaijan",
+   "Cambodia",
+   "Kyrgyzstan",
+   "Taiwan"
+  ],
+  "series": [
+   "1996",
+   "2001"
+  ]
+ }
+}

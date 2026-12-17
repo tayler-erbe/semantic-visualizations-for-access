@@ -1,0 +1,562 @@
+{
+ "id": "c049",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Median age by country, 2017",
+ "x_label": "Country",
+ "y_label": "Median age (years)",
+ "values": [
+  {
+   "x": "Burundi",
+   "series": "Median age",
+   "value": 15.0
+  },
+  {
+   "x": "Cameroon",
+   "series": "Median age",
+   "value": 17.3
+  },
+  {
+   "x": "Cape Verde",
+   "series": "Median age",
+   "value": 25.2
+  },
+  {
+   "x": "Guinea",
+   "series": "Median age",
+   "value": 17.2
+  },
+  {
+   "x": "Kyrgyzstan",
+   "series": "Median age",
+   "value": 24.2
+  },
+  {
+   "x": "Malawi",
+   "series": "Median age",
+   "value": 16.3
+  },
+  {
+   "x": "Northern Mariana Islands",
+   "series": "Median age",
+   "value": 33.0
+  },
+  {
+   "x": "Turkey",
+   "series": "Median age",
+   "value": 30.2
+  }
+ ],
+ "series": {
+  "Median age": {
+   "max": {
+    "at": "Northern Mariana Islands",
+    "value": 33.0
+   },
+   "min": {
+    "at": "Burundi",
+    "value": 15.0
+   },
+   "mean": 22.3
+  }
+ },
+ "categories": {
+  "Burundi": {
+   "max": {
+    "series": "Median age",
+    "value": 15.0
+   },
+   "min": {
+    "series": "Median age",
+    "value": 15.0
+   }
+  },
+  "Cameroon": {
+   "max": {
+    "series": "Median age",
+    "value": 17.3
+   },
+   "min": {
+    "series": "Median age",
+    "value": 17.3
+   }
+  },
+  "Cape Verde": {
+   "max": {
+    "series": "Median age",
+    "value": 25.2
+   },
+   "min": {
+    "series": "Median age",
+    "value": 25.2
+   }
+  },
+  "Guinea": {
+   "max": {
+    "series": "Median age",
+    "value": 17.2
+   },
+   "min": {
+    "series": "Median age",
+    "value": 17.2
+   }
+  },
+  "Kyrgyzstan": {
+   "max": {
+    "series": "Median age",
+    "value": 24.2
+   },
+   "min": {
+    "series": "Median age",
+    "value": 24.2
+   }
+  },
+  "Malawi": {
+   "max": {
+    "series": "Median age",
+    "value": 16.3
+   },
+   "min": {
+    "series": "Median age",
+    "value": 16.3
+   }
+  },
+  "Northern Mariana Islands": {
+   "max": {
+    "series": "Median age",
+    "value": 33.0
+   },
+   "min": {
+    "series": "Median age",
+    "value": 33.0
+   }
+  },
+  "Turkey": {
+   "max": {
+    "series": "Median age",
+    "value": 30.2
+   },
+   "min": {
+    "series": "Median age",
+    "value": 30.2
+   }
+  }
+ },
+ "ranks": {
+  "Median age": [
+   "Northern Mariana Islands",
+   "Turkey",
+   "Cape Verde",
+   "Kyrgyzstan",
+   "Cameroon",
+   "Guinea",
+   "Malawi",
+   "Burundi"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Northern Mariana Islands",
+   "series": "Median age",
+   "value": 33.0
+  },
+  "min": {
+   "x": "Burundi",
+   "series": "Median age",
+   "value": 15.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 15.0,
+   "what": "value Median age at Burundi"
+  },
+  {
+   "value": 17.3,
+   "what": "value Median age at Cameroon"
+  },
+  {
+   "value": 25.2,
+   "what": "value Median age at Cape Verde"
+  },
+  {
+   "value": 17.2,
+   "what": "value Median age at Guinea"
+  },
+  {
+   "value": 24.2,
+   "what": "value Median age at Kyrgyzstan"
+  },
+  {
+   "value": 16.3,
+   "what": "value Median age at Malawi"
+  },
+  {
+   "value": 33.0,
+   "what": "value Median age at Northern Mariana Islands"
+  },
+  {
+   "value": 30.2,
+   "what": "value Median age at Turkey"
+  },
+  {
+   "value": 22.3,
+   "what": "mean Median age"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Median age: Burundi vs Cameroon"
+  },
+  {
+   "value": 0.867052,
+   "what": "ratio Median age: Burundi / Cameroon"
+  },
+  {
+   "value": 1.153333,
+   "what": "ratio Median age: Cameroon / Burundi"
+  },
+  {
+   "value": 10.2,
+   "what": "difference Median age: Burundi vs Cape Verde"
+  },
+  {
+   "value": 0.595238,
+   "what": "ratio Median age: Burundi / Cape Verde"
+  },
+  {
+   "value": 1.68,
+   "what": "ratio Median age: Cape Verde / Burundi"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Median age: Burundi vs Guinea"
+  },
+  {
+   "value": 0.872093,
+   "what": "ratio Median age: Burundi / Guinea"
+  },
+  {
+   "value": 1.146667,
+   "what": "ratio Median age: Guinea / Burundi"
+  },
+  {
+   "value": 9.2,
+   "what": "difference Median age: Burundi vs Kyrgyzstan"
+  },
+  {
+   "value": 0.619835,
+   "what": "ratio Median age: Burundi / Kyrgyzstan"
+  },
+  {
+   "value": 1.613333,
+   "what": "ratio Median age: Kyrgyzstan / Burundi"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Median age: Burundi vs Malawi"
+  },
+  {
+   "value": 0.920245,
+   "what": "ratio Median age: Burundi / Malawi"
+  },
+  {
+   "value": 1.086667,
+   "what": "ratio Median age: Malawi / Burundi"
+  },
+  {
+   "value": 18.0,
+   "what": "difference Median age: Burundi vs Northern Mariana Islands"
+  },
+  {
+   "value": 0.454545,
+   "what": "ratio Median age: Burundi / Northern Mariana Islands"
+  },
+  {
+   "value": 2.2,
+   "what": "ratio Median age: Northern Mariana Islands / Burundi"
+  },
+  {
+   "value": 15.2,
+   "what": "difference Median age: Burundi vs Turkey"
+  },
+  {
+   "value": 0.496689,
+   "what": "ratio Median age: Burundi / Turkey"
+  },
+  {
+   "value": 2.013333,
+   "what": "ratio Median age: Turkey / Burundi"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Median age: Cameroon vs Cape Verde"
+  },
+  {
+   "value": 0.686508,
+   "what": "ratio Median age: Cameroon / Cape Verde"
+  },
+  {
+   "value": 1.456647,
+   "what": "ratio Median age: Cape Verde / Cameroon"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Median age: Cameroon vs Guinea"
+  },
+  {
+   "value": 1.005814,
+   "what": "ratio Median age: Cameroon / Guinea"
+  },
+  {
+   "value": 0.99422,
+   "what": "ratio Median age: Guinea / Cameroon"
+  },
+  {
+   "value": 6.9,
+   "what": "difference Median age: Cameroon vs Kyrgyzstan"
+  },
+  {
+   "value": 0.714876,
+   "what": "ratio Median age: Cameroon / Kyrgyzstan"
+  },
+  {
+   "value": 1.398844,
+   "what": "ratio Median age: Kyrgyzstan / Cameroon"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Median age: Cameroon vs Malawi"
+  },
+  {
+   "value": 1.06135,
+   "what": "ratio Median age: Cameroon / Malawi"
+  },
+  {
+   "value": 0.942197,
+   "what": "ratio Median age: Malawi / Cameroon"
+  },
+  {
+   "value": 15.7,
+   "what": "difference Median age: Cameroon vs Northern Mariana Islands"
+  },
+  {
+   "value": 0.524242,
+   "what": "ratio Median age: Cameroon / Northern Mariana Islands"
+  },
+  {
+   "value": 1.907514,
+   "what": "ratio Median age: Northern Mariana Islands / Cameroon"
+  },
+  {
+   "value": 12.9,
+   "what": "difference Median age: Cameroon vs Turkey"
+  },
+  {
+   "value": 0.572848,
+   "what": "ratio Median age: Cameroon / Turkey"
+  },
+  {
+   "value": 1.745665,
+   "what": "ratio Median age: Turkey / Cameroon"
+  },
+  {
+   "value": 8.0,
+   "what": "difference Median age: Cape Verde vs Guinea"
+  },
+  {
+   "value": 1.465116,
+   "what": "ratio Median age: Cape Verde / Guinea"
+  },
+  {
+   "value": 0.68254,
+   "what": "ratio Median age: Guinea / Cape Verde"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Median age: Cape Verde vs Kyrgyzstan"
+  },
+  {
+   "value": 1.041322,
+   "what": "ratio Median age: Cape Verde / Kyrgyzstan"
+  },
+  {
+   "value": 0.960317,
+   "what": "ratio Median age: Kyrgyzstan / Cape Verde"
+  },
+  {
+   "value": 8.9,
+   "what": "difference Median age: Cape Verde vs Malawi"
+  },
+  {
+   "value": 1.546012,
+   "what": "ratio Median age: Cape Verde / Malawi"
+  },
+  {
+   "value": 0.646825,
+   "what": "ratio Median age: Malawi / Cape Verde"
+  },
+  {
+   "value": 7.8,
+   "what": "difference Median age: Cape Verde vs Northern Mariana Islands"
+  },
+  {
+   "value": 0.763636,
+   "what": "ratio Median age: Cape Verde / Northern Mariana Islands"
+  },
+  {
+   "value": 1.309524,
+   "what": "ratio Median age: Northern Mariana Islands / Cape Verde"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Median age: Cape Verde vs Turkey"
+  },
+  {
+   "value": 0.834437,
+   "what": "ratio Median age: Cape Verde / Turkey"
+  },
+  {
+   "value": 1.198413,
+   "what": "ratio Median age: Turkey / Cape Verde"
+  },
+  {
+   "value": 7.0,
+   "what": "difference Median age: Guinea vs Kyrgyzstan"
+  },
+  {
+   "value": 0.710744,
+   "what": "ratio Median age: Guinea / Kyrgyzstan"
+  },
+  {
+   "value": 1.406977,
+   "what": "ratio Median age: Kyrgyzstan / Guinea"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Median age: Guinea vs Malawi"
+  },
+  {
+   "value": 1.055215,
+   "what": "ratio Median age: Guinea / Malawi"
+  },
+  {
+   "value": 0.947674,
+   "what": "ratio Median age: Malawi / Guinea"
+  },
+  {
+   "value": 15.8,
+   "what": "difference Median age: Guinea vs Northern Mariana Islands"
+  },
+  {
+   "value": 0.521212,
+   "what": "ratio Median age: Guinea / Northern Mariana Islands"
+  },
+  {
+   "value": 1.918605,
+   "what": "ratio Median age: Northern Mariana Islands / Guinea"
+  },
+  {
+   "value": 13.0,
+   "what": "difference Median age: Guinea vs Turkey"
+  },
+  {
+   "value": 0.569536,
+   "what": "ratio Median age: Guinea / Turkey"
+  },
+  {
+   "value": 1.755814,
+   "what": "ratio Median age: Turkey / Guinea"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Median age: Kyrgyzstan vs Malawi"
+  },
+  {
+   "value": 1.484663,
+   "what": "ratio Median age: Kyrgyzstan / Malawi"
+  },
+  {
+   "value": 0.673554,
+   "what": "ratio Median age: Malawi / Kyrgyzstan"
+  },
+  {
+   "value": 8.8,
+   "what": "difference Median age: Kyrgyzstan vs Northern Mariana Islands"
+  },
+  {
+   "value": 0.733333,
+   "what": "ratio Median age: Kyrgyzstan / Northern Mariana Islands"
+  },
+  {
+   "value": 1.363636,
+   "what": "ratio Median age: Northern Mariana Islands / Kyrgyzstan"
+  },
+  {
+   "value": 6.0,
+   "what": "difference Median age: Kyrgyzstan vs Turkey"
+  },
+  {
+   "value": 0.801325,
+   "what": "ratio Median age: Kyrgyzstan / Turkey"
+  },
+  {
+   "value": 1.247934,
+   "what": "ratio Median age: Turkey / Kyrgyzstan"
+  },
+  {
+   "value": 16.7,
+   "what": "difference Median age: Malawi vs Northern Mariana Islands"
+  },
+  {
+   "value": 0.493939,
+   "what": "ratio Median age: Malawi / Northern Mariana Islands"
+  },
+  {
+   "value": 2.02454,
+   "what": "ratio Median age: Northern Mariana Islands / Malawi"
+  },
+  {
+   "value": 13.9,
+   "what": "difference Median age: Malawi vs Turkey"
+  },
+  {
+   "value": 0.539735,
+   "what": "ratio Median age: Malawi / Turkey"
+  },
+  {
+   "value": 1.852761,
+   "what": "ratio Median age: Turkey / Malawi"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Median age: Northern Mariana Islands vs Turkey"
+  },
+  {
+   "value": 1.092715,
+   "what": "ratio Median age: Northern Mariana Islands / Turkey"
+  },
+  {
+   "value": 0.915152,
+   "what": "ratio Median age: Turkey / Northern Mariana Islands"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Burundi",
+   "Cameroon",
+   "Cape Verde",
+   "Guinea",
+   "Kyrgyzstan",
+   "Malawi",
+   "Northern Mariana Islands",
+   "Turkey"
+  ],
+  "series": [
+   "Median age"
+  ]
+ }
+}

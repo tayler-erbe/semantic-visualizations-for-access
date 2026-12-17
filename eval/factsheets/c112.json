@@ -1,0 +1,562 @@
+{
+ "id": "c112",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "million tonnes",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Annual CO2 emissions by country, 2021",
+ "x_label": "Country",
+ "y_label": "Annual CO2 emissions (million tonnes)",
+ "values": [
+  {
+   "x": "Barbados",
+   "series": "Annual CO2 emissions",
+   "value": 1.2
+  },
+  {
+   "x": "Cameroon",
+   "series": "Annual CO2 emissions",
+   "value": 8.8
+  },
+  {
+   "x": "Curacao",
+   "series": "Annual CO2 emissions",
+   "value": 1.5
+  },
+  {
+   "x": "Estonia",
+   "series": "Annual CO2 emissions",
+   "value": 10.4
+  },
+  {
+   "x": "Malawi",
+   "series": "Annual CO2 emissions",
+   "value": 1.7
+  },
+  {
+   "x": "Malaysia",
+   "series": "Annual CO2 emissions",
+   "value": 257.4
+  },
+  {
+   "x": "Mauritius",
+   "series": "Annual CO2 emissions",
+   "value": 4.0
+  },
+  {
+   "x": "Moldova",
+   "series": "Annual CO2 emissions",
+   "value": 5.8
+  }
+ ],
+ "series": {
+  "Annual CO2 emissions": {
+   "max": {
+    "at": "Malaysia",
+    "value": 257.4
+   },
+   "min": {
+    "at": "Barbados",
+    "value": 1.2
+   },
+   "mean": 36.349999999999994
+  }
+ },
+ "categories": {
+  "Barbados": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 1.2
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 1.2
+   }
+  },
+  "Cameroon": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 8.8
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 8.8
+   }
+  },
+  "Curacao": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 1.5
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 1.5
+   }
+  },
+  "Estonia": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 10.4
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 10.4
+   }
+  },
+  "Malawi": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 1.7
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 1.7
+   }
+  },
+  "Malaysia": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 257.4
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 257.4
+   }
+  },
+  "Mauritius": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 4.0
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 4.0
+   }
+  },
+  "Moldova": {
+   "max": {
+    "series": "Annual CO2 emissions",
+    "value": 5.8
+   },
+   "min": {
+    "series": "Annual CO2 emissions",
+    "value": 5.8
+   }
+  }
+ },
+ "ranks": {
+  "Annual CO2 emissions": [
+   "Malaysia",
+   "Estonia",
+   "Cameroon",
+   "Moldova",
+   "Mauritius",
+   "Malawi",
+   "Curacao",
+   "Barbados"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Malaysia",
+   "series": "Annual CO2 emissions",
+   "value": 257.4
+  },
+  "min": {
+   "x": "Barbados",
+   "series": "Annual CO2 emissions",
+   "value": 1.2
+  }
+ },
+ "numbers": [
+  {
+   "value": 1.2,
+   "what": "value Annual CO2 emissions at Barbados"
+  },
+  {
+   "value": 8.8,
+   "what": "value Annual CO2 emissions at Cameroon"
+  },
+  {
+   "value": 1.5,
+   "what": "value Annual CO2 emissions at Curacao"
+  },
+  {
+   "value": 10.4,
+   "what": "value Annual CO2 emissions at Estonia"
+  },
+  {
+   "value": 1.7,
+   "what": "value Annual CO2 emissions at Malawi"
+  },
+  {
+   "value": 257.4,
+   "what": "value Annual CO2 emissions at Malaysia"
+  },
+  {
+   "value": 4.0,
+   "what": "value Annual CO2 emissions at Mauritius"
+  },
+  {
+   "value": 5.8,
+   "what": "value Annual CO2 emissions at Moldova"
+  },
+  {
+   "value": 36.35,
+   "what": "mean Annual CO2 emissions"
+  },
+  {
+   "value": 7.6,
+   "what": "difference Annual CO2 emissions: Barbados vs Cameroon"
+  },
+  {
+   "value": 0.136364,
+   "what": "ratio Annual CO2 emissions: Barbados / Cameroon"
+  },
+  {
+   "value": 7.333333,
+   "what": "ratio Annual CO2 emissions: Cameroon / Barbados"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Annual CO2 emissions: Barbados vs Curacao"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Annual CO2 emissions: Barbados / Curacao"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Annual CO2 emissions: Curacao / Barbados"
+  },
+  {
+   "value": 9.2,
+   "what": "difference Annual CO2 emissions: Barbados vs Estonia"
+  },
+  {
+   "value": 0.115385,
+   "what": "ratio Annual CO2 emissions: Barbados / Estonia"
+  },
+  {
+   "value": 8.666667,
+   "what": "ratio Annual CO2 emissions: Estonia / Barbados"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Annual CO2 emissions: Barbados vs Malawi"
+  },
+  {
+   "value": 0.705882,
+   "what": "ratio Annual CO2 emissions: Barbados / Malawi"
+  },
+  {
+   "value": 1.416667,
+   "what": "ratio Annual CO2 emissions: Malawi / Barbados"
+  },
+  {
+   "value": 256.2,
+   "what": "difference Annual CO2 emissions: Barbados vs Malaysia"
+  },
+  {
+   "value": 0.004662,
+   "what": "ratio Annual CO2 emissions: Barbados / Malaysia"
+  },
+  {
+   "value": 214.5,
+   "what": "ratio Annual CO2 emissions: Malaysia / Barbados"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Annual CO2 emissions: Barbados vs Mauritius"
+  },
+  {
+   "value": 0.3,
+   "what": "ratio Annual CO2 emissions: Barbados / Mauritius"
+  },
+  {
+   "value": 3.333333,
+   "what": "ratio Annual CO2 emissions: Mauritius / Barbados"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Annual CO2 emissions: Barbados vs Moldova"
+  },
+  {
+   "value": 0.206897,
+   "what": "ratio Annual CO2 emissions: Barbados / Moldova"
+  },
+  {
+   "value": 4.833333,
+   "what": "ratio Annual CO2 emissions: Moldova / Barbados"
+  },
+  {
+   "value": 7.3,
+   "what": "difference Annual CO2 emissions: Cameroon vs Curacao"
+  },
+  {
+   "value": 5.866667,
+   "what": "ratio Annual CO2 emissions: Cameroon / Curacao"
+  },
+  {
+   "value": 0.170455,
+   "what": "ratio Annual CO2 emissions: Curacao / Cameroon"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Annual CO2 emissions: Cameroon vs Estonia"
+  },
+  {
+   "value": 0.846154,
+   "what": "ratio Annual CO2 emissions: Cameroon / Estonia"
+  },
+  {
+   "value": 1.181818,
+   "what": "ratio Annual CO2 emissions: Estonia / Cameroon"
+  },
+  {
+   "value": 7.1,
+   "what": "difference Annual CO2 emissions: Cameroon vs Malawi"
+  },
+  {
+   "value": 5.176471,
+   "what": "ratio Annual CO2 emissions: Cameroon / Malawi"
+  },
+  {
+   "value": 0.193182,
+   "what": "ratio Annual CO2 emissions: Malawi / Cameroon"
+  },
+  {
+   "value": 248.6,
+   "what": "difference Annual CO2 emissions: Cameroon vs Malaysia"
+  },
+  {
+   "value": 0.034188,
+   "what": "ratio Annual CO2 emissions: Cameroon / Malaysia"
+  },
+  {
+   "value": 29.25,
+   "what": "ratio Annual CO2 emissions: Malaysia / Cameroon"
+  },
+  {
+   "value": 4.8,
+   "what": "difference Annual CO2 emissions: Cameroon vs Mauritius"
+  },
+  {
+   "value": 2.2,
+   "what": "ratio Annual CO2 emissions: Cameroon / Mauritius"
+  },
+  {
+   "value": 0.454545,
+   "what": "ratio Annual CO2 emissions: Mauritius / Cameroon"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Annual CO2 emissions: Cameroon vs Moldova"
+  },
+  {
+   "value": 1.517241,
+   "what": "ratio Annual CO2 emissions: Cameroon / Moldova"
+  },
+  {
+   "value": 0.659091,
+   "what": "ratio Annual CO2 emissions: Moldova / Cameroon"
+  },
+  {
+   "value": 8.9,
+   "what": "difference Annual CO2 emissions: Curacao vs Estonia"
+  },
+  {
+   "value": 0.144231,
+   "what": "ratio Annual CO2 emissions: Curacao / Estonia"
+  },
+  {
+   "value": 6.933333,
+   "what": "ratio Annual CO2 emissions: Estonia / Curacao"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Annual CO2 emissions: Curacao vs Malawi"
+  },
+  {
+   "value": 0.882353,
+   "what": "ratio Annual CO2 emissions: Curacao / Malawi"
+  },
+  {
+   "value": 1.133333,
+   "what": "ratio Annual CO2 emissions: Malawi / Curacao"
+  },
+  {
+   "value": 255.9,
+   "what": "difference Annual CO2 emissions: Curacao vs Malaysia"
+  },
+  {
+   "value": 0.005828,
+   "what": "ratio Annual CO2 emissions: Curacao / Malaysia"
+  },
+  {
+   "value": 171.6,
+   "what": "ratio Annual CO2 emissions: Malaysia / Curacao"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Annual CO2 emissions: Curacao vs Mauritius"
+  },
+  {
+   "value": 0.375,
+   "what": "ratio Annual CO2 emissions: Curacao / Mauritius"
+  },
+  {
+   "value": 2.666667,
+   "what": "ratio Annual CO2 emissions: Mauritius / Curacao"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Annual CO2 emissions: Curacao vs Moldova"
+  },
+  {
+   "value": 0.258621,
+   "what": "ratio Annual CO2 emissions: Curacao / Moldova"
+  },
+  {
+   "value": 3.866667,
+   "what": "ratio Annual CO2 emissions: Moldova / Curacao"
+  },
+  {
+   "value": 8.7,
+   "what": "difference Annual CO2 emissions: Estonia vs Malawi"
+  },
+  {
+   "value": 6.117647,
+   "what": "ratio Annual CO2 emissions: Estonia / Malawi"
+  },
+  {
+   "value": 0.163462,
+   "what": "ratio Annual CO2 emissions: Malawi / Estonia"
+  },
+  {
+   "value": 247.0,
+   "what": "difference Annual CO2 emissions: Estonia vs Malaysia"
+  },
+  {
+   "value": 0.040404,
+   "what": "ratio Annual CO2 emissions: Estonia / Malaysia"
+  },
+  {
+   "value": 24.75,
+   "what": "ratio Annual CO2 emissions: Malaysia / Estonia"
+  },
+  {
+   "value": 6.4,
+   "what": "difference Annual CO2 emissions: Estonia vs Mauritius"
+  },
+  {
+   "value": 2.6,
+   "what": "ratio Annual CO2 emissions: Estonia / Mauritius"
+  },
+  {
+   "value": 0.384615,
+   "what": "ratio Annual CO2 emissions: Mauritius / Estonia"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Annual CO2 emissions: Estonia vs Moldova"
+  },
+  {
+   "value": 1.793103,
+   "what": "ratio Annual CO2 emissions: Estonia / Moldova"
+  },
+  {
+   "value": 0.557692,
+   "what": "ratio Annual CO2 emissions: Moldova / Estonia"
+  },
+  {
+   "value": 255.7,
+   "what": "difference Annual CO2 emissions: Malawi vs Malaysia"
+  },
+  {
+   "value": 0.006605,
+   "what": "ratio Annual CO2 emissions: Malawi / Malaysia"
+  },
+  {
+   "value": 151.411765,
+   "what": "ratio Annual CO2 emissions: Malaysia / Malawi"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Annual CO2 emissions: Malawi vs Mauritius"
+  },
+  {
+   "value": 0.425,
+   "what": "ratio Annual CO2 emissions: Malawi / Mauritius"
+  },
+  {
+   "value": 2.352941,
+   "what": "ratio Annual CO2 emissions: Mauritius / Malawi"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Annual CO2 emissions: Malawi vs Moldova"
+  },
+  {
+   "value": 0.293103,
+   "what": "ratio Annual CO2 emissions: Malawi / Moldova"
+  },
+  {
+   "value": 3.411765,
+   "what": "ratio Annual CO2 emissions: Moldova / Malawi"
+  },
+  {
+   "value": 253.4,
+   "what": "difference Annual CO2 emissions: Malaysia vs Mauritius"
+  },
+  {
+   "value": 64.35,
+   "what": "ratio Annual CO2 emissions: Malaysia / Mauritius"
+  },
+  {
+   "value": 0.01554,
+   "what": "ratio Annual CO2 emissions: Mauritius / Malaysia"
+  },
+  {
+   "value": 251.6,
+   "what": "difference Annual CO2 emissions: Malaysia vs Moldova"
+  },
+  {
+   "value": 44.37931,
+   "what": "ratio Annual CO2 emissions: Malaysia / Moldova"
+  },
+  {
+   "value": 0.022533,
+   "what": "ratio Annual CO2 emissions: Moldova / Malaysia"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Annual CO2 emissions: Mauritius vs Moldova"
+  },
+  {
+   "value": 0.689655,
+   "what": "ratio Annual CO2 emissions: Mauritius / Moldova"
+  },
+  {
+   "value": 1.45,
+   "what": "ratio Annual CO2 emissions: Moldova / Mauritius"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Barbados",
+   "Cameroon",
+   "Curacao",
+   "Estonia",
+   "Malawi",
+   "Malaysia",
+   "Mauritius",
+   "Moldova"
+  ],
+  "series": [
+   "Annual CO2 emissions"
+  ]
+ }
+}

@@ -1,0 +1,418 @@
+{
+ "id": "c052",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Share of people using the internet by country, 2005 to 2010",
+ "x_label": "Country",
+ "y_label": "Share of people using the internet (%)",
+ "values": [
+  {
+   "x": "Guatemala",
+   "series": "2005",
+   "value": 5.7
+  },
+  {
+   "x": "Guatemala",
+   "series": "2010",
+   "value": 10.5
+  },
+  {
+   "x": "Saudi Arabia",
+   "series": "2005",
+   "value": 12.7
+  },
+  {
+   "x": "Saudi Arabia",
+   "series": "2010",
+   "value": 41.0
+  },
+  {
+   "x": "South Africa",
+   "series": "2005",
+   "value": 7.5
+  },
+  {
+   "x": "South Africa",
+   "series": "2010",
+   "value": 24.0
+  }
+ ],
+ "series": {
+  "Guatemala": {
+   "first": {
+    "at": "2005",
+    "value": 5.7
+   },
+   "last": {
+    "at": "2010",
+    "value": 10.5
+   },
+   "change": 4.8,
+   "direction": "up",
+   "pct_change": 84.21052631578947,
+   "max": {
+    "at": "2010",
+    "value": 10.5
+   },
+   "min": {
+    "at": "2005",
+    "value": 5.7
+   },
+   "mean": 8.1,
+   "largest_step": {
+    "from": "2005",
+    "to": "2010",
+    "change": 4.8
+   },
+   "steps": [
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": 4.8,
+     "direction": "up"
+    }
+   ]
+  },
+  "Saudi Arabia": {
+   "first": {
+    "at": "2005",
+    "value": 12.7
+   },
+   "last": {
+    "at": "2010",
+    "value": 41.0
+   },
+   "change": 28.3,
+   "direction": "up",
+   "pct_change": 222.83464566929135,
+   "max": {
+    "at": "2010",
+    "value": 41.0
+   },
+   "min": {
+    "at": "2005",
+    "value": 12.7
+   },
+   "mean": 26.85,
+   "largest_step": {
+    "from": "2005",
+    "to": "2010",
+    "change": 28.3
+   },
+   "steps": [
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": 28.3,
+     "direction": "up"
+    }
+   ]
+  },
+  "South Africa": {
+   "first": {
+    "at": "2005",
+    "value": 7.5
+   },
+   "last": {
+    "at": "2010",
+    "value": 24.0
+   },
+   "change": 16.5,
+   "direction": "up",
+   "pct_change": 220.00000000000003,
+   "max": {
+    "at": "2010",
+    "value": 24.0
+   },
+   "min": {
+    "at": "2005",
+    "value": 7.5
+   },
+   "mean": 15.75,
+   "largest_step": {
+    "from": "2005",
+    "to": "2010",
+    "change": 16.5
+   },
+   "steps": [
+    {
+     "from": "2005",
+     "to": "2010",
+     "change": 16.5,
+     "direction": "up"
+    }
+   ]
+  },
+  "2005": {
+   "max": {
+    "at": "Saudi Arabia",
+    "value": 12.7
+   },
+   "min": {
+    "at": "Guatemala",
+    "value": 5.7
+   },
+   "mean": 8.633333333333333
+  },
+  "2010": {
+   "max": {
+    "at": "Saudi Arabia",
+    "value": 41.0
+   },
+   "min": {
+    "at": "Guatemala",
+    "value": 10.5
+   },
+   "mean": 25.166666666666668
+  }
+ },
+ "categories": {
+  "Guatemala": {
+   "max": {
+    "series": "2010",
+    "value": 10.5
+   },
+   "min": {
+    "series": "2005",
+    "value": 5.7
+   }
+  },
+  "Saudi Arabia": {
+   "max": {
+    "series": "2010",
+    "value": 41.0
+   },
+   "min": {
+    "series": "2005",
+    "value": 12.7
+   }
+  },
+  "South Africa": {
+   "max": {
+    "series": "2010",
+    "value": 24.0
+   },
+   "min": {
+    "series": "2005",
+    "value": 7.5
+   }
+  }
+ },
+ "ranks": {
+  "2005": [
+   "Saudi Arabia",
+   "South Africa",
+   "Guatemala"
+  ],
+  "2010": [
+   "Saudi Arabia",
+   "South Africa",
+   "Guatemala"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Saudi Arabia",
+   "series": "2010",
+   "value": 41.0
+  },
+  "min": {
+   "x": "Guatemala",
+   "series": "2005",
+   "value": 5.7
+  }
+ },
+ "numbers": [
+  {
+   "value": 5.7,
+   "what": "value 2005 at Guatemala"
+  },
+  {
+   "value": 10.5,
+   "what": "value 2010 at Guatemala"
+  },
+  {
+   "value": 12.7,
+   "what": "value 2005 at Saudi Arabia"
+  },
+  {
+   "value": 41.0,
+   "what": "value 2010 at Saudi Arabia"
+  },
+  {
+   "value": 7.5,
+   "what": "value 2005 at South Africa"
+  },
+  {
+   "value": 24.0,
+   "what": "value 2010 at South Africa"
+  },
+  {
+   "value": 4.8,
+   "what": "change Guatemala 2005 to 2010"
+  },
+  {
+   "value": 8.1,
+   "what": "mean Guatemala"
+  },
+  {
+   "value": 84.210526,
+   "what": "percent change Guatemala"
+  },
+  {
+   "value": 4.8,
+   "what": "change Guatemala 2005 to 2010"
+  },
+  {
+   "value": 84.210526,
+   "what": "percent change Guatemala 2005 to 2010"
+  },
+  {
+   "value": 28.3,
+   "what": "change Saudi Arabia 2005 to 2010"
+  },
+  {
+   "value": 26.85,
+   "what": "mean Saudi Arabia"
+  },
+  {
+   "value": 222.834646,
+   "what": "percent change Saudi Arabia"
+  },
+  {
+   "value": 28.3,
+   "what": "change Saudi Arabia 2005 to 2010"
+  },
+  {
+   "value": 222.834646,
+   "what": "percent change Saudi Arabia 2005 to 2010"
+  },
+  {
+   "value": 16.5,
+   "what": "change South Africa 2005 to 2010"
+  },
+  {
+   "value": 15.75,
+   "what": "mean South Africa"
+  },
+  {
+   "value": 220.0,
+   "what": "percent change South Africa"
+  },
+  {
+   "value": 16.5,
+   "what": "change South Africa 2005 to 2010"
+  },
+  {
+   "value": 220.0,
+   "what": "percent change South Africa 2005 to 2010"
+  },
+  {
+   "value": 8.633333,
+   "what": "mean 2005"
+  },
+  {
+   "value": 7.0,
+   "what": "difference 2005: Guatemala vs Saudi Arabia"
+  },
+  {
+   "value": 0.448819,
+   "what": "ratio 2005: Guatemala / Saudi Arabia"
+  },
+  {
+   "value": 2.22807,
+   "what": "ratio 2005: Saudi Arabia / Guatemala"
+  },
+  {
+   "value": 1.8,
+   "what": "difference 2005: Guatemala vs South Africa"
+  },
+  {
+   "value": 0.76,
+   "what": "ratio 2005: Guatemala / South Africa"
+  },
+  {
+   "value": 1.315789,
+   "what": "ratio 2005: South Africa / Guatemala"
+  },
+  {
+   "value": 5.2,
+   "what": "difference 2005: Saudi Arabia vs South Africa"
+  },
+  {
+   "value": 1.693333,
+   "what": "ratio 2005: Saudi Arabia / South Africa"
+  },
+  {
+   "value": 0.590551,
+   "what": "ratio 2005: South Africa / Saudi Arabia"
+  },
+  {
+   "value": 25.166667,
+   "what": "mean 2010"
+  },
+  {
+   "value": 30.5,
+   "what": "difference 2010: Guatemala vs Saudi Arabia"
+  },
+  {
+   "value": 0.256098,
+   "what": "ratio 2010: Guatemala / Saudi Arabia"
+  },
+  {
+   "value": 3.904762,
+   "what": "ratio 2010: Saudi Arabia / Guatemala"
+  },
+  {
+   "value": 13.5,
+   "what": "difference 2010: Guatemala vs South Africa"
+  },
+  {
+   "value": 0.4375,
+   "what": "ratio 2010: Guatemala / South Africa"
+  },
+  {
+   "value": 2.285714,
+   "what": "ratio 2010: South Africa / Guatemala"
+  },
+  {
+   "value": 17.0,
+   "what": "difference 2010: Saudi Arabia vs South Africa"
+  },
+  {
+   "value": 1.708333,
+   "what": "ratio 2010: Saudi Arabia / South Africa"
+  },
+  {
+   "value": 0.585366,
+   "what": "ratio 2010: South Africa / Saudi Arabia"
+  },
+  {
+   "value": 4.8,
+   "what": "difference at Guatemala: 2005 vs 2010"
+  },
+  {
+   "value": 28.3,
+   "what": "difference at Saudi Arabia: 2005 vs 2010"
+  },
+  {
+   "value": 16.5,
+   "what": "difference at South Africa: 2005 vs 2010"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Guatemala",
+   "Saudi Arabia",
+   "South Africa"
+  ],
+  "series": [
+   "2005",
+   "2010"
+  ]
+ }
+}

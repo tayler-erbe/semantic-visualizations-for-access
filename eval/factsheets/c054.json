@@ -1,0 +1,592 @@
+{
+ "id": "c054",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Median age by country, 1999 to 2019",
+ "x_label": "Country",
+ "y_label": "Median age (years)",
+ "values": [
+  {
+   "x": "Gambia",
+   "series": "1999",
+   "value": 15.4
+  },
+  {
+   "x": "Gambia",
+   "series": "2009",
+   "value": 16.2
+  },
+  {
+   "x": "Gambia",
+   "series": "2019",
+   "value": 17.5
+  },
+  {
+   "x": "Mali",
+   "series": "1999",
+   "value": 15.4
+  },
+  {
+   "x": "Mali",
+   "series": "2009",
+   "value": 15.4
+  },
+  {
+   "x": "Mali",
+   "series": "2019",
+   "value": 15.0
+  },
+  {
+   "x": "Portugal",
+   "series": "1999",
+   "value": 36.4
+  },
+  {
+   "x": "Portugal",
+   "series": "2009",
+   "value": 40.0
+  },
+  {
+   "x": "Portugal",
+   "series": "2019",
+   "value": 44.6
+  }
+ ],
+ "series": {
+  "Gambia": {
+   "first": {
+    "at": "1999",
+    "value": 15.4
+   },
+   "last": {
+    "at": "2019",
+    "value": 17.5
+   },
+   "change": 2.0999999999999996,
+   "direction": "up",
+   "pct_change": 13.636363636363633,
+   "max": {
+    "at": "2019",
+    "value": 17.5
+   },
+   "min": {
+    "at": "1999",
+    "value": 15.4
+   },
+   "mean": 16.366666666666667,
+   "largest_step": {
+    "from": "2009",
+    "to": "2019",
+    "change": 1.3000000000000007
+   },
+   "steps": [
+    {
+     "from": "1999",
+     "to": "2009",
+     "change": 0.7999999999999989,
+     "direction": "up"
+    },
+    {
+     "from": "2009",
+     "to": "2019",
+     "change": 1.3000000000000007,
+     "direction": "up"
+    }
+   ]
+  },
+  "Mali": {
+   "first": {
+    "at": "1999",
+    "value": 15.4
+   },
+   "last": {
+    "at": "2019",
+    "value": 15.0
+   },
+   "change": -0.40000000000000036,
+   "direction": "down",
+   "pct_change": -2.5974025974025996,
+   "max": {
+    "at": "1999",
+    "value": 15.4
+   },
+   "min": {
+    "at": "2019",
+    "value": 15.0
+   },
+   "mean": 15.266666666666666,
+   "largest_step": {
+    "from": "2009",
+    "to": "2019",
+    "change": -0.40000000000000036
+   },
+   "steps": [
+    {
+     "from": "1999",
+     "to": "2009",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2009",
+     "to": "2019",
+     "change": -0.40000000000000036,
+     "direction": "down"
+    }
+   ]
+  },
+  "Portugal": {
+   "first": {
+    "at": "1999",
+    "value": 36.4
+   },
+   "last": {
+    "at": "2019",
+    "value": 44.6
+   },
+   "change": 8.200000000000003,
+   "direction": "up",
+   "pct_change": 22.527472527472536,
+   "max": {
+    "at": "2019",
+    "value": 44.6
+   },
+   "min": {
+    "at": "1999",
+    "value": 36.4
+   },
+   "mean": 40.333333333333336,
+   "largest_step": {
+    "from": "2009",
+    "to": "2019",
+    "change": 4.600000000000001
+   },
+   "steps": [
+    {
+     "from": "1999",
+     "to": "2009",
+     "change": 3.6000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "2009",
+     "to": "2019",
+     "change": 4.600000000000001,
+     "direction": "up"
+    }
+   ]
+  },
+  "1999": {
+   "max": {
+    "at": "Portugal",
+    "value": 36.4
+   },
+   "min": {
+    "at": "Gambia",
+    "value": 15.4
+   },
+   "mean": 22.400000000000002
+  },
+  "2009": {
+   "max": {
+    "at": "Portugal",
+    "value": 40.0
+   },
+   "min": {
+    "at": "Mali",
+    "value": 15.4
+   },
+   "mean": 23.866666666666664
+  },
+  "2019": {
+   "max": {
+    "at": "Portugal",
+    "value": 44.6
+   },
+   "min": {
+    "at": "Mali",
+    "value": 15.0
+   },
+   "mean": 25.7
+  }
+ },
+ "categories": {
+  "Gambia": {
+   "max": {
+    "series": "2019",
+    "value": 17.5
+   },
+   "min": {
+    "series": "1999",
+    "value": 15.4
+   }
+  },
+  "Mali": {
+   "max": {
+    "series": "1999",
+    "value": 15.4
+   },
+   "min": {
+    "series": "2019",
+    "value": 15.0
+   }
+  },
+  "Portugal": {
+   "max": {
+    "series": "2019",
+    "value": 44.6
+   },
+   "min": {
+    "series": "1999",
+    "value": 36.4
+   }
+  }
+ },
+ "ranks": {
+  "1999": [
+   "Portugal",
+   "Gambia",
+   "Mali"
+  ],
+  "2009": [
+   "Portugal",
+   "Gambia",
+   "Mali"
+  ],
+  "2019": [
+   "Portugal",
+   "Gambia",
+   "Mali"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Portugal",
+   "series": "2019",
+   "value": 44.6
+  },
+  "min": {
+   "x": "Mali",
+   "series": "2019",
+   "value": 15.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 15.4,
+   "what": "value 1999 at Gambia"
+  },
+  {
+   "value": 16.2,
+   "what": "value 2009 at Gambia"
+  },
+  {
+   "value": 17.5,
+   "what": "value 2019 at Gambia"
+  },
+  {
+   "value": 15.4,
+   "what": "value 1999 at Mali"
+  },
+  {
+   "value": 15.4,
+   "what": "value 2009 at Mali"
+  },
+  {
+   "value": 15.0,
+   "what": "value 2019 at Mali"
+  },
+  {
+   "value": 36.4,
+   "what": "value 1999 at Portugal"
+  },
+  {
+   "value": 40.0,
+   "what": "value 2009 at Portugal"
+  },
+  {
+   "value": 44.6,
+   "what": "value 2019 at Portugal"
+  },
+  {
+   "value": 2.1,
+   "what": "change Gambia 1999 to 2019"
+  },
+  {
+   "value": 16.366667,
+   "what": "mean Gambia"
+  },
+  {
+   "value": 13.636364,
+   "what": "percent change Gambia"
+  },
+  {
+   "value": 0.8,
+   "what": "change Gambia 1999 to 2009"
+  },
+  {
+   "value": 5.194805,
+   "what": "percent change Gambia 1999 to 2009"
+  },
+  {
+   "value": 2.1,
+   "what": "change Gambia 1999 to 2019"
+  },
+  {
+   "value": 13.636364,
+   "what": "percent change Gambia 1999 to 2019"
+  },
+  {
+   "value": 1.3,
+   "what": "change Gambia 2009 to 2019"
+  },
+  {
+   "value": 8.024691,
+   "what": "percent change Gambia 2009 to 2019"
+  },
+  {
+   "value": 0.4,
+   "what": "change Mali 1999 to 2019"
+  },
+  {
+   "value": 15.266667,
+   "what": "mean Mali"
+  },
+  {
+   "value": 2.597403,
+   "what": "percent change Mali"
+  },
+  {
+   "value": 0.0,
+   "what": "change Mali 1999 to 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Mali 1999 to 2009"
+  },
+  {
+   "value": 0.4,
+   "what": "change Mali 1999 to 2019"
+  },
+  {
+   "value": 2.597403,
+   "what": "percent change Mali 1999 to 2019"
+  },
+  {
+   "value": 0.4,
+   "what": "change Mali 2009 to 2019"
+  },
+  {
+   "value": 2.597403,
+   "what": "percent change Mali 2009 to 2019"
+  },
+  {
+   "value": 8.2,
+   "what": "change Portugal 1999 to 2019"
+  },
+  {
+   "value": 40.333333,
+   "what": "mean Portugal"
+  },
+  {
+   "value": 22.527473,
+   "what": "percent change Portugal"
+  },
+  {
+   "value": 3.6,
+   "what": "change Portugal 1999 to 2009"
+  },
+  {
+   "value": 9.89011,
+   "what": "percent change Portugal 1999 to 2009"
+  },
+  {
+   "value": 8.2,
+   "what": "change Portugal 1999 to 2019"
+  },
+  {
+   "value": 22.527473,
+   "what": "percent change Portugal 1999 to 2019"
+  },
+  {
+   "value": 4.6,
+   "what": "change Portugal 2009 to 2019"
+  },
+  {
+   "value": 11.5,
+   "what": "percent change Portugal 2009 to 2019"
+  },
+  {
+   "value": 22.4,
+   "what": "mean 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 1999: Gambia vs Mali"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1999: Gambia / Mali"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1999: Mali / Gambia"
+  },
+  {
+   "value": 21.0,
+   "what": "difference 1999: Gambia vs Portugal"
+  },
+  {
+   "value": 0.423077,
+   "what": "ratio 1999: Gambia / Portugal"
+  },
+  {
+   "value": 2.363636,
+   "what": "ratio 1999: Portugal / Gambia"
+  },
+  {
+   "value": 21.0,
+   "what": "difference 1999: Mali vs Portugal"
+  },
+  {
+   "value": 0.423077,
+   "what": "ratio 1999: Mali / Portugal"
+  },
+  {
+   "value": 2.363636,
+   "what": "ratio 1999: Portugal / Mali"
+  },
+  {
+   "value": 23.866667,
+   "what": "mean 2009"
+  },
+  {
+   "value": 0.8,
+   "what": "difference 2009: Gambia vs Mali"
+  },
+  {
+   "value": 1.051948,
+   "what": "ratio 2009: Gambia / Mali"
+  },
+  {
+   "value": 0.950617,
+   "what": "ratio 2009: Mali / Gambia"
+  },
+  {
+   "value": 23.8,
+   "what": "difference 2009: Gambia vs Portugal"
+  },
+  {
+   "value": 0.405,
+   "what": "ratio 2009: Gambia / Portugal"
+  },
+  {
+   "value": 2.469136,
+   "what": "ratio 2009: Portugal / Gambia"
+  },
+  {
+   "value": 24.6,
+   "what": "difference 2009: Mali vs Portugal"
+  },
+  {
+   "value": 0.385,
+   "what": "ratio 2009: Mali / Portugal"
+  },
+  {
+   "value": 2.597403,
+   "what": "ratio 2009: Portugal / Mali"
+  },
+  {
+   "value": 25.7,
+   "what": "mean 2019"
+  },
+  {
+   "value": 2.5,
+   "what": "difference 2019: Gambia vs Mali"
+  },
+  {
+   "value": 1.166667,
+   "what": "ratio 2019: Gambia / Mali"
+  },
+  {
+   "value": 0.857143,
+   "what": "ratio 2019: Mali / Gambia"
+  },
+  {
+   "value": 27.1,
+   "what": "difference 2019: Gambia vs Portugal"
+  },
+  {
+   "value": 0.392377,
+   "what": "ratio 2019: Gambia / Portugal"
+  },
+  {
+   "value": 2.548571,
+   "what": "ratio 2019: Portugal / Gambia"
+  },
+  {
+   "value": 29.6,
+   "what": "difference 2019: Mali vs Portugal"
+  },
+  {
+   "value": 0.336323,
+   "what": "ratio 2019: Mali / Portugal"
+  },
+  {
+   "value": 2.973333,
+   "what": "ratio 2019: Portugal / Mali"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at Gambia: 1999 vs 2009"
+  },
+  {
+   "value": 2.1,
+   "what": "difference at Gambia: 1999 vs 2019"
+  },
+  {
+   "value": 1.3,
+   "what": "difference at Gambia: 2009 vs 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Mali: 1999 vs 2009"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at Mali: 1999 vs 2019"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at Mali: 2009 vs 2019"
+  },
+  {
+   "value": 3.6,
+   "what": "difference at Portugal: 1999 vs 2009"
+  },
+  {
+   "value": 8.2,
+   "what": "difference at Portugal: 1999 vs 2019"
+  },
+  {
+   "value": 4.6,
+   "what": "difference at Portugal: 2009 vs 2019"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Gambia",
+   "Mali",
+   "Portugal"
+  ],
+  "series": [
+   "1999",
+   "2009",
+   "2019"
+  ]
+ }
+}

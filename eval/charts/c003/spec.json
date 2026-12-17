@@ -1,0 +1,16 @@
+{
+  "type": "bar",
+  "complexity": "1",
+  "dataset": "gdp-per-capita-worldbank",
+  "title": "GDP per person by country, 2023",
+  "x_label": "Country",
+  "y_label": "GDP per person (international $)",
+  "unit": "international $",
+  "decimals": 0,
+  "x_is_year": false,
+  "id": "c003",
+  "source": "Our World in Data, grapher/gdp-per-capita-worldbank; Eurostat, OECD, IMF, and World Bank (2026) - with minor processing by Our World in Data",
+  "source_url": "https://ourworldindata.org/grapher/gdp-per-capita-worldbank",
+  "license": "CC BY 4.0 (Our World in Data)",
+  "retrieved": "2026-12-16"
+}

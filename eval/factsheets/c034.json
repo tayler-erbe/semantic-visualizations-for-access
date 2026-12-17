@@ -1,0 +1,4733 @@
+{
+ "id": "c034",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "international $",
+ "decimals": 0,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "GDP per person, 4 countries, 1991-2000",
+ "x_label": "Year",
+ "y_label": "GDP per person (international $)",
+ "values": [
+  {
+   "x": "1991",
+   "series": "Congo",
+   "value": 8658.0
+  },
+  {
+   "x": "1992",
+   "series": "Congo",
+   "value": 8637.0
+  },
+  {
+   "x": "1993",
+   "series": "Congo",
+   "value": 8303.0
+  },
+  {
+   "x": "1994",
+   "series": "Congo",
+   "value": 7618.0
+  },
+  {
+   "x": "1995",
+   "series": "Congo",
+   "value": 7701.0
+  },
+  {
+   "x": "1996",
+   "series": "Congo",
+   "value": 7812.0
+  },
+  {
+   "x": "1997",
+   "series": "Congo",
+   "value": 7599.0
+  },
+  {
+   "x": "1998",
+   "series": "Congo",
+   "value": 7712.0
+  },
+  {
+   "x": "1999",
+   "series": "Congo",
+   "value": 7312.0
+  },
+  {
+   "x": "2000",
+   "series": "Congo",
+   "value": 7571.0
+  },
+  {
+   "x": "1991",
+   "series": "Ghana",
+   "value": 2860.0
+  },
+  {
+   "x": "1992",
+   "series": "Ghana",
+   "value": 2898.0
+  },
+  {
+   "x": "1993",
+   "series": "Ghana",
+   "value": 2964.0
+  },
+  {
+   "x": "1994",
+   "series": "Ghana",
+   "value": 2989.0
+  },
+  {
+   "x": "1995",
+   "series": "Ghana",
+   "value": 3040.0
+  },
+  {
+   "x": "1996",
+   "series": "Ghana",
+   "value": 3106.0
+  },
+  {
+   "x": "1997",
+   "series": "Ghana",
+   "value": 3160.0
+  },
+  {
+   "x": "1998",
+   "series": "Ghana",
+   "value": 3229.0
+  },
+  {
+   "x": "1999",
+   "series": "Ghana",
+   "value": 3290.0
+  },
+  {
+   "x": "2000",
+   "series": "Ghana",
+   "value": 3327.0
+  },
+  {
+   "x": "1991",
+   "series": "Papua New Guinea",
+   "value": 3359.0
+  },
+  {
+   "x": "1992",
+   "series": "Papua New Guinea",
+   "value": 3691.0
+  },
+  {
+   "x": "1993",
+   "series": "Papua New Guinea",
+   "value": 4207.0
+  },
+  {
+   "x": "1994",
+   "series": "Papua New Guinea",
+   "value": 4298.0
+  },
+  {
+   "x": "1995",
+   "series": "Papua New Guinea",
+   "value": 4009.0
+  },
+  {
+   "x": "1996",
+   "series": "Papua New Guinea",
+   "value": 4168.0
+  },
+  {
+   "x": "1997",
+   "series": "Papua New Guinea",
+   "value": 3865.0
+  },
+  {
+   "x": "1998",
+   "series": "Papua New Guinea",
+   "value": 3591.0
+  },
+  {
+   "x": "1999",
+   "series": "Papua New Guinea",
+   "value": 3532.0
+  },
+  {
+   "x": "2000",
+   "series": "Papua New Guinea",
+   "value": 3327.0
+  },
+  {
+   "x": "1991",
+   "series": "Togo",
+   "value": 2324.0
+  },
+  {
+   "x": "1992",
+   "series": "Togo",
+   "value": 2169.0
+  },
+  {
+   "x": "1993",
+   "series": "Togo",
+   "value": 1863.0
+  },
+  {
+   "x": "1994",
+   "series": "Togo",
+   "value": 2133.0
+  },
+  {
+   "x": "1995",
+   "series": "Togo",
+   "value": 2185.0
+  },
+  {
+   "x": "1996",
+   "series": "Togo",
+   "value": 2278.0
+  },
+  {
+   "x": "1997",
+   "series": "Togo",
+   "value": 2519.0
+  },
+  {
+   "x": "1998",
+   "series": "Togo",
+   "value": 2400.0
+  },
+  {
+   "x": "1999",
+   "series": "Togo",
+   "value": 2399.0
+  },
+  {
+   "x": "2000",
+   "series": "Togo",
+   "value": 2322.0
+  }
+ ],
+ "series": {
+  "Congo": {
+   "first": {
+    "at": "1991",
+    "value": 8658.0
+   },
+   "last": {
+    "at": "2000",
+    "value": 7571.0
+   },
+   "change": -1087.0,
+   "direction": "down",
+   "pct_change": -12.554862554862556,
+   "max": {
+    "at": "1991",
+    "value": 8658.0
+   },
+   "min": {
+    "at": "1999",
+    "value": 7312.0
+   },
+   "mean": 7892.3,
+   "largest_step": {
+    "from": "1993",
+    "to": "1994",
+    "change": -685.0
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "1992",
+     "change": -21.0,
+     "direction": "down"
+    },
+    {
+     "from": "1992",
+     "to": "1993",
+     "change": -334.0,
+     "direction": "down"
+    },
+    {
+     "from": "1993",
+     "to": "1994",
+     "change": -685.0,
+     "direction": "down"
+    },
+    {
+     "from": "1994",
+     "to": "1995",
+     "change": 83.0,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "1996",
+     "change": 111.0,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": -213.0,
+     "direction": "down"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": 113.0,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": -400.0,
+     "direction": "down"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": 259.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Ghana": {
+   "first": {
+    "at": "1991",
+    "value": 2860.0
+   },
+   "last": {
+    "at": "2000",
+    "value": 3327.0
+   },
+   "change": 467.0,
+   "direction": "up",
+   "pct_change": 16.32867132867133,
+   "max": {
+    "at": "2000",
+    "value": 3327.0
+   },
+   "min": {
+    "at": "1991",
+    "value": 2860.0
+   },
+   "mean": 3086.3,
+   "largest_step": {
+    "from": "1997",
+    "to": "1998",
+    "change": 69.0
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "1992",
+     "change": 38.0,
+     "direction": "up"
+    },
+    {
+     "from": "1992",
+     "to": "1993",
+     "change": 66.0,
+     "direction": "up"
+    },
+    {
+     "from": "1993",
+     "to": "1994",
+     "change": 25.0,
+     "direction": "up"
+    },
+    {
+     "from": "1994",
+     "to": "1995",
+     "change": 51.0,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "1996",
+     "change": 66.0,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": 54.0,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": 69.0,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": 61.0,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": 37.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Papua New Guinea": {
+   "first": {
+    "at": "1991",
+    "value": 3359.0
+   },
+   "last": {
+    "at": "2000",
+    "value": 3327.0
+   },
+   "change": -32.0,
+   "direction": "down",
+   "pct_change": -0.9526644834772254,
+   "max": {
+    "at": "1994",
+    "value": 4298.0
+   },
+   "min": {
+    "at": "2000",
+    "value": 3327.0
+   },
+   "mean": 3804.7,
+   "largest_step": {
+    "from": "1992",
+    "to": "1993",
+    "change": 516.0
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "1992",
+     "change": 332.0,
+     "direction": "up"
+    },
+    {
+     "from": "1992",
+     "to": "1993",
+     "change": 516.0,
+     "direction": "up"
+    },
+    {
+     "from": "1993",
+     "to": "1994",
+     "change": 91.0,
+     "direction": "up"
+    },
+    {
+     "from": "1994",
+     "to": "1995",
+     "change": -289.0,
+     "direction": "down"
+    },
+    {
+     "from": "1995",
+     "to": "1996",
+     "change": 159.0,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": -303.0,
+     "direction": "down"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": -274.0,
+     "direction": "down"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": -59.0,
+     "direction": "down"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": -205.0,
+     "direction": "down"
+    }
+   ]
+  },
+  "Togo": {
+   "first": {
+    "at": "1991",
+    "value": 2324.0
+   },
+   "last": {
+    "at": "2000",
+    "value": 2322.0
+   },
+   "change": -2.0,
+   "direction": "down",
+   "pct_change": -0.08605851979345956,
+   "max": {
+    "at": "1997",
+    "value": 2519.0
+   },
+   "min": {
+    "at": "1993",
+    "value": 1863.0
+   },
+   "mean": 2259.2,
+   "largest_step": {
+    "from": "1992",
+    "to": "1993",
+    "change": -306.0
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "1992",
+     "change": -155.0,
+     "direction": "down"
+    },
+    {
+     "from": "1992",
+     "to": "1993",
+     "change": -306.0,
+     "direction": "down"
+    },
+    {
+     "from": "1993",
+     "to": "1994",
+     "change": 270.0,
+     "direction": "up"
+    },
+    {
+     "from": "1994",
+     "to": "1995",
+     "change": 52.0,
+     "direction": "up"
+    },
+    {
+     "from": "1995",
+     "to": "1996",
+     "change": 93.0,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": 241.0,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": -119.0,
+     "direction": "down"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": -1.0,
+     "direction": "down"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": -77.0,
+     "direction": "down"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1991": {
+   "max": {
+    "series": "Congo",
+    "value": 8658.0
+   },
+   "min": {
+    "series": "Togo",
+    "value": 2324.0
+   }
+  },
+  "1992": {
+   "max": {
+    "series": "Congo",
+    "value": 8637.0
+   },
+   "min": {
+    "series": "Togo",
+    "value": 2169.0
+   }
+  },
+  "1993": {
+   "max": {
+    "series": "Congo",
+    "value": 8303.0
+   },
+   "min": {
+    "series": "Togo",
+    "value": 1863.0
+   }
+  },
+  "1994": {
+   "max": {
+    "series": "Congo",
+    "value": 7618.0
+   },
+   "min": {
+    "series": "Togo",
+    "value": 2133.0
+   }
+  },
+  "1995": {
+   "max": {
+    "series": "Congo",
+    "value": 7701.0
+   },
+   "min": {
+    "series": "Togo",
+    "value": 2185.0
+   }
+  },
+  "1996": {
+   "max": {
+    "series": "Congo",
+    "value": 7812.0
+   },
+   "min": {
+    "series": "Togo",
+    "value": 2278.0
+   }
+  },
+  "1997": {
+   "max": {
+    "series": "Congo",
+    "value": 7599.0
+   },
+   "min": {
+    "series": "Togo",
+    "value": 2519.0
+   }
+  },
+  "1998": {
+   "max": {
+    "series": "Congo",
+    "value": 7712.0
+   },
+   "min": {
+    "series": "Togo",
+    "value": 2400.0
+   }
+  },
+  "1999": {
+   "max": {
+    "series": "Congo",
+    "value": 7312.0
+   },
+   "min": {
+    "series": "Togo",
+    "value": 2399.0
+   }
+  },
+  "2000": {
+   "max": {
+    "series": "Congo",
+    "value": 7571.0
+   },
+   "min": {
+    "series": "Togo",
+    "value": 2322.0
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1991",
+   "series": "Congo",
+   "value": 8658.0
+  },
+  "min": {
+   "x": "1993",
+   "series": "Togo",
+   "value": 1863.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 8658.0,
+   "what": "value Congo at 1991"
+  },
+  {
+   "value": 8637.0,
+   "what": "value Congo at 1992"
+  },
+  {
+   "value": 8303.0,
+   "what": "value Congo at 1993"
+  },
+  {
+   "value": 7618.0,
+   "what": "value Congo at 1994"
+  },
+  {
+   "value": 7701.0,
+   "what": "value Congo at 1995"
+  },
+  {
+   "value": 7812.0,
+   "what": "value Congo at 1996"
+  },
+  {
+   "value": 7599.0,
+   "what": "value Congo at 1997"
+  },
+  {
+   "value": 7712.0,
+   "what": "value Congo at 1998"
+  },
+  {
+   "value": 7312.0,
+   "what": "value Congo at 1999"
+  },
+  {
+   "value": 7571.0,
+   "what": "value Congo at 2000"
+  },
+  {
+   "value": 2860.0,
+   "what": "value Ghana at 1991"
+  },
+  {
+   "value": 2898.0,
+   "what": "value Ghana at 1992"
+  },
+  {
+   "value": 2964.0,
+   "what": "value Ghana at 1993"
+  },
+  {
+   "value": 2989.0,
+   "what": "value Ghana at 1994"
+  },
+  {
+   "value": 3040.0,
+   "what": "value Ghana at 1995"
+  },
+  {
+   "value": 3106.0,
+   "what": "value Ghana at 1996"
+  },
+  {
+   "value": 3160.0,
+   "what": "value Ghana at 1997"
+  },
+  {
+   "value": 3229.0,
+   "what": "value Ghana at 1998"
+  },
+  {
+   "value": 3290.0,
+   "what": "value Ghana at 1999"
+  },
+  {
+   "value": 3327.0,
+   "what": "value Ghana at 2000"
+  },
+  {
+   "value": 3359.0,
+   "what": "value Papua New Guinea at 1991"
+  },
+  {
+   "value": 3691.0,
+   "what": "value Papua New Guinea at 1992"
+  },
+  {
+   "value": 4207.0,
+   "what": "value Papua New Guinea at 1993"
+  },
+  {
+   "value": 4298.0,
+   "what": "value Papua New Guinea at 1994"
+  },
+  {
+   "value": 4009.0,
+   "what": "value Papua New Guinea at 1995"
+  },
+  {
+   "value": 4168.0,
+   "what": "value Papua New Guinea at 1996"
+  },
+  {
+   "value": 3865.0,
+   "what": "value Papua New Guinea at 1997"
+  },
+  {
+   "value": 3591.0,
+   "what": "value Papua New Guinea at 1998"
+  },
+  {
+   "value": 3532.0,
+   "what": "value Papua New Guinea at 1999"
+  },
+  {
+   "value": 3327.0,
+   "what": "value Papua New Guinea at 2000"
+  },
+  {
+   "value": 2324.0,
+   "what": "value Togo at 1991"
+  },
+  {
+   "value": 2169.0,
+   "what": "value Togo at 1992"
+  },
+  {
+   "value": 1863.0,
+   "what": "value Togo at 1993"
+  },
+  {
+   "value": 2133.0,
+   "what": "value Togo at 1994"
+  },
+  {
+   "value": 2185.0,
+   "what": "value Togo at 1995"
+  },
+  {
+   "value": 2278.0,
+   "what": "value Togo at 1996"
+  },
+  {
+   "value": 2519.0,
+   "what": "value Togo at 1997"
+  },
+  {
+   "value": 2400.0,
+   "what": "value Togo at 1998"
+  },
+  {
+   "value": 2399.0,
+   "what": "value Togo at 1999"
+  },
+  {
+   "value": 2322.0,
+   "what": "value Togo at 2000"
+  },
+  {
+   "value": 1087.0,
+   "what": "change Congo 1991 to 2000"
+  },
+  {
+   "value": 7892.3,
+   "what": "mean Congo"
+  },
+  {
+   "value": 12.554863,
+   "what": "percent change Congo"
+  },
+  {
+   "value": 21.0,
+   "what": "change Congo 1991 to 1992"
+  },
+  {
+   "value": 0.24255,
+   "what": "percent change Congo 1991 to 1992"
+  },
+  {
+   "value": 355.0,
+   "what": "change Congo 1991 to 1993"
+  },
+  {
+   "value": 4.100254,
+   "what": "percent change Congo 1991 to 1993"
+  },
+  {
+   "value": 1040.0,
+   "what": "change Congo 1991 to 1994"
+  },
+  {
+   "value": 12.012012,
+   "what": "percent change Congo 1991 to 1994"
+  },
+  {
+   "value": 957.0,
+   "what": "change Congo 1991 to 1995"
+  },
+  {
+   "value": 11.053361,
+   "what": "percent change Congo 1991 to 1995"
+  },
+  {
+   "value": 846.0,
+   "what": "change Congo 1991 to 1996"
+  },
+  {
+   "value": 9.77131,
+   "what": "percent change Congo 1991 to 1996"
+  },
+  {
+   "value": 1059.0,
+   "what": "change Congo 1991 to 1997"
+  },
+  {
+   "value": 12.231462,
+   "what": "percent change Congo 1991 to 1997"
+  },
+  {
+   "value": 946.0,
+   "what": "change Congo 1991 to 1998"
+  },
+  {
+   "value": 10.926311,
+   "what": "percent change Congo 1991 to 1998"
+  },
+  {
+   "value": 1346.0,
+   "what": "change Congo 1991 to 1999"
+  },
+  {
+   "value": 15.546316,
+   "what": "percent change Congo 1991 to 1999"
+  },
+  {
+   "value": 1087.0,
+   "what": "change Congo 1991 to 2000"
+  },
+  {
+   "value": 12.554863,
+   "what": "percent change Congo 1991 to 2000"
+  },
+  {
+   "value": 334.0,
+   "what": "change Congo 1992 to 1993"
+  },
+  {
+   "value": 3.867083,
+   "what": "percent change Congo 1992 to 1993"
+  },
+  {
+   "value": 1019.0,
+   "what": "change Congo 1992 to 1994"
+  },
+  {
+   "value": 11.798078,
+   "what": "percent change Congo 1992 to 1994"
+  },
+  {
+   "value": 936.0,
+   "what": "change Congo 1992 to 1995"
+  },
+  {
+   "value": 10.837096,
+   "what": "percent change Congo 1992 to 1995"
+  },
+  {
+   "value": 825.0,
+   "what": "change Congo 1992 to 1996"
+  },
+  {
+   "value": 9.551928,
+   "what": "percent change Congo 1992 to 1996"
+  },
+  {
+   "value": 1038.0,
+   "what": "change Congo 1992 to 1997"
+  },
+  {
+   "value": 12.018062,
+   "what": "percent change Congo 1992 to 1997"
+  },
+  {
+   "value": 925.0,
+   "what": "change Congo 1992 to 1998"
+  },
+  {
+   "value": 10.709737,
+   "what": "percent change Congo 1992 to 1998"
+  },
+  {
+   "value": 1325.0,
+   "what": "change Congo 1992 to 1999"
+  },
+  {
+   "value": 15.340975,
+   "what": "percent change Congo 1992 to 1999"
+  },
+  {
+   "value": 1066.0,
+   "what": "change Congo 1992 to 2000"
+  },
+  {
+   "value": 12.342248,
+   "what": "percent change Congo 1992 to 2000"
+  },
+  {
+   "value": 685.0,
+   "what": "change Congo 1993 to 1994"
+  },
+  {
+   "value": 8.25003,
+   "what": "percent change Congo 1993 to 1994"
+  },
+  {
+   "value": 602.0,
+   "what": "change Congo 1993 to 1995"
+  },
+  {
+   "value": 7.250391,
+   "what": "percent change Congo 1993 to 1995"
+  },
+  {
+   "value": 491.0,
+   "what": "change Congo 1993 to 1996"
+  },
+  {
+   "value": 5.913525,
+   "what": "percent change Congo 1993 to 1996"
+  },
+  {
+   "value": 704.0,
+   "what": "change Congo 1993 to 1997"
+  },
+  {
+   "value": 8.478863,
+   "what": "percent change Congo 1993 to 1997"
+  },
+  {
+   "value": 591.0,
+   "what": "change Congo 1993 to 1998"
+  },
+  {
+   "value": 7.117909,
+   "what": "percent change Congo 1993 to 1998"
+  },
+  {
+   "value": 991.0,
+   "what": "change Congo 1993 to 1999"
+  },
+  {
+   "value": 11.935445,
+   "what": "percent change Congo 1993 to 1999"
+  },
+  {
+   "value": 732.0,
+   "what": "change Congo 1993 to 2000"
+  },
+  {
+   "value": 8.816091,
+   "what": "percent change Congo 1993 to 2000"
+  },
+  {
+   "value": 83.0,
+   "what": "change Congo 1994 to 1995"
+  },
+  {
+   "value": 1.089525,
+   "what": "percent change Congo 1994 to 1995"
+  },
+  {
+   "value": 194.0,
+   "what": "change Congo 1994 to 1996"
+  },
+  {
+   "value": 2.5466,
+   "what": "percent change Congo 1994 to 1996"
+  },
+  {
+   "value": 19.0,
+   "what": "change Congo 1994 to 1997"
+  },
+  {
+   "value": 0.249409,
+   "what": "percent change Congo 1994 to 1997"
+  },
+  {
+   "value": 94.0,
+   "what": "change Congo 1994 to 1998"
+  },
+  {
+   "value": 1.23392,
+   "what": "percent change Congo 1994 to 1998"
+  },
+  {
+   "value": 306.0,
+   "what": "change Congo 1994 to 1999"
+  },
+  {
+   "value": 4.016802,
+   "what": "percent change Congo 1994 to 1999"
+  },
+  {
+   "value": 47.0,
+   "what": "change Congo 1994 to 2000"
+  },
+  {
+   "value": 0.61696,
+   "what": "percent change Congo 1994 to 2000"
+  },
+  {
+   "value": 111.0,
+   "what": "change Congo 1995 to 1996"
+  },
+  {
+   "value": 1.441371,
+   "what": "percent change Congo 1995 to 1996"
+  },
+  {
+   "value": 102.0,
+   "what": "change Congo 1995 to 1997"
+  },
+  {
+   "value": 1.324503,
+   "what": "percent change Congo 1995 to 1997"
+  },
+  {
+   "value": 11.0,
+   "what": "change Congo 1995 to 1998"
+  },
+  {
+   "value": 0.142839,
+   "what": "percent change Congo 1995 to 1998"
+  },
+  {
+   "value": 389.0,
+   "what": "change Congo 1995 to 1999"
+  },
+  {
+   "value": 5.051292,
+   "what": "percent change Congo 1995 to 1999"
+  },
+  {
+   "value": 130.0,
+   "what": "change Congo 1995 to 2000"
+  },
+  {
+   "value": 1.688092,
+   "what": "percent change Congo 1995 to 2000"
+  },
+  {
+   "value": 213.0,
+   "what": "change Congo 1996 to 1997"
+  },
+  {
+   "value": 2.726575,
+   "what": "percent change Congo 1996 to 1997"
+  },
+  {
+   "value": 100.0,
+   "what": "change Congo 1996 to 1998"
+  },
+  {
+   "value": 1.280082,
+   "what": "percent change Congo 1996 to 1998"
+  },
+  {
+   "value": 500.0,
+   "what": "change Congo 1996 to 1999"
+  },
+  {
+   "value": 6.40041,
+   "what": "percent change Congo 1996 to 1999"
+  },
+  {
+   "value": 241.0,
+   "what": "change Congo 1996 to 2000"
+  },
+  {
+   "value": 3.084997,
+   "what": "percent change Congo 1996 to 2000"
+  },
+  {
+   "value": 113.0,
+   "what": "change Congo 1997 to 1998"
+  },
+  {
+   "value": 1.487038,
+   "what": "percent change Congo 1997 to 1998"
+  },
+  {
+   "value": 287.0,
+   "what": "change Congo 1997 to 1999"
+  },
+  {
+   "value": 3.776813,
+   "what": "percent change Congo 1997 to 1999"
+  },
+  {
+   "value": 28.0,
+   "what": "change Congo 1997 to 2000"
+  },
+  {
+   "value": 0.36847,
+   "what": "percent change Congo 1997 to 2000"
+  },
+  {
+   "value": 400.0,
+   "what": "change Congo 1998 to 1999"
+  },
+  {
+   "value": 5.186722,
+   "what": "percent change Congo 1998 to 1999"
+  },
+  {
+   "value": 141.0,
+   "what": "change Congo 1998 to 2000"
+  },
+  {
+   "value": 1.82832,
+   "what": "percent change Congo 1998 to 2000"
+  },
+  {
+   "value": 259.0,
+   "what": "change Congo 1999 to 2000"
+  },
+  {
+   "value": 3.542123,
+   "what": "percent change Congo 1999 to 2000"
+  },
+  {
+   "value": 467.0,
+   "what": "change Ghana 1991 to 2000"
+  },
+  {
+   "value": 3086.3,
+   "what": "mean Ghana"
+  },
+  {
+   "value": 16.328671,
+   "what": "percent change Ghana"
+  },
+  {
+   "value": 38.0,
+   "what": "change Ghana 1991 to 1992"
+  },
+  {
+   "value": 1.328671,
+   "what": "percent change Ghana 1991 to 1992"
+  },
+  {
+   "value": 104.0,
+   "what": "change Ghana 1991 to 1993"
+  },
+  {
+   "value": 3.636364,
+   "what": "percent change Ghana 1991 to 1993"
+  },
+  {
+   "value": 129.0,
+   "what": "change Ghana 1991 to 1994"
+  },
+  {
+   "value": 4.51049,
+   "what": "percent change Ghana 1991 to 1994"
+  },
+  {
+   "value": 180.0,
+   "what": "change Ghana 1991 to 1995"
+  },
+  {
+   "value": 6.293706,
+   "what": "percent change Ghana 1991 to 1995"
+  },
+  {
+   "value": 246.0,
+   "what": "change Ghana 1991 to 1996"
+  },
+  {
+   "value": 8.601399,
+   "what": "percent change Ghana 1991 to 1996"
+  },
+  {
+   "value": 300.0,
+   "what": "change Ghana 1991 to 1997"
+  },
+  {
+   "value": 10.48951,
+   "what": "percent change Ghana 1991 to 1997"
+  },
+  {
+   "value": 369.0,
+   "what": "change Ghana 1991 to 1998"
+  },
+  {
+   "value": 12.902098,
+   "what": "percent change Ghana 1991 to 1998"
+  },
+  {
+   "value": 430.0,
+   "what": "change Ghana 1991 to 1999"
+  },
+  {
+   "value": 15.034965,
+   "what": "percent change Ghana 1991 to 1999"
+  },
+  {
+   "value": 467.0,
+   "what": "change Ghana 1991 to 2000"
+  },
+  {
+   "value": 16.328671,
+   "what": "percent change Ghana 1991 to 2000"
+  },
+  {
+   "value": 66.0,
+   "what": "change Ghana 1992 to 1993"
+  },
+  {
+   "value": 2.277433,
+   "what": "percent change Ghana 1992 to 1993"
+  },
+  {
+   "value": 91.0,
+   "what": "change Ghana 1992 to 1994"
+  },
+  {
+   "value": 3.140097,
+   "what": "percent change Ghana 1992 to 1994"
+  },
+  {
+   "value": 142.0,
+   "what": "change Ghana 1992 to 1995"
+  },
+  {
+   "value": 4.899931,
+   "what": "percent change Ghana 1992 to 1995"
+  },
+  {
+   "value": 208.0,
+   "what": "change Ghana 1992 to 1996"
+  },
+  {
+   "value": 7.177364,
+   "what": "percent change Ghana 1992 to 1996"
+  },
+  {
+   "value": 262.0,
+   "what": "change Ghana 1992 to 1997"
+  },
+  {
+   "value": 9.040718,
+   "what": "percent change Ghana 1992 to 1997"
+  },
+  {
+   "value": 331.0,
+   "what": "change Ghana 1992 to 1998"
+  },
+  {
+   "value": 11.42167,
+   "what": "percent change Ghana 1992 to 1998"
+  },
+  {
+   "value": 392.0,
+   "what": "change Ghana 1992 to 1999"
+  },
+  {
+   "value": 13.52657,
+   "what": "percent change Ghana 1992 to 1999"
+  },
+  {
+   "value": 429.0,
+   "what": "change Ghana 1992 to 2000"
+  },
+  {
+   "value": 14.803313,
+   "what": "percent change Ghana 1992 to 2000"
+  },
+  {
+   "value": 25.0,
+   "what": "change Ghana 1993 to 1994"
+  },
+  {
+   "value": 0.843455,
+   "what": "percent change Ghana 1993 to 1994"
+  },
+  {
+   "value": 76.0,
+   "what": "change Ghana 1993 to 1995"
+  },
+  {
+   "value": 2.564103,
+   "what": "percent change Ghana 1993 to 1995"
+  },
+  {
+   "value": 142.0,
+   "what": "change Ghana 1993 to 1996"
+  },
+  {
+   "value": 4.790823,
+   "what": "percent change Ghana 1993 to 1996"
+  },
+  {
+   "value": 196.0,
+   "what": "change Ghana 1993 to 1997"
+  },
+  {
+   "value": 6.612686,
+   "what": "percent change Ghana 1993 to 1997"
+  },
+  {
+   "value": 265.0,
+   "what": "change Ghana 1993 to 1998"
+  },
+  {
+   "value": 8.940621,
+   "what": "percent change Ghana 1993 to 1998"
+  },
+  {
+   "value": 326.0,
+   "what": "change Ghana 1993 to 1999"
+  },
+  {
+   "value": 10.99865,
+   "what": "percent change Ghana 1993 to 1999"
+  },
+  {
+   "value": 363.0,
+   "what": "change Ghana 1993 to 2000"
+  },
+  {
+   "value": 12.246964,
+   "what": "percent change Ghana 1993 to 2000"
+  },
+  {
+   "value": 51.0,
+   "what": "change Ghana 1994 to 1995"
+  },
+  {
+   "value": 1.706256,
+   "what": "percent change Ghana 1994 to 1995"
+  },
+  {
+   "value": 117.0,
+   "what": "change Ghana 1994 to 1996"
+  },
+  {
+   "value": 3.914353,
+   "what": "percent change Ghana 1994 to 1996"
+  },
+  {
+   "value": 171.0,
+   "what": "change Ghana 1994 to 1997"
+  },
+  {
+   "value": 5.720977,
+   "what": "percent change Ghana 1994 to 1997"
+  },
+  {
+   "value": 240.0,
+   "what": "change Ghana 1994 to 1998"
+  },
+  {
+   "value": 8.029441,
+   "what": "percent change Ghana 1994 to 1998"
+  },
+  {
+   "value": 301.0,
+   "what": "change Ghana 1994 to 1999"
+  },
+  {
+   "value": 10.070258,
+   "what": "percent change Ghana 1994 to 1999"
+  },
+  {
+   "value": 338.0,
+   "what": "change Ghana 1994 to 2000"
+  },
+  {
+   "value": 11.30813,
+   "what": "percent change Ghana 1994 to 2000"
+  },
+  {
+   "value": 66.0,
+   "what": "change Ghana 1995 to 1996"
+  },
+  {
+   "value": 2.171053,
+   "what": "percent change Ghana 1995 to 1996"
+  },
+  {
+   "value": 120.0,
+   "what": "change Ghana 1995 to 1997"
+  },
+  {
+   "value": 3.947368,
+   "what": "percent change Ghana 1995 to 1997"
+  },
+  {
+   "value": 189.0,
+   "what": "change Ghana 1995 to 1998"
+  },
+  {
+   "value": 6.217105,
+   "what": "percent change Ghana 1995 to 1998"
+  },
+  {
+   "value": 250.0,
+   "what": "change Ghana 1995 to 1999"
+  },
+  {
+   "value": 8.223684,
+   "what": "percent change Ghana 1995 to 1999"
+  },
+  {
+   "value": 287.0,
+   "what": "change Ghana 1995 to 2000"
+  },
+  {
+   "value": 9.440789,
+   "what": "percent change Ghana 1995 to 2000"
+  },
+  {
+   "value": 54.0,
+   "what": "change Ghana 1996 to 1997"
+  },
+  {
+   "value": 1.738571,
+   "what": "percent change Ghana 1996 to 1997"
+  },
+  {
+   "value": 123.0,
+   "what": "change Ghana 1996 to 1998"
+  },
+  {
+   "value": 3.960077,
+   "what": "percent change Ghana 1996 to 1998"
+  },
+  {
+   "value": 184.0,
+   "what": "change Ghana 1996 to 1999"
+  },
+  {
+   "value": 5.924018,
+   "what": "percent change Ghana 1996 to 1999"
+  },
+  {
+   "value": 221.0,
+   "what": "change Ghana 1996 to 2000"
+  },
+  {
+   "value": 7.115261,
+   "what": "percent change Ghana 1996 to 2000"
+  },
+  {
+   "value": 69.0,
+   "what": "change Ghana 1997 to 1998"
+  },
+  {
+   "value": 2.183544,
+   "what": "percent change Ghana 1997 to 1998"
+  },
+  {
+   "value": 130.0,
+   "what": "change Ghana 1997 to 1999"
+  },
+  {
+   "value": 4.113924,
+   "what": "percent change Ghana 1997 to 1999"
+  },
+  {
+   "value": 167.0,
+   "what": "change Ghana 1997 to 2000"
+  },
+  {
+   "value": 5.28481,
+   "what": "percent change Ghana 1997 to 2000"
+  },
+  {
+   "value": 61.0,
+   "what": "change Ghana 1998 to 1999"
+  },
+  {
+   "value": 1.88913,
+   "what": "percent change Ghana 1998 to 1999"
+  },
+  {
+   "value": 98.0,
+   "what": "change Ghana 1998 to 2000"
+  },
+  {
+   "value": 3.034995,
+   "what": "percent change Ghana 1998 to 2000"
+  },
+  {
+   "value": 37.0,
+   "what": "change Ghana 1999 to 2000"
+  },
+  {
+   "value": 1.12462,
+   "what": "percent change Ghana 1999 to 2000"
+  },
+  {
+   "value": 32.0,
+   "what": "change Papua New Guinea 1991 to 2000"
+  },
+  {
+   "value": 3804.7,
+   "what": "mean Papua New Guinea"
+  },
+  {
+   "value": 0.952664,
+   "what": "percent change Papua New Guinea"
+  },
+  {
+   "value": 332.0,
+   "what": "change Papua New Guinea 1991 to 1992"
+  },
+  {
+   "value": 9.883894,
+   "what": "percent change Papua New Guinea 1991 to 1992"
+  },
+  {
+   "value": 848.0,
+   "what": "change Papua New Guinea 1991 to 1993"
+  },
+  {
+   "value": 25.245609,
+   "what": "percent change Papua New Guinea 1991 to 1993"
+  },
+  {
+   "value": 939.0,
+   "what": "change Papua New Guinea 1991 to 1994"
+  },
+  {
+   "value": 27.954748,
+   "what": "percent change Papua New Guinea 1991 to 1994"
+  },
+  {
+   "value": 650.0,
+   "what": "change Papua New Guinea 1991 to 1995"
+  },
+  {
+   "value": 19.350997,
+   "what": "percent change Papua New Guinea 1991 to 1995"
+  },
+  {
+   "value": 809.0,
+   "what": "change Papua New Guinea 1991 to 1996"
+  },
+  {
+   "value": 24.084549,
+   "what": "percent change Papua New Guinea 1991 to 1996"
+  },
+  {
+   "value": 506.0,
+   "what": "change Papua New Guinea 1991 to 1997"
+  },
+  {
+   "value": 15.064007,
+   "what": "percent change Papua New Guinea 1991 to 1997"
+  },
+  {
+   "value": 232.0,
+   "what": "change Papua New Guinea 1991 to 1998"
+  },
+  {
+   "value": 6.906818,
+   "what": "percent change Papua New Guinea 1991 to 1998"
+  },
+  {
+   "value": 173.0,
+   "what": "change Papua New Guinea 1991 to 1999"
+  },
+  {
+   "value": 5.150342,
+   "what": "percent change Papua New Guinea 1991 to 1999"
+  },
+  {
+   "value": 32.0,
+   "what": "change Papua New Guinea 1991 to 2000"
+  },
+  {
+   "value": 0.952664,
+   "what": "percent change Papua New Guinea 1991 to 2000"
+  },
+  {
+   "value": 516.0,
+   "what": "change Papua New Guinea 1992 to 1993"
+  },
+  {
+   "value": 13.979951,
+   "what": "percent change Papua New Guinea 1992 to 1993"
+  },
+  {
+   "value": 607.0,
+   "what": "change Papua New Guinea 1992 to 1994"
+  },
+  {
+   "value": 16.445408,
+   "what": "percent change Papua New Guinea 1992 to 1994"
+  },
+  {
+   "value": 318.0,
+   "what": "change Papua New Guinea 1992 to 1995"
+  },
+  {
+   "value": 8.615551,
+   "what": "percent change Papua New Guinea 1992 to 1995"
+  },
+  {
+   "value": 477.0,
+   "what": "change Papua New Guinea 1992 to 1996"
+  },
+  {
+   "value": 12.923327,
+   "what": "percent change Papua New Guinea 1992 to 1996"
+  },
+  {
+   "value": 174.0,
+   "what": "change Papua New Guinea 1992 to 1997"
+  },
+  {
+   "value": 4.71417,
+   "what": "percent change Papua New Guinea 1992 to 1997"
+  },
+  {
+   "value": 100.0,
+   "what": "change Papua New Guinea 1992 to 1998"
+  },
+  {
+   "value": 2.709293,
+   "what": "percent change Papua New Guinea 1992 to 1998"
+  },
+  {
+   "value": 159.0,
+   "what": "change Papua New Guinea 1992 to 1999"
+  },
+  {
+   "value": 4.307776,
+   "what": "percent change Papua New Guinea 1992 to 1999"
+  },
+  {
+   "value": 364.0,
+   "what": "change Papua New Guinea 1992 to 2000"
+  },
+  {
+   "value": 9.861826,
+   "what": "percent change Papua New Guinea 1992 to 2000"
+  },
+  {
+   "value": 91.0,
+   "what": "change Papua New Guinea 1993 to 1994"
+  },
+  {
+   "value": 2.163062,
+   "what": "percent change Papua New Guinea 1993 to 1994"
+  },
+  {
+   "value": 198.0,
+   "what": "change Papua New Guinea 1993 to 1995"
+  },
+  {
+   "value": 4.706442,
+   "what": "percent change Papua New Guinea 1993 to 1995"
+  },
+  {
+   "value": 39.0,
+   "what": "change Papua New Guinea 1993 to 1996"
+  },
+  {
+   "value": 0.927026,
+   "what": "percent change Papua New Guinea 1993 to 1996"
+  },
+  {
+   "value": 342.0,
+   "what": "change Papua New Guinea 1993 to 1997"
+  },
+  {
+   "value": 8.129308,
+   "what": "percent change Papua New Guinea 1993 to 1997"
+  },
+  {
+   "value": 616.0,
+   "what": "change Papua New Guinea 1993 to 1998"
+  },
+  {
+   "value": 14.642263,
+   "what": "percent change Papua New Guinea 1993 to 1998"
+  },
+  {
+   "value": 675.0,
+   "what": "change Papua New Guinea 1993 to 1999"
+  },
+  {
+   "value": 16.044687,
+   "what": "percent change Papua New Guinea 1993 to 1999"
+  },
+  {
+   "value": 880.0,
+   "what": "change Papua New Guinea 1993 to 2000"
+  },
+  {
+   "value": 20.917518,
+   "what": "percent change Papua New Guinea 1993 to 2000"
+  },
+  {
+   "value": 289.0,
+   "what": "change Papua New Guinea 1994 to 1995"
+  },
+  {
+   "value": 6.724058,
+   "what": "percent change Papua New Guinea 1994 to 1995"
+  },
+  {
+   "value": 130.0,
+   "what": "change Papua New Guinea 1994 to 1996"
+  },
+  {
+   "value": 3.024663,
+   "what": "percent change Papua New Guinea 1994 to 1996"
+  },
+  {
+   "value": 433.0,
+   "what": "change Papua New Guinea 1994 to 1997"
+  },
+  {
+   "value": 10.074453,
+   "what": "percent change Papua New Guinea 1994 to 1997"
+  },
+  {
+   "value": 707.0,
+   "what": "change Papua New Guinea 1994 to 1998"
+  },
+  {
+   "value": 16.449511,
+   "what": "percent change Papua New Guinea 1994 to 1998"
+  },
+  {
+   "value": 766.0,
+   "what": "change Papua New Guinea 1994 to 1999"
+  },
+  {
+   "value": 17.822243,
+   "what": "percent change Papua New Guinea 1994 to 1999"
+  },
+  {
+   "value": 971.0,
+   "what": "change Papua New Guinea 1994 to 2000"
+  },
+  {
+   "value": 22.591903,
+   "what": "percent change Papua New Guinea 1994 to 2000"
+  },
+  {
+   "value": 159.0,
+   "what": "change Papua New Guinea 1995 to 1996"
+  },
+  {
+   "value": 3.966076,
+   "what": "percent change Papua New Guinea 1995 to 1996"
+  },
+  {
+   "value": 144.0,
+   "what": "change Papua New Guinea 1995 to 1997"
+  },
+  {
+   "value": 3.591918,
+   "what": "percent change Papua New Guinea 1995 to 1997"
+  },
+  {
+   "value": 418.0,
+   "what": "change Papua New Guinea 1995 to 1998"
+  },
+  {
+   "value": 10.42654,
+   "what": "percent change Papua New Guinea 1995 to 1998"
+  },
+  {
+   "value": 477.0,
+   "what": "change Papua New Guinea 1995 to 1999"
+  },
+  {
+   "value": 11.898229,
+   "what": "percent change Papua New Guinea 1995 to 1999"
+  },
+  {
+   "value": 682.0,
+   "what": "change Papua New Guinea 1995 to 2000"
+  },
+  {
+   "value": 17.011724,
+   "what": "percent change Papua New Guinea 1995 to 2000"
+  },
+  {
+   "value": 303.0,
+   "what": "change Papua New Guinea 1996 to 1997"
+  },
+  {
+   "value": 7.269674,
+   "what": "percent change Papua New Guinea 1996 to 1997"
+  },
+  {
+   "value": 577.0,
+   "what": "change Papua New Guinea 1996 to 1998"
+  },
+  {
+   "value": 13.84357,
+   "what": "percent change Papua New Guinea 1996 to 1998"
+  },
+  {
+   "value": 636.0,
+   "what": "change Papua New Guinea 1996 to 1999"
+  },
+  {
+   "value": 15.259117,
+   "what": "percent change Papua New Guinea 1996 to 1999"
+  },
+  {
+   "value": 841.0,
+   "what": "change Papua New Guinea 1996 to 2000"
+  },
+  {
+   "value": 20.177543,
+   "what": "percent change Papua New Guinea 1996 to 2000"
+  },
+  {
+   "value": 274.0,
+   "what": "change Papua New Guinea 1997 to 1998"
+  },
+  {
+   "value": 7.089263,
+   "what": "percent change Papua New Guinea 1997 to 1998"
+  },
+  {
+   "value": 333.0,
+   "what": "change Papua New Guinea 1997 to 1999"
+  },
+  {
+   "value": 8.615783,
+   "what": "percent change Papua New Guinea 1997 to 1999"
+  },
+  {
+   "value": 538.0,
+   "what": "change Papua New Guinea 1997 to 2000"
+  },
+  {
+   "value": 13.919793,
+   "what": "percent change Papua New Guinea 1997 to 2000"
+  },
+  {
+   "value": 59.0,
+   "what": "change Papua New Guinea 1998 to 1999"
+  },
+  {
+   "value": 1.642996,
+   "what": "percent change Papua New Guinea 1998 to 1999"
+  },
+  {
+   "value": 264.0,
+   "what": "change Papua New Guinea 1998 to 2000"
+  },
+  {
+   "value": 7.351713,
+   "what": "percent change Papua New Guinea 1998 to 2000"
+  },
+  {
+   "value": 205.0,
+   "what": "change Papua New Guinea 1999 to 2000"
+  },
+  {
+   "value": 5.804077,
+   "what": "percent change Papua New Guinea 1999 to 2000"
+  },
+  {
+   "value": 2.0,
+   "what": "change Togo 1991 to 2000"
+  },
+  {
+   "value": 2259.2,
+   "what": "mean Togo"
+  },
+  {
+   "value": 0.086059,
+   "what": "percent change Togo"
+  },
+  {
+   "value": 155.0,
+   "what": "change Togo 1991 to 1992"
+  },
+  {
+   "value": 6.669535,
+   "what": "percent change Togo 1991 to 1992"
+  },
+  {
+   "value": 461.0,
+   "what": "change Togo 1991 to 1993"
+  },
+  {
+   "value": 19.836489,
+   "what": "percent change Togo 1991 to 1993"
+  },
+  {
+   "value": 191.0,
+   "what": "change Togo 1991 to 1994"
+  },
+  {
+   "value": 8.218589,
+   "what": "percent change Togo 1991 to 1994"
+  },
+  {
+   "value": 139.0,
+   "what": "change Togo 1991 to 1995"
+  },
+  {
+   "value": 5.981067,
+   "what": "percent change Togo 1991 to 1995"
+  },
+  {
+   "value": 46.0,
+   "what": "change Togo 1991 to 1996"
+  },
+  {
+   "value": 1.979346,
+   "what": "percent change Togo 1991 to 1996"
+  },
+  {
+   "value": 195.0,
+   "what": "change Togo 1991 to 1997"
+  },
+  {
+   "value": 8.390706,
+   "what": "percent change Togo 1991 to 1997"
+  },
+  {
+   "value": 76.0,
+   "what": "change Togo 1991 to 1998"
+  },
+  {
+   "value": 3.270224,
+   "what": "percent change Togo 1991 to 1998"
+  },
+  {
+   "value": 75.0,
+   "what": "change Togo 1991 to 1999"
+  },
+  {
+   "value": 3.227194,
+   "what": "percent change Togo 1991 to 1999"
+  },
+  {
+   "value": 2.0,
+   "what": "change Togo 1991 to 2000"
+  },
+  {
+   "value": 0.086059,
+   "what": "percent change Togo 1991 to 2000"
+  },
+  {
+   "value": 306.0,
+   "what": "change Togo 1992 to 1993"
+  },
+  {
+   "value": 14.107884,
+   "what": "percent change Togo 1992 to 1993"
+  },
+  {
+   "value": 36.0,
+   "what": "change Togo 1992 to 1994"
+  },
+  {
+   "value": 1.659751,
+   "what": "percent change Togo 1992 to 1994"
+  },
+  {
+   "value": 16.0,
+   "what": "change Togo 1992 to 1995"
+  },
+  {
+   "value": 0.737667,
+   "what": "percent change Togo 1992 to 1995"
+  },
+  {
+   "value": 109.0,
+   "what": "change Togo 1992 to 1996"
+  },
+  {
+   "value": 5.025357,
+   "what": "percent change Togo 1992 to 1996"
+  },
+  {
+   "value": 350.0,
+   "what": "change Togo 1992 to 1997"
+  },
+  {
+   "value": 16.136468,
+   "what": "percent change Togo 1992 to 1997"
+  },
+  {
+   "value": 231.0,
+   "what": "change Togo 1992 to 1998"
+  },
+  {
+   "value": 10.650069,
+   "what": "percent change Togo 1992 to 1998"
+  },
+  {
+   "value": 230.0,
+   "what": "change Togo 1992 to 1999"
+  },
+  {
+   "value": 10.603965,
+   "what": "percent change Togo 1992 to 1999"
+  },
+  {
+   "value": 153.0,
+   "what": "change Togo 1992 to 2000"
+  },
+  {
+   "value": 7.053942,
+   "what": "percent change Togo 1992 to 2000"
+  },
+  {
+   "value": 270.0,
+   "what": "change Togo 1993 to 1994"
+  },
+  {
+   "value": 14.492754,
+   "what": "percent change Togo 1993 to 1994"
+  },
+  {
+   "value": 322.0,
+   "what": "change Togo 1993 to 1995"
+  },
+  {
+   "value": 17.283951,
+   "what": "percent change Togo 1993 to 1995"
+  },
+  {
+   "value": 415.0,
+   "what": "change Togo 1993 to 1996"
+  },
+  {
+   "value": 22.275899,
+   "what": "percent change Togo 1993 to 1996"
+  },
+  {
+   "value": 656.0,
+   "what": "change Togo 1993 to 1997"
+  },
+  {
+   "value": 35.212024,
+   "what": "percent change Togo 1993 to 1997"
+  },
+  {
+   "value": 537.0,
+   "what": "change Togo 1993 to 1998"
+  },
+  {
+   "value": 28.824477,
+   "what": "percent change Togo 1993 to 1998"
+  },
+  {
+   "value": 536.0,
+   "what": "change Togo 1993 to 1999"
+  },
+  {
+   "value": 28.7708,
+   "what": "percent change Togo 1993 to 1999"
+  },
+  {
+   "value": 459.0,
+   "what": "change Togo 1993 to 2000"
+  },
+  {
+   "value": 24.637681,
+   "what": "percent change Togo 1993 to 2000"
+  },
+  {
+   "value": 52.0,
+   "what": "change Togo 1994 to 1995"
+  },
+  {
+   "value": 2.437881,
+   "what": "percent change Togo 1994 to 1995"
+  },
+  {
+   "value": 145.0,
+   "what": "change Togo 1994 to 1996"
+  },
+  {
+   "value": 6.797937,
+   "what": "percent change Togo 1994 to 1996"
+  },
+  {
+   "value": 386.0,
+   "what": "change Togo 1994 to 1997"
+  },
+  {
+   "value": 18.096578,
+   "what": "percent change Togo 1994 to 1997"
+  },
+  {
+   "value": 267.0,
+   "what": "change Togo 1994 to 1998"
+  },
+  {
+   "value": 12.517581,
+   "what": "percent change Togo 1994 to 1998"
+  },
+  {
+   "value": 266.0,
+   "what": "change Togo 1994 to 1999"
+  },
+  {
+   "value": 12.470699,
+   "what": "percent change Togo 1994 to 1999"
+  },
+  {
+   "value": 189.0,
+   "what": "change Togo 1994 to 2000"
+  },
+  {
+   "value": 8.860759,
+   "what": "percent change Togo 1994 to 2000"
+  },
+  {
+   "value": 93.0,
+   "what": "change Togo 1995 to 1996"
+  },
+  {
+   "value": 4.256293,
+   "what": "percent change Togo 1995 to 1996"
+  },
+  {
+   "value": 334.0,
+   "what": "change Togo 1995 to 1997"
+  },
+  {
+   "value": 15.286041,
+   "what": "percent change Togo 1995 to 1997"
+  },
+  {
+   "value": 215.0,
+   "what": "change Togo 1995 to 1998"
+  },
+  {
+   "value": 9.839817,
+   "what": "percent change Togo 1995 to 1998"
+  },
+  {
+   "value": 214.0,
+   "what": "change Togo 1995 to 1999"
+  },
+  {
+   "value": 9.79405,
+   "what": "percent change Togo 1995 to 1999"
+  },
+  {
+   "value": 137.0,
+   "what": "change Togo 1995 to 2000"
+  },
+  {
+   "value": 6.270023,
+   "what": "percent change Togo 1995 to 2000"
+  },
+  {
+   "value": 241.0,
+   "what": "change Togo 1996 to 1997"
+  },
+  {
+   "value": 10.579456,
+   "what": "percent change Togo 1996 to 1997"
+  },
+  {
+   "value": 122.0,
+   "what": "change Togo 1996 to 1998"
+  },
+  {
+   "value": 5.355575,
+   "what": "percent change Togo 1996 to 1998"
+  },
+  {
+   "value": 121.0,
+   "what": "change Togo 1996 to 1999"
+  },
+  {
+   "value": 5.311677,
+   "what": "percent change Togo 1996 to 1999"
+  },
+  {
+   "value": 44.0,
+   "what": "change Togo 1996 to 2000"
+  },
+  {
+   "value": 1.931519,
+   "what": "percent change Togo 1996 to 2000"
+  },
+  {
+   "value": 119.0,
+   "what": "change Togo 1997 to 1998"
+  },
+  {
+   "value": 4.724097,
+   "what": "percent change Togo 1997 to 1998"
+  },
+  {
+   "value": 120.0,
+   "what": "change Togo 1997 to 1999"
+  },
+  {
+   "value": 4.763795,
+   "what": "percent change Togo 1997 to 1999"
+  },
+  {
+   "value": 197.0,
+   "what": "change Togo 1997 to 2000"
+  },
+  {
+   "value": 7.820564,
+   "what": "percent change Togo 1997 to 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "change Togo 1998 to 1999"
+  },
+  {
+   "value": 0.041667,
+   "what": "percent change Togo 1998 to 1999"
+  },
+  {
+   "value": 78.0,
+   "what": "change Togo 1998 to 2000"
+  },
+  {
+   "value": 3.25,
+   "what": "percent change Togo 1998 to 2000"
+  },
+  {
+   "value": 77.0,
+   "what": "change Togo 1999 to 2000"
+  },
+  {
+   "value": 3.209671,
+   "what": "percent change Togo 1999 to 2000"
+  },
+  {
+   "value": 21.0,
+   "what": "difference Congo: 1991 vs 1992"
+  },
+  {
+   "value": 1.002431,
+   "what": "ratio Congo: 1991 / 1992"
+  },
+  {
+   "value": 0.997574,
+   "what": "ratio Congo: 1992 / 1991"
+  },
+  {
+   "value": 355.0,
+   "what": "difference Congo: 1991 vs 1993"
+  },
+  {
+   "value": 1.042756,
+   "what": "ratio Congo: 1991 / 1993"
+  },
+  {
+   "value": 0.958997,
+   "what": "ratio Congo: 1993 / 1991"
+  },
+  {
+   "value": 1040.0,
+   "what": "difference Congo: 1991 vs 1994"
+  },
+  {
+   "value": 1.136519,
+   "what": "ratio Congo: 1991 / 1994"
+  },
+  {
+   "value": 0.87988,
+   "what": "ratio Congo: 1994 / 1991"
+  },
+  {
+   "value": 957.0,
+   "what": "difference Congo: 1991 vs 1995"
+  },
+  {
+   "value": 1.12427,
+   "what": "ratio Congo: 1991 / 1995"
+  },
+  {
+   "value": 0.889466,
+   "what": "ratio Congo: 1995 / 1991"
+  },
+  {
+   "value": 846.0,
+   "what": "difference Congo: 1991 vs 1996"
+  },
+  {
+   "value": 1.108295,
+   "what": "ratio Congo: 1991 / 1996"
+  },
+  {
+   "value": 0.902287,
+   "what": "ratio Congo: 1996 / 1991"
+  },
+  {
+   "value": 1059.0,
+   "what": "difference Congo: 1991 vs 1997"
+  },
+  {
+   "value": 1.13936,
+   "what": "ratio Congo: 1991 / 1997"
+  },
+  {
+   "value": 0.877685,
+   "what": "ratio Congo: 1997 / 1991"
+  },
+  {
+   "value": 946.0,
+   "what": "difference Congo: 1991 vs 1998"
+  },
+  {
+   "value": 1.122666,
+   "what": "ratio Congo: 1991 / 1998"
+  },
+  {
+   "value": 0.890737,
+   "what": "ratio Congo: 1998 / 1991"
+  },
+  {
+   "value": 1346.0,
+   "what": "difference Congo: 1991 vs 1999"
+  },
+  {
+   "value": 1.184081,
+   "what": "ratio Congo: 1991 / 1999"
+  },
+  {
+   "value": 0.844537,
+   "what": "ratio Congo: 1999 / 1991"
+  },
+  {
+   "value": 1087.0,
+   "what": "difference Congo: 1991 vs 2000"
+  },
+  {
+   "value": 1.143574,
+   "what": "ratio Congo: 1991 / 2000"
+  },
+  {
+   "value": 0.874451,
+   "what": "ratio Congo: 2000 / 1991"
+  },
+  {
+   "value": 334.0,
+   "what": "difference Congo: 1992 vs 1993"
+  },
+  {
+   "value": 1.040226,
+   "what": "ratio Congo: 1992 / 1993"
+  },
+  {
+   "value": 0.961329,
+   "what": "ratio Congo: 1993 / 1992"
+  },
+  {
+   "value": 1019.0,
+   "what": "difference Congo: 1992 vs 1994"
+  },
+  {
+   "value": 1.133762,
+   "what": "ratio Congo: 1992 / 1994"
+  },
+  {
+   "value": 0.882019,
+   "what": "ratio Congo: 1994 / 1992"
+  },
+  {
+   "value": 936.0,
+   "what": "difference Congo: 1992 vs 1995"
+  },
+  {
+   "value": 1.121543,
+   "what": "ratio Congo: 1992 / 1995"
+  },
+  {
+   "value": 0.891629,
+   "what": "ratio Congo: 1995 / 1992"
+  },
+  {
+   "value": 825.0,
+   "what": "difference Congo: 1992 vs 1996"
+  },
+  {
+   "value": 1.105607,
+   "what": "ratio Congo: 1992 / 1996"
+  },
+  {
+   "value": 0.904481,
+   "what": "ratio Congo: 1996 / 1992"
+  },
+  {
+   "value": 1038.0,
+   "what": "difference Congo: 1992 vs 1997"
+  },
+  {
+   "value": 1.136597,
+   "what": "ratio Congo: 1992 / 1997"
+  },
+  {
+   "value": 0.879819,
+   "what": "ratio Congo: 1997 / 1992"
+  },
+  {
+   "value": 925.0,
+   "what": "difference Congo: 1992 vs 1998"
+  },
+  {
+   "value": 1.119943,
+   "what": "ratio Congo: 1992 / 1998"
+  },
+  {
+   "value": 0.892903,
+   "what": "ratio Congo: 1998 / 1992"
+  },
+  {
+   "value": 1325.0,
+   "what": "difference Congo: 1992 vs 1999"
+  },
+  {
+   "value": 1.181209,
+   "what": "ratio Congo: 1992 / 1999"
+  },
+  {
+   "value": 0.84659,
+   "what": "ratio Congo: 1999 / 1992"
+  },
+  {
+   "value": 1066.0,
+   "what": "difference Congo: 1992 vs 2000"
+  },
+  {
+   "value": 1.1408,
+   "what": "ratio Congo: 1992 / 2000"
+  },
+  {
+   "value": 0.876578,
+   "what": "ratio Congo: 2000 / 1992"
+  },
+  {
+   "value": 685.0,
+   "what": "difference Congo: 1993 vs 1994"
+  },
+  {
+   "value": 1.089919,
+   "what": "ratio Congo: 1993 / 1994"
+  },
+  {
+   "value": 0.9175,
+   "what": "ratio Congo: 1994 / 1993"
+  },
+  {
+   "value": 602.0,
+   "what": "difference Congo: 1993 vs 1995"
+  },
+  {
+   "value": 1.078172,
+   "what": "ratio Congo: 1993 / 1995"
+  },
+  {
+   "value": 0.927496,
+   "what": "ratio Congo: 1995 / 1993"
+  },
+  {
+   "value": 491.0,
+   "what": "difference Congo: 1993 vs 1996"
+  },
+  {
+   "value": 1.062852,
+   "what": "ratio Congo: 1993 / 1996"
+  },
+  {
+   "value": 0.940865,
+   "what": "ratio Congo: 1996 / 1993"
+  },
+  {
+   "value": 704.0,
+   "what": "difference Congo: 1993 vs 1997"
+  },
+  {
+   "value": 1.092644,
+   "what": "ratio Congo: 1993 / 1997"
+  },
+  {
+   "value": 0.915211,
+   "what": "ratio Congo: 1997 / 1993"
+  },
+  {
+   "value": 591.0,
+   "what": "difference Congo: 1993 vs 1998"
+  },
+  {
+   "value": 1.076634,
+   "what": "ratio Congo: 1993 / 1998"
+  },
+  {
+   "value": 0.928821,
+   "what": "ratio Congo: 1998 / 1993"
+  },
+  {
+   "value": 991.0,
+   "what": "difference Congo: 1993 vs 1999"
+  },
+  {
+   "value": 1.135531,
+   "what": "ratio Congo: 1993 / 1999"
+  },
+  {
+   "value": 0.880646,
+   "what": "ratio Congo: 1999 / 1993"
+  },
+  {
+   "value": 732.0,
+   "what": "difference Congo: 1993 vs 2000"
+  },
+  {
+   "value": 1.096685,
+   "what": "ratio Congo: 1993 / 2000"
+  },
+  {
+   "value": 0.911839,
+   "what": "ratio Congo: 2000 / 1993"
+  },
+  {
+   "value": 83.0,
+   "what": "difference Congo: 1994 vs 1995"
+  },
+  {
+   "value": 0.989222,
+   "what": "ratio Congo: 1994 / 1995"
+  },
+  {
+   "value": 1.010895,
+   "what": "ratio Congo: 1995 / 1994"
+  },
+  {
+   "value": 194.0,
+   "what": "difference Congo: 1994 vs 1996"
+  },
+  {
+   "value": 0.975166,
+   "what": "ratio Congo: 1994 / 1996"
+  },
+  {
+   "value": 1.025466,
+   "what": "ratio Congo: 1996 / 1994"
+  },
+  {
+   "value": 19.0,
+   "what": "difference Congo: 1994 vs 1997"
+  },
+  {
+   "value": 1.0025,
+   "what": "ratio Congo: 1994 / 1997"
+  },
+  {
+   "value": 0.997506,
+   "what": "ratio Congo: 1997 / 1994"
+  },
+  {
+   "value": 94.0,
+   "what": "difference Congo: 1994 vs 1998"
+  },
+  {
+   "value": 0.987811,
+   "what": "ratio Congo: 1994 / 1998"
+  },
+  {
+   "value": 1.012339,
+   "what": "ratio Congo: 1998 / 1994"
+  },
+  {
+   "value": 306.0,
+   "what": "difference Congo: 1994 vs 1999"
+  },
+  {
+   "value": 1.041849,
+   "what": "ratio Congo: 1994 / 1999"
+  },
+  {
+   "value": 0.959832,
+   "what": "ratio Congo: 1999 / 1994"
+  },
+  {
+   "value": 47.0,
+   "what": "difference Congo: 1994 vs 2000"
+  },
+  {
+   "value": 1.006208,
+   "what": "ratio Congo: 1994 / 2000"
+  },
+  {
+   "value": 0.99383,
+   "what": "ratio Congo: 2000 / 1994"
+  },
+  {
+   "value": 111.0,
+   "what": "difference Congo: 1995 vs 1996"
+  },
+  {
+   "value": 0.985791,
+   "what": "ratio Congo: 1995 / 1996"
+  },
+  {
+   "value": 1.014414,
+   "what": "ratio Congo: 1996 / 1995"
+  },
+  {
+   "value": 102.0,
+   "what": "difference Congo: 1995 vs 1997"
+  },
+  {
+   "value": 1.013423,
+   "what": "ratio Congo: 1995 / 1997"
+  },
+  {
+   "value": 0.986755,
+   "what": "ratio Congo: 1997 / 1995"
+  },
+  {
+   "value": 11.0,
+   "what": "difference Congo: 1995 vs 1998"
+  },
+  {
+   "value": 0.998574,
+   "what": "ratio Congo: 1995 / 1998"
+  },
+  {
+   "value": 1.001428,
+   "what": "ratio Congo: 1998 / 1995"
+  },
+  {
+   "value": 389.0,
+   "what": "difference Congo: 1995 vs 1999"
+  },
+  {
+   "value": 1.0532,
+   "what": "ratio Congo: 1995 / 1999"
+  },
+  {
+   "value": 0.949487,
+   "what": "ratio Congo: 1999 / 1995"
+  },
+  {
+   "value": 130.0,
+   "what": "difference Congo: 1995 vs 2000"
+  },
+  {
+   "value": 1.017171,
+   "what": "ratio Congo: 1995 / 2000"
+  },
+  {
+   "value": 0.983119,
+   "what": "ratio Congo: 2000 / 1995"
+  },
+  {
+   "value": 213.0,
+   "what": "difference Congo: 1996 vs 1997"
+  },
+  {
+   "value": 1.02803,
+   "what": "ratio Congo: 1996 / 1997"
+  },
+  {
+   "value": 0.972734,
+   "what": "ratio Congo: 1997 / 1996"
+  },
+  {
+   "value": 100.0,
+   "what": "difference Congo: 1996 vs 1998"
+  },
+  {
+   "value": 1.012967,
+   "what": "ratio Congo: 1996 / 1998"
+  },
+  {
+   "value": 0.987199,
+   "what": "ratio Congo: 1998 / 1996"
+  },
+  {
+   "value": 500.0,
+   "what": "difference Congo: 1996 vs 1999"
+  },
+  {
+   "value": 1.068381,
+   "what": "ratio Congo: 1996 / 1999"
+  },
+  {
+   "value": 0.935996,
+   "what": "ratio Congo: 1999 / 1996"
+  },
+  {
+   "value": 241.0,
+   "what": "difference Congo: 1996 vs 2000"
+  },
+  {
+   "value": 1.031832,
+   "what": "ratio Congo: 1996 / 2000"
+  },
+  {
+   "value": 0.96915,
+   "what": "ratio Congo: 2000 / 1996"
+  },
+  {
+   "value": 113.0,
+   "what": "difference Congo: 1997 vs 1998"
+  },
+  {
+   "value": 0.985348,
+   "what": "ratio Congo: 1997 / 1998"
+  },
+  {
+   "value": 1.01487,
+   "what": "ratio Congo: 1998 / 1997"
+  },
+  {
+   "value": 287.0,
+   "what": "difference Congo: 1997 vs 1999"
+  },
+  {
+   "value": 1.039251,
+   "what": "ratio Congo: 1997 / 1999"
+  },
+  {
+   "value": 0.962232,
+   "what": "ratio Congo: 1999 / 1997"
+  },
+  {
+   "value": 28.0,
+   "what": "difference Congo: 1997 vs 2000"
+  },
+  {
+   "value": 1.003698,
+   "what": "ratio Congo: 1997 / 2000"
+  },
+  {
+   "value": 0.996315,
+   "what": "ratio Congo: 2000 / 1997"
+  },
+  {
+   "value": 400.0,
+   "what": "difference Congo: 1998 vs 1999"
+  },
+  {
+   "value": 1.054705,
+   "what": "ratio Congo: 1998 / 1999"
+  },
+  {
+   "value": 0.948133,
+   "what": "ratio Congo: 1999 / 1998"
+  },
+  {
+   "value": 141.0,
+   "what": "difference Congo: 1998 vs 2000"
+  },
+  {
+   "value": 1.018624,
+   "what": "ratio Congo: 1998 / 2000"
+  },
+  {
+   "value": 0.981717,
+   "what": "ratio Congo: 2000 / 1998"
+  },
+  {
+   "value": 259.0,
+   "what": "difference Congo: 1999 vs 2000"
+  },
+  {
+   "value": 0.965791,
+   "what": "ratio Congo: 1999 / 2000"
+  },
+  {
+   "value": 1.035421,
+   "what": "ratio Congo: 2000 / 1999"
+  },
+  {
+   "value": 38.0,
+   "what": "difference Ghana: 1991 vs 1992"
+  },
+  {
+   "value": 0.986888,
+   "what": "ratio Ghana: 1991 / 1992"
+  },
+  {
+   "value": 1.013287,
+   "what": "ratio Ghana: 1992 / 1991"
+  },
+  {
+   "value": 104.0,
+   "what": "difference Ghana: 1991 vs 1993"
+  },
+  {
+   "value": 0.964912,
+   "what": "ratio Ghana: 1991 / 1993"
+  },
+  {
+   "value": 1.036364,
+   "what": "ratio Ghana: 1993 / 1991"
+  },
+  {
+   "value": 129.0,
+   "what": "difference Ghana: 1991 vs 1994"
+  },
+  {
+   "value": 0.956842,
+   "what": "ratio Ghana: 1991 / 1994"
+  },
+  {
+   "value": 1.045105,
+   "what": "ratio Ghana: 1994 / 1991"
+  },
+  {
+   "value": 180.0,
+   "what": "difference Ghana: 1991 vs 1995"
+  },
+  {
+   "value": 0.940789,
+   "what": "ratio Ghana: 1991 / 1995"
+  },
+  {
+   "value": 1.062937,
+   "what": "ratio Ghana: 1995 / 1991"
+  },
+  {
+   "value": 246.0,
+   "what": "difference Ghana: 1991 vs 1996"
+  },
+  {
+   "value": 0.920798,
+   "what": "ratio Ghana: 1991 / 1996"
+  },
+  {
+   "value": 1.086014,
+   "what": "ratio Ghana: 1996 / 1991"
+  },
+  {
+   "value": 300.0,
+   "what": "difference Ghana: 1991 vs 1997"
+  },
+  {
+   "value": 0.905063,
+   "what": "ratio Ghana: 1991 / 1997"
+  },
+  {
+   "value": 1.104895,
+   "what": "ratio Ghana: 1997 / 1991"
+  },
+  {
+   "value": 369.0,
+   "what": "difference Ghana: 1991 vs 1998"
+  },
+  {
+   "value": 0.885723,
+   "what": "ratio Ghana: 1991 / 1998"
+  },
+  {
+   "value": 1.129021,
+   "what": "ratio Ghana: 1998 / 1991"
+  },
+  {
+   "value": 430.0,
+   "what": "difference Ghana: 1991 vs 1999"
+  },
+  {
+   "value": 0.869301,
+   "what": "ratio Ghana: 1991 / 1999"
+  },
+  {
+   "value": 1.15035,
+   "what": "ratio Ghana: 1999 / 1991"
+  },
+  {
+   "value": 467.0,
+   "what": "difference Ghana: 1991 vs 2000"
+  },
+  {
+   "value": 0.859633,
+   "what": "ratio Ghana: 1991 / 2000"
+  },
+  {
+   "value": 1.163287,
+   "what": "ratio Ghana: 2000 / 1991"
+  },
+  {
+   "value": 66.0,
+   "what": "difference Ghana: 1992 vs 1993"
+  },
+  {
+   "value": 0.977733,
+   "what": "ratio Ghana: 1992 / 1993"
+  },
+  {
+   "value": 1.022774,
+   "what": "ratio Ghana: 1993 / 1992"
+  },
+  {
+   "value": 91.0,
+   "what": "difference Ghana: 1992 vs 1994"
+  },
+  {
+   "value": 0.969555,
+   "what": "ratio Ghana: 1992 / 1994"
+  },
+  {
+   "value": 1.031401,
+   "what": "ratio Ghana: 1994 / 1992"
+  },
+  {
+   "value": 142.0,
+   "what": "difference Ghana: 1992 vs 1995"
+  },
+  {
+   "value": 0.953289,
+   "what": "ratio Ghana: 1992 / 1995"
+  },
+  {
+   "value": 1.048999,
+   "what": "ratio Ghana: 1995 / 1992"
+  },
+  {
+   "value": 208.0,
+   "what": "difference Ghana: 1992 vs 1996"
+  },
+  {
+   "value": 0.933033,
+   "what": "ratio Ghana: 1992 / 1996"
+  },
+  {
+   "value": 1.071774,
+   "what": "ratio Ghana: 1996 / 1992"
+  },
+  {
+   "value": 262.0,
+   "what": "difference Ghana: 1992 vs 1997"
+  },
+  {
+   "value": 0.917089,
+   "what": "ratio Ghana: 1992 / 1997"
+  },
+  {
+   "value": 1.090407,
+   "what": "ratio Ghana: 1997 / 1992"
+  },
+  {
+   "value": 331.0,
+   "what": "difference Ghana: 1992 vs 1998"
+  },
+  {
+   "value": 0.897491,
+   "what": "ratio Ghana: 1992 / 1998"
+  },
+  {
+   "value": 1.114217,
+   "what": "ratio Ghana: 1998 / 1992"
+  },
+  {
+   "value": 392.0,
+   "what": "difference Ghana: 1992 vs 1999"
+  },
+  {
+   "value": 0.880851,
+   "what": "ratio Ghana: 1992 / 1999"
+  },
+  {
+   "value": 1.135266,
+   "what": "ratio Ghana: 1999 / 1992"
+  },
+  {
+   "value": 429.0,
+   "what": "difference Ghana: 1992 vs 2000"
+  },
+  {
+   "value": 0.871055,
+   "what": "ratio Ghana: 1992 / 2000"
+  },
+  {
+   "value": 1.148033,
+   "what": "ratio Ghana: 2000 / 1992"
+  },
+  {
+   "value": 25.0,
+   "what": "difference Ghana: 1993 vs 1994"
+  },
+  {
+   "value": 0.991636,
+   "what": "ratio Ghana: 1993 / 1994"
+  },
+  {
+   "value": 1.008435,
+   "what": "ratio Ghana: 1994 / 1993"
+  },
+  {
+   "value": 76.0,
+   "what": "difference Ghana: 1993 vs 1995"
+  },
+  {
+   "value": 0.975,
+   "what": "ratio Ghana: 1993 / 1995"
+  },
+  {
+   "value": 1.025641,
+   "what": "ratio Ghana: 1995 / 1993"
+  },
+  {
+   "value": 142.0,
+   "what": "difference Ghana: 1993 vs 1996"
+  },
+  {
+   "value": 0.954282,
+   "what": "ratio Ghana: 1993 / 1996"
+  },
+  {
+   "value": 1.047908,
+   "what": "ratio Ghana: 1996 / 1993"
+  },
+  {
+   "value": 196.0,
+   "what": "difference Ghana: 1993 vs 1997"
+  },
+  {
+   "value": 0.937975,
+   "what": "ratio Ghana: 1993 / 1997"
+  },
+  {
+   "value": 1.066127,
+   "what": "ratio Ghana: 1997 / 1993"
+  },
+  {
+   "value": 265.0,
+   "what": "difference Ghana: 1993 vs 1998"
+  },
+  {
+   "value": 0.917931,
+   "what": "ratio Ghana: 1993 / 1998"
+  },
+  {
+   "value": 1.089406,
+   "what": "ratio Ghana: 1998 / 1993"
+  },
+  {
+   "value": 326.0,
+   "what": "difference Ghana: 1993 vs 1999"
+  },
+  {
+   "value": 0.900912,
+   "what": "ratio Ghana: 1993 / 1999"
+  },
+  {
+   "value": 1.109987,
+   "what": "ratio Ghana: 1999 / 1993"
+  },
+  {
+   "value": 363.0,
+   "what": "difference Ghana: 1993 vs 2000"
+  },
+  {
+   "value": 0.890893,
+   "what": "ratio Ghana: 1993 / 2000"
+  },
+  {
+   "value": 1.12247,
+   "what": "ratio Ghana: 2000 / 1993"
+  },
+  {
+   "value": 51.0,
+   "what": "difference Ghana: 1994 vs 1995"
+  },
+  {
+   "value": 0.983224,
+   "what": "ratio Ghana: 1994 / 1995"
+  },
+  {
+   "value": 1.017063,
+   "what": "ratio Ghana: 1995 / 1994"
+  },
+  {
+   "value": 117.0,
+   "what": "difference Ghana: 1994 vs 1996"
+  },
+  {
+   "value": 0.962331,
+   "what": "ratio Ghana: 1994 / 1996"
+  },
+  {
+   "value": 1.039144,
+   "what": "ratio Ghana: 1996 / 1994"
+  },
+  {
+   "value": 171.0,
+   "what": "difference Ghana: 1994 vs 1997"
+  },
+  {
+   "value": 0.945886,
+   "what": "ratio Ghana: 1994 / 1997"
+  },
+  {
+   "value": 1.05721,
+   "what": "ratio Ghana: 1997 / 1994"
+  },
+  {
+   "value": 240.0,
+   "what": "difference Ghana: 1994 vs 1998"
+  },
+  {
+   "value": 0.925674,
+   "what": "ratio Ghana: 1994 / 1998"
+  },
+  {
+   "value": 1.080294,
+   "what": "ratio Ghana: 1998 / 1994"
+  },
+  {
+   "value": 301.0,
+   "what": "difference Ghana: 1994 vs 1999"
+  },
+  {
+   "value": 0.908511,
+   "what": "ratio Ghana: 1994 / 1999"
+  },
+  {
+   "value": 1.100703,
+   "what": "ratio Ghana: 1999 / 1994"
+  },
+  {
+   "value": 338.0,
+   "what": "difference Ghana: 1994 vs 2000"
+  },
+  {
+   "value": 0.898407,
+   "what": "ratio Ghana: 1994 / 2000"
+  },
+  {
+   "value": 1.113081,
+   "what": "ratio Ghana: 2000 / 1994"
+  },
+  {
+   "value": 66.0,
+   "what": "difference Ghana: 1995 vs 1996"
+  },
+  {
+   "value": 0.978751,
+   "what": "ratio Ghana: 1995 / 1996"
+  },
+  {
+   "value": 1.021711,
+   "what": "ratio Ghana: 1996 / 1995"
+  },
+  {
+   "value": 120.0,
+   "what": "difference Ghana: 1995 vs 1997"
+  },
+  {
+   "value": 0.962025,
+   "what": "ratio Ghana: 1995 / 1997"
+  },
+  {
+   "value": 1.039474,
+   "what": "ratio Ghana: 1997 / 1995"
+  },
+  {
+   "value": 189.0,
+   "what": "difference Ghana: 1995 vs 1998"
+  },
+  {
+   "value": 0.941468,
+   "what": "ratio Ghana: 1995 / 1998"
+  },
+  {
+   "value": 1.062171,
+   "what": "ratio Ghana: 1998 / 1995"
+  },
+  {
+   "value": 250.0,
+   "what": "difference Ghana: 1995 vs 1999"
+  },
+  {
+   "value": 0.924012,
+   "what": "ratio Ghana: 1995 / 1999"
+  },
+  {
+   "value": 1.082237,
+   "what": "ratio Ghana: 1999 / 1995"
+  },
+  {
+   "value": 287.0,
+   "what": "difference Ghana: 1995 vs 2000"
+  },
+  {
+   "value": 0.913736,
+   "what": "ratio Ghana: 1995 / 2000"
+  },
+  {
+   "value": 1.094408,
+   "what": "ratio Ghana: 2000 / 1995"
+  },
+  {
+   "value": 54.0,
+   "what": "difference Ghana: 1996 vs 1997"
+  },
+  {
+   "value": 0.982911,
+   "what": "ratio Ghana: 1996 / 1997"
+  },
+  {
+   "value": 1.017386,
+   "what": "ratio Ghana: 1997 / 1996"
+  },
+  {
+   "value": 123.0,
+   "what": "difference Ghana: 1996 vs 1998"
+  },
+  {
+   "value": 0.961908,
+   "what": "ratio Ghana: 1996 / 1998"
+  },
+  {
+   "value": 1.039601,
+   "what": "ratio Ghana: 1998 / 1996"
+  },
+  {
+   "value": 184.0,
+   "what": "difference Ghana: 1996 vs 1999"
+  },
+  {
+   "value": 0.944073,
+   "what": "ratio Ghana: 1996 / 1999"
+  },
+  {
+   "value": 1.05924,
+   "what": "ratio Ghana: 1999 / 1996"
+  },
+  {
+   "value": 221.0,
+   "what": "difference Ghana: 1996 vs 2000"
+  },
+  {
+   "value": 0.933574,
+   "what": "ratio Ghana: 1996 / 2000"
+  },
+  {
+   "value": 1.071153,
+   "what": "ratio Ghana: 2000 / 1996"
+  },
+  {
+   "value": 69.0,
+   "what": "difference Ghana: 1997 vs 1998"
+  },
+  {
+   "value": 0.978631,
+   "what": "ratio Ghana: 1997 / 1998"
+  },
+  {
+   "value": 1.021835,
+   "what": "ratio Ghana: 1998 / 1997"
+  },
+  {
+   "value": 130.0,
+   "what": "difference Ghana: 1997 vs 1999"
+  },
+  {
+   "value": 0.960486,
+   "what": "ratio Ghana: 1997 / 1999"
+  },
+  {
+   "value": 1.041139,
+   "what": "ratio Ghana: 1999 / 1997"
+  },
+  {
+   "value": 167.0,
+   "what": "difference Ghana: 1997 vs 2000"
+  },
+  {
+   "value": 0.949805,
+   "what": "ratio Ghana: 1997 / 2000"
+  },
+  {
+   "value": 1.052848,
+   "what": "ratio Ghana: 2000 / 1997"
+  },
+  {
+   "value": 61.0,
+   "what": "difference Ghana: 1998 vs 1999"
+  },
+  {
+   "value": 0.981459,
+   "what": "ratio Ghana: 1998 / 1999"
+  },
+  {
+   "value": 1.018891,
+   "what": "ratio Ghana: 1999 / 1998"
+  },
+  {
+   "value": 98.0,
+   "what": "difference Ghana: 1998 vs 2000"
+  },
+  {
+   "value": 0.970544,
+   "what": "ratio Ghana: 1998 / 2000"
+  },
+  {
+   "value": 1.03035,
+   "what": "ratio Ghana: 2000 / 1998"
+  },
+  {
+   "value": 37.0,
+   "what": "difference Ghana: 1999 vs 2000"
+  },
+  {
+   "value": 0.988879,
+   "what": "ratio Ghana: 1999 / 2000"
+  },
+  {
+   "value": 1.011246,
+   "what": "ratio Ghana: 2000 / 1999"
+  },
+  {
+   "value": 332.0,
+   "what": "difference Papua New Guinea: 1991 vs 1992"
+  },
+  {
+   "value": 0.910051,
+   "what": "ratio Papua New Guinea: 1991 / 1992"
+  },
+  {
+   "value": 1.098839,
+   "what": "ratio Papua New Guinea: 1992 / 1991"
+  },
+  {
+   "value": 848.0,
+   "what": "difference Papua New Guinea: 1991 vs 1993"
+  },
+  {
+   "value": 0.798431,
+   "what": "ratio Papua New Guinea: 1991 / 1993"
+  },
+  {
+   "value": 1.252456,
+   "what": "ratio Papua New Guinea: 1993 / 1991"
+  },
+  {
+   "value": 939.0,
+   "what": "difference Papua New Guinea: 1991 vs 1994"
+  },
+  {
+   "value": 0.781526,
+   "what": "ratio Papua New Guinea: 1991 / 1994"
+  },
+  {
+   "value": 1.279547,
+   "what": "ratio Papua New Guinea: 1994 / 1991"
+  },
+  {
+   "value": 650.0,
+   "what": "difference Papua New Guinea: 1991 vs 1995"
+  },
+  {
+   "value": 0.837865,
+   "what": "ratio Papua New Guinea: 1991 / 1995"
+  },
+  {
+   "value": 1.19351,
+   "what": "ratio Papua New Guinea: 1995 / 1991"
+  },
+  {
+   "value": 809.0,
+   "what": "difference Papua New Guinea: 1991 vs 1996"
+  },
+  {
+   "value": 0.805902,
+   "what": "ratio Papua New Guinea: 1991 / 1996"
+  },
+  {
+   "value": 1.240845,
+   "what": "ratio Papua New Guinea: 1996 / 1991"
+  },
+  {
+   "value": 506.0,
+   "what": "difference Papua New Guinea: 1991 vs 1997"
+  },
+  {
+   "value": 0.869082,
+   "what": "ratio Papua New Guinea: 1991 / 1997"
+  },
+  {
+   "value": 1.15064,
+   "what": "ratio Papua New Guinea: 1997 / 1991"
+  },
+  {
+   "value": 232.0,
+   "what": "difference Papua New Guinea: 1991 vs 1998"
+  },
+  {
+   "value": 0.935394,
+   "what": "ratio Papua New Guinea: 1991 / 1998"
+  },
+  {
+   "value": 1.069068,
+   "what": "ratio Papua New Guinea: 1998 / 1991"
+  },
+  {
+   "value": 173.0,
+   "what": "difference Papua New Guinea: 1991 vs 1999"
+  },
+  {
+   "value": 0.951019,
+   "what": "ratio Papua New Guinea: 1991 / 1999"
+  },
+  {
+   "value": 1.051503,
+   "what": "ratio Papua New Guinea: 1999 / 1991"
+  },
+  {
+   "value": 32.0,
+   "what": "difference Papua New Guinea: 1991 vs 2000"
+  },
+  {
+   "value": 1.009618,
+   "what": "ratio Papua New Guinea: 1991 / 2000"
+  },
+  {
+   "value": 0.990473,
+   "what": "ratio Papua New Guinea: 2000 / 1991"
+  },
+  {
+   "value": 516.0,
+   "what": "difference Papua New Guinea: 1992 vs 1993"
+  },
+  {
+   "value": 0.877347,
+   "what": "ratio Papua New Guinea: 1992 / 1993"
+  },
+  {
+   "value": 1.1398,
+   "what": "ratio Papua New Guinea: 1993 / 1992"
+  },
+  {
+   "value": 607.0,
+   "what": "difference Papua New Guinea: 1992 vs 1994"
+  },
+  {
+   "value": 0.858772,
+   "what": "ratio Papua New Guinea: 1992 / 1994"
+  },
+  {
+   "value": 1.164454,
+   "what": "ratio Papua New Guinea: 1994 / 1992"
+  },
+  {
+   "value": 318.0,
+   "what": "difference Papua New Guinea: 1992 vs 1995"
+  },
+  {
+   "value": 0.920678,
+   "what": "ratio Papua New Guinea: 1992 / 1995"
+  },
+  {
+   "value": 1.086156,
+   "what": "ratio Papua New Guinea: 1995 / 1992"
+  },
+  {
+   "value": 477.0,
+   "what": "difference Papua New Guinea: 1992 vs 1996"
+  },
+  {
+   "value": 0.885557,
+   "what": "ratio Papua New Guinea: 1992 / 1996"
+  },
+  {
+   "value": 1.129233,
+   "what": "ratio Papua New Guinea: 1996 / 1992"
+  },
+  {
+   "value": 174.0,
+   "what": "difference Papua New Guinea: 1992 vs 1997"
+  },
+  {
+   "value": 0.954981,
+   "what": "ratio Papua New Guinea: 1992 / 1997"
+  },
+  {
+   "value": 1.047142,
+   "what": "ratio Papua New Guinea: 1997 / 1992"
+  },
+  {
+   "value": 100.0,
+   "what": "difference Papua New Guinea: 1992 vs 1998"
+  },
+  {
+   "value": 1.027847,
+   "what": "ratio Papua New Guinea: 1992 / 1998"
+  },
+  {
+   "value": 0.972907,
+   "what": "ratio Papua New Guinea: 1998 / 1992"
+  },
+  {
+   "value": 159.0,
+   "what": "difference Papua New Guinea: 1992 vs 1999"
+  },
+  {
+   "value": 1.045017,
+   "what": "ratio Papua New Guinea: 1992 / 1999"
+  },
+  {
+   "value": 0.956922,
+   "what": "ratio Papua New Guinea: 1999 / 1992"
+  },
+  {
+   "value": 364.0,
+   "what": "difference Papua New Guinea: 1992 vs 2000"
+  },
+  {
+   "value": 1.109408,
+   "what": "ratio Papua New Guinea: 1992 / 2000"
+  },
+  {
+   "value": 0.901382,
+   "what": "ratio Papua New Guinea: 2000 / 1992"
+  },
+  {
+   "value": 91.0,
+   "what": "difference Papua New Guinea: 1993 vs 1994"
+  },
+  {
+   "value": 0.978827,
+   "what": "ratio Papua New Guinea: 1993 / 1994"
+  },
+  {
+   "value": 1.021631,
+   "what": "ratio Papua New Guinea: 1994 / 1993"
+  },
+  {
+   "value": 198.0,
+   "what": "difference Papua New Guinea: 1993 vs 1995"
+  },
+  {
+   "value": 1.049389,
+   "what": "ratio Papua New Guinea: 1993 / 1995"
+  },
+  {
+   "value": 0.952936,
+   "what": "ratio Papua New Guinea: 1995 / 1993"
+  },
+  {
+   "value": 39.0,
+   "what": "difference Papua New Guinea: 1993 vs 1996"
+  },
+  {
+   "value": 1.009357,
+   "what": "ratio Papua New Guinea: 1993 / 1996"
+  },
+  {
+   "value": 0.99073,
+   "what": "ratio Papua New Guinea: 1996 / 1993"
+  },
+  {
+   "value": 342.0,
+   "what": "difference Papua New Guinea: 1993 vs 1997"
+  },
+  {
+   "value": 1.088486,
+   "what": "ratio Papua New Guinea: 1993 / 1997"
+  },
+  {
+   "value": 0.918707,
+   "what": "ratio Papua New Guinea: 1997 / 1993"
+  },
+  {
+   "value": 616.0,
+   "what": "difference Papua New Guinea: 1993 vs 1998"
+  },
+  {
+   "value": 1.17154,
+   "what": "ratio Papua New Guinea: 1993 / 1998"
+  },
+  {
+   "value": 0.853577,
+   "what": "ratio Papua New Guinea: 1998 / 1993"
+  },
+  {
+   "value": 675.0,
+   "what": "difference Papua New Guinea: 1993 vs 1999"
+  },
+  {
+   "value": 1.19111,
+   "what": "ratio Papua New Guinea: 1993 / 1999"
+  },
+  {
+   "value": 0.839553,
+   "what": "ratio Papua New Guinea: 1999 / 1993"
+  },
+  {
+   "value": 880.0,
+   "what": "difference Papua New Guinea: 1993 vs 2000"
+  },
+  {
+   "value": 1.264503,
+   "what": "ratio Papua New Guinea: 1993 / 2000"
+  },
+  {
+   "value": 0.790825,
+   "what": "ratio Papua New Guinea: 2000 / 1993"
+  },
+  {
+   "value": 289.0,
+   "what": "difference Papua New Guinea: 1994 vs 1995"
+  },
+  {
+   "value": 1.072088,
+   "what": "ratio Papua New Guinea: 1994 / 1995"
+  },
+  {
+   "value": 0.932759,
+   "what": "ratio Papua New Guinea: 1995 / 1994"
+  },
+  {
+   "value": 130.0,
+   "what": "difference Papua New Guinea: 1994 vs 1996"
+  },
+  {
+   "value": 1.03119,
+   "what": "ratio Papua New Guinea: 1994 / 1996"
+  },
+  {
+   "value": 0.969753,
+   "what": "ratio Papua New Guinea: 1996 / 1994"
+  },
+  {
+   "value": 433.0,
+   "what": "difference Papua New Guinea: 1994 vs 1997"
+  },
+  {
+   "value": 1.112031,
+   "what": "ratio Papua New Guinea: 1994 / 1997"
+  },
+  {
+   "value": 0.899255,
+   "what": "ratio Papua New Guinea: 1997 / 1994"
+  },
+  {
+   "value": 707.0,
+   "what": "difference Papua New Guinea: 1994 vs 1998"
+  },
+  {
+   "value": 1.196881,
+   "what": "ratio Papua New Guinea: 1994 / 1998"
+  },
+  {
+   "value": 0.835505,
+   "what": "ratio Papua New Guinea: 1998 / 1994"
+  },
+  {
+   "value": 766.0,
+   "what": "difference Papua New Guinea: 1994 vs 1999"
+  },
+  {
+   "value": 1.216874,
+   "what": "ratio Papua New Guinea: 1994 / 1999"
+  },
+  {
+   "value": 0.821778,
+   "what": "ratio Papua New Guinea: 1999 / 1994"
+  },
+  {
+   "value": 971.0,
+   "what": "difference Papua New Guinea: 1994 vs 2000"
+  },
+  {
+   "value": 1.291855,
+   "what": "ratio Papua New Guinea: 1994 / 2000"
+  },
+  {
+   "value": 0.774081,
+   "what": "ratio Papua New Guinea: 2000 / 1994"
+  },
+  {
+   "value": 159.0,
+   "what": "difference Papua New Guinea: 1995 vs 1996"
+  },
+  {
+   "value": 0.961852,
+   "what": "ratio Papua New Guinea: 1995 / 1996"
+  },
+  {
+   "value": 1.039661,
+   "what": "ratio Papua New Guinea: 1996 / 1995"
+  },
+  {
+   "value": 144.0,
+   "what": "difference Papua New Guinea: 1995 vs 1997"
+  },
+  {
+   "value": 1.037257,
+   "what": "ratio Papua New Guinea: 1995 / 1997"
+  },
+  {
+   "value": 0.964081,
+   "what": "ratio Papua New Guinea: 1997 / 1995"
+  },
+  {
+   "value": 418.0,
+   "what": "difference Papua New Guinea: 1995 vs 1998"
+  },
+  {
+   "value": 1.116402,
+   "what": "ratio Papua New Guinea: 1995 / 1998"
+  },
+  {
+   "value": 0.895735,
+   "what": "ratio Papua New Guinea: 1998 / 1995"
+  },
+  {
+   "value": 477.0,
+   "what": "difference Papua New Guinea: 1995 vs 1999"
+  },
+  {
+   "value": 1.135051,
+   "what": "ratio Papua New Guinea: 1995 / 1999"
+  },
+  {
+   "value": 0.881018,
+   "what": "ratio Papua New Guinea: 1999 / 1995"
+  },
+  {
+   "value": 682.0,
+   "what": "difference Papua New Guinea: 1995 vs 2000"
+  },
+  {
+   "value": 1.204989,
+   "what": "ratio Papua New Guinea: 1995 / 2000"
+  },
+  {
+   "value": 0.829883,
+   "what": "ratio Papua New Guinea: 2000 / 1995"
+  },
+  {
+   "value": 303.0,
+   "what": "difference Papua New Guinea: 1996 vs 1997"
+  },
+  {
+   "value": 1.078396,
+   "what": "ratio Papua New Guinea: 1996 / 1997"
+  },
+  {
+   "value": 0.927303,
+   "what": "ratio Papua New Guinea: 1997 / 1996"
+  },
+  {
+   "value": 577.0,
+   "what": "difference Papua New Guinea: 1996 vs 1998"
+  },
+  {
+   "value": 1.160679,
+   "what": "ratio Papua New Guinea: 1996 / 1998"
+  },
+  {
+   "value": 0.861564,
+   "what": "ratio Papua New Guinea: 1998 / 1996"
+  },
+  {
+   "value": 636.0,
+   "what": "difference Papua New Guinea: 1996 vs 1999"
+  },
+  {
+   "value": 1.180068,
+   "what": "ratio Papua New Guinea: 1996 / 1999"
+  },
+  {
+   "value": 0.847409,
+   "what": "ratio Papua New Guinea: 1999 / 1996"
+  },
+  {
+   "value": 841.0,
+   "what": "difference Papua New Guinea: 1996 vs 2000"
+  },
+  {
+   "value": 1.25278,
+   "what": "ratio Papua New Guinea: 1996 / 2000"
+  },
+  {
+   "value": 0.798225,
+   "what": "ratio Papua New Guinea: 2000 / 1996"
+  },
+  {
+   "value": 274.0,
+   "what": "difference Papua New Guinea: 1997 vs 1998"
+  },
+  {
+   "value": 1.076302,
+   "what": "ratio Papua New Guinea: 1997 / 1998"
+  },
+  {
+   "value": 0.929107,
+   "what": "ratio Papua New Guinea: 1998 / 1997"
+  },
+  {
+   "value": 333.0,
+   "what": "difference Papua New Guinea: 1997 vs 1999"
+  },
+  {
+   "value": 1.094281,
+   "what": "ratio Papua New Guinea: 1997 / 1999"
+  },
+  {
+   "value": 0.913842,
+   "what": "ratio Papua New Guinea: 1999 / 1997"
+  },
+  {
+   "value": 538.0,
+   "what": "difference Papua New Guinea: 1997 vs 2000"
+  },
+  {
+   "value": 1.161707,
+   "what": "ratio Papua New Guinea: 1997 / 2000"
+  },
+  {
+   "value": 0.860802,
+   "what": "ratio Papua New Guinea: 2000 / 1997"
+  },
+  {
+   "value": 59.0,
+   "what": "difference Papua New Guinea: 1998 vs 1999"
+  },
+  {
+   "value": 1.016704,
+   "what": "ratio Papua New Guinea: 1998 / 1999"
+  },
+  {
+   "value": 0.98357,
+   "what": "ratio Papua New Guinea: 1999 / 1998"
+  },
+  {
+   "value": 264.0,
+   "what": "difference Papua New Guinea: 1998 vs 2000"
+  },
+  {
+   "value": 1.079351,
+   "what": "ratio Papua New Guinea: 1998 / 2000"
+  },
+  {
+   "value": 0.926483,
+   "what": "ratio Papua New Guinea: 2000 / 1998"
+  },
+  {
+   "value": 205.0,
+   "what": "difference Papua New Guinea: 1999 vs 2000"
+  },
+  {
+   "value": 1.061617,
+   "what": "ratio Papua New Guinea: 1999 / 2000"
+  },
+  {
+   "value": 0.941959,
+   "what": "ratio Papua New Guinea: 2000 / 1999"
+  },
+  {
+   "value": 155.0,
+   "what": "difference Togo: 1991 vs 1992"
+  },
+  {
+   "value": 1.071462,
+   "what": "ratio Togo: 1991 / 1992"
+  },
+  {
+   "value": 0.933305,
+   "what": "ratio Togo: 1992 / 1991"
+  },
+  {
+   "value": 461.0,
+   "what": "difference Togo: 1991 vs 1993"
+  },
+  {
+   "value": 1.24745,
+   "what": "ratio Togo: 1991 / 1993"
+  },
+  {
+   "value": 0.801635,
+   "what": "ratio Togo: 1993 / 1991"
+  },
+  {
+   "value": 191.0,
+   "what": "difference Togo: 1991 vs 1994"
+  },
+  {
+   "value": 1.089545,
+   "what": "ratio Togo: 1991 / 1994"
+  },
+  {
+   "value": 0.917814,
+   "what": "ratio Togo: 1994 / 1991"
+  },
+  {
+   "value": 139.0,
+   "what": "difference Togo: 1991 vs 1995"
+  },
+  {
+   "value": 1.063616,
+   "what": "ratio Togo: 1991 / 1995"
+  },
+  {
+   "value": 0.940189,
+   "what": "ratio Togo: 1995 / 1991"
+  },
+  {
+   "value": 46.0,
+   "what": "difference Togo: 1991 vs 1996"
+  },
+  {
+   "value": 1.020193,
+   "what": "ratio Togo: 1991 / 1996"
+  },
+  {
+   "value": 0.980207,
+   "what": "ratio Togo: 1996 / 1991"
+  },
+  {
+   "value": 195.0,
+   "what": "difference Togo: 1991 vs 1997"
+  },
+  {
+   "value": 0.922588,
+   "what": "ratio Togo: 1991 / 1997"
+  },
+  {
+   "value": 1.083907,
+   "what": "ratio Togo: 1997 / 1991"
+  },
+  {
+   "value": 76.0,
+   "what": "difference Togo: 1991 vs 1998"
+  },
+  {
+   "value": 0.968333,
+   "what": "ratio Togo: 1991 / 1998"
+  },
+  {
+   "value": 1.032702,
+   "what": "ratio Togo: 1998 / 1991"
+  },
+  {
+   "value": 75.0,
+   "what": "difference Togo: 1991 vs 1999"
+  },
+  {
+   "value": 0.968737,
+   "what": "ratio Togo: 1991 / 1999"
+  },
+  {
+   "value": 1.032272,
+   "what": "ratio Togo: 1999 / 1991"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Togo: 1991 vs 2000"
+  },
+  {
+   "value": 1.000861,
+   "what": "ratio Togo: 1991 / 2000"
+  },
+  {
+   "value": 0.999139,
+   "what": "ratio Togo: 2000 / 1991"
+  },
+  {
+   "value": 306.0,
+   "what": "difference Togo: 1992 vs 1993"
+  },
+  {
+   "value": 1.164251,
+   "what": "ratio Togo: 1992 / 1993"
+  },
+  {
+   "value": 0.858921,
+   "what": "ratio Togo: 1993 / 1992"
+  },
+  {
+   "value": 36.0,
+   "what": "difference Togo: 1992 vs 1994"
+  },
+  {
+   "value": 1.016878,
+   "what": "ratio Togo: 1992 / 1994"
+  },
+  {
+   "value": 0.983402,
+   "what": "ratio Togo: 1994 / 1992"
+  },
+  {
+   "value": 16.0,
+   "what": "difference Togo: 1992 vs 1995"
+  },
+  {
+   "value": 0.992677,
+   "what": "ratio Togo: 1992 / 1995"
+  },
+  {
+   "value": 1.007377,
+   "what": "ratio Togo: 1995 / 1992"
+  },
+  {
+   "value": 109.0,
+   "what": "difference Togo: 1992 vs 1996"
+  },
+  {
+   "value": 0.952151,
+   "what": "ratio Togo: 1992 / 1996"
+  },
+  {
+   "value": 1.050254,
+   "what": "ratio Togo: 1996 / 1992"
+  },
+  {
+   "value": 350.0,
+   "what": "difference Togo: 1992 vs 1997"
+  },
+  {
+   "value": 0.861056,
+   "what": "ratio Togo: 1992 / 1997"
+  },
+  {
+   "value": 1.161365,
+   "what": "ratio Togo: 1997 / 1992"
+  },
+  {
+   "value": 231.0,
+   "what": "difference Togo: 1992 vs 1998"
+  },
+  {
+   "value": 0.90375,
+   "what": "ratio Togo: 1992 / 1998"
+  },
+  {
+   "value": 1.106501,
+   "what": "ratio Togo: 1998 / 1992"
+  },
+  {
+   "value": 230.0,
+   "what": "difference Togo: 1992 vs 1999"
+  },
+  {
+   "value": 0.904127,
+   "what": "ratio Togo: 1992 / 1999"
+  },
+  {
+   "value": 1.10604,
+   "what": "ratio Togo: 1999 / 1992"
+  },
+  {
+   "value": 153.0,
+   "what": "difference Togo: 1992 vs 2000"
+  },
+  {
+   "value": 0.934109,
+   "what": "ratio Togo: 1992 / 2000"
+  },
+  {
+   "value": 1.070539,
+   "what": "ratio Togo: 2000 / 1992"
+  },
+  {
+   "value": 270.0,
+   "what": "difference Togo: 1993 vs 1994"
+  },
+  {
+   "value": 0.873418,
+   "what": "ratio Togo: 1993 / 1994"
+  },
+  {
+   "value": 1.144928,
+   "what": "ratio Togo: 1994 / 1993"
+  },
+  {
+   "value": 322.0,
+   "what": "difference Togo: 1993 vs 1995"
+  },
+  {
+   "value": 0.852632,
+   "what": "ratio Togo: 1993 / 1995"
+  },
+  {
+   "value": 1.17284,
+   "what": "ratio Togo: 1995 / 1993"
+  },
+  {
+   "value": 415.0,
+   "what": "difference Togo: 1993 vs 1996"
+  },
+  {
+   "value": 0.817823,
+   "what": "ratio Togo: 1993 / 1996"
+  },
+  {
+   "value": 1.222759,
+   "what": "ratio Togo: 1996 / 1993"
+  },
+  {
+   "value": 656.0,
+   "what": "difference Togo: 1993 vs 1997"
+  },
+  {
+   "value": 0.739579,
+   "what": "ratio Togo: 1993 / 1997"
+  },
+  {
+   "value": 1.35212,
+   "what": "ratio Togo: 1997 / 1993"
+  },
+  {
+   "value": 537.0,
+   "what": "difference Togo: 1993 vs 1998"
+  },
+  {
+   "value": 0.77625,
+   "what": "ratio Togo: 1993 / 1998"
+  },
+  {
+   "value": 1.288245,
+   "what": "ratio Togo: 1998 / 1993"
+  },
+  {
+   "value": 536.0,
+   "what": "difference Togo: 1993 vs 1999"
+  },
+  {
+   "value": 0.776574,
+   "what": "ratio Togo: 1993 / 1999"
+  },
+  {
+   "value": 1.287708,
+   "what": "ratio Togo: 1999 / 1993"
+  },
+  {
+   "value": 459.0,
+   "what": "difference Togo: 1993 vs 2000"
+  },
+  {
+   "value": 0.802326,
+   "what": "ratio Togo: 1993 / 2000"
+  },
+  {
+   "value": 1.246377,
+   "what": "ratio Togo: 2000 / 1993"
+  },
+  {
+   "value": 52.0,
+   "what": "difference Togo: 1994 vs 1995"
+  },
+  {
+   "value": 0.976201,
+   "what": "ratio Togo: 1994 / 1995"
+  },
+  {
+   "value": 1.024379,
+   "what": "ratio Togo: 1995 / 1994"
+  },
+  {
+   "value": 145.0,
+   "what": "difference Togo: 1994 vs 1996"
+  },
+  {
+   "value": 0.936348,
+   "what": "ratio Togo: 1994 / 1996"
+  },
+  {
+   "value": 1.067979,
+   "what": "ratio Togo: 1996 / 1994"
+  },
+  {
+   "value": 386.0,
+   "what": "difference Togo: 1994 vs 1997"
+  },
+  {
+   "value": 0.846765,
+   "what": "ratio Togo: 1994 / 1997"
+  },
+  {
+   "value": 1.180966,
+   "what": "ratio Togo: 1997 / 1994"
+  },
+  {
+   "value": 267.0,
+   "what": "difference Togo: 1994 vs 1998"
+  },
+  {
+   "value": 0.88875,
+   "what": "ratio Togo: 1994 / 1998"
+  },
+  {
+   "value": 1.125176,
+   "what": "ratio Togo: 1998 / 1994"
+  },
+  {
+   "value": 266.0,
+   "what": "difference Togo: 1994 vs 1999"
+  },
+  {
+   "value": 0.88912,
+   "what": "ratio Togo: 1994 / 1999"
+  },
+  {
+   "value": 1.124707,
+   "what": "ratio Togo: 1999 / 1994"
+  },
+  {
+   "value": 189.0,
+   "what": "difference Togo: 1994 vs 2000"
+  },
+  {
+   "value": 0.918605,
+   "what": "ratio Togo: 1994 / 2000"
+  },
+  {
+   "value": 1.088608,
+   "what": "ratio Togo: 2000 / 1994"
+  },
+  {
+   "value": 93.0,
+   "what": "difference Togo: 1995 vs 1996"
+  },
+  {
+   "value": 0.959175,
+   "what": "ratio Togo: 1995 / 1996"
+  },
+  {
+   "value": 1.042563,
+   "what": "ratio Togo: 1996 / 1995"
+  },
+  {
+   "value": 334.0,
+   "what": "difference Togo: 1995 vs 1997"
+  },
+  {
+   "value": 0.867408,
+   "what": "ratio Togo: 1995 / 1997"
+  },
+  {
+   "value": 1.15286,
+   "what": "ratio Togo: 1997 / 1995"
+  },
+  {
+   "value": 215.0,
+   "what": "difference Togo: 1995 vs 1998"
+  },
+  {
+   "value": 0.910417,
+   "what": "ratio Togo: 1995 / 1998"
+  },
+  {
+   "value": 1.098398,
+   "what": "ratio Togo: 1998 / 1995"
+  },
+  {
+   "value": 214.0,
+   "what": "difference Togo: 1995 vs 1999"
+  },
+  {
+   "value": 0.910796,
+   "what": "ratio Togo: 1995 / 1999"
+  },
+  {
+   "value": 1.097941,
+   "what": "ratio Togo: 1999 / 1995"
+  },
+  {
+   "value": 137.0,
+   "what": "difference Togo: 1995 vs 2000"
+  },
+  {
+   "value": 0.940999,
+   "what": "ratio Togo: 1995 / 2000"
+  },
+  {
+   "value": 1.0627,
+   "what": "ratio Togo: 2000 / 1995"
+  },
+  {
+   "value": 241.0,
+   "what": "difference Togo: 1996 vs 1997"
+  },
+  {
+   "value": 0.904327,
+   "what": "ratio Togo: 1996 / 1997"
+  },
+  {
+   "value": 1.105795,
+   "what": "ratio Togo: 1997 / 1996"
+  },
+  {
+   "value": 122.0,
+   "what": "difference Togo: 1996 vs 1998"
+  },
+  {
+   "value": 0.949167,
+   "what": "ratio Togo: 1996 / 1998"
+  },
+  {
+   "value": 1.053556,
+   "what": "ratio Togo: 1998 / 1996"
+  },
+  {
+   "value": 121.0,
+   "what": "difference Togo: 1996 vs 1999"
+  },
+  {
+   "value": 0.949562,
+   "what": "ratio Togo: 1996 / 1999"
+  },
+  {
+   "value": 1.053117,
+   "what": "ratio Togo: 1999 / 1996"
+  },
+  {
+   "value": 44.0,
+   "what": "difference Togo: 1996 vs 2000"
+  },
+  {
+   "value": 0.981051,
+   "what": "ratio Togo: 1996 / 2000"
+  },
+  {
+   "value": 1.019315,
+   "what": "ratio Togo: 2000 / 1996"
+  },
+  {
+   "value": 119.0,
+   "what": "difference Togo: 1997 vs 1998"
+  },
+  {
+   "value": 1.049583,
+   "what": "ratio Togo: 1997 / 1998"
+  },
+  {
+   "value": 0.952759,
+   "what": "ratio Togo: 1998 / 1997"
+  },
+  {
+   "value": 120.0,
+   "what": "difference Togo: 1997 vs 1999"
+  },
+  {
+   "value": 1.050021,
+   "what": "ratio Togo: 1997 / 1999"
+  },
+  {
+   "value": 0.952362,
+   "what": "ratio Togo: 1999 / 1997"
+  },
+  {
+   "value": 197.0,
+   "what": "difference Togo: 1997 vs 2000"
+  },
+  {
+   "value": 1.084841,
+   "what": "ratio Togo: 1997 / 2000"
+  },
+  {
+   "value": 0.921794,
+   "what": "ratio Togo: 2000 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Togo: 1998 vs 1999"
+  },
+  {
+   "value": 1.000417,
+   "what": "ratio Togo: 1998 / 1999"
+  },
+  {
+   "value": 0.999583,
+   "what": "ratio Togo: 1999 / 1998"
+  },
+  {
+   "value": 78.0,
+   "what": "difference Togo: 1998 vs 2000"
+  },
+  {
+   "value": 1.033592,
+   "what": "ratio Togo: 1998 / 2000"
+  },
+  {
+   "value": 0.9675,
+   "what": "ratio Togo: 2000 / 1998"
+  },
+  {
+   "value": 77.0,
+   "what": "difference Togo: 1999 vs 2000"
+  },
+  {
+   "value": 1.033161,
+   "what": "ratio Togo: 1999 / 2000"
+  },
+  {
+   "value": 0.967903,
+   "what": "ratio Togo: 2000 / 1999"
+  },
+  {
+   "value": 5798.0,
+   "what": "difference at 1991: Congo vs Ghana"
+  },
+  {
+   "value": 5299.0,
+   "what": "difference at 1991: Congo vs Papua New Guinea"
+  },
+  {
+   "value": 6334.0,
+   "what": "difference at 1991: Congo vs Togo"
+  },
+  {
+   "value": 499.0,
+   "what": "difference at 1991: Ghana vs Papua New Guinea"
+  },
+  {
+   "value": 536.0,
+   "what": "difference at 1991: Ghana vs Togo"
+  },
+  {
+   "value": 1035.0,
+   "what": "difference at 1991: Papua New Guinea vs Togo"
+  },
+  {
+   "value": 5739.0,
+   "what": "difference at 1992: Congo vs Ghana"
+  },
+  {
+   "value": 4946.0,
+   "what": "difference at 1992: Congo vs Papua New Guinea"
+  },
+  {
+   "value": 6468.0,
+   "what": "difference at 1992: Congo vs Togo"
+  },
+  {
+   "value": 793.0,
+   "what": "difference at 1992: Ghana vs Papua New Guinea"
+  },
+  {
+   "value": 729.0,
+   "what": "difference at 1992: Ghana vs Togo"
+  },
+  {
+   "value": 1522.0,
+   "what": "difference at 1992: Papua New Guinea vs Togo"
+  },
+  {
+   "value": 5339.0,
+   "what": "difference at 1993: Congo vs Ghana"
+  },
+  {
+   "value": 4096.0,
+   "what": "difference at 1993: Congo vs Papua New Guinea"
+  },
+  {
+   "value": 6440.0,
+   "what": "difference at 1993: Congo vs Togo"
+  },
+  {
+   "value": 1243.0,
+   "what": "difference at 1993: Ghana vs Papua New Guinea"
+  },
+  {
+   "value": 1101.0,
+   "what": "difference at 1993: Ghana vs Togo"
+  },
+  {
+   "value": 2344.0,
+   "what": "difference at 1993: Papua New Guinea vs Togo"
+  },
+  {
+   "value": 4629.0,
+   "what": "difference at 1994: Congo vs Ghana"
+  },
+  {
+   "value": 3320.0,
+   "what": "difference at 1994: Congo vs Papua New Guinea"
+  },
+  {
+   "value": 5485.0,
+   "what": "difference at 1994: Congo vs Togo"
+  },
+  {
+   "value": 1309.0,
+   "what": "difference at 1994: Ghana vs Papua New Guinea"
+  },
+  {
+   "value": 856.0,
+   "what": "difference at 1994: Ghana vs Togo"
+  },
+  {
+   "value": 2165.0,
+   "what": "difference at 1994: Papua New Guinea vs Togo"
+  },
+  {
+   "value": 4661.0,
+   "what": "difference at 1995: Congo vs Ghana"
+  },
+  {
+   "value": 3692.0,
+   "what": "difference at 1995: Congo vs Papua New Guinea"
+  },
+  {
+   "value": 5516.0,
+   "what": "difference at 1995: Congo vs Togo"
+  },
+  {
+   "value": 969.0,
+   "what": "difference at 1995: Ghana vs Papua New Guinea"
+  },
+  {
+   "value": 855.0,
+   "what": "difference at 1995: Ghana vs Togo"
+  },
+  {
+   "value": 1824.0,
+   "what": "difference at 1995: Papua New Guinea vs Togo"
+  },
+  {
+   "value": 4706.0,
+   "what": "difference at 1996: Congo vs Ghana"
+  },
+  {
+   "value": 3644.0,
+   "what": "difference at 1996: Congo vs Papua New Guinea"
+  },
+  {
+   "value": 5534.0,
+   "what": "difference at 1996: Congo vs Togo"
+  },
+  {
+   "value": 1062.0,
+   "what": "difference at 1996: Ghana vs Papua New Guinea"
+  },
+  {
+   "value": 828.0,
+   "what": "difference at 1996: Ghana vs Togo"
+  },
+  {
+   "value": 1890.0,
+   "what": "difference at 1996: Papua New Guinea vs Togo"
+  },
+  {
+   "value": 4439.0,
+   "what": "difference at 1997: Congo vs Ghana"
+  },
+  {
+   "value": 3734.0,
+   "what": "difference at 1997: Congo vs Papua New Guinea"
+  },
+  {
+   "value": 5080.0,
+   "what": "difference at 1997: Congo vs Togo"
+  },
+  {
+   "value": 705.0,
+   "what": "difference at 1997: Ghana vs Papua New Guinea"
+  },
+  {
+   "value": 641.0,
+   "what": "difference at 1997: Ghana vs Togo"
+  },
+  {
+   "value": 1346.0,
+   "what": "difference at 1997: Papua New Guinea vs Togo"
+  },
+  {
+   "value": 4483.0,
+   "what": "difference at 1998: Congo vs Ghana"
+  },
+  {
+   "value": 4121.0,
+   "what": "difference at 1998: Congo vs Papua New Guinea"
+  },
+  {
+   "value": 5312.0,
+   "what": "difference at 1998: Congo vs Togo"
+  },
+  {
+   "value": 362.0,
+   "what": "difference at 1998: Ghana vs Papua New Guinea"
+  },
+  {
+   "value": 829.0,
+   "what": "difference at 1998: Ghana vs Togo"
+  },
+  {
+   "value": 1191.0,
+   "what": "difference at 1998: Papua New Guinea vs Togo"
+  },
+  {
+   "value": 4022.0,
+   "what": "difference at 1999: Congo vs Ghana"
+  },
+  {
+   "value": 3780.0,
+   "what": "difference at 1999: Congo vs Papua New Guinea"
+  },
+  {
+   "value": 4913.0,
+   "what": "difference at 1999: Congo vs Togo"
+  },
+  {
+   "value": 242.0,
+   "what": "difference at 1999: Ghana vs Papua New Guinea"
+  },
+  {
+   "value": 891.0,
+   "what": "difference at 1999: Ghana vs Togo"
+  },
+  {
+   "value": 1133.0,
+   "what": "difference at 1999: Papua New Guinea vs Togo"
+  },
+  {
+   "value": 4244.0,
+   "what": "difference at 2000: Congo vs Ghana"
+  },
+  {
+   "value": 4244.0,
+   "what": "difference at 2000: Congo vs Papua New Guinea"
+  },
+  {
+   "value": 5249.0,
+   "what": "difference at 2000: Congo vs Togo"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2000: Ghana vs Papua New Guinea"
+  },
+  {
+   "value": 1005.0,
+   "what": "difference at 2000: Ghana vs Togo"
+  },
+  {
+   "value": 1005.0,
+   "what": "difference at 2000: Papua New Guinea vs Togo"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1991",
+   "1992",
+   "1993",
+   "1994",
+   "1995",
+   "1996",
+   "1997",
+   "1998",
+   "1999",
+   "2000"
+  ],
+  "series": [
+   "Congo",
+   "Ghana",
+   "Papua New Guinea",
+   "Togo"
+  ]
+ }
+}

@@ -1,0 +1,802 @@
+{
+ "id": "c026",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "million tonnes",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Annual CO2 emissions by country, 1998 to 2013",
+ "x_label": "Country",
+ "y_label": "Annual CO2 emissions (million tonnes)",
+ "values": [
+  {
+   "x": "Democratic Republic of Congo",
+   "series": "1998",
+   "value": 2.8
+  },
+  {
+   "x": "Democratic Republic of Congo",
+   "series": "2003",
+   "value": 2.1
+  },
+  {
+   "x": "Democratic Republic of Congo",
+   "series": "2008",
+   "value": 2.7
+  },
+  {
+   "x": "Democratic Republic of Congo",
+   "series": "2013",
+   "value": 3.8
+  },
+  {
+   "x": "Iraq",
+   "series": "1998",
+   "value": 81.7
+  },
+  {
+   "x": "Iraq",
+   "series": "2003",
+   "value": 102.1
+  },
+  {
+   "x": "Iraq",
+   "series": "2008",
+   "value": 94.5
+  },
+  {
+   "x": "Iraq",
+   "series": "2013",
+   "value": 157.9
+  },
+  {
+   "x": "Venezuela",
+   "series": "1998",
+   "value": 138.7
+  },
+  {
+   "x": "Venezuela",
+   "series": "2003",
+   "value": 153.2
+  },
+  {
+   "x": "Venezuela",
+   "series": "2008",
+   "value": 153.4
+  },
+  {
+   "x": "Venezuela",
+   "series": "2013",
+   "value": 213.7
+  }
+ ],
+ "series": {
+  "Democratic Republic of Congo": {
+   "first": {
+    "at": "1998",
+    "value": 2.8
+   },
+   "last": {
+    "at": "2013",
+    "value": 3.8
+   },
+   "change": 1.0,
+   "direction": "up",
+   "pct_change": 35.714285714285715,
+   "max": {
+    "at": "2013",
+    "value": 3.8
+   },
+   "min": {
+    "at": "2003",
+    "value": 2.1
+   },
+   "mean": 2.85,
+   "largest_step": {
+    "from": "2008",
+    "to": "2013",
+    "change": 1.0999999999999996
+   },
+   "steps": [
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": -0.6999999999999997,
+     "direction": "down"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 0.6000000000000001,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 1.0999999999999996,
+     "direction": "up"
+    }
+   ]
+  },
+  "Iraq": {
+   "first": {
+    "at": "1998",
+    "value": 81.7
+   },
+   "last": {
+    "at": "2013",
+    "value": 157.9
+   },
+   "change": 76.2,
+   "direction": "up",
+   "pct_change": 93.26805385556915,
+   "max": {
+    "at": "2013",
+    "value": 157.9
+   },
+   "min": {
+    "at": "1998",
+    "value": 81.7
+   },
+   "mean": 109.05,
+   "largest_step": {
+    "from": "2008",
+    "to": "2013",
+    "change": 63.400000000000006
+   },
+   "steps": [
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 20.39999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": -7.599999999999994,
+     "direction": "down"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 63.400000000000006,
+     "direction": "up"
+    }
+   ]
+  },
+  "Venezuela": {
+   "first": {
+    "at": "1998",
+    "value": 138.7
+   },
+   "last": {
+    "at": "2013",
+    "value": 213.7
+   },
+   "change": 75.0,
+   "direction": "up",
+   "pct_change": 54.07354001441962,
+   "max": {
+    "at": "2013",
+    "value": 213.7
+   },
+   "min": {
+    "at": "1998",
+    "value": 138.7
+   },
+   "mean": 164.75,
+   "largest_step": {
+    "from": "2008",
+    "to": "2013",
+    "change": 60.29999999999998
+   },
+   "steps": [
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 14.5,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 0.20000000000001705,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 60.29999999999998,
+     "direction": "up"
+    }
+   ]
+  },
+  "1998": {
+   "max": {
+    "at": "Venezuela",
+    "value": 138.7
+   },
+   "min": {
+    "at": "Democratic Republic of Congo",
+    "value": 2.8
+   },
+   "mean": 74.39999999999999
+  },
+  "2003": {
+   "max": {
+    "at": "Venezuela",
+    "value": 153.2
+   },
+   "min": {
+    "at": "Democratic Republic of Congo",
+    "value": 2.1
+   },
+   "mean": 85.8
+  },
+  "2008": {
+   "max": {
+    "at": "Venezuela",
+    "value": 153.4
+   },
+   "min": {
+    "at": "Democratic Republic of Congo",
+    "value": 2.7
+   },
+   "mean": 83.53333333333333
+  },
+  "2013": {
+   "max": {
+    "at": "Venezuela",
+    "value": 213.7
+   },
+   "min": {
+    "at": "Democratic Republic of Congo",
+    "value": 3.8
+   },
+   "mean": 125.13333333333333
+  }
+ },
+ "categories": {
+  "Democratic Republic of Congo": {
+   "max": {
+    "series": "2013",
+    "value": 3.8
+   },
+   "min": {
+    "series": "2003",
+    "value": 2.1
+   }
+  },
+  "Iraq": {
+   "max": {
+    "series": "2013",
+    "value": 157.9
+   },
+   "min": {
+    "series": "1998",
+    "value": 81.7
+   }
+  },
+  "Venezuela": {
+   "max": {
+    "series": "2013",
+    "value": 213.7
+   },
+   "min": {
+    "series": "1998",
+    "value": 138.7
+   }
+  }
+ },
+ "ranks": {
+  "1998": [
+   "Venezuela",
+   "Iraq",
+   "Democratic Republic of Congo"
+  ],
+  "2003": [
+   "Venezuela",
+   "Iraq",
+   "Democratic Republic of Congo"
+  ],
+  "2008": [
+   "Venezuela",
+   "Iraq",
+   "Democratic Republic of Congo"
+  ],
+  "2013": [
+   "Venezuela",
+   "Iraq",
+   "Democratic Republic of Congo"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Venezuela",
+   "series": "2013",
+   "value": 213.7
+  },
+  "min": {
+   "x": "Democratic Republic of Congo",
+   "series": "2003",
+   "value": 2.1
+  }
+ },
+ "numbers": [
+  {
+   "value": 2.8,
+   "what": "value 1998 at Democratic Republic of Congo"
+  },
+  {
+   "value": 2.1,
+   "what": "value 2003 at Democratic Republic of Congo"
+  },
+  {
+   "value": 2.7,
+   "what": "value 2008 at Democratic Republic of Congo"
+  },
+  {
+   "value": 3.8,
+   "what": "value 2013 at Democratic Republic of Congo"
+  },
+  {
+   "value": 81.7,
+   "what": "value 1998 at Iraq"
+  },
+  {
+   "value": 102.1,
+   "what": "value 2003 at Iraq"
+  },
+  {
+   "value": 94.5,
+   "what": "value 2008 at Iraq"
+  },
+  {
+   "value": 157.9,
+   "what": "value 2013 at Iraq"
+  },
+  {
+   "value": 138.7,
+   "what": "value 1998 at Venezuela"
+  },
+  {
+   "value": 153.2,
+   "what": "value 2003 at Venezuela"
+  },
+  {
+   "value": 153.4,
+   "what": "value 2008 at Venezuela"
+  },
+  {
+   "value": 213.7,
+   "what": "value 2013 at Venezuela"
+  },
+  {
+   "value": 1.0,
+   "what": "change Democratic Republic of Congo 1998 to 2013"
+  },
+  {
+   "value": 2.85,
+   "what": "mean Democratic Republic of Congo"
+  },
+  {
+   "value": 35.714286,
+   "what": "percent change Democratic Republic of Congo"
+  },
+  {
+   "value": 0.7,
+   "what": "change Democratic Republic of Congo 1998 to 2003"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Democratic Republic of Congo 1998 to 2003"
+  },
+  {
+   "value": 0.1,
+   "what": "change Democratic Republic of Congo 1998 to 2008"
+  },
+  {
+   "value": 3.571429,
+   "what": "percent change Democratic Republic of Congo 1998 to 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "change Democratic Republic of Congo 1998 to 2013"
+  },
+  {
+   "value": 35.714286,
+   "what": "percent change Democratic Republic of Congo 1998 to 2013"
+  },
+  {
+   "value": 0.6,
+   "what": "change Democratic Republic of Congo 2003 to 2008"
+  },
+  {
+   "value": 28.571429,
+   "what": "percent change Democratic Republic of Congo 2003 to 2008"
+  },
+  {
+   "value": 1.7,
+   "what": "change Democratic Republic of Congo 2003 to 2013"
+  },
+  {
+   "value": 80.952381,
+   "what": "percent change Democratic Republic of Congo 2003 to 2013"
+  },
+  {
+   "value": 1.1,
+   "what": "change Democratic Republic of Congo 2008 to 2013"
+  },
+  {
+   "value": 40.740741,
+   "what": "percent change Democratic Republic of Congo 2008 to 2013"
+  },
+  {
+   "value": 76.2,
+   "what": "change Iraq 1998 to 2013"
+  },
+  {
+   "value": 109.05,
+   "what": "mean Iraq"
+  },
+  {
+   "value": 93.268054,
+   "what": "percent change Iraq"
+  },
+  {
+   "value": 20.4,
+   "what": "change Iraq 1998 to 2003"
+  },
+  {
+   "value": 24.9694,
+   "what": "percent change Iraq 1998 to 2003"
+  },
+  {
+   "value": 12.8,
+   "what": "change Iraq 1998 to 2008"
+  },
+  {
+   "value": 15.667075,
+   "what": "percent change Iraq 1998 to 2008"
+  },
+  {
+   "value": 76.2,
+   "what": "change Iraq 1998 to 2013"
+  },
+  {
+   "value": 93.268054,
+   "what": "percent change Iraq 1998 to 2013"
+  },
+  {
+   "value": 7.6,
+   "what": "change Iraq 2003 to 2008"
+  },
+  {
+   "value": 7.443683,
+   "what": "percent change Iraq 2003 to 2008"
+  },
+  {
+   "value": 55.8,
+   "what": "change Iraq 2003 to 2013"
+  },
+  {
+   "value": 54.652302,
+   "what": "percent change Iraq 2003 to 2013"
+  },
+  {
+   "value": 63.4,
+   "what": "change Iraq 2008 to 2013"
+  },
+  {
+   "value": 67.089947,
+   "what": "percent change Iraq 2008 to 2013"
+  },
+  {
+   "value": 75.0,
+   "what": "change Venezuela 1998 to 2013"
+  },
+  {
+   "value": 164.75,
+   "what": "mean Venezuela"
+  },
+  {
+   "value": 54.07354,
+   "what": "percent change Venezuela"
+  },
+  {
+   "value": 14.5,
+   "what": "change Venezuela 1998 to 2003"
+  },
+  {
+   "value": 10.454218,
+   "what": "percent change Venezuela 1998 to 2003"
+  },
+  {
+   "value": 14.7,
+   "what": "change Venezuela 1998 to 2008"
+  },
+  {
+   "value": 10.598414,
+   "what": "percent change Venezuela 1998 to 2008"
+  },
+  {
+   "value": 75.0,
+   "what": "change Venezuela 1998 to 2013"
+  },
+  {
+   "value": 54.07354,
+   "what": "percent change Venezuela 1998 to 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "change Venezuela 2003 to 2008"
+  },
+  {
+   "value": 0.130548,
+   "what": "percent change Venezuela 2003 to 2008"
+  },
+  {
+   "value": 60.5,
+   "what": "change Venezuela 2003 to 2013"
+  },
+  {
+   "value": 39.490862,
+   "what": "percent change Venezuela 2003 to 2013"
+  },
+  {
+   "value": 60.3,
+   "what": "change Venezuela 2008 to 2013"
+  },
+  {
+   "value": 39.308996,
+   "what": "percent change Venezuela 2008 to 2013"
+  },
+  {
+   "value": 74.4,
+   "what": "mean 1998"
+  },
+  {
+   "value": 78.9,
+   "what": "difference 1998: Democratic Republic of Congo vs Iraq"
+  },
+  {
+   "value": 0.034272,
+   "what": "ratio 1998: Democratic Republic of Congo / Iraq"
+  },
+  {
+   "value": 29.178571,
+   "what": "ratio 1998: Iraq / Democratic Republic of Congo"
+  },
+  {
+   "value": 135.9,
+   "what": "difference 1998: Democratic Republic of Congo vs Venezuela"
+  },
+  {
+   "value": 0.020187,
+   "what": "ratio 1998: Democratic Republic of Congo / Venezuela"
+  },
+  {
+   "value": 49.535714,
+   "what": "ratio 1998: Venezuela / Democratic Republic of Congo"
+  },
+  {
+   "value": 57.0,
+   "what": "difference 1998: Iraq vs Venezuela"
+  },
+  {
+   "value": 0.589041,
+   "what": "ratio 1998: Iraq / Venezuela"
+  },
+  {
+   "value": 1.697674,
+   "what": "ratio 1998: Venezuela / Iraq"
+  },
+  {
+   "value": 85.8,
+   "what": "mean 2003"
+  },
+  {
+   "value": 100.0,
+   "what": "difference 2003: Democratic Republic of Congo vs Iraq"
+  },
+  {
+   "value": 0.020568,
+   "what": "ratio 2003: Democratic Republic of Congo / Iraq"
+  },
+  {
+   "value": 48.619048,
+   "what": "ratio 2003: Iraq / Democratic Republic of Congo"
+  },
+  {
+   "value": 151.1,
+   "what": "difference 2003: Democratic Republic of Congo vs Venezuela"
+  },
+  {
+   "value": 0.013708,
+   "what": "ratio 2003: Democratic Republic of Congo / Venezuela"
+  },
+  {
+   "value": 72.952381,
+   "what": "ratio 2003: Venezuela / Democratic Republic of Congo"
+  },
+  {
+   "value": 51.1,
+   "what": "difference 2003: Iraq vs Venezuela"
+  },
+  {
+   "value": 0.666449,
+   "what": "ratio 2003: Iraq / Venezuela"
+  },
+  {
+   "value": 1.50049,
+   "what": "ratio 2003: Venezuela / Iraq"
+  },
+  {
+   "value": 83.533333,
+   "what": "mean 2008"
+  },
+  {
+   "value": 91.8,
+   "what": "difference 2008: Democratic Republic of Congo vs Iraq"
+  },
+  {
+   "value": 0.028571,
+   "what": "ratio 2008: Democratic Republic of Congo / Iraq"
+  },
+  {
+   "value": 35.0,
+   "what": "ratio 2008: Iraq / Democratic Republic of Congo"
+  },
+  {
+   "value": 150.7,
+   "what": "difference 2008: Democratic Republic of Congo vs Venezuela"
+  },
+  {
+   "value": 0.017601,
+   "what": "ratio 2008: Democratic Republic of Congo / Venezuela"
+  },
+  {
+   "value": 56.814815,
+   "what": "ratio 2008: Venezuela / Democratic Republic of Congo"
+  },
+  {
+   "value": 58.9,
+   "what": "difference 2008: Iraq vs Venezuela"
+  },
+  {
+   "value": 0.616037,
+   "what": "ratio 2008: Iraq / Venezuela"
+  },
+  {
+   "value": 1.62328,
+   "what": "ratio 2008: Venezuela / Iraq"
+  },
+  {
+   "value": 125.133333,
+   "what": "mean 2013"
+  },
+  {
+   "value": 154.1,
+   "what": "difference 2013: Democratic Republic of Congo vs Iraq"
+  },
+  {
+   "value": 0.024066,
+   "what": "ratio 2013: Democratic Republic of Congo / Iraq"
+  },
+  {
+   "value": 41.552632,
+   "what": "ratio 2013: Iraq / Democratic Republic of Congo"
+  },
+  {
+   "value": 209.9,
+   "what": "difference 2013: Democratic Republic of Congo vs Venezuela"
+  },
+  {
+   "value": 0.017782,
+   "what": "ratio 2013: Democratic Republic of Congo / Venezuela"
+  },
+  {
+   "value": 56.236842,
+   "what": "ratio 2013: Venezuela / Democratic Republic of Congo"
+  },
+  {
+   "value": 55.8,
+   "what": "difference 2013: Iraq vs Venezuela"
+  },
+  {
+   "value": 0.738886,
+   "what": "ratio 2013: Iraq / Venezuela"
+  },
+  {
+   "value": 1.353388,
+   "what": "ratio 2013: Venezuela / Iraq"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at Democratic Republic of Congo: 1998 vs 2003"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Democratic Republic of Congo: 1998 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "difference at Democratic Republic of Congo: 1998 vs 2013"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at Democratic Republic of Congo: 2003 vs 2008"
+  },
+  {
+   "value": 1.7,
+   "what": "difference at Democratic Republic of Congo: 2003 vs 2013"
+  },
+  {
+   "value": 1.1,
+   "what": "difference at Democratic Republic of Congo: 2008 vs 2013"
+  },
+  {
+   "value": 20.4,
+   "what": "difference at Iraq: 1998 vs 2003"
+  },
+  {
+   "value": 12.8,
+   "what": "difference at Iraq: 1998 vs 2008"
+  },
+  {
+   "value": 76.2,
+   "what": "difference at Iraq: 1998 vs 2013"
+  },
+  {
+   "value": 7.6,
+   "what": "difference at Iraq: 2003 vs 2008"
+  },
+  {
+   "value": 55.8,
+   "what": "difference at Iraq: 2003 vs 2013"
+  },
+  {
+   "value": 63.4,
+   "what": "difference at Iraq: 2008 vs 2013"
+  },
+  {
+   "value": 14.5,
+   "what": "difference at Venezuela: 1998 vs 2003"
+  },
+  {
+   "value": 14.7,
+   "what": "difference at Venezuela: 1998 vs 2008"
+  },
+  {
+   "value": 75.0,
+   "what": "difference at Venezuela: 1998 vs 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Venezuela: 2003 vs 2008"
+  },
+  {
+   "value": 60.5,
+   "what": "difference at Venezuela: 2003 vs 2013"
+  },
+  {
+   "value": 60.3,
+   "what": "difference at Venezuela: 2008 vs 2013"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Democratic Republic of Congo",
+   "Iraq",
+   "Venezuela"
+  ],
+  "series": [
+   "1998",
+   "2003",
+   "2008",
+   "2013"
+  ]
+ }
+}

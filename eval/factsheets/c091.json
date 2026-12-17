@@ -1,0 +1,1104 @@
+{
+ "id": "c091",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Median age by country, 1996 to 2006",
+ "x_label": "Country",
+ "y_label": "Median age (years)",
+ "values": [
+  {
+   "x": "Iran",
+   "series": "1996",
+   "value": 17.9
+  },
+  {
+   "x": "Iran",
+   "series": "2001",
+   "value": 20.8
+  },
+  {
+   "x": "Iran",
+   "series": "2006",
+   "value": 23.8
+  },
+  {
+   "x": "Jamaica",
+   "series": "1996",
+   "value": 21.5
+  },
+  {
+   "x": "Jamaica",
+   "series": "2001",
+   "value": 22.5
+  },
+  {
+   "x": "Jamaica",
+   "series": "2006",
+   "value": 23.9
+  },
+  {
+   "x": "Nepal",
+   "series": "1996",
+   "value": 18.1
+  },
+  {
+   "x": "Nepal",
+   "series": "2001",
+   "value": 18.3
+  },
+  {
+   "x": "Nepal",
+   "series": "2006",
+   "value": 19.2
+  },
+  {
+   "x": "Nigeria",
+   "series": "1996",
+   "value": 16.5
+  },
+  {
+   "x": "Nigeria",
+   "series": "2001",
+   "value": 16.9
+  },
+  {
+   "x": "Nigeria",
+   "series": "2006",
+   "value": 16.8
+  },
+  {
+   "x": "Sudan",
+   "series": "1996",
+   "value": 15.6
+  },
+  {
+   "x": "Sudan",
+   "series": "2001",
+   "value": 15.9
+  },
+  {
+   "x": "Sudan",
+   "series": "2006",
+   "value": 16.1
+  }
+ ],
+ "series": {
+  "Iran": {
+   "first": {
+    "at": "1996",
+    "value": 17.9
+   },
+   "last": {
+    "at": "2006",
+    "value": 23.8
+   },
+   "change": 5.900000000000002,
+   "direction": "up",
+   "pct_change": 32.96089385474862,
+   "max": {
+    "at": "2006",
+    "value": 23.8
+   },
+   "min": {
+    "at": "1996",
+    "value": 17.9
+   },
+   "mean": 20.833333333333332,
+   "largest_step": {
+    "from": "2001",
+    "to": "2006",
+    "change": 3.0
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 2.900000000000002,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 3.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Jamaica": {
+   "first": {
+    "at": "1996",
+    "value": 21.5
+   },
+   "last": {
+    "at": "2006",
+    "value": 23.9
+   },
+   "change": 2.3999999999999986,
+   "direction": "up",
+   "pct_change": 11.162790697674412,
+   "max": {
+    "at": "2006",
+    "value": 23.9
+   },
+   "min": {
+    "at": "1996",
+    "value": 21.5
+   },
+   "mean": 22.633333333333336,
+   "largest_step": {
+    "from": "2001",
+    "to": "2006",
+    "change": 1.3999999999999986
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 1.0,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 1.3999999999999986,
+     "direction": "up"
+    }
+   ]
+  },
+  "Nepal": {
+   "first": {
+    "at": "1996",
+    "value": 18.1
+   },
+   "last": {
+    "at": "2006",
+    "value": 19.2
+   },
+   "change": 1.0999999999999979,
+   "direction": "up",
+   "pct_change": 6.07734806629833,
+   "max": {
+    "at": "2006",
+    "value": 19.2
+   },
+   "min": {
+    "at": "1996",
+    "value": 18.1
+   },
+   "mean": 18.533333333333335,
+   "largest_step": {
+    "from": "2001",
+    "to": "2006",
+    "change": 0.8999999999999986
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 0.1999999999999993,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.8999999999999986,
+     "direction": "up"
+    }
+   ]
+  },
+  "Nigeria": {
+   "first": {
+    "at": "1996",
+    "value": 16.5
+   },
+   "last": {
+    "at": "2006",
+    "value": 16.8
+   },
+   "change": 0.3000000000000007,
+   "direction": "up",
+   "pct_change": 1.8181818181818226,
+   "max": {
+    "at": "2001",
+    "value": 16.9
+   },
+   "min": {
+    "at": "1996",
+    "value": 16.5
+   },
+   "mean": 16.733333333333334,
+   "largest_step": {
+    "from": "1996",
+    "to": "2001",
+    "change": 0.3999999999999986
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 0.3999999999999986,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": -0.09999999999999787,
+     "direction": "down"
+    }
+   ]
+  },
+  "Sudan": {
+   "first": {
+    "at": "1996",
+    "value": 15.6
+   },
+   "last": {
+    "at": "2006",
+    "value": 16.1
+   },
+   "change": 0.5000000000000018,
+   "direction": "up",
+   "pct_change": 3.205128205128217,
+   "max": {
+    "at": "2006",
+    "value": 16.1
+   },
+   "min": {
+    "at": "1996",
+    "value": 15.6
+   },
+   "mean": 15.866666666666667,
+   "largest_step": {
+    "from": "1996",
+    "to": "2001",
+    "change": 0.3000000000000007
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 0.3000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.20000000000000107,
+     "direction": "up"
+    }
+   ]
+  },
+  "1996": {
+   "max": {
+    "at": "Jamaica",
+    "value": 21.5
+   },
+   "min": {
+    "at": "Sudan",
+    "value": 15.6
+   },
+   "mean": 17.919999999999998
+  },
+  "2001": {
+   "max": {
+    "at": "Jamaica",
+    "value": 22.5
+   },
+   "min": {
+    "at": "Sudan",
+    "value": 15.9
+   },
+   "mean": 18.880000000000003
+  },
+  "2006": {
+   "max": {
+    "at": "Jamaica",
+    "value": 23.9
+   },
+   "min": {
+    "at": "Sudan",
+    "value": 16.1
+   },
+   "mean": 19.96
+  }
+ },
+ "categories": {
+  "Iran": {
+   "max": {
+    "series": "2006",
+    "value": 23.8
+   },
+   "min": {
+    "series": "1996",
+    "value": 17.9
+   }
+  },
+  "Jamaica": {
+   "max": {
+    "series": "2006",
+    "value": 23.9
+   },
+   "min": {
+    "series": "1996",
+    "value": 21.5
+   }
+  },
+  "Nepal": {
+   "max": {
+    "series": "2006",
+    "value": 19.2
+   },
+   "min": {
+    "series": "1996",
+    "value": 18.1
+   }
+  },
+  "Nigeria": {
+   "max": {
+    "series": "2001",
+    "value": 16.9
+   },
+   "min": {
+    "series": "1996",
+    "value": 16.5
+   }
+  },
+  "Sudan": {
+   "max": {
+    "series": "2006",
+    "value": 16.1
+   },
+   "min": {
+    "series": "1996",
+    "value": 15.6
+   }
+  }
+ },
+ "ranks": {
+  "1996": [
+   "Jamaica",
+   "Nepal",
+   "Iran",
+   "Nigeria",
+   "Sudan"
+  ],
+  "2001": [
+   "Jamaica",
+   "Iran",
+   "Nepal",
+   "Nigeria",
+   "Sudan"
+  ],
+  "2006": [
+   "Jamaica",
+   "Iran",
+   "Nepal",
+   "Nigeria",
+   "Sudan"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Jamaica",
+   "series": "2006",
+   "value": 23.9
+  },
+  "min": {
+   "x": "Sudan",
+   "series": "1996",
+   "value": 15.6
+  }
+ },
+ "numbers": [
+  {
+   "value": 17.9,
+   "what": "value 1996 at Iran"
+  },
+  {
+   "value": 20.8,
+   "what": "value 2001 at Iran"
+  },
+  {
+   "value": 23.8,
+   "what": "value 2006 at Iran"
+  },
+  {
+   "value": 21.5,
+   "what": "value 1996 at Jamaica"
+  },
+  {
+   "value": 22.5,
+   "what": "value 2001 at Jamaica"
+  },
+  {
+   "value": 23.9,
+   "what": "value 2006 at Jamaica"
+  },
+  {
+   "value": 18.1,
+   "what": "value 1996 at Nepal"
+  },
+  {
+   "value": 18.3,
+   "what": "value 2001 at Nepal"
+  },
+  {
+   "value": 19.2,
+   "what": "value 2006 at Nepal"
+  },
+  {
+   "value": 16.5,
+   "what": "value 1996 at Nigeria"
+  },
+  {
+   "value": 16.9,
+   "what": "value 2001 at Nigeria"
+  },
+  {
+   "value": 16.8,
+   "what": "value 2006 at Nigeria"
+  },
+  {
+   "value": 15.6,
+   "what": "value 1996 at Sudan"
+  },
+  {
+   "value": 15.9,
+   "what": "value 2001 at Sudan"
+  },
+  {
+   "value": 16.1,
+   "what": "value 2006 at Sudan"
+  },
+  {
+   "value": 5.9,
+   "what": "change Iran 1996 to 2006"
+  },
+  {
+   "value": 20.833333,
+   "what": "mean Iran"
+  },
+  {
+   "value": 32.960894,
+   "what": "percent change Iran"
+  },
+  {
+   "value": 2.9,
+   "what": "change Iran 1996 to 2001"
+  },
+  {
+   "value": 16.201117,
+   "what": "percent change Iran 1996 to 2001"
+  },
+  {
+   "value": 5.9,
+   "what": "change Iran 1996 to 2006"
+  },
+  {
+   "value": 32.960894,
+   "what": "percent change Iran 1996 to 2006"
+  },
+  {
+   "value": 3.0,
+   "what": "change Iran 2001 to 2006"
+  },
+  {
+   "value": 14.423077,
+   "what": "percent change Iran 2001 to 2006"
+  },
+  {
+   "value": 2.4,
+   "what": "change Jamaica 1996 to 2006"
+  },
+  {
+   "value": 22.633333,
+   "what": "mean Jamaica"
+  },
+  {
+   "value": 11.162791,
+   "what": "percent change Jamaica"
+  },
+  {
+   "value": 1.0,
+   "what": "change Jamaica 1996 to 2001"
+  },
+  {
+   "value": 4.651163,
+   "what": "percent change Jamaica 1996 to 2001"
+  },
+  {
+   "value": 2.4,
+   "what": "change Jamaica 1996 to 2006"
+  },
+  {
+   "value": 11.162791,
+   "what": "percent change Jamaica 1996 to 2006"
+  },
+  {
+   "value": 1.4,
+   "what": "change Jamaica 2001 to 2006"
+  },
+  {
+   "value": 6.222222,
+   "what": "percent change Jamaica 2001 to 2006"
+  },
+  {
+   "value": 1.1,
+   "what": "change Nepal 1996 to 2006"
+  },
+  {
+   "value": 18.533333,
+   "what": "mean Nepal"
+  },
+  {
+   "value": 6.077348,
+   "what": "percent change Nepal"
+  },
+  {
+   "value": 0.2,
+   "what": "change Nepal 1996 to 2001"
+  },
+  {
+   "value": 1.104972,
+   "what": "percent change Nepal 1996 to 2001"
+  },
+  {
+   "value": 1.1,
+   "what": "change Nepal 1996 to 2006"
+  },
+  {
+   "value": 6.077348,
+   "what": "percent change Nepal 1996 to 2006"
+  },
+  {
+   "value": 0.9,
+   "what": "change Nepal 2001 to 2006"
+  },
+  {
+   "value": 4.918033,
+   "what": "percent change Nepal 2001 to 2006"
+  },
+  {
+   "value": 0.3,
+   "what": "change Nigeria 1996 to 2006"
+  },
+  {
+   "value": 16.733333,
+   "what": "mean Nigeria"
+  },
+  {
+   "value": 1.818182,
+   "what": "percent change Nigeria"
+  },
+  {
+   "value": 0.4,
+   "what": "change Nigeria 1996 to 2001"
+  },
+  {
+   "value": 2.424242,
+   "what": "percent change Nigeria 1996 to 2001"
+  },
+  {
+   "value": 0.3,
+   "what": "change Nigeria 1996 to 2006"
+  },
+  {
+   "value": 1.818182,
+   "what": "percent change Nigeria 1996 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Nigeria 2001 to 2006"
+  },
+  {
+   "value": 0.591716,
+   "what": "percent change Nigeria 2001 to 2006"
+  },
+  {
+   "value": 0.5,
+   "what": "change Sudan 1996 to 2006"
+  },
+  {
+   "value": 15.866667,
+   "what": "mean Sudan"
+  },
+  {
+   "value": 3.205128,
+   "what": "percent change Sudan"
+  },
+  {
+   "value": 0.3,
+   "what": "change Sudan 1996 to 2001"
+  },
+  {
+   "value": 1.923077,
+   "what": "percent change Sudan 1996 to 2001"
+  },
+  {
+   "value": 0.5,
+   "what": "change Sudan 1996 to 2006"
+  },
+  {
+   "value": 3.205128,
+   "what": "percent change Sudan 1996 to 2006"
+  },
+  {
+   "value": 0.2,
+   "what": "change Sudan 2001 to 2006"
+  },
+  {
+   "value": 1.257862,
+   "what": "percent change Sudan 2001 to 2006"
+  },
+  {
+   "value": 17.92,
+   "what": "mean 1996"
+  },
+  {
+   "value": 3.6,
+   "what": "difference 1996: Iran vs Jamaica"
+  },
+  {
+   "value": 0.832558,
+   "what": "ratio 1996: Iran / Jamaica"
+  },
+  {
+   "value": 1.201117,
+   "what": "ratio 1996: Jamaica / Iran"
+  },
+  {
+   "value": 0.2,
+   "what": "difference 1996: Iran vs Nepal"
+  },
+  {
+   "value": 0.98895,
+   "what": "ratio 1996: Iran / Nepal"
+  },
+  {
+   "value": 1.011173,
+   "what": "ratio 1996: Nepal / Iran"
+  },
+  {
+   "value": 1.4,
+   "what": "difference 1996: Iran vs Nigeria"
+  },
+  {
+   "value": 1.084848,
+   "what": "ratio 1996: Iran / Nigeria"
+  },
+  {
+   "value": 0.921788,
+   "what": "ratio 1996: Nigeria / Iran"
+  },
+  {
+   "value": 2.3,
+   "what": "difference 1996: Iran vs Sudan"
+  },
+  {
+   "value": 1.147436,
+   "what": "ratio 1996: Iran / Sudan"
+  },
+  {
+   "value": 0.871508,
+   "what": "ratio 1996: Sudan / Iran"
+  },
+  {
+   "value": 3.4,
+   "what": "difference 1996: Jamaica vs Nepal"
+  },
+  {
+   "value": 1.187845,
+   "what": "ratio 1996: Jamaica / Nepal"
+  },
+  {
+   "value": 0.84186,
+   "what": "ratio 1996: Nepal / Jamaica"
+  },
+  {
+   "value": 5.0,
+   "what": "difference 1996: Jamaica vs Nigeria"
+  },
+  {
+   "value": 1.30303,
+   "what": "ratio 1996: Jamaica / Nigeria"
+  },
+  {
+   "value": 0.767442,
+   "what": "ratio 1996: Nigeria / Jamaica"
+  },
+  {
+   "value": 5.9,
+   "what": "difference 1996: Jamaica vs Sudan"
+  },
+  {
+   "value": 1.378205,
+   "what": "ratio 1996: Jamaica / Sudan"
+  },
+  {
+   "value": 0.725581,
+   "what": "ratio 1996: Sudan / Jamaica"
+  },
+  {
+   "value": 1.6,
+   "what": "difference 1996: Nepal vs Nigeria"
+  },
+  {
+   "value": 1.09697,
+   "what": "ratio 1996: Nepal / Nigeria"
+  },
+  {
+   "value": 0.911602,
+   "what": "ratio 1996: Nigeria / Nepal"
+  },
+  {
+   "value": 2.5,
+   "what": "difference 1996: Nepal vs Sudan"
+  },
+  {
+   "value": 1.160256,
+   "what": "ratio 1996: Nepal / Sudan"
+  },
+  {
+   "value": 0.861878,
+   "what": "ratio 1996: Sudan / Nepal"
+  },
+  {
+   "value": 0.9,
+   "what": "difference 1996: Nigeria vs Sudan"
+  },
+  {
+   "value": 1.057692,
+   "what": "ratio 1996: Nigeria / Sudan"
+  },
+  {
+   "value": 0.945455,
+   "what": "ratio 1996: Sudan / Nigeria"
+  },
+  {
+   "value": 18.88,
+   "what": "mean 2001"
+  },
+  {
+   "value": 1.7,
+   "what": "difference 2001: Iran vs Jamaica"
+  },
+  {
+   "value": 0.924444,
+   "what": "ratio 2001: Iran / Jamaica"
+  },
+  {
+   "value": 1.081731,
+   "what": "ratio 2001: Jamaica / Iran"
+  },
+  {
+   "value": 2.5,
+   "what": "difference 2001: Iran vs Nepal"
+  },
+  {
+   "value": 1.136612,
+   "what": "ratio 2001: Iran / Nepal"
+  },
+  {
+   "value": 0.879808,
+   "what": "ratio 2001: Nepal / Iran"
+  },
+  {
+   "value": 3.9,
+   "what": "difference 2001: Iran vs Nigeria"
+  },
+  {
+   "value": 1.230769,
+   "what": "ratio 2001: Iran / Nigeria"
+  },
+  {
+   "value": 0.8125,
+   "what": "ratio 2001: Nigeria / Iran"
+  },
+  {
+   "value": 4.9,
+   "what": "difference 2001: Iran vs Sudan"
+  },
+  {
+   "value": 1.308176,
+   "what": "ratio 2001: Iran / Sudan"
+  },
+  {
+   "value": 0.764423,
+   "what": "ratio 2001: Sudan / Iran"
+  },
+  {
+   "value": 4.2,
+   "what": "difference 2001: Jamaica vs Nepal"
+  },
+  {
+   "value": 1.229508,
+   "what": "ratio 2001: Jamaica / Nepal"
+  },
+  {
+   "value": 0.813333,
+   "what": "ratio 2001: Nepal / Jamaica"
+  },
+  {
+   "value": 5.6,
+   "what": "difference 2001: Jamaica vs Nigeria"
+  },
+  {
+   "value": 1.331361,
+   "what": "ratio 2001: Jamaica / Nigeria"
+  },
+  {
+   "value": 0.751111,
+   "what": "ratio 2001: Nigeria / Jamaica"
+  },
+  {
+   "value": 6.6,
+   "what": "difference 2001: Jamaica vs Sudan"
+  },
+  {
+   "value": 1.415094,
+   "what": "ratio 2001: Jamaica / Sudan"
+  },
+  {
+   "value": 0.706667,
+   "what": "ratio 2001: Sudan / Jamaica"
+  },
+  {
+   "value": 1.4,
+   "what": "difference 2001: Nepal vs Nigeria"
+  },
+  {
+   "value": 1.08284,
+   "what": "ratio 2001: Nepal / Nigeria"
+  },
+  {
+   "value": 0.923497,
+   "what": "ratio 2001: Nigeria / Nepal"
+  },
+  {
+   "value": 2.4,
+   "what": "difference 2001: Nepal vs Sudan"
+  },
+  {
+   "value": 1.150943,
+   "what": "ratio 2001: Nepal / Sudan"
+  },
+  {
+   "value": 0.868852,
+   "what": "ratio 2001: Sudan / Nepal"
+  },
+  {
+   "value": 1.0,
+   "what": "difference 2001: Nigeria vs Sudan"
+  },
+  {
+   "value": 1.062893,
+   "what": "ratio 2001: Nigeria / Sudan"
+  },
+  {
+   "value": 0.940828,
+   "what": "ratio 2001: Sudan / Nigeria"
+  },
+  {
+   "value": 19.96,
+   "what": "mean 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "difference 2006: Iran vs Jamaica"
+  },
+  {
+   "value": 0.995816,
+   "what": "ratio 2006: Iran / Jamaica"
+  },
+  {
+   "value": 1.004202,
+   "what": "ratio 2006: Jamaica / Iran"
+  },
+  {
+   "value": 4.6,
+   "what": "difference 2006: Iran vs Nepal"
+  },
+  {
+   "value": 1.239583,
+   "what": "ratio 2006: Iran / Nepal"
+  },
+  {
+   "value": 0.806723,
+   "what": "ratio 2006: Nepal / Iran"
+  },
+  {
+   "value": 7.0,
+   "what": "difference 2006: Iran vs Nigeria"
+  },
+  {
+   "value": 1.416667,
+   "what": "ratio 2006: Iran / Nigeria"
+  },
+  {
+   "value": 0.705882,
+   "what": "ratio 2006: Nigeria / Iran"
+  },
+  {
+   "value": 7.7,
+   "what": "difference 2006: Iran vs Sudan"
+  },
+  {
+   "value": 1.478261,
+   "what": "ratio 2006: Iran / Sudan"
+  },
+  {
+   "value": 0.676471,
+   "what": "ratio 2006: Sudan / Iran"
+  },
+  {
+   "value": 4.7,
+   "what": "difference 2006: Jamaica vs Nepal"
+  },
+  {
+   "value": 1.244792,
+   "what": "ratio 2006: Jamaica / Nepal"
+  },
+  {
+   "value": 0.803347,
+   "what": "ratio 2006: Nepal / Jamaica"
+  },
+  {
+   "value": 7.1,
+   "what": "difference 2006: Jamaica vs Nigeria"
+  },
+  {
+   "value": 1.422619,
+   "what": "ratio 2006: Jamaica / Nigeria"
+  },
+  {
+   "value": 0.702929,
+   "what": "ratio 2006: Nigeria / Jamaica"
+  },
+  {
+   "value": 7.8,
+   "what": "difference 2006: Jamaica vs Sudan"
+  },
+  {
+   "value": 1.484472,
+   "what": "ratio 2006: Jamaica / Sudan"
+  },
+  {
+   "value": 0.67364,
+   "what": "ratio 2006: Sudan / Jamaica"
+  },
+  {
+   "value": 2.4,
+   "what": "difference 2006: Nepal vs Nigeria"
+  },
+  {
+   "value": 1.142857,
+   "what": "ratio 2006: Nepal / Nigeria"
+  },
+  {
+   "value": 0.875,
+   "what": "ratio 2006: Nigeria / Nepal"
+  },
+  {
+   "value": 3.1,
+   "what": "difference 2006: Nepal vs Sudan"
+  },
+  {
+   "value": 1.192547,
+   "what": "ratio 2006: Nepal / Sudan"
+  },
+  {
+   "value": 0.838542,
+   "what": "ratio 2006: Sudan / Nepal"
+  },
+  {
+   "value": 0.7,
+   "what": "difference 2006: Nigeria vs Sudan"
+  },
+  {
+   "value": 1.043478,
+   "what": "ratio 2006: Nigeria / Sudan"
+  },
+  {
+   "value": 0.958333,
+   "what": "ratio 2006: Sudan / Nigeria"
+  },
+  {
+   "value": 2.9,
+   "what": "difference at Iran: 1996 vs 2001"
+  },
+  {
+   "value": 5.9,
+   "what": "difference at Iran: 1996 vs 2006"
+  },
+  {
+   "value": 3.0,
+   "what": "difference at Iran: 2001 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "difference at Jamaica: 1996 vs 2001"
+  },
+  {
+   "value": 2.4,
+   "what": "difference at Jamaica: 1996 vs 2006"
+  },
+  {
+   "value": 1.4,
+   "what": "difference at Jamaica: 2001 vs 2006"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Nepal: 1996 vs 2001"
+  },
+  {
+   "value": 1.1,
+   "what": "difference at Nepal: 1996 vs 2006"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at Nepal: 2001 vs 2006"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at Nigeria: 1996 vs 2001"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at Nigeria: 1996 vs 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Nigeria: 2001 vs 2006"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at Sudan: 1996 vs 2001"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at Sudan: 1996 vs 2006"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Sudan: 2001 vs 2006"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Iran",
+   "Jamaica",
+   "Nepal",
+   "Nigeria",
+   "Sudan"
+  ],
+  "series": [
+   "1996",
+   "2001",
+   "2006"
+  ]
+ }
+}

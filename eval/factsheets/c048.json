@@ -1,0 +1,830 @@
+{
+ "id": "c048",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Share of people using the internet by country, 2006 to 2016",
+ "x_label": "Country",
+ "y_label": "Share of people using the internet (%)",
+ "values": [
+  {
+   "x": "Ethiopia",
+   "series": "2006",
+   "value": 0.3
+  },
+  {
+   "x": "Ethiopia",
+   "series": "2011",
+   "value": 1.1
+  },
+  {
+   "x": "Ethiopia",
+   "series": "2016",
+   "value": 15.4
+  },
+  {
+   "x": "Ghana",
+   "series": "2006",
+   "value": 2.7
+  },
+  {
+   "x": "Ghana",
+   "series": "2011",
+   "value": 9.0
+  },
+  {
+   "x": "Ghana",
+   "series": "2016",
+   "value": 28.0
+  },
+  {
+   "x": "Italy",
+   "series": "2006",
+   "value": 38.0
+  },
+  {
+   "x": "Italy",
+   "series": "2011",
+   "value": 54.4
+  },
+  {
+   "x": "Italy",
+   "series": "2016",
+   "value": 61.3
+  },
+  {
+   "x": "Mauritius",
+   "series": "2006",
+   "value": 16.7
+  },
+  {
+   "x": "Mauritius",
+   "series": "2011",
+   "value": 35.0
+  },
+  {
+   "x": "Mauritius",
+   "series": "2016",
+   "value": 52.2
+  }
+ ],
+ "series": {
+  "Ethiopia": {
+   "first": {
+    "at": "2006",
+    "value": 0.3
+   },
+   "last": {
+    "at": "2016",
+    "value": 15.4
+   },
+   "change": 15.1,
+   "direction": "up",
+   "pct_change": 5033.333333333334,
+   "max": {
+    "at": "2016",
+    "value": 15.4
+   },
+   "min": {
+    "at": "2006",
+    "value": 0.3
+   },
+   "mean": 5.6000000000000005,
+   "largest_step": {
+    "from": "2011",
+    "to": "2016",
+    "change": 14.3
+   },
+   "steps": [
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 0.8,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 14.3,
+     "direction": "up"
+    }
+   ]
+  },
+  "Ghana": {
+   "first": {
+    "at": "2006",
+    "value": 2.7
+   },
+   "last": {
+    "at": "2016",
+    "value": 28.0
+   },
+   "change": 25.3,
+   "direction": "up",
+   "pct_change": 937.0370370370371,
+   "max": {
+    "at": "2016",
+    "value": 28.0
+   },
+   "min": {
+    "at": "2006",
+    "value": 2.7
+   },
+   "mean": 13.233333333333334,
+   "largest_step": {
+    "from": "2011",
+    "to": "2016",
+    "change": 19.0
+   },
+   "steps": [
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 6.3,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 19.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Italy": {
+   "first": {
+    "at": "2006",
+    "value": 38.0
+   },
+   "last": {
+    "at": "2016",
+    "value": 61.3
+   },
+   "change": 23.299999999999997,
+   "direction": "up",
+   "pct_change": 61.3157894736842,
+   "max": {
+    "at": "2016",
+    "value": 61.3
+   },
+   "min": {
+    "at": "2006",
+    "value": 38.0
+   },
+   "mean": 51.23333333333333,
+   "largest_step": {
+    "from": "2006",
+    "to": "2011",
+    "change": 16.4
+   },
+   "steps": [
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 16.4,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 6.899999999999999,
+     "direction": "up"
+    }
+   ]
+  },
+  "Mauritius": {
+   "first": {
+    "at": "2006",
+    "value": 16.7
+   },
+   "last": {
+    "at": "2016",
+    "value": 52.2
+   },
+   "change": 35.5,
+   "direction": "up",
+   "pct_change": 212.5748502994012,
+   "max": {
+    "at": "2016",
+    "value": 52.2
+   },
+   "min": {
+    "at": "2006",
+    "value": 16.7
+   },
+   "mean": 34.63333333333333,
+   "largest_step": {
+    "from": "2006",
+    "to": "2011",
+    "change": 18.3
+   },
+   "steps": [
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 18.3,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 17.200000000000003,
+     "direction": "up"
+    }
+   ]
+  },
+  "2006": {
+   "max": {
+    "at": "Italy",
+    "value": 38.0
+   },
+   "min": {
+    "at": "Ethiopia",
+    "value": 0.3
+   },
+   "mean": 14.425
+  },
+  "2011": {
+   "max": {
+    "at": "Italy",
+    "value": 54.4
+   },
+   "min": {
+    "at": "Ethiopia",
+    "value": 1.1
+   },
+   "mean": 24.875
+  },
+  "2016": {
+   "max": {
+    "at": "Italy",
+    "value": 61.3
+   },
+   "min": {
+    "at": "Ethiopia",
+    "value": 15.4
+   },
+   "mean": 39.225
+  }
+ },
+ "categories": {
+  "Ethiopia": {
+   "max": {
+    "series": "2016",
+    "value": 15.4
+   },
+   "min": {
+    "series": "2006",
+    "value": 0.3
+   }
+  },
+  "Ghana": {
+   "max": {
+    "series": "2016",
+    "value": 28.0
+   },
+   "min": {
+    "series": "2006",
+    "value": 2.7
+   }
+  },
+  "Italy": {
+   "max": {
+    "series": "2016",
+    "value": 61.3
+   },
+   "min": {
+    "series": "2006",
+    "value": 38.0
+   }
+  },
+  "Mauritius": {
+   "max": {
+    "series": "2016",
+    "value": 52.2
+   },
+   "min": {
+    "series": "2006",
+    "value": 16.7
+   }
+  }
+ },
+ "ranks": {
+  "2006": [
+   "Italy",
+   "Mauritius",
+   "Ghana",
+   "Ethiopia"
+  ],
+  "2011": [
+   "Italy",
+   "Mauritius",
+   "Ghana",
+   "Ethiopia"
+  ],
+  "2016": [
+   "Italy",
+   "Mauritius",
+   "Ghana",
+   "Ethiopia"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Italy",
+   "series": "2016",
+   "value": 61.3
+  },
+  "min": {
+   "x": "Ethiopia",
+   "series": "2006",
+   "value": 0.3
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.3,
+   "what": "value 2006 at Ethiopia"
+  },
+  {
+   "value": 1.1,
+   "what": "value 2011 at Ethiopia"
+  },
+  {
+   "value": 15.4,
+   "what": "value 2016 at Ethiopia"
+  },
+  {
+   "value": 2.7,
+   "what": "value 2006 at Ghana"
+  },
+  {
+   "value": 9.0,
+   "what": "value 2011 at Ghana"
+  },
+  {
+   "value": 28.0,
+   "what": "value 2016 at Ghana"
+  },
+  {
+   "value": 38.0,
+   "what": "value 2006 at Italy"
+  },
+  {
+   "value": 54.4,
+   "what": "value 2011 at Italy"
+  },
+  {
+   "value": 61.3,
+   "what": "value 2016 at Italy"
+  },
+  {
+   "value": 16.7,
+   "what": "value 2006 at Mauritius"
+  },
+  {
+   "value": 35.0,
+   "what": "value 2011 at Mauritius"
+  },
+  {
+   "value": 52.2,
+   "what": "value 2016 at Mauritius"
+  },
+  {
+   "value": 15.1,
+   "what": "change Ethiopia 2006 to 2016"
+  },
+  {
+   "value": 5.6,
+   "what": "mean Ethiopia"
+  },
+  {
+   "value": 5033.333333,
+   "what": "percent change Ethiopia"
+  },
+  {
+   "value": 0.8,
+   "what": "change Ethiopia 2006 to 2011"
+  },
+  {
+   "value": 266.666667,
+   "what": "percent change Ethiopia 2006 to 2011"
+  },
+  {
+   "value": 15.1,
+   "what": "change Ethiopia 2006 to 2016"
+  },
+  {
+   "value": 5033.333333,
+   "what": "percent change Ethiopia 2006 to 2016"
+  },
+  {
+   "value": 14.3,
+   "what": "change Ethiopia 2011 to 2016"
+  },
+  {
+   "value": 1300.0,
+   "what": "percent change Ethiopia 2011 to 2016"
+  },
+  {
+   "value": 25.3,
+   "what": "change Ghana 2006 to 2016"
+  },
+  {
+   "value": 13.233333,
+   "what": "mean Ghana"
+  },
+  {
+   "value": 937.037037,
+   "what": "percent change Ghana"
+  },
+  {
+   "value": 6.3,
+   "what": "change Ghana 2006 to 2011"
+  },
+  {
+   "value": 233.333333,
+   "what": "percent change Ghana 2006 to 2011"
+  },
+  {
+   "value": 25.3,
+   "what": "change Ghana 2006 to 2016"
+  },
+  {
+   "value": 937.037037,
+   "what": "percent change Ghana 2006 to 2016"
+  },
+  {
+   "value": 19.0,
+   "what": "change Ghana 2011 to 2016"
+  },
+  {
+   "value": 211.111111,
+   "what": "percent change Ghana 2011 to 2016"
+  },
+  {
+   "value": 23.3,
+   "what": "change Italy 2006 to 2016"
+  },
+  {
+   "value": 51.233333,
+   "what": "mean Italy"
+  },
+  {
+   "value": 61.315789,
+   "what": "percent change Italy"
+  },
+  {
+   "value": 16.4,
+   "what": "change Italy 2006 to 2011"
+  },
+  {
+   "value": 43.157895,
+   "what": "percent change Italy 2006 to 2011"
+  },
+  {
+   "value": 23.3,
+   "what": "change Italy 2006 to 2016"
+  },
+  {
+   "value": 61.315789,
+   "what": "percent change Italy 2006 to 2016"
+  },
+  {
+   "value": 6.9,
+   "what": "change Italy 2011 to 2016"
+  },
+  {
+   "value": 12.683824,
+   "what": "percent change Italy 2011 to 2016"
+  },
+  {
+   "value": 35.5,
+   "what": "change Mauritius 2006 to 2016"
+  },
+  {
+   "value": 34.633333,
+   "what": "mean Mauritius"
+  },
+  {
+   "value": 212.57485,
+   "what": "percent change Mauritius"
+  },
+  {
+   "value": 18.3,
+   "what": "change Mauritius 2006 to 2011"
+  },
+  {
+   "value": 109.580838,
+   "what": "percent change Mauritius 2006 to 2011"
+  },
+  {
+   "value": 35.5,
+   "what": "change Mauritius 2006 to 2016"
+  },
+  {
+   "value": 212.57485,
+   "what": "percent change Mauritius 2006 to 2016"
+  },
+  {
+   "value": 17.2,
+   "what": "change Mauritius 2011 to 2016"
+  },
+  {
+   "value": 49.142857,
+   "what": "percent change Mauritius 2011 to 2016"
+  },
+  {
+   "value": 14.425,
+   "what": "mean 2006"
+  },
+  {
+   "value": 2.4,
+   "what": "difference 2006: Ethiopia vs Ghana"
+  },
+  {
+   "value": 0.111111,
+   "what": "ratio 2006: Ethiopia / Ghana"
+  },
+  {
+   "value": 9.0,
+   "what": "ratio 2006: Ghana / Ethiopia"
+  },
+  {
+   "value": 37.7,
+   "what": "difference 2006: Ethiopia vs Italy"
+  },
+  {
+   "value": 0.007895,
+   "what": "ratio 2006: Ethiopia / Italy"
+  },
+  {
+   "value": 126.666667,
+   "what": "ratio 2006: Italy / Ethiopia"
+  },
+  {
+   "value": 16.4,
+   "what": "difference 2006: Ethiopia vs Mauritius"
+  },
+  {
+   "value": 0.017964,
+   "what": "ratio 2006: Ethiopia / Mauritius"
+  },
+  {
+   "value": 55.666667,
+   "what": "ratio 2006: Mauritius / Ethiopia"
+  },
+  {
+   "value": 35.3,
+   "what": "difference 2006: Ghana vs Italy"
+  },
+  {
+   "value": 0.071053,
+   "what": "ratio 2006: Ghana / Italy"
+  },
+  {
+   "value": 14.074074,
+   "what": "ratio 2006: Italy / Ghana"
+  },
+  {
+   "value": 14.0,
+   "what": "difference 2006: Ghana vs Mauritius"
+  },
+  {
+   "value": 0.161677,
+   "what": "ratio 2006: Ghana / Mauritius"
+  },
+  {
+   "value": 6.185185,
+   "what": "ratio 2006: Mauritius / Ghana"
+  },
+  {
+   "value": 21.3,
+   "what": "difference 2006: Italy vs Mauritius"
+  },
+  {
+   "value": 2.275449,
+   "what": "ratio 2006: Italy / Mauritius"
+  },
+  {
+   "value": 0.439474,
+   "what": "ratio 2006: Mauritius / Italy"
+  },
+  {
+   "value": 24.875,
+   "what": "mean 2011"
+  },
+  {
+   "value": 7.9,
+   "what": "difference 2011: Ethiopia vs Ghana"
+  },
+  {
+   "value": 0.122222,
+   "what": "ratio 2011: Ethiopia / Ghana"
+  },
+  {
+   "value": 8.181818,
+   "what": "ratio 2011: Ghana / Ethiopia"
+  },
+  {
+   "value": 53.3,
+   "what": "difference 2011: Ethiopia vs Italy"
+  },
+  {
+   "value": 0.020221,
+   "what": "ratio 2011: Ethiopia / Italy"
+  },
+  {
+   "value": 49.454545,
+   "what": "ratio 2011: Italy / Ethiopia"
+  },
+  {
+   "value": 33.9,
+   "what": "difference 2011: Ethiopia vs Mauritius"
+  },
+  {
+   "value": 0.031429,
+   "what": "ratio 2011: Ethiopia / Mauritius"
+  },
+  {
+   "value": 31.818182,
+   "what": "ratio 2011: Mauritius / Ethiopia"
+  },
+  {
+   "value": 45.4,
+   "what": "difference 2011: Ghana vs Italy"
+  },
+  {
+   "value": 0.165441,
+   "what": "ratio 2011: Ghana / Italy"
+  },
+  {
+   "value": 6.044444,
+   "what": "ratio 2011: Italy / Ghana"
+  },
+  {
+   "value": 26.0,
+   "what": "difference 2011: Ghana vs Mauritius"
+  },
+  {
+   "value": 0.257143,
+   "what": "ratio 2011: Ghana / Mauritius"
+  },
+  {
+   "value": 3.888889,
+   "what": "ratio 2011: Mauritius / Ghana"
+  },
+  {
+   "value": 19.4,
+   "what": "difference 2011: Italy vs Mauritius"
+  },
+  {
+   "value": 1.554286,
+   "what": "ratio 2011: Italy / Mauritius"
+  },
+  {
+   "value": 0.643382,
+   "what": "ratio 2011: Mauritius / Italy"
+  },
+  {
+   "value": 39.225,
+   "what": "mean 2016"
+  },
+  {
+   "value": 12.6,
+   "what": "difference 2016: Ethiopia vs Ghana"
+  },
+  {
+   "value": 0.55,
+   "what": "ratio 2016: Ethiopia / Ghana"
+  },
+  {
+   "value": 1.818182,
+   "what": "ratio 2016: Ghana / Ethiopia"
+  },
+  {
+   "value": 45.9,
+   "what": "difference 2016: Ethiopia vs Italy"
+  },
+  {
+   "value": 0.251223,
+   "what": "ratio 2016: Ethiopia / Italy"
+  },
+  {
+   "value": 3.980519,
+   "what": "ratio 2016: Italy / Ethiopia"
+  },
+  {
+   "value": 36.8,
+   "what": "difference 2016: Ethiopia vs Mauritius"
+  },
+  {
+   "value": 0.295019,
+   "what": "ratio 2016: Ethiopia / Mauritius"
+  },
+  {
+   "value": 3.38961,
+   "what": "ratio 2016: Mauritius / Ethiopia"
+  },
+  {
+   "value": 33.3,
+   "what": "difference 2016: Ghana vs Italy"
+  },
+  {
+   "value": 0.45677,
+   "what": "ratio 2016: Ghana / Italy"
+  },
+  {
+   "value": 2.189286,
+   "what": "ratio 2016: Italy / Ghana"
+  },
+  {
+   "value": 24.2,
+   "what": "difference 2016: Ghana vs Mauritius"
+  },
+  {
+   "value": 0.536398,
+   "what": "ratio 2016: Ghana / Mauritius"
+  },
+  {
+   "value": 1.864286,
+   "what": "ratio 2016: Mauritius / Ghana"
+  },
+  {
+   "value": 9.1,
+   "what": "difference 2016: Italy vs Mauritius"
+  },
+  {
+   "value": 1.17433,
+   "what": "ratio 2016: Italy / Mauritius"
+  },
+  {
+   "value": 0.85155,
+   "what": "ratio 2016: Mauritius / Italy"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at Ethiopia: 2006 vs 2011"
+  },
+  {
+   "value": 15.1,
+   "what": "difference at Ethiopia: 2006 vs 2016"
+  },
+  {
+   "value": 14.3,
+   "what": "difference at Ethiopia: 2011 vs 2016"
+  },
+  {
+   "value": 6.3,
+   "what": "difference at Ghana: 2006 vs 2011"
+  },
+  {
+   "value": 25.3,
+   "what": "difference at Ghana: 2006 vs 2016"
+  },
+  {
+   "value": 19.0,
+   "what": "difference at Ghana: 2011 vs 2016"
+  },
+  {
+   "value": 16.4,
+   "what": "difference at Italy: 2006 vs 2011"
+  },
+  {
+   "value": 23.3,
+   "what": "difference at Italy: 2006 vs 2016"
+  },
+  {
+   "value": 6.9,
+   "what": "difference at Italy: 2011 vs 2016"
+  },
+  {
+   "value": 18.3,
+   "what": "difference at Mauritius: 2006 vs 2011"
+  },
+  {
+   "value": 35.5,
+   "what": "difference at Mauritius: 2006 vs 2016"
+  },
+  {
+   "value": 17.2,
+   "what": "difference at Mauritius: 2011 vs 2016"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Ethiopia",
+   "Ghana",
+   "Italy",
+   "Mauritius"
+  ],
+  "series": [
+   "2006",
+   "2011",
+   "2016"
+  ]
+ }
+}

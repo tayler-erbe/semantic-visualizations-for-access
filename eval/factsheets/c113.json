@@ -1,0 +1,1461 @@
+{
+ "id": "c113",
+ "type": "line",
+ "complexity": "1",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Median age, New Caledonia, 1972-2022",
+ "x_label": "Year",
+ "y_label": "Median age (years)",
+ "values": [
+  {
+   "x": "1972",
+   "series": "New Caledonia",
+   "value": 19.2
+  },
+  {
+   "x": "1977",
+   "series": "New Caledonia",
+   "value": 19.0
+  },
+  {
+   "x": "1982",
+   "series": "New Caledonia",
+   "value": 19.8
+  },
+  {
+   "x": "1987",
+   "series": "New Caledonia",
+   "value": 21.4
+  },
+  {
+   "x": "1992",
+   "series": "New Caledonia",
+   "value": 22.7
+  },
+  {
+   "x": "1997",
+   "series": "New Caledonia",
+   "value": 24.6
+  },
+  {
+   "x": "2002",
+   "series": "New Caledonia",
+   "value": 26.1
+  },
+  {
+   "x": "2007",
+   "series": "New Caledonia",
+   "value": 27.9
+  },
+  {
+   "x": "2012",
+   "series": "New Caledonia",
+   "value": 29.7
+  },
+  {
+   "x": "2017",
+   "series": "New Caledonia",
+   "value": 31.6
+  },
+  {
+   "x": "2022",
+   "series": "New Caledonia",
+   "value": 33.6
+  }
+ ],
+ "series": {
+  "New Caledonia": {
+   "first": {
+    "at": "1972",
+    "value": 19.2
+   },
+   "last": {
+    "at": "2022",
+    "value": 33.6
+   },
+   "change": 14.400000000000002,
+   "direction": "up",
+   "pct_change": 75.00000000000001,
+   "max": {
+    "at": "2022",
+    "value": 33.6
+   },
+   "min": {
+    "at": "1977",
+    "value": 19.0
+   },
+   "mean": 25.05454545454546,
+   "largest_step": {
+    "from": "2017",
+    "to": "2022",
+    "change": 2.0
+   },
+   "steps": [
+    {
+     "from": "1972",
+     "to": "1977",
+     "change": -0.1999999999999993,
+     "direction": "down"
+    },
+    {
+     "from": "1977",
+     "to": "1982",
+     "change": 0.8000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "1982",
+     "to": "1987",
+     "change": 1.5999999999999979,
+     "direction": "up"
+    },
+    {
+     "from": "1987",
+     "to": "1992",
+     "change": 1.3000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "1992",
+     "to": "1997",
+     "change": 1.9000000000000021,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "2002",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "2002",
+     "to": "2007",
+     "change": 1.7999999999999972,
+     "direction": "up"
+    },
+    {
+     "from": "2007",
+     "to": "2012",
+     "change": 1.8000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "2012",
+     "to": "2017",
+     "change": 1.9000000000000021,
+     "direction": "up"
+    },
+    {
+     "from": "2017",
+     "to": "2022",
+     "change": 2.0,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1972": {
+   "max": {
+    "series": "New Caledonia",
+    "value": 19.2
+   },
+   "min": {
+    "series": "New Caledonia",
+    "value": 19.2
+   }
+  },
+  "1977": {
+   "max": {
+    "series": "New Caledonia",
+    "value": 19.0
+   },
+   "min": {
+    "series": "New Caledonia",
+    "value": 19.0
+   }
+  },
+  "1982": {
+   "max": {
+    "series": "New Caledonia",
+    "value": 19.8
+   },
+   "min": {
+    "series": "New Caledonia",
+    "value": 19.8
+   }
+  },
+  "1987": {
+   "max": {
+    "series": "New Caledonia",
+    "value": 21.4
+   },
+   "min": {
+    "series": "New Caledonia",
+    "value": 21.4
+   }
+  },
+  "1992": {
+   "max": {
+    "series": "New Caledonia",
+    "value": 22.7
+   },
+   "min": {
+    "series": "New Caledonia",
+    "value": 22.7
+   }
+  },
+  "1997": {
+   "max": {
+    "series": "New Caledonia",
+    "value": 24.6
+   },
+   "min": {
+    "series": "New Caledonia",
+    "value": 24.6
+   }
+  },
+  "2002": {
+   "max": {
+    "series": "New Caledonia",
+    "value": 26.1
+   },
+   "min": {
+    "series": "New Caledonia",
+    "value": 26.1
+   }
+  },
+  "2007": {
+   "max": {
+    "series": "New Caledonia",
+    "value": 27.9
+   },
+   "min": {
+    "series": "New Caledonia",
+    "value": 27.9
+   }
+  },
+  "2012": {
+   "max": {
+    "series": "New Caledonia",
+    "value": 29.7
+   },
+   "min": {
+    "series": "New Caledonia",
+    "value": 29.7
+   }
+  },
+  "2017": {
+   "max": {
+    "series": "New Caledonia",
+    "value": 31.6
+   },
+   "min": {
+    "series": "New Caledonia",
+    "value": 31.6
+   }
+  },
+  "2022": {
+   "max": {
+    "series": "New Caledonia",
+    "value": 33.6
+   },
+   "min": {
+    "series": "New Caledonia",
+    "value": 33.6
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2022",
+   "series": "New Caledonia",
+   "value": 33.6
+  },
+  "min": {
+   "x": "1977",
+   "series": "New Caledonia",
+   "value": 19.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 19.2,
+   "what": "value New Caledonia at 1972"
+  },
+  {
+   "value": 19.0,
+   "what": "value New Caledonia at 1977"
+  },
+  {
+   "value": 19.8,
+   "what": "value New Caledonia at 1982"
+  },
+  {
+   "value": 21.4,
+   "what": "value New Caledonia at 1987"
+  },
+  {
+   "value": 22.7,
+   "what": "value New Caledonia at 1992"
+  },
+  {
+   "value": 24.6,
+   "what": "value New Caledonia at 1997"
+  },
+  {
+   "value": 26.1,
+   "what": "value New Caledonia at 2002"
+  },
+  {
+   "value": 27.9,
+   "what": "value New Caledonia at 2007"
+  },
+  {
+   "value": 29.7,
+   "what": "value New Caledonia at 2012"
+  },
+  {
+   "value": 31.6,
+   "what": "value New Caledonia at 2017"
+  },
+  {
+   "value": 33.6,
+   "what": "value New Caledonia at 2022"
+  },
+  {
+   "value": 14.4,
+   "what": "change New Caledonia 1972 to 2022"
+  },
+  {
+   "value": 25.054545,
+   "what": "mean New Caledonia"
+  },
+  {
+   "value": 75.0,
+   "what": "percent change New Caledonia"
+  },
+  {
+   "value": 0.2,
+   "what": "change New Caledonia 1972 to 1977"
+  },
+  {
+   "value": 1.041667,
+   "what": "percent change New Caledonia 1972 to 1977"
+  },
+  {
+   "value": 0.6,
+   "what": "change New Caledonia 1972 to 1982"
+  },
+  {
+   "value": 3.125,
+   "what": "percent change New Caledonia 1972 to 1982"
+  },
+  {
+   "value": 2.2,
+   "what": "change New Caledonia 1972 to 1987"
+  },
+  {
+   "value": 11.458333,
+   "what": "percent change New Caledonia 1972 to 1987"
+  },
+  {
+   "value": 3.5,
+   "what": "change New Caledonia 1972 to 1992"
+  },
+  {
+   "value": 18.229167,
+   "what": "percent change New Caledonia 1972 to 1992"
+  },
+  {
+   "value": 5.4,
+   "what": "change New Caledonia 1972 to 1997"
+  },
+  {
+   "value": 28.125,
+   "what": "percent change New Caledonia 1972 to 1997"
+  },
+  {
+   "value": 6.9,
+   "what": "change New Caledonia 1972 to 2002"
+  },
+  {
+   "value": 35.9375,
+   "what": "percent change New Caledonia 1972 to 2002"
+  },
+  {
+   "value": 8.7,
+   "what": "change New Caledonia 1972 to 2007"
+  },
+  {
+   "value": 45.3125,
+   "what": "percent change New Caledonia 1972 to 2007"
+  },
+  {
+   "value": 10.5,
+   "what": "change New Caledonia 1972 to 2012"
+  },
+  {
+   "value": 54.6875,
+   "what": "percent change New Caledonia 1972 to 2012"
+  },
+  {
+   "value": 12.4,
+   "what": "change New Caledonia 1972 to 2017"
+  },
+  {
+   "value": 64.583333,
+   "what": "percent change New Caledonia 1972 to 2017"
+  },
+  {
+   "value": 14.4,
+   "what": "change New Caledonia 1972 to 2022"
+  },
+  {
+   "value": 75.0,
+   "what": "percent change New Caledonia 1972 to 2022"
+  },
+  {
+   "value": 0.8,
+   "what": "change New Caledonia 1977 to 1982"
+  },
+  {
+   "value": 4.210526,
+   "what": "percent change New Caledonia 1977 to 1982"
+  },
+  {
+   "value": 2.4,
+   "what": "change New Caledonia 1977 to 1987"
+  },
+  {
+   "value": 12.631579,
+   "what": "percent change New Caledonia 1977 to 1987"
+  },
+  {
+   "value": 3.7,
+   "what": "change New Caledonia 1977 to 1992"
+  },
+  {
+   "value": 19.473684,
+   "what": "percent change New Caledonia 1977 to 1992"
+  },
+  {
+   "value": 5.6,
+   "what": "change New Caledonia 1977 to 1997"
+  },
+  {
+   "value": 29.473684,
+   "what": "percent change New Caledonia 1977 to 1997"
+  },
+  {
+   "value": 7.1,
+   "what": "change New Caledonia 1977 to 2002"
+  },
+  {
+   "value": 37.368421,
+   "what": "percent change New Caledonia 1977 to 2002"
+  },
+  {
+   "value": 8.9,
+   "what": "change New Caledonia 1977 to 2007"
+  },
+  {
+   "value": 46.842105,
+   "what": "percent change New Caledonia 1977 to 2007"
+  },
+  {
+   "value": 10.7,
+   "what": "change New Caledonia 1977 to 2012"
+  },
+  {
+   "value": 56.315789,
+   "what": "percent change New Caledonia 1977 to 2012"
+  },
+  {
+   "value": 12.6,
+   "what": "change New Caledonia 1977 to 2017"
+  },
+  {
+   "value": 66.315789,
+   "what": "percent change New Caledonia 1977 to 2017"
+  },
+  {
+   "value": 14.6,
+   "what": "change New Caledonia 1977 to 2022"
+  },
+  {
+   "value": 76.842105,
+   "what": "percent change New Caledonia 1977 to 2022"
+  },
+  {
+   "value": 1.6,
+   "what": "change New Caledonia 1982 to 1987"
+  },
+  {
+   "value": 8.080808,
+   "what": "percent change New Caledonia 1982 to 1987"
+  },
+  {
+   "value": 2.9,
+   "what": "change New Caledonia 1982 to 1992"
+  },
+  {
+   "value": 14.646465,
+   "what": "percent change New Caledonia 1982 to 1992"
+  },
+  {
+   "value": 4.8,
+   "what": "change New Caledonia 1982 to 1997"
+  },
+  {
+   "value": 24.242424,
+   "what": "percent change New Caledonia 1982 to 1997"
+  },
+  {
+   "value": 6.3,
+   "what": "change New Caledonia 1982 to 2002"
+  },
+  {
+   "value": 31.818182,
+   "what": "percent change New Caledonia 1982 to 2002"
+  },
+  {
+   "value": 8.1,
+   "what": "change New Caledonia 1982 to 2007"
+  },
+  {
+   "value": 40.909091,
+   "what": "percent change New Caledonia 1982 to 2007"
+  },
+  {
+   "value": 9.9,
+   "what": "change New Caledonia 1982 to 2012"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change New Caledonia 1982 to 2012"
+  },
+  {
+   "value": 11.8,
+   "what": "change New Caledonia 1982 to 2017"
+  },
+  {
+   "value": 59.59596,
+   "what": "percent change New Caledonia 1982 to 2017"
+  },
+  {
+   "value": 13.8,
+   "what": "change New Caledonia 1982 to 2022"
+  },
+  {
+   "value": 69.69697,
+   "what": "percent change New Caledonia 1982 to 2022"
+  },
+  {
+   "value": 1.3,
+   "what": "change New Caledonia 1987 to 1992"
+  },
+  {
+   "value": 6.074766,
+   "what": "percent change New Caledonia 1987 to 1992"
+  },
+  {
+   "value": 3.2,
+   "what": "change New Caledonia 1987 to 1997"
+  },
+  {
+   "value": 14.953271,
+   "what": "percent change New Caledonia 1987 to 1997"
+  },
+  {
+   "value": 4.7,
+   "what": "change New Caledonia 1987 to 2002"
+  },
+  {
+   "value": 21.962617,
+   "what": "percent change New Caledonia 1987 to 2002"
+  },
+  {
+   "value": 6.5,
+   "what": "change New Caledonia 1987 to 2007"
+  },
+  {
+   "value": 30.373832,
+   "what": "percent change New Caledonia 1987 to 2007"
+  },
+  {
+   "value": 8.3,
+   "what": "change New Caledonia 1987 to 2012"
+  },
+  {
+   "value": 38.785047,
+   "what": "percent change New Caledonia 1987 to 2012"
+  },
+  {
+   "value": 10.2,
+   "what": "change New Caledonia 1987 to 2017"
+  },
+  {
+   "value": 47.663551,
+   "what": "percent change New Caledonia 1987 to 2017"
+  },
+  {
+   "value": 12.2,
+   "what": "change New Caledonia 1987 to 2022"
+  },
+  {
+   "value": 57.009346,
+   "what": "percent change New Caledonia 1987 to 2022"
+  },
+  {
+   "value": 1.9,
+   "what": "change New Caledonia 1992 to 1997"
+  },
+  {
+   "value": 8.370044,
+   "what": "percent change New Caledonia 1992 to 1997"
+  },
+  {
+   "value": 3.4,
+   "what": "change New Caledonia 1992 to 2002"
+  },
+  {
+   "value": 14.977974,
+   "what": "percent change New Caledonia 1992 to 2002"
+  },
+  {
+   "value": 5.2,
+   "what": "change New Caledonia 1992 to 2007"
+  },
+  {
+   "value": 22.907489,
+   "what": "percent change New Caledonia 1992 to 2007"
+  },
+  {
+   "value": 7.0,
+   "what": "change New Caledonia 1992 to 2012"
+  },
+  {
+   "value": 30.837004,
+   "what": "percent change New Caledonia 1992 to 2012"
+  },
+  {
+   "value": 8.9,
+   "what": "change New Caledonia 1992 to 2017"
+  },
+  {
+   "value": 39.207048,
+   "what": "percent change New Caledonia 1992 to 2017"
+  },
+  {
+   "value": 10.9,
+   "what": "change New Caledonia 1992 to 2022"
+  },
+  {
+   "value": 48.017621,
+   "what": "percent change New Caledonia 1992 to 2022"
+  },
+  {
+   "value": 1.5,
+   "what": "change New Caledonia 1997 to 2002"
+  },
+  {
+   "value": 6.097561,
+   "what": "percent change New Caledonia 1997 to 2002"
+  },
+  {
+   "value": 3.3,
+   "what": "change New Caledonia 1997 to 2007"
+  },
+  {
+   "value": 13.414634,
+   "what": "percent change New Caledonia 1997 to 2007"
+  },
+  {
+   "value": 5.1,
+   "what": "change New Caledonia 1997 to 2012"
+  },
+  {
+   "value": 20.731707,
+   "what": "percent change New Caledonia 1997 to 2012"
+  },
+  {
+   "value": 7.0,
+   "what": "change New Caledonia 1997 to 2017"
+  },
+  {
+   "value": 28.455285,
+   "what": "percent change New Caledonia 1997 to 2017"
+  },
+  {
+   "value": 9.0,
+   "what": "change New Caledonia 1997 to 2022"
+  },
+  {
+   "value": 36.585366,
+   "what": "percent change New Caledonia 1997 to 2022"
+  },
+  {
+   "value": 1.8,
+   "what": "change New Caledonia 2002 to 2007"
+  },
+  {
+   "value": 6.896552,
+   "what": "percent change New Caledonia 2002 to 2007"
+  },
+  {
+   "value": 3.6,
+   "what": "change New Caledonia 2002 to 2012"
+  },
+  {
+   "value": 13.793103,
+   "what": "percent change New Caledonia 2002 to 2012"
+  },
+  {
+   "value": 5.5,
+   "what": "change New Caledonia 2002 to 2017"
+  },
+  {
+   "value": 21.072797,
+   "what": "percent change New Caledonia 2002 to 2017"
+  },
+  {
+   "value": 7.5,
+   "what": "change New Caledonia 2002 to 2022"
+  },
+  {
+   "value": 28.735632,
+   "what": "percent change New Caledonia 2002 to 2022"
+  },
+  {
+   "value": 1.8,
+   "what": "change New Caledonia 2007 to 2012"
+  },
+  {
+   "value": 6.451613,
+   "what": "percent change New Caledonia 2007 to 2012"
+  },
+  {
+   "value": 3.7,
+   "what": "change New Caledonia 2007 to 2017"
+  },
+  {
+   "value": 13.261649,
+   "what": "percent change New Caledonia 2007 to 2017"
+  },
+  {
+   "value": 5.7,
+   "what": "change New Caledonia 2007 to 2022"
+  },
+  {
+   "value": 20.430108,
+   "what": "percent change New Caledonia 2007 to 2022"
+  },
+  {
+   "value": 1.9,
+   "what": "change New Caledonia 2012 to 2017"
+  },
+  {
+   "value": 6.397306,
+   "what": "percent change New Caledonia 2012 to 2017"
+  },
+  {
+   "value": 3.9,
+   "what": "change New Caledonia 2012 to 2022"
+  },
+  {
+   "value": 13.131313,
+   "what": "percent change New Caledonia 2012 to 2022"
+  },
+  {
+   "value": 2.0,
+   "what": "change New Caledonia 2017 to 2022"
+  },
+  {
+   "value": 6.329114,
+   "what": "percent change New Caledonia 2017 to 2022"
+  },
+  {
+   "value": 0.2,
+   "what": "difference New Caledonia: 1972 vs 1977"
+  },
+  {
+   "value": 1.010526,
+   "what": "ratio New Caledonia: 1972 / 1977"
+  },
+  {
+   "value": 0.989583,
+   "what": "ratio New Caledonia: 1977 / 1972"
+  },
+  {
+   "value": 0.6,
+   "what": "difference New Caledonia: 1972 vs 1982"
+  },
+  {
+   "value": 0.969697,
+   "what": "ratio New Caledonia: 1972 / 1982"
+  },
+  {
+   "value": 1.03125,
+   "what": "ratio New Caledonia: 1982 / 1972"
+  },
+  {
+   "value": 2.2,
+   "what": "difference New Caledonia: 1972 vs 1987"
+  },
+  {
+   "value": 0.897196,
+   "what": "ratio New Caledonia: 1972 / 1987"
+  },
+  {
+   "value": 1.114583,
+   "what": "ratio New Caledonia: 1987 / 1972"
+  },
+  {
+   "value": 3.5,
+   "what": "difference New Caledonia: 1972 vs 1992"
+  },
+  {
+   "value": 0.845815,
+   "what": "ratio New Caledonia: 1972 / 1992"
+  },
+  {
+   "value": 1.182292,
+   "what": "ratio New Caledonia: 1992 / 1972"
+  },
+  {
+   "value": 5.4,
+   "what": "difference New Caledonia: 1972 vs 1997"
+  },
+  {
+   "value": 0.780488,
+   "what": "ratio New Caledonia: 1972 / 1997"
+  },
+  {
+   "value": 1.28125,
+   "what": "ratio New Caledonia: 1997 / 1972"
+  },
+  {
+   "value": 6.9,
+   "what": "difference New Caledonia: 1972 vs 2002"
+  },
+  {
+   "value": 0.735632,
+   "what": "ratio New Caledonia: 1972 / 2002"
+  },
+  {
+   "value": 1.359375,
+   "what": "ratio New Caledonia: 2002 / 1972"
+  },
+  {
+   "value": 8.7,
+   "what": "difference New Caledonia: 1972 vs 2007"
+  },
+  {
+   "value": 0.688172,
+   "what": "ratio New Caledonia: 1972 / 2007"
+  },
+  {
+   "value": 1.453125,
+   "what": "ratio New Caledonia: 2007 / 1972"
+  },
+  {
+   "value": 10.5,
+   "what": "difference New Caledonia: 1972 vs 2012"
+  },
+  {
+   "value": 0.646465,
+   "what": "ratio New Caledonia: 1972 / 2012"
+  },
+  {
+   "value": 1.546875,
+   "what": "ratio New Caledonia: 2012 / 1972"
+  },
+  {
+   "value": 12.4,
+   "what": "difference New Caledonia: 1972 vs 2017"
+  },
+  {
+   "value": 0.607595,
+   "what": "ratio New Caledonia: 1972 / 2017"
+  },
+  {
+   "value": 1.645833,
+   "what": "ratio New Caledonia: 2017 / 1972"
+  },
+  {
+   "value": 14.4,
+   "what": "difference New Caledonia: 1972 vs 2022"
+  },
+  {
+   "value": 0.571429,
+   "what": "ratio New Caledonia: 1972 / 2022"
+  },
+  {
+   "value": 1.75,
+   "what": "ratio New Caledonia: 2022 / 1972"
+  },
+  {
+   "value": 0.8,
+   "what": "difference New Caledonia: 1977 vs 1982"
+  },
+  {
+   "value": 0.959596,
+   "what": "ratio New Caledonia: 1977 / 1982"
+  },
+  {
+   "value": 1.042105,
+   "what": "ratio New Caledonia: 1982 / 1977"
+  },
+  {
+   "value": 2.4,
+   "what": "difference New Caledonia: 1977 vs 1987"
+  },
+  {
+   "value": 0.88785,
+   "what": "ratio New Caledonia: 1977 / 1987"
+  },
+  {
+   "value": 1.126316,
+   "what": "ratio New Caledonia: 1987 / 1977"
+  },
+  {
+   "value": 3.7,
+   "what": "difference New Caledonia: 1977 vs 1992"
+  },
+  {
+   "value": 0.837004,
+   "what": "ratio New Caledonia: 1977 / 1992"
+  },
+  {
+   "value": 1.194737,
+   "what": "ratio New Caledonia: 1992 / 1977"
+  },
+  {
+   "value": 5.6,
+   "what": "difference New Caledonia: 1977 vs 1997"
+  },
+  {
+   "value": 0.772358,
+   "what": "ratio New Caledonia: 1977 / 1997"
+  },
+  {
+   "value": 1.294737,
+   "what": "ratio New Caledonia: 1997 / 1977"
+  },
+  {
+   "value": 7.1,
+   "what": "difference New Caledonia: 1977 vs 2002"
+  },
+  {
+   "value": 0.727969,
+   "what": "ratio New Caledonia: 1977 / 2002"
+  },
+  {
+   "value": 1.373684,
+   "what": "ratio New Caledonia: 2002 / 1977"
+  },
+  {
+   "value": 8.9,
+   "what": "difference New Caledonia: 1977 vs 2007"
+  },
+  {
+   "value": 0.681004,
+   "what": "ratio New Caledonia: 1977 / 2007"
+  },
+  {
+   "value": 1.468421,
+   "what": "ratio New Caledonia: 2007 / 1977"
+  },
+  {
+   "value": 10.7,
+   "what": "difference New Caledonia: 1977 vs 2012"
+  },
+  {
+   "value": 0.639731,
+   "what": "ratio New Caledonia: 1977 / 2012"
+  },
+  {
+   "value": 1.563158,
+   "what": "ratio New Caledonia: 2012 / 1977"
+  },
+  {
+   "value": 12.6,
+   "what": "difference New Caledonia: 1977 vs 2017"
+  },
+  {
+   "value": 0.601266,
+   "what": "ratio New Caledonia: 1977 / 2017"
+  },
+  {
+   "value": 1.663158,
+   "what": "ratio New Caledonia: 2017 / 1977"
+  },
+  {
+   "value": 14.6,
+   "what": "difference New Caledonia: 1977 vs 2022"
+  },
+  {
+   "value": 0.565476,
+   "what": "ratio New Caledonia: 1977 / 2022"
+  },
+  {
+   "value": 1.768421,
+   "what": "ratio New Caledonia: 2022 / 1977"
+  },
+  {
+   "value": 1.6,
+   "what": "difference New Caledonia: 1982 vs 1987"
+  },
+  {
+   "value": 0.925234,
+   "what": "ratio New Caledonia: 1982 / 1987"
+  },
+  {
+   "value": 1.080808,
+   "what": "ratio New Caledonia: 1987 / 1982"
+  },
+  {
+   "value": 2.9,
+   "what": "difference New Caledonia: 1982 vs 1992"
+  },
+  {
+   "value": 0.872247,
+   "what": "ratio New Caledonia: 1982 / 1992"
+  },
+  {
+   "value": 1.146465,
+   "what": "ratio New Caledonia: 1992 / 1982"
+  },
+  {
+   "value": 4.8,
+   "what": "difference New Caledonia: 1982 vs 1997"
+  },
+  {
+   "value": 0.804878,
+   "what": "ratio New Caledonia: 1982 / 1997"
+  },
+  {
+   "value": 1.242424,
+   "what": "ratio New Caledonia: 1997 / 1982"
+  },
+  {
+   "value": 6.3,
+   "what": "difference New Caledonia: 1982 vs 2002"
+  },
+  {
+   "value": 0.758621,
+   "what": "ratio New Caledonia: 1982 / 2002"
+  },
+  {
+   "value": 1.318182,
+   "what": "ratio New Caledonia: 2002 / 1982"
+  },
+  {
+   "value": 8.1,
+   "what": "difference New Caledonia: 1982 vs 2007"
+  },
+  {
+   "value": 0.709677,
+   "what": "ratio New Caledonia: 1982 / 2007"
+  },
+  {
+   "value": 1.409091,
+   "what": "ratio New Caledonia: 2007 / 1982"
+  },
+  {
+   "value": 9.9,
+   "what": "difference New Caledonia: 1982 vs 2012"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio New Caledonia: 1982 / 2012"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio New Caledonia: 2012 / 1982"
+  },
+  {
+   "value": 11.8,
+   "what": "difference New Caledonia: 1982 vs 2017"
+  },
+  {
+   "value": 0.626582,
+   "what": "ratio New Caledonia: 1982 / 2017"
+  },
+  {
+   "value": 1.59596,
+   "what": "ratio New Caledonia: 2017 / 1982"
+  },
+  {
+   "value": 13.8,
+   "what": "difference New Caledonia: 1982 vs 2022"
+  },
+  {
+   "value": 0.589286,
+   "what": "ratio New Caledonia: 1982 / 2022"
+  },
+  {
+   "value": 1.69697,
+   "what": "ratio New Caledonia: 2022 / 1982"
+  },
+  {
+   "value": 1.3,
+   "what": "difference New Caledonia: 1987 vs 1992"
+  },
+  {
+   "value": 0.942731,
+   "what": "ratio New Caledonia: 1987 / 1992"
+  },
+  {
+   "value": 1.060748,
+   "what": "ratio New Caledonia: 1992 / 1987"
+  },
+  {
+   "value": 3.2,
+   "what": "difference New Caledonia: 1987 vs 1997"
+  },
+  {
+   "value": 0.869919,
+   "what": "ratio New Caledonia: 1987 / 1997"
+  },
+  {
+   "value": 1.149533,
+   "what": "ratio New Caledonia: 1997 / 1987"
+  },
+  {
+   "value": 4.7,
+   "what": "difference New Caledonia: 1987 vs 2002"
+  },
+  {
+   "value": 0.819923,
+   "what": "ratio New Caledonia: 1987 / 2002"
+  },
+  {
+   "value": 1.219626,
+   "what": "ratio New Caledonia: 2002 / 1987"
+  },
+  {
+   "value": 6.5,
+   "what": "difference New Caledonia: 1987 vs 2007"
+  },
+  {
+   "value": 0.767025,
+   "what": "ratio New Caledonia: 1987 / 2007"
+  },
+  {
+   "value": 1.303738,
+   "what": "ratio New Caledonia: 2007 / 1987"
+  },
+  {
+   "value": 8.3,
+   "what": "difference New Caledonia: 1987 vs 2012"
+  },
+  {
+   "value": 0.720539,
+   "what": "ratio New Caledonia: 1987 / 2012"
+  },
+  {
+   "value": 1.38785,
+   "what": "ratio New Caledonia: 2012 / 1987"
+  },
+  {
+   "value": 10.2,
+   "what": "difference New Caledonia: 1987 vs 2017"
+  },
+  {
+   "value": 0.677215,
+   "what": "ratio New Caledonia: 1987 / 2017"
+  },
+  {
+   "value": 1.476636,
+   "what": "ratio New Caledonia: 2017 / 1987"
+  },
+  {
+   "value": 12.2,
+   "what": "difference New Caledonia: 1987 vs 2022"
+  },
+  {
+   "value": 0.636905,
+   "what": "ratio New Caledonia: 1987 / 2022"
+  },
+  {
+   "value": 1.570093,
+   "what": "ratio New Caledonia: 2022 / 1987"
+  },
+  {
+   "value": 1.9,
+   "what": "difference New Caledonia: 1992 vs 1997"
+  },
+  {
+   "value": 0.922764,
+   "what": "ratio New Caledonia: 1992 / 1997"
+  },
+  {
+   "value": 1.0837,
+   "what": "ratio New Caledonia: 1997 / 1992"
+  },
+  {
+   "value": 3.4,
+   "what": "difference New Caledonia: 1992 vs 2002"
+  },
+  {
+   "value": 0.869732,
+   "what": "ratio New Caledonia: 1992 / 2002"
+  },
+  {
+   "value": 1.14978,
+   "what": "ratio New Caledonia: 2002 / 1992"
+  },
+  {
+   "value": 5.2,
+   "what": "difference New Caledonia: 1992 vs 2007"
+  },
+  {
+   "value": 0.81362,
+   "what": "ratio New Caledonia: 1992 / 2007"
+  },
+  {
+   "value": 1.229075,
+   "what": "ratio New Caledonia: 2007 / 1992"
+  },
+  {
+   "value": 7.0,
+   "what": "difference New Caledonia: 1992 vs 2012"
+  },
+  {
+   "value": 0.76431,
+   "what": "ratio New Caledonia: 1992 / 2012"
+  },
+  {
+   "value": 1.30837,
+   "what": "ratio New Caledonia: 2012 / 1992"
+  },
+  {
+   "value": 8.9,
+   "what": "difference New Caledonia: 1992 vs 2017"
+  },
+  {
+   "value": 0.718354,
+   "what": "ratio New Caledonia: 1992 / 2017"
+  },
+  {
+   "value": 1.39207,
+   "what": "ratio New Caledonia: 2017 / 1992"
+  },
+  {
+   "value": 10.9,
+   "what": "difference New Caledonia: 1992 vs 2022"
+  },
+  {
+   "value": 0.675595,
+   "what": "ratio New Caledonia: 1992 / 2022"
+  },
+  {
+   "value": 1.480176,
+   "what": "ratio New Caledonia: 2022 / 1992"
+  },
+  {
+   "value": 1.5,
+   "what": "difference New Caledonia: 1997 vs 2002"
+  },
+  {
+   "value": 0.942529,
+   "what": "ratio New Caledonia: 1997 / 2002"
+  },
+  {
+   "value": 1.060976,
+   "what": "ratio New Caledonia: 2002 / 1997"
+  },
+  {
+   "value": 3.3,
+   "what": "difference New Caledonia: 1997 vs 2007"
+  },
+  {
+   "value": 0.88172,
+   "what": "ratio New Caledonia: 1997 / 2007"
+  },
+  {
+   "value": 1.134146,
+   "what": "ratio New Caledonia: 2007 / 1997"
+  },
+  {
+   "value": 5.1,
+   "what": "difference New Caledonia: 1997 vs 2012"
+  },
+  {
+   "value": 0.828283,
+   "what": "ratio New Caledonia: 1997 / 2012"
+  },
+  {
+   "value": 1.207317,
+   "what": "ratio New Caledonia: 2012 / 1997"
+  },
+  {
+   "value": 7.0,
+   "what": "difference New Caledonia: 1997 vs 2017"
+  },
+  {
+   "value": 0.778481,
+   "what": "ratio New Caledonia: 1997 / 2017"
+  },
+  {
+   "value": 1.284553,
+   "what": "ratio New Caledonia: 2017 / 1997"
+  },
+  {
+   "value": 9.0,
+   "what": "difference New Caledonia: 1997 vs 2022"
+  },
+  {
+   "value": 0.732143,
+   "what": "ratio New Caledonia: 1997 / 2022"
+  },
+  {
+   "value": 1.365854,
+   "what": "ratio New Caledonia: 2022 / 1997"
+  },
+  {
+   "value": 1.8,
+   "what": "difference New Caledonia: 2002 vs 2007"
+  },
+  {
+   "value": 0.935484,
+   "what": "ratio New Caledonia: 2002 / 2007"
+  },
+  {
+   "value": 1.068966,
+   "what": "ratio New Caledonia: 2007 / 2002"
+  },
+  {
+   "value": 3.6,
+   "what": "difference New Caledonia: 2002 vs 2012"
+  },
+  {
+   "value": 0.878788,
+   "what": "ratio New Caledonia: 2002 / 2012"
+  },
+  {
+   "value": 1.137931,
+   "what": "ratio New Caledonia: 2012 / 2002"
+  },
+  {
+   "value": 5.5,
+   "what": "difference New Caledonia: 2002 vs 2017"
+  },
+  {
+   "value": 0.825949,
+   "what": "ratio New Caledonia: 2002 / 2017"
+  },
+  {
+   "value": 1.210728,
+   "what": "ratio New Caledonia: 2017 / 2002"
+  },
+  {
+   "value": 7.5,
+   "what": "difference New Caledonia: 2002 vs 2022"
+  },
+  {
+   "value": 0.776786,
+   "what": "ratio New Caledonia: 2002 / 2022"
+  },
+  {
+   "value": 1.287356,
+   "what": "ratio New Caledonia: 2022 / 2002"
+  },
+  {
+   "value": 1.8,
+   "what": "difference New Caledonia: 2007 vs 2012"
+  },
+  {
+   "value": 0.939394,
+   "what": "ratio New Caledonia: 2007 / 2012"
+  },
+  {
+   "value": 1.064516,
+   "what": "ratio New Caledonia: 2012 / 2007"
+  },
+  {
+   "value": 3.7,
+   "what": "difference New Caledonia: 2007 vs 2017"
+  },
+  {
+   "value": 0.882911,
+   "what": "ratio New Caledonia: 2007 / 2017"
+  },
+  {
+   "value": 1.132616,
+   "what": "ratio New Caledonia: 2017 / 2007"
+  },
+  {
+   "value": 5.7,
+   "what": "difference New Caledonia: 2007 vs 2022"
+  },
+  {
+   "value": 0.830357,
+   "what": "ratio New Caledonia: 2007 / 2022"
+  },
+  {
+   "value": 1.204301,
+   "what": "ratio New Caledonia: 2022 / 2007"
+  },
+  {
+   "value": 1.9,
+   "what": "difference New Caledonia: 2012 vs 2017"
+  },
+  {
+   "value": 0.939873,
+   "what": "ratio New Caledonia: 2012 / 2017"
+  },
+  {
+   "value": 1.063973,
+   "what": "ratio New Caledonia: 2017 / 2012"
+  },
+  {
+   "value": 3.9,
+   "what": "difference New Caledonia: 2012 vs 2022"
+  },
+  {
+   "value": 0.883929,
+   "what": "ratio New Caledonia: 2012 / 2022"
+  },
+  {
+   "value": 1.131313,
+   "what": "ratio New Caledonia: 2022 / 2012"
+  },
+  {
+   "value": 2.0,
+   "what": "difference New Caledonia: 2017 vs 2022"
+  },
+  {
+   "value": 0.940476,
+   "what": "ratio New Caledonia: 2017 / 2022"
+  },
+  {
+   "value": 1.063291,
+   "what": "ratio New Caledonia: 2022 / 2017"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1972",
+   "1977",
+   "1982",
+   "1987",
+   "1992",
+   "1997",
+   "2002",
+   "2007",
+   "2012",
+   "2017",
+   "2022"
+  ],
+  "series": [
+   "New Caledonia"
+  ]
+ }
+}

@@ -1,0 +1,2475 @@
+{
+ "id": "c075",
+ "type": "line",
+ "complexity": "5+",
+ "unit": "deaths per 100 births",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Child mortality, 5 countries, 2009-2014",
+ "x_label": "Year",
+ "y_label": "Child mortality (deaths per 100 births)",
+ "values": [
+  {
+   "x": "2009",
+   "series": "Austria",
+   "value": 0.4
+  },
+  {
+   "x": "2010",
+   "series": "Austria",
+   "value": 0.4
+  },
+  {
+   "x": "2011",
+   "series": "Austria",
+   "value": 0.4
+  },
+  {
+   "x": "2012",
+   "series": "Austria",
+   "value": 0.4
+  },
+  {
+   "x": "2013",
+   "series": "Austria",
+   "value": 0.4
+  },
+  {
+   "x": "2014",
+   "series": "Austria",
+   "value": 0.4
+  },
+  {
+   "x": "2009",
+   "series": "India",
+   "value": 6.1
+  },
+  {
+   "x": "2010",
+   "series": "India",
+   "value": 5.8
+  },
+  {
+   "x": "2011",
+   "series": "India",
+   "value": 5.5
+  },
+  {
+   "x": "2012",
+   "series": "India",
+   "value": 5.2
+  },
+  {
+   "x": "2013",
+   "series": "India",
+   "value": 4.9
+  },
+  {
+   "x": "2014",
+   "series": "India",
+   "value": 4.6
+  },
+  {
+   "x": "2009",
+   "series": "Kuwait",
+   "value": 1.1
+  },
+  {
+   "x": "2010",
+   "series": "Kuwait",
+   "value": 1.1
+  },
+  {
+   "x": "2011",
+   "series": "Kuwait",
+   "value": 1.0
+  },
+  {
+   "x": "2012",
+   "series": "Kuwait",
+   "value": 1.0
+  },
+  {
+   "x": "2013",
+   "series": "Kuwait",
+   "value": 1.0
+  },
+  {
+   "x": "2014",
+   "series": "Kuwait",
+   "value": 0.9
+  },
+  {
+   "x": "2009",
+   "series": "Morocco",
+   "value": 3.3
+  },
+  {
+   "x": "2010",
+   "series": "Morocco",
+   "value": 3.1
+  },
+  {
+   "x": "2011",
+   "series": "Morocco",
+   "value": 2.9
+  },
+  {
+   "x": "2012",
+   "series": "Morocco",
+   "value": 2.8
+  },
+  {
+   "x": "2013",
+   "series": "Morocco",
+   "value": 2.6
+  },
+  {
+   "x": "2014",
+   "series": "Morocco",
+   "value": 2.5
+  },
+  {
+   "x": "2009",
+   "series": "Poland",
+   "value": 0.6
+  },
+  {
+   "x": "2010",
+   "series": "Poland",
+   "value": 0.6
+  },
+  {
+   "x": "2011",
+   "series": "Poland",
+   "value": 0.6
+  },
+  {
+   "x": "2012",
+   "series": "Poland",
+   "value": 0.5
+  },
+  {
+   "x": "2013",
+   "series": "Poland",
+   "value": 0.5
+  },
+  {
+   "x": "2014",
+   "series": "Poland",
+   "value": 0.5
+  }
+ ],
+ "series": {
+  "Austria": {
+   "first": {
+    "at": "2009",
+    "value": 0.4
+   },
+   "last": {
+    "at": "2014",
+    "value": 0.4
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "2009",
+    "value": 0.4
+   },
+   "min": {
+    "at": "2009",
+    "value": 0.4
+   },
+   "mean": 0.4000000000000001,
+   "largest_step": {
+    "from": "2009",
+    "to": "2010",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "2009",
+     "to": "2010",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2010",
+     "to": "2011",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2011",
+     "to": "2012",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2012",
+     "to": "2013",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2013",
+     "to": "2014",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "India": {
+   "first": {
+    "at": "2009",
+    "value": 6.1
+   },
+   "last": {
+    "at": "2014",
+    "value": 4.6
+   },
+   "change": -1.5,
+   "direction": "down",
+   "pct_change": -24.590163934426233,
+   "max": {
+    "at": "2009",
+    "value": 6.1
+   },
+   "min": {
+    "at": "2014",
+    "value": 4.6
+   },
+   "mean": 5.3500000000000005,
+   "largest_step": {
+    "from": "2013",
+    "to": "2014",
+    "change": -0.3000000000000007
+   },
+   "steps": [
+    {
+     "from": "2009",
+     "to": "2010",
+     "change": -0.2999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "2010",
+     "to": "2011",
+     "change": -0.2999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "2011",
+     "to": "2012",
+     "change": -0.2999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "2012",
+     "to": "2013",
+     "change": -0.2999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "2013",
+     "to": "2014",
+     "change": -0.3000000000000007,
+     "direction": "down"
+    }
+   ]
+  },
+  "Kuwait": {
+   "first": {
+    "at": "2009",
+    "value": 1.1
+   },
+   "last": {
+    "at": "2014",
+    "value": 0.9
+   },
+   "change": -0.20000000000000007,
+   "direction": "down",
+   "pct_change": -18.181818181818183,
+   "max": {
+    "at": "2009",
+    "value": 1.1
+   },
+   "min": {
+    "at": "2014",
+    "value": 0.9
+   },
+   "mean": 1.0166666666666668,
+   "largest_step": {
+    "from": "2010",
+    "to": "2011",
+    "change": -0.10000000000000009
+   },
+   "steps": [
+    {
+     "from": "2009",
+     "to": "2010",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2010",
+     "to": "2011",
+     "change": -0.10000000000000009,
+     "direction": "down"
+    },
+    {
+     "from": "2011",
+     "to": "2012",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2012",
+     "to": "2013",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2013",
+     "to": "2014",
+     "change": -0.09999999999999998,
+     "direction": "down"
+    }
+   ]
+  },
+  "Morocco": {
+   "first": {
+    "at": "2009",
+    "value": 3.3
+   },
+   "last": {
+    "at": "2014",
+    "value": 2.5
+   },
+   "change": -0.7999999999999998,
+   "direction": "down",
+   "pct_change": -24.24242424242424,
+   "max": {
+    "at": "2009",
+    "value": 3.3
+   },
+   "min": {
+    "at": "2014",
+    "value": 2.5
+   },
+   "mean": 2.8666666666666667,
+   "largest_step": {
+    "from": "2010",
+    "to": "2011",
+    "change": -0.20000000000000018
+   },
+   "steps": [
+    {
+     "from": "2009",
+     "to": "2010",
+     "change": -0.19999999999999973,
+     "direction": "down"
+    },
+    {
+     "from": "2010",
+     "to": "2011",
+     "change": -0.20000000000000018,
+     "direction": "down"
+    },
+    {
+     "from": "2011",
+     "to": "2012",
+     "change": -0.10000000000000009,
+     "direction": "down"
+    },
+    {
+     "from": "2012",
+     "to": "2013",
+     "change": -0.19999999999999973,
+     "direction": "down"
+    },
+    {
+     "from": "2013",
+     "to": "2014",
+     "change": -0.10000000000000009,
+     "direction": "down"
+    }
+   ]
+  },
+  "Poland": {
+   "first": {
+    "at": "2009",
+    "value": 0.6
+   },
+   "last": {
+    "at": "2014",
+    "value": 0.5
+   },
+   "change": -0.09999999999999998,
+   "direction": "down",
+   "pct_change": -16.666666666666664,
+   "max": {
+    "at": "2009",
+    "value": 0.6
+   },
+   "min": {
+    "at": "2012",
+    "value": 0.5
+   },
+   "mean": 0.5499999999999999,
+   "largest_step": {
+    "from": "2011",
+    "to": "2012",
+    "change": -0.09999999999999998
+   },
+   "steps": [
+    {
+     "from": "2009",
+     "to": "2010",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2010",
+     "to": "2011",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2011",
+     "to": "2012",
+     "change": -0.09999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "2012",
+     "to": "2013",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2013",
+     "to": "2014",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "2009": {
+   "max": {
+    "series": "India",
+    "value": 6.1
+   },
+   "min": {
+    "series": "Austria",
+    "value": 0.4
+   }
+  },
+  "2010": {
+   "max": {
+    "series": "India",
+    "value": 5.8
+   },
+   "min": {
+    "series": "Austria",
+    "value": 0.4
+   }
+  },
+  "2011": {
+   "max": {
+    "series": "India",
+    "value": 5.5
+   },
+   "min": {
+    "series": "Austria",
+    "value": 0.4
+   }
+  },
+  "2012": {
+   "max": {
+    "series": "India",
+    "value": 5.2
+   },
+   "min": {
+    "series": "Austria",
+    "value": 0.4
+   }
+  },
+  "2013": {
+   "max": {
+    "series": "India",
+    "value": 4.9
+   },
+   "min": {
+    "series": "Austria",
+    "value": 0.4
+   }
+  },
+  "2014": {
+   "max": {
+    "series": "India",
+    "value": 4.6
+   },
+   "min": {
+    "series": "Austria",
+    "value": 0.4
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2009",
+   "series": "India",
+   "value": 6.1
+  },
+  "min": {
+   "x": "2009",
+   "series": "Austria",
+   "value": 0.4
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.4,
+   "what": "value Austria at 2009"
+  },
+  {
+   "value": 0.4,
+   "what": "value Austria at 2010"
+  },
+  {
+   "value": 0.4,
+   "what": "value Austria at 2011"
+  },
+  {
+   "value": 0.4,
+   "what": "value Austria at 2012"
+  },
+  {
+   "value": 0.4,
+   "what": "value Austria at 2013"
+  },
+  {
+   "value": 0.4,
+   "what": "value Austria at 2014"
+  },
+  {
+   "value": 6.1,
+   "what": "value India at 2009"
+  },
+  {
+   "value": 5.8,
+   "what": "value India at 2010"
+  },
+  {
+   "value": 5.5,
+   "what": "value India at 2011"
+  },
+  {
+   "value": 5.2,
+   "what": "value India at 2012"
+  },
+  {
+   "value": 4.9,
+   "what": "value India at 2013"
+  },
+  {
+   "value": 4.6,
+   "what": "value India at 2014"
+  },
+  {
+   "value": 1.1,
+   "what": "value Kuwait at 2009"
+  },
+  {
+   "value": 1.1,
+   "what": "value Kuwait at 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "value Kuwait at 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "value Kuwait at 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "value Kuwait at 2013"
+  },
+  {
+   "value": 0.9,
+   "what": "value Kuwait at 2014"
+  },
+  {
+   "value": 3.3,
+   "what": "value Morocco at 2009"
+  },
+  {
+   "value": 3.1,
+   "what": "value Morocco at 2010"
+  },
+  {
+   "value": 2.9,
+   "what": "value Morocco at 2011"
+  },
+  {
+   "value": 2.8,
+   "what": "value Morocco at 2012"
+  },
+  {
+   "value": 2.6,
+   "what": "value Morocco at 2013"
+  },
+  {
+   "value": 2.5,
+   "what": "value Morocco at 2014"
+  },
+  {
+   "value": 0.6,
+   "what": "value Poland at 2009"
+  },
+  {
+   "value": 0.6,
+   "what": "value Poland at 2010"
+  },
+  {
+   "value": 0.6,
+   "what": "value Poland at 2011"
+  },
+  {
+   "value": 0.5,
+   "what": "value Poland at 2012"
+  },
+  {
+   "value": 0.5,
+   "what": "value Poland at 2013"
+  },
+  {
+   "value": 0.5,
+   "what": "value Poland at 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2009 to 2014"
+  },
+  {
+   "value": 0.4,
+   "what": "mean Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2009 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2009 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2009 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2009 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2009 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2009 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2009 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2009 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2009 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2009 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2010 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2010 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2010 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2010 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2010 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2010 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2010 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2010 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2011 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2011 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2011 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2011 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2011 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2011 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2012 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2012 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2012 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2012 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2013 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2013 to 2014"
+  },
+  {
+   "value": 1.5,
+   "what": "change India 2009 to 2014"
+  },
+  {
+   "value": 5.35,
+   "what": "mean India"
+  },
+  {
+   "value": 24.590164,
+   "what": "percent change India"
+  },
+  {
+   "value": 0.3,
+   "what": "change India 2009 to 2010"
+  },
+  {
+   "value": 4.918033,
+   "what": "percent change India 2009 to 2010"
+  },
+  {
+   "value": 0.6,
+   "what": "change India 2009 to 2011"
+  },
+  {
+   "value": 9.836066,
+   "what": "percent change India 2009 to 2011"
+  },
+  {
+   "value": 0.9,
+   "what": "change India 2009 to 2012"
+  },
+  {
+   "value": 14.754098,
+   "what": "percent change India 2009 to 2012"
+  },
+  {
+   "value": 1.2,
+   "what": "change India 2009 to 2013"
+  },
+  {
+   "value": 19.672131,
+   "what": "percent change India 2009 to 2013"
+  },
+  {
+   "value": 1.5,
+   "what": "change India 2009 to 2014"
+  },
+  {
+   "value": 24.590164,
+   "what": "percent change India 2009 to 2014"
+  },
+  {
+   "value": 0.3,
+   "what": "change India 2010 to 2011"
+  },
+  {
+   "value": 5.172414,
+   "what": "percent change India 2010 to 2011"
+  },
+  {
+   "value": 0.6,
+   "what": "change India 2010 to 2012"
+  },
+  {
+   "value": 10.344828,
+   "what": "percent change India 2010 to 2012"
+  },
+  {
+   "value": 0.9,
+   "what": "change India 2010 to 2013"
+  },
+  {
+   "value": 15.517241,
+   "what": "percent change India 2010 to 2013"
+  },
+  {
+   "value": 1.2,
+   "what": "change India 2010 to 2014"
+  },
+  {
+   "value": 20.689655,
+   "what": "percent change India 2010 to 2014"
+  },
+  {
+   "value": 0.3,
+   "what": "change India 2011 to 2012"
+  },
+  {
+   "value": 5.454545,
+   "what": "percent change India 2011 to 2012"
+  },
+  {
+   "value": 0.6,
+   "what": "change India 2011 to 2013"
+  },
+  {
+   "value": 10.909091,
+   "what": "percent change India 2011 to 2013"
+  },
+  {
+   "value": 0.9,
+   "what": "change India 2011 to 2014"
+  },
+  {
+   "value": 16.363636,
+   "what": "percent change India 2011 to 2014"
+  },
+  {
+   "value": 0.3,
+   "what": "change India 2012 to 2013"
+  },
+  {
+   "value": 5.769231,
+   "what": "percent change India 2012 to 2013"
+  },
+  {
+   "value": 0.6,
+   "what": "change India 2012 to 2014"
+  },
+  {
+   "value": 11.538462,
+   "what": "percent change India 2012 to 2014"
+  },
+  {
+   "value": 0.3,
+   "what": "change India 2013 to 2014"
+  },
+  {
+   "value": 6.122449,
+   "what": "percent change India 2013 to 2014"
+  },
+  {
+   "value": 0.2,
+   "what": "change Kuwait 2009 to 2014"
+  },
+  {
+   "value": 1.016667,
+   "what": "mean Kuwait"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Kuwait"
+  },
+  {
+   "value": 0.0,
+   "what": "change Kuwait 2009 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Kuwait 2009 to 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "change Kuwait 2009 to 2011"
+  },
+  {
+   "value": 9.090909,
+   "what": "percent change Kuwait 2009 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Kuwait 2009 to 2012"
+  },
+  {
+   "value": 9.090909,
+   "what": "percent change Kuwait 2009 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change Kuwait 2009 to 2013"
+  },
+  {
+   "value": 9.090909,
+   "what": "percent change Kuwait 2009 to 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "change Kuwait 2009 to 2014"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Kuwait 2009 to 2014"
+  },
+  {
+   "value": 0.1,
+   "what": "change Kuwait 2010 to 2011"
+  },
+  {
+   "value": 9.090909,
+   "what": "percent change Kuwait 2010 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Kuwait 2010 to 2012"
+  },
+  {
+   "value": 9.090909,
+   "what": "percent change Kuwait 2010 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change Kuwait 2010 to 2013"
+  },
+  {
+   "value": 9.090909,
+   "what": "percent change Kuwait 2010 to 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "change Kuwait 2010 to 2014"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Kuwait 2010 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Kuwait 2011 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Kuwait 2011 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Kuwait 2011 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Kuwait 2011 to 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "change Kuwait 2011 to 2014"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Kuwait 2011 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Kuwait 2012 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Kuwait 2012 to 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "change Kuwait 2012 to 2014"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Kuwait 2012 to 2014"
+  },
+  {
+   "value": 0.1,
+   "what": "change Kuwait 2013 to 2014"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Kuwait 2013 to 2014"
+  },
+  {
+   "value": 0.8,
+   "what": "change Morocco 2009 to 2014"
+  },
+  {
+   "value": 2.866667,
+   "what": "mean Morocco"
+  },
+  {
+   "value": 24.242424,
+   "what": "percent change Morocco"
+  },
+  {
+   "value": 0.2,
+   "what": "change Morocco 2009 to 2010"
+  },
+  {
+   "value": 6.060606,
+   "what": "percent change Morocco 2009 to 2010"
+  },
+  {
+   "value": 0.4,
+   "what": "change Morocco 2009 to 2011"
+  },
+  {
+   "value": 12.121212,
+   "what": "percent change Morocco 2009 to 2011"
+  },
+  {
+   "value": 0.5,
+   "what": "change Morocco 2009 to 2012"
+  },
+  {
+   "value": 15.151515,
+   "what": "percent change Morocco 2009 to 2012"
+  },
+  {
+   "value": 0.7,
+   "what": "change Morocco 2009 to 2013"
+  },
+  {
+   "value": 21.212121,
+   "what": "percent change Morocco 2009 to 2013"
+  },
+  {
+   "value": 0.8,
+   "what": "change Morocco 2009 to 2014"
+  },
+  {
+   "value": 24.242424,
+   "what": "percent change Morocco 2009 to 2014"
+  },
+  {
+   "value": 0.2,
+   "what": "change Morocco 2010 to 2011"
+  },
+  {
+   "value": 6.451613,
+   "what": "percent change Morocco 2010 to 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "change Morocco 2010 to 2012"
+  },
+  {
+   "value": 9.677419,
+   "what": "percent change Morocco 2010 to 2012"
+  },
+  {
+   "value": 0.5,
+   "what": "change Morocco 2010 to 2013"
+  },
+  {
+   "value": 16.129032,
+   "what": "percent change Morocco 2010 to 2013"
+  },
+  {
+   "value": 0.6,
+   "what": "change Morocco 2010 to 2014"
+  },
+  {
+   "value": 19.354839,
+   "what": "percent change Morocco 2010 to 2014"
+  },
+  {
+   "value": 0.1,
+   "what": "change Morocco 2011 to 2012"
+  },
+  {
+   "value": 3.448276,
+   "what": "percent change Morocco 2011 to 2012"
+  },
+  {
+   "value": 0.3,
+   "what": "change Morocco 2011 to 2013"
+  },
+  {
+   "value": 10.344828,
+   "what": "percent change Morocco 2011 to 2013"
+  },
+  {
+   "value": 0.4,
+   "what": "change Morocco 2011 to 2014"
+  },
+  {
+   "value": 13.793103,
+   "what": "percent change Morocco 2011 to 2014"
+  },
+  {
+   "value": 0.2,
+   "what": "change Morocco 2012 to 2013"
+  },
+  {
+   "value": 7.142857,
+   "what": "percent change Morocco 2012 to 2013"
+  },
+  {
+   "value": 0.3,
+   "what": "change Morocco 2012 to 2014"
+  },
+  {
+   "value": 10.714286,
+   "what": "percent change Morocco 2012 to 2014"
+  },
+  {
+   "value": 0.1,
+   "what": "change Morocco 2013 to 2014"
+  },
+  {
+   "value": 3.846154,
+   "what": "percent change Morocco 2013 to 2014"
+  },
+  {
+   "value": 0.1,
+   "what": "change Poland 2009 to 2014"
+  },
+  {
+   "value": 0.55,
+   "what": "mean Poland"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Poland"
+  },
+  {
+   "value": 0.0,
+   "what": "change Poland 2009 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Poland 2009 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Poland 2009 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Poland 2009 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Poland 2009 to 2012"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Poland 2009 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change Poland 2009 to 2013"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Poland 2009 to 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "change Poland 2009 to 2014"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Poland 2009 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Poland 2010 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Poland 2010 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Poland 2010 to 2012"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Poland 2010 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change Poland 2010 to 2013"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Poland 2010 to 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "change Poland 2010 to 2014"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Poland 2010 to 2014"
+  },
+  {
+   "value": 0.1,
+   "what": "change Poland 2011 to 2012"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Poland 2011 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change Poland 2011 to 2013"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Poland 2011 to 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "change Poland 2011 to 2014"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Poland 2011 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Poland 2012 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Poland 2012 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Poland 2012 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Poland 2012 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Poland 2013 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Poland 2013 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2009 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2009 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2010 / 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2009 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2009 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2011 / 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2009 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2009 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2012 / 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2009 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2009 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2013 / 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2009 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2009 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2014 / 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2010 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2010 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2011 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2010 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2010 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2012 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2010 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2010 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2013 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2010 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2010 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2014 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2011 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2011 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2012 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2011 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2011 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2013 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2011 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2011 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2014 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2012 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2012 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2013 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2012 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2012 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2014 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Austria: 2013 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2013 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Austria: 2014 / 2013"
+  },
+  {
+   "value": 0.3,
+   "what": "difference India: 2009 vs 2010"
+  },
+  {
+   "value": 1.051724,
+   "what": "ratio India: 2009 / 2010"
+  },
+  {
+   "value": 0.95082,
+   "what": "ratio India: 2010 / 2009"
+  },
+  {
+   "value": 0.6,
+   "what": "difference India: 2009 vs 2011"
+  },
+  {
+   "value": 1.109091,
+   "what": "ratio India: 2009 / 2011"
+  },
+  {
+   "value": 0.901639,
+   "what": "ratio India: 2011 / 2009"
+  },
+  {
+   "value": 0.9,
+   "what": "difference India: 2009 vs 2012"
+  },
+  {
+   "value": 1.173077,
+   "what": "ratio India: 2009 / 2012"
+  },
+  {
+   "value": 0.852459,
+   "what": "ratio India: 2012 / 2009"
+  },
+  {
+   "value": 1.2,
+   "what": "difference India: 2009 vs 2013"
+  },
+  {
+   "value": 1.244898,
+   "what": "ratio India: 2009 / 2013"
+  },
+  {
+   "value": 0.803279,
+   "what": "ratio India: 2013 / 2009"
+  },
+  {
+   "value": 1.5,
+   "what": "difference India: 2009 vs 2014"
+  },
+  {
+   "value": 1.326087,
+   "what": "ratio India: 2009 / 2014"
+  },
+  {
+   "value": 0.754098,
+   "what": "ratio India: 2014 / 2009"
+  },
+  {
+   "value": 0.3,
+   "what": "difference India: 2010 vs 2011"
+  },
+  {
+   "value": 1.054545,
+   "what": "ratio India: 2010 / 2011"
+  },
+  {
+   "value": 0.948276,
+   "what": "ratio India: 2011 / 2010"
+  },
+  {
+   "value": 0.6,
+   "what": "difference India: 2010 vs 2012"
+  },
+  {
+   "value": 1.115385,
+   "what": "ratio India: 2010 / 2012"
+  },
+  {
+   "value": 0.896552,
+   "what": "ratio India: 2012 / 2010"
+  },
+  {
+   "value": 0.9,
+   "what": "difference India: 2010 vs 2013"
+  },
+  {
+   "value": 1.183673,
+   "what": "ratio India: 2010 / 2013"
+  },
+  {
+   "value": 0.844828,
+   "what": "ratio India: 2013 / 2010"
+  },
+  {
+   "value": 1.2,
+   "what": "difference India: 2010 vs 2014"
+  },
+  {
+   "value": 1.26087,
+   "what": "ratio India: 2010 / 2014"
+  },
+  {
+   "value": 0.793103,
+   "what": "ratio India: 2014 / 2010"
+  },
+  {
+   "value": 0.3,
+   "what": "difference India: 2011 vs 2012"
+  },
+  {
+   "value": 1.057692,
+   "what": "ratio India: 2011 / 2012"
+  },
+  {
+   "value": 0.945455,
+   "what": "ratio India: 2012 / 2011"
+  },
+  {
+   "value": 0.6,
+   "what": "difference India: 2011 vs 2013"
+  },
+  {
+   "value": 1.122449,
+   "what": "ratio India: 2011 / 2013"
+  },
+  {
+   "value": 0.890909,
+   "what": "ratio India: 2013 / 2011"
+  },
+  {
+   "value": 0.9,
+   "what": "difference India: 2011 vs 2014"
+  },
+  {
+   "value": 1.195652,
+   "what": "ratio India: 2011 / 2014"
+  },
+  {
+   "value": 0.836364,
+   "what": "ratio India: 2014 / 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "difference India: 2012 vs 2013"
+  },
+  {
+   "value": 1.061224,
+   "what": "ratio India: 2012 / 2013"
+  },
+  {
+   "value": 0.942308,
+   "what": "ratio India: 2013 / 2012"
+  },
+  {
+   "value": 0.6,
+   "what": "difference India: 2012 vs 2014"
+  },
+  {
+   "value": 1.130435,
+   "what": "ratio India: 2012 / 2014"
+  },
+  {
+   "value": 0.884615,
+   "what": "ratio India: 2014 / 2012"
+  },
+  {
+   "value": 0.3,
+   "what": "difference India: 2013 vs 2014"
+  },
+  {
+   "value": 1.065217,
+   "what": "ratio India: 2013 / 2014"
+  },
+  {
+   "value": 0.938776,
+   "what": "ratio India: 2014 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Kuwait: 2009 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Kuwait: 2009 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Kuwait: 2010 / 2009"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Kuwait: 2009 vs 2011"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Kuwait: 2009 / 2011"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Kuwait: 2011 / 2009"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Kuwait: 2009 vs 2012"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Kuwait: 2009 / 2012"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Kuwait: 2012 / 2009"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Kuwait: 2009 vs 2013"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Kuwait: 2009 / 2013"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Kuwait: 2013 / 2009"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Kuwait: 2009 vs 2014"
+  },
+  {
+   "value": 1.222222,
+   "what": "ratio Kuwait: 2009 / 2014"
+  },
+  {
+   "value": 0.818182,
+   "what": "ratio Kuwait: 2014 / 2009"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Kuwait: 2010 vs 2011"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Kuwait: 2010 / 2011"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Kuwait: 2011 / 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Kuwait: 2010 vs 2012"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Kuwait: 2010 / 2012"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Kuwait: 2012 / 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Kuwait: 2010 vs 2013"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Kuwait: 2010 / 2013"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Kuwait: 2013 / 2010"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Kuwait: 2010 vs 2014"
+  },
+  {
+   "value": 1.222222,
+   "what": "ratio Kuwait: 2010 / 2014"
+  },
+  {
+   "value": 0.818182,
+   "what": "ratio Kuwait: 2014 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Kuwait: 2011 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Kuwait: 2011 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Kuwait: 2012 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Kuwait: 2011 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Kuwait: 2011 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Kuwait: 2013 / 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Kuwait: 2011 vs 2014"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Kuwait: 2011 / 2014"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Kuwait: 2014 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Kuwait: 2012 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Kuwait: 2012 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Kuwait: 2013 / 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Kuwait: 2012 vs 2014"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Kuwait: 2012 / 2014"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Kuwait: 2014 / 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Kuwait: 2013 vs 2014"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Kuwait: 2013 / 2014"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Kuwait: 2014 / 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Morocco: 2009 vs 2010"
+  },
+  {
+   "value": 1.064516,
+   "what": "ratio Morocco: 2009 / 2010"
+  },
+  {
+   "value": 0.939394,
+   "what": "ratio Morocco: 2010 / 2009"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Morocco: 2009 vs 2011"
+  },
+  {
+   "value": 1.137931,
+   "what": "ratio Morocco: 2009 / 2011"
+  },
+  {
+   "value": 0.878788,
+   "what": "ratio Morocco: 2011 / 2009"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Morocco: 2009 vs 2012"
+  },
+  {
+   "value": 1.178571,
+   "what": "ratio Morocco: 2009 / 2012"
+  },
+  {
+   "value": 0.848485,
+   "what": "ratio Morocco: 2012 / 2009"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Morocco: 2009 vs 2013"
+  },
+  {
+   "value": 1.269231,
+   "what": "ratio Morocco: 2009 / 2013"
+  },
+  {
+   "value": 0.787879,
+   "what": "ratio Morocco: 2013 / 2009"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Morocco: 2009 vs 2014"
+  },
+  {
+   "value": 1.32,
+   "what": "ratio Morocco: 2009 / 2014"
+  },
+  {
+   "value": 0.757576,
+   "what": "ratio Morocco: 2014 / 2009"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Morocco: 2010 vs 2011"
+  },
+  {
+   "value": 1.068966,
+   "what": "ratio Morocco: 2010 / 2011"
+  },
+  {
+   "value": 0.935484,
+   "what": "ratio Morocco: 2011 / 2010"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Morocco: 2010 vs 2012"
+  },
+  {
+   "value": 1.107143,
+   "what": "ratio Morocco: 2010 / 2012"
+  },
+  {
+   "value": 0.903226,
+   "what": "ratio Morocco: 2012 / 2010"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Morocco: 2010 vs 2013"
+  },
+  {
+   "value": 1.192308,
+   "what": "ratio Morocco: 2010 / 2013"
+  },
+  {
+   "value": 0.83871,
+   "what": "ratio Morocco: 2013 / 2010"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Morocco: 2010 vs 2014"
+  },
+  {
+   "value": 1.24,
+   "what": "ratio Morocco: 2010 / 2014"
+  },
+  {
+   "value": 0.806452,
+   "what": "ratio Morocco: 2014 / 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Morocco: 2011 vs 2012"
+  },
+  {
+   "value": 1.035714,
+   "what": "ratio Morocco: 2011 / 2012"
+  },
+  {
+   "value": 0.965517,
+   "what": "ratio Morocco: 2012 / 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Morocco: 2011 vs 2013"
+  },
+  {
+   "value": 1.115385,
+   "what": "ratio Morocco: 2011 / 2013"
+  },
+  {
+   "value": 0.896552,
+   "what": "ratio Morocco: 2013 / 2011"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Morocco: 2011 vs 2014"
+  },
+  {
+   "value": 1.16,
+   "what": "ratio Morocco: 2011 / 2014"
+  },
+  {
+   "value": 0.862069,
+   "what": "ratio Morocco: 2014 / 2011"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Morocco: 2012 vs 2013"
+  },
+  {
+   "value": 1.076923,
+   "what": "ratio Morocco: 2012 / 2013"
+  },
+  {
+   "value": 0.928571,
+   "what": "ratio Morocco: 2013 / 2012"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Morocco: 2012 vs 2014"
+  },
+  {
+   "value": 1.12,
+   "what": "ratio Morocco: 2012 / 2014"
+  },
+  {
+   "value": 0.892857,
+   "what": "ratio Morocco: 2014 / 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Morocco: 2013 vs 2014"
+  },
+  {
+   "value": 1.04,
+   "what": "ratio Morocco: 2013 / 2014"
+  },
+  {
+   "value": 0.961538,
+   "what": "ratio Morocco: 2014 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Poland: 2009 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Poland: 2009 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Poland: 2010 / 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Poland: 2009 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Poland: 2009 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Poland: 2011 / 2009"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Poland: 2009 vs 2012"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Poland: 2009 / 2012"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Poland: 2012 / 2009"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Poland: 2009 vs 2013"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Poland: 2009 / 2013"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Poland: 2013 / 2009"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Poland: 2009 vs 2014"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Poland: 2009 / 2014"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Poland: 2014 / 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Poland: 2010 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Poland: 2010 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Poland: 2011 / 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Poland: 2010 vs 2012"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Poland: 2010 / 2012"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Poland: 2012 / 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Poland: 2010 vs 2013"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Poland: 2010 / 2013"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Poland: 2013 / 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Poland: 2010 vs 2014"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Poland: 2010 / 2014"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Poland: 2014 / 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Poland: 2011 vs 2012"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Poland: 2011 / 2012"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Poland: 2012 / 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Poland: 2011 vs 2013"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Poland: 2011 / 2013"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Poland: 2013 / 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Poland: 2011 vs 2014"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Poland: 2011 / 2014"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Poland: 2014 / 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Poland: 2012 vs 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Poland: 2012 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Poland: 2013 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Poland: 2012 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Poland: 2012 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Poland: 2014 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Poland: 2013 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Poland: 2013 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Poland: 2014 / 2013"
+  },
+  {
+   "value": 5.7,
+   "what": "difference at 2009: Austria vs India"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 2009: Austria vs Kuwait"
+  },
+  {
+   "value": 2.9,
+   "what": "difference at 2009: Austria vs Morocco"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at 2009: Austria vs Poland"
+  },
+  {
+   "value": 5.0,
+   "what": "difference at 2009: India vs Kuwait"
+  },
+  {
+   "value": 2.8,
+   "what": "difference at 2009: India vs Morocco"
+  },
+  {
+   "value": 5.5,
+   "what": "difference at 2009: India vs Poland"
+  },
+  {
+   "value": 2.2,
+   "what": "difference at 2009: Kuwait vs Morocco"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 2009: Kuwait vs Poland"
+  },
+  {
+   "value": 2.7,
+   "what": "difference at 2009: Morocco vs Poland"
+  },
+  {
+   "value": 5.4,
+   "what": "difference at 2010: Austria vs India"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 2010: Austria vs Kuwait"
+  },
+  {
+   "value": 2.7,
+   "what": "difference at 2010: Austria vs Morocco"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at 2010: Austria vs Poland"
+  },
+  {
+   "value": 4.7,
+   "what": "difference at 2010: India vs Kuwait"
+  },
+  {
+   "value": 2.7,
+   "what": "difference at 2010: India vs Morocco"
+  },
+  {
+   "value": 5.2,
+   "what": "difference at 2010: India vs Poland"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at 2010: Kuwait vs Morocco"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 2010: Kuwait vs Poland"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at 2010: Morocco vs Poland"
+  },
+  {
+   "value": 5.1,
+   "what": "difference at 2011: Austria vs India"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 2011: Austria vs Kuwait"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at 2011: Austria vs Morocco"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at 2011: Austria vs Poland"
+  },
+  {
+   "value": 4.5,
+   "what": "difference at 2011: India vs Kuwait"
+  },
+  {
+   "value": 2.6,
+   "what": "difference at 2011: India vs Morocco"
+  },
+  {
+   "value": 4.9,
+   "what": "difference at 2011: India vs Poland"
+  },
+  {
+   "value": 1.9,
+   "what": "difference at 2011: Kuwait vs Morocco"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at 2011: Kuwait vs Poland"
+  },
+  {
+   "value": 2.3,
+   "what": "difference at 2011: Morocco vs Poland"
+  },
+  {
+   "value": 4.8,
+   "what": "difference at 2012: Austria vs India"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 2012: Austria vs Kuwait"
+  },
+  {
+   "value": 2.4,
+   "what": "difference at 2012: Austria vs Morocco"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2012: Austria vs Poland"
+  },
+  {
+   "value": 4.2,
+   "what": "difference at 2012: India vs Kuwait"
+  },
+  {
+   "value": 2.4,
+   "what": "difference at 2012: India vs Morocco"
+  },
+  {
+   "value": 4.7,
+   "what": "difference at 2012: India vs Poland"
+  },
+  {
+   "value": 1.8,
+   "what": "difference at 2012: Kuwait vs Morocco"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 2012: Kuwait vs Poland"
+  },
+  {
+   "value": 2.3,
+   "what": "difference at 2012: Morocco vs Poland"
+  },
+  {
+   "value": 4.5,
+   "what": "difference at 2013: Austria vs India"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 2013: Austria vs Kuwait"
+  },
+  {
+   "value": 2.2,
+   "what": "difference at 2013: Austria vs Morocco"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2013: Austria vs Poland"
+  },
+  {
+   "value": 3.9,
+   "what": "difference at 2013: India vs Kuwait"
+  },
+  {
+   "value": 2.3,
+   "what": "difference at 2013: India vs Morocco"
+  },
+  {
+   "value": 4.4,
+   "what": "difference at 2013: India vs Poland"
+  },
+  {
+   "value": 1.6,
+   "what": "difference at 2013: Kuwait vs Morocco"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 2013: Kuwait vs Poland"
+  },
+  {
+   "value": 2.1,
+   "what": "difference at 2013: Morocco vs Poland"
+  },
+  {
+   "value": 4.2,
+   "what": "difference at 2014: Austria vs India"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 2014: Austria vs Kuwait"
+  },
+  {
+   "value": 2.1,
+   "what": "difference at 2014: Austria vs Morocco"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2014: Austria vs Poland"
+  },
+  {
+   "value": 3.7,
+   "what": "difference at 2014: India vs Kuwait"
+  },
+  {
+   "value": 2.1,
+   "what": "difference at 2014: India vs Morocco"
+  },
+  {
+   "value": 4.1,
+   "what": "difference at 2014: India vs Poland"
+  },
+  {
+   "value": 1.6,
+   "what": "difference at 2014: Kuwait vs Morocco"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at 2014: Kuwait vs Poland"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at 2014: Morocco vs Poland"
+  }
+ ],
+ "entities": {
+  "x": [
+   "2009",
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014"
+  ],
+  "series": [
+   "Austria",
+   "India",
+   "Kuwait",
+   "Morocco",
+   "Poland"
+  ]
+ }
+}

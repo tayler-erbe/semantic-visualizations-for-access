@@ -1,0 +1,531 @@
+{
+ "id": "c019",
+ "type": "line",
+ "complexity": "1",
+ "unit": "births per woman",
+ "decimals": 2,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Children born per woman, Madagascar, 1966-1976",
+ "x_label": "Year",
+ "y_label": "Children born per woman (births per woman)",
+ "values": [
+  {
+   "x": "1966",
+   "series": "Madagascar",
+   "value": 7.16
+  },
+  {
+   "x": "1968",
+   "series": "Madagascar",
+   "value": 7.13
+  },
+  {
+   "x": "1970",
+   "series": "Madagascar",
+   "value": 7.1
+  },
+  {
+   "x": "1972",
+   "series": "Madagascar",
+   "value": 7.04
+  },
+  {
+   "x": "1974",
+   "series": "Madagascar",
+   "value": 6.99
+  },
+  {
+   "x": "1976",
+   "series": "Madagascar",
+   "value": 6.95
+  }
+ ],
+ "series": {
+  "Madagascar": {
+   "first": {
+    "at": "1966",
+    "value": 7.16
+   },
+   "last": {
+    "at": "1976",
+    "value": 6.95
+   },
+   "change": -0.20999999999999996,
+   "direction": "down",
+   "pct_change": -2.932960893854748,
+   "max": {
+    "at": "1966",
+    "value": 7.16
+   },
+   "min": {
+    "at": "1976",
+    "value": 6.95
+   },
+   "mean": 7.0616666666666665,
+   "largest_step": {
+    "from": "1970",
+    "to": "1972",
+    "change": -0.05999999999999961
+   },
+   "steps": [
+    {
+     "from": "1966",
+     "to": "1968",
+     "change": -0.03000000000000025,
+     "direction": "down"
+    },
+    {
+     "from": "1968",
+     "to": "1970",
+     "change": -0.03000000000000025,
+     "direction": "down"
+    },
+    {
+     "from": "1970",
+     "to": "1972",
+     "change": -0.05999999999999961,
+     "direction": "down"
+    },
+    {
+     "from": "1972",
+     "to": "1974",
+     "change": -0.04999999999999982,
+     "direction": "down"
+    },
+    {
+     "from": "1974",
+     "to": "1976",
+     "change": -0.040000000000000036,
+     "direction": "down"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1966": {
+   "max": {
+    "series": "Madagascar",
+    "value": 7.16
+   },
+   "min": {
+    "series": "Madagascar",
+    "value": 7.16
+   }
+  },
+  "1968": {
+   "max": {
+    "series": "Madagascar",
+    "value": 7.13
+   },
+   "min": {
+    "series": "Madagascar",
+    "value": 7.13
+   }
+  },
+  "1970": {
+   "max": {
+    "series": "Madagascar",
+    "value": 7.1
+   },
+   "min": {
+    "series": "Madagascar",
+    "value": 7.1
+   }
+  },
+  "1972": {
+   "max": {
+    "series": "Madagascar",
+    "value": 7.04
+   },
+   "min": {
+    "series": "Madagascar",
+    "value": 7.04
+   }
+  },
+  "1974": {
+   "max": {
+    "series": "Madagascar",
+    "value": 6.99
+   },
+   "min": {
+    "series": "Madagascar",
+    "value": 6.99
+   }
+  },
+  "1976": {
+   "max": {
+    "series": "Madagascar",
+    "value": 6.95
+   },
+   "min": {
+    "series": "Madagascar",
+    "value": 6.95
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1966",
+   "series": "Madagascar",
+   "value": 7.16
+  },
+  "min": {
+   "x": "1976",
+   "series": "Madagascar",
+   "value": 6.95
+  }
+ },
+ "numbers": [
+  {
+   "value": 7.16,
+   "what": "value Madagascar at 1966"
+  },
+  {
+   "value": 7.13,
+   "what": "value Madagascar at 1968"
+  },
+  {
+   "value": 7.1,
+   "what": "value Madagascar at 1970"
+  },
+  {
+   "value": 7.04,
+   "what": "value Madagascar at 1972"
+  },
+  {
+   "value": 6.99,
+   "what": "value Madagascar at 1974"
+  },
+  {
+   "value": 6.95,
+   "what": "value Madagascar at 1976"
+  },
+  {
+   "value": 0.21,
+   "what": "change Madagascar 1966 to 1976"
+  },
+  {
+   "value": 7.061667,
+   "what": "mean Madagascar"
+  },
+  {
+   "value": 2.932961,
+   "what": "percent change Madagascar"
+  },
+  {
+   "value": 0.03,
+   "what": "change Madagascar 1966 to 1968"
+  },
+  {
+   "value": 0.418994,
+   "what": "percent change Madagascar 1966 to 1968"
+  },
+  {
+   "value": 0.06,
+   "what": "change Madagascar 1966 to 1970"
+  },
+  {
+   "value": 0.837989,
+   "what": "percent change Madagascar 1966 to 1970"
+  },
+  {
+   "value": 0.12,
+   "what": "change Madagascar 1966 to 1972"
+  },
+  {
+   "value": 1.675978,
+   "what": "percent change Madagascar 1966 to 1972"
+  },
+  {
+   "value": 0.17,
+   "what": "change Madagascar 1966 to 1974"
+  },
+  {
+   "value": 2.374302,
+   "what": "percent change Madagascar 1966 to 1974"
+  },
+  {
+   "value": 0.21,
+   "what": "change Madagascar 1966 to 1976"
+  },
+  {
+   "value": 2.932961,
+   "what": "percent change Madagascar 1966 to 1976"
+  },
+  {
+   "value": 0.03,
+   "what": "change Madagascar 1968 to 1970"
+  },
+  {
+   "value": 0.420757,
+   "what": "percent change Madagascar 1968 to 1970"
+  },
+  {
+   "value": 0.09,
+   "what": "change Madagascar 1968 to 1972"
+  },
+  {
+   "value": 1.262272,
+   "what": "percent change Madagascar 1968 to 1972"
+  },
+  {
+   "value": 0.14,
+   "what": "change Madagascar 1968 to 1974"
+  },
+  {
+   "value": 1.963534,
+   "what": "percent change Madagascar 1968 to 1974"
+  },
+  {
+   "value": 0.18,
+   "what": "change Madagascar 1968 to 1976"
+  },
+  {
+   "value": 2.524544,
+   "what": "percent change Madagascar 1968 to 1976"
+  },
+  {
+   "value": 0.06,
+   "what": "change Madagascar 1970 to 1972"
+  },
+  {
+   "value": 0.84507,
+   "what": "percent change Madagascar 1970 to 1972"
+  },
+  {
+   "value": 0.11,
+   "what": "change Madagascar 1970 to 1974"
+  },
+  {
+   "value": 1.549296,
+   "what": "percent change Madagascar 1970 to 1974"
+  },
+  {
+   "value": 0.15,
+   "what": "change Madagascar 1970 to 1976"
+  },
+  {
+   "value": 2.112676,
+   "what": "percent change Madagascar 1970 to 1976"
+  },
+  {
+   "value": 0.05,
+   "what": "change Madagascar 1972 to 1974"
+  },
+  {
+   "value": 0.710227,
+   "what": "percent change Madagascar 1972 to 1974"
+  },
+  {
+   "value": 0.09,
+   "what": "change Madagascar 1972 to 1976"
+  },
+  {
+   "value": 1.278409,
+   "what": "percent change Madagascar 1972 to 1976"
+  },
+  {
+   "value": 0.04,
+   "what": "change Madagascar 1974 to 1976"
+  },
+  {
+   "value": 0.572246,
+   "what": "percent change Madagascar 1974 to 1976"
+  },
+  {
+   "value": 0.03,
+   "what": "difference Madagascar: 1966 vs 1968"
+  },
+  {
+   "value": 1.004208,
+   "what": "ratio Madagascar: 1966 / 1968"
+  },
+  {
+   "value": 0.99581,
+   "what": "ratio Madagascar: 1968 / 1966"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Madagascar: 1966 vs 1970"
+  },
+  {
+   "value": 1.008451,
+   "what": "ratio Madagascar: 1966 / 1970"
+  },
+  {
+   "value": 0.99162,
+   "what": "ratio Madagascar: 1970 / 1966"
+  },
+  {
+   "value": 0.12,
+   "what": "difference Madagascar: 1966 vs 1972"
+  },
+  {
+   "value": 1.017045,
+   "what": "ratio Madagascar: 1966 / 1972"
+  },
+  {
+   "value": 0.98324,
+   "what": "ratio Madagascar: 1972 / 1966"
+  },
+  {
+   "value": 0.17,
+   "what": "difference Madagascar: 1966 vs 1974"
+  },
+  {
+   "value": 1.02432,
+   "what": "ratio Madagascar: 1966 / 1974"
+  },
+  {
+   "value": 0.976257,
+   "what": "ratio Madagascar: 1974 / 1966"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Madagascar: 1966 vs 1976"
+  },
+  {
+   "value": 1.030216,
+   "what": "ratio Madagascar: 1966 / 1976"
+  },
+  {
+   "value": 0.97067,
+   "what": "ratio Madagascar: 1976 / 1966"
+  },
+  {
+   "value": 0.03,
+   "what": "difference Madagascar: 1968 vs 1970"
+  },
+  {
+   "value": 1.004225,
+   "what": "ratio Madagascar: 1968 / 1970"
+  },
+  {
+   "value": 0.995792,
+   "what": "ratio Madagascar: 1970 / 1968"
+  },
+  {
+   "value": 0.09,
+   "what": "difference Madagascar: 1968 vs 1972"
+  },
+  {
+   "value": 1.012784,
+   "what": "ratio Madagascar: 1968 / 1972"
+  },
+  {
+   "value": 0.987377,
+   "what": "ratio Madagascar: 1972 / 1968"
+  },
+  {
+   "value": 0.14,
+   "what": "difference Madagascar: 1968 vs 1974"
+  },
+  {
+   "value": 1.020029,
+   "what": "ratio Madagascar: 1968 / 1974"
+  },
+  {
+   "value": 0.980365,
+   "what": "ratio Madagascar: 1974 / 1968"
+  },
+  {
+   "value": 0.18,
+   "what": "difference Madagascar: 1968 vs 1976"
+  },
+  {
+   "value": 1.025899,
+   "what": "ratio Madagascar: 1968 / 1976"
+  },
+  {
+   "value": 0.974755,
+   "what": "ratio Madagascar: 1976 / 1968"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Madagascar: 1970 vs 1972"
+  },
+  {
+   "value": 1.008523,
+   "what": "ratio Madagascar: 1970 / 1972"
+  },
+  {
+   "value": 0.991549,
+   "what": "ratio Madagascar: 1972 / 1970"
+  },
+  {
+   "value": 0.11,
+   "what": "difference Madagascar: 1970 vs 1974"
+  },
+  {
+   "value": 1.015737,
+   "what": "ratio Madagascar: 1970 / 1974"
+  },
+  {
+   "value": 0.984507,
+   "what": "ratio Madagascar: 1974 / 1970"
+  },
+  {
+   "value": 0.15,
+   "what": "difference Madagascar: 1970 vs 1976"
+  },
+  {
+   "value": 1.021583,
+   "what": "ratio Madagascar: 1970 / 1976"
+  },
+  {
+   "value": 0.978873,
+   "what": "ratio Madagascar: 1976 / 1970"
+  },
+  {
+   "value": 0.05,
+   "what": "difference Madagascar: 1972 vs 1974"
+  },
+  {
+   "value": 1.007153,
+   "what": "ratio Madagascar: 1972 / 1974"
+  },
+  {
+   "value": 0.992898,
+   "what": "ratio Madagascar: 1974 / 1972"
+  },
+  {
+   "value": 0.09,
+   "what": "difference Madagascar: 1972 vs 1976"
+  },
+  {
+   "value": 1.01295,
+   "what": "ratio Madagascar: 1972 / 1976"
+  },
+  {
+   "value": 0.987216,
+   "what": "ratio Madagascar: 1976 / 1972"
+  },
+  {
+   "value": 0.04,
+   "what": "difference Madagascar: 1974 vs 1976"
+  },
+  {
+   "value": 1.005755,
+   "what": "ratio Madagascar: 1974 / 1976"
+  },
+  {
+   "value": 0.994278,
+   "what": "ratio Madagascar: 1976 / 1974"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1966",
+   "1968",
+   "1970",
+   "1972",
+   "1974",
+   "1976"
+  ],
+  "series": [
+   "Madagascar"
+  ]
+ }
+}

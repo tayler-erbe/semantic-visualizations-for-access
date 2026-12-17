@@ -1,0 +1,580 @@
+{
+ "id": "c114",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "international $",
+ "decimals": 0,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "GDP per person by country, 1993 to 1998",
+ "x_label": "Country",
+ "y_label": "GDP per person (international $)",
+ "values": [
+  {
+   "x": "Chad",
+   "series": "1993",
+   "value": 1526.0
+  },
+  {
+   "x": "Chad",
+   "series": "1998",
+   "value": 1641.0
+  },
+  {
+   "x": "Congo",
+   "series": "1993",
+   "value": 8303.0
+  },
+  {
+   "x": "Congo",
+   "series": "1998",
+   "value": 7712.0
+  },
+  {
+   "x": "Guinea-Bissau",
+   "series": "1993",
+   "value": 1964.0
+  },
+  {
+   "x": "Guinea-Bissau",
+   "series": "1998",
+   "value": 1739.0
+  },
+  {
+   "x": "Peru",
+   "series": "1993",
+   "value": 6354.0
+  },
+  {
+   "x": "Peru",
+   "series": "1998",
+   "value": 7603.0
+  }
+ ],
+ "series": {
+  "Chad": {
+   "first": {
+    "at": "1993",
+    "value": 1526.0
+   },
+   "last": {
+    "at": "1998",
+    "value": 1641.0
+   },
+   "change": 115.0,
+   "direction": "up",
+   "pct_change": 7.536041939711664,
+   "max": {
+    "at": "1998",
+    "value": 1641.0
+   },
+   "min": {
+    "at": "1993",
+    "value": 1526.0
+   },
+   "mean": 1583.5,
+   "largest_step": {
+    "from": "1993",
+    "to": "1998",
+    "change": 115.0
+   },
+   "steps": [
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": 115.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Congo": {
+   "first": {
+    "at": "1993",
+    "value": 8303.0
+   },
+   "last": {
+    "at": "1998",
+    "value": 7712.0
+   },
+   "change": -591.0,
+   "direction": "down",
+   "pct_change": -7.1179091894495965,
+   "max": {
+    "at": "1993",
+    "value": 8303.0
+   },
+   "min": {
+    "at": "1998",
+    "value": 7712.0
+   },
+   "mean": 8007.5,
+   "largest_step": {
+    "from": "1993",
+    "to": "1998",
+    "change": -591.0
+   },
+   "steps": [
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": -591.0,
+     "direction": "down"
+    }
+   ]
+  },
+  "Guinea-Bissau": {
+   "first": {
+    "at": "1993",
+    "value": 1964.0
+   },
+   "last": {
+    "at": "1998",
+    "value": 1739.0
+   },
+   "change": -225.0,
+   "direction": "down",
+   "pct_change": -11.456211812627291,
+   "max": {
+    "at": "1993",
+    "value": 1964.0
+   },
+   "min": {
+    "at": "1998",
+    "value": 1739.0
+   },
+   "mean": 1851.5,
+   "largest_step": {
+    "from": "1993",
+    "to": "1998",
+    "change": -225.0
+   },
+   "steps": [
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": -225.0,
+     "direction": "down"
+    }
+   ]
+  },
+  "Peru": {
+   "first": {
+    "at": "1993",
+    "value": 6354.0
+   },
+   "last": {
+    "at": "1998",
+    "value": 7603.0
+   },
+   "change": 1249.0,
+   "direction": "up",
+   "pct_change": 19.65690903367957,
+   "max": {
+    "at": "1998",
+    "value": 7603.0
+   },
+   "min": {
+    "at": "1993",
+    "value": 6354.0
+   },
+   "mean": 6978.5,
+   "largest_step": {
+    "from": "1993",
+    "to": "1998",
+    "change": 1249.0
+   },
+   "steps": [
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": 1249.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "1993": {
+   "max": {
+    "at": "Congo",
+    "value": 8303.0
+   },
+   "min": {
+    "at": "Chad",
+    "value": 1526.0
+   },
+   "mean": 4536.75
+  },
+  "1998": {
+   "max": {
+    "at": "Congo",
+    "value": 7712.0
+   },
+   "min": {
+    "at": "Chad",
+    "value": 1641.0
+   },
+   "mean": 4673.75
+  }
+ },
+ "categories": {
+  "Chad": {
+   "max": {
+    "series": "1998",
+    "value": 1641.0
+   },
+   "min": {
+    "series": "1993",
+    "value": 1526.0
+   }
+  },
+  "Congo": {
+   "max": {
+    "series": "1993",
+    "value": 8303.0
+   },
+   "min": {
+    "series": "1998",
+    "value": 7712.0
+   }
+  },
+  "Guinea-Bissau": {
+   "max": {
+    "series": "1993",
+    "value": 1964.0
+   },
+   "min": {
+    "series": "1998",
+    "value": 1739.0
+   }
+  },
+  "Peru": {
+   "max": {
+    "series": "1998",
+    "value": 7603.0
+   },
+   "min": {
+    "series": "1993",
+    "value": 6354.0
+   }
+  }
+ },
+ "ranks": {
+  "1993": [
+   "Congo",
+   "Peru",
+   "Guinea-Bissau",
+   "Chad"
+  ],
+  "1998": [
+   "Congo",
+   "Peru",
+   "Guinea-Bissau",
+   "Chad"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Congo",
+   "series": "1993",
+   "value": 8303.0
+  },
+  "min": {
+   "x": "Chad",
+   "series": "1993",
+   "value": 1526.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 1526.0,
+   "what": "value 1993 at Chad"
+  },
+  {
+   "value": 1641.0,
+   "what": "value 1998 at Chad"
+  },
+  {
+   "value": 8303.0,
+   "what": "value 1993 at Congo"
+  },
+  {
+   "value": 7712.0,
+   "what": "value 1998 at Congo"
+  },
+  {
+   "value": 1964.0,
+   "what": "value 1993 at Guinea-Bissau"
+  },
+  {
+   "value": 1739.0,
+   "what": "value 1998 at Guinea-Bissau"
+  },
+  {
+   "value": 6354.0,
+   "what": "value 1993 at Peru"
+  },
+  {
+   "value": 7603.0,
+   "what": "value 1998 at Peru"
+  },
+  {
+   "value": 115.0,
+   "what": "change Chad 1993 to 1998"
+  },
+  {
+   "value": 1583.5,
+   "what": "mean Chad"
+  },
+  {
+   "value": 7.536042,
+   "what": "percent change Chad"
+  },
+  {
+   "value": 115.0,
+   "what": "change Chad 1993 to 1998"
+  },
+  {
+   "value": 7.536042,
+   "what": "percent change Chad 1993 to 1998"
+  },
+  {
+   "value": 591.0,
+   "what": "change Congo 1993 to 1998"
+  },
+  {
+   "value": 8007.5,
+   "what": "mean Congo"
+  },
+  {
+   "value": 7.117909,
+   "what": "percent change Congo"
+  },
+  {
+   "value": 591.0,
+   "what": "change Congo 1993 to 1998"
+  },
+  {
+   "value": 7.117909,
+   "what": "percent change Congo 1993 to 1998"
+  },
+  {
+   "value": 225.0,
+   "what": "change Guinea-Bissau 1993 to 1998"
+  },
+  {
+   "value": 1851.5,
+   "what": "mean Guinea-Bissau"
+  },
+  {
+   "value": 11.456212,
+   "what": "percent change Guinea-Bissau"
+  },
+  {
+   "value": 225.0,
+   "what": "change Guinea-Bissau 1993 to 1998"
+  },
+  {
+   "value": 11.456212,
+   "what": "percent change Guinea-Bissau 1993 to 1998"
+  },
+  {
+   "value": 1249.0,
+   "what": "change Peru 1993 to 1998"
+  },
+  {
+   "value": 6978.5,
+   "what": "mean Peru"
+  },
+  {
+   "value": 19.656909,
+   "what": "percent change Peru"
+  },
+  {
+   "value": 1249.0,
+   "what": "change Peru 1993 to 1998"
+  },
+  {
+   "value": 19.656909,
+   "what": "percent change Peru 1993 to 1998"
+  },
+  {
+   "value": 4536.75,
+   "what": "mean 1993"
+  },
+  {
+   "value": 6777.0,
+   "what": "difference 1993: Chad vs Congo"
+  },
+  {
+   "value": 0.183789,
+   "what": "ratio 1993: Chad / Congo"
+  },
+  {
+   "value": 5.441022,
+   "what": "ratio 1993: Congo / Chad"
+  },
+  {
+   "value": 438.0,
+   "what": "difference 1993: Chad vs Guinea-Bissau"
+  },
+  {
+   "value": 0.776986,
+   "what": "ratio 1993: Chad / Guinea-Bissau"
+  },
+  {
+   "value": 1.287025,
+   "what": "ratio 1993: Guinea-Bissau / Chad"
+  },
+  {
+   "value": 4828.0,
+   "what": "difference 1993: Chad vs Peru"
+  },
+  {
+   "value": 0.240164,
+   "what": "ratio 1993: Chad / Peru"
+  },
+  {
+   "value": 4.163827,
+   "what": "ratio 1993: Peru / Chad"
+  },
+  {
+   "value": 6339.0,
+   "what": "difference 1993: Congo vs Guinea-Bissau"
+  },
+  {
+   "value": 4.227597,
+   "what": "ratio 1993: Congo / Guinea-Bissau"
+  },
+  {
+   "value": 0.236541,
+   "what": "ratio 1993: Guinea-Bissau / Congo"
+  },
+  {
+   "value": 1949.0,
+   "what": "difference 1993: Congo vs Peru"
+  },
+  {
+   "value": 1.306736,
+   "what": "ratio 1993: Congo / Peru"
+  },
+  {
+   "value": 0.765266,
+   "what": "ratio 1993: Peru / Congo"
+  },
+  {
+   "value": 4390.0,
+   "what": "difference 1993: Guinea-Bissau vs Peru"
+  },
+  {
+   "value": 0.309097,
+   "what": "ratio 1993: Guinea-Bissau / Peru"
+  },
+  {
+   "value": 3.235234,
+   "what": "ratio 1993: Peru / Guinea-Bissau"
+  },
+  {
+   "value": 4673.75,
+   "what": "mean 1998"
+  },
+  {
+   "value": 6071.0,
+   "what": "difference 1998: Chad vs Congo"
+  },
+  {
+   "value": 0.212785,
+   "what": "ratio 1998: Chad / Congo"
+  },
+  {
+   "value": 4.699573,
+   "what": "ratio 1998: Congo / Chad"
+  },
+  {
+   "value": 98.0,
+   "what": "difference 1998: Chad vs Guinea-Bissau"
+  },
+  {
+   "value": 0.943646,
+   "what": "ratio 1998: Chad / Guinea-Bissau"
+  },
+  {
+   "value": 1.05972,
+   "what": "ratio 1998: Guinea-Bissau / Chad"
+  },
+  {
+   "value": 5962.0,
+   "what": "difference 1998: Chad vs Peru"
+  },
+  {
+   "value": 0.215836,
+   "what": "ratio 1998: Chad / Peru"
+  },
+  {
+   "value": 4.633151,
+   "what": "ratio 1998: Peru / Chad"
+  },
+  {
+   "value": 5973.0,
+   "what": "difference 1998: Congo vs Guinea-Bissau"
+  },
+  {
+   "value": 4.434733,
+   "what": "ratio 1998: Congo / Guinea-Bissau"
+  },
+  {
+   "value": 0.225493,
+   "what": "ratio 1998: Guinea-Bissau / Congo"
+  },
+  {
+   "value": 109.0,
+   "what": "difference 1998: Congo vs Peru"
+  },
+  {
+   "value": 1.014336,
+   "what": "ratio 1998: Congo / Peru"
+  },
+  {
+   "value": 0.985866,
+   "what": "ratio 1998: Peru / Congo"
+  },
+  {
+   "value": 5864.0,
+   "what": "difference 1998: Guinea-Bissau vs Peru"
+  },
+  {
+   "value": 0.228726,
+   "what": "ratio 1998: Guinea-Bissau / Peru"
+  },
+  {
+   "value": 4.372053,
+   "what": "ratio 1998: Peru / Guinea-Bissau"
+  },
+  {
+   "value": 115.0,
+   "what": "difference at Chad: 1993 vs 1998"
+  },
+  {
+   "value": 591.0,
+   "what": "difference at Congo: 1993 vs 1998"
+  },
+  {
+   "value": 225.0,
+   "what": "difference at Guinea-Bissau: 1993 vs 1998"
+  },
+  {
+   "value": 1249.0,
+   "what": "difference at Peru: 1993 vs 1998"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Chad",
+   "Congo",
+   "Guinea-Bissau",
+   "Peru"
+  ],
+  "series": [
+   "1993",
+   "1998"
+  ]
+ }
+}

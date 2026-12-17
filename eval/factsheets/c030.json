@@ -1,0 +1,1707 @@
+{
+ "id": "c030",
+ "type": "line",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Share of people with electricity, United Arab Emirates, 1990-2001",
+ "x_label": "Year",
+ "y_label": "Share of people with electricity (%)",
+ "values": [
+  {
+   "x": "1990",
+   "series": "United Arab Emirates",
+   "value": 100.0
+  },
+  {
+   "x": "1991",
+   "series": "United Arab Emirates",
+   "value": 100.0
+  },
+  {
+   "x": "1992",
+   "series": "United Arab Emirates",
+   "value": 100.0
+  },
+  {
+   "x": "1993",
+   "series": "United Arab Emirates",
+   "value": 100.0
+  },
+  {
+   "x": "1994",
+   "series": "United Arab Emirates",
+   "value": 100.0
+  },
+  {
+   "x": "1995",
+   "series": "United Arab Emirates",
+   "value": 100.0
+  },
+  {
+   "x": "1996",
+   "series": "United Arab Emirates",
+   "value": 100.0
+  },
+  {
+   "x": "1997",
+   "series": "United Arab Emirates",
+   "value": 100.0
+  },
+  {
+   "x": "1998",
+   "series": "United Arab Emirates",
+   "value": 100.0
+  },
+  {
+   "x": "1999",
+   "series": "United Arab Emirates",
+   "value": 100.0
+  },
+  {
+   "x": "2000",
+   "series": "United Arab Emirates",
+   "value": 100.0
+  },
+  {
+   "x": "2001",
+   "series": "United Arab Emirates",
+   "value": 100.0
+  }
+ ],
+ "series": {
+  "United Arab Emirates": {
+   "first": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2001",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "min": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "mean": 100.0,
+   "largest_step": {
+    "from": "1990",
+    "to": "1991",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "1990",
+     "to": "1991",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1991",
+     "to": "1992",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1992",
+     "to": "1993",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1993",
+     "to": "1994",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1994",
+     "to": "1995",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1995",
+     "to": "1996",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2000",
+     "to": "2001",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1990": {
+   "max": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   },
+   "min": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   }
+  },
+  "1991": {
+   "max": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   },
+   "min": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   }
+  },
+  "1992": {
+   "max": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   },
+   "min": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   }
+  },
+  "1993": {
+   "max": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   },
+   "min": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   }
+  },
+  "1994": {
+   "max": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   },
+   "min": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   }
+  },
+  "1995": {
+   "max": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   },
+   "min": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   }
+  },
+  "1996": {
+   "max": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   },
+   "min": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   }
+  },
+  "1997": {
+   "max": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   },
+   "min": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   }
+  },
+  "1998": {
+   "max": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   },
+   "min": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   }
+  },
+  "1999": {
+   "max": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   },
+   "min": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   }
+  },
+  "2000": {
+   "max": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   },
+   "min": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   }
+  },
+  "2001": {
+   "max": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   },
+   "min": {
+    "series": "United Arab Emirates",
+    "value": 100.0
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2001",
+   "series": "United Arab Emirates",
+   "value": 100.0
+  },
+  "min": {
+   "x": "1990",
+   "series": "United Arab Emirates",
+   "value": 100.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 100.0,
+   "what": "value United Arab Emirates at 1990"
+  },
+  {
+   "value": 100.0,
+   "what": "value United Arab Emirates at 1991"
+  },
+  {
+   "value": 100.0,
+   "what": "value United Arab Emirates at 1992"
+  },
+  {
+   "value": 100.0,
+   "what": "value United Arab Emirates at 1993"
+  },
+  {
+   "value": 100.0,
+   "what": "value United Arab Emirates at 1994"
+  },
+  {
+   "value": 100.0,
+   "what": "value United Arab Emirates at 1995"
+  },
+  {
+   "value": 100.0,
+   "what": "value United Arab Emirates at 1996"
+  },
+  {
+   "value": 100.0,
+   "what": "value United Arab Emirates at 1997"
+  },
+  {
+   "value": 100.0,
+   "what": "value United Arab Emirates at 1998"
+  },
+  {
+   "value": 100.0,
+   "what": "value United Arab Emirates at 1999"
+  },
+  {
+   "value": 100.0,
+   "what": "value United Arab Emirates at 2000"
+  },
+  {
+   "value": 100.0,
+   "what": "value United Arab Emirates at 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1990 to 2001"
+  },
+  {
+   "value": 100.0,
+   "what": "mean United Arab Emirates"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1990 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1990 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1990 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1990 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1990 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1990 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1990 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1990 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1990 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1990 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1990 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1990 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1990 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1990 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1990 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1990 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1990 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1990 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1990 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1990 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1990 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1990 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1991 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1991 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1991 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1991 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1991 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1991 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1991 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1991 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1991 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1991 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1991 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1991 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1991 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1991 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1991 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1991 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1991 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1991 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1991 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1991 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1992 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1992 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1992 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1992 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1992 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1992 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1992 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1992 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1992 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1992 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1992 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1992 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1992 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1992 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1992 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1992 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1992 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1992 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1993 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1993 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1993 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1993 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1993 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1993 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1993 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1993 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1993 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1993 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1993 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1993 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1993 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1993 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1993 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1993 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1994 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1994 to 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1994 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1994 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1994 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1994 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1994 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1994 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1994 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1994 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1994 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1994 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1994 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1994 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1995 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1995 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1995 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1995 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1995 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1995 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1995 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1995 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1995 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1995 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1995 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1995 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1996 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1996 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1996 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1996 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1996 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1996 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1996 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1996 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1996 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1996 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1997 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1997 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1997 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1997 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1997 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1997 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1997 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1997 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1998 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1998 to 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1998 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1998 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1998 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1998 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1999 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1999 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 1999 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 1999 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change United Arab Emirates 2000 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change United Arab Emirates 2000 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1990 vs 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1990 / 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1991 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1990 vs 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1990 / 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1992 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1990 vs 1993"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1990 / 1993"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1993 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1990 vs 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1990 / 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1994 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1990 vs 1995"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1990 / 1995"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1995 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1990 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1990 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1996 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1990 vs 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1990 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1997 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1990 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1990 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1998 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1990 vs 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1990 / 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1999 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1990 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1990 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2000 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1990 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1990 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2001 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1991 vs 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1991 / 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1992 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1991 vs 1993"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1991 / 1993"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1993 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1991 vs 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1991 / 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1994 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1991 vs 1995"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1991 / 1995"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1995 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1991 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1991 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1996 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1991 vs 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1991 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1997 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1991 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1991 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1998 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1991 vs 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1991 / 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1999 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1991 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1991 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2000 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1991 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1991 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2001 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1992 vs 1993"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1992 / 1993"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1993 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1992 vs 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1992 / 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1994 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1992 vs 1995"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1992 / 1995"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1995 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1992 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1992 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1996 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1992 vs 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1992 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1997 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1992 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1992 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1998 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1992 vs 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1992 / 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1999 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1992 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1992 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2000 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1992 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1992 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2001 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1993 vs 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1993 / 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1994 / 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1993 vs 1995"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1993 / 1995"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1995 / 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1993 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1993 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1996 / 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1993 vs 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1993 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1997 / 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1993 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1993 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1998 / 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1993 vs 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1993 / 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1999 / 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1993 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1993 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2000 / 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1993 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1993 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2001 / 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1994 vs 1995"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1994 / 1995"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1995 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1994 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1994 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1996 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1994 vs 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1994 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1997 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1994 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1994 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1998 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1994 vs 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1994 / 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1999 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1994 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1994 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2000 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1994 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1994 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2001 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1995 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1995 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1996 / 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1995 vs 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1995 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1997 / 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1995 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1995 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1998 / 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1995 vs 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1995 / 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1999 / 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1995 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1995 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2000 / 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1995 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1995 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2001 / 1995"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1996 vs 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1996 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1997 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1996 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1996 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1998 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1996 vs 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1996 / 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1999 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1996 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1996 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2000 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1996 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1996 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2001 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1997 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1997 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1998 / 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1997 vs 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1997 / 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1999 / 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1997 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1997 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2000 / 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1997 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1997 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2001 / 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1998 vs 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1998 / 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1999 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1998 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1998 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2000 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1998 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1998 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2001 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1999 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1999 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2000 / 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 1999 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 1999 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2001 / 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "difference United Arab Emirates: 2000 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2000 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio United Arab Emirates: 2001 / 2000"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1990",
+   "1991",
+   "1992",
+   "1993",
+   "1994",
+   "1995",
+   "1996",
+   "1997",
+   "1998",
+   "1999",
+   "2000",
+   "2001"
+  ],
+  "series": [
+   "United Arab Emirates"
+  ]
+ }
+}

@@ -1,0 +1,3902 @@
+{
+ "id": "c098",
+ "type": "line",
+ "complexity": "5+",
+ "unit": "international $",
+ "decimals": 0,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "GDP per person, 6 countries, 1991-2021",
+ "x_label": "Year",
+ "y_label": "GDP per person (international $)",
+ "values": [
+  {
+   "x": "1991",
+   "series": "Bahrain",
+   "value": 47644.0
+  },
+  {
+   "x": "1996",
+   "series": "Bahrain",
+   "value": 54289.0
+  },
+  {
+   "x": "2001",
+   "series": "Bahrain",
+   "value": 57281.0
+  },
+  {
+   "x": "2006",
+   "series": "Bahrain",
+   "value": 52692.0
+  },
+  {
+   "x": "2011",
+   "series": "Bahrain",
+   "value": 53132.0
+  },
+  {
+   "x": "2016",
+   "series": "Bahrain",
+   "value": 54107.0
+  },
+  {
+   "x": "2021",
+   "series": "Bahrain",
+   "value": 54955.0
+  },
+  {
+   "x": "1991",
+   "series": "Burundi",
+   "value": 1497.0
+  },
+  {
+   "x": "1996",
+   "series": "Burundi",
+   "value": 1085.0
+  },
+  {
+   "x": "2001",
+   "series": "Burundi",
+   "value": 1025.0
+  },
+  {
+   "x": "2006",
+   "series": "Burundi",
+   "value": 995.0
+  },
+  {
+   "x": "2011",
+   "series": "Burundi",
+   "value": 992.0
+  },
+  {
+   "x": "2016",
+   "series": "Burundi",
+   "value": 1007.0
+  },
+  {
+   "x": "2021",
+   "series": "Burundi",
+   "value": 1032.0
+  },
+  {
+   "x": "1991",
+   "series": "Germany",
+   "value": 44196.0
+  },
+  {
+   "x": "1996",
+   "series": "Germany",
+   "value": 45888.0
+  },
+  {
+   "x": "2001",
+   "series": "Germany",
+   "value": 50688.0
+  },
+  {
+   "x": "2006",
+   "series": "Germany",
+   "value": 53307.0
+  },
+  {
+   "x": "2011",
+   "series": "Germany",
+   "value": 57951.0
+  },
+  {
+   "x": "2016",
+   "series": "Germany",
+   "value": 60505.0
+  },
+  {
+   "x": "2021",
+   "series": "Germany",
+   "value": 62631.0
+  },
+  {
+   "x": "1991",
+   "series": "India",
+   "value": 2116.0
+  },
+  {
+   "x": "1996",
+   "series": "India",
+   "value": 2603.0
+  },
+  {
+   "x": "2001",
+   "series": "India",
+   "value": 3097.0
+  },
+  {
+   "x": "2006",
+   "series": "India",
+   "value": 4011.0
+  },
+  {
+   "x": "2011",
+   "series": "India",
+   "value": 5099.0
+  },
+  {
+   "x": "2016",
+   "series": "India",
+   "value": 6741.0
+  },
+  {
+   "x": "2021",
+   "series": "India",
+   "value": 7819.0
+  },
+  {
+   "x": "1991",
+   "series": "Kuwait",
+   "value": 28634.0
+  },
+  {
+   "x": "1996",
+   "series": "Kuwait",
+   "value": 62665.0
+  },
+  {
+   "x": "2001",
+   "series": "Kuwait",
+   "value": 59100.0
+  },
+  {
+   "x": "2006",
+   "series": "Kuwait",
+   "value": 79521.0
+  },
+  {
+   "x": "2011",
+   "series": "Kuwait",
+   "value": 64844.0
+  },
+  {
+   "x": "2016",
+   "series": "Kuwait",
+   "value": 56937.0
+  },
+  {
+   "x": "2021",
+   "series": "Kuwait",
+   "value": 50652.0
+  },
+  {
+   "x": "1991",
+   "series": "Sweden",
+   "value": 39469.0
+  },
+  {
+   "x": "1996",
+   "series": "Sweden",
+   "value": 41008.0
+  },
+  {
+   "x": "2001",
+   "series": "Sweden",
+   "value": 48390.0
+  },
+  {
+   "x": "2006",
+   "series": "Sweden",
+   "value": 55374.0
+  },
+  {
+   "x": "2011",
+   "series": "Sweden",
+   "value": 56846.0
+  },
+  {
+   "x": "2016",
+   "series": "Sweden",
+   "value": 59460.0
+  },
+  {
+   "x": "2021",
+   "series": "Sweden",
+   "value": 62191.0
+  }
+ ],
+ "series": {
+  "Bahrain": {
+   "first": {
+    "at": "1991",
+    "value": 47644.0
+   },
+   "last": {
+    "at": "2021",
+    "value": 54955.0
+   },
+   "change": 7311.0,
+   "direction": "up",
+   "pct_change": 15.345059188984973,
+   "max": {
+    "at": "2001",
+    "value": 57281.0
+   },
+   "min": {
+    "at": "1991",
+    "value": 47644.0
+   },
+   "mean": 53442.857142857145,
+   "largest_step": {
+    "from": "1991",
+    "to": "1996",
+    "change": 6645.0
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 6645.0,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 2992.0,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": -4589.0,
+     "direction": "down"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 440.0,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 975.0,
+     "direction": "up"
+    },
+    {
+     "from": "2016",
+     "to": "2021",
+     "change": 848.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Burundi": {
+   "first": {
+    "at": "1991",
+    "value": 1497.0
+   },
+   "last": {
+    "at": "2021",
+    "value": 1032.0
+   },
+   "change": -465.0,
+   "direction": "down",
+   "pct_change": -31.062124248496993,
+   "max": {
+    "at": "1991",
+    "value": 1497.0
+   },
+   "min": {
+    "at": "2011",
+    "value": 992.0
+   },
+   "mean": 1090.4285714285713,
+   "largest_step": {
+    "from": "1991",
+    "to": "1996",
+    "change": -412.0
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": -412.0,
+     "direction": "down"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": -60.0,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": -30.0,
+     "direction": "down"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": -3.0,
+     "direction": "down"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 15.0,
+     "direction": "up"
+    },
+    {
+     "from": "2016",
+     "to": "2021",
+     "change": 25.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Germany": {
+   "first": {
+    "at": "1991",
+    "value": 44196.0
+   },
+   "last": {
+    "at": "2021",
+    "value": 62631.0
+   },
+   "change": 18435.0,
+   "direction": "up",
+   "pct_change": 41.711919630735814,
+   "max": {
+    "at": "2021",
+    "value": 62631.0
+   },
+   "min": {
+    "at": "1991",
+    "value": 44196.0
+   },
+   "mean": 53595.142857142855,
+   "largest_step": {
+    "from": "1996",
+    "to": "2001",
+    "change": 4800.0
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 1692.0,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 4800.0,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 2619.0,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 4644.0,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 2554.0,
+     "direction": "up"
+    },
+    {
+     "from": "2016",
+     "to": "2021",
+     "change": 2126.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "India": {
+   "first": {
+    "at": "1991",
+    "value": 2116.0
+   },
+   "last": {
+    "at": "2021",
+    "value": 7819.0
+   },
+   "change": 5703.0,
+   "direction": "up",
+   "pct_change": 269.5179584120983,
+   "max": {
+    "at": "2021",
+    "value": 7819.0
+   },
+   "min": {
+    "at": "1991",
+    "value": 2116.0
+   },
+   "mean": 4498.0,
+   "largest_step": {
+    "from": "2011",
+    "to": "2016",
+    "change": 1642.0
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 487.0,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 494.0,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 914.0,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 1088.0,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 1642.0,
+     "direction": "up"
+    },
+    {
+     "from": "2016",
+     "to": "2021",
+     "change": 1078.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Kuwait": {
+   "first": {
+    "at": "1991",
+    "value": 28634.0
+   },
+   "last": {
+    "at": "2021",
+    "value": 50652.0
+   },
+   "change": 22018.0,
+   "direction": "up",
+   "pct_change": 76.89460082419501,
+   "max": {
+    "at": "2006",
+    "value": 79521.0
+   },
+   "min": {
+    "at": "1991",
+    "value": 28634.0
+   },
+   "mean": 57479.0,
+   "largest_step": {
+    "from": "1991",
+    "to": "1996",
+    "change": 34031.0
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 34031.0,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": -3565.0,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 20421.0,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": -14677.0,
+     "direction": "down"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": -7907.0,
+     "direction": "down"
+    },
+    {
+     "from": "2016",
+     "to": "2021",
+     "change": -6285.0,
+     "direction": "down"
+    }
+   ]
+  },
+  "Sweden": {
+   "first": {
+    "at": "1991",
+    "value": 39469.0
+   },
+   "last": {
+    "at": "2021",
+    "value": 62191.0
+   },
+   "change": 22722.0,
+   "direction": "up",
+   "pct_change": 57.569231548810464,
+   "max": {
+    "at": "2021",
+    "value": 62191.0
+   },
+   "min": {
+    "at": "1991",
+    "value": 39469.0
+   },
+   "mean": 51819.71428571428,
+   "largest_step": {
+    "from": "1996",
+    "to": "2001",
+    "change": 7382.0
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 1539.0,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 7382.0,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 6984.0,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 1472.0,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 2614.0,
+     "direction": "up"
+    },
+    {
+     "from": "2016",
+     "to": "2021",
+     "change": 2731.0,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1991": {
+   "max": {
+    "series": "Bahrain",
+    "value": 47644.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 1497.0
+   }
+  },
+  "1996": {
+   "max": {
+    "series": "Kuwait",
+    "value": 62665.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 1085.0
+   }
+  },
+  "2001": {
+   "max": {
+    "series": "Kuwait",
+    "value": 59100.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 1025.0
+   }
+  },
+  "2006": {
+   "max": {
+    "series": "Kuwait",
+    "value": 79521.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 995.0
+   }
+  },
+  "2011": {
+   "max": {
+    "series": "Kuwait",
+    "value": 64844.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 992.0
+   }
+  },
+  "2016": {
+   "max": {
+    "series": "Germany",
+    "value": 60505.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 1007.0
+   }
+  },
+  "2021": {
+   "max": {
+    "series": "Germany",
+    "value": 62631.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 1032.0
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2006",
+   "series": "Kuwait",
+   "value": 79521.0
+  },
+  "min": {
+   "x": "2011",
+   "series": "Burundi",
+   "value": 992.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 47644.0,
+   "what": "value Bahrain at 1991"
+  },
+  {
+   "value": 54289.0,
+   "what": "value Bahrain at 1996"
+  },
+  {
+   "value": 57281.0,
+   "what": "value Bahrain at 2001"
+  },
+  {
+   "value": 52692.0,
+   "what": "value Bahrain at 2006"
+  },
+  {
+   "value": 53132.0,
+   "what": "value Bahrain at 2011"
+  },
+  {
+   "value": 54107.0,
+   "what": "value Bahrain at 2016"
+  },
+  {
+   "value": 54955.0,
+   "what": "value Bahrain at 2021"
+  },
+  {
+   "value": 1497.0,
+   "what": "value Burundi at 1991"
+  },
+  {
+   "value": 1085.0,
+   "what": "value Burundi at 1996"
+  },
+  {
+   "value": 1025.0,
+   "what": "value Burundi at 2001"
+  },
+  {
+   "value": 995.0,
+   "what": "value Burundi at 2006"
+  },
+  {
+   "value": 992.0,
+   "what": "value Burundi at 2011"
+  },
+  {
+   "value": 1007.0,
+   "what": "value Burundi at 2016"
+  },
+  {
+   "value": 1032.0,
+   "what": "value Burundi at 2021"
+  },
+  {
+   "value": 44196.0,
+   "what": "value Germany at 1991"
+  },
+  {
+   "value": 45888.0,
+   "what": "value Germany at 1996"
+  },
+  {
+   "value": 50688.0,
+   "what": "value Germany at 2001"
+  },
+  {
+   "value": 53307.0,
+   "what": "value Germany at 2006"
+  },
+  {
+   "value": 57951.0,
+   "what": "value Germany at 2011"
+  },
+  {
+   "value": 60505.0,
+   "what": "value Germany at 2016"
+  },
+  {
+   "value": 62631.0,
+   "what": "value Germany at 2021"
+  },
+  {
+   "value": 2116.0,
+   "what": "value India at 1991"
+  },
+  {
+   "value": 2603.0,
+   "what": "value India at 1996"
+  },
+  {
+   "value": 3097.0,
+   "what": "value India at 2001"
+  },
+  {
+   "value": 4011.0,
+   "what": "value India at 2006"
+  },
+  {
+   "value": 5099.0,
+   "what": "value India at 2011"
+  },
+  {
+   "value": 6741.0,
+   "what": "value India at 2016"
+  },
+  {
+   "value": 7819.0,
+   "what": "value India at 2021"
+  },
+  {
+   "value": 28634.0,
+   "what": "value Kuwait at 1991"
+  },
+  {
+   "value": 62665.0,
+   "what": "value Kuwait at 1996"
+  },
+  {
+   "value": 59100.0,
+   "what": "value Kuwait at 2001"
+  },
+  {
+   "value": 79521.0,
+   "what": "value Kuwait at 2006"
+  },
+  {
+   "value": 64844.0,
+   "what": "value Kuwait at 2011"
+  },
+  {
+   "value": 56937.0,
+   "what": "value Kuwait at 2016"
+  },
+  {
+   "value": 50652.0,
+   "what": "value Kuwait at 2021"
+  },
+  {
+   "value": 39469.0,
+   "what": "value Sweden at 1991"
+  },
+  {
+   "value": 41008.0,
+   "what": "value Sweden at 1996"
+  },
+  {
+   "value": 48390.0,
+   "what": "value Sweden at 2001"
+  },
+  {
+   "value": 55374.0,
+   "what": "value Sweden at 2006"
+  },
+  {
+   "value": 56846.0,
+   "what": "value Sweden at 2011"
+  },
+  {
+   "value": 59460.0,
+   "what": "value Sweden at 2016"
+  },
+  {
+   "value": 62191.0,
+   "what": "value Sweden at 2021"
+  },
+  {
+   "value": 7311.0,
+   "what": "change Bahrain 1991 to 2021"
+  },
+  {
+   "value": 53442.857143,
+   "what": "mean Bahrain"
+  },
+  {
+   "value": 15.345059,
+   "what": "percent change Bahrain"
+  },
+  {
+   "value": 6645.0,
+   "what": "change Bahrain 1991 to 1996"
+  },
+  {
+   "value": 13.947192,
+   "what": "percent change Bahrain 1991 to 1996"
+  },
+  {
+   "value": 9637.0,
+   "what": "change Bahrain 1991 to 2001"
+  },
+  {
+   "value": 20.227101,
+   "what": "percent change Bahrain 1991 to 2001"
+  },
+  {
+   "value": 5048.0,
+   "what": "change Bahrain 1991 to 2006"
+  },
+  {
+   "value": 10.595248,
+   "what": "percent change Bahrain 1991 to 2006"
+  },
+  {
+   "value": 5488.0,
+   "what": "change Bahrain 1991 to 2011"
+  },
+  {
+   "value": 11.518764,
+   "what": "percent change Bahrain 1991 to 2011"
+  },
+  {
+   "value": 6463.0,
+   "what": "change Bahrain 1991 to 2016"
+  },
+  {
+   "value": 13.565192,
+   "what": "percent change Bahrain 1991 to 2016"
+  },
+  {
+   "value": 7311.0,
+   "what": "change Bahrain 1991 to 2021"
+  },
+  {
+   "value": 15.345059,
+   "what": "percent change Bahrain 1991 to 2021"
+  },
+  {
+   "value": 2992.0,
+   "what": "change Bahrain 1996 to 2001"
+  },
+  {
+   "value": 5.511245,
+   "what": "percent change Bahrain 1996 to 2001"
+  },
+  {
+   "value": 1597.0,
+   "what": "change Bahrain 1996 to 2006"
+  },
+  {
+   "value": 2.941664,
+   "what": "percent change Bahrain 1996 to 2006"
+  },
+  {
+   "value": 1157.0,
+   "what": "change Bahrain 1996 to 2011"
+  },
+  {
+   "value": 2.131187,
+   "what": "percent change Bahrain 1996 to 2011"
+  },
+  {
+   "value": 182.0,
+   "what": "change Bahrain 1996 to 2016"
+  },
+  {
+   "value": 0.335243,
+   "what": "percent change Bahrain 1996 to 2016"
+  },
+  {
+   "value": 666.0,
+   "what": "change Bahrain 1996 to 2021"
+  },
+  {
+   "value": 1.226768,
+   "what": "percent change Bahrain 1996 to 2021"
+  },
+  {
+   "value": 4589.0,
+   "what": "change Bahrain 2001 to 2006"
+  },
+  {
+   "value": 8.011382,
+   "what": "percent change Bahrain 2001 to 2006"
+  },
+  {
+   "value": 4149.0,
+   "what": "change Bahrain 2001 to 2011"
+  },
+  {
+   "value": 7.243239,
+   "what": "percent change Bahrain 2001 to 2011"
+  },
+  {
+   "value": 3174.0,
+   "what": "change Bahrain 2001 to 2016"
+  },
+  {
+   "value": 5.541104,
+   "what": "percent change Bahrain 2001 to 2016"
+  },
+  {
+   "value": 2326.0,
+   "what": "change Bahrain 2001 to 2021"
+  },
+  {
+   "value": 4.060683,
+   "what": "percent change Bahrain 2001 to 2021"
+  },
+  {
+   "value": 440.0,
+   "what": "change Bahrain 2006 to 2011"
+  },
+  {
+   "value": 0.835041,
+   "what": "percent change Bahrain 2006 to 2011"
+  },
+  {
+   "value": 1415.0,
+   "what": "change Bahrain 2006 to 2016"
+  },
+  {
+   "value": 2.685417,
+   "what": "percent change Bahrain 2006 to 2016"
+  },
+  {
+   "value": 2263.0,
+   "what": "change Bahrain 2006 to 2021"
+  },
+  {
+   "value": 4.29477,
+   "what": "percent change Bahrain 2006 to 2021"
+  },
+  {
+   "value": 975.0,
+   "what": "change Bahrain 2011 to 2016"
+  },
+  {
+   "value": 1.835052,
+   "what": "percent change Bahrain 2011 to 2016"
+  },
+  {
+   "value": 1823.0,
+   "what": "change Bahrain 2011 to 2021"
+  },
+  {
+   "value": 3.431077,
+   "what": "percent change Bahrain 2011 to 2021"
+  },
+  {
+   "value": 848.0,
+   "what": "change Bahrain 2016 to 2021"
+  },
+  {
+   "value": 1.567265,
+   "what": "percent change Bahrain 2016 to 2021"
+  },
+  {
+   "value": 465.0,
+   "what": "change Burundi 1991 to 2021"
+  },
+  {
+   "value": 1090.428571,
+   "what": "mean Burundi"
+  },
+  {
+   "value": 31.062124,
+   "what": "percent change Burundi"
+  },
+  {
+   "value": 412.0,
+   "what": "change Burundi 1991 to 1996"
+  },
+  {
+   "value": 27.52171,
+   "what": "percent change Burundi 1991 to 1996"
+  },
+  {
+   "value": 472.0,
+   "what": "change Burundi 1991 to 2001"
+  },
+  {
+   "value": 31.529726,
+   "what": "percent change Burundi 1991 to 2001"
+  },
+  {
+   "value": 502.0,
+   "what": "change Burundi 1991 to 2006"
+  },
+  {
+   "value": 33.533734,
+   "what": "percent change Burundi 1991 to 2006"
+  },
+  {
+   "value": 505.0,
+   "what": "change Burundi 1991 to 2011"
+  },
+  {
+   "value": 33.734135,
+   "what": "percent change Burundi 1991 to 2011"
+  },
+  {
+   "value": 490.0,
+   "what": "change Burundi 1991 to 2016"
+  },
+  {
+   "value": 32.732131,
+   "what": "percent change Burundi 1991 to 2016"
+  },
+  {
+   "value": 465.0,
+   "what": "change Burundi 1991 to 2021"
+  },
+  {
+   "value": 31.062124,
+   "what": "percent change Burundi 1991 to 2021"
+  },
+  {
+   "value": 60.0,
+   "what": "change Burundi 1996 to 2001"
+  },
+  {
+   "value": 5.529954,
+   "what": "percent change Burundi 1996 to 2001"
+  },
+  {
+   "value": 90.0,
+   "what": "change Burundi 1996 to 2006"
+  },
+  {
+   "value": 8.294931,
+   "what": "percent change Burundi 1996 to 2006"
+  },
+  {
+   "value": 93.0,
+   "what": "change Burundi 1996 to 2011"
+  },
+  {
+   "value": 8.571429,
+   "what": "percent change Burundi 1996 to 2011"
+  },
+  {
+   "value": 78.0,
+   "what": "change Burundi 1996 to 2016"
+  },
+  {
+   "value": 7.18894,
+   "what": "percent change Burundi 1996 to 2016"
+  },
+  {
+   "value": 53.0,
+   "what": "change Burundi 1996 to 2021"
+  },
+  {
+   "value": 4.884793,
+   "what": "percent change Burundi 1996 to 2021"
+  },
+  {
+   "value": 30.0,
+   "what": "change Burundi 2001 to 2006"
+  },
+  {
+   "value": 2.926829,
+   "what": "percent change Burundi 2001 to 2006"
+  },
+  {
+   "value": 33.0,
+   "what": "change Burundi 2001 to 2011"
+  },
+  {
+   "value": 3.219512,
+   "what": "percent change Burundi 2001 to 2011"
+  },
+  {
+   "value": 18.0,
+   "what": "change Burundi 2001 to 2016"
+  },
+  {
+   "value": 1.756098,
+   "what": "percent change Burundi 2001 to 2016"
+  },
+  {
+   "value": 7.0,
+   "what": "change Burundi 2001 to 2021"
+  },
+  {
+   "value": 0.682927,
+   "what": "percent change Burundi 2001 to 2021"
+  },
+  {
+   "value": 3.0,
+   "what": "change Burundi 2006 to 2011"
+  },
+  {
+   "value": 0.301508,
+   "what": "percent change Burundi 2006 to 2011"
+  },
+  {
+   "value": 12.0,
+   "what": "change Burundi 2006 to 2016"
+  },
+  {
+   "value": 1.20603,
+   "what": "percent change Burundi 2006 to 2016"
+  },
+  {
+   "value": 37.0,
+   "what": "change Burundi 2006 to 2021"
+  },
+  {
+   "value": 3.718593,
+   "what": "percent change Burundi 2006 to 2021"
+  },
+  {
+   "value": 15.0,
+   "what": "change Burundi 2011 to 2016"
+  },
+  {
+   "value": 1.512097,
+   "what": "percent change Burundi 2011 to 2016"
+  },
+  {
+   "value": 40.0,
+   "what": "change Burundi 2011 to 2021"
+  },
+  {
+   "value": 4.032258,
+   "what": "percent change Burundi 2011 to 2021"
+  },
+  {
+   "value": 25.0,
+   "what": "change Burundi 2016 to 2021"
+  },
+  {
+   "value": 2.482622,
+   "what": "percent change Burundi 2016 to 2021"
+  },
+  {
+   "value": 18435.0,
+   "what": "change Germany 1991 to 2021"
+  },
+  {
+   "value": 53595.142857,
+   "what": "mean Germany"
+  },
+  {
+   "value": 41.71192,
+   "what": "percent change Germany"
+  },
+  {
+   "value": 1692.0,
+   "what": "change Germany 1991 to 1996"
+  },
+  {
+   "value": 3.828401,
+   "what": "percent change Germany 1991 to 1996"
+  },
+  {
+   "value": 6492.0,
+   "what": "change Germany 1991 to 2001"
+  },
+  {
+   "value": 14.689112,
+   "what": "percent change Germany 1991 to 2001"
+  },
+  {
+   "value": 9111.0,
+   "what": "change Germany 1991 to 2006"
+  },
+  {
+   "value": 20.614988,
+   "what": "percent change Germany 1991 to 2006"
+  },
+  {
+   "value": 13755.0,
+   "what": "change Germany 1991 to 2011"
+  },
+  {
+   "value": 31.122726,
+   "what": "percent change Germany 1991 to 2011"
+  },
+  {
+   "value": 16309.0,
+   "what": "change Germany 1991 to 2016"
+  },
+  {
+   "value": 36.90153,
+   "what": "percent change Germany 1991 to 2016"
+  },
+  {
+   "value": 18435.0,
+   "what": "change Germany 1991 to 2021"
+  },
+  {
+   "value": 41.71192,
+   "what": "percent change Germany 1991 to 2021"
+  },
+  {
+   "value": 4800.0,
+   "what": "change Germany 1996 to 2001"
+  },
+  {
+   "value": 10.460251,
+   "what": "percent change Germany 1996 to 2001"
+  },
+  {
+   "value": 7419.0,
+   "what": "change Germany 1996 to 2006"
+  },
+  {
+   "value": 16.167626,
+   "what": "percent change Germany 1996 to 2006"
+  },
+  {
+   "value": 12063.0,
+   "what": "change Germany 1996 to 2011"
+  },
+  {
+   "value": 26.287918,
+   "what": "percent change Germany 1996 to 2011"
+  },
+  {
+   "value": 14617.0,
+   "what": "change Germany 1996 to 2016"
+  },
+  {
+   "value": 31.853644,
+   "what": "percent change Germany 1996 to 2016"
+  },
+  {
+   "value": 16743.0,
+   "what": "change Germany 1996 to 2021"
+  },
+  {
+   "value": 36.486663,
+   "what": "percent change Germany 1996 to 2021"
+  },
+  {
+   "value": 2619.0,
+   "what": "change Germany 2001 to 2006"
+  },
+  {
+   "value": 5.166903,
+   "what": "percent change Germany 2001 to 2006"
+  },
+  {
+   "value": 7263.0,
+   "what": "change Germany 2001 to 2011"
+  },
+  {
+   "value": 14.328835,
+   "what": "percent change Germany 2001 to 2011"
+  },
+  {
+   "value": 9817.0,
+   "what": "change Germany 2001 to 2016"
+  },
+  {
+   "value": 19.367503,
+   "what": "percent change Germany 2001 to 2016"
+  },
+  {
+   "value": 11943.0,
+   "what": "change Germany 2001 to 2021"
+  },
+  {
+   "value": 23.56179,
+   "what": "percent change Germany 2001 to 2021"
+  },
+  {
+   "value": 4644.0,
+   "what": "change Germany 2006 to 2011"
+  },
+  {
+   "value": 8.711801,
+   "what": "percent change Germany 2006 to 2011"
+  },
+  {
+   "value": 7198.0,
+   "what": "change Germany 2006 to 2016"
+  },
+  {
+   "value": 13.502917,
+   "what": "percent change Germany 2006 to 2016"
+  },
+  {
+   "value": 9324.0,
+   "what": "change Germany 2006 to 2021"
+  },
+  {
+   "value": 17.491136,
+   "what": "percent change Germany 2006 to 2021"
+  },
+  {
+   "value": 2554.0,
+   "what": "change Germany 2011 to 2016"
+  },
+  {
+   "value": 4.407172,
+   "what": "percent change Germany 2011 to 2016"
+  },
+  {
+   "value": 4680.0,
+   "what": "change Germany 2011 to 2021"
+  },
+  {
+   "value": 8.075788,
+   "what": "percent change Germany 2011 to 2021"
+  },
+  {
+   "value": 2126.0,
+   "what": "change Germany 2016 to 2021"
+  },
+  {
+   "value": 3.513759,
+   "what": "percent change Germany 2016 to 2021"
+  },
+  {
+   "value": 5703.0,
+   "what": "change India 1991 to 2021"
+  },
+  {
+   "value": 4498.0,
+   "what": "mean India"
+  },
+  {
+   "value": 269.517958,
+   "what": "percent change India"
+  },
+  {
+   "value": 487.0,
+   "what": "change India 1991 to 1996"
+  },
+  {
+   "value": 23.015123,
+   "what": "percent change India 1991 to 1996"
+  },
+  {
+   "value": 981.0,
+   "what": "change India 1991 to 2001"
+  },
+  {
+   "value": 46.361059,
+   "what": "percent change India 1991 to 2001"
+  },
+  {
+   "value": 1895.0,
+   "what": "change India 1991 to 2006"
+  },
+  {
+   "value": 89.555766,
+   "what": "percent change India 1991 to 2006"
+  },
+  {
+   "value": 2983.0,
+   "what": "change India 1991 to 2011"
+  },
+  {
+   "value": 140.973535,
+   "what": "percent change India 1991 to 2011"
+  },
+  {
+   "value": 4625.0,
+   "what": "change India 1991 to 2016"
+  },
+  {
+   "value": 218.572779,
+   "what": "percent change India 1991 to 2016"
+  },
+  {
+   "value": 5703.0,
+   "what": "change India 1991 to 2021"
+  },
+  {
+   "value": 269.517958,
+   "what": "percent change India 1991 to 2021"
+  },
+  {
+   "value": 494.0,
+   "what": "change India 1996 to 2001"
+  },
+  {
+   "value": 18.978102,
+   "what": "percent change India 1996 to 2001"
+  },
+  {
+   "value": 1408.0,
+   "what": "change India 1996 to 2006"
+  },
+  {
+   "value": 54.091433,
+   "what": "percent change India 1996 to 2006"
+  },
+  {
+   "value": 2496.0,
+   "what": "change India 1996 to 2011"
+  },
+  {
+   "value": 95.889358,
+   "what": "percent change India 1996 to 2011"
+  },
+  {
+   "value": 4138.0,
+   "what": "change India 1996 to 2016"
+  },
+  {
+   "value": 158.970419,
+   "what": "percent change India 1996 to 2016"
+  },
+  {
+   "value": 5216.0,
+   "what": "change India 1996 to 2021"
+  },
+  {
+   "value": 200.384172,
+   "what": "percent change India 1996 to 2021"
+  },
+  {
+   "value": 914.0,
+   "what": "change India 2001 to 2006"
+  },
+  {
+   "value": 29.512431,
+   "what": "percent change India 2001 to 2006"
+  },
+  {
+   "value": 2002.0,
+   "what": "change India 2001 to 2011"
+  },
+  {
+   "value": 64.643203,
+   "what": "percent change India 2001 to 2011"
+  },
+  {
+   "value": 3644.0,
+   "what": "change India 2001 to 2016"
+  },
+  {
+   "value": 117.662254,
+   "what": "percent change India 2001 to 2016"
+  },
+  {
+   "value": 4722.0,
+   "what": "change India 2001 to 2021"
+  },
+  {
+   "value": 152.470132,
+   "what": "percent change India 2001 to 2021"
+  },
+  {
+   "value": 1088.0,
+   "what": "change India 2006 to 2011"
+  },
+  {
+   "value": 27.125405,
+   "what": "percent change India 2006 to 2011"
+  },
+  {
+   "value": 2730.0,
+   "what": "change India 2006 to 2016"
+  },
+  {
+   "value": 68.062827,
+   "what": "percent change India 2006 to 2016"
+  },
+  {
+   "value": 3808.0,
+   "what": "change India 2006 to 2021"
+  },
+  {
+   "value": 94.938918,
+   "what": "percent change India 2006 to 2021"
+  },
+  {
+   "value": 1642.0,
+   "what": "change India 2011 to 2016"
+  },
+  {
+   "value": 32.202393,
+   "what": "percent change India 2011 to 2016"
+  },
+  {
+   "value": 2720.0,
+   "what": "change India 2011 to 2021"
+  },
+  {
+   "value": 53.343793,
+   "what": "percent change India 2011 to 2021"
+  },
+  {
+   "value": 1078.0,
+   "what": "change India 2016 to 2021"
+  },
+  {
+   "value": 15.991693,
+   "what": "percent change India 2016 to 2021"
+  },
+  {
+   "value": 22018.0,
+   "what": "change Kuwait 1991 to 2021"
+  },
+  {
+   "value": 57479.0,
+   "what": "mean Kuwait"
+  },
+  {
+   "value": 76.894601,
+   "what": "percent change Kuwait"
+  },
+  {
+   "value": 34031.0,
+   "what": "change Kuwait 1991 to 1996"
+  },
+  {
+   "value": 118.848222,
+   "what": "percent change Kuwait 1991 to 1996"
+  },
+  {
+   "value": 30466.0,
+   "what": "change Kuwait 1991 to 2001"
+  },
+  {
+   "value": 106.397988,
+   "what": "percent change Kuwait 1991 to 2001"
+  },
+  {
+   "value": 50887.0,
+   "what": "change Kuwait 1991 to 2006"
+  },
+  {
+   "value": 177.715303,
+   "what": "percent change Kuwait 1991 to 2006"
+  },
+  {
+   "value": 36210.0,
+   "what": "change Kuwait 1991 to 2011"
+  },
+  {
+   "value": 126.458057,
+   "what": "percent change Kuwait 1991 to 2011"
+  },
+  {
+   "value": 28303.0,
+   "what": "change Kuwait 1991 to 2016"
+  },
+  {
+   "value": 98.844032,
+   "what": "percent change Kuwait 1991 to 2016"
+  },
+  {
+   "value": 22018.0,
+   "what": "change Kuwait 1991 to 2021"
+  },
+  {
+   "value": 76.894601,
+   "what": "percent change Kuwait 1991 to 2021"
+  },
+  {
+   "value": 3565.0,
+   "what": "change Kuwait 1996 to 2001"
+  },
+  {
+   "value": 5.688981,
+   "what": "percent change Kuwait 1996 to 2001"
+  },
+  {
+   "value": 16856.0,
+   "what": "change Kuwait 1996 to 2006"
+  },
+  {
+   "value": 26.898588,
+   "what": "percent change Kuwait 1996 to 2006"
+  },
+  {
+   "value": 2179.0,
+   "what": "change Kuwait 1996 to 2011"
+  },
+  {
+   "value": 3.47722,
+   "what": "percent change Kuwait 1996 to 2011"
+  },
+  {
+   "value": 5728.0,
+   "what": "change Kuwait 1996 to 2016"
+  },
+  {
+   "value": 9.140669,
+   "what": "percent change Kuwait 1996 to 2016"
+  },
+  {
+   "value": 12013.0,
+   "what": "change Kuwait 1996 to 2021"
+  },
+  {
+   "value": 19.170191,
+   "what": "percent change Kuwait 1996 to 2021"
+  },
+  {
+   "value": 20421.0,
+   "what": "change Kuwait 2001 to 2006"
+  },
+  {
+   "value": 34.553299,
+   "what": "percent change Kuwait 2001 to 2006"
+  },
+  {
+   "value": 5744.0,
+   "what": "change Kuwait 2001 to 2011"
+  },
+  {
+   "value": 9.71912,
+   "what": "percent change Kuwait 2001 to 2011"
+  },
+  {
+   "value": 2163.0,
+   "what": "change Kuwait 2001 to 2016"
+  },
+  {
+   "value": 3.659898,
+   "what": "percent change Kuwait 2001 to 2016"
+  },
+  {
+   "value": 8448.0,
+   "what": "change Kuwait 2001 to 2021"
+  },
+  {
+   "value": 14.294416,
+   "what": "percent change Kuwait 2001 to 2021"
+  },
+  {
+   "value": 14677.0,
+   "what": "change Kuwait 2006 to 2011"
+  },
+  {
+   "value": 18.45676,
+   "what": "percent change Kuwait 2006 to 2011"
+  },
+  {
+   "value": 22584.0,
+   "what": "change Kuwait 2006 to 2016"
+  },
+  {
+   "value": 28.400045,
+   "what": "percent change Kuwait 2006 to 2016"
+  },
+  {
+   "value": 28869.0,
+   "what": "change Kuwait 2006 to 2021"
+  },
+  {
+   "value": 36.303618,
+   "what": "percent change Kuwait 2006 to 2021"
+  },
+  {
+   "value": 7907.0,
+   "what": "change Kuwait 2011 to 2016"
+  },
+  {
+   "value": 12.193881,
+   "what": "percent change Kuwait 2011 to 2016"
+  },
+  {
+   "value": 14192.0,
+   "what": "change Kuwait 2011 to 2021"
+  },
+  {
+   "value": 21.886373,
+   "what": "percent change Kuwait 2011 to 2021"
+  },
+  {
+   "value": 6285.0,
+   "what": "change Kuwait 2016 to 2021"
+  },
+  {
+   "value": 11.038516,
+   "what": "percent change Kuwait 2016 to 2021"
+  },
+  {
+   "value": 22722.0,
+   "what": "change Sweden 1991 to 2021"
+  },
+  {
+   "value": 51819.714286,
+   "what": "mean Sweden"
+  },
+  {
+   "value": 57.569232,
+   "what": "percent change Sweden"
+  },
+  {
+   "value": 1539.0,
+   "what": "change Sweden 1991 to 1996"
+  },
+  {
+   "value": 3.899263,
+   "what": "percent change Sweden 1991 to 1996"
+  },
+  {
+   "value": 8921.0,
+   "what": "change Sweden 1991 to 2001"
+  },
+  {
+   "value": 22.602549,
+   "what": "percent change Sweden 1991 to 2001"
+  },
+  {
+   "value": 15905.0,
+   "what": "change Sweden 1991 to 2006"
+  },
+  {
+   "value": 40.297449,
+   "what": "percent change Sweden 1991 to 2006"
+  },
+  {
+   "value": 17377.0,
+   "what": "change Sweden 1991 to 2011"
+  },
+  {
+   "value": 44.026958,
+   "what": "percent change Sweden 1991 to 2011"
+  },
+  {
+   "value": 19991.0,
+   "what": "change Sweden 1991 to 2016"
+  },
+  {
+   "value": 50.649877,
+   "what": "percent change Sweden 1991 to 2016"
+  },
+  {
+   "value": 22722.0,
+   "what": "change Sweden 1991 to 2021"
+  },
+  {
+   "value": 57.569232,
+   "what": "percent change Sweden 1991 to 2021"
+  },
+  {
+   "value": 7382.0,
+   "what": "change Sweden 1996 to 2001"
+  },
+  {
+   "value": 18.001366,
+   "what": "percent change Sweden 1996 to 2001"
+  },
+  {
+   "value": 14366.0,
+   "what": "change Sweden 1996 to 2006"
+  },
+  {
+   "value": 35.032189,
+   "what": "percent change Sweden 1996 to 2006"
+  },
+  {
+   "value": 15838.0,
+   "what": "change Sweden 1996 to 2011"
+  },
+  {
+   "value": 38.621732,
+   "what": "percent change Sweden 1996 to 2011"
+  },
+  {
+   "value": 18452.0,
+   "what": "change Sweden 1996 to 2016"
+  },
+  {
+   "value": 44.996098,
+   "what": "percent change Sweden 1996 to 2016"
+  },
+  {
+   "value": 21183.0,
+   "what": "change Sweden 1996 to 2021"
+  },
+  {
+   "value": 51.655774,
+   "what": "percent change Sweden 1996 to 2021"
+  },
+  {
+   "value": 6984.0,
+   "what": "change Sweden 2001 to 2006"
+  },
+  {
+   "value": 14.432734,
+   "what": "percent change Sweden 2001 to 2006"
+  },
+  {
+   "value": 8456.0,
+   "what": "change Sweden 2001 to 2011"
+  },
+  {
+   "value": 17.474685,
+   "what": "percent change Sweden 2001 to 2011"
+  },
+  {
+   "value": 11070.0,
+   "what": "change Sweden 2001 to 2016"
+  },
+  {
+   "value": 22.876627,
+   "what": "percent change Sweden 2001 to 2016"
+  },
+  {
+   "value": 13801.0,
+   "what": "change Sweden 2001 to 2021"
+  },
+  {
+   "value": 28.520355,
+   "what": "percent change Sweden 2001 to 2021"
+  },
+  {
+   "value": 1472.0,
+   "what": "change Sweden 2006 to 2011"
+  },
+  {
+   "value": 2.658287,
+   "what": "percent change Sweden 2006 to 2011"
+  },
+  {
+   "value": 4086.0,
+   "what": "change Sweden 2006 to 2016"
+  },
+  {
+   "value": 7.378914,
+   "what": "percent change Sweden 2006 to 2016"
+  },
+  {
+   "value": 6817.0,
+   "what": "change Sweden 2006 to 2021"
+  },
+  {
+   "value": 12.310832,
+   "what": "percent change Sweden 2006 to 2021"
+  },
+  {
+   "value": 2614.0,
+   "what": "change Sweden 2011 to 2016"
+  },
+  {
+   "value": 4.598389,
+   "what": "percent change Sweden 2011 to 2016"
+  },
+  {
+   "value": 5345.0,
+   "what": "change Sweden 2011 to 2021"
+  },
+  {
+   "value": 9.402596,
+   "what": "percent change Sweden 2011 to 2021"
+  },
+  {
+   "value": 2731.0,
+   "what": "change Sweden 2016 to 2021"
+  },
+  {
+   "value": 4.593004,
+   "what": "percent change Sweden 2016 to 2021"
+  },
+  {
+   "value": 6645.0,
+   "what": "difference Bahrain: 1991 vs 1996"
+  },
+  {
+   "value": 0.8776,
+   "what": "ratio Bahrain: 1991 / 1996"
+  },
+  {
+   "value": 1.139472,
+   "what": "ratio Bahrain: 1996 / 1991"
+  },
+  {
+   "value": 9637.0,
+   "what": "difference Bahrain: 1991 vs 2001"
+  },
+  {
+   "value": 0.831759,
+   "what": "ratio Bahrain: 1991 / 2001"
+  },
+  {
+   "value": 1.202271,
+   "what": "ratio Bahrain: 2001 / 1991"
+  },
+  {
+   "value": 5048.0,
+   "what": "difference Bahrain: 1991 vs 2006"
+  },
+  {
+   "value": 0.904198,
+   "what": "ratio Bahrain: 1991 / 2006"
+  },
+  {
+   "value": 1.105952,
+   "what": "ratio Bahrain: 2006 / 1991"
+  },
+  {
+   "value": 5488.0,
+   "what": "difference Bahrain: 1991 vs 2011"
+  },
+  {
+   "value": 0.89671,
+   "what": "ratio Bahrain: 1991 / 2011"
+  },
+  {
+   "value": 1.115188,
+   "what": "ratio Bahrain: 2011 / 1991"
+  },
+  {
+   "value": 6463.0,
+   "what": "difference Bahrain: 1991 vs 2016"
+  },
+  {
+   "value": 0.880551,
+   "what": "ratio Bahrain: 1991 / 2016"
+  },
+  {
+   "value": 1.135652,
+   "what": "ratio Bahrain: 2016 / 1991"
+  },
+  {
+   "value": 7311.0,
+   "what": "difference Bahrain: 1991 vs 2021"
+  },
+  {
+   "value": 0.866964,
+   "what": "ratio Bahrain: 1991 / 2021"
+  },
+  {
+   "value": 1.153451,
+   "what": "ratio Bahrain: 2021 / 1991"
+  },
+  {
+   "value": 2992.0,
+   "what": "difference Bahrain: 1996 vs 2001"
+  },
+  {
+   "value": 0.947766,
+   "what": "ratio Bahrain: 1996 / 2001"
+  },
+  {
+   "value": 1.055112,
+   "what": "ratio Bahrain: 2001 / 1996"
+  },
+  {
+   "value": 1597.0,
+   "what": "difference Bahrain: 1996 vs 2006"
+  },
+  {
+   "value": 1.030308,
+   "what": "ratio Bahrain: 1996 / 2006"
+  },
+  {
+   "value": 0.970583,
+   "what": "ratio Bahrain: 2006 / 1996"
+  },
+  {
+   "value": 1157.0,
+   "what": "difference Bahrain: 1996 vs 2011"
+  },
+  {
+   "value": 1.021776,
+   "what": "ratio Bahrain: 1996 / 2011"
+  },
+  {
+   "value": 0.978688,
+   "what": "ratio Bahrain: 2011 / 1996"
+  },
+  {
+   "value": 182.0,
+   "what": "difference Bahrain: 1996 vs 2016"
+  },
+  {
+   "value": 1.003364,
+   "what": "ratio Bahrain: 1996 / 2016"
+  },
+  {
+   "value": 0.996648,
+   "what": "ratio Bahrain: 2016 / 1996"
+  },
+  {
+   "value": 666.0,
+   "what": "difference Bahrain: 1996 vs 2021"
+  },
+  {
+   "value": 0.987881,
+   "what": "ratio Bahrain: 1996 / 2021"
+  },
+  {
+   "value": 1.012268,
+   "what": "ratio Bahrain: 2021 / 1996"
+  },
+  {
+   "value": 4589.0,
+   "what": "difference Bahrain: 2001 vs 2006"
+  },
+  {
+   "value": 1.087091,
+   "what": "ratio Bahrain: 2001 / 2006"
+  },
+  {
+   "value": 0.919886,
+   "what": "ratio Bahrain: 2006 / 2001"
+  },
+  {
+   "value": 4149.0,
+   "what": "difference Bahrain: 2001 vs 2011"
+  },
+  {
+   "value": 1.078089,
+   "what": "ratio Bahrain: 2001 / 2011"
+  },
+  {
+   "value": 0.927568,
+   "what": "ratio Bahrain: 2011 / 2001"
+  },
+  {
+   "value": 3174.0,
+   "what": "difference Bahrain: 2001 vs 2016"
+  },
+  {
+   "value": 1.058662,
+   "what": "ratio Bahrain: 2001 / 2016"
+  },
+  {
+   "value": 0.944589,
+   "what": "ratio Bahrain: 2016 / 2001"
+  },
+  {
+   "value": 2326.0,
+   "what": "difference Bahrain: 2001 vs 2021"
+  },
+  {
+   "value": 1.042326,
+   "what": "ratio Bahrain: 2001 / 2021"
+  },
+  {
+   "value": 0.959393,
+   "what": "ratio Bahrain: 2021 / 2001"
+  },
+  {
+   "value": 440.0,
+   "what": "difference Bahrain: 2006 vs 2011"
+  },
+  {
+   "value": 0.991719,
+   "what": "ratio Bahrain: 2006 / 2011"
+  },
+  {
+   "value": 1.00835,
+   "what": "ratio Bahrain: 2011 / 2006"
+  },
+  {
+   "value": 1415.0,
+   "what": "difference Bahrain: 2006 vs 2016"
+  },
+  {
+   "value": 0.973848,
+   "what": "ratio Bahrain: 2006 / 2016"
+  },
+  {
+   "value": 1.026854,
+   "what": "ratio Bahrain: 2016 / 2006"
+  },
+  {
+   "value": 2263.0,
+   "what": "difference Bahrain: 2006 vs 2021"
+  },
+  {
+   "value": 0.958821,
+   "what": "ratio Bahrain: 2006 / 2021"
+  },
+  {
+   "value": 1.042948,
+   "what": "ratio Bahrain: 2021 / 2006"
+  },
+  {
+   "value": 975.0,
+   "what": "difference Bahrain: 2011 vs 2016"
+  },
+  {
+   "value": 0.98198,
+   "what": "ratio Bahrain: 2011 / 2016"
+  },
+  {
+   "value": 1.018351,
+   "what": "ratio Bahrain: 2016 / 2011"
+  },
+  {
+   "value": 1823.0,
+   "what": "difference Bahrain: 2011 vs 2021"
+  },
+  {
+   "value": 0.966827,
+   "what": "ratio Bahrain: 2011 / 2021"
+  },
+  {
+   "value": 1.034311,
+   "what": "ratio Bahrain: 2021 / 2011"
+  },
+  {
+   "value": 848.0,
+   "what": "difference Bahrain: 2016 vs 2021"
+  },
+  {
+   "value": 0.984569,
+   "what": "ratio Bahrain: 2016 / 2021"
+  },
+  {
+   "value": 1.015673,
+   "what": "ratio Bahrain: 2021 / 2016"
+  },
+  {
+   "value": 412.0,
+   "what": "difference Burundi: 1991 vs 1996"
+  },
+  {
+   "value": 1.379724,
+   "what": "ratio Burundi: 1991 / 1996"
+  },
+  {
+   "value": 0.724783,
+   "what": "ratio Burundi: 1996 / 1991"
+  },
+  {
+   "value": 472.0,
+   "what": "difference Burundi: 1991 vs 2001"
+  },
+  {
+   "value": 1.460488,
+   "what": "ratio Burundi: 1991 / 2001"
+  },
+  {
+   "value": 0.684703,
+   "what": "ratio Burundi: 2001 / 1991"
+  },
+  {
+   "value": 502.0,
+   "what": "difference Burundi: 1991 vs 2006"
+  },
+  {
+   "value": 1.504523,
+   "what": "ratio Burundi: 1991 / 2006"
+  },
+  {
+   "value": 0.664663,
+   "what": "ratio Burundi: 2006 / 1991"
+  },
+  {
+   "value": 505.0,
+   "what": "difference Burundi: 1991 vs 2011"
+  },
+  {
+   "value": 1.509073,
+   "what": "ratio Burundi: 1991 / 2011"
+  },
+  {
+   "value": 0.662659,
+   "what": "ratio Burundi: 2011 / 1991"
+  },
+  {
+   "value": 490.0,
+   "what": "difference Burundi: 1991 vs 2016"
+  },
+  {
+   "value": 1.486594,
+   "what": "ratio Burundi: 1991 / 2016"
+  },
+  {
+   "value": 0.672679,
+   "what": "ratio Burundi: 2016 / 1991"
+  },
+  {
+   "value": 465.0,
+   "what": "difference Burundi: 1991 vs 2021"
+  },
+  {
+   "value": 1.450581,
+   "what": "ratio Burundi: 1991 / 2021"
+  },
+  {
+   "value": 0.689379,
+   "what": "ratio Burundi: 2021 / 1991"
+  },
+  {
+   "value": 60.0,
+   "what": "difference Burundi: 1996 vs 2001"
+  },
+  {
+   "value": 1.058537,
+   "what": "ratio Burundi: 1996 / 2001"
+  },
+  {
+   "value": 0.9447,
+   "what": "ratio Burundi: 2001 / 1996"
+  },
+  {
+   "value": 90.0,
+   "what": "difference Burundi: 1996 vs 2006"
+  },
+  {
+   "value": 1.090452,
+   "what": "ratio Burundi: 1996 / 2006"
+  },
+  {
+   "value": 0.917051,
+   "what": "ratio Burundi: 2006 / 1996"
+  },
+  {
+   "value": 93.0,
+   "what": "difference Burundi: 1996 vs 2011"
+  },
+  {
+   "value": 1.09375,
+   "what": "ratio Burundi: 1996 / 2011"
+  },
+  {
+   "value": 0.914286,
+   "what": "ratio Burundi: 2011 / 1996"
+  },
+  {
+   "value": 78.0,
+   "what": "difference Burundi: 1996 vs 2016"
+  },
+  {
+   "value": 1.077458,
+   "what": "ratio Burundi: 1996 / 2016"
+  },
+  {
+   "value": 0.928111,
+   "what": "ratio Burundi: 2016 / 1996"
+  },
+  {
+   "value": 53.0,
+   "what": "difference Burundi: 1996 vs 2021"
+  },
+  {
+   "value": 1.051357,
+   "what": "ratio Burundi: 1996 / 2021"
+  },
+  {
+   "value": 0.951152,
+   "what": "ratio Burundi: 2021 / 1996"
+  },
+  {
+   "value": 30.0,
+   "what": "difference Burundi: 2001 vs 2006"
+  },
+  {
+   "value": 1.030151,
+   "what": "ratio Burundi: 2001 / 2006"
+  },
+  {
+   "value": 0.970732,
+   "what": "ratio Burundi: 2006 / 2001"
+  },
+  {
+   "value": 33.0,
+   "what": "difference Burundi: 2001 vs 2011"
+  },
+  {
+   "value": 1.033266,
+   "what": "ratio Burundi: 2001 / 2011"
+  },
+  {
+   "value": 0.967805,
+   "what": "ratio Burundi: 2011 / 2001"
+  },
+  {
+   "value": 18.0,
+   "what": "difference Burundi: 2001 vs 2016"
+  },
+  {
+   "value": 1.017875,
+   "what": "ratio Burundi: 2001 / 2016"
+  },
+  {
+   "value": 0.982439,
+   "what": "ratio Burundi: 2016 / 2001"
+  },
+  {
+   "value": 7.0,
+   "what": "difference Burundi: 2001 vs 2021"
+  },
+  {
+   "value": 0.993217,
+   "what": "ratio Burundi: 2001 / 2021"
+  },
+  {
+   "value": 1.006829,
+   "what": "ratio Burundi: 2021 / 2001"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Burundi: 2006 vs 2011"
+  },
+  {
+   "value": 1.003024,
+   "what": "ratio Burundi: 2006 / 2011"
+  },
+  {
+   "value": 0.996985,
+   "what": "ratio Burundi: 2011 / 2006"
+  },
+  {
+   "value": 12.0,
+   "what": "difference Burundi: 2006 vs 2016"
+  },
+  {
+   "value": 0.988083,
+   "what": "ratio Burundi: 2006 / 2016"
+  },
+  {
+   "value": 1.01206,
+   "what": "ratio Burundi: 2016 / 2006"
+  },
+  {
+   "value": 37.0,
+   "what": "difference Burundi: 2006 vs 2021"
+  },
+  {
+   "value": 0.964147,
+   "what": "ratio Burundi: 2006 / 2021"
+  },
+  {
+   "value": 1.037186,
+   "what": "ratio Burundi: 2021 / 2006"
+  },
+  {
+   "value": 15.0,
+   "what": "difference Burundi: 2011 vs 2016"
+  },
+  {
+   "value": 0.985104,
+   "what": "ratio Burundi: 2011 / 2016"
+  },
+  {
+   "value": 1.015121,
+   "what": "ratio Burundi: 2016 / 2011"
+  },
+  {
+   "value": 40.0,
+   "what": "difference Burundi: 2011 vs 2021"
+  },
+  {
+   "value": 0.96124,
+   "what": "ratio Burundi: 2011 / 2021"
+  },
+  {
+   "value": 1.040323,
+   "what": "ratio Burundi: 2021 / 2011"
+  },
+  {
+   "value": 25.0,
+   "what": "difference Burundi: 2016 vs 2021"
+  },
+  {
+   "value": 0.975775,
+   "what": "ratio Burundi: 2016 / 2021"
+  },
+  {
+   "value": 1.024826,
+   "what": "ratio Burundi: 2021 / 2016"
+  },
+  {
+   "value": 1692.0,
+   "what": "difference Germany: 1991 vs 1996"
+  },
+  {
+   "value": 0.963128,
+   "what": "ratio Germany: 1991 / 1996"
+  },
+  {
+   "value": 1.038284,
+   "what": "ratio Germany: 1996 / 1991"
+  },
+  {
+   "value": 6492.0,
+   "what": "difference Germany: 1991 vs 2001"
+  },
+  {
+   "value": 0.871922,
+   "what": "ratio Germany: 1991 / 2001"
+  },
+  {
+   "value": 1.146891,
+   "what": "ratio Germany: 2001 / 1991"
+  },
+  {
+   "value": 9111.0,
+   "what": "difference Germany: 1991 vs 2006"
+  },
+  {
+   "value": 0.829084,
+   "what": "ratio Germany: 1991 / 2006"
+  },
+  {
+   "value": 1.20615,
+   "what": "ratio Germany: 2006 / 1991"
+  },
+  {
+   "value": 13755.0,
+   "what": "difference Germany: 1991 vs 2011"
+  },
+  {
+   "value": 0.762644,
+   "what": "ratio Germany: 1991 / 2011"
+  },
+  {
+   "value": 1.311227,
+   "what": "ratio Germany: 2011 / 1991"
+  },
+  {
+   "value": 16309.0,
+   "what": "difference Germany: 1991 vs 2016"
+  },
+  {
+   "value": 0.730452,
+   "what": "ratio Germany: 1991 / 2016"
+  },
+  {
+   "value": 1.369015,
+   "what": "ratio Germany: 2016 / 1991"
+  },
+  {
+   "value": 18435.0,
+   "what": "difference Germany: 1991 vs 2021"
+  },
+  {
+   "value": 0.705657,
+   "what": "ratio Germany: 1991 / 2021"
+  },
+  {
+   "value": 1.417119,
+   "what": "ratio Germany: 2021 / 1991"
+  },
+  {
+   "value": 4800.0,
+   "what": "difference Germany: 1996 vs 2001"
+  },
+  {
+   "value": 0.905303,
+   "what": "ratio Germany: 1996 / 2001"
+  },
+  {
+   "value": 1.104603,
+   "what": "ratio Germany: 2001 / 1996"
+  },
+  {
+   "value": 7419.0,
+   "what": "difference Germany: 1996 vs 2006"
+  },
+  {
+   "value": 0.860825,
+   "what": "ratio Germany: 1996 / 2006"
+  },
+  {
+   "value": 1.161676,
+   "what": "ratio Germany: 2006 / 1996"
+  },
+  {
+   "value": 12063.0,
+   "what": "difference Germany: 1996 vs 2011"
+  },
+  {
+   "value": 0.791841,
+   "what": "ratio Germany: 1996 / 2011"
+  },
+  {
+   "value": 1.262879,
+   "what": "ratio Germany: 2011 / 1996"
+  },
+  {
+   "value": 14617.0,
+   "what": "difference Germany: 1996 vs 2016"
+  },
+  {
+   "value": 0.758417,
+   "what": "ratio Germany: 1996 / 2016"
+  },
+  {
+   "value": 1.318536,
+   "what": "ratio Germany: 2016 / 1996"
+  },
+  {
+   "value": 16743.0,
+   "what": "difference Germany: 1996 vs 2021"
+  },
+  {
+   "value": 0.732672,
+   "what": "ratio Germany: 1996 / 2021"
+  },
+  {
+   "value": 1.364867,
+   "what": "ratio Germany: 2021 / 1996"
+  },
+  {
+   "value": 2619.0,
+   "what": "difference Germany: 2001 vs 2006"
+  },
+  {
+   "value": 0.950869,
+   "what": "ratio Germany: 2001 / 2006"
+  },
+  {
+   "value": 1.051669,
+   "what": "ratio Germany: 2006 / 2001"
+  },
+  {
+   "value": 7263.0,
+   "what": "difference Germany: 2001 vs 2011"
+  },
+  {
+   "value": 0.87467,
+   "what": "ratio Germany: 2001 / 2011"
+  },
+  {
+   "value": 1.143288,
+   "what": "ratio Germany: 2011 / 2001"
+  },
+  {
+   "value": 9817.0,
+   "what": "difference Germany: 2001 vs 2016"
+  },
+  {
+   "value": 0.837749,
+   "what": "ratio Germany: 2001 / 2016"
+  },
+  {
+   "value": 1.193675,
+   "what": "ratio Germany: 2016 / 2001"
+  },
+  {
+   "value": 11943.0,
+   "what": "difference Germany: 2001 vs 2021"
+  },
+  {
+   "value": 0.809312,
+   "what": "ratio Germany: 2001 / 2021"
+  },
+  {
+   "value": 1.235618,
+   "what": "ratio Germany: 2021 / 2001"
+  },
+  {
+   "value": 4644.0,
+   "what": "difference Germany: 2006 vs 2011"
+  },
+  {
+   "value": 0.919863,
+   "what": "ratio Germany: 2006 / 2011"
+  },
+  {
+   "value": 1.087118,
+   "what": "ratio Germany: 2011 / 2006"
+  },
+  {
+   "value": 7198.0,
+   "what": "difference Germany: 2006 vs 2016"
+  },
+  {
+   "value": 0.881035,
+   "what": "ratio Germany: 2006 / 2016"
+  },
+  {
+   "value": 1.135029,
+   "what": "ratio Germany: 2016 / 2006"
+  },
+  {
+   "value": 9324.0,
+   "what": "difference Germany: 2006 vs 2021"
+  },
+  {
+   "value": 0.851128,
+   "what": "ratio Germany: 2006 / 2021"
+  },
+  {
+   "value": 1.174911,
+   "what": "ratio Germany: 2021 / 2006"
+  },
+  {
+   "value": 2554.0,
+   "what": "difference Germany: 2011 vs 2016"
+  },
+  {
+   "value": 0.957789,
+   "what": "ratio Germany: 2011 / 2016"
+  },
+  {
+   "value": 1.044072,
+   "what": "ratio Germany: 2016 / 2011"
+  },
+  {
+   "value": 4680.0,
+   "what": "difference Germany: 2011 vs 2021"
+  },
+  {
+   "value": 0.925277,
+   "what": "ratio Germany: 2011 / 2021"
+  },
+  {
+   "value": 1.080758,
+   "what": "ratio Germany: 2021 / 2011"
+  },
+  {
+   "value": 2126.0,
+   "what": "difference Germany: 2016 vs 2021"
+  },
+  {
+   "value": 0.966055,
+   "what": "ratio Germany: 2016 / 2021"
+  },
+  {
+   "value": 1.035138,
+   "what": "ratio Germany: 2021 / 2016"
+  },
+  {
+   "value": 487.0,
+   "what": "difference India: 1991 vs 1996"
+  },
+  {
+   "value": 0.812908,
+   "what": "ratio India: 1991 / 1996"
+  },
+  {
+   "value": 1.230151,
+   "what": "ratio India: 1996 / 1991"
+  },
+  {
+   "value": 981.0,
+   "what": "difference India: 1991 vs 2001"
+  },
+  {
+   "value": 0.683242,
+   "what": "ratio India: 1991 / 2001"
+  },
+  {
+   "value": 1.463611,
+   "what": "ratio India: 2001 / 1991"
+  },
+  {
+   "value": 1895.0,
+   "what": "difference India: 1991 vs 2006"
+  },
+  {
+   "value": 0.527549,
+   "what": "ratio India: 1991 / 2006"
+  },
+  {
+   "value": 1.895558,
+   "what": "ratio India: 2006 / 1991"
+  },
+  {
+   "value": 2983.0,
+   "what": "difference India: 1991 vs 2011"
+  },
+  {
+   "value": 0.414983,
+   "what": "ratio India: 1991 / 2011"
+  },
+  {
+   "value": 2.409735,
+   "what": "ratio India: 2011 / 1991"
+  },
+  {
+   "value": 4625.0,
+   "what": "difference India: 1991 vs 2016"
+  },
+  {
+   "value": 0.3139,
+   "what": "ratio India: 1991 / 2016"
+  },
+  {
+   "value": 3.185728,
+   "what": "ratio India: 2016 / 1991"
+  },
+  {
+   "value": 5703.0,
+   "what": "difference India: 1991 vs 2021"
+  },
+  {
+   "value": 0.270623,
+   "what": "ratio India: 1991 / 2021"
+  },
+  {
+   "value": 3.69518,
+   "what": "ratio India: 2021 / 1991"
+  },
+  {
+   "value": 494.0,
+   "what": "difference India: 1996 vs 2001"
+  },
+  {
+   "value": 0.840491,
+   "what": "ratio India: 1996 / 2001"
+  },
+  {
+   "value": 1.189781,
+   "what": "ratio India: 2001 / 1996"
+  },
+  {
+   "value": 1408.0,
+   "what": "difference India: 1996 vs 2006"
+  },
+  {
+   "value": 0.648965,
+   "what": "ratio India: 1996 / 2006"
+  },
+  {
+   "value": 1.540914,
+   "what": "ratio India: 2006 / 1996"
+  },
+  {
+   "value": 2496.0,
+   "what": "difference India: 1996 vs 2011"
+  },
+  {
+   "value": 0.510492,
+   "what": "ratio India: 1996 / 2011"
+  },
+  {
+   "value": 1.958894,
+   "what": "ratio India: 2011 / 1996"
+  },
+  {
+   "value": 4138.0,
+   "what": "difference India: 1996 vs 2016"
+  },
+  {
+   "value": 0.386144,
+   "what": "ratio India: 1996 / 2016"
+  },
+  {
+   "value": 2.589704,
+   "what": "ratio India: 2016 / 1996"
+  },
+  {
+   "value": 5216.0,
+   "what": "difference India: 1996 vs 2021"
+  },
+  {
+   "value": 0.332907,
+   "what": "ratio India: 1996 / 2021"
+  },
+  {
+   "value": 3.003842,
+   "what": "ratio India: 2021 / 1996"
+  },
+  {
+   "value": 914.0,
+   "what": "difference India: 2001 vs 2006"
+  },
+  {
+   "value": 0.772127,
+   "what": "ratio India: 2001 / 2006"
+  },
+  {
+   "value": 1.295124,
+   "what": "ratio India: 2006 / 2001"
+  },
+  {
+   "value": 2002.0,
+   "what": "difference India: 2001 vs 2011"
+  },
+  {
+   "value": 0.607374,
+   "what": "ratio India: 2001 / 2011"
+  },
+  {
+   "value": 1.646432,
+   "what": "ratio India: 2011 / 2001"
+  },
+  {
+   "value": 3644.0,
+   "what": "difference India: 2001 vs 2016"
+  },
+  {
+   "value": 0.459427,
+   "what": "ratio India: 2001 / 2016"
+  },
+  {
+   "value": 2.176623,
+   "what": "ratio India: 2016 / 2001"
+  },
+  {
+   "value": 4722.0,
+   "what": "difference India: 2001 vs 2021"
+  },
+  {
+   "value": 0.396086,
+   "what": "ratio India: 2001 / 2021"
+  },
+  {
+   "value": 2.524701,
+   "what": "ratio India: 2021 / 2001"
+  },
+  {
+   "value": 1088.0,
+   "what": "difference India: 2006 vs 2011"
+  },
+  {
+   "value": 0.786625,
+   "what": "ratio India: 2006 / 2011"
+  },
+  {
+   "value": 1.271254,
+   "what": "ratio India: 2011 / 2006"
+  },
+  {
+   "value": 2730.0,
+   "what": "difference India: 2006 vs 2016"
+  },
+  {
+   "value": 0.595016,
+   "what": "ratio India: 2006 / 2016"
+  },
+  {
+   "value": 1.680628,
+   "what": "ratio India: 2016 / 2006"
+  },
+  {
+   "value": 3808.0,
+   "what": "difference India: 2006 vs 2021"
+  },
+  {
+   "value": 0.512981,
+   "what": "ratio India: 2006 / 2021"
+  },
+  {
+   "value": 1.949389,
+   "what": "ratio India: 2021 / 2006"
+  },
+  {
+   "value": 1642.0,
+   "what": "difference India: 2011 vs 2016"
+  },
+  {
+   "value": 0.756416,
+   "what": "ratio India: 2011 / 2016"
+  },
+  {
+   "value": 1.322024,
+   "what": "ratio India: 2016 / 2011"
+  },
+  {
+   "value": 2720.0,
+   "what": "difference India: 2011 vs 2021"
+  },
+  {
+   "value": 0.652129,
+   "what": "ratio India: 2011 / 2021"
+  },
+  {
+   "value": 1.533438,
+   "what": "ratio India: 2021 / 2011"
+  },
+  {
+   "value": 1078.0,
+   "what": "difference India: 2016 vs 2021"
+  },
+  {
+   "value": 0.862131,
+   "what": "ratio India: 2016 / 2021"
+  },
+  {
+   "value": 1.159917,
+   "what": "ratio India: 2021 / 2016"
+  },
+  {
+   "value": 34031.0,
+   "what": "difference Kuwait: 1991 vs 1996"
+  },
+  {
+   "value": 0.456938,
+   "what": "ratio Kuwait: 1991 / 1996"
+  },
+  {
+   "value": 2.188482,
+   "what": "ratio Kuwait: 1996 / 1991"
+  },
+  {
+   "value": 30466.0,
+   "what": "difference Kuwait: 1991 vs 2001"
+  },
+  {
+   "value": 0.484501,
+   "what": "ratio Kuwait: 1991 / 2001"
+  },
+  {
+   "value": 2.06398,
+   "what": "ratio Kuwait: 2001 / 1991"
+  },
+  {
+   "value": 50887.0,
+   "what": "difference Kuwait: 1991 vs 2006"
+  },
+  {
+   "value": 0.360081,
+   "what": "ratio Kuwait: 1991 / 2006"
+  },
+  {
+   "value": 2.777153,
+   "what": "ratio Kuwait: 2006 / 1991"
+  },
+  {
+   "value": 36210.0,
+   "what": "difference Kuwait: 1991 vs 2011"
+  },
+  {
+   "value": 0.441583,
+   "what": "ratio Kuwait: 1991 / 2011"
+  },
+  {
+   "value": 2.264581,
+   "what": "ratio Kuwait: 2011 / 1991"
+  },
+  {
+   "value": 28303.0,
+   "what": "difference Kuwait: 1991 vs 2016"
+  },
+  {
+   "value": 0.502907,
+   "what": "ratio Kuwait: 1991 / 2016"
+  },
+  {
+   "value": 1.98844,
+   "what": "ratio Kuwait: 2016 / 1991"
+  },
+  {
+   "value": 22018.0,
+   "what": "difference Kuwait: 1991 vs 2021"
+  },
+  {
+   "value": 0.565308,
+   "what": "ratio Kuwait: 1991 / 2021"
+  },
+  {
+   "value": 1.768946,
+   "what": "ratio Kuwait: 2021 / 1991"
+  },
+  {
+   "value": 3565.0,
+   "what": "difference Kuwait: 1996 vs 2001"
+  },
+  {
+   "value": 1.060321,
+   "what": "ratio Kuwait: 1996 / 2001"
+  },
+  {
+   "value": 0.94311,
+   "what": "ratio Kuwait: 2001 / 1996"
+  },
+  {
+   "value": 16856.0,
+   "what": "difference Kuwait: 1996 vs 2006"
+  },
+  {
+   "value": 0.788031,
+   "what": "ratio Kuwait: 1996 / 2006"
+  },
+  {
+   "value": 1.268986,
+   "what": "ratio Kuwait: 2006 / 1996"
+  },
+  {
+   "value": 2179.0,
+   "what": "difference Kuwait: 1996 vs 2011"
+  },
+  {
+   "value": 0.966396,
+   "what": "ratio Kuwait: 1996 / 2011"
+  },
+  {
+   "value": 1.034772,
+   "what": "ratio Kuwait: 2011 / 1996"
+  },
+  {
+   "value": 5728.0,
+   "what": "difference Kuwait: 1996 vs 2016"
+  },
+  {
+   "value": 1.100602,
+   "what": "ratio Kuwait: 1996 / 2016"
+  },
+  {
+   "value": 0.908593,
+   "what": "ratio Kuwait: 2016 / 1996"
+  },
+  {
+   "value": 12013.0,
+   "what": "difference Kuwait: 1996 vs 2021"
+  },
+  {
+   "value": 1.237167,
+   "what": "ratio Kuwait: 1996 / 2021"
+  },
+  {
+   "value": 0.808298,
+   "what": "ratio Kuwait: 2021 / 1996"
+  },
+  {
+   "value": 20421.0,
+   "what": "difference Kuwait: 2001 vs 2006"
+  },
+  {
+   "value": 0.7432,
+   "what": "ratio Kuwait: 2001 / 2006"
+  },
+  {
+   "value": 1.345533,
+   "what": "ratio Kuwait: 2006 / 2001"
+  },
+  {
+   "value": 5744.0,
+   "what": "difference Kuwait: 2001 vs 2011"
+  },
+  {
+   "value": 0.911418,
+   "what": "ratio Kuwait: 2001 / 2011"
+  },
+  {
+   "value": 1.097191,
+   "what": "ratio Kuwait: 2011 / 2001"
+  },
+  {
+   "value": 2163.0,
+   "what": "difference Kuwait: 2001 vs 2016"
+  },
+  {
+   "value": 1.037989,
+   "what": "ratio Kuwait: 2001 / 2016"
+  },
+  {
+   "value": 0.963401,
+   "what": "ratio Kuwait: 2016 / 2001"
+  },
+  {
+   "value": 8448.0,
+   "what": "difference Kuwait: 2001 vs 2021"
+  },
+  {
+   "value": 1.166785,
+   "what": "ratio Kuwait: 2001 / 2021"
+  },
+  {
+   "value": 0.857056,
+   "what": "ratio Kuwait: 2021 / 2001"
+  },
+  {
+   "value": 14677.0,
+   "what": "difference Kuwait: 2006 vs 2011"
+  },
+  {
+   "value": 1.226343,
+   "what": "ratio Kuwait: 2006 / 2011"
+  },
+  {
+   "value": 0.815432,
+   "what": "ratio Kuwait: 2011 / 2006"
+  },
+  {
+   "value": 22584.0,
+   "what": "difference Kuwait: 2006 vs 2016"
+  },
+  {
+   "value": 1.396649,
+   "what": "ratio Kuwait: 2006 / 2016"
+  },
+  {
+   "value": 0.716,
+   "what": "ratio Kuwait: 2016 / 2006"
+  },
+  {
+   "value": 28869.0,
+   "what": "difference Kuwait: 2006 vs 2021"
+  },
+  {
+   "value": 1.569948,
+   "what": "ratio Kuwait: 2006 / 2021"
+  },
+  {
+   "value": 0.636964,
+   "what": "ratio Kuwait: 2021 / 2006"
+  },
+  {
+   "value": 7907.0,
+   "what": "difference Kuwait: 2011 vs 2016"
+  },
+  {
+   "value": 1.138873,
+   "what": "ratio Kuwait: 2011 / 2016"
+  },
+  {
+   "value": 0.878061,
+   "what": "ratio Kuwait: 2016 / 2011"
+  },
+  {
+   "value": 14192.0,
+   "what": "difference Kuwait: 2011 vs 2021"
+  },
+  {
+   "value": 1.280186,
+   "what": "ratio Kuwait: 2011 / 2021"
+  },
+  {
+   "value": 0.781136,
+   "what": "ratio Kuwait: 2021 / 2011"
+  },
+  {
+   "value": 6285.0,
+   "what": "difference Kuwait: 2016 vs 2021"
+  },
+  {
+   "value": 1.124082,
+   "what": "ratio Kuwait: 2016 / 2021"
+  },
+  {
+   "value": 0.889615,
+   "what": "ratio Kuwait: 2021 / 2016"
+  },
+  {
+   "value": 1539.0,
+   "what": "difference Sweden: 1991 vs 1996"
+  },
+  {
+   "value": 0.962471,
+   "what": "ratio Sweden: 1991 / 1996"
+  },
+  {
+   "value": 1.038993,
+   "what": "ratio Sweden: 1996 / 1991"
+  },
+  {
+   "value": 8921.0,
+   "what": "difference Sweden: 1991 vs 2001"
+  },
+  {
+   "value": 0.815644,
+   "what": "ratio Sweden: 1991 / 2001"
+  },
+  {
+   "value": 1.226025,
+   "what": "ratio Sweden: 2001 / 1991"
+  },
+  {
+   "value": 15905.0,
+   "what": "difference Sweden: 1991 vs 2006"
+  },
+  {
+   "value": 0.712771,
+   "what": "ratio Sweden: 1991 / 2006"
+  },
+  {
+   "value": 1.402974,
+   "what": "ratio Sweden: 2006 / 1991"
+  },
+  {
+   "value": 17377.0,
+   "what": "difference Sweden: 1991 vs 2011"
+  },
+  {
+   "value": 0.694314,
+   "what": "ratio Sweden: 1991 / 2011"
+  },
+  {
+   "value": 1.44027,
+   "what": "ratio Sweden: 2011 / 1991"
+  },
+  {
+   "value": 19991.0,
+   "what": "difference Sweden: 1991 vs 2016"
+  },
+  {
+   "value": 0.663791,
+   "what": "ratio Sweden: 1991 / 2016"
+  },
+  {
+   "value": 1.506499,
+   "what": "ratio Sweden: 2016 / 1991"
+  },
+  {
+   "value": 22722.0,
+   "what": "difference Sweden: 1991 vs 2021"
+  },
+  {
+   "value": 0.634642,
+   "what": "ratio Sweden: 1991 / 2021"
+  },
+  {
+   "value": 1.575692,
+   "what": "ratio Sweden: 2021 / 1991"
+  },
+  {
+   "value": 7382.0,
+   "what": "difference Sweden: 1996 vs 2001"
+  },
+  {
+   "value": 0.847448,
+   "what": "ratio Sweden: 1996 / 2001"
+  },
+  {
+   "value": 1.180014,
+   "what": "ratio Sweden: 2001 / 1996"
+  },
+  {
+   "value": 14366.0,
+   "what": "difference Sweden: 1996 vs 2006"
+  },
+  {
+   "value": 0.740564,
+   "what": "ratio Sweden: 1996 / 2006"
+  },
+  {
+   "value": 1.350322,
+   "what": "ratio Sweden: 2006 / 1996"
+  },
+  {
+   "value": 15838.0,
+   "what": "difference Sweden: 1996 vs 2011"
+  },
+  {
+   "value": 0.721388,
+   "what": "ratio Sweden: 1996 / 2011"
+  },
+  {
+   "value": 1.386217,
+   "what": "ratio Sweden: 2011 / 1996"
+  },
+  {
+   "value": 18452.0,
+   "what": "difference Sweden: 1996 vs 2016"
+  },
+  {
+   "value": 0.689674,
+   "what": "ratio Sweden: 1996 / 2016"
+  },
+  {
+   "value": 1.449961,
+   "what": "ratio Sweden: 2016 / 1996"
+  },
+  {
+   "value": 21183.0,
+   "what": "difference Sweden: 1996 vs 2021"
+  },
+  {
+   "value": 0.659388,
+   "what": "ratio Sweden: 1996 / 2021"
+  },
+  {
+   "value": 1.516558,
+   "what": "ratio Sweden: 2021 / 1996"
+  },
+  {
+   "value": 6984.0,
+   "what": "difference Sweden: 2001 vs 2006"
+  },
+  {
+   "value": 0.873876,
+   "what": "ratio Sweden: 2001 / 2006"
+  },
+  {
+   "value": 1.144327,
+   "what": "ratio Sweden: 2006 / 2001"
+  },
+  {
+   "value": 8456.0,
+   "what": "difference Sweden: 2001 vs 2011"
+  },
+  {
+   "value": 0.851247,
+   "what": "ratio Sweden: 2001 / 2011"
+  },
+  {
+   "value": 1.174747,
+   "what": "ratio Sweden: 2011 / 2001"
+  },
+  {
+   "value": 11070.0,
+   "what": "difference Sweden: 2001 vs 2016"
+  },
+  {
+   "value": 0.813824,
+   "what": "ratio Sweden: 2001 / 2016"
+  },
+  {
+   "value": 1.228766,
+   "what": "ratio Sweden: 2016 / 2001"
+  },
+  {
+   "value": 13801.0,
+   "what": "difference Sweden: 2001 vs 2021"
+  },
+  {
+   "value": 0.778087,
+   "what": "ratio Sweden: 2001 / 2021"
+  },
+  {
+   "value": 1.285204,
+   "what": "ratio Sweden: 2021 / 2001"
+  },
+  {
+   "value": 1472.0,
+   "what": "difference Sweden: 2006 vs 2011"
+  },
+  {
+   "value": 0.974105,
+   "what": "ratio Sweden: 2006 / 2011"
+  },
+  {
+   "value": 1.026583,
+   "what": "ratio Sweden: 2011 / 2006"
+  },
+  {
+   "value": 4086.0,
+   "what": "difference Sweden: 2006 vs 2016"
+  },
+  {
+   "value": 0.931282,
+   "what": "ratio Sweden: 2006 / 2016"
+  },
+  {
+   "value": 1.073789,
+   "what": "ratio Sweden: 2016 / 2006"
+  },
+  {
+   "value": 6817.0,
+   "what": "difference Sweden: 2006 vs 2021"
+  },
+  {
+   "value": 0.890386,
+   "what": "ratio Sweden: 2006 / 2021"
+  },
+  {
+   "value": 1.123108,
+   "what": "ratio Sweden: 2021 / 2006"
+  },
+  {
+   "value": 2614.0,
+   "what": "difference Sweden: 2011 vs 2016"
+  },
+  {
+   "value": 0.956038,
+   "what": "ratio Sweden: 2011 / 2016"
+  },
+  {
+   "value": 1.045984,
+   "what": "ratio Sweden: 2016 / 2011"
+  },
+  {
+   "value": 5345.0,
+   "what": "difference Sweden: 2011 vs 2021"
+  },
+  {
+   "value": 0.914055,
+   "what": "ratio Sweden: 2011 / 2021"
+  },
+  {
+   "value": 1.094026,
+   "what": "ratio Sweden: 2021 / 2011"
+  },
+  {
+   "value": 2731.0,
+   "what": "difference Sweden: 2016 vs 2021"
+  },
+  {
+   "value": 0.956087,
+   "what": "ratio Sweden: 2016 / 2021"
+  },
+  {
+   "value": 1.04593,
+   "what": "ratio Sweden: 2021 / 2016"
+  },
+  {
+   "value": 46147.0,
+   "what": "difference at 1991: Bahrain vs Burundi"
+  },
+  {
+   "value": 3448.0,
+   "what": "difference at 1991: Bahrain vs Germany"
+  },
+  {
+   "value": 45528.0,
+   "what": "difference at 1991: Bahrain vs India"
+  },
+  {
+   "value": 19010.0,
+   "what": "difference at 1991: Bahrain vs Kuwait"
+  },
+  {
+   "value": 8175.0,
+   "what": "difference at 1991: Bahrain vs Sweden"
+  },
+  {
+   "value": 42699.0,
+   "what": "difference at 1991: Burundi vs Germany"
+  },
+  {
+   "value": 619.0,
+   "what": "difference at 1991: Burundi vs India"
+  },
+  {
+   "value": 27137.0,
+   "what": "difference at 1991: Burundi vs Kuwait"
+  },
+  {
+   "value": 37972.0,
+   "what": "difference at 1991: Burundi vs Sweden"
+  },
+  {
+   "value": 42080.0,
+   "what": "difference at 1991: Germany vs India"
+  },
+  {
+   "value": 15562.0,
+   "what": "difference at 1991: Germany vs Kuwait"
+  },
+  {
+   "value": 4727.0,
+   "what": "difference at 1991: Germany vs Sweden"
+  },
+  {
+   "value": 26518.0,
+   "what": "difference at 1991: India vs Kuwait"
+  },
+  {
+   "value": 37353.0,
+   "what": "difference at 1991: India vs Sweden"
+  },
+  {
+   "value": 10835.0,
+   "what": "difference at 1991: Kuwait vs Sweden"
+  },
+  {
+   "value": 53204.0,
+   "what": "difference at 1996: Bahrain vs Burundi"
+  },
+  {
+   "value": 8401.0,
+   "what": "difference at 1996: Bahrain vs Germany"
+  },
+  {
+   "value": 51686.0,
+   "what": "difference at 1996: Bahrain vs India"
+  },
+  {
+   "value": 8376.0,
+   "what": "difference at 1996: Bahrain vs Kuwait"
+  },
+  {
+   "value": 13281.0,
+   "what": "difference at 1996: Bahrain vs Sweden"
+  },
+  {
+   "value": 44803.0,
+   "what": "difference at 1996: Burundi vs Germany"
+  },
+  {
+   "value": 1518.0,
+   "what": "difference at 1996: Burundi vs India"
+  },
+  {
+   "value": 61580.0,
+   "what": "difference at 1996: Burundi vs Kuwait"
+  },
+  {
+   "value": 39923.0,
+   "what": "difference at 1996: Burundi vs Sweden"
+  },
+  {
+   "value": 43285.0,
+   "what": "difference at 1996: Germany vs India"
+  },
+  {
+   "value": 16777.0,
+   "what": "difference at 1996: Germany vs Kuwait"
+  },
+  {
+   "value": 4880.0,
+   "what": "difference at 1996: Germany vs Sweden"
+  },
+  {
+   "value": 60062.0,
+   "what": "difference at 1996: India vs Kuwait"
+  },
+  {
+   "value": 38405.0,
+   "what": "difference at 1996: India vs Sweden"
+  },
+  {
+   "value": 21657.0,
+   "what": "difference at 1996: Kuwait vs Sweden"
+  },
+  {
+   "value": 56256.0,
+   "what": "difference at 2001: Bahrain vs Burundi"
+  },
+  {
+   "value": 6593.0,
+   "what": "difference at 2001: Bahrain vs Germany"
+  },
+  {
+   "value": 54184.0,
+   "what": "difference at 2001: Bahrain vs India"
+  },
+  {
+   "value": 1819.0,
+   "what": "difference at 2001: Bahrain vs Kuwait"
+  },
+  {
+   "value": 8891.0,
+   "what": "difference at 2001: Bahrain vs Sweden"
+  },
+  {
+   "value": 49663.0,
+   "what": "difference at 2001: Burundi vs Germany"
+  },
+  {
+   "value": 2072.0,
+   "what": "difference at 2001: Burundi vs India"
+  },
+  {
+   "value": 58075.0,
+   "what": "difference at 2001: Burundi vs Kuwait"
+  },
+  {
+   "value": 47365.0,
+   "what": "difference at 2001: Burundi vs Sweden"
+  },
+  {
+   "value": 47591.0,
+   "what": "difference at 2001: Germany vs India"
+  },
+  {
+   "value": 8412.0,
+   "what": "difference at 2001: Germany vs Kuwait"
+  },
+  {
+   "value": 2298.0,
+   "what": "difference at 2001: Germany vs Sweden"
+  },
+  {
+   "value": 56003.0,
+   "what": "difference at 2001: India vs Kuwait"
+  },
+  {
+   "value": 45293.0,
+   "what": "difference at 2001: India vs Sweden"
+  },
+  {
+   "value": 10710.0,
+   "what": "difference at 2001: Kuwait vs Sweden"
+  },
+  {
+   "value": 51697.0,
+   "what": "difference at 2006: Bahrain vs Burundi"
+  },
+  {
+   "value": 615.0,
+   "what": "difference at 2006: Bahrain vs Germany"
+  },
+  {
+   "value": 48681.0,
+   "what": "difference at 2006: Bahrain vs India"
+  },
+  {
+   "value": 26829.0,
+   "what": "difference at 2006: Bahrain vs Kuwait"
+  },
+  {
+   "value": 2682.0,
+   "what": "difference at 2006: Bahrain vs Sweden"
+  },
+  {
+   "value": 52312.0,
+   "what": "difference at 2006: Burundi vs Germany"
+  },
+  {
+   "value": 3016.0,
+   "what": "difference at 2006: Burundi vs India"
+  },
+  {
+   "value": 78526.0,
+   "what": "difference at 2006: Burundi vs Kuwait"
+  },
+  {
+   "value": 54379.0,
+   "what": "difference at 2006: Burundi vs Sweden"
+  },
+  {
+   "value": 49296.0,
+   "what": "difference at 2006: Germany vs India"
+  },
+  {
+   "value": 26214.0,
+   "what": "difference at 2006: Germany vs Kuwait"
+  },
+  {
+   "value": 2067.0,
+   "what": "difference at 2006: Germany vs Sweden"
+  },
+  {
+   "value": 75510.0,
+   "what": "difference at 2006: India vs Kuwait"
+  },
+  {
+   "value": 51363.0,
+   "what": "difference at 2006: India vs Sweden"
+  },
+  {
+   "value": 24147.0,
+   "what": "difference at 2006: Kuwait vs Sweden"
+  },
+  {
+   "value": 52140.0,
+   "what": "difference at 2011: Bahrain vs Burundi"
+  },
+  {
+   "value": 4819.0,
+   "what": "difference at 2011: Bahrain vs Germany"
+  },
+  {
+   "value": 48033.0,
+   "what": "difference at 2011: Bahrain vs India"
+  },
+  {
+   "value": 11712.0,
+   "what": "difference at 2011: Bahrain vs Kuwait"
+  },
+  {
+   "value": 3714.0,
+   "what": "difference at 2011: Bahrain vs Sweden"
+  },
+  {
+   "value": 56959.0,
+   "what": "difference at 2011: Burundi vs Germany"
+  },
+  {
+   "value": 4107.0,
+   "what": "difference at 2011: Burundi vs India"
+  },
+  {
+   "value": 63852.0,
+   "what": "difference at 2011: Burundi vs Kuwait"
+  },
+  {
+   "value": 55854.0,
+   "what": "difference at 2011: Burundi vs Sweden"
+  },
+  {
+   "value": 52852.0,
+   "what": "difference at 2011: Germany vs India"
+  },
+  {
+   "value": 6893.0,
+   "what": "difference at 2011: Germany vs Kuwait"
+  },
+  {
+   "value": 1105.0,
+   "what": "difference at 2011: Germany vs Sweden"
+  },
+  {
+   "value": 59745.0,
+   "what": "difference at 2011: India vs Kuwait"
+  },
+  {
+   "value": 51747.0,
+   "what": "difference at 2011: India vs Sweden"
+  },
+  {
+   "value": 7998.0,
+   "what": "difference at 2011: Kuwait vs Sweden"
+  },
+  {
+   "value": 53100.0,
+   "what": "difference at 2016: Bahrain vs Burundi"
+  },
+  {
+   "value": 6398.0,
+   "what": "difference at 2016: Bahrain vs Germany"
+  },
+  {
+   "value": 47366.0,
+   "what": "difference at 2016: Bahrain vs India"
+  },
+  {
+   "value": 2830.0,
+   "what": "difference at 2016: Bahrain vs Kuwait"
+  },
+  {
+   "value": 5353.0,
+   "what": "difference at 2016: Bahrain vs Sweden"
+  },
+  {
+   "value": 59498.0,
+   "what": "difference at 2016: Burundi vs Germany"
+  },
+  {
+   "value": 5734.0,
+   "what": "difference at 2016: Burundi vs India"
+  },
+  {
+   "value": 55930.0,
+   "what": "difference at 2016: Burundi vs Kuwait"
+  },
+  {
+   "value": 58453.0,
+   "what": "difference at 2016: Burundi vs Sweden"
+  },
+  {
+   "value": 53764.0,
+   "what": "difference at 2016: Germany vs India"
+  },
+  {
+   "value": 3568.0,
+   "what": "difference at 2016: Germany vs Kuwait"
+  },
+  {
+   "value": 1045.0,
+   "what": "difference at 2016: Germany vs Sweden"
+  },
+  {
+   "value": 50196.0,
+   "what": "difference at 2016: India vs Kuwait"
+  },
+  {
+   "value": 52719.0,
+   "what": "difference at 2016: India vs Sweden"
+  },
+  {
+   "value": 2523.0,
+   "what": "difference at 2016: Kuwait vs Sweden"
+  },
+  {
+   "value": 53923.0,
+   "what": "difference at 2021: Bahrain vs Burundi"
+  },
+  {
+   "value": 7676.0,
+   "what": "difference at 2021: Bahrain vs Germany"
+  },
+  {
+   "value": 47136.0,
+   "what": "difference at 2021: Bahrain vs India"
+  },
+  {
+   "value": 4303.0,
+   "what": "difference at 2021: Bahrain vs Kuwait"
+  },
+  {
+   "value": 7236.0,
+   "what": "difference at 2021: Bahrain vs Sweden"
+  },
+  {
+   "value": 61599.0,
+   "what": "difference at 2021: Burundi vs Germany"
+  },
+  {
+   "value": 6787.0,
+   "what": "difference at 2021: Burundi vs India"
+  },
+  {
+   "value": 49620.0,
+   "what": "difference at 2021: Burundi vs Kuwait"
+  },
+  {
+   "value": 61159.0,
+   "what": "difference at 2021: Burundi vs Sweden"
+  },
+  {
+   "value": 54812.0,
+   "what": "difference at 2021: Germany vs India"
+  },
+  {
+   "value": 11979.0,
+   "what": "difference at 2021: Germany vs Kuwait"
+  },
+  {
+   "value": 440.0,
+   "what": "difference at 2021: Germany vs Sweden"
+  },
+  {
+   "value": 42833.0,
+   "what": "difference at 2021: India vs Kuwait"
+  },
+  {
+   "value": 54372.0,
+   "what": "difference at 2021: India vs Sweden"
+  },
+  {
+   "value": 11539.0,
+   "what": "difference at 2021: Kuwait vs Sweden"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1991",
+   "1996",
+   "2001",
+   "2006",
+   "2011",
+   "2016",
+   "2021"
+  ],
+  "series": [
+   "Bahrain",
+   "Burundi",
+   "Germany",
+   "India",
+   "Kuwait",
+   "Sweden"
+  ]
+ }
+}

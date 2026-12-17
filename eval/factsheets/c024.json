@@ -1,0 +1,364 @@
+{
+ "id": "c024",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "tonnes",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "CO2 emissions per person by country, 2018",
+ "x_label": "Country",
+ "y_label": "CO2 emissions per person (tonnes)",
+ "values": [
+  {
+   "x": "Nauru",
+   "series": "CO2 emissions per person",
+   "value": 4.8
+  },
+  {
+   "x": "Niger",
+   "series": "CO2 emissions per person",
+   "value": 0.1
+  },
+  {
+   "x": "Romania",
+   "series": "CO2 emissions per person",
+   "value": 3.9
+  },
+  {
+   "x": "Sudan",
+   "series": "CO2 emissions per person",
+   "value": 0.5
+  },
+  {
+   "x": "Tanzania",
+   "series": "CO2 emissions per person",
+   "value": 0.2
+  },
+  {
+   "x": "Ukraine",
+   "series": "CO2 emissions per person",
+   "value": 5.1
+  }
+ ],
+ "series": {
+  "CO2 emissions per person": {
+   "max": {
+    "at": "Ukraine",
+    "value": 5.1
+   },
+   "min": {
+    "at": "Niger",
+    "value": 0.1
+   },
+   "mean": 2.433333333333333
+  }
+ },
+ "categories": {
+  "Nauru": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 4.8
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 4.8
+   }
+  },
+  "Niger": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 0.1
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 0.1
+   }
+  },
+  "Romania": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 3.9
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 3.9
+   }
+  },
+  "Sudan": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 0.5
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 0.5
+   }
+  },
+  "Tanzania": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 0.2
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 0.2
+   }
+  },
+  "Ukraine": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 5.1
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 5.1
+   }
+  }
+ },
+ "ranks": {
+  "CO2 emissions per person": [
+   "Ukraine",
+   "Nauru",
+   "Romania",
+   "Sudan",
+   "Tanzania",
+   "Niger"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Ukraine",
+   "series": "CO2 emissions per person",
+   "value": 5.1
+  },
+  "min": {
+   "x": "Niger",
+   "series": "CO2 emissions per person",
+   "value": 0.1
+  }
+ },
+ "numbers": [
+  {
+   "value": 4.8,
+   "what": "value CO2 emissions per person at Nauru"
+  },
+  {
+   "value": 0.1,
+   "what": "value CO2 emissions per person at Niger"
+  },
+  {
+   "value": 3.9,
+   "what": "value CO2 emissions per person at Romania"
+  },
+  {
+   "value": 0.5,
+   "what": "value CO2 emissions per person at Sudan"
+  },
+  {
+   "value": 0.2,
+   "what": "value CO2 emissions per person at Tanzania"
+  },
+  {
+   "value": 5.1,
+   "what": "value CO2 emissions per person at Ukraine"
+  },
+  {
+   "value": 2.433333,
+   "what": "mean CO2 emissions per person"
+  },
+  {
+   "value": 4.7,
+   "what": "difference CO2 emissions per person: Nauru vs Niger"
+  },
+  {
+   "value": 48.0,
+   "what": "ratio CO2 emissions per person: Nauru / Niger"
+  },
+  {
+   "value": 0.020833,
+   "what": "ratio CO2 emissions per person: Niger / Nauru"
+  },
+  {
+   "value": 0.9,
+   "what": "difference CO2 emissions per person: Nauru vs Romania"
+  },
+  {
+   "value": 1.230769,
+   "what": "ratio CO2 emissions per person: Nauru / Romania"
+  },
+  {
+   "value": 0.8125,
+   "what": "ratio CO2 emissions per person: Romania / Nauru"
+  },
+  {
+   "value": 4.3,
+   "what": "difference CO2 emissions per person: Nauru vs Sudan"
+  },
+  {
+   "value": 9.6,
+   "what": "ratio CO2 emissions per person: Nauru / Sudan"
+  },
+  {
+   "value": 0.104167,
+   "what": "ratio CO2 emissions per person: Sudan / Nauru"
+  },
+  {
+   "value": 4.6,
+   "what": "difference CO2 emissions per person: Nauru vs Tanzania"
+  },
+  {
+   "value": 24.0,
+   "what": "ratio CO2 emissions per person: Nauru / Tanzania"
+  },
+  {
+   "value": 0.041667,
+   "what": "ratio CO2 emissions per person: Tanzania / Nauru"
+  },
+  {
+   "value": 0.3,
+   "what": "difference CO2 emissions per person: Nauru vs Ukraine"
+  },
+  {
+   "value": 0.941176,
+   "what": "ratio CO2 emissions per person: Nauru / Ukraine"
+  },
+  {
+   "value": 1.0625,
+   "what": "ratio CO2 emissions per person: Ukraine / Nauru"
+  },
+  {
+   "value": 3.8,
+   "what": "difference CO2 emissions per person: Niger vs Romania"
+  },
+  {
+   "value": 0.025641,
+   "what": "ratio CO2 emissions per person: Niger / Romania"
+  },
+  {
+   "value": 39.0,
+   "what": "ratio CO2 emissions per person: Romania / Niger"
+  },
+  {
+   "value": 0.4,
+   "what": "difference CO2 emissions per person: Niger vs Sudan"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio CO2 emissions per person: Niger / Sudan"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio CO2 emissions per person: Sudan / Niger"
+  },
+  {
+   "value": 0.1,
+   "what": "difference CO2 emissions per person: Niger vs Tanzania"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio CO2 emissions per person: Niger / Tanzania"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio CO2 emissions per person: Tanzania / Niger"
+  },
+  {
+   "value": 5.0,
+   "what": "difference CO2 emissions per person: Niger vs Ukraine"
+  },
+  {
+   "value": 0.019608,
+   "what": "ratio CO2 emissions per person: Niger / Ukraine"
+  },
+  {
+   "value": 51.0,
+   "what": "ratio CO2 emissions per person: Ukraine / Niger"
+  },
+  {
+   "value": 3.4,
+   "what": "difference CO2 emissions per person: Romania vs Sudan"
+  },
+  {
+   "value": 7.8,
+   "what": "ratio CO2 emissions per person: Romania / Sudan"
+  },
+  {
+   "value": 0.128205,
+   "what": "ratio CO2 emissions per person: Sudan / Romania"
+  },
+  {
+   "value": 3.7,
+   "what": "difference CO2 emissions per person: Romania vs Tanzania"
+  },
+  {
+   "value": 19.5,
+   "what": "ratio CO2 emissions per person: Romania / Tanzania"
+  },
+  {
+   "value": 0.051282,
+   "what": "ratio CO2 emissions per person: Tanzania / Romania"
+  },
+  {
+   "value": 1.2,
+   "what": "difference CO2 emissions per person: Romania vs Ukraine"
+  },
+  {
+   "value": 0.764706,
+   "what": "ratio CO2 emissions per person: Romania / Ukraine"
+  },
+  {
+   "value": 1.307692,
+   "what": "ratio CO2 emissions per person: Ukraine / Romania"
+  },
+  {
+   "value": 0.3,
+   "what": "difference CO2 emissions per person: Sudan vs Tanzania"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio CO2 emissions per person: Sudan / Tanzania"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio CO2 emissions per person: Tanzania / Sudan"
+  },
+  {
+   "value": 4.6,
+   "what": "difference CO2 emissions per person: Sudan vs Ukraine"
+  },
+  {
+   "value": 0.098039,
+   "what": "ratio CO2 emissions per person: Sudan / Ukraine"
+  },
+  {
+   "value": 10.2,
+   "what": "ratio CO2 emissions per person: Ukraine / Sudan"
+  },
+  {
+   "value": 4.9,
+   "what": "difference CO2 emissions per person: Tanzania vs Ukraine"
+  },
+  {
+   "value": 0.039216,
+   "what": "ratio CO2 emissions per person: Tanzania / Ukraine"
+  },
+  {
+   "value": 25.5,
+   "what": "ratio CO2 emissions per person: Ukraine / Tanzania"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Nauru",
+   "Niger",
+   "Romania",
+   "Sudan",
+   "Tanzania",
+   "Ukraine"
+  ],
+  "series": [
+   "CO2 emissions per person"
+  ]
+ }
+}

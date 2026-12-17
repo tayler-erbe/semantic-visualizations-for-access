@@ -1,0 +1,457 @@
+{
+ "id": "c053",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Life expectancy at birth by country, 2019",
+ "x_label": "Country",
+ "y_label": "Life expectancy at birth (years)",
+ "values": [
+  {
+   "x": "Argentina",
+   "series": "Life expectancy at birth",
+   "value": 76.8
+  },
+  {
+   "x": "Gibraltar",
+   "series": "Life expectancy at birth",
+   "value": 83.2
+  },
+  {
+   "x": "Japan",
+   "series": "Life expectancy at birth",
+   "value": 84.4
+  },
+  {
+   "x": "New Caledonia",
+   "series": "Life expectancy at birth",
+   "value": 77.3
+  },
+  {
+   "x": "Serbia",
+   "series": "Life expectancy at birth",
+   "value": 76.1
+  },
+  {
+   "x": "Sudan",
+   "series": "Life expectancy at birth",
+   "value": 65.8
+  },
+  {
+   "x": "Zimbabwe",
+   "series": "Life expectancy at birth",
+   "value": 61.1
+  }
+ ],
+ "series": {
+  "Life expectancy at birth": {
+   "max": {
+    "at": "Japan",
+    "value": 84.4
+   },
+   "min": {
+    "at": "Zimbabwe",
+    "value": 61.1
+   },
+   "mean": 74.95714285714287
+  }
+ },
+ "categories": {
+  "Argentina": {
+   "max": {
+    "series": "Life expectancy at birth",
+    "value": 76.8
+   },
+   "min": {
+    "series": "Life expectancy at birth",
+    "value": 76.8
+   }
+  },
+  "Gibraltar": {
+   "max": {
+    "series": "Life expectancy at birth",
+    "value": 83.2
+   },
+   "min": {
+    "series": "Life expectancy at birth",
+    "value": 83.2
+   }
+  },
+  "Japan": {
+   "max": {
+    "series": "Life expectancy at birth",
+    "value": 84.4
+   },
+   "min": {
+    "series": "Life expectancy at birth",
+    "value": 84.4
+   }
+  },
+  "New Caledonia": {
+   "max": {
+    "series": "Life expectancy at birth",
+    "value": 77.3
+   },
+   "min": {
+    "series": "Life expectancy at birth",
+    "value": 77.3
+   }
+  },
+  "Serbia": {
+   "max": {
+    "series": "Life expectancy at birth",
+    "value": 76.1
+   },
+   "min": {
+    "series": "Life expectancy at birth",
+    "value": 76.1
+   }
+  },
+  "Sudan": {
+   "max": {
+    "series": "Life expectancy at birth",
+    "value": 65.8
+   },
+   "min": {
+    "series": "Life expectancy at birth",
+    "value": 65.8
+   }
+  },
+  "Zimbabwe": {
+   "max": {
+    "series": "Life expectancy at birth",
+    "value": 61.1
+   },
+   "min": {
+    "series": "Life expectancy at birth",
+    "value": 61.1
+   }
+  }
+ },
+ "ranks": {
+  "Life expectancy at birth": [
+   "Japan",
+   "Gibraltar",
+   "New Caledonia",
+   "Argentina",
+   "Serbia",
+   "Sudan",
+   "Zimbabwe"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Japan",
+   "series": "Life expectancy at birth",
+   "value": 84.4
+  },
+  "min": {
+   "x": "Zimbabwe",
+   "series": "Life expectancy at birth",
+   "value": 61.1
+  }
+ },
+ "numbers": [
+  {
+   "value": 76.8,
+   "what": "value Life expectancy at birth at Argentina"
+  },
+  {
+   "value": 83.2,
+   "what": "value Life expectancy at birth at Gibraltar"
+  },
+  {
+   "value": 84.4,
+   "what": "value Life expectancy at birth at Japan"
+  },
+  {
+   "value": 77.3,
+   "what": "value Life expectancy at birth at New Caledonia"
+  },
+  {
+   "value": 76.1,
+   "what": "value Life expectancy at birth at Serbia"
+  },
+  {
+   "value": 65.8,
+   "what": "value Life expectancy at birth at Sudan"
+  },
+  {
+   "value": 61.1,
+   "what": "value Life expectancy at birth at Zimbabwe"
+  },
+  {
+   "value": 74.957143,
+   "what": "mean Life expectancy at birth"
+  },
+  {
+   "value": 6.4,
+   "what": "difference Life expectancy at birth: Argentina vs Gibraltar"
+  },
+  {
+   "value": 0.923077,
+   "what": "ratio Life expectancy at birth: Argentina / Gibraltar"
+  },
+  {
+   "value": 1.083333,
+   "what": "ratio Life expectancy at birth: Gibraltar / Argentina"
+  },
+  {
+   "value": 7.6,
+   "what": "difference Life expectancy at birth: Argentina vs Japan"
+  },
+  {
+   "value": 0.909953,
+   "what": "ratio Life expectancy at birth: Argentina / Japan"
+  },
+  {
+   "value": 1.098958,
+   "what": "ratio Life expectancy at birth: Japan / Argentina"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Life expectancy at birth: Argentina vs New Caledonia"
+  },
+  {
+   "value": 0.993532,
+   "what": "ratio Life expectancy at birth: Argentina / New Caledonia"
+  },
+  {
+   "value": 1.00651,
+   "what": "ratio Life expectancy at birth: New Caledonia / Argentina"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Life expectancy at birth: Argentina vs Serbia"
+  },
+  {
+   "value": 1.009198,
+   "what": "ratio Life expectancy at birth: Argentina / Serbia"
+  },
+  {
+   "value": 0.990885,
+   "what": "ratio Life expectancy at birth: Serbia / Argentina"
+  },
+  {
+   "value": 11.0,
+   "what": "difference Life expectancy at birth: Argentina vs Sudan"
+  },
+  {
+   "value": 1.167173,
+   "what": "ratio Life expectancy at birth: Argentina / Sudan"
+  },
+  {
+   "value": 0.856771,
+   "what": "ratio Life expectancy at birth: Sudan / Argentina"
+  },
+  {
+   "value": 15.7,
+   "what": "difference Life expectancy at birth: Argentina vs Zimbabwe"
+  },
+  {
+   "value": 1.256956,
+   "what": "ratio Life expectancy at birth: Argentina / Zimbabwe"
+  },
+  {
+   "value": 0.795573,
+   "what": "ratio Life expectancy at birth: Zimbabwe / Argentina"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Life expectancy at birth: Gibraltar vs Japan"
+  },
+  {
+   "value": 0.985782,
+   "what": "ratio Life expectancy at birth: Gibraltar / Japan"
+  },
+  {
+   "value": 1.014423,
+   "what": "ratio Life expectancy at birth: Japan / Gibraltar"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Life expectancy at birth: Gibraltar vs New Caledonia"
+  },
+  {
+   "value": 1.076326,
+   "what": "ratio Life expectancy at birth: Gibraltar / New Caledonia"
+  },
+  {
+   "value": 0.929087,
+   "what": "ratio Life expectancy at birth: New Caledonia / Gibraltar"
+  },
+  {
+   "value": 7.1,
+   "what": "difference Life expectancy at birth: Gibraltar vs Serbia"
+  },
+  {
+   "value": 1.093298,
+   "what": "ratio Life expectancy at birth: Gibraltar / Serbia"
+  },
+  {
+   "value": 0.914663,
+   "what": "ratio Life expectancy at birth: Serbia / Gibraltar"
+  },
+  {
+   "value": 17.4,
+   "what": "difference Life expectancy at birth: Gibraltar vs Sudan"
+  },
+  {
+   "value": 1.264438,
+   "what": "ratio Life expectancy at birth: Gibraltar / Sudan"
+  },
+  {
+   "value": 0.790865,
+   "what": "ratio Life expectancy at birth: Sudan / Gibraltar"
+  },
+  {
+   "value": 22.1,
+   "what": "difference Life expectancy at birth: Gibraltar vs Zimbabwe"
+  },
+  {
+   "value": 1.361702,
+   "what": "ratio Life expectancy at birth: Gibraltar / Zimbabwe"
+  },
+  {
+   "value": 0.734375,
+   "what": "ratio Life expectancy at birth: Zimbabwe / Gibraltar"
+  },
+  {
+   "value": 7.1,
+   "what": "difference Life expectancy at birth: Japan vs New Caledonia"
+  },
+  {
+   "value": 1.09185,
+   "what": "ratio Life expectancy at birth: Japan / New Caledonia"
+  },
+  {
+   "value": 0.915877,
+   "what": "ratio Life expectancy at birth: New Caledonia / Japan"
+  },
+  {
+   "value": 8.3,
+   "what": "difference Life expectancy at birth: Japan vs Serbia"
+  },
+  {
+   "value": 1.109067,
+   "what": "ratio Life expectancy at birth: Japan / Serbia"
+  },
+  {
+   "value": 0.901659,
+   "what": "ratio Life expectancy at birth: Serbia / Japan"
+  },
+  {
+   "value": 18.6,
+   "what": "difference Life expectancy at birth: Japan vs Sudan"
+  },
+  {
+   "value": 1.282675,
+   "what": "ratio Life expectancy at birth: Japan / Sudan"
+  },
+  {
+   "value": 0.779621,
+   "what": "ratio Life expectancy at birth: Sudan / Japan"
+  },
+  {
+   "value": 23.3,
+   "what": "difference Life expectancy at birth: Japan vs Zimbabwe"
+  },
+  {
+   "value": 1.381342,
+   "what": "ratio Life expectancy at birth: Japan / Zimbabwe"
+  },
+  {
+   "value": 0.723934,
+   "what": "ratio Life expectancy at birth: Zimbabwe / Japan"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Life expectancy at birth: New Caledonia vs Serbia"
+  },
+  {
+   "value": 1.015769,
+   "what": "ratio Life expectancy at birth: New Caledonia / Serbia"
+  },
+  {
+   "value": 0.984476,
+   "what": "ratio Life expectancy at birth: Serbia / New Caledonia"
+  },
+  {
+   "value": 11.5,
+   "what": "difference Life expectancy at birth: New Caledonia vs Sudan"
+  },
+  {
+   "value": 1.174772,
+   "what": "ratio Life expectancy at birth: New Caledonia / Sudan"
+  },
+  {
+   "value": 0.851229,
+   "what": "ratio Life expectancy at birth: Sudan / New Caledonia"
+  },
+  {
+   "value": 16.2,
+   "what": "difference Life expectancy at birth: New Caledonia vs Zimbabwe"
+  },
+  {
+   "value": 1.265139,
+   "what": "ratio Life expectancy at birth: New Caledonia / Zimbabwe"
+  },
+  {
+   "value": 0.790427,
+   "what": "ratio Life expectancy at birth: Zimbabwe / New Caledonia"
+  },
+  {
+   "value": 10.3,
+   "what": "difference Life expectancy at birth: Serbia vs Sudan"
+  },
+  {
+   "value": 1.156535,
+   "what": "ratio Life expectancy at birth: Serbia / Sudan"
+  },
+  {
+   "value": 0.864652,
+   "what": "ratio Life expectancy at birth: Sudan / Serbia"
+  },
+  {
+   "value": 15.0,
+   "what": "difference Life expectancy at birth: Serbia vs Zimbabwe"
+  },
+  {
+   "value": 1.245499,
+   "what": "ratio Life expectancy at birth: Serbia / Zimbabwe"
+  },
+  {
+   "value": 0.802891,
+   "what": "ratio Life expectancy at birth: Zimbabwe / Serbia"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Life expectancy at birth: Sudan vs Zimbabwe"
+  },
+  {
+   "value": 1.076923,
+   "what": "ratio Life expectancy at birth: Sudan / Zimbabwe"
+  },
+  {
+   "value": 0.928571,
+   "what": "ratio Life expectancy at birth: Zimbabwe / Sudan"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Argentina",
+   "Gibraltar",
+   "Japan",
+   "New Caledonia",
+   "Serbia",
+   "Sudan",
+   "Zimbabwe"
+  ],
+  "series": [
+   "Life expectancy at birth"
+  ]
+ }
+}

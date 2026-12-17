@@ -1,0 +1,531 @@
+{
+ "id": "c028",
+ "type": "line",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Share of people with electricity, Faroe Islands, 2008-2018",
+ "x_label": "Year",
+ "y_label": "Share of people with electricity (%)",
+ "values": [
+  {
+   "x": "2008",
+   "series": "Faroe Islands",
+   "value": 100.0
+  },
+  {
+   "x": "2010",
+   "series": "Faroe Islands",
+   "value": 100.0
+  },
+  {
+   "x": "2012",
+   "series": "Faroe Islands",
+   "value": 100.0
+  },
+  {
+   "x": "2014",
+   "series": "Faroe Islands",
+   "value": 100.0
+  },
+  {
+   "x": "2016",
+   "series": "Faroe Islands",
+   "value": 100.0
+  },
+  {
+   "x": "2018",
+   "series": "Faroe Islands",
+   "value": 100.0
+  }
+ ],
+ "series": {
+  "Faroe Islands": {
+   "first": {
+    "at": "2008",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2018",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "2008",
+    "value": 100.0
+   },
+   "min": {
+    "at": "2008",
+    "value": 100.0
+   },
+   "mean": 100.0,
+   "largest_step": {
+    "from": "2008",
+    "to": "2010",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "2008",
+     "to": "2010",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2010",
+     "to": "2012",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2012",
+     "to": "2014",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2014",
+     "to": "2016",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2016",
+     "to": "2018",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "2008": {
+   "max": {
+    "series": "Faroe Islands",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Faroe Islands",
+    "value": 100.0
+   }
+  },
+  "2010": {
+   "max": {
+    "series": "Faroe Islands",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Faroe Islands",
+    "value": 100.0
+   }
+  },
+  "2012": {
+   "max": {
+    "series": "Faroe Islands",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Faroe Islands",
+    "value": 100.0
+   }
+  },
+  "2014": {
+   "max": {
+    "series": "Faroe Islands",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Faroe Islands",
+    "value": 100.0
+   }
+  },
+  "2016": {
+   "max": {
+    "series": "Faroe Islands",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Faroe Islands",
+    "value": 100.0
+   }
+  },
+  "2018": {
+   "max": {
+    "series": "Faroe Islands",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Faroe Islands",
+    "value": 100.0
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2018",
+   "series": "Faroe Islands",
+   "value": 100.0
+  },
+  "min": {
+   "x": "2008",
+   "series": "Faroe Islands",
+   "value": 100.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 100.0,
+   "what": "value Faroe Islands at 2008"
+  },
+  {
+   "value": 100.0,
+   "what": "value Faroe Islands at 2010"
+  },
+  {
+   "value": 100.0,
+   "what": "value Faroe Islands at 2012"
+  },
+  {
+   "value": 100.0,
+   "what": "value Faroe Islands at 2014"
+  },
+  {
+   "value": 100.0,
+   "what": "value Faroe Islands at 2016"
+  },
+  {
+   "value": 100.0,
+   "what": "value Faroe Islands at 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2008 to 2018"
+  },
+  {
+   "value": 100.0,
+   "what": "mean Faroe Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2008 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2008 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2008 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2008 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2008 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2008 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2008 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2008 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2008 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2008 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2010 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2010 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2010 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2010 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2010 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2010 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2010 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2010 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2012 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2012 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2012 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2012 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2012 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2012 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2014 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2014 to 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2014 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2014 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Faroe Islands 2016 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Faroe Islands 2016 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2008 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2008 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2010 / 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2008 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2008 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2012 / 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2008 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2008 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2014 / 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2008 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2008 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2016 / 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2008 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2008 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2018 / 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2010 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2010 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2012 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2010 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2010 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2014 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2010 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2010 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2016 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2010 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2010 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2018 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2012 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2012 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2014 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2012 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2012 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2016 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2012 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2012 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2018 / 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2014 vs 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2014 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2016 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2014 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2014 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2018 / 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Faroe Islands: 2016 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2016 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Faroe Islands: 2018 / 2016"
+  }
+ ],
+ "entities": {
+  "x": [
+   "2008",
+   "2010",
+   "2012",
+   "2014",
+   "2016",
+   "2018"
+  ],
+  "series": [
+   "Faroe Islands"
+  ]
+ }
+}

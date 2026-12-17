@@ -1,0 +1,16 @@
+{
+  "type": "line",
+  "complexity": "1",
+  "dataset": "median-age",
+  "title": "Median age, Albania, 1974-1981",
+  "x_label": "Year",
+  "y_label": "Median age (years)",
+  "unit": "years",
+  "decimals": 1,
+  "x_is_year": true,
+  "id": "c025",
+  "source": "Our World in Data, grapher/median-age; UN, World Population Prospects (2024) - processed by Our World in Data",
+  "source_url": "https://ourworldindata.org/grapher/median-age",
+  "license": "CC BY 4.0 (Our World in Data)",
+  "retrieved": "2026-12-16"
+}

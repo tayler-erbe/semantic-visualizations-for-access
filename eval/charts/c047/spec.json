@@ -1,0 +1,16 @@
+{
+  "type": "line",
+  "complexity": "2-4",
+  "dataset": "children-born-per-woman",
+  "title": "Children born per woman, 4 countries, 1965-2020",
+  "x_label": "Year",
+  "y_label": "Children born per woman (births per woman)",
+  "unit": "births per woman",
+  "decimals": 2,
+  "x_is_year": true,
+  "id": "c047",
+  "source": "Our World in Data, grapher/children-born-per-woman; Human Fertility Database (2026); UN, World Population Prospects (2024) - with major processing by Our World in Data",
+  "source_url": "https://ourworldindata.org/grapher/children-born-per-woman",
+  "license": "CC BY 4.0 (Our World in Data)",
+  "retrieved": "2026-12-16"
+}

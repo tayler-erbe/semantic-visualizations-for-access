@@ -1,0 +1,1960 @@
+{
+ "id": "c082",
+ "type": "grouped_bar",
+ "complexity": "5+",
+ "unit": "births per woman",
+ "decimals": 2,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Children born per woman by country, 1996 to 2016",
+ "x_label": "Country",
+ "y_label": "Children born per woman (births per woman)",
+ "values": [
+  {
+   "x": "Cameroon",
+   "series": "1996",
+   "value": 5.79
+  },
+  {
+   "x": "Cameroon",
+   "series": "2001",
+   "value": 5.44
+  },
+  {
+   "x": "Cameroon",
+   "series": "2006",
+   "value": 5.37
+  },
+  {
+   "x": "Cameroon",
+   "series": "2011",
+   "value": 5.05
+  },
+  {
+   "x": "Cameroon",
+   "series": "2016",
+   "value": 4.84
+  },
+  {
+   "x": "Iceland",
+   "series": "1996",
+   "value": 2.11
+  },
+  {
+   "x": "Iceland",
+   "series": "2001",
+   "value": 1.96
+  },
+  {
+   "x": "Iceland",
+   "series": "2006",
+   "value": 2.08
+  },
+  {
+   "x": "Iceland",
+   "series": "2011",
+   "value": 2.02
+  },
+  {
+   "x": "Iceland",
+   "series": "2016",
+   "value": 1.74
+  },
+  {
+   "x": "Iran",
+   "series": "1996",
+   "value": 2.54
+  },
+  {
+   "x": "Iran",
+   "series": "2001",
+   "value": 1.92
+  },
+  {
+   "x": "Iran",
+   "series": "2006",
+   "value": 1.75
+  },
+  {
+   "x": "Iran",
+   "series": "2011",
+   "value": 1.79
+  },
+  {
+   "x": "Iran",
+   "series": "2016",
+   "value": 2.05
+  },
+  {
+   "x": "Malaysia",
+   "series": "1996",
+   "value": 3.3
+  },
+  {
+   "x": "Malaysia",
+   "series": "2001",
+   "value": 2.81
+  },
+  {
+   "x": "Malaysia",
+   "series": "2006",
+   "value": 2.31
+  },
+  {
+   "x": "Malaysia",
+   "series": "2011",
+   "value": 2.15
+  },
+  {
+   "x": "Malaysia",
+   "series": "2016",
+   "value": 1.94
+  },
+  {
+   "x": "New Zealand",
+   "series": "1996",
+   "value": 1.96
+  },
+  {
+   "x": "New Zealand",
+   "series": "2001",
+   "value": 1.96
+  },
+  {
+   "x": "New Zealand",
+   "series": "2006",
+   "value": 2.01
+  },
+  {
+   "x": "New Zealand",
+   "series": "2011",
+   "value": 2.1
+  },
+  {
+   "x": "New Zealand",
+   "series": "2016",
+   "value": 1.88
+  }
+ ],
+ "series": {
+  "Cameroon": {
+   "first": {
+    "at": "1996",
+    "value": 5.79
+   },
+   "last": {
+    "at": "2016",
+    "value": 4.84
+   },
+   "change": -0.9500000000000002,
+   "direction": "down",
+   "pct_change": -16.407599309153717,
+   "max": {
+    "at": "1996",
+    "value": 5.79
+   },
+   "min": {
+    "at": "2016",
+    "value": 4.84
+   },
+   "mean": 5.298,
+   "largest_step": {
+    "from": "1996",
+    "to": "2001",
+    "change": -0.34999999999999964
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": -0.34999999999999964,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": -0.07000000000000028,
+     "direction": "down"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": -0.3200000000000003,
+     "direction": "down"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": -0.20999999999999996,
+     "direction": "down"
+    }
+   ]
+  },
+  "Iceland": {
+   "first": {
+    "at": "1996",
+    "value": 2.11
+   },
+   "last": {
+    "at": "2016",
+    "value": 1.74
+   },
+   "change": -0.3699999999999999,
+   "direction": "down",
+   "pct_change": -17.535545023696677,
+   "max": {
+    "at": "1996",
+    "value": 2.11
+   },
+   "min": {
+    "at": "2016",
+    "value": 1.74
+   },
+   "mean": 1.982,
+   "largest_step": {
+    "from": "2011",
+    "to": "2016",
+    "change": -0.28
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": -0.1499999999999999,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.1200000000000001,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": -0.06000000000000005,
+     "direction": "down"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": -0.28,
+     "direction": "down"
+    }
+   ]
+  },
+  "Iran": {
+   "first": {
+    "at": "1996",
+    "value": 2.54
+   },
+   "last": {
+    "at": "2016",
+    "value": 2.05
+   },
+   "change": -0.4900000000000002,
+   "direction": "down",
+   "pct_change": -19.291338582677174,
+   "max": {
+    "at": "1996",
+    "value": 2.54
+   },
+   "min": {
+    "at": "2006",
+    "value": 1.75
+   },
+   "mean": 2.0100000000000002,
+   "largest_step": {
+    "from": "1996",
+    "to": "2001",
+    "change": -0.6200000000000001
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": -0.6200000000000001,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": -0.16999999999999993,
+     "direction": "down"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 0.040000000000000036,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 0.2599999999999998,
+     "direction": "up"
+    }
+   ]
+  },
+  "Malaysia": {
+   "first": {
+    "at": "1996",
+    "value": 3.3
+   },
+   "last": {
+    "at": "2016",
+    "value": 1.94
+   },
+   "change": -1.3599999999999999,
+   "direction": "down",
+   "pct_change": -41.21212121212121,
+   "max": {
+    "at": "1996",
+    "value": 3.3
+   },
+   "min": {
+    "at": "2016",
+    "value": 1.94
+   },
+   "mean": 2.502,
+   "largest_step": {
+    "from": "2001",
+    "to": "2006",
+    "change": -0.5
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": -0.48999999999999977,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": -0.5,
+     "direction": "down"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": -0.16000000000000014,
+     "direction": "down"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": -0.20999999999999996,
+     "direction": "down"
+    }
+   ]
+  },
+  "New Zealand": {
+   "first": {
+    "at": "1996",
+    "value": 1.96
+   },
+   "last": {
+    "at": "2016",
+    "value": 1.88
+   },
+   "change": -0.08000000000000007,
+   "direction": "down",
+   "pct_change": -4.081632653061228,
+   "max": {
+    "at": "2011",
+    "value": 2.1
+   },
+   "min": {
+    "at": "2016",
+    "value": 1.88
+   },
+   "mean": 1.982,
+   "largest_step": {
+    "from": "2011",
+    "to": "2016",
+    "change": -0.2200000000000002
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.04999999999999982,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 0.0900000000000003,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": -0.2200000000000002,
+     "direction": "down"
+    }
+   ]
+  },
+  "1996": {
+   "max": {
+    "at": "Cameroon",
+    "value": 5.79
+   },
+   "min": {
+    "at": "New Zealand",
+    "value": 1.96
+   },
+   "mean": 3.1399999999999997
+  },
+  "2001": {
+   "max": {
+    "at": "Cameroon",
+    "value": 5.44
+   },
+   "min": {
+    "at": "Iran",
+    "value": 1.92
+   },
+   "mean": 2.818
+  },
+  "2006": {
+   "max": {
+    "at": "Cameroon",
+    "value": 5.37
+   },
+   "min": {
+    "at": "Iran",
+    "value": 1.75
+   },
+   "mean": 2.7039999999999997
+  },
+  "2011": {
+   "max": {
+    "at": "Cameroon",
+    "value": 5.05
+   },
+   "min": {
+    "at": "Iran",
+    "value": 1.79
+   },
+   "mean": 2.622
+  },
+  "2016": {
+   "max": {
+    "at": "Cameroon",
+    "value": 4.84
+   },
+   "min": {
+    "at": "Iceland",
+    "value": 1.74
+   },
+   "mean": 2.4899999999999998
+  }
+ },
+ "categories": {
+  "Cameroon": {
+   "max": {
+    "series": "1996",
+    "value": 5.79
+   },
+   "min": {
+    "series": "2016",
+    "value": 4.84
+   }
+  },
+  "Iceland": {
+   "max": {
+    "series": "1996",
+    "value": 2.11
+   },
+   "min": {
+    "series": "2016",
+    "value": 1.74
+   }
+  },
+  "Iran": {
+   "max": {
+    "series": "1996",
+    "value": 2.54
+   },
+   "min": {
+    "series": "2006",
+    "value": 1.75
+   }
+  },
+  "Malaysia": {
+   "max": {
+    "series": "1996",
+    "value": 3.3
+   },
+   "min": {
+    "series": "2016",
+    "value": 1.94
+   }
+  },
+  "New Zealand": {
+   "max": {
+    "series": "2011",
+    "value": 2.1
+   },
+   "min": {
+    "series": "2016",
+    "value": 1.88
+   }
+  }
+ },
+ "ranks": {
+  "1996": [
+   "Cameroon",
+   "Malaysia",
+   "Iran",
+   "Iceland",
+   "New Zealand"
+  ],
+  "2001": [
+   "Cameroon",
+   "Malaysia",
+   "Iceland",
+   "New Zealand",
+   "Iran"
+  ],
+  "2006": [
+   "Cameroon",
+   "Malaysia",
+   "Iceland",
+   "New Zealand",
+   "Iran"
+  ],
+  "2011": [
+   "Cameroon",
+   "Malaysia",
+   "New Zealand",
+   "Iceland",
+   "Iran"
+  ],
+  "2016": [
+   "Cameroon",
+   "Iran",
+   "Malaysia",
+   "New Zealand",
+   "Iceland"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Cameroon",
+   "series": "1996",
+   "value": 5.79
+  },
+  "min": {
+   "x": "Iceland",
+   "series": "2016",
+   "value": 1.74
+  }
+ },
+ "numbers": [
+  {
+   "value": 5.79,
+   "what": "value 1996 at Cameroon"
+  },
+  {
+   "value": 5.44,
+   "what": "value 2001 at Cameroon"
+  },
+  {
+   "value": 5.37,
+   "what": "value 2006 at Cameroon"
+  },
+  {
+   "value": 5.05,
+   "what": "value 2011 at Cameroon"
+  },
+  {
+   "value": 4.84,
+   "what": "value 2016 at Cameroon"
+  },
+  {
+   "value": 2.11,
+   "what": "value 1996 at Iceland"
+  },
+  {
+   "value": 1.96,
+   "what": "value 2001 at Iceland"
+  },
+  {
+   "value": 2.08,
+   "what": "value 2006 at Iceland"
+  },
+  {
+   "value": 2.02,
+   "what": "value 2011 at Iceland"
+  },
+  {
+   "value": 1.74,
+   "what": "value 2016 at Iceland"
+  },
+  {
+   "value": 2.54,
+   "what": "value 1996 at Iran"
+  },
+  {
+   "value": 1.92,
+   "what": "value 2001 at Iran"
+  },
+  {
+   "value": 1.75,
+   "what": "value 2006 at Iran"
+  },
+  {
+   "value": 1.79,
+   "what": "value 2011 at Iran"
+  },
+  {
+   "value": 2.05,
+   "what": "value 2016 at Iran"
+  },
+  {
+   "value": 3.3,
+   "what": "value 1996 at Malaysia"
+  },
+  {
+   "value": 2.81,
+   "what": "value 2001 at Malaysia"
+  },
+  {
+   "value": 2.31,
+   "what": "value 2006 at Malaysia"
+  },
+  {
+   "value": 2.15,
+   "what": "value 2011 at Malaysia"
+  },
+  {
+   "value": 1.94,
+   "what": "value 2016 at Malaysia"
+  },
+  {
+   "value": 1.96,
+   "what": "value 1996 at New Zealand"
+  },
+  {
+   "value": 1.96,
+   "what": "value 2001 at New Zealand"
+  },
+  {
+   "value": 2.01,
+   "what": "value 2006 at New Zealand"
+  },
+  {
+   "value": 2.1,
+   "what": "value 2011 at New Zealand"
+  },
+  {
+   "value": 1.88,
+   "what": "value 2016 at New Zealand"
+  },
+  {
+   "value": 0.95,
+   "what": "change Cameroon 1996 to 2016"
+  },
+  {
+   "value": 5.298,
+   "what": "mean Cameroon"
+  },
+  {
+   "value": 16.407599,
+   "what": "percent change Cameroon"
+  },
+  {
+   "value": 0.35,
+   "what": "change Cameroon 1996 to 2001"
+  },
+  {
+   "value": 6.044905,
+   "what": "percent change Cameroon 1996 to 2001"
+  },
+  {
+   "value": 0.42,
+   "what": "change Cameroon 1996 to 2006"
+  },
+  {
+   "value": 7.253886,
+   "what": "percent change Cameroon 1996 to 2006"
+  },
+  {
+   "value": 0.74,
+   "what": "change Cameroon 1996 to 2011"
+  },
+  {
+   "value": 12.780656,
+   "what": "percent change Cameroon 1996 to 2011"
+  },
+  {
+   "value": 0.95,
+   "what": "change Cameroon 1996 to 2016"
+  },
+  {
+   "value": 16.407599,
+   "what": "percent change Cameroon 1996 to 2016"
+  },
+  {
+   "value": 0.07,
+   "what": "change Cameroon 2001 to 2006"
+  },
+  {
+   "value": 1.286765,
+   "what": "percent change Cameroon 2001 to 2006"
+  },
+  {
+   "value": 0.39,
+   "what": "change Cameroon 2001 to 2011"
+  },
+  {
+   "value": 7.169118,
+   "what": "percent change Cameroon 2001 to 2011"
+  },
+  {
+   "value": 0.6,
+   "what": "change Cameroon 2001 to 2016"
+  },
+  {
+   "value": 11.029412,
+   "what": "percent change Cameroon 2001 to 2016"
+  },
+  {
+   "value": 0.32,
+   "what": "change Cameroon 2006 to 2011"
+  },
+  {
+   "value": 5.959032,
+   "what": "percent change Cameroon 2006 to 2011"
+  },
+  {
+   "value": 0.53,
+   "what": "change Cameroon 2006 to 2016"
+  },
+  {
+   "value": 9.869646,
+   "what": "percent change Cameroon 2006 to 2016"
+  },
+  {
+   "value": 0.21,
+   "what": "change Cameroon 2011 to 2016"
+  },
+  {
+   "value": 4.158416,
+   "what": "percent change Cameroon 2011 to 2016"
+  },
+  {
+   "value": 0.37,
+   "what": "change Iceland 1996 to 2016"
+  },
+  {
+   "value": 1.982,
+   "what": "mean Iceland"
+  },
+  {
+   "value": 17.535545,
+   "what": "percent change Iceland"
+  },
+  {
+   "value": 0.15,
+   "what": "change Iceland 1996 to 2001"
+  },
+  {
+   "value": 7.109005,
+   "what": "percent change Iceland 1996 to 2001"
+  },
+  {
+   "value": 0.03,
+   "what": "change Iceland 1996 to 2006"
+  },
+  {
+   "value": 1.421801,
+   "what": "percent change Iceland 1996 to 2006"
+  },
+  {
+   "value": 0.09,
+   "what": "change Iceland 1996 to 2011"
+  },
+  {
+   "value": 4.265403,
+   "what": "percent change Iceland 1996 to 2011"
+  },
+  {
+   "value": 0.37,
+   "what": "change Iceland 1996 to 2016"
+  },
+  {
+   "value": 17.535545,
+   "what": "percent change Iceland 1996 to 2016"
+  },
+  {
+   "value": 0.12,
+   "what": "change Iceland 2001 to 2006"
+  },
+  {
+   "value": 6.122449,
+   "what": "percent change Iceland 2001 to 2006"
+  },
+  {
+   "value": 0.06,
+   "what": "change Iceland 2001 to 2011"
+  },
+  {
+   "value": 3.061224,
+   "what": "percent change Iceland 2001 to 2011"
+  },
+  {
+   "value": 0.22,
+   "what": "change Iceland 2001 to 2016"
+  },
+  {
+   "value": 11.22449,
+   "what": "percent change Iceland 2001 to 2016"
+  },
+  {
+   "value": 0.06,
+   "what": "change Iceland 2006 to 2011"
+  },
+  {
+   "value": 2.884615,
+   "what": "percent change Iceland 2006 to 2011"
+  },
+  {
+   "value": 0.34,
+   "what": "change Iceland 2006 to 2016"
+  },
+  {
+   "value": 16.346154,
+   "what": "percent change Iceland 2006 to 2016"
+  },
+  {
+   "value": 0.28,
+   "what": "change Iceland 2011 to 2016"
+  },
+  {
+   "value": 13.861386,
+   "what": "percent change Iceland 2011 to 2016"
+  },
+  {
+   "value": 0.49,
+   "what": "change Iran 1996 to 2016"
+  },
+  {
+   "value": 2.01,
+   "what": "mean Iran"
+  },
+  {
+   "value": 19.291339,
+   "what": "percent change Iran"
+  },
+  {
+   "value": 0.62,
+   "what": "change Iran 1996 to 2001"
+  },
+  {
+   "value": 24.409449,
+   "what": "percent change Iran 1996 to 2001"
+  },
+  {
+   "value": 0.79,
+   "what": "change Iran 1996 to 2006"
+  },
+  {
+   "value": 31.102362,
+   "what": "percent change Iran 1996 to 2006"
+  },
+  {
+   "value": 0.75,
+   "what": "change Iran 1996 to 2011"
+  },
+  {
+   "value": 29.527559,
+   "what": "percent change Iran 1996 to 2011"
+  },
+  {
+   "value": 0.49,
+   "what": "change Iran 1996 to 2016"
+  },
+  {
+   "value": 19.291339,
+   "what": "percent change Iran 1996 to 2016"
+  },
+  {
+   "value": 0.17,
+   "what": "change Iran 2001 to 2006"
+  },
+  {
+   "value": 8.854167,
+   "what": "percent change Iran 2001 to 2006"
+  },
+  {
+   "value": 0.13,
+   "what": "change Iran 2001 to 2011"
+  },
+  {
+   "value": 6.770833,
+   "what": "percent change Iran 2001 to 2011"
+  },
+  {
+   "value": 0.13,
+   "what": "change Iran 2001 to 2016"
+  },
+  {
+   "value": 6.770833,
+   "what": "percent change Iran 2001 to 2016"
+  },
+  {
+   "value": 0.04,
+   "what": "change Iran 2006 to 2011"
+  },
+  {
+   "value": 2.285714,
+   "what": "percent change Iran 2006 to 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "change Iran 2006 to 2016"
+  },
+  {
+   "value": 17.142857,
+   "what": "percent change Iran 2006 to 2016"
+  },
+  {
+   "value": 0.26,
+   "what": "change Iran 2011 to 2016"
+  },
+  {
+   "value": 14.52514,
+   "what": "percent change Iran 2011 to 2016"
+  },
+  {
+   "value": 1.36,
+   "what": "change Malaysia 1996 to 2016"
+  },
+  {
+   "value": 2.502,
+   "what": "mean Malaysia"
+  },
+  {
+   "value": 41.212121,
+   "what": "percent change Malaysia"
+  },
+  {
+   "value": 0.49,
+   "what": "change Malaysia 1996 to 2001"
+  },
+  {
+   "value": 14.848485,
+   "what": "percent change Malaysia 1996 to 2001"
+  },
+  {
+   "value": 0.99,
+   "what": "change Malaysia 1996 to 2006"
+  },
+  {
+   "value": 30.0,
+   "what": "percent change Malaysia 1996 to 2006"
+  },
+  {
+   "value": 1.15,
+   "what": "change Malaysia 1996 to 2011"
+  },
+  {
+   "value": 34.848485,
+   "what": "percent change Malaysia 1996 to 2011"
+  },
+  {
+   "value": 1.36,
+   "what": "change Malaysia 1996 to 2016"
+  },
+  {
+   "value": 41.212121,
+   "what": "percent change Malaysia 1996 to 2016"
+  },
+  {
+   "value": 0.5,
+   "what": "change Malaysia 2001 to 2006"
+  },
+  {
+   "value": 17.793594,
+   "what": "percent change Malaysia 2001 to 2006"
+  },
+  {
+   "value": 0.66,
+   "what": "change Malaysia 2001 to 2011"
+  },
+  {
+   "value": 23.487544,
+   "what": "percent change Malaysia 2001 to 2011"
+  },
+  {
+   "value": 0.87,
+   "what": "change Malaysia 2001 to 2016"
+  },
+  {
+   "value": 30.960854,
+   "what": "percent change Malaysia 2001 to 2016"
+  },
+  {
+   "value": 0.16,
+   "what": "change Malaysia 2006 to 2011"
+  },
+  {
+   "value": 6.926407,
+   "what": "percent change Malaysia 2006 to 2011"
+  },
+  {
+   "value": 0.37,
+   "what": "change Malaysia 2006 to 2016"
+  },
+  {
+   "value": 16.017316,
+   "what": "percent change Malaysia 2006 to 2016"
+  },
+  {
+   "value": 0.21,
+   "what": "change Malaysia 2011 to 2016"
+  },
+  {
+   "value": 9.767442,
+   "what": "percent change Malaysia 2011 to 2016"
+  },
+  {
+   "value": 0.08,
+   "what": "change New Zealand 1996 to 2016"
+  },
+  {
+   "value": 1.982,
+   "what": "mean New Zealand"
+  },
+  {
+   "value": 4.081633,
+   "what": "percent change New Zealand"
+  },
+  {
+   "value": 0.0,
+   "what": "change New Zealand 1996 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change New Zealand 1996 to 2001"
+  },
+  {
+   "value": 0.05,
+   "what": "change New Zealand 1996 to 2006"
+  },
+  {
+   "value": 2.55102,
+   "what": "percent change New Zealand 1996 to 2006"
+  },
+  {
+   "value": 0.14,
+   "what": "change New Zealand 1996 to 2011"
+  },
+  {
+   "value": 7.142857,
+   "what": "percent change New Zealand 1996 to 2011"
+  },
+  {
+   "value": 0.08,
+   "what": "change New Zealand 1996 to 2016"
+  },
+  {
+   "value": 4.081633,
+   "what": "percent change New Zealand 1996 to 2016"
+  },
+  {
+   "value": 0.05,
+   "what": "change New Zealand 2001 to 2006"
+  },
+  {
+   "value": 2.55102,
+   "what": "percent change New Zealand 2001 to 2006"
+  },
+  {
+   "value": 0.14,
+   "what": "change New Zealand 2001 to 2011"
+  },
+  {
+   "value": 7.142857,
+   "what": "percent change New Zealand 2001 to 2011"
+  },
+  {
+   "value": 0.08,
+   "what": "change New Zealand 2001 to 2016"
+  },
+  {
+   "value": 4.081633,
+   "what": "percent change New Zealand 2001 to 2016"
+  },
+  {
+   "value": 0.09,
+   "what": "change New Zealand 2006 to 2011"
+  },
+  {
+   "value": 4.477612,
+   "what": "percent change New Zealand 2006 to 2011"
+  },
+  {
+   "value": 0.13,
+   "what": "change New Zealand 2006 to 2016"
+  },
+  {
+   "value": 6.467662,
+   "what": "percent change New Zealand 2006 to 2016"
+  },
+  {
+   "value": 0.22,
+   "what": "change New Zealand 2011 to 2016"
+  },
+  {
+   "value": 10.47619,
+   "what": "percent change New Zealand 2011 to 2016"
+  },
+  {
+   "value": 3.14,
+   "what": "mean 1996"
+  },
+  {
+   "value": 3.68,
+   "what": "difference 1996: Cameroon vs Iceland"
+  },
+  {
+   "value": 2.744076,
+   "what": "ratio 1996: Cameroon / Iceland"
+  },
+  {
+   "value": 0.364421,
+   "what": "ratio 1996: Iceland / Cameroon"
+  },
+  {
+   "value": 3.25,
+   "what": "difference 1996: Cameroon vs Iran"
+  },
+  {
+   "value": 2.279528,
+   "what": "ratio 1996: Cameroon / Iran"
+  },
+  {
+   "value": 0.438687,
+   "what": "ratio 1996: Iran / Cameroon"
+  },
+  {
+   "value": 2.49,
+   "what": "difference 1996: Cameroon vs Malaysia"
+  },
+  {
+   "value": 1.754545,
+   "what": "ratio 1996: Cameroon / Malaysia"
+  },
+  {
+   "value": 0.569948,
+   "what": "ratio 1996: Malaysia / Cameroon"
+  },
+  {
+   "value": 3.83,
+   "what": "difference 1996: Cameroon vs New Zealand"
+  },
+  {
+   "value": 2.954082,
+   "what": "ratio 1996: Cameroon / New Zealand"
+  },
+  {
+   "value": 0.338515,
+   "what": "ratio 1996: New Zealand / Cameroon"
+  },
+  {
+   "value": 0.43,
+   "what": "difference 1996: Iceland vs Iran"
+  },
+  {
+   "value": 0.830709,
+   "what": "ratio 1996: Iceland / Iran"
+  },
+  {
+   "value": 1.203791,
+   "what": "ratio 1996: Iran / Iceland"
+  },
+  {
+   "value": 1.19,
+   "what": "difference 1996: Iceland vs Malaysia"
+  },
+  {
+   "value": 0.639394,
+   "what": "ratio 1996: Iceland / Malaysia"
+  },
+  {
+   "value": 1.563981,
+   "what": "ratio 1996: Malaysia / Iceland"
+  },
+  {
+   "value": 0.15,
+   "what": "difference 1996: Iceland vs New Zealand"
+  },
+  {
+   "value": 1.076531,
+   "what": "ratio 1996: Iceland / New Zealand"
+  },
+  {
+   "value": 0.92891,
+   "what": "ratio 1996: New Zealand / Iceland"
+  },
+  {
+   "value": 0.76,
+   "what": "difference 1996: Iran vs Malaysia"
+  },
+  {
+   "value": 0.769697,
+   "what": "ratio 1996: Iran / Malaysia"
+  },
+  {
+   "value": 1.299213,
+   "what": "ratio 1996: Malaysia / Iran"
+  },
+  {
+   "value": 0.58,
+   "what": "difference 1996: Iran vs New Zealand"
+  },
+  {
+   "value": 1.295918,
+   "what": "ratio 1996: Iran / New Zealand"
+  },
+  {
+   "value": 0.771654,
+   "what": "ratio 1996: New Zealand / Iran"
+  },
+  {
+   "value": 1.34,
+   "what": "difference 1996: Malaysia vs New Zealand"
+  },
+  {
+   "value": 1.683673,
+   "what": "ratio 1996: Malaysia / New Zealand"
+  },
+  {
+   "value": 0.593939,
+   "what": "ratio 1996: New Zealand / Malaysia"
+  },
+  {
+   "value": 2.818,
+   "what": "mean 2001"
+  },
+  {
+   "value": 3.48,
+   "what": "difference 2001: Cameroon vs Iceland"
+  },
+  {
+   "value": 2.77551,
+   "what": "ratio 2001: Cameroon / Iceland"
+  },
+  {
+   "value": 0.360294,
+   "what": "ratio 2001: Iceland / Cameroon"
+  },
+  {
+   "value": 3.52,
+   "what": "difference 2001: Cameroon vs Iran"
+  },
+  {
+   "value": 2.833333,
+   "what": "ratio 2001: Cameroon / Iran"
+  },
+  {
+   "value": 0.352941,
+   "what": "ratio 2001: Iran / Cameroon"
+  },
+  {
+   "value": 2.63,
+   "what": "difference 2001: Cameroon vs Malaysia"
+  },
+  {
+   "value": 1.935943,
+   "what": "ratio 2001: Cameroon / Malaysia"
+  },
+  {
+   "value": 0.516544,
+   "what": "ratio 2001: Malaysia / Cameroon"
+  },
+  {
+   "value": 3.48,
+   "what": "difference 2001: Cameroon vs New Zealand"
+  },
+  {
+   "value": 2.77551,
+   "what": "ratio 2001: Cameroon / New Zealand"
+  },
+  {
+   "value": 0.360294,
+   "what": "ratio 2001: New Zealand / Cameroon"
+  },
+  {
+   "value": 0.04,
+   "what": "difference 2001: Iceland vs Iran"
+  },
+  {
+   "value": 1.020833,
+   "what": "ratio 2001: Iceland / Iran"
+  },
+  {
+   "value": 0.979592,
+   "what": "ratio 2001: Iran / Iceland"
+  },
+  {
+   "value": 0.85,
+   "what": "difference 2001: Iceland vs Malaysia"
+  },
+  {
+   "value": 0.697509,
+   "what": "ratio 2001: Iceland / Malaysia"
+  },
+  {
+   "value": 1.433673,
+   "what": "ratio 2001: Malaysia / Iceland"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2001: Iceland vs New Zealand"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2001: Iceland / New Zealand"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2001: New Zealand / Iceland"
+  },
+  {
+   "value": 0.89,
+   "what": "difference 2001: Iran vs Malaysia"
+  },
+  {
+   "value": 0.683274,
+   "what": "ratio 2001: Iran / Malaysia"
+  },
+  {
+   "value": 1.463542,
+   "what": "ratio 2001: Malaysia / Iran"
+  },
+  {
+   "value": 0.04,
+   "what": "difference 2001: Iran vs New Zealand"
+  },
+  {
+   "value": 0.979592,
+   "what": "ratio 2001: Iran / New Zealand"
+  },
+  {
+   "value": 1.020833,
+   "what": "ratio 2001: New Zealand / Iran"
+  },
+  {
+   "value": 0.85,
+   "what": "difference 2001: Malaysia vs New Zealand"
+  },
+  {
+   "value": 1.433673,
+   "what": "ratio 2001: Malaysia / New Zealand"
+  },
+  {
+   "value": 0.697509,
+   "what": "ratio 2001: New Zealand / Malaysia"
+  },
+  {
+   "value": 2.704,
+   "what": "mean 2006"
+  },
+  {
+   "value": 3.29,
+   "what": "difference 2006: Cameroon vs Iceland"
+  },
+  {
+   "value": 2.581731,
+   "what": "ratio 2006: Cameroon / Iceland"
+  },
+  {
+   "value": 0.387337,
+   "what": "ratio 2006: Iceland / Cameroon"
+  },
+  {
+   "value": 3.62,
+   "what": "difference 2006: Cameroon vs Iran"
+  },
+  {
+   "value": 3.068571,
+   "what": "ratio 2006: Cameroon / Iran"
+  },
+  {
+   "value": 0.325885,
+   "what": "ratio 2006: Iran / Cameroon"
+  },
+  {
+   "value": 3.06,
+   "what": "difference 2006: Cameroon vs Malaysia"
+  },
+  {
+   "value": 2.324675,
+   "what": "ratio 2006: Cameroon / Malaysia"
+  },
+  {
+   "value": 0.430168,
+   "what": "ratio 2006: Malaysia / Cameroon"
+  },
+  {
+   "value": 3.36,
+   "what": "difference 2006: Cameroon vs New Zealand"
+  },
+  {
+   "value": 2.671642,
+   "what": "ratio 2006: Cameroon / New Zealand"
+  },
+  {
+   "value": 0.374302,
+   "what": "ratio 2006: New Zealand / Cameroon"
+  },
+  {
+   "value": 0.33,
+   "what": "difference 2006: Iceland vs Iran"
+  },
+  {
+   "value": 1.188571,
+   "what": "ratio 2006: Iceland / Iran"
+  },
+  {
+   "value": 0.841346,
+   "what": "ratio 2006: Iran / Iceland"
+  },
+  {
+   "value": 0.23,
+   "what": "difference 2006: Iceland vs Malaysia"
+  },
+  {
+   "value": 0.900433,
+   "what": "ratio 2006: Iceland / Malaysia"
+  },
+  {
+   "value": 1.110577,
+   "what": "ratio 2006: Malaysia / Iceland"
+  },
+  {
+   "value": 0.07,
+   "what": "difference 2006: Iceland vs New Zealand"
+  },
+  {
+   "value": 1.034826,
+   "what": "ratio 2006: Iceland / New Zealand"
+  },
+  {
+   "value": 0.966346,
+   "what": "ratio 2006: New Zealand / Iceland"
+  },
+  {
+   "value": 0.56,
+   "what": "difference 2006: Iran vs Malaysia"
+  },
+  {
+   "value": 0.757576,
+   "what": "ratio 2006: Iran / Malaysia"
+  },
+  {
+   "value": 1.32,
+   "what": "ratio 2006: Malaysia / Iran"
+  },
+  {
+   "value": 0.26,
+   "what": "difference 2006: Iran vs New Zealand"
+  },
+  {
+   "value": 0.870647,
+   "what": "ratio 2006: Iran / New Zealand"
+  },
+  {
+   "value": 1.148571,
+   "what": "ratio 2006: New Zealand / Iran"
+  },
+  {
+   "value": 0.3,
+   "what": "difference 2006: Malaysia vs New Zealand"
+  },
+  {
+   "value": 1.149254,
+   "what": "ratio 2006: Malaysia / New Zealand"
+  },
+  {
+   "value": 0.87013,
+   "what": "ratio 2006: New Zealand / Malaysia"
+  },
+  {
+   "value": 2.622,
+   "what": "mean 2011"
+  },
+  {
+   "value": 3.03,
+   "what": "difference 2011: Cameroon vs Iceland"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio 2011: Cameroon / Iceland"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio 2011: Iceland / Cameroon"
+  },
+  {
+   "value": 3.26,
+   "what": "difference 2011: Cameroon vs Iran"
+  },
+  {
+   "value": 2.821229,
+   "what": "ratio 2011: Cameroon / Iran"
+  },
+  {
+   "value": 0.354455,
+   "what": "ratio 2011: Iran / Cameroon"
+  },
+  {
+   "value": 2.9,
+   "what": "difference 2011: Cameroon vs Malaysia"
+  },
+  {
+   "value": 2.348837,
+   "what": "ratio 2011: Cameroon / Malaysia"
+  },
+  {
+   "value": 0.425743,
+   "what": "ratio 2011: Malaysia / Cameroon"
+  },
+  {
+   "value": 2.95,
+   "what": "difference 2011: Cameroon vs New Zealand"
+  },
+  {
+   "value": 2.404762,
+   "what": "ratio 2011: Cameroon / New Zealand"
+  },
+  {
+   "value": 0.415842,
+   "what": "ratio 2011: New Zealand / Cameroon"
+  },
+  {
+   "value": 0.23,
+   "what": "difference 2011: Iceland vs Iran"
+  },
+  {
+   "value": 1.128492,
+   "what": "ratio 2011: Iceland / Iran"
+  },
+  {
+   "value": 0.886139,
+   "what": "ratio 2011: Iran / Iceland"
+  },
+  {
+   "value": 0.13,
+   "what": "difference 2011: Iceland vs Malaysia"
+  },
+  {
+   "value": 0.939535,
+   "what": "ratio 2011: Iceland / Malaysia"
+  },
+  {
+   "value": 1.064356,
+   "what": "ratio 2011: Malaysia / Iceland"
+  },
+  {
+   "value": 0.08,
+   "what": "difference 2011: Iceland vs New Zealand"
+  },
+  {
+   "value": 0.961905,
+   "what": "ratio 2011: Iceland / New Zealand"
+  },
+  {
+   "value": 1.039604,
+   "what": "ratio 2011: New Zealand / Iceland"
+  },
+  {
+   "value": 0.36,
+   "what": "difference 2011: Iran vs Malaysia"
+  },
+  {
+   "value": 0.832558,
+   "what": "ratio 2011: Iran / Malaysia"
+  },
+  {
+   "value": 1.201117,
+   "what": "ratio 2011: Malaysia / Iran"
+  },
+  {
+   "value": 0.31,
+   "what": "difference 2011: Iran vs New Zealand"
+  },
+  {
+   "value": 0.852381,
+   "what": "ratio 2011: Iran / New Zealand"
+  },
+  {
+   "value": 1.173184,
+   "what": "ratio 2011: New Zealand / Iran"
+  },
+  {
+   "value": 0.05,
+   "what": "difference 2011: Malaysia vs New Zealand"
+  },
+  {
+   "value": 1.02381,
+   "what": "ratio 2011: Malaysia / New Zealand"
+  },
+  {
+   "value": 0.976744,
+   "what": "ratio 2011: New Zealand / Malaysia"
+  },
+  {
+   "value": 2.49,
+   "what": "mean 2016"
+  },
+  {
+   "value": 3.1,
+   "what": "difference 2016: Cameroon vs Iceland"
+  },
+  {
+   "value": 2.781609,
+   "what": "ratio 2016: Cameroon / Iceland"
+  },
+  {
+   "value": 0.359504,
+   "what": "ratio 2016: Iceland / Cameroon"
+  },
+  {
+   "value": 2.79,
+   "what": "difference 2016: Cameroon vs Iran"
+  },
+  {
+   "value": 2.360976,
+   "what": "ratio 2016: Cameroon / Iran"
+  },
+  {
+   "value": 0.423554,
+   "what": "ratio 2016: Iran / Cameroon"
+  },
+  {
+   "value": 2.9,
+   "what": "difference 2016: Cameroon vs Malaysia"
+  },
+  {
+   "value": 2.494845,
+   "what": "ratio 2016: Cameroon / Malaysia"
+  },
+  {
+   "value": 0.400826,
+   "what": "ratio 2016: Malaysia / Cameroon"
+  },
+  {
+   "value": 2.96,
+   "what": "difference 2016: Cameroon vs New Zealand"
+  },
+  {
+   "value": 2.574468,
+   "what": "ratio 2016: Cameroon / New Zealand"
+  },
+  {
+   "value": 0.38843,
+   "what": "ratio 2016: New Zealand / Cameroon"
+  },
+  {
+   "value": 0.31,
+   "what": "difference 2016: Iceland vs Iran"
+  },
+  {
+   "value": 0.84878,
+   "what": "ratio 2016: Iceland / Iran"
+  },
+  {
+   "value": 1.178161,
+   "what": "ratio 2016: Iran / Iceland"
+  },
+  {
+   "value": 0.2,
+   "what": "difference 2016: Iceland vs Malaysia"
+  },
+  {
+   "value": 0.896907,
+   "what": "ratio 2016: Iceland / Malaysia"
+  },
+  {
+   "value": 1.114943,
+   "what": "ratio 2016: Malaysia / Iceland"
+  },
+  {
+   "value": 0.14,
+   "what": "difference 2016: Iceland vs New Zealand"
+  },
+  {
+   "value": 0.925532,
+   "what": "ratio 2016: Iceland / New Zealand"
+  },
+  {
+   "value": 1.08046,
+   "what": "ratio 2016: New Zealand / Iceland"
+  },
+  {
+   "value": 0.11,
+   "what": "difference 2016: Iran vs Malaysia"
+  },
+  {
+   "value": 1.056701,
+   "what": "ratio 2016: Iran / Malaysia"
+  },
+  {
+   "value": 0.946341,
+   "what": "ratio 2016: Malaysia / Iran"
+  },
+  {
+   "value": 0.17,
+   "what": "difference 2016: Iran vs New Zealand"
+  },
+  {
+   "value": 1.090426,
+   "what": "ratio 2016: Iran / New Zealand"
+  },
+  {
+   "value": 0.917073,
+   "what": "ratio 2016: New Zealand / Iran"
+  },
+  {
+   "value": 0.06,
+   "what": "difference 2016: Malaysia vs New Zealand"
+  },
+  {
+   "value": 1.031915,
+   "what": "ratio 2016: Malaysia / New Zealand"
+  },
+  {
+   "value": 0.969072,
+   "what": "ratio 2016: New Zealand / Malaysia"
+  },
+  {
+   "value": 0.35,
+   "what": "difference at Cameroon: 1996 vs 2001"
+  },
+  {
+   "value": 0.42,
+   "what": "difference at Cameroon: 1996 vs 2006"
+  },
+  {
+   "value": 0.74,
+   "what": "difference at Cameroon: 1996 vs 2011"
+  },
+  {
+   "value": 0.95,
+   "what": "difference at Cameroon: 1996 vs 2016"
+  },
+  {
+   "value": 0.07,
+   "what": "difference at Cameroon: 2001 vs 2006"
+  },
+  {
+   "value": 0.39,
+   "what": "difference at Cameroon: 2001 vs 2011"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at Cameroon: 2001 vs 2016"
+  },
+  {
+   "value": 0.32,
+   "what": "difference at Cameroon: 2006 vs 2011"
+  },
+  {
+   "value": 0.53,
+   "what": "difference at Cameroon: 2006 vs 2016"
+  },
+  {
+   "value": 0.21,
+   "what": "difference at Cameroon: 2011 vs 2016"
+  },
+  {
+   "value": 0.15,
+   "what": "difference at Iceland: 1996 vs 2001"
+  },
+  {
+   "value": 0.03,
+   "what": "difference at Iceland: 1996 vs 2006"
+  },
+  {
+   "value": 0.09,
+   "what": "difference at Iceland: 1996 vs 2011"
+  },
+  {
+   "value": 0.37,
+   "what": "difference at Iceland: 1996 vs 2016"
+  },
+  {
+   "value": 0.12,
+   "what": "difference at Iceland: 2001 vs 2006"
+  },
+  {
+   "value": 0.06,
+   "what": "difference at Iceland: 2001 vs 2011"
+  },
+  {
+   "value": 0.22,
+   "what": "difference at Iceland: 2001 vs 2016"
+  },
+  {
+   "value": 0.06,
+   "what": "difference at Iceland: 2006 vs 2011"
+  },
+  {
+   "value": 0.34,
+   "what": "difference at Iceland: 2006 vs 2016"
+  },
+  {
+   "value": 0.28,
+   "what": "difference at Iceland: 2011 vs 2016"
+  },
+  {
+   "value": 0.62,
+   "what": "difference at Iran: 1996 vs 2001"
+  },
+  {
+   "value": 0.79,
+   "what": "difference at Iran: 1996 vs 2006"
+  },
+  {
+   "value": 0.75,
+   "what": "difference at Iran: 1996 vs 2011"
+  },
+  {
+   "value": 0.49,
+   "what": "difference at Iran: 1996 vs 2016"
+  },
+  {
+   "value": 0.17,
+   "what": "difference at Iran: 2001 vs 2006"
+  },
+  {
+   "value": 0.13,
+   "what": "difference at Iran: 2001 vs 2011"
+  },
+  {
+   "value": 0.13,
+   "what": "difference at Iran: 2001 vs 2016"
+  },
+  {
+   "value": 0.04,
+   "what": "difference at Iran: 2006 vs 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at Iran: 2006 vs 2016"
+  },
+  {
+   "value": 0.26,
+   "what": "difference at Iran: 2011 vs 2016"
+  },
+  {
+   "value": 0.49,
+   "what": "difference at Malaysia: 1996 vs 2001"
+  },
+  {
+   "value": 0.99,
+   "what": "difference at Malaysia: 1996 vs 2006"
+  },
+  {
+   "value": 1.15,
+   "what": "difference at Malaysia: 1996 vs 2011"
+  },
+  {
+   "value": 1.36,
+   "what": "difference at Malaysia: 1996 vs 2016"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at Malaysia: 2001 vs 2006"
+  },
+  {
+   "value": 0.66,
+   "what": "difference at Malaysia: 2001 vs 2011"
+  },
+  {
+   "value": 0.87,
+   "what": "difference at Malaysia: 2001 vs 2016"
+  },
+  {
+   "value": 0.16,
+   "what": "difference at Malaysia: 2006 vs 2011"
+  },
+  {
+   "value": 0.37,
+   "what": "difference at Malaysia: 2006 vs 2016"
+  },
+  {
+   "value": 0.21,
+   "what": "difference at Malaysia: 2011 vs 2016"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at New Zealand: 1996 vs 2001"
+  },
+  {
+   "value": 0.05,
+   "what": "difference at New Zealand: 1996 vs 2006"
+  },
+  {
+   "value": 0.14,
+   "what": "difference at New Zealand: 1996 vs 2011"
+  },
+  {
+   "value": 0.08,
+   "what": "difference at New Zealand: 1996 vs 2016"
+  },
+  {
+   "value": 0.05,
+   "what": "difference at New Zealand: 2001 vs 2006"
+  },
+  {
+   "value": 0.14,
+   "what": "difference at New Zealand: 2001 vs 2011"
+  },
+  {
+   "value": 0.08,
+   "what": "difference at New Zealand: 2001 vs 2016"
+  },
+  {
+   "value": 0.09,
+   "what": "difference at New Zealand: 2006 vs 2011"
+  },
+  {
+   "value": 0.13,
+   "what": "difference at New Zealand: 2006 vs 2016"
+  },
+  {
+   "value": 0.22,
+   "what": "difference at New Zealand: 2011 vs 2016"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Cameroon",
+   "Iceland",
+   "Iran",
+   "Malaysia",
+   "New Zealand"
+  ],
+  "series": [
+   "1996",
+   "2001",
+   "2006",
+   "2011",
+   "2016"
+  ]
+ }
+}

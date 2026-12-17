@@ -1,0 +1,267 @@
+{
+ "id": "c086",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "million people",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Population by country, 1990",
+ "x_label": "Country",
+ "y_label": "Population (million people)",
+ "values": [
+  {
+   "x": "Chile",
+   "series": "Population",
+   "value": 13.4
+  },
+  {
+   "x": "Cook Islands",
+   "series": "Population",
+   "value": 0.0
+  },
+  {
+   "x": "Isle of Man",
+   "series": "Population",
+   "value": 0.1
+  },
+  {
+   "x": "Rwanda",
+   "series": "Population",
+   "value": 7.4
+  },
+  {
+   "x": "Saint Vincent and the Grenadines",
+   "series": "Population",
+   "value": 0.1
+  }
+ ],
+ "series": {
+  "Population": {
+   "max": {
+    "at": "Chile",
+    "value": 13.4
+   },
+   "min": {
+    "at": "Cook Islands",
+    "value": 0.0
+   },
+   "mean": 4.2
+  }
+ },
+ "categories": {
+  "Chile": {
+   "max": {
+    "series": "Population",
+    "value": 13.4
+   },
+   "min": {
+    "series": "Population",
+    "value": 13.4
+   }
+  },
+  "Cook Islands": {
+   "max": {
+    "series": "Population",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Population",
+    "value": 0.0
+   }
+  },
+  "Isle of Man": {
+   "max": {
+    "series": "Population",
+    "value": 0.1
+   },
+   "min": {
+    "series": "Population",
+    "value": 0.1
+   }
+  },
+  "Rwanda": {
+   "max": {
+    "series": "Population",
+    "value": 7.4
+   },
+   "min": {
+    "series": "Population",
+    "value": 7.4
+   }
+  },
+  "Saint Vincent and the Grenadines": {
+   "max": {
+    "series": "Population",
+    "value": 0.1
+   },
+   "min": {
+    "series": "Population",
+    "value": 0.1
+   }
+  }
+ },
+ "ranks": {
+  "Population": [
+   "Chile",
+   "Rwanda",
+   "Isle of Man",
+   "Saint Vincent and the Grenadines",
+   "Cook Islands"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Chile",
+   "series": "Population",
+   "value": 13.4
+  },
+  "min": {
+   "x": "Cook Islands",
+   "series": "Population",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 13.4,
+   "what": "value Population at Chile"
+  },
+  {
+   "value": 0.0,
+   "what": "value Population at Cook Islands"
+  },
+  {
+   "value": 0.1,
+   "what": "value Population at Isle of Man"
+  },
+  {
+   "value": 7.4,
+   "what": "value Population at Rwanda"
+  },
+  {
+   "value": 0.1,
+   "what": "value Population at Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 4.2,
+   "what": "mean Population"
+  },
+  {
+   "value": 13.4,
+   "what": "difference Population: Chile vs Cook Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: Cook Islands / Chile"
+  },
+  {
+   "value": 13.3,
+   "what": "difference Population: Chile vs Isle of Man"
+  },
+  {
+   "value": 134.0,
+   "what": "ratio Population: Chile / Isle of Man"
+  },
+  {
+   "value": 0.007463,
+   "what": "ratio Population: Isle of Man / Chile"
+  },
+  {
+   "value": 6.0,
+   "what": "difference Population: Chile vs Rwanda"
+  },
+  {
+   "value": 1.810811,
+   "what": "ratio Population: Chile / Rwanda"
+  },
+  {
+   "value": 0.552239,
+   "what": "ratio Population: Rwanda / Chile"
+  },
+  {
+   "value": 13.3,
+   "what": "difference Population: Chile vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 134.0,
+   "what": "ratio Population: Chile / Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 0.007463,
+   "what": "ratio Population: Saint Vincent and the Grenadines / Chile"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Population: Cook Islands vs Isle of Man"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: Cook Islands / Isle of Man"
+  },
+  {
+   "value": 7.4,
+   "what": "difference Population: Cook Islands vs Rwanda"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: Cook Islands / Rwanda"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Population: Cook Islands vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: Cook Islands / Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 7.3,
+   "what": "difference Population: Isle of Man vs Rwanda"
+  },
+  {
+   "value": 0.013514,
+   "what": "ratio Population: Isle of Man / Rwanda"
+  },
+  {
+   "value": 74.0,
+   "what": "ratio Population: Rwanda / Isle of Man"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Population: Isle of Man vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Population: Isle of Man / Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Population: Saint Vincent and the Grenadines / Isle of Man"
+  },
+  {
+   "value": 7.3,
+   "what": "difference Population: Rwanda vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 74.0,
+   "what": "ratio Population: Rwanda / Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 0.013514,
+   "what": "ratio Population: Saint Vincent and the Grenadines / Rwanda"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Chile",
+   "Cook Islands",
+   "Isle of Man",
+   "Rwanda",
+   "Saint Vincent and the Grenadines"
+  ],
+  "series": [
+   "Population"
+  ]
+ }
+}

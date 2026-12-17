@@ -1,0 +1,2528 @@
+{
+ "id": "c005",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "deaths per 100 births",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Child mortality, 4 countries, 1999-2011",
+ "x_label": "Year",
+ "y_label": "Child mortality (deaths per 100 births)",
+ "values": [
+  {
+   "x": "1999",
+   "series": "Chile",
+   "value": 1.1
+  },
+  {
+   "x": "2001",
+   "series": "Chile",
+   "value": 1.0
+  },
+  {
+   "x": "2003",
+   "series": "Chile",
+   "value": 0.9
+  },
+  {
+   "x": "2005",
+   "series": "Chile",
+   "value": 0.9
+  },
+  {
+   "x": "2007",
+   "series": "Chile",
+   "value": 0.9
+  },
+  {
+   "x": "2009",
+   "series": "Chile",
+   "value": 0.9
+  },
+  {
+   "x": "2011",
+   "series": "Chile",
+   "value": 0.9
+  },
+  {
+   "x": "1999",
+   "series": "Ghana",
+   "value": 10.4
+  },
+  {
+   "x": "2001",
+   "series": "Ghana",
+   "value": 9.6
+  },
+  {
+   "x": "2003",
+   "series": "Ghana",
+   "value": 8.8
+  },
+  {
+   "x": "2005",
+   "series": "Ghana",
+   "value": 8.2
+  },
+  {
+   "x": "2007",
+   "series": "Ghana",
+   "value": 7.6
+  },
+  {
+   "x": "2009",
+   "series": "Ghana",
+   "value": 7.0
+  },
+  {
+   "x": "2011",
+   "series": "Ghana",
+   "value": 6.3
+  },
+  {
+   "x": "1999",
+   "series": "Maldives",
+   "value": 4.4
+  },
+  {
+   "x": "2001",
+   "series": "Maldives",
+   "value": 3.5
+  },
+  {
+   "x": "2003",
+   "series": "Maldives",
+   "value": 2.7
+  },
+  {
+   "x": "2005",
+   "series": "Maldives",
+   "value": 2.2
+  },
+  {
+   "x": "2007",
+   "series": "Maldives",
+   "value": 1.8
+  },
+  {
+   "x": "2009",
+   "series": "Maldives",
+   "value": 1.5
+  },
+  {
+   "x": "2011",
+   "series": "Maldives",
+   "value": 1.3
+  },
+  {
+   "x": "1999",
+   "series": "Thailand",
+   "value": 2.3
+  },
+  {
+   "x": "2001",
+   "series": "Thailand",
+   "value": 2.1
+  },
+  {
+   "x": "2003",
+   "series": "Thailand",
+   "value": 1.9
+  },
+  {
+   "x": "2005",
+   "series": "Thailand",
+   "value": 1.7
+  },
+  {
+   "x": "2007",
+   "series": "Thailand",
+   "value": 1.6
+  },
+  {
+   "x": "2009",
+   "series": "Thailand",
+   "value": 1.5
+  },
+  {
+   "x": "2011",
+   "series": "Thailand",
+   "value": 1.4
+  }
+ ],
+ "series": {
+  "Chile": {
+   "first": {
+    "at": "1999",
+    "value": 1.1
+   },
+   "last": {
+    "at": "2011",
+    "value": 0.9
+   },
+   "change": -0.20000000000000007,
+   "direction": "down",
+   "pct_change": -18.181818181818183,
+   "max": {
+    "at": "1999",
+    "value": 1.1
+   },
+   "min": {
+    "at": "2003",
+    "value": 0.9
+   },
+   "mean": 0.942857142857143,
+   "largest_step": {
+    "from": "1999",
+    "to": "2001",
+    "change": -0.10000000000000009
+   },
+   "steps": [
+    {
+     "from": "1999",
+     "to": "2001",
+     "change": -0.10000000000000009,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2003",
+     "change": -0.09999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "2003",
+     "to": "2005",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2005",
+     "to": "2007",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2007",
+     "to": "2009",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2009",
+     "to": "2011",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Ghana": {
+   "first": {
+    "at": "1999",
+    "value": 10.4
+   },
+   "last": {
+    "at": "2011",
+    "value": 6.3
+   },
+   "change": -4.1000000000000005,
+   "direction": "down",
+   "pct_change": -39.42307692307693,
+   "max": {
+    "at": "1999",
+    "value": 10.4
+   },
+   "min": {
+    "at": "2011",
+    "value": 6.3
+   },
+   "mean": 8.27142857142857,
+   "largest_step": {
+    "from": "1999",
+    "to": "2001",
+    "change": -0.8000000000000007
+   },
+   "steps": [
+    {
+     "from": "1999",
+     "to": "2001",
+     "change": -0.8000000000000007,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2003",
+     "change": -0.7999999999999989,
+     "direction": "down"
+    },
+    {
+     "from": "2003",
+     "to": "2005",
+     "change": -0.6000000000000014,
+     "direction": "down"
+    },
+    {
+     "from": "2005",
+     "to": "2007",
+     "change": -0.5999999999999996,
+     "direction": "down"
+    },
+    {
+     "from": "2007",
+     "to": "2009",
+     "change": -0.5999999999999996,
+     "direction": "down"
+    },
+    {
+     "from": "2009",
+     "to": "2011",
+     "change": -0.7000000000000002,
+     "direction": "down"
+    }
+   ]
+  },
+  "Maldives": {
+   "first": {
+    "at": "1999",
+    "value": 4.4
+   },
+   "last": {
+    "at": "2011",
+    "value": 1.3
+   },
+   "change": -3.1000000000000005,
+   "direction": "down",
+   "pct_change": -70.45454545454545,
+   "max": {
+    "at": "1999",
+    "value": 4.4
+   },
+   "min": {
+    "at": "2011",
+    "value": 1.3
+   },
+   "mean": 2.485714285714286,
+   "largest_step": {
+    "from": "1999",
+    "to": "2001",
+    "change": -0.9000000000000004
+   },
+   "steps": [
+    {
+     "from": "1999",
+     "to": "2001",
+     "change": -0.9000000000000004,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2003",
+     "change": -0.7999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "2003",
+     "to": "2005",
+     "change": -0.5,
+     "direction": "down"
+    },
+    {
+     "from": "2005",
+     "to": "2007",
+     "change": -0.40000000000000013,
+     "direction": "down"
+    },
+    {
+     "from": "2007",
+     "to": "2009",
+     "change": -0.30000000000000004,
+     "direction": "down"
+    },
+    {
+     "from": "2009",
+     "to": "2011",
+     "change": -0.19999999999999996,
+     "direction": "down"
+    }
+   ]
+  },
+  "Thailand": {
+   "first": {
+    "at": "1999",
+    "value": 2.3
+   },
+   "last": {
+    "at": "2011",
+    "value": 1.4
+   },
+   "change": -0.8999999999999999,
+   "direction": "down",
+   "pct_change": -39.130434782608695,
+   "max": {
+    "at": "1999",
+    "value": 2.3
+   },
+   "min": {
+    "at": "2011",
+    "value": 1.4
+   },
+   "mean": 1.7857142857142858,
+   "largest_step": {
+    "from": "2001",
+    "to": "2003",
+    "change": -0.20000000000000018
+   },
+   "steps": [
+    {
+     "from": "1999",
+     "to": "2001",
+     "change": -0.19999999999999973,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2003",
+     "change": -0.20000000000000018,
+     "direction": "down"
+    },
+    {
+     "from": "2003",
+     "to": "2005",
+     "change": -0.19999999999999996,
+     "direction": "down"
+    },
+    {
+     "from": "2005",
+     "to": "2007",
+     "change": -0.09999999999999987,
+     "direction": "down"
+    },
+    {
+     "from": "2007",
+     "to": "2009",
+     "change": -0.10000000000000009,
+     "direction": "down"
+    },
+    {
+     "from": "2009",
+     "to": "2011",
+     "change": -0.10000000000000009,
+     "direction": "down"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1999": {
+   "max": {
+    "series": "Ghana",
+    "value": 10.4
+   },
+   "min": {
+    "series": "Chile",
+    "value": 1.1
+   }
+  },
+  "2001": {
+   "max": {
+    "series": "Ghana",
+    "value": 9.6
+   },
+   "min": {
+    "series": "Chile",
+    "value": 1.0
+   }
+  },
+  "2003": {
+   "max": {
+    "series": "Ghana",
+    "value": 8.8
+   },
+   "min": {
+    "series": "Chile",
+    "value": 0.9
+   }
+  },
+  "2005": {
+   "max": {
+    "series": "Ghana",
+    "value": 8.2
+   },
+   "min": {
+    "series": "Chile",
+    "value": 0.9
+   }
+  },
+  "2007": {
+   "max": {
+    "series": "Ghana",
+    "value": 7.6
+   },
+   "min": {
+    "series": "Chile",
+    "value": 0.9
+   }
+  },
+  "2009": {
+   "max": {
+    "series": "Ghana",
+    "value": 7.0
+   },
+   "min": {
+    "series": "Chile",
+    "value": 0.9
+   }
+  },
+  "2011": {
+   "max": {
+    "series": "Ghana",
+    "value": 6.3
+   },
+   "min": {
+    "series": "Chile",
+    "value": 0.9
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1999",
+   "series": "Ghana",
+   "value": 10.4
+  },
+  "min": {
+   "x": "2003",
+   "series": "Chile",
+   "value": 0.9
+  }
+ },
+ "numbers": [
+  {
+   "value": 1.1,
+   "what": "value Chile at 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "value Chile at 2001"
+  },
+  {
+   "value": 0.9,
+   "what": "value Chile at 2003"
+  },
+  {
+   "value": 0.9,
+   "what": "value Chile at 2005"
+  },
+  {
+   "value": 0.9,
+   "what": "value Chile at 2007"
+  },
+  {
+   "value": 0.9,
+   "what": "value Chile at 2009"
+  },
+  {
+   "value": 0.9,
+   "what": "value Chile at 2011"
+  },
+  {
+   "value": 10.4,
+   "what": "value Ghana at 1999"
+  },
+  {
+   "value": 9.6,
+   "what": "value Ghana at 2001"
+  },
+  {
+   "value": 8.8,
+   "what": "value Ghana at 2003"
+  },
+  {
+   "value": 8.2,
+   "what": "value Ghana at 2005"
+  },
+  {
+   "value": 7.6,
+   "what": "value Ghana at 2007"
+  },
+  {
+   "value": 7.0,
+   "what": "value Ghana at 2009"
+  },
+  {
+   "value": 6.3,
+   "what": "value Ghana at 2011"
+  },
+  {
+   "value": 4.4,
+   "what": "value Maldives at 1999"
+  },
+  {
+   "value": 3.5,
+   "what": "value Maldives at 2001"
+  },
+  {
+   "value": 2.7,
+   "what": "value Maldives at 2003"
+  },
+  {
+   "value": 2.2,
+   "what": "value Maldives at 2005"
+  },
+  {
+   "value": 1.8,
+   "what": "value Maldives at 2007"
+  },
+  {
+   "value": 1.5,
+   "what": "value Maldives at 2009"
+  },
+  {
+   "value": 1.3,
+   "what": "value Maldives at 2011"
+  },
+  {
+   "value": 2.3,
+   "what": "value Thailand at 1999"
+  },
+  {
+   "value": 2.1,
+   "what": "value Thailand at 2001"
+  },
+  {
+   "value": 1.9,
+   "what": "value Thailand at 2003"
+  },
+  {
+   "value": 1.7,
+   "what": "value Thailand at 2005"
+  },
+  {
+   "value": 1.6,
+   "what": "value Thailand at 2007"
+  },
+  {
+   "value": 1.5,
+   "what": "value Thailand at 2009"
+  },
+  {
+   "value": 1.4,
+   "what": "value Thailand at 2011"
+  },
+  {
+   "value": 0.2,
+   "what": "change Chile 1999 to 2011"
+  },
+  {
+   "value": 0.942857,
+   "what": "mean Chile"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Chile"
+  },
+  {
+   "value": 0.1,
+   "what": "change Chile 1999 to 2001"
+  },
+  {
+   "value": 9.090909,
+   "what": "percent change Chile 1999 to 2001"
+  },
+  {
+   "value": 0.2,
+   "what": "change Chile 1999 to 2003"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Chile 1999 to 2003"
+  },
+  {
+   "value": 0.2,
+   "what": "change Chile 1999 to 2005"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Chile 1999 to 2005"
+  },
+  {
+   "value": 0.2,
+   "what": "change Chile 1999 to 2007"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Chile 1999 to 2007"
+  },
+  {
+   "value": 0.2,
+   "what": "change Chile 1999 to 2009"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Chile 1999 to 2009"
+  },
+  {
+   "value": 0.2,
+   "what": "change Chile 1999 to 2011"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Chile 1999 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Chile 2001 to 2003"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Chile 2001 to 2003"
+  },
+  {
+   "value": 0.1,
+   "what": "change Chile 2001 to 2005"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Chile 2001 to 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "change Chile 2001 to 2007"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Chile 2001 to 2007"
+  },
+  {
+   "value": 0.1,
+   "what": "change Chile 2001 to 2009"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Chile 2001 to 2009"
+  },
+  {
+   "value": 0.1,
+   "what": "change Chile 2001 to 2011"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Chile 2001 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Chile 2003 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Chile 2003 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Chile 2003 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Chile 2003 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "change Chile 2003 to 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Chile 2003 to 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "change Chile 2003 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Chile 2003 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Chile 2005 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Chile 2005 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "change Chile 2005 to 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Chile 2005 to 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "change Chile 2005 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Chile 2005 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Chile 2007 to 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Chile 2007 to 2009"
+  },
+  {
+   "value": 0.0,
+   "what": "change Chile 2007 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Chile 2007 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Chile 2009 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Chile 2009 to 2011"
+  },
+  {
+   "value": 4.1,
+   "what": "change Ghana 1999 to 2011"
+  },
+  {
+   "value": 8.271429,
+   "what": "mean Ghana"
+  },
+  {
+   "value": 39.423077,
+   "what": "percent change Ghana"
+  },
+  {
+   "value": 0.8,
+   "what": "change Ghana 1999 to 2001"
+  },
+  {
+   "value": 7.692308,
+   "what": "percent change Ghana 1999 to 2001"
+  },
+  {
+   "value": 1.6,
+   "what": "change Ghana 1999 to 2003"
+  },
+  {
+   "value": 15.384615,
+   "what": "percent change Ghana 1999 to 2003"
+  },
+  {
+   "value": 2.2,
+   "what": "change Ghana 1999 to 2005"
+  },
+  {
+   "value": 21.153846,
+   "what": "percent change Ghana 1999 to 2005"
+  },
+  {
+   "value": 2.8,
+   "what": "change Ghana 1999 to 2007"
+  },
+  {
+   "value": 26.923077,
+   "what": "percent change Ghana 1999 to 2007"
+  },
+  {
+   "value": 3.4,
+   "what": "change Ghana 1999 to 2009"
+  },
+  {
+   "value": 32.692308,
+   "what": "percent change Ghana 1999 to 2009"
+  },
+  {
+   "value": 4.1,
+   "what": "change Ghana 1999 to 2011"
+  },
+  {
+   "value": 39.423077,
+   "what": "percent change Ghana 1999 to 2011"
+  },
+  {
+   "value": 0.8,
+   "what": "change Ghana 2001 to 2003"
+  },
+  {
+   "value": 8.333333,
+   "what": "percent change Ghana 2001 to 2003"
+  },
+  {
+   "value": 1.4,
+   "what": "change Ghana 2001 to 2005"
+  },
+  {
+   "value": 14.583333,
+   "what": "percent change Ghana 2001 to 2005"
+  },
+  {
+   "value": 2.0,
+   "what": "change Ghana 2001 to 2007"
+  },
+  {
+   "value": 20.833333,
+   "what": "percent change Ghana 2001 to 2007"
+  },
+  {
+   "value": 2.6,
+   "what": "change Ghana 2001 to 2009"
+  },
+  {
+   "value": 27.083333,
+   "what": "percent change Ghana 2001 to 2009"
+  },
+  {
+   "value": 3.3,
+   "what": "change Ghana 2001 to 2011"
+  },
+  {
+   "value": 34.375,
+   "what": "percent change Ghana 2001 to 2011"
+  },
+  {
+   "value": 0.6,
+   "what": "change Ghana 2003 to 2005"
+  },
+  {
+   "value": 6.818182,
+   "what": "percent change Ghana 2003 to 2005"
+  },
+  {
+   "value": 1.2,
+   "what": "change Ghana 2003 to 2007"
+  },
+  {
+   "value": 13.636364,
+   "what": "percent change Ghana 2003 to 2007"
+  },
+  {
+   "value": 1.8,
+   "what": "change Ghana 2003 to 2009"
+  },
+  {
+   "value": 20.454545,
+   "what": "percent change Ghana 2003 to 2009"
+  },
+  {
+   "value": 2.5,
+   "what": "change Ghana 2003 to 2011"
+  },
+  {
+   "value": 28.409091,
+   "what": "percent change Ghana 2003 to 2011"
+  },
+  {
+   "value": 0.6,
+   "what": "change Ghana 2005 to 2007"
+  },
+  {
+   "value": 7.317073,
+   "what": "percent change Ghana 2005 to 2007"
+  },
+  {
+   "value": 1.2,
+   "what": "change Ghana 2005 to 2009"
+  },
+  {
+   "value": 14.634146,
+   "what": "percent change Ghana 2005 to 2009"
+  },
+  {
+   "value": 1.9,
+   "what": "change Ghana 2005 to 2011"
+  },
+  {
+   "value": 23.170732,
+   "what": "percent change Ghana 2005 to 2011"
+  },
+  {
+   "value": 0.6,
+   "what": "change Ghana 2007 to 2009"
+  },
+  {
+   "value": 7.894737,
+   "what": "percent change Ghana 2007 to 2009"
+  },
+  {
+   "value": 1.3,
+   "what": "change Ghana 2007 to 2011"
+  },
+  {
+   "value": 17.105263,
+   "what": "percent change Ghana 2007 to 2011"
+  },
+  {
+   "value": 0.7,
+   "what": "change Ghana 2009 to 2011"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Ghana 2009 to 2011"
+  },
+  {
+   "value": 3.1,
+   "what": "change Maldives 1999 to 2011"
+  },
+  {
+   "value": 2.485714,
+   "what": "mean Maldives"
+  },
+  {
+   "value": 70.454545,
+   "what": "percent change Maldives"
+  },
+  {
+   "value": 0.9,
+   "what": "change Maldives 1999 to 2001"
+  },
+  {
+   "value": 20.454545,
+   "what": "percent change Maldives 1999 to 2001"
+  },
+  {
+   "value": 1.7,
+   "what": "change Maldives 1999 to 2003"
+  },
+  {
+   "value": 38.636364,
+   "what": "percent change Maldives 1999 to 2003"
+  },
+  {
+   "value": 2.2,
+   "what": "change Maldives 1999 to 2005"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Maldives 1999 to 2005"
+  },
+  {
+   "value": 2.6,
+   "what": "change Maldives 1999 to 2007"
+  },
+  {
+   "value": 59.090909,
+   "what": "percent change Maldives 1999 to 2007"
+  },
+  {
+   "value": 2.9,
+   "what": "change Maldives 1999 to 2009"
+  },
+  {
+   "value": 65.909091,
+   "what": "percent change Maldives 1999 to 2009"
+  },
+  {
+   "value": 3.1,
+   "what": "change Maldives 1999 to 2011"
+  },
+  {
+   "value": 70.454545,
+   "what": "percent change Maldives 1999 to 2011"
+  },
+  {
+   "value": 0.8,
+   "what": "change Maldives 2001 to 2003"
+  },
+  {
+   "value": 22.857143,
+   "what": "percent change Maldives 2001 to 2003"
+  },
+  {
+   "value": 1.3,
+   "what": "change Maldives 2001 to 2005"
+  },
+  {
+   "value": 37.142857,
+   "what": "percent change Maldives 2001 to 2005"
+  },
+  {
+   "value": 1.7,
+   "what": "change Maldives 2001 to 2007"
+  },
+  {
+   "value": 48.571429,
+   "what": "percent change Maldives 2001 to 2007"
+  },
+  {
+   "value": 2.0,
+   "what": "change Maldives 2001 to 2009"
+  },
+  {
+   "value": 57.142857,
+   "what": "percent change Maldives 2001 to 2009"
+  },
+  {
+   "value": 2.2,
+   "what": "change Maldives 2001 to 2011"
+  },
+  {
+   "value": 62.857143,
+   "what": "percent change Maldives 2001 to 2011"
+  },
+  {
+   "value": 0.5,
+   "what": "change Maldives 2003 to 2005"
+  },
+  {
+   "value": 18.518519,
+   "what": "percent change Maldives 2003 to 2005"
+  },
+  {
+   "value": 0.9,
+   "what": "change Maldives 2003 to 2007"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Maldives 2003 to 2007"
+  },
+  {
+   "value": 1.2,
+   "what": "change Maldives 2003 to 2009"
+  },
+  {
+   "value": 44.444444,
+   "what": "percent change Maldives 2003 to 2009"
+  },
+  {
+   "value": 1.4,
+   "what": "change Maldives 2003 to 2011"
+  },
+  {
+   "value": 51.851852,
+   "what": "percent change Maldives 2003 to 2011"
+  },
+  {
+   "value": 0.4,
+   "what": "change Maldives 2005 to 2007"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Maldives 2005 to 2007"
+  },
+  {
+   "value": 0.7,
+   "what": "change Maldives 2005 to 2009"
+  },
+  {
+   "value": 31.818182,
+   "what": "percent change Maldives 2005 to 2009"
+  },
+  {
+   "value": 0.9,
+   "what": "change Maldives 2005 to 2011"
+  },
+  {
+   "value": 40.909091,
+   "what": "percent change Maldives 2005 to 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "change Maldives 2007 to 2009"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Maldives 2007 to 2009"
+  },
+  {
+   "value": 0.5,
+   "what": "change Maldives 2007 to 2011"
+  },
+  {
+   "value": 27.777778,
+   "what": "percent change Maldives 2007 to 2011"
+  },
+  {
+   "value": 0.2,
+   "what": "change Maldives 2009 to 2011"
+  },
+  {
+   "value": 13.333333,
+   "what": "percent change Maldives 2009 to 2011"
+  },
+  {
+   "value": 0.9,
+   "what": "change Thailand 1999 to 2011"
+  },
+  {
+   "value": 1.785714,
+   "what": "mean Thailand"
+  },
+  {
+   "value": 39.130435,
+   "what": "percent change Thailand"
+  },
+  {
+   "value": 0.2,
+   "what": "change Thailand 1999 to 2001"
+  },
+  {
+   "value": 8.695652,
+   "what": "percent change Thailand 1999 to 2001"
+  },
+  {
+   "value": 0.4,
+   "what": "change Thailand 1999 to 2003"
+  },
+  {
+   "value": 17.391304,
+   "what": "percent change Thailand 1999 to 2003"
+  },
+  {
+   "value": 0.6,
+   "what": "change Thailand 1999 to 2005"
+  },
+  {
+   "value": 26.086957,
+   "what": "percent change Thailand 1999 to 2005"
+  },
+  {
+   "value": 0.7,
+   "what": "change Thailand 1999 to 2007"
+  },
+  {
+   "value": 30.434783,
+   "what": "percent change Thailand 1999 to 2007"
+  },
+  {
+   "value": 0.8,
+   "what": "change Thailand 1999 to 2009"
+  },
+  {
+   "value": 34.782609,
+   "what": "percent change Thailand 1999 to 2009"
+  },
+  {
+   "value": 0.9,
+   "what": "change Thailand 1999 to 2011"
+  },
+  {
+   "value": 39.130435,
+   "what": "percent change Thailand 1999 to 2011"
+  },
+  {
+   "value": 0.2,
+   "what": "change Thailand 2001 to 2003"
+  },
+  {
+   "value": 9.52381,
+   "what": "percent change Thailand 2001 to 2003"
+  },
+  {
+   "value": 0.4,
+   "what": "change Thailand 2001 to 2005"
+  },
+  {
+   "value": 19.047619,
+   "what": "percent change Thailand 2001 to 2005"
+  },
+  {
+   "value": 0.5,
+   "what": "change Thailand 2001 to 2007"
+  },
+  {
+   "value": 23.809524,
+   "what": "percent change Thailand 2001 to 2007"
+  },
+  {
+   "value": 0.6,
+   "what": "change Thailand 2001 to 2009"
+  },
+  {
+   "value": 28.571429,
+   "what": "percent change Thailand 2001 to 2009"
+  },
+  {
+   "value": 0.7,
+   "what": "change Thailand 2001 to 2011"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Thailand 2001 to 2011"
+  },
+  {
+   "value": 0.2,
+   "what": "change Thailand 2003 to 2005"
+  },
+  {
+   "value": 10.526316,
+   "what": "percent change Thailand 2003 to 2005"
+  },
+  {
+   "value": 0.3,
+   "what": "change Thailand 2003 to 2007"
+  },
+  {
+   "value": 15.789474,
+   "what": "percent change Thailand 2003 to 2007"
+  },
+  {
+   "value": 0.4,
+   "what": "change Thailand 2003 to 2009"
+  },
+  {
+   "value": 21.052632,
+   "what": "percent change Thailand 2003 to 2009"
+  },
+  {
+   "value": 0.5,
+   "what": "change Thailand 2003 to 2011"
+  },
+  {
+   "value": 26.315789,
+   "what": "percent change Thailand 2003 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Thailand 2005 to 2007"
+  },
+  {
+   "value": 5.882353,
+   "what": "percent change Thailand 2005 to 2007"
+  },
+  {
+   "value": 0.2,
+   "what": "change Thailand 2005 to 2009"
+  },
+  {
+   "value": 11.764706,
+   "what": "percent change Thailand 2005 to 2009"
+  },
+  {
+   "value": 0.3,
+   "what": "change Thailand 2005 to 2011"
+  },
+  {
+   "value": 17.647059,
+   "what": "percent change Thailand 2005 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Thailand 2007 to 2009"
+  },
+  {
+   "value": 6.25,
+   "what": "percent change Thailand 2007 to 2009"
+  },
+  {
+   "value": 0.2,
+   "what": "change Thailand 2007 to 2011"
+  },
+  {
+   "value": 12.5,
+   "what": "percent change Thailand 2007 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Thailand 2009 to 2011"
+  },
+  {
+   "value": 6.666667,
+   "what": "percent change Thailand 2009 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Chile: 1999 vs 2001"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Chile: 1999 / 2001"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Chile: 2001 / 1999"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Chile: 1999 vs 2003"
+  },
+  {
+   "value": 1.222222,
+   "what": "ratio Chile: 1999 / 2003"
+  },
+  {
+   "value": 0.818182,
+   "what": "ratio Chile: 2003 / 1999"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Chile: 1999 vs 2005"
+  },
+  {
+   "value": 1.222222,
+   "what": "ratio Chile: 1999 / 2005"
+  },
+  {
+   "value": 0.818182,
+   "what": "ratio Chile: 2005 / 1999"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Chile: 1999 vs 2007"
+  },
+  {
+   "value": 1.222222,
+   "what": "ratio Chile: 1999 / 2007"
+  },
+  {
+   "value": 0.818182,
+   "what": "ratio Chile: 2007 / 1999"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Chile: 1999 vs 2009"
+  },
+  {
+   "value": 1.222222,
+   "what": "ratio Chile: 1999 / 2009"
+  },
+  {
+   "value": 0.818182,
+   "what": "ratio Chile: 2009 / 1999"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Chile: 1999 vs 2011"
+  },
+  {
+   "value": 1.222222,
+   "what": "ratio Chile: 1999 / 2011"
+  },
+  {
+   "value": 0.818182,
+   "what": "ratio Chile: 2011 / 1999"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Chile: 2001 vs 2003"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Chile: 2001 / 2003"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Chile: 2003 / 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Chile: 2001 vs 2005"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Chile: 2001 / 2005"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Chile: 2005 / 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Chile: 2001 vs 2007"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Chile: 2001 / 2007"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Chile: 2007 / 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Chile: 2001 vs 2009"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Chile: 2001 / 2009"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Chile: 2009 / 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Chile: 2001 vs 2011"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Chile: 2001 / 2011"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Chile: 2011 / 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Chile: 2003 vs 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2003 / 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2005 / 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Chile: 2003 vs 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2003 / 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2007 / 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Chile: 2003 vs 2009"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2003 / 2009"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2009 / 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Chile: 2003 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2003 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2011 / 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Chile: 2005 vs 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2005 / 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2007 / 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Chile: 2005 vs 2009"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2005 / 2009"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2009 / 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Chile: 2005 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2005 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2011 / 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Chile: 2007 vs 2009"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2007 / 2009"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2009 / 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Chile: 2007 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2007 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2011 / 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Chile: 2009 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2009 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Chile: 2011 / 2009"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Ghana: 1999 vs 2001"
+  },
+  {
+   "value": 1.083333,
+   "what": "ratio Ghana: 1999 / 2001"
+  },
+  {
+   "value": 0.923077,
+   "what": "ratio Ghana: 2001 / 1999"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Ghana: 1999 vs 2003"
+  },
+  {
+   "value": 1.181818,
+   "what": "ratio Ghana: 1999 / 2003"
+  },
+  {
+   "value": 0.846154,
+   "what": "ratio Ghana: 2003 / 1999"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Ghana: 1999 vs 2005"
+  },
+  {
+   "value": 1.268293,
+   "what": "ratio Ghana: 1999 / 2005"
+  },
+  {
+   "value": 0.788462,
+   "what": "ratio Ghana: 2005 / 1999"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Ghana: 1999 vs 2007"
+  },
+  {
+   "value": 1.368421,
+   "what": "ratio Ghana: 1999 / 2007"
+  },
+  {
+   "value": 0.730769,
+   "what": "ratio Ghana: 2007 / 1999"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Ghana: 1999 vs 2009"
+  },
+  {
+   "value": 1.485714,
+   "what": "ratio Ghana: 1999 / 2009"
+  },
+  {
+   "value": 0.673077,
+   "what": "ratio Ghana: 2009 / 1999"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Ghana: 1999 vs 2011"
+  },
+  {
+   "value": 1.650794,
+   "what": "ratio Ghana: 1999 / 2011"
+  },
+  {
+   "value": 0.605769,
+   "what": "ratio Ghana: 2011 / 1999"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Ghana: 2001 vs 2003"
+  },
+  {
+   "value": 1.090909,
+   "what": "ratio Ghana: 2001 / 2003"
+  },
+  {
+   "value": 0.916667,
+   "what": "ratio Ghana: 2003 / 2001"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Ghana: 2001 vs 2005"
+  },
+  {
+   "value": 1.170732,
+   "what": "ratio Ghana: 2001 / 2005"
+  },
+  {
+   "value": 0.854167,
+   "what": "ratio Ghana: 2005 / 2001"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Ghana: 2001 vs 2007"
+  },
+  {
+   "value": 1.263158,
+   "what": "ratio Ghana: 2001 / 2007"
+  },
+  {
+   "value": 0.791667,
+   "what": "ratio Ghana: 2007 / 2001"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Ghana: 2001 vs 2009"
+  },
+  {
+   "value": 1.371429,
+   "what": "ratio Ghana: 2001 / 2009"
+  },
+  {
+   "value": 0.729167,
+   "what": "ratio Ghana: 2009 / 2001"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Ghana: 2001 vs 2011"
+  },
+  {
+   "value": 1.52381,
+   "what": "ratio Ghana: 2001 / 2011"
+  },
+  {
+   "value": 0.65625,
+   "what": "ratio Ghana: 2011 / 2001"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Ghana: 2003 vs 2005"
+  },
+  {
+   "value": 1.073171,
+   "what": "ratio Ghana: 2003 / 2005"
+  },
+  {
+   "value": 0.931818,
+   "what": "ratio Ghana: 2005 / 2003"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Ghana: 2003 vs 2007"
+  },
+  {
+   "value": 1.157895,
+   "what": "ratio Ghana: 2003 / 2007"
+  },
+  {
+   "value": 0.863636,
+   "what": "ratio Ghana: 2007 / 2003"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Ghana: 2003 vs 2009"
+  },
+  {
+   "value": 1.257143,
+   "what": "ratio Ghana: 2003 / 2009"
+  },
+  {
+   "value": 0.795455,
+   "what": "ratio Ghana: 2009 / 2003"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Ghana: 2003 vs 2011"
+  },
+  {
+   "value": 1.396825,
+   "what": "ratio Ghana: 2003 / 2011"
+  },
+  {
+   "value": 0.715909,
+   "what": "ratio Ghana: 2011 / 2003"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Ghana: 2005 vs 2007"
+  },
+  {
+   "value": 1.078947,
+   "what": "ratio Ghana: 2005 / 2007"
+  },
+  {
+   "value": 0.926829,
+   "what": "ratio Ghana: 2007 / 2005"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Ghana: 2005 vs 2009"
+  },
+  {
+   "value": 1.171429,
+   "what": "ratio Ghana: 2005 / 2009"
+  },
+  {
+   "value": 0.853659,
+   "what": "ratio Ghana: 2009 / 2005"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Ghana: 2005 vs 2011"
+  },
+  {
+   "value": 1.301587,
+   "what": "ratio Ghana: 2005 / 2011"
+  },
+  {
+   "value": 0.768293,
+   "what": "ratio Ghana: 2011 / 2005"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Ghana: 2007 vs 2009"
+  },
+  {
+   "value": 1.085714,
+   "what": "ratio Ghana: 2007 / 2009"
+  },
+  {
+   "value": 0.921053,
+   "what": "ratio Ghana: 2009 / 2007"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Ghana: 2007 vs 2011"
+  },
+  {
+   "value": 1.206349,
+   "what": "ratio Ghana: 2007 / 2011"
+  },
+  {
+   "value": 0.828947,
+   "what": "ratio Ghana: 2011 / 2007"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Ghana: 2009 vs 2011"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Ghana: 2009 / 2011"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Ghana: 2011 / 2009"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Maldives: 1999 vs 2001"
+  },
+  {
+   "value": 1.257143,
+   "what": "ratio Maldives: 1999 / 2001"
+  },
+  {
+   "value": 0.795455,
+   "what": "ratio Maldives: 2001 / 1999"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Maldives: 1999 vs 2003"
+  },
+  {
+   "value": 1.62963,
+   "what": "ratio Maldives: 1999 / 2003"
+  },
+  {
+   "value": 0.613636,
+   "what": "ratio Maldives: 2003 / 1999"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Maldives: 1999 vs 2005"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Maldives: 1999 / 2005"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Maldives: 2005 / 1999"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Maldives: 1999 vs 2007"
+  },
+  {
+   "value": 2.444444,
+   "what": "ratio Maldives: 1999 / 2007"
+  },
+  {
+   "value": 0.409091,
+   "what": "ratio Maldives: 2007 / 1999"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Maldives: 1999 vs 2009"
+  },
+  {
+   "value": 2.933333,
+   "what": "ratio Maldives: 1999 / 2009"
+  },
+  {
+   "value": 0.340909,
+   "what": "ratio Maldives: 2009 / 1999"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Maldives: 1999 vs 2011"
+  },
+  {
+   "value": 3.384615,
+   "what": "ratio Maldives: 1999 / 2011"
+  },
+  {
+   "value": 0.295455,
+   "what": "ratio Maldives: 2011 / 1999"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Maldives: 2001 vs 2003"
+  },
+  {
+   "value": 1.296296,
+   "what": "ratio Maldives: 2001 / 2003"
+  },
+  {
+   "value": 0.771429,
+   "what": "ratio Maldives: 2003 / 2001"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Maldives: 2001 vs 2005"
+  },
+  {
+   "value": 1.590909,
+   "what": "ratio Maldives: 2001 / 2005"
+  },
+  {
+   "value": 0.628571,
+   "what": "ratio Maldives: 2005 / 2001"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Maldives: 2001 vs 2007"
+  },
+  {
+   "value": 1.944444,
+   "what": "ratio Maldives: 2001 / 2007"
+  },
+  {
+   "value": 0.514286,
+   "what": "ratio Maldives: 2007 / 2001"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Maldives: 2001 vs 2009"
+  },
+  {
+   "value": 2.333333,
+   "what": "ratio Maldives: 2001 / 2009"
+  },
+  {
+   "value": 0.428571,
+   "what": "ratio Maldives: 2009 / 2001"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Maldives: 2001 vs 2011"
+  },
+  {
+   "value": 2.692308,
+   "what": "ratio Maldives: 2001 / 2011"
+  },
+  {
+   "value": 0.371429,
+   "what": "ratio Maldives: 2011 / 2001"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Maldives: 2003 vs 2005"
+  },
+  {
+   "value": 1.227273,
+   "what": "ratio Maldives: 2003 / 2005"
+  },
+  {
+   "value": 0.814815,
+   "what": "ratio Maldives: 2005 / 2003"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Maldives: 2003 vs 2007"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Maldives: 2003 / 2007"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Maldives: 2007 / 2003"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Maldives: 2003 vs 2009"
+  },
+  {
+   "value": 1.8,
+   "what": "ratio Maldives: 2003 / 2009"
+  },
+  {
+   "value": 0.555556,
+   "what": "ratio Maldives: 2009 / 2003"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Maldives: 2003 vs 2011"
+  },
+  {
+   "value": 2.076923,
+   "what": "ratio Maldives: 2003 / 2011"
+  },
+  {
+   "value": 0.481481,
+   "what": "ratio Maldives: 2011 / 2003"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Maldives: 2005 vs 2007"
+  },
+  {
+   "value": 1.222222,
+   "what": "ratio Maldives: 2005 / 2007"
+  },
+  {
+   "value": 0.818182,
+   "what": "ratio Maldives: 2007 / 2005"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Maldives: 2005 vs 2009"
+  },
+  {
+   "value": 1.466667,
+   "what": "ratio Maldives: 2005 / 2009"
+  },
+  {
+   "value": 0.681818,
+   "what": "ratio Maldives: 2009 / 2005"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Maldives: 2005 vs 2011"
+  },
+  {
+   "value": 1.692308,
+   "what": "ratio Maldives: 2005 / 2011"
+  },
+  {
+   "value": 0.590909,
+   "what": "ratio Maldives: 2011 / 2005"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Maldives: 2007 vs 2009"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Maldives: 2007 / 2009"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Maldives: 2009 / 2007"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Maldives: 2007 vs 2011"
+  },
+  {
+   "value": 1.384615,
+   "what": "ratio Maldives: 2007 / 2011"
+  },
+  {
+   "value": 0.722222,
+   "what": "ratio Maldives: 2011 / 2007"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Maldives: 2009 vs 2011"
+  },
+  {
+   "value": 1.153846,
+   "what": "ratio Maldives: 2009 / 2011"
+  },
+  {
+   "value": 0.866667,
+   "what": "ratio Maldives: 2011 / 2009"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Thailand: 1999 vs 2001"
+  },
+  {
+   "value": 1.095238,
+   "what": "ratio Thailand: 1999 / 2001"
+  },
+  {
+   "value": 0.913043,
+   "what": "ratio Thailand: 2001 / 1999"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Thailand: 1999 vs 2003"
+  },
+  {
+   "value": 1.210526,
+   "what": "ratio Thailand: 1999 / 2003"
+  },
+  {
+   "value": 0.826087,
+   "what": "ratio Thailand: 2003 / 1999"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Thailand: 1999 vs 2005"
+  },
+  {
+   "value": 1.352941,
+   "what": "ratio Thailand: 1999 / 2005"
+  },
+  {
+   "value": 0.73913,
+   "what": "ratio Thailand: 2005 / 1999"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Thailand: 1999 vs 2007"
+  },
+  {
+   "value": 1.4375,
+   "what": "ratio Thailand: 1999 / 2007"
+  },
+  {
+   "value": 0.695652,
+   "what": "ratio Thailand: 2007 / 1999"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Thailand: 1999 vs 2009"
+  },
+  {
+   "value": 1.533333,
+   "what": "ratio Thailand: 1999 / 2009"
+  },
+  {
+   "value": 0.652174,
+   "what": "ratio Thailand: 2009 / 1999"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Thailand: 1999 vs 2011"
+  },
+  {
+   "value": 1.642857,
+   "what": "ratio Thailand: 1999 / 2011"
+  },
+  {
+   "value": 0.608696,
+   "what": "ratio Thailand: 2011 / 1999"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Thailand: 2001 vs 2003"
+  },
+  {
+   "value": 1.105263,
+   "what": "ratio Thailand: 2001 / 2003"
+  },
+  {
+   "value": 0.904762,
+   "what": "ratio Thailand: 2003 / 2001"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Thailand: 2001 vs 2005"
+  },
+  {
+   "value": 1.235294,
+   "what": "ratio Thailand: 2001 / 2005"
+  },
+  {
+   "value": 0.809524,
+   "what": "ratio Thailand: 2005 / 2001"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Thailand: 2001 vs 2007"
+  },
+  {
+   "value": 1.3125,
+   "what": "ratio Thailand: 2001 / 2007"
+  },
+  {
+   "value": 0.761905,
+   "what": "ratio Thailand: 2007 / 2001"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Thailand: 2001 vs 2009"
+  },
+  {
+   "value": 1.4,
+   "what": "ratio Thailand: 2001 / 2009"
+  },
+  {
+   "value": 0.714286,
+   "what": "ratio Thailand: 2009 / 2001"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Thailand: 2001 vs 2011"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Thailand: 2001 / 2011"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Thailand: 2011 / 2001"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Thailand: 2003 vs 2005"
+  },
+  {
+   "value": 1.117647,
+   "what": "ratio Thailand: 2003 / 2005"
+  },
+  {
+   "value": 0.894737,
+   "what": "ratio Thailand: 2005 / 2003"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Thailand: 2003 vs 2007"
+  },
+  {
+   "value": 1.1875,
+   "what": "ratio Thailand: 2003 / 2007"
+  },
+  {
+   "value": 0.842105,
+   "what": "ratio Thailand: 2007 / 2003"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Thailand: 2003 vs 2009"
+  },
+  {
+   "value": 1.266667,
+   "what": "ratio Thailand: 2003 / 2009"
+  },
+  {
+   "value": 0.789474,
+   "what": "ratio Thailand: 2009 / 2003"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Thailand: 2003 vs 2011"
+  },
+  {
+   "value": 1.357143,
+   "what": "ratio Thailand: 2003 / 2011"
+  },
+  {
+   "value": 0.736842,
+   "what": "ratio Thailand: 2011 / 2003"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Thailand: 2005 vs 2007"
+  },
+  {
+   "value": 1.0625,
+   "what": "ratio Thailand: 2005 / 2007"
+  },
+  {
+   "value": 0.941176,
+   "what": "ratio Thailand: 2007 / 2005"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Thailand: 2005 vs 2009"
+  },
+  {
+   "value": 1.133333,
+   "what": "ratio Thailand: 2005 / 2009"
+  },
+  {
+   "value": 0.882353,
+   "what": "ratio Thailand: 2009 / 2005"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Thailand: 2005 vs 2011"
+  },
+  {
+   "value": 1.214286,
+   "what": "ratio Thailand: 2005 / 2011"
+  },
+  {
+   "value": 0.823529,
+   "what": "ratio Thailand: 2011 / 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Thailand: 2007 vs 2009"
+  },
+  {
+   "value": 1.066667,
+   "what": "ratio Thailand: 2007 / 2009"
+  },
+  {
+   "value": 0.9375,
+   "what": "ratio Thailand: 2009 / 2007"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Thailand: 2007 vs 2011"
+  },
+  {
+   "value": 1.142857,
+   "what": "ratio Thailand: 2007 / 2011"
+  },
+  {
+   "value": 0.875,
+   "what": "ratio Thailand: 2011 / 2007"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Thailand: 2009 vs 2011"
+  },
+  {
+   "value": 1.071429,
+   "what": "ratio Thailand: 2009 / 2011"
+  },
+  {
+   "value": 0.933333,
+   "what": "ratio Thailand: 2011 / 2009"
+  },
+  {
+   "value": 9.3,
+   "what": "difference at 1999: Chile vs Ghana"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 1999: Chile vs Maldives"
+  },
+  {
+   "value": 1.2,
+   "what": "difference at 1999: Chile vs Thailand"
+  },
+  {
+   "value": 6.0,
+   "what": "difference at 1999: Ghana vs Maldives"
+  },
+  {
+   "value": 8.1,
+   "what": "difference at 1999: Ghana vs Thailand"
+  },
+  {
+   "value": 2.1,
+   "what": "difference at 1999: Maldives vs Thailand"
+  },
+  {
+   "value": 8.6,
+   "what": "difference at 2001: Chile vs Ghana"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at 2001: Chile vs Maldives"
+  },
+  {
+   "value": 1.1,
+   "what": "difference at 2001: Chile vs Thailand"
+  },
+  {
+   "value": 6.1,
+   "what": "difference at 2001: Ghana vs Maldives"
+  },
+  {
+   "value": 7.5,
+   "what": "difference at 2001: Ghana vs Thailand"
+  },
+  {
+   "value": 1.4,
+   "what": "difference at 2001: Maldives vs Thailand"
+  },
+  {
+   "value": 7.9,
+   "what": "difference at 2003: Chile vs Ghana"
+  },
+  {
+   "value": 1.8,
+   "what": "difference at 2003: Chile vs Maldives"
+  },
+  {
+   "value": 1.0,
+   "what": "difference at 2003: Chile vs Thailand"
+  },
+  {
+   "value": 6.1,
+   "what": "difference at 2003: Ghana vs Maldives"
+  },
+  {
+   "value": 6.9,
+   "what": "difference at 2003: Ghana vs Thailand"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at 2003: Maldives vs Thailand"
+  },
+  {
+   "value": 7.3,
+   "what": "difference at 2005: Chile vs Ghana"
+  },
+  {
+   "value": 1.3,
+   "what": "difference at 2005: Chile vs Maldives"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at 2005: Chile vs Thailand"
+  },
+  {
+   "value": 6.0,
+   "what": "difference at 2005: Ghana vs Maldives"
+  },
+  {
+   "value": 6.5,
+   "what": "difference at 2005: Ghana vs Thailand"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 2005: Maldives vs Thailand"
+  },
+  {
+   "value": 6.7,
+   "what": "difference at 2007: Chile vs Ghana"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 2007: Chile vs Maldives"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 2007: Chile vs Thailand"
+  },
+  {
+   "value": 5.8,
+   "what": "difference at 2007: Ghana vs Maldives"
+  },
+  {
+   "value": 6.0,
+   "what": "difference at 2007: Ghana vs Thailand"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at 2007: Maldives vs Thailand"
+  },
+  {
+   "value": 6.1,
+   "what": "difference at 2009: Chile vs Ghana"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 2009: Chile vs Maldives"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 2009: Chile vs Thailand"
+  },
+  {
+   "value": 5.5,
+   "what": "difference at 2009: Ghana vs Maldives"
+  },
+  {
+   "value": 5.5,
+   "what": "difference at 2009: Ghana vs Thailand"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2009: Maldives vs Thailand"
+  },
+  {
+   "value": 5.4,
+   "what": "difference at 2011: Chile vs Ghana"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at 2011: Chile vs Maldives"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 2011: Chile vs Thailand"
+  },
+  {
+   "value": 5.0,
+   "what": "difference at 2011: Ghana vs Maldives"
+  },
+  {
+   "value": 4.9,
+   "what": "difference at 2011: Ghana vs Thailand"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2011: Maldives vs Thailand"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1999",
+   "2001",
+   "2003",
+   "2005",
+   "2007",
+   "2009",
+   "2011"
+  ],
+  "series": [
+   "Chile",
+   "Ghana",
+   "Maldives",
+   "Thailand"
+  ]
+ }
+}

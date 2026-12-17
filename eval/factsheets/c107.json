@@ -1,0 +1,970 @@
+{
+ "id": "c107",
+ "type": "stacked_bar",
+ "complexity": "2-4",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from hydro, wind and oil, 2022",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Afghanistan",
+   "series": "Hydro",
+   "value": 77.1
+  },
+  {
+   "x": "Afghanistan",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "Afghanistan",
+   "series": "Oil",
+   "value": 10.4
+  },
+  {
+   "x": "Djibouti",
+   "series": "Hydro",
+   "value": 0.0
+  },
+  {
+   "x": "Djibouti",
+   "series": "Wind",
+   "value": 35.0
+  },
+  {
+   "x": "Djibouti",
+   "series": "Oil",
+   "value": 65.0
+  },
+  {
+   "x": "French Polynesia",
+   "series": "Hydro",
+   "value": 26.8
+  },
+  {
+   "x": "French Polynesia",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "French Polynesia",
+   "series": "Oil",
+   "value": 66.2
+  },
+  {
+   "x": "Kenya",
+   "series": "Hydro",
+   "value": 23.5
+  },
+  {
+   "x": "Kenya",
+   "series": "Wind",
+   "value": 16.5
+  },
+  {
+   "x": "Kenya",
+   "series": "Oil",
+   "value": 12.2
+  },
+  {
+   "x": "Luxembourg",
+   "series": "Hydro",
+   "value": 5.0
+  },
+  {
+   "x": "Luxembourg",
+   "series": "Wind",
+   "value": 25.6
+  },
+  {
+   "x": "Luxembourg",
+   "series": "Oil",
+   "value": 5.8
+  },
+  {
+   "x": "Netherlands",
+   "series": "Hydro",
+   "value": 0.0
+  },
+  {
+   "x": "Netherlands",
+   "series": "Wind",
+   "value": 18.0
+  },
+  {
+   "x": "Netherlands",
+   "series": "Oil",
+   "value": 4.3
+  }
+ ],
+ "series": {
+  "Hydro": {
+   "max": {
+    "at": "Afghanistan",
+    "value": 77.1
+   },
+   "min": {
+    "at": "Djibouti",
+    "value": 0.0
+   },
+   "mean": 22.066666666666666
+  },
+  "Wind": {
+   "max": {
+    "at": "Djibouti",
+    "value": 35.0
+   },
+   "min": {
+    "at": "Afghanistan",
+    "value": 0.0
+   },
+   "mean": 15.85
+  },
+  "Oil": {
+   "max": {
+    "at": "French Polynesia",
+    "value": 66.2
+   },
+   "min": {
+    "at": "Netherlands",
+    "value": 4.3
+   },
+   "mean": 27.316666666666666
+  }
+ },
+ "categories": {
+  "Afghanistan": {
+   "max": {
+    "series": "Hydro",
+    "value": 77.1
+   },
+   "min": {
+    "series": "Wind",
+    "value": 0.0
+   },
+   "total": 87.5
+  },
+  "Djibouti": {
+   "max": {
+    "series": "Oil",
+    "value": 65.0
+   },
+   "min": {
+    "series": "Hydro",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "French Polynesia": {
+   "max": {
+    "series": "Oil",
+    "value": 66.2
+   },
+   "min": {
+    "series": "Wind",
+    "value": 0.0
+   },
+   "total": 93.0
+  },
+  "Kenya": {
+   "max": {
+    "series": "Hydro",
+    "value": 23.5
+   },
+   "min": {
+    "series": "Oil",
+    "value": 12.2
+   },
+   "total": 52.2
+  },
+  "Luxembourg": {
+   "max": {
+    "series": "Wind",
+    "value": 25.6
+   },
+   "min": {
+    "series": "Hydro",
+    "value": 5.0
+   },
+   "total": 36.4
+  },
+  "Netherlands": {
+   "max": {
+    "series": "Wind",
+    "value": 18.0
+   },
+   "min": {
+    "series": "Hydro",
+    "value": 0.0
+   },
+   "total": 22.3
+  }
+ },
+ "ranks": {
+  "Hydro": [
+   "Afghanistan",
+   "French Polynesia",
+   "Kenya",
+   "Luxembourg",
+   "Djibouti",
+   "Netherlands"
+  ],
+  "Wind": [
+   "Djibouti",
+   "Luxembourg",
+   "Netherlands",
+   "Kenya",
+   "Afghanistan",
+   "French Polynesia"
+  ],
+  "Oil": [
+   "French Polynesia",
+   "Djibouti",
+   "Kenya",
+   "Afghanistan",
+   "Luxembourg",
+   "Netherlands"
+  ],
+  "_total": [
+   "Djibouti",
+   "French Polynesia",
+   "Afghanistan",
+   "Kenya",
+   "Luxembourg",
+   "Netherlands"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Afghanistan",
+   "series": "Hydro",
+   "value": 77.1
+  },
+  "min": {
+   "x": "Afghanistan",
+   "series": "Wind",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 77.1,
+   "what": "value Hydro at Afghanistan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at Afghanistan"
+  },
+  {
+   "value": 10.4,
+   "what": "value Oil at Afghanistan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Hydro at Djibouti"
+  },
+  {
+   "value": 35.0,
+   "what": "value Wind at Djibouti"
+  },
+  {
+   "value": 65.0,
+   "what": "value Oil at Djibouti"
+  },
+  {
+   "value": 26.8,
+   "what": "value Hydro at French Polynesia"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at French Polynesia"
+  },
+  {
+   "value": 66.2,
+   "what": "value Oil at French Polynesia"
+  },
+  {
+   "value": 23.5,
+   "what": "value Hydro at Kenya"
+  },
+  {
+   "value": 16.5,
+   "what": "value Wind at Kenya"
+  },
+  {
+   "value": 12.2,
+   "what": "value Oil at Kenya"
+  },
+  {
+   "value": 5.0,
+   "what": "value Hydro at Luxembourg"
+  },
+  {
+   "value": 25.6,
+   "what": "value Wind at Luxembourg"
+  },
+  {
+   "value": 5.8,
+   "what": "value Oil at Luxembourg"
+  },
+  {
+   "value": 0.0,
+   "what": "value Hydro at Netherlands"
+  },
+  {
+   "value": 18.0,
+   "what": "value Wind at Netherlands"
+  },
+  {
+   "value": 4.3,
+   "what": "value Oil at Netherlands"
+  },
+  {
+   "value": 22.066667,
+   "what": "mean Hydro"
+  },
+  {
+   "value": 77.1,
+   "what": "difference Hydro: Afghanistan vs Djibouti"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Djibouti / Afghanistan"
+  },
+  {
+   "value": 50.3,
+   "what": "difference Hydro: Afghanistan vs French Polynesia"
+  },
+  {
+   "value": 2.876866,
+   "what": "ratio Hydro: Afghanistan / French Polynesia"
+  },
+  {
+   "value": 0.347601,
+   "what": "ratio Hydro: French Polynesia / Afghanistan"
+  },
+  {
+   "value": 53.6,
+   "what": "difference Hydro: Afghanistan vs Kenya"
+  },
+  {
+   "value": 3.280851,
+   "what": "ratio Hydro: Afghanistan / Kenya"
+  },
+  {
+   "value": 0.304799,
+   "what": "ratio Hydro: Kenya / Afghanistan"
+  },
+  {
+   "value": 72.1,
+   "what": "difference Hydro: Afghanistan vs Luxembourg"
+  },
+  {
+   "value": 15.42,
+   "what": "ratio Hydro: Afghanistan / Luxembourg"
+  },
+  {
+   "value": 0.064851,
+   "what": "ratio Hydro: Luxembourg / Afghanistan"
+  },
+  {
+   "value": 77.1,
+   "what": "difference Hydro: Afghanistan vs Netherlands"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Netherlands / Afghanistan"
+  },
+  {
+   "value": 26.8,
+   "what": "difference Hydro: Djibouti vs French Polynesia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Djibouti / French Polynesia"
+  },
+  {
+   "value": 23.5,
+   "what": "difference Hydro: Djibouti vs Kenya"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Djibouti / Kenya"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Hydro: Djibouti vs Luxembourg"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Djibouti / Luxembourg"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Hydro: Djibouti vs Netherlands"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Hydro: French Polynesia vs Kenya"
+  },
+  {
+   "value": 1.140426,
+   "what": "ratio Hydro: French Polynesia / Kenya"
+  },
+  {
+   "value": 0.876866,
+   "what": "ratio Hydro: Kenya / French Polynesia"
+  },
+  {
+   "value": 21.8,
+   "what": "difference Hydro: French Polynesia vs Luxembourg"
+  },
+  {
+   "value": 5.36,
+   "what": "ratio Hydro: French Polynesia / Luxembourg"
+  },
+  {
+   "value": 0.186567,
+   "what": "ratio Hydro: Luxembourg / French Polynesia"
+  },
+  {
+   "value": 26.8,
+   "what": "difference Hydro: French Polynesia vs Netherlands"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Netherlands / French Polynesia"
+  },
+  {
+   "value": 18.5,
+   "what": "difference Hydro: Kenya vs Luxembourg"
+  },
+  {
+   "value": 4.7,
+   "what": "ratio Hydro: Kenya / Luxembourg"
+  },
+  {
+   "value": 0.212766,
+   "what": "ratio Hydro: Luxembourg / Kenya"
+  },
+  {
+   "value": 23.5,
+   "what": "difference Hydro: Kenya vs Netherlands"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Netherlands / Kenya"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Hydro: Luxembourg vs Netherlands"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Netherlands / Luxembourg"
+  },
+  {
+   "value": 15.85,
+   "what": "mean Wind"
+  },
+  {
+   "value": 35.0,
+   "what": "difference Wind: Afghanistan vs Djibouti"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Afghanistan / Djibouti"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Afghanistan vs French Polynesia"
+  },
+  {
+   "value": 16.5,
+   "what": "difference Wind: Afghanistan vs Kenya"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Afghanistan / Kenya"
+  },
+  {
+   "value": 25.6,
+   "what": "difference Wind: Afghanistan vs Luxembourg"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Afghanistan / Luxembourg"
+  },
+  {
+   "value": 18.0,
+   "what": "difference Wind: Afghanistan vs Netherlands"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Afghanistan / Netherlands"
+  },
+  {
+   "value": 35.0,
+   "what": "difference Wind: Djibouti vs French Polynesia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: French Polynesia / Djibouti"
+  },
+  {
+   "value": 18.5,
+   "what": "difference Wind: Djibouti vs Kenya"
+  },
+  {
+   "value": 2.121212,
+   "what": "ratio Wind: Djibouti / Kenya"
+  },
+  {
+   "value": 0.471429,
+   "what": "ratio Wind: Kenya / Djibouti"
+  },
+  {
+   "value": 9.4,
+   "what": "difference Wind: Djibouti vs Luxembourg"
+  },
+  {
+   "value": 1.367188,
+   "what": "ratio Wind: Djibouti / Luxembourg"
+  },
+  {
+   "value": 0.731429,
+   "what": "ratio Wind: Luxembourg / Djibouti"
+  },
+  {
+   "value": 17.0,
+   "what": "difference Wind: Djibouti vs Netherlands"
+  },
+  {
+   "value": 1.944444,
+   "what": "ratio Wind: Djibouti / Netherlands"
+  },
+  {
+   "value": 0.514286,
+   "what": "ratio Wind: Netherlands / Djibouti"
+  },
+  {
+   "value": 16.5,
+   "what": "difference Wind: French Polynesia vs Kenya"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: French Polynesia / Kenya"
+  },
+  {
+   "value": 25.6,
+   "what": "difference Wind: French Polynesia vs Luxembourg"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: French Polynesia / Luxembourg"
+  },
+  {
+   "value": 18.0,
+   "what": "difference Wind: French Polynesia vs Netherlands"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: French Polynesia / Netherlands"
+  },
+  {
+   "value": 9.1,
+   "what": "difference Wind: Kenya vs Luxembourg"
+  },
+  {
+   "value": 0.644531,
+   "what": "ratio Wind: Kenya / Luxembourg"
+  },
+  {
+   "value": 1.551515,
+   "what": "ratio Wind: Luxembourg / Kenya"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Wind: Kenya vs Netherlands"
+  },
+  {
+   "value": 0.916667,
+   "what": "ratio Wind: Kenya / Netherlands"
+  },
+  {
+   "value": 1.090909,
+   "what": "ratio Wind: Netherlands / Kenya"
+  },
+  {
+   "value": 7.6,
+   "what": "difference Wind: Luxembourg vs Netherlands"
+  },
+  {
+   "value": 1.422222,
+   "what": "ratio Wind: Luxembourg / Netherlands"
+  },
+  {
+   "value": 0.703125,
+   "what": "ratio Wind: Netherlands / Luxembourg"
+  },
+  {
+   "value": 27.316667,
+   "what": "mean Oil"
+  },
+  {
+   "value": 54.6,
+   "what": "difference Oil: Afghanistan vs Djibouti"
+  },
+  {
+   "value": 0.16,
+   "what": "ratio Oil: Afghanistan / Djibouti"
+  },
+  {
+   "value": 6.25,
+   "what": "ratio Oil: Djibouti / Afghanistan"
+  },
+  {
+   "value": 55.8,
+   "what": "difference Oil: Afghanistan vs French Polynesia"
+  },
+  {
+   "value": 0.1571,
+   "what": "ratio Oil: Afghanistan / French Polynesia"
+  },
+  {
+   "value": 6.365385,
+   "what": "ratio Oil: French Polynesia / Afghanistan"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Oil: Afghanistan vs Kenya"
+  },
+  {
+   "value": 0.852459,
+   "what": "ratio Oil: Afghanistan / Kenya"
+  },
+  {
+   "value": 1.173077,
+   "what": "ratio Oil: Kenya / Afghanistan"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Oil: Afghanistan vs Luxembourg"
+  },
+  {
+   "value": 1.793103,
+   "what": "ratio Oil: Afghanistan / Luxembourg"
+  },
+  {
+   "value": 0.557692,
+   "what": "ratio Oil: Luxembourg / Afghanistan"
+  },
+  {
+   "value": 6.1,
+   "what": "difference Oil: Afghanistan vs Netherlands"
+  },
+  {
+   "value": 2.418605,
+   "what": "ratio Oil: Afghanistan / Netherlands"
+  },
+  {
+   "value": 0.413462,
+   "what": "ratio Oil: Netherlands / Afghanistan"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Oil: Djibouti vs French Polynesia"
+  },
+  {
+   "value": 0.981873,
+   "what": "ratio Oil: Djibouti / French Polynesia"
+  },
+  {
+   "value": 1.018462,
+   "what": "ratio Oil: French Polynesia / Djibouti"
+  },
+  {
+   "value": 52.8,
+   "what": "difference Oil: Djibouti vs Kenya"
+  },
+  {
+   "value": 5.327869,
+   "what": "ratio Oil: Djibouti / Kenya"
+  },
+  {
+   "value": 0.187692,
+   "what": "ratio Oil: Kenya / Djibouti"
+  },
+  {
+   "value": 59.2,
+   "what": "difference Oil: Djibouti vs Luxembourg"
+  },
+  {
+   "value": 11.206897,
+   "what": "ratio Oil: Djibouti / Luxembourg"
+  },
+  {
+   "value": 0.089231,
+   "what": "ratio Oil: Luxembourg / Djibouti"
+  },
+  {
+   "value": 60.7,
+   "what": "difference Oil: Djibouti vs Netherlands"
+  },
+  {
+   "value": 15.116279,
+   "what": "ratio Oil: Djibouti / Netherlands"
+  },
+  {
+   "value": 0.066154,
+   "what": "ratio Oil: Netherlands / Djibouti"
+  },
+  {
+   "value": 54.0,
+   "what": "difference Oil: French Polynesia vs Kenya"
+  },
+  {
+   "value": 5.42623,
+   "what": "ratio Oil: French Polynesia / Kenya"
+  },
+  {
+   "value": 0.18429,
+   "what": "ratio Oil: Kenya / French Polynesia"
+  },
+  {
+   "value": 60.4,
+   "what": "difference Oil: French Polynesia vs Luxembourg"
+  },
+  {
+   "value": 11.413793,
+   "what": "ratio Oil: French Polynesia / Luxembourg"
+  },
+  {
+   "value": 0.087613,
+   "what": "ratio Oil: Luxembourg / French Polynesia"
+  },
+  {
+   "value": 61.9,
+   "what": "difference Oil: French Polynesia vs Netherlands"
+  },
+  {
+   "value": 15.395349,
+   "what": "ratio Oil: French Polynesia / Netherlands"
+  },
+  {
+   "value": 0.064955,
+   "what": "ratio Oil: Netherlands / French Polynesia"
+  },
+  {
+   "value": 6.4,
+   "what": "difference Oil: Kenya vs Luxembourg"
+  },
+  {
+   "value": 2.103448,
+   "what": "ratio Oil: Kenya / Luxembourg"
+  },
+  {
+   "value": 0.47541,
+   "what": "ratio Oil: Luxembourg / Kenya"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Oil: Kenya vs Netherlands"
+  },
+  {
+   "value": 2.837209,
+   "what": "ratio Oil: Kenya / Netherlands"
+  },
+  {
+   "value": 0.352459,
+   "what": "ratio Oil: Netherlands / Kenya"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Oil: Luxembourg vs Netherlands"
+  },
+  {
+   "value": 1.348837,
+   "what": "ratio Oil: Luxembourg / Netherlands"
+  },
+  {
+   "value": 0.741379,
+   "what": "ratio Oil: Netherlands / Luxembourg"
+  },
+  {
+   "value": 87.5,
+   "what": "total at Afghanistan"
+  },
+  {
+   "value": 77.1,
+   "what": "difference at Afghanistan: Hydro vs Wind"
+  },
+  {
+   "value": 66.7,
+   "what": "difference at Afghanistan: Hydro vs Oil"
+  },
+  {
+   "value": 10.4,
+   "what": "difference at Afghanistan: Wind vs Oil"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Djibouti"
+  },
+  {
+   "value": 35.0,
+   "what": "difference at Djibouti: Hydro vs Wind"
+  },
+  {
+   "value": 65.0,
+   "what": "difference at Djibouti: Hydro vs Oil"
+  },
+  {
+   "value": 30.0,
+   "what": "difference at Djibouti: Wind vs Oil"
+  },
+  {
+   "value": 93.0,
+   "what": "total at French Polynesia"
+  },
+  {
+   "value": 26.8,
+   "what": "difference at French Polynesia: Hydro vs Wind"
+  },
+  {
+   "value": 39.4,
+   "what": "difference at French Polynesia: Hydro vs Oil"
+  },
+  {
+   "value": 66.2,
+   "what": "difference at French Polynesia: Wind vs Oil"
+  },
+  {
+   "value": 52.2,
+   "what": "total at Kenya"
+  },
+  {
+   "value": 7.0,
+   "what": "difference at Kenya: Hydro vs Wind"
+  },
+  {
+   "value": 11.3,
+   "what": "difference at Kenya: Hydro vs Oil"
+  },
+  {
+   "value": 4.3,
+   "what": "difference at Kenya: Wind vs Oil"
+  },
+  {
+   "value": 36.4,
+   "what": "total at Luxembourg"
+  },
+  {
+   "value": 20.6,
+   "what": "difference at Luxembourg: Hydro vs Wind"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at Luxembourg: Hydro vs Oil"
+  },
+  {
+   "value": 19.8,
+   "what": "difference at Luxembourg: Wind vs Oil"
+  },
+  {
+   "value": 22.3,
+   "what": "total at Netherlands"
+  },
+  {
+   "value": 18.0,
+   "what": "difference at Netherlands: Hydro vs Wind"
+  },
+  {
+   "value": 4.3,
+   "what": "difference at Netherlands: Hydro vs Oil"
+  },
+  {
+   "value": 13.7,
+   "what": "difference at Netherlands: Wind vs Oil"
+  },
+  {
+   "value": 7.0,
+   "what": "difference in total: Djibouti vs French Polynesia"
+  },
+  {
+   "value": 12.5,
+   "what": "difference in total: Djibouti vs Afghanistan"
+  },
+  {
+   "value": 47.8,
+   "what": "difference in total: Djibouti vs Kenya"
+  },
+  {
+   "value": 63.6,
+   "what": "difference in total: Djibouti vs Luxembourg"
+  },
+  {
+   "value": 77.7,
+   "what": "difference in total: Djibouti vs Netherlands"
+  },
+  {
+   "value": 5.5,
+   "what": "difference in total: French Polynesia vs Afghanistan"
+  },
+  {
+   "value": 40.8,
+   "what": "difference in total: French Polynesia vs Kenya"
+  },
+  {
+   "value": 56.6,
+   "what": "difference in total: French Polynesia vs Luxembourg"
+  },
+  {
+   "value": 70.7,
+   "what": "difference in total: French Polynesia vs Netherlands"
+  },
+  {
+   "value": 35.3,
+   "what": "difference in total: Afghanistan vs Kenya"
+  },
+  {
+   "value": 51.1,
+   "what": "difference in total: Afghanistan vs Luxembourg"
+  },
+  {
+   "value": 65.2,
+   "what": "difference in total: Afghanistan vs Netherlands"
+  },
+  {
+   "value": 15.8,
+   "what": "difference in total: Kenya vs Luxembourg"
+  },
+  {
+   "value": 29.9,
+   "what": "difference in total: Kenya vs Netherlands"
+  },
+  {
+   "value": 14.1,
+   "what": "difference in total: Luxembourg vs Netherlands"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Afghanistan",
+   "Djibouti",
+   "French Polynesia",
+   "Kenya",
+   "Luxembourg",
+   "Netherlands"
+  ],
+  "series": [
+   "Hydro",
+   "Wind",
+   "Oil"
+  ]
+ }
+}

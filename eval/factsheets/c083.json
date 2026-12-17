@@ -1,0 +1,830 @@
+{
+ "id": "c083",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "tonnes",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "CO2 emissions per person by country, 1991 to 2011",
+ "x_label": "Country",
+ "y_label": "CO2 emissions per person (tonnes)",
+ "values": [
+  {
+   "x": "Bahamas",
+   "series": "1991",
+   "value": 7.1
+  },
+  {
+   "x": "Bahamas",
+   "series": "2001",
+   "value": 5.9
+  },
+  {
+   "x": "Bahamas",
+   "series": "2011",
+   "value": 5.8
+  },
+  {
+   "x": "Lebanon",
+   "series": "1991",
+   "value": 2.2
+  },
+  {
+   "x": "Lebanon",
+   "series": "2001",
+   "value": 3.7
+  },
+  {
+   "x": "Lebanon",
+   "series": "2011",
+   "value": 4.0
+  },
+  {
+   "x": "Saint Pierre and Miquelon",
+   "series": "1991",
+   "value": 16.0
+  },
+  {
+   "x": "Saint Pierre and Miquelon",
+   "series": "2001",
+   "value": 8.7
+  },
+  {
+   "x": "Saint Pierre and Miquelon",
+   "series": "2011",
+   "value": 10.9
+  },
+  {
+   "x": "Singapore",
+   "series": "1991",
+   "value": 14.8
+  },
+  {
+   "x": "Singapore",
+   "series": "2001",
+   "value": 9.5
+  },
+  {
+   "x": "Singapore",
+   "series": "2011",
+   "value": 9.4
+  }
+ ],
+ "series": {
+  "Bahamas": {
+   "first": {
+    "at": "1991",
+    "value": 7.1
+   },
+   "last": {
+    "at": "2011",
+    "value": 5.8
+   },
+   "change": -1.2999999999999998,
+   "direction": "down",
+   "pct_change": -18.309859154929576,
+   "max": {
+    "at": "1991",
+    "value": 7.1
+   },
+   "min": {
+    "at": "2011",
+    "value": 5.8
+   },
+   "mean": 6.266666666666667,
+   "largest_step": {
+    "from": "1991",
+    "to": "2001",
+    "change": -1.1999999999999993
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "2001",
+     "change": -1.1999999999999993,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2011",
+     "change": -0.10000000000000053,
+     "direction": "down"
+    }
+   ]
+  },
+  "Lebanon": {
+   "first": {
+    "at": "1991",
+    "value": 2.2
+   },
+   "last": {
+    "at": "2011",
+    "value": 4.0
+   },
+   "change": 1.7999999999999998,
+   "direction": "up",
+   "pct_change": 81.8181818181818,
+   "max": {
+    "at": "2011",
+    "value": 4.0
+   },
+   "min": {
+    "at": "1991",
+    "value": 2.2
+   },
+   "mean": 3.3000000000000003,
+   "largest_step": {
+    "from": "1991",
+    "to": "2001",
+    "change": 1.5
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "2001",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2011",
+     "change": 0.2999999999999998,
+     "direction": "up"
+    }
+   ]
+  },
+  "Saint Pierre and Miquelon": {
+   "first": {
+    "at": "1991",
+    "value": 16.0
+   },
+   "last": {
+    "at": "2011",
+    "value": 10.9
+   },
+   "change": -5.1,
+   "direction": "down",
+   "pct_change": -31.874999999999996,
+   "max": {
+    "at": "1991",
+    "value": 16.0
+   },
+   "min": {
+    "at": "2001",
+    "value": 8.7
+   },
+   "mean": 11.866666666666667,
+   "largest_step": {
+    "from": "1991",
+    "to": "2001",
+    "change": -7.300000000000001
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "2001",
+     "change": -7.300000000000001,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2011",
+     "change": 2.200000000000001,
+     "direction": "up"
+    }
+   ]
+  },
+  "Singapore": {
+   "first": {
+    "at": "1991",
+    "value": 14.8
+   },
+   "last": {
+    "at": "2011",
+    "value": 9.4
+   },
+   "change": -5.4,
+   "direction": "down",
+   "pct_change": -36.486486486486484,
+   "max": {
+    "at": "1991",
+    "value": 14.8
+   },
+   "min": {
+    "at": "2011",
+    "value": 9.4
+   },
+   "mean": 11.233333333333334,
+   "largest_step": {
+    "from": "1991",
+    "to": "2001",
+    "change": -5.300000000000001
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "2001",
+     "change": -5.300000000000001,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2011",
+     "change": -0.09999999999999964,
+     "direction": "down"
+    }
+   ]
+  },
+  "1991": {
+   "max": {
+    "at": "Saint Pierre and Miquelon",
+    "value": 16.0
+   },
+   "min": {
+    "at": "Lebanon",
+    "value": 2.2
+   },
+   "mean": 10.025
+  },
+  "2001": {
+   "max": {
+    "at": "Singapore",
+    "value": 9.5
+   },
+   "min": {
+    "at": "Lebanon",
+    "value": 3.7
+   },
+   "mean": 6.95
+  },
+  "2011": {
+   "max": {
+    "at": "Saint Pierre and Miquelon",
+    "value": 10.9
+   },
+   "min": {
+    "at": "Lebanon",
+    "value": 4.0
+   },
+   "mean": 7.525
+  }
+ },
+ "categories": {
+  "Bahamas": {
+   "max": {
+    "series": "1991",
+    "value": 7.1
+   },
+   "min": {
+    "series": "2011",
+    "value": 5.8
+   }
+  },
+  "Lebanon": {
+   "max": {
+    "series": "2011",
+    "value": 4.0
+   },
+   "min": {
+    "series": "1991",
+    "value": 2.2
+   }
+  },
+  "Saint Pierre and Miquelon": {
+   "max": {
+    "series": "1991",
+    "value": 16.0
+   },
+   "min": {
+    "series": "2001",
+    "value": 8.7
+   }
+  },
+  "Singapore": {
+   "max": {
+    "series": "1991",
+    "value": 14.8
+   },
+   "min": {
+    "series": "2011",
+    "value": 9.4
+   }
+  }
+ },
+ "ranks": {
+  "1991": [
+   "Saint Pierre and Miquelon",
+   "Singapore",
+   "Bahamas",
+   "Lebanon"
+  ],
+  "2001": [
+   "Singapore",
+   "Saint Pierre and Miquelon",
+   "Bahamas",
+   "Lebanon"
+  ],
+  "2011": [
+   "Saint Pierre and Miquelon",
+   "Singapore",
+   "Bahamas",
+   "Lebanon"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Saint Pierre and Miquelon",
+   "series": "1991",
+   "value": 16.0
+  },
+  "min": {
+   "x": "Lebanon",
+   "series": "1991",
+   "value": 2.2
+  }
+ },
+ "numbers": [
+  {
+   "value": 7.1,
+   "what": "value 1991 at Bahamas"
+  },
+  {
+   "value": 5.9,
+   "what": "value 2001 at Bahamas"
+  },
+  {
+   "value": 5.8,
+   "what": "value 2011 at Bahamas"
+  },
+  {
+   "value": 2.2,
+   "what": "value 1991 at Lebanon"
+  },
+  {
+   "value": 3.7,
+   "what": "value 2001 at Lebanon"
+  },
+  {
+   "value": 4.0,
+   "what": "value 2011 at Lebanon"
+  },
+  {
+   "value": 16.0,
+   "what": "value 1991 at Saint Pierre and Miquelon"
+  },
+  {
+   "value": 8.7,
+   "what": "value 2001 at Saint Pierre and Miquelon"
+  },
+  {
+   "value": 10.9,
+   "what": "value 2011 at Saint Pierre and Miquelon"
+  },
+  {
+   "value": 14.8,
+   "what": "value 1991 at Singapore"
+  },
+  {
+   "value": 9.5,
+   "what": "value 2001 at Singapore"
+  },
+  {
+   "value": 9.4,
+   "what": "value 2011 at Singapore"
+  },
+  {
+   "value": 1.3,
+   "what": "change Bahamas 1991 to 2011"
+  },
+  {
+   "value": 6.266667,
+   "what": "mean Bahamas"
+  },
+  {
+   "value": 18.309859,
+   "what": "percent change Bahamas"
+  },
+  {
+   "value": 1.2,
+   "what": "change Bahamas 1991 to 2001"
+  },
+  {
+   "value": 16.901408,
+   "what": "percent change Bahamas 1991 to 2001"
+  },
+  {
+   "value": 1.3,
+   "what": "change Bahamas 1991 to 2011"
+  },
+  {
+   "value": 18.309859,
+   "what": "percent change Bahamas 1991 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Bahamas 2001 to 2011"
+  },
+  {
+   "value": 1.694915,
+   "what": "percent change Bahamas 2001 to 2011"
+  },
+  {
+   "value": 1.8,
+   "what": "change Lebanon 1991 to 2011"
+  },
+  {
+   "value": 3.3,
+   "what": "mean Lebanon"
+  },
+  {
+   "value": 81.818182,
+   "what": "percent change Lebanon"
+  },
+  {
+   "value": 1.5,
+   "what": "change Lebanon 1991 to 2001"
+  },
+  {
+   "value": 68.181818,
+   "what": "percent change Lebanon 1991 to 2001"
+  },
+  {
+   "value": 1.8,
+   "what": "change Lebanon 1991 to 2011"
+  },
+  {
+   "value": 81.818182,
+   "what": "percent change Lebanon 1991 to 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "change Lebanon 2001 to 2011"
+  },
+  {
+   "value": 8.108108,
+   "what": "percent change Lebanon 2001 to 2011"
+  },
+  {
+   "value": 5.1,
+   "what": "change Saint Pierre and Miquelon 1991 to 2011"
+  },
+  {
+   "value": 11.866667,
+   "what": "mean Saint Pierre and Miquelon"
+  },
+  {
+   "value": 31.875,
+   "what": "percent change Saint Pierre and Miquelon"
+  },
+  {
+   "value": 7.3,
+   "what": "change Saint Pierre and Miquelon 1991 to 2001"
+  },
+  {
+   "value": 45.625,
+   "what": "percent change Saint Pierre and Miquelon 1991 to 2001"
+  },
+  {
+   "value": 5.1,
+   "what": "change Saint Pierre and Miquelon 1991 to 2011"
+  },
+  {
+   "value": 31.875,
+   "what": "percent change Saint Pierre and Miquelon 1991 to 2011"
+  },
+  {
+   "value": 2.2,
+   "what": "change Saint Pierre and Miquelon 2001 to 2011"
+  },
+  {
+   "value": 25.287356,
+   "what": "percent change Saint Pierre and Miquelon 2001 to 2011"
+  },
+  {
+   "value": 5.4,
+   "what": "change Singapore 1991 to 2011"
+  },
+  {
+   "value": 11.233333,
+   "what": "mean Singapore"
+  },
+  {
+   "value": 36.486486,
+   "what": "percent change Singapore"
+  },
+  {
+   "value": 5.3,
+   "what": "change Singapore 1991 to 2001"
+  },
+  {
+   "value": 35.810811,
+   "what": "percent change Singapore 1991 to 2001"
+  },
+  {
+   "value": 5.4,
+   "what": "change Singapore 1991 to 2011"
+  },
+  {
+   "value": 36.486486,
+   "what": "percent change Singapore 1991 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Singapore 2001 to 2011"
+  },
+  {
+   "value": 1.052632,
+   "what": "percent change Singapore 2001 to 2011"
+  },
+  {
+   "value": 10.025,
+   "what": "mean 1991"
+  },
+  {
+   "value": 4.9,
+   "what": "difference 1991: Bahamas vs Lebanon"
+  },
+  {
+   "value": 3.227273,
+   "what": "ratio 1991: Bahamas / Lebanon"
+  },
+  {
+   "value": 0.309859,
+   "what": "ratio 1991: Lebanon / Bahamas"
+  },
+  {
+   "value": 8.9,
+   "what": "difference 1991: Bahamas vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 0.44375,
+   "what": "ratio 1991: Bahamas / Saint Pierre and Miquelon"
+  },
+  {
+   "value": 2.253521,
+   "what": "ratio 1991: Saint Pierre and Miquelon / Bahamas"
+  },
+  {
+   "value": 7.7,
+   "what": "difference 1991: Bahamas vs Singapore"
+  },
+  {
+   "value": 0.47973,
+   "what": "ratio 1991: Bahamas / Singapore"
+  },
+  {
+   "value": 2.084507,
+   "what": "ratio 1991: Singapore / Bahamas"
+  },
+  {
+   "value": 13.8,
+   "what": "difference 1991: Lebanon vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 0.1375,
+   "what": "ratio 1991: Lebanon / Saint Pierre and Miquelon"
+  },
+  {
+   "value": 7.272727,
+   "what": "ratio 1991: Saint Pierre and Miquelon / Lebanon"
+  },
+  {
+   "value": 12.6,
+   "what": "difference 1991: Lebanon vs Singapore"
+  },
+  {
+   "value": 0.148649,
+   "what": "ratio 1991: Lebanon / Singapore"
+  },
+  {
+   "value": 6.727273,
+   "what": "ratio 1991: Singapore / Lebanon"
+  },
+  {
+   "value": 1.2,
+   "what": "difference 1991: Saint Pierre and Miquelon vs Singapore"
+  },
+  {
+   "value": 1.081081,
+   "what": "ratio 1991: Saint Pierre and Miquelon / Singapore"
+  },
+  {
+   "value": 0.925,
+   "what": "ratio 1991: Singapore / Saint Pierre and Miquelon"
+  },
+  {
+   "value": 6.95,
+   "what": "mean 2001"
+  },
+  {
+   "value": 2.2,
+   "what": "difference 2001: Bahamas vs Lebanon"
+  },
+  {
+   "value": 1.594595,
+   "what": "ratio 2001: Bahamas / Lebanon"
+  },
+  {
+   "value": 0.627119,
+   "what": "ratio 2001: Lebanon / Bahamas"
+  },
+  {
+   "value": 2.8,
+   "what": "difference 2001: Bahamas vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 0.678161,
+   "what": "ratio 2001: Bahamas / Saint Pierre and Miquelon"
+  },
+  {
+   "value": 1.474576,
+   "what": "ratio 2001: Saint Pierre and Miquelon / Bahamas"
+  },
+  {
+   "value": 3.6,
+   "what": "difference 2001: Bahamas vs Singapore"
+  },
+  {
+   "value": 0.621053,
+   "what": "ratio 2001: Bahamas / Singapore"
+  },
+  {
+   "value": 1.610169,
+   "what": "ratio 2001: Singapore / Bahamas"
+  },
+  {
+   "value": 5.0,
+   "what": "difference 2001: Lebanon vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 0.425287,
+   "what": "ratio 2001: Lebanon / Saint Pierre and Miquelon"
+  },
+  {
+   "value": 2.351351,
+   "what": "ratio 2001: Saint Pierre and Miquelon / Lebanon"
+  },
+  {
+   "value": 5.8,
+   "what": "difference 2001: Lebanon vs Singapore"
+  },
+  {
+   "value": 0.389474,
+   "what": "ratio 2001: Lebanon / Singapore"
+  },
+  {
+   "value": 2.567568,
+   "what": "ratio 2001: Singapore / Lebanon"
+  },
+  {
+   "value": 0.8,
+   "what": "difference 2001: Saint Pierre and Miquelon vs Singapore"
+  },
+  {
+   "value": 0.915789,
+   "what": "ratio 2001: Saint Pierre and Miquelon / Singapore"
+  },
+  {
+   "value": 1.091954,
+   "what": "ratio 2001: Singapore / Saint Pierre and Miquelon"
+  },
+  {
+   "value": 7.525,
+   "what": "mean 2011"
+  },
+  {
+   "value": 1.8,
+   "what": "difference 2011: Bahamas vs Lebanon"
+  },
+  {
+   "value": 1.45,
+   "what": "ratio 2011: Bahamas / Lebanon"
+  },
+  {
+   "value": 0.689655,
+   "what": "ratio 2011: Lebanon / Bahamas"
+  },
+  {
+   "value": 5.1,
+   "what": "difference 2011: Bahamas vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 0.53211,
+   "what": "ratio 2011: Bahamas / Saint Pierre and Miquelon"
+  },
+  {
+   "value": 1.87931,
+   "what": "ratio 2011: Saint Pierre and Miquelon / Bahamas"
+  },
+  {
+   "value": 3.6,
+   "what": "difference 2011: Bahamas vs Singapore"
+  },
+  {
+   "value": 0.617021,
+   "what": "ratio 2011: Bahamas / Singapore"
+  },
+  {
+   "value": 1.62069,
+   "what": "ratio 2011: Singapore / Bahamas"
+  },
+  {
+   "value": 6.9,
+   "what": "difference 2011: Lebanon vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 0.366972,
+   "what": "ratio 2011: Lebanon / Saint Pierre and Miquelon"
+  },
+  {
+   "value": 2.725,
+   "what": "ratio 2011: Saint Pierre and Miquelon / Lebanon"
+  },
+  {
+   "value": 5.4,
+   "what": "difference 2011: Lebanon vs Singapore"
+  },
+  {
+   "value": 0.425532,
+   "what": "ratio 2011: Lebanon / Singapore"
+  },
+  {
+   "value": 2.35,
+   "what": "ratio 2011: Singapore / Lebanon"
+  },
+  {
+   "value": 1.5,
+   "what": "difference 2011: Saint Pierre and Miquelon vs Singapore"
+  },
+  {
+   "value": 1.159574,
+   "what": "ratio 2011: Saint Pierre and Miquelon / Singapore"
+  },
+  {
+   "value": 0.862385,
+   "what": "ratio 2011: Singapore / Saint Pierre and Miquelon"
+  },
+  {
+   "value": 1.2,
+   "what": "difference at Bahamas: 1991 vs 2001"
+  },
+  {
+   "value": 1.3,
+   "what": "difference at Bahamas: 1991 vs 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Bahamas: 2001 vs 2011"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at Lebanon: 1991 vs 2001"
+  },
+  {
+   "value": 1.8,
+   "what": "difference at Lebanon: 1991 vs 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at Lebanon: 2001 vs 2011"
+  },
+  {
+   "value": 7.3,
+   "what": "difference at Saint Pierre and Miquelon: 1991 vs 2001"
+  },
+  {
+   "value": 5.1,
+   "what": "difference at Saint Pierre and Miquelon: 1991 vs 2011"
+  },
+  {
+   "value": 2.2,
+   "what": "difference at Saint Pierre and Miquelon: 2001 vs 2011"
+  },
+  {
+   "value": 5.3,
+   "what": "difference at Singapore: 1991 vs 2001"
+  },
+  {
+   "value": 5.4,
+   "what": "difference at Singapore: 1991 vs 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Singapore: 2001 vs 2011"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Bahamas",
+   "Lebanon",
+   "Saint Pierre and Miquelon",
+   "Singapore"
+  ],
+  "series": [
+   "1991",
+   "2001",
+   "2011"
+  ]
+ }
+}

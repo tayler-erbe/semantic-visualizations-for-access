@@ -1,0 +1,562 @@
+{
+ "id": "c089",
+ "type": "horizontal_bar",
+ "complexity": "1",
+ "unit": "million people",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Population by country, 2001",
+ "x_label": "Country",
+ "y_label": "Population (million people)",
+ "values": [
+  {
+   "x": "Guadeloupe",
+   "series": "Population",
+   "value": 0.4
+  },
+  {
+   "x": "Iceland",
+   "series": "Population",
+   "value": 0.3
+  },
+  {
+   "x": "India",
+   "series": "Population",
+   "value": 1077.9
+  },
+  {
+   "x": "Lebanon",
+   "series": "Population",
+   "value": 4.4
+  },
+  {
+   "x": "Sierra Leone",
+   "series": "Population",
+   "value": 4.7
+  },
+  {
+   "x": "Slovakia",
+   "series": "Population",
+   "value": 5.4
+  },
+  {
+   "x": "South Sudan",
+   "series": "Population",
+   "value": 6.3
+  },
+  {
+   "x": "Zambia",
+   "series": "Population",
+   "value": 10.3
+  }
+ ],
+ "series": {
+  "Population": {
+   "max": {
+    "at": "India",
+    "value": 1077.9
+   },
+   "min": {
+    "at": "Iceland",
+    "value": 0.3
+   },
+   "mean": 138.7125
+  }
+ },
+ "categories": {
+  "Guadeloupe": {
+   "max": {
+    "series": "Population",
+    "value": 0.4
+   },
+   "min": {
+    "series": "Population",
+    "value": 0.4
+   }
+  },
+  "Iceland": {
+   "max": {
+    "series": "Population",
+    "value": 0.3
+   },
+   "min": {
+    "series": "Population",
+    "value": 0.3
+   }
+  },
+  "India": {
+   "max": {
+    "series": "Population",
+    "value": 1077.9
+   },
+   "min": {
+    "series": "Population",
+    "value": 1077.9
+   }
+  },
+  "Lebanon": {
+   "max": {
+    "series": "Population",
+    "value": 4.4
+   },
+   "min": {
+    "series": "Population",
+    "value": 4.4
+   }
+  },
+  "Sierra Leone": {
+   "max": {
+    "series": "Population",
+    "value": 4.7
+   },
+   "min": {
+    "series": "Population",
+    "value": 4.7
+   }
+  },
+  "Slovakia": {
+   "max": {
+    "series": "Population",
+    "value": 5.4
+   },
+   "min": {
+    "series": "Population",
+    "value": 5.4
+   }
+  },
+  "South Sudan": {
+   "max": {
+    "series": "Population",
+    "value": 6.3
+   },
+   "min": {
+    "series": "Population",
+    "value": 6.3
+   }
+  },
+  "Zambia": {
+   "max": {
+    "series": "Population",
+    "value": 10.3
+   },
+   "min": {
+    "series": "Population",
+    "value": 10.3
+   }
+  }
+ },
+ "ranks": {
+  "Population": [
+   "India",
+   "Zambia",
+   "South Sudan",
+   "Slovakia",
+   "Sierra Leone",
+   "Lebanon",
+   "Guadeloupe",
+   "Iceland"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "India",
+   "series": "Population",
+   "value": 1077.9
+  },
+  "min": {
+   "x": "Iceland",
+   "series": "Population",
+   "value": 0.3
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.4,
+   "what": "value Population at Guadeloupe"
+  },
+  {
+   "value": 0.3,
+   "what": "value Population at Iceland"
+  },
+  {
+   "value": 1077.9,
+   "what": "value Population at India"
+  },
+  {
+   "value": 4.4,
+   "what": "value Population at Lebanon"
+  },
+  {
+   "value": 4.7,
+   "what": "value Population at Sierra Leone"
+  },
+  {
+   "value": 5.4,
+   "what": "value Population at Slovakia"
+  },
+  {
+   "value": 6.3,
+   "what": "value Population at South Sudan"
+  },
+  {
+   "value": 10.3,
+   "what": "value Population at Zambia"
+  },
+  {
+   "value": 138.7125,
+   "what": "mean Population"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Population: Guadeloupe vs Iceland"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Population: Guadeloupe / Iceland"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Population: Iceland / Guadeloupe"
+  },
+  {
+   "value": 1077.5,
+   "what": "difference Population: Guadeloupe vs India"
+  },
+  {
+   "value": 0.000371,
+   "what": "ratio Population: Guadeloupe / India"
+  },
+  {
+   "value": 2694.75,
+   "what": "ratio Population: India / Guadeloupe"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Population: Guadeloupe vs Lebanon"
+  },
+  {
+   "value": 0.090909,
+   "what": "ratio Population: Guadeloupe / Lebanon"
+  },
+  {
+   "value": 11.0,
+   "what": "ratio Population: Lebanon / Guadeloupe"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Population: Guadeloupe vs Sierra Leone"
+  },
+  {
+   "value": 0.085106,
+   "what": "ratio Population: Guadeloupe / Sierra Leone"
+  },
+  {
+   "value": 11.75,
+   "what": "ratio Population: Sierra Leone / Guadeloupe"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Population: Guadeloupe vs Slovakia"
+  },
+  {
+   "value": 0.074074,
+   "what": "ratio Population: Guadeloupe / Slovakia"
+  },
+  {
+   "value": 13.5,
+   "what": "ratio Population: Slovakia / Guadeloupe"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Population: Guadeloupe vs South Sudan"
+  },
+  {
+   "value": 0.063492,
+   "what": "ratio Population: Guadeloupe / South Sudan"
+  },
+  {
+   "value": 15.75,
+   "what": "ratio Population: South Sudan / Guadeloupe"
+  },
+  {
+   "value": 9.9,
+   "what": "difference Population: Guadeloupe vs Zambia"
+  },
+  {
+   "value": 0.038835,
+   "what": "ratio Population: Guadeloupe / Zambia"
+  },
+  {
+   "value": 25.75,
+   "what": "ratio Population: Zambia / Guadeloupe"
+  },
+  {
+   "value": 1077.6,
+   "what": "difference Population: Iceland vs India"
+  },
+  {
+   "value": 0.000278,
+   "what": "ratio Population: Iceland / India"
+  },
+  {
+   "value": 3593.0,
+   "what": "ratio Population: India / Iceland"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Population: Iceland vs Lebanon"
+  },
+  {
+   "value": 0.068182,
+   "what": "ratio Population: Iceland / Lebanon"
+  },
+  {
+   "value": 14.666667,
+   "what": "ratio Population: Lebanon / Iceland"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Population: Iceland vs Sierra Leone"
+  },
+  {
+   "value": 0.06383,
+   "what": "ratio Population: Iceland / Sierra Leone"
+  },
+  {
+   "value": 15.666667,
+   "what": "ratio Population: Sierra Leone / Iceland"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Population: Iceland vs Slovakia"
+  },
+  {
+   "value": 0.055556,
+   "what": "ratio Population: Iceland / Slovakia"
+  },
+  {
+   "value": 18.0,
+   "what": "ratio Population: Slovakia / Iceland"
+  },
+  {
+   "value": 6.0,
+   "what": "difference Population: Iceland vs South Sudan"
+  },
+  {
+   "value": 0.047619,
+   "what": "ratio Population: Iceland / South Sudan"
+  },
+  {
+   "value": 21.0,
+   "what": "ratio Population: South Sudan / Iceland"
+  },
+  {
+   "value": 10.0,
+   "what": "difference Population: Iceland vs Zambia"
+  },
+  {
+   "value": 0.029126,
+   "what": "ratio Population: Iceland / Zambia"
+  },
+  {
+   "value": 34.333333,
+   "what": "ratio Population: Zambia / Iceland"
+  },
+  {
+   "value": 1073.5,
+   "what": "difference Population: India vs Lebanon"
+  },
+  {
+   "value": 244.977273,
+   "what": "ratio Population: India / Lebanon"
+  },
+  {
+   "value": 0.004082,
+   "what": "ratio Population: Lebanon / India"
+  },
+  {
+   "value": 1073.2,
+   "what": "difference Population: India vs Sierra Leone"
+  },
+  {
+   "value": 229.340426,
+   "what": "ratio Population: India / Sierra Leone"
+  },
+  {
+   "value": 0.00436,
+   "what": "ratio Population: Sierra Leone / India"
+  },
+  {
+   "value": 1072.5,
+   "what": "difference Population: India vs Slovakia"
+  },
+  {
+   "value": 199.611111,
+   "what": "ratio Population: India / Slovakia"
+  },
+  {
+   "value": 0.00501,
+   "what": "ratio Population: Slovakia / India"
+  },
+  {
+   "value": 1071.6,
+   "what": "difference Population: India vs South Sudan"
+  },
+  {
+   "value": 171.095238,
+   "what": "ratio Population: India / South Sudan"
+  },
+  {
+   "value": 0.005845,
+   "what": "ratio Population: South Sudan / India"
+  },
+  {
+   "value": 1067.6,
+   "what": "difference Population: India vs Zambia"
+  },
+  {
+   "value": 104.650485,
+   "what": "ratio Population: India / Zambia"
+  },
+  {
+   "value": 0.009556,
+   "what": "ratio Population: Zambia / India"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Population: Lebanon vs Sierra Leone"
+  },
+  {
+   "value": 0.93617,
+   "what": "ratio Population: Lebanon / Sierra Leone"
+  },
+  {
+   "value": 1.068182,
+   "what": "ratio Population: Sierra Leone / Lebanon"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Population: Lebanon vs Slovakia"
+  },
+  {
+   "value": 0.814815,
+   "what": "ratio Population: Lebanon / Slovakia"
+  },
+  {
+   "value": 1.227273,
+   "what": "ratio Population: Slovakia / Lebanon"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Population: Lebanon vs South Sudan"
+  },
+  {
+   "value": 0.698413,
+   "what": "ratio Population: Lebanon / South Sudan"
+  },
+  {
+   "value": 1.431818,
+   "what": "ratio Population: South Sudan / Lebanon"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Population: Lebanon vs Zambia"
+  },
+  {
+   "value": 0.427184,
+   "what": "ratio Population: Lebanon / Zambia"
+  },
+  {
+   "value": 2.340909,
+   "what": "ratio Population: Zambia / Lebanon"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Population: Sierra Leone vs Slovakia"
+  },
+  {
+   "value": 0.87037,
+   "what": "ratio Population: Sierra Leone / Slovakia"
+  },
+  {
+   "value": 1.148936,
+   "what": "ratio Population: Slovakia / Sierra Leone"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Population: Sierra Leone vs South Sudan"
+  },
+  {
+   "value": 0.746032,
+   "what": "ratio Population: Sierra Leone / South Sudan"
+  },
+  {
+   "value": 1.340426,
+   "what": "ratio Population: South Sudan / Sierra Leone"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Population: Sierra Leone vs Zambia"
+  },
+  {
+   "value": 0.456311,
+   "what": "ratio Population: Sierra Leone / Zambia"
+  },
+  {
+   "value": 2.191489,
+   "what": "ratio Population: Zambia / Sierra Leone"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Population: Slovakia vs South Sudan"
+  },
+  {
+   "value": 0.857143,
+   "what": "ratio Population: Slovakia / South Sudan"
+  },
+  {
+   "value": 1.166667,
+   "what": "ratio Population: South Sudan / Slovakia"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Population: Slovakia vs Zambia"
+  },
+  {
+   "value": 0.524272,
+   "what": "ratio Population: Slovakia / Zambia"
+  },
+  {
+   "value": 1.907407,
+   "what": "ratio Population: Zambia / Slovakia"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Population: South Sudan vs Zambia"
+  },
+  {
+   "value": 0.61165,
+   "what": "ratio Population: South Sudan / Zambia"
+  },
+  {
+   "value": 1.634921,
+   "what": "ratio Population: Zambia / South Sudan"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Guadeloupe",
+   "Iceland",
+   "India",
+   "Lebanon",
+   "Sierra Leone",
+   "Slovakia",
+   "South Sudan",
+   "Zambia"
+  ],
+  "series": [
+   "Population"
+  ]
+ }
+}

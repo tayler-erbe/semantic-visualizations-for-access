@@ -1,0 +1,562 @@
+{
+ "id": "c103",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of people with electricity by country, 2009",
+ "x_label": "Country",
+ "y_label": "Share of people with electricity (%)",
+ "values": [
+  {
+   "x": "Azerbaijan",
+   "series": "Share of people with electricity",
+   "value": 99.9
+  },
+  {
+   "x": "Belarus",
+   "series": "Share of people with electricity",
+   "value": 93.8
+  },
+  {
+   "x": "British Virgin Islands",
+   "series": "Share of people with electricity",
+   "value": 98.3
+  },
+  {
+   "x": "Brunei",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  },
+  {
+   "x": "Chile",
+   "series": "Share of people with electricity",
+   "value": 99.6
+  },
+  {
+   "x": "Kenya",
+   "series": "Share of people with electricity",
+   "value": 23.0
+  },
+  {
+   "x": "Rwanda",
+   "series": "Share of people with electricity",
+   "value": 15.6
+  },
+  {
+   "x": "Switzerland",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  }
+ ],
+ "series": {
+  "Share of people with electricity": {
+   "max": {
+    "at": "Brunei",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Rwanda",
+    "value": 15.6
+   },
+   "mean": 78.775
+  }
+ },
+ "categories": {
+  "Azerbaijan": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 99.9
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 99.9
+   }
+  },
+  "Belarus": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 93.8
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 93.8
+   }
+  },
+  "British Virgin Islands": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 98.3
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 98.3
+   }
+  },
+  "Brunei": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   }
+  },
+  "Chile": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 99.6
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 99.6
+   }
+  },
+  "Kenya": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 23.0
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 23.0
+   }
+  },
+  "Rwanda": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 15.6
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 15.6
+   }
+  },
+  "Switzerland": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   }
+  }
+ },
+ "ranks": {
+  "Share of people with electricity": [
+   "Brunei",
+   "Switzerland",
+   "Azerbaijan",
+   "Chile",
+   "British Virgin Islands",
+   "Belarus",
+   "Kenya",
+   "Rwanda"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Switzerland",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  },
+  "min": {
+   "x": "Rwanda",
+   "series": "Share of people with electricity",
+   "value": 15.6
+  }
+ },
+ "numbers": [
+  {
+   "value": 99.9,
+   "what": "value Share of people with electricity at Azerbaijan"
+  },
+  {
+   "value": 93.8,
+   "what": "value Share of people with electricity at Belarus"
+  },
+  {
+   "value": 98.3,
+   "what": "value Share of people with electricity at British Virgin Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "value Share of people with electricity at Brunei"
+  },
+  {
+   "value": 99.6,
+   "what": "value Share of people with electricity at Chile"
+  },
+  {
+   "value": 23.0,
+   "what": "value Share of people with electricity at Kenya"
+  },
+  {
+   "value": 15.6,
+   "what": "value Share of people with electricity at Rwanda"
+  },
+  {
+   "value": 100.0,
+   "what": "value Share of people with electricity at Switzerland"
+  },
+  {
+   "value": 78.775,
+   "what": "mean Share of people with electricity"
+  },
+  {
+   "value": 6.1,
+   "what": "difference Share of people with electricity: Azerbaijan vs Belarus"
+  },
+  {
+   "value": 1.065032,
+   "what": "ratio Share of people with electricity: Azerbaijan / Belarus"
+  },
+  {
+   "value": 0.938939,
+   "what": "ratio Share of people with electricity: Belarus / Azerbaijan"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Share of people with electricity: Azerbaijan vs British Virgin Islands"
+  },
+  {
+   "value": 1.016277,
+   "what": "ratio Share of people with electricity: Azerbaijan / British Virgin Islands"
+  },
+  {
+   "value": 0.983984,
+   "what": "ratio Share of people with electricity: British Virgin Islands / Azerbaijan"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Share of people with electricity: Azerbaijan vs Brunei"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Share of people with electricity: Azerbaijan / Brunei"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Share of people with electricity: Brunei / Azerbaijan"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Share of people with electricity: Azerbaijan vs Chile"
+  },
+  {
+   "value": 1.003012,
+   "what": "ratio Share of people with electricity: Azerbaijan / Chile"
+  },
+  {
+   "value": 0.996997,
+   "what": "ratio Share of people with electricity: Chile / Azerbaijan"
+  },
+  {
+   "value": 76.9,
+   "what": "difference Share of people with electricity: Azerbaijan vs Kenya"
+  },
+  {
+   "value": 4.343478,
+   "what": "ratio Share of people with electricity: Azerbaijan / Kenya"
+  },
+  {
+   "value": 0.23023,
+   "what": "ratio Share of people with electricity: Kenya / Azerbaijan"
+  },
+  {
+   "value": 84.3,
+   "what": "difference Share of people with electricity: Azerbaijan vs Rwanda"
+  },
+  {
+   "value": 6.403846,
+   "what": "ratio Share of people with electricity: Azerbaijan / Rwanda"
+  },
+  {
+   "value": 0.156156,
+   "what": "ratio Share of people with electricity: Rwanda / Azerbaijan"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Share of people with electricity: Azerbaijan vs Switzerland"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio Share of people with electricity: Azerbaijan / Switzerland"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio Share of people with electricity: Switzerland / Azerbaijan"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Share of people with electricity: Belarus vs British Virgin Islands"
+  },
+  {
+   "value": 0.954222,
+   "what": "ratio Share of people with electricity: Belarus / British Virgin Islands"
+  },
+  {
+   "value": 1.047974,
+   "what": "ratio Share of people with electricity: British Virgin Islands / Belarus"
+  },
+  {
+   "value": 6.2,
+   "what": "difference Share of people with electricity: Belarus vs Brunei"
+  },
+  {
+   "value": 0.938,
+   "what": "ratio Share of people with electricity: Belarus / Brunei"
+  },
+  {
+   "value": 1.066098,
+   "what": "ratio Share of people with electricity: Brunei / Belarus"
+  },
+  {
+   "value": 5.8,
+   "what": "difference Share of people with electricity: Belarus vs Chile"
+  },
+  {
+   "value": 0.941767,
+   "what": "ratio Share of people with electricity: Belarus / Chile"
+  },
+  {
+   "value": 1.061834,
+   "what": "ratio Share of people with electricity: Chile / Belarus"
+  },
+  {
+   "value": 70.8,
+   "what": "difference Share of people with electricity: Belarus vs Kenya"
+  },
+  {
+   "value": 4.078261,
+   "what": "ratio Share of people with electricity: Belarus / Kenya"
+  },
+  {
+   "value": 0.245203,
+   "what": "ratio Share of people with electricity: Kenya / Belarus"
+  },
+  {
+   "value": 78.2,
+   "what": "difference Share of people with electricity: Belarus vs Rwanda"
+  },
+  {
+   "value": 6.012821,
+   "what": "ratio Share of people with electricity: Belarus / Rwanda"
+  },
+  {
+   "value": 0.166311,
+   "what": "ratio Share of people with electricity: Rwanda / Belarus"
+  },
+  {
+   "value": 6.2,
+   "what": "difference Share of people with electricity: Belarus vs Switzerland"
+  },
+  {
+   "value": 0.938,
+   "what": "ratio Share of people with electricity: Belarus / Switzerland"
+  },
+  {
+   "value": 1.066098,
+   "what": "ratio Share of people with electricity: Switzerland / Belarus"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Share of people with electricity: British Virgin Islands vs Brunei"
+  },
+  {
+   "value": 0.983,
+   "what": "ratio Share of people with electricity: British Virgin Islands / Brunei"
+  },
+  {
+   "value": 1.017294,
+   "what": "ratio Share of people with electricity: Brunei / British Virgin Islands"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Share of people with electricity: British Virgin Islands vs Chile"
+  },
+  {
+   "value": 0.986948,
+   "what": "ratio Share of people with electricity: British Virgin Islands / Chile"
+  },
+  {
+   "value": 1.013225,
+   "what": "ratio Share of people with electricity: Chile / British Virgin Islands"
+  },
+  {
+   "value": 75.3,
+   "what": "difference Share of people with electricity: British Virgin Islands vs Kenya"
+  },
+  {
+   "value": 4.273913,
+   "what": "ratio Share of people with electricity: British Virgin Islands / Kenya"
+  },
+  {
+   "value": 0.233978,
+   "what": "ratio Share of people with electricity: Kenya / British Virgin Islands"
+  },
+  {
+   "value": 82.7,
+   "what": "difference Share of people with electricity: British Virgin Islands vs Rwanda"
+  },
+  {
+   "value": 6.301282,
+   "what": "ratio Share of people with electricity: British Virgin Islands / Rwanda"
+  },
+  {
+   "value": 0.158698,
+   "what": "ratio Share of people with electricity: Rwanda / British Virgin Islands"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Share of people with electricity: British Virgin Islands vs Switzerland"
+  },
+  {
+   "value": 0.983,
+   "what": "ratio Share of people with electricity: British Virgin Islands / Switzerland"
+  },
+  {
+   "value": 1.017294,
+   "what": "ratio Share of people with electricity: Switzerland / British Virgin Islands"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Share of people with electricity: Brunei vs Chile"
+  },
+  {
+   "value": 1.004016,
+   "what": "ratio Share of people with electricity: Brunei / Chile"
+  },
+  {
+   "value": 0.996,
+   "what": "ratio Share of people with electricity: Chile / Brunei"
+  },
+  {
+   "value": 77.0,
+   "what": "difference Share of people with electricity: Brunei vs Kenya"
+  },
+  {
+   "value": 4.347826,
+   "what": "ratio Share of people with electricity: Brunei / Kenya"
+  },
+  {
+   "value": 0.23,
+   "what": "ratio Share of people with electricity: Kenya / Brunei"
+  },
+  {
+   "value": 84.4,
+   "what": "difference Share of people with electricity: Brunei vs Rwanda"
+  },
+  {
+   "value": 6.410256,
+   "what": "ratio Share of people with electricity: Brunei / Rwanda"
+  },
+  {
+   "value": 0.156,
+   "what": "ratio Share of people with electricity: Rwanda / Brunei"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people with electricity: Brunei vs Switzerland"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Brunei / Switzerland"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Switzerland / Brunei"
+  },
+  {
+   "value": 76.6,
+   "what": "difference Share of people with electricity: Chile vs Kenya"
+  },
+  {
+   "value": 4.330435,
+   "what": "ratio Share of people with electricity: Chile / Kenya"
+  },
+  {
+   "value": 0.230924,
+   "what": "ratio Share of people with electricity: Kenya / Chile"
+  },
+  {
+   "value": 84.0,
+   "what": "difference Share of people with electricity: Chile vs Rwanda"
+  },
+  {
+   "value": 6.384615,
+   "what": "ratio Share of people with electricity: Chile / Rwanda"
+  },
+  {
+   "value": 0.156627,
+   "what": "ratio Share of people with electricity: Rwanda / Chile"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Share of people with electricity: Chile vs Switzerland"
+  },
+  {
+   "value": 0.996,
+   "what": "ratio Share of people with electricity: Chile / Switzerland"
+  },
+  {
+   "value": 1.004016,
+   "what": "ratio Share of people with electricity: Switzerland / Chile"
+  },
+  {
+   "value": 7.4,
+   "what": "difference Share of people with electricity: Kenya vs Rwanda"
+  },
+  {
+   "value": 1.474359,
+   "what": "ratio Share of people with electricity: Kenya / Rwanda"
+  },
+  {
+   "value": 0.678261,
+   "what": "ratio Share of people with electricity: Rwanda / Kenya"
+  },
+  {
+   "value": 77.0,
+   "what": "difference Share of people with electricity: Kenya vs Switzerland"
+  },
+  {
+   "value": 0.23,
+   "what": "ratio Share of people with electricity: Kenya / Switzerland"
+  },
+  {
+   "value": 4.347826,
+   "what": "ratio Share of people with electricity: Switzerland / Kenya"
+  },
+  {
+   "value": 84.4,
+   "what": "difference Share of people with electricity: Rwanda vs Switzerland"
+  },
+  {
+   "value": 0.156,
+   "what": "ratio Share of people with electricity: Rwanda / Switzerland"
+  },
+  {
+   "value": 6.410256,
+   "what": "ratio Share of people with electricity: Switzerland / Rwanda"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Azerbaijan",
+   "Belarus",
+   "British Virgin Islands",
+   "Brunei",
+   "Chile",
+   "Kenya",
+   "Rwanda",
+   "Switzerland"
+  ],
+  "series": [
+   "Share of people with electricity"
+  ]
+ }
+}

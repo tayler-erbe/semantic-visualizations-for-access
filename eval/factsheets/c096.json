@@ -1,0 +1,364 @@
+{
+ "id": "c096",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "births per woman",
+ "decimals": 2,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Children born per woman by country, 2020",
+ "x_label": "Country",
+ "y_label": "Children born per woman (births per woman)",
+ "values": [
+  {
+   "x": "Bahrain",
+   "series": "Children born per woman",
+   "value": 1.86
+  },
+  {
+   "x": "Eritrea",
+   "series": "Children born per woman",
+   "value": 3.93
+  },
+  {
+   "x": "North Macedonia",
+   "series": "Children born per woman",
+   "value": 1.62
+  },
+  {
+   "x": "Oman",
+   "series": "Children born per woman",
+   "value": 2.64
+  },
+  {
+   "x": "Romania",
+   "series": "Children born per woman",
+   "value": 1.73
+  },
+  {
+   "x": "Wallis and Futuna",
+   "series": "Children born per woman",
+   "value": 1.57
+  }
+ ],
+ "series": {
+  "Children born per woman": {
+   "max": {
+    "at": "Eritrea",
+    "value": 3.93
+   },
+   "min": {
+    "at": "Wallis and Futuna",
+    "value": 1.57
+   },
+   "mean": 2.225
+  }
+ },
+ "categories": {
+  "Bahrain": {
+   "max": {
+    "series": "Children born per woman",
+    "value": 1.86
+   },
+   "min": {
+    "series": "Children born per woman",
+    "value": 1.86
+   }
+  },
+  "Eritrea": {
+   "max": {
+    "series": "Children born per woman",
+    "value": 3.93
+   },
+   "min": {
+    "series": "Children born per woman",
+    "value": 3.93
+   }
+  },
+  "North Macedonia": {
+   "max": {
+    "series": "Children born per woman",
+    "value": 1.62
+   },
+   "min": {
+    "series": "Children born per woman",
+    "value": 1.62
+   }
+  },
+  "Oman": {
+   "max": {
+    "series": "Children born per woman",
+    "value": 2.64
+   },
+   "min": {
+    "series": "Children born per woman",
+    "value": 2.64
+   }
+  },
+  "Romania": {
+   "max": {
+    "series": "Children born per woman",
+    "value": 1.73
+   },
+   "min": {
+    "series": "Children born per woman",
+    "value": 1.73
+   }
+  },
+  "Wallis and Futuna": {
+   "max": {
+    "series": "Children born per woman",
+    "value": 1.57
+   },
+   "min": {
+    "series": "Children born per woman",
+    "value": 1.57
+   }
+  }
+ },
+ "ranks": {
+  "Children born per woman": [
+   "Eritrea",
+   "Oman",
+   "Bahrain",
+   "Romania",
+   "North Macedonia",
+   "Wallis and Futuna"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Eritrea",
+   "series": "Children born per woman",
+   "value": 3.93
+  },
+  "min": {
+   "x": "Wallis and Futuna",
+   "series": "Children born per woman",
+   "value": 1.57
+  }
+ },
+ "numbers": [
+  {
+   "value": 1.86,
+   "what": "value Children born per woman at Bahrain"
+  },
+  {
+   "value": 3.93,
+   "what": "value Children born per woman at Eritrea"
+  },
+  {
+   "value": 1.62,
+   "what": "value Children born per woman at North Macedonia"
+  },
+  {
+   "value": 2.64,
+   "what": "value Children born per woman at Oman"
+  },
+  {
+   "value": 1.73,
+   "what": "value Children born per woman at Romania"
+  },
+  {
+   "value": 1.57,
+   "what": "value Children born per woman at Wallis and Futuna"
+  },
+  {
+   "value": 2.225,
+   "what": "mean Children born per woman"
+  },
+  {
+   "value": 2.07,
+   "what": "difference Children born per woman: Bahrain vs Eritrea"
+  },
+  {
+   "value": 0.473282,
+   "what": "ratio Children born per woman: Bahrain / Eritrea"
+  },
+  {
+   "value": 2.112903,
+   "what": "ratio Children born per woman: Eritrea / Bahrain"
+  },
+  {
+   "value": 0.24,
+   "what": "difference Children born per woman: Bahrain vs North Macedonia"
+  },
+  {
+   "value": 1.148148,
+   "what": "ratio Children born per woman: Bahrain / North Macedonia"
+  },
+  {
+   "value": 0.870968,
+   "what": "ratio Children born per woman: North Macedonia / Bahrain"
+  },
+  {
+   "value": 0.78,
+   "what": "difference Children born per woman: Bahrain vs Oman"
+  },
+  {
+   "value": 0.704545,
+   "what": "ratio Children born per woman: Bahrain / Oman"
+  },
+  {
+   "value": 1.419355,
+   "what": "ratio Children born per woman: Oman / Bahrain"
+  },
+  {
+   "value": 0.13,
+   "what": "difference Children born per woman: Bahrain vs Romania"
+  },
+  {
+   "value": 1.075145,
+   "what": "ratio Children born per woman: Bahrain / Romania"
+  },
+  {
+   "value": 0.930108,
+   "what": "ratio Children born per woman: Romania / Bahrain"
+  },
+  {
+   "value": 0.29,
+   "what": "difference Children born per woman: Bahrain vs Wallis and Futuna"
+  },
+  {
+   "value": 1.184713,
+   "what": "ratio Children born per woman: Bahrain / Wallis and Futuna"
+  },
+  {
+   "value": 0.844086,
+   "what": "ratio Children born per woman: Wallis and Futuna / Bahrain"
+  },
+  {
+   "value": 2.31,
+   "what": "difference Children born per woman: Eritrea vs North Macedonia"
+  },
+  {
+   "value": 2.425926,
+   "what": "ratio Children born per woman: Eritrea / North Macedonia"
+  },
+  {
+   "value": 0.412214,
+   "what": "ratio Children born per woman: North Macedonia / Eritrea"
+  },
+  {
+   "value": 1.29,
+   "what": "difference Children born per woman: Eritrea vs Oman"
+  },
+  {
+   "value": 1.488636,
+   "what": "ratio Children born per woman: Eritrea / Oman"
+  },
+  {
+   "value": 0.671756,
+   "what": "ratio Children born per woman: Oman / Eritrea"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Children born per woman: Eritrea vs Romania"
+  },
+  {
+   "value": 2.271676,
+   "what": "ratio Children born per woman: Eritrea / Romania"
+  },
+  {
+   "value": 0.440204,
+   "what": "ratio Children born per woman: Romania / Eritrea"
+  },
+  {
+   "value": 2.36,
+   "what": "difference Children born per woman: Eritrea vs Wallis and Futuna"
+  },
+  {
+   "value": 2.503185,
+   "what": "ratio Children born per woman: Eritrea / Wallis and Futuna"
+  },
+  {
+   "value": 0.399491,
+   "what": "ratio Children born per woman: Wallis and Futuna / Eritrea"
+  },
+  {
+   "value": 1.02,
+   "what": "difference Children born per woman: North Macedonia vs Oman"
+  },
+  {
+   "value": 0.613636,
+   "what": "ratio Children born per woman: North Macedonia / Oman"
+  },
+  {
+   "value": 1.62963,
+   "what": "ratio Children born per woman: Oman / North Macedonia"
+  },
+  {
+   "value": 0.11,
+   "what": "difference Children born per woman: North Macedonia vs Romania"
+  },
+  {
+   "value": 0.936416,
+   "what": "ratio Children born per woman: North Macedonia / Romania"
+  },
+  {
+   "value": 1.067901,
+   "what": "ratio Children born per woman: Romania / North Macedonia"
+  },
+  {
+   "value": 0.05,
+   "what": "difference Children born per woman: North Macedonia vs Wallis and Futuna"
+  },
+  {
+   "value": 1.031847,
+   "what": "ratio Children born per woman: North Macedonia / Wallis and Futuna"
+  },
+  {
+   "value": 0.969136,
+   "what": "ratio Children born per woman: Wallis and Futuna / North Macedonia"
+  },
+  {
+   "value": 0.91,
+   "what": "difference Children born per woman: Oman vs Romania"
+  },
+  {
+   "value": 1.526012,
+   "what": "ratio Children born per woman: Oman / Romania"
+  },
+  {
+   "value": 0.655303,
+   "what": "ratio Children born per woman: Romania / Oman"
+  },
+  {
+   "value": 1.07,
+   "what": "difference Children born per woman: Oman vs Wallis and Futuna"
+  },
+  {
+   "value": 1.681529,
+   "what": "ratio Children born per woman: Oman / Wallis and Futuna"
+  },
+  {
+   "value": 0.594697,
+   "what": "ratio Children born per woman: Wallis and Futuna / Oman"
+  },
+  {
+   "value": 0.16,
+   "what": "difference Children born per woman: Romania vs Wallis and Futuna"
+  },
+  {
+   "value": 1.101911,
+   "what": "ratio Children born per woman: Romania / Wallis and Futuna"
+  },
+  {
+   "value": 0.907514,
+   "what": "ratio Children born per woman: Wallis and Futuna / Romania"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Bahrain",
+   "Eritrea",
+   "North Macedonia",
+   "Oman",
+   "Romania",
+   "Wallis and Futuna"
+  ],
+  "series": [
+   "Children born per woman"
+  ]
+ }
+}

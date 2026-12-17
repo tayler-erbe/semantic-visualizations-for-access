@@ -1,0 +1,808 @@
+{
+ "id": "c093",
+ "type": "horizontal_bar",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of people using the internet by country, 2013",
+ "x_label": "Country",
+ "y_label": "Share of people using the internet (%)",
+ "values": [
+  {
+   "x": "Armenia",
+   "series": "Share of people using the internet",
+   "value": 41.9
+  },
+  {
+   "x": "Aruba",
+   "series": "Share of people using the internet",
+   "value": 78.9
+  },
+  {
+   "x": "Barbados",
+   "series": "Share of people using the internet",
+   "value": 71.8
+  },
+  {
+   "x": "Central African Republic",
+   "series": "Share of people using the internet",
+   "value": 2.5
+  },
+  {
+   "x": "Cuba",
+   "series": "Share of people using the internet",
+   "value": 27.9
+  },
+  {
+   "x": "Democratic Republic of Congo",
+   "series": "Share of people using the internet",
+   "value": 2.2
+  },
+  {
+   "x": "Dominica",
+   "series": "Share of people using the internet",
+   "value": 51.0
+  },
+  {
+   "x": "Kenya",
+   "series": "Share of people using the internet",
+   "value": 13.0
+  },
+  {
+   "x": "Libya",
+   "series": "Share of people using the internet",
+   "value": 16.5
+  },
+  {
+   "x": "United Arab Emirates",
+   "series": "Share of people using the internet",
+   "value": 88.0
+  }
+ ],
+ "series": {
+  "Share of people using the internet": {
+   "max": {
+    "at": "United Arab Emirates",
+    "value": 88.0
+   },
+   "min": {
+    "at": "Democratic Republic of Congo",
+    "value": 2.2
+   },
+   "mean": 39.37
+  }
+ },
+ "categories": {
+  "Armenia": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 41.9
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 41.9
+   }
+  },
+  "Aruba": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 78.9
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 78.9
+   }
+  },
+  "Barbados": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 71.8
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 71.8
+   }
+  },
+  "Central African Republic": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 2.5
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 2.5
+   }
+  },
+  "Cuba": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 27.9
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 27.9
+   }
+  },
+  "Democratic Republic of Congo": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 2.2
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 2.2
+   }
+  },
+  "Dominica": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 51.0
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 51.0
+   }
+  },
+  "Kenya": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 13.0
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 13.0
+   }
+  },
+  "Libya": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 16.5
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 16.5
+   }
+  },
+  "United Arab Emirates": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 88.0
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 88.0
+   }
+  }
+ },
+ "ranks": {
+  "Share of people using the internet": [
+   "United Arab Emirates",
+   "Aruba",
+   "Barbados",
+   "Dominica",
+   "Armenia",
+   "Cuba",
+   "Libya",
+   "Kenya",
+   "Central African Republic",
+   "Democratic Republic of Congo"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "United Arab Emirates",
+   "series": "Share of people using the internet",
+   "value": 88.0
+  },
+  "min": {
+   "x": "Democratic Republic of Congo",
+   "series": "Share of people using the internet",
+   "value": 2.2
+  }
+ },
+ "numbers": [
+  {
+   "value": 41.9,
+   "what": "value Share of people using the internet at Armenia"
+  },
+  {
+   "value": 78.9,
+   "what": "value Share of people using the internet at Aruba"
+  },
+  {
+   "value": 71.8,
+   "what": "value Share of people using the internet at Barbados"
+  },
+  {
+   "value": 2.5,
+   "what": "value Share of people using the internet at Central African Republic"
+  },
+  {
+   "value": 27.9,
+   "what": "value Share of people using the internet at Cuba"
+  },
+  {
+   "value": 2.2,
+   "what": "value Share of people using the internet at Democratic Republic of Congo"
+  },
+  {
+   "value": 51.0,
+   "what": "value Share of people using the internet at Dominica"
+  },
+  {
+   "value": 13.0,
+   "what": "value Share of people using the internet at Kenya"
+  },
+  {
+   "value": 16.5,
+   "what": "value Share of people using the internet at Libya"
+  },
+  {
+   "value": 88.0,
+   "what": "value Share of people using the internet at United Arab Emirates"
+  },
+  {
+   "value": 39.37,
+   "what": "mean Share of people using the internet"
+  },
+  {
+   "value": 37.0,
+   "what": "difference Share of people using the internet: Armenia vs Aruba"
+  },
+  {
+   "value": 0.531052,
+   "what": "ratio Share of people using the internet: Armenia / Aruba"
+  },
+  {
+   "value": 1.883055,
+   "what": "ratio Share of people using the internet: Aruba / Armenia"
+  },
+  {
+   "value": 29.9,
+   "what": "difference Share of people using the internet: Armenia vs Barbados"
+  },
+  {
+   "value": 0.583565,
+   "what": "ratio Share of people using the internet: Armenia / Barbados"
+  },
+  {
+   "value": 1.713604,
+   "what": "ratio Share of people using the internet: Barbados / Armenia"
+  },
+  {
+   "value": 39.4,
+   "what": "difference Share of people using the internet: Armenia vs Central African Republic"
+  },
+  {
+   "value": 16.76,
+   "what": "ratio Share of people using the internet: Armenia / Central African Republic"
+  },
+  {
+   "value": 0.059666,
+   "what": "ratio Share of people using the internet: Central African Republic / Armenia"
+  },
+  {
+   "value": 14.0,
+   "what": "difference Share of people using the internet: Armenia vs Cuba"
+  },
+  {
+   "value": 1.501792,
+   "what": "ratio Share of people using the internet: Armenia / Cuba"
+  },
+  {
+   "value": 0.665871,
+   "what": "ratio Share of people using the internet: Cuba / Armenia"
+  },
+  {
+   "value": 39.7,
+   "what": "difference Share of people using the internet: Armenia vs Democratic Republic of Congo"
+  },
+  {
+   "value": 19.045455,
+   "what": "ratio Share of people using the internet: Armenia / Democratic Republic of Congo"
+  },
+  {
+   "value": 0.052506,
+   "what": "ratio Share of people using the internet: Democratic Republic of Congo / Armenia"
+  },
+  {
+   "value": 9.1,
+   "what": "difference Share of people using the internet: Armenia vs Dominica"
+  },
+  {
+   "value": 0.821569,
+   "what": "ratio Share of people using the internet: Armenia / Dominica"
+  },
+  {
+   "value": 1.217184,
+   "what": "ratio Share of people using the internet: Dominica / Armenia"
+  },
+  {
+   "value": 28.9,
+   "what": "difference Share of people using the internet: Armenia vs Kenya"
+  },
+  {
+   "value": 3.223077,
+   "what": "ratio Share of people using the internet: Armenia / Kenya"
+  },
+  {
+   "value": 0.310263,
+   "what": "ratio Share of people using the internet: Kenya / Armenia"
+  },
+  {
+   "value": 25.4,
+   "what": "difference Share of people using the internet: Armenia vs Libya"
+  },
+  {
+   "value": 2.539394,
+   "what": "ratio Share of people using the internet: Armenia / Libya"
+  },
+  {
+   "value": 0.393795,
+   "what": "ratio Share of people using the internet: Libya / Armenia"
+  },
+  {
+   "value": 46.1,
+   "what": "difference Share of people using the internet: Armenia vs United Arab Emirates"
+  },
+  {
+   "value": 0.476136,
+   "what": "ratio Share of people using the internet: Armenia / United Arab Emirates"
+  },
+  {
+   "value": 2.100239,
+   "what": "ratio Share of people using the internet: United Arab Emirates / Armenia"
+  },
+  {
+   "value": 7.1,
+   "what": "difference Share of people using the internet: Aruba vs Barbados"
+  },
+  {
+   "value": 1.098886,
+   "what": "ratio Share of people using the internet: Aruba / Barbados"
+  },
+  {
+   "value": 0.910013,
+   "what": "ratio Share of people using the internet: Barbados / Aruba"
+  },
+  {
+   "value": 76.4,
+   "what": "difference Share of people using the internet: Aruba vs Central African Republic"
+  },
+  {
+   "value": 31.56,
+   "what": "ratio Share of people using the internet: Aruba / Central African Republic"
+  },
+  {
+   "value": 0.031686,
+   "what": "ratio Share of people using the internet: Central African Republic / Aruba"
+  },
+  {
+   "value": 51.0,
+   "what": "difference Share of people using the internet: Aruba vs Cuba"
+  },
+  {
+   "value": 2.827957,
+   "what": "ratio Share of people using the internet: Aruba / Cuba"
+  },
+  {
+   "value": 0.353612,
+   "what": "ratio Share of people using the internet: Cuba / Aruba"
+  },
+  {
+   "value": 76.7,
+   "what": "difference Share of people using the internet: Aruba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 35.863636,
+   "what": "ratio Share of people using the internet: Aruba / Democratic Republic of Congo"
+  },
+  {
+   "value": 0.027883,
+   "what": "ratio Share of people using the internet: Democratic Republic of Congo / Aruba"
+  },
+  {
+   "value": 27.9,
+   "what": "difference Share of people using the internet: Aruba vs Dominica"
+  },
+  {
+   "value": 1.547059,
+   "what": "ratio Share of people using the internet: Aruba / Dominica"
+  },
+  {
+   "value": 0.646388,
+   "what": "ratio Share of people using the internet: Dominica / Aruba"
+  },
+  {
+   "value": 65.9,
+   "what": "difference Share of people using the internet: Aruba vs Kenya"
+  },
+  {
+   "value": 6.069231,
+   "what": "ratio Share of people using the internet: Aruba / Kenya"
+  },
+  {
+   "value": 0.164766,
+   "what": "ratio Share of people using the internet: Kenya / Aruba"
+  },
+  {
+   "value": 62.4,
+   "what": "difference Share of people using the internet: Aruba vs Libya"
+  },
+  {
+   "value": 4.781818,
+   "what": "ratio Share of people using the internet: Aruba / Libya"
+  },
+  {
+   "value": 0.209125,
+   "what": "ratio Share of people using the internet: Libya / Aruba"
+  },
+  {
+   "value": 9.1,
+   "what": "difference Share of people using the internet: Aruba vs United Arab Emirates"
+  },
+  {
+   "value": 0.896591,
+   "what": "ratio Share of people using the internet: Aruba / United Arab Emirates"
+  },
+  {
+   "value": 1.115336,
+   "what": "ratio Share of people using the internet: United Arab Emirates / Aruba"
+  },
+  {
+   "value": 69.3,
+   "what": "difference Share of people using the internet: Barbados vs Central African Republic"
+  },
+  {
+   "value": 28.72,
+   "what": "ratio Share of people using the internet: Barbados / Central African Republic"
+  },
+  {
+   "value": 0.034819,
+   "what": "ratio Share of people using the internet: Central African Republic / Barbados"
+  },
+  {
+   "value": 43.9,
+   "what": "difference Share of people using the internet: Barbados vs Cuba"
+  },
+  {
+   "value": 2.573477,
+   "what": "ratio Share of people using the internet: Barbados / Cuba"
+  },
+  {
+   "value": 0.388579,
+   "what": "ratio Share of people using the internet: Cuba / Barbados"
+  },
+  {
+   "value": 69.6,
+   "what": "difference Share of people using the internet: Barbados vs Democratic Republic of Congo"
+  },
+  {
+   "value": 32.636364,
+   "what": "ratio Share of people using the internet: Barbados / Democratic Republic of Congo"
+  },
+  {
+   "value": 0.030641,
+   "what": "ratio Share of people using the internet: Democratic Republic of Congo / Barbados"
+  },
+  {
+   "value": 20.8,
+   "what": "difference Share of people using the internet: Barbados vs Dominica"
+  },
+  {
+   "value": 1.407843,
+   "what": "ratio Share of people using the internet: Barbados / Dominica"
+  },
+  {
+   "value": 0.710306,
+   "what": "ratio Share of people using the internet: Dominica / Barbados"
+  },
+  {
+   "value": 58.8,
+   "what": "difference Share of people using the internet: Barbados vs Kenya"
+  },
+  {
+   "value": 5.523077,
+   "what": "ratio Share of people using the internet: Barbados / Kenya"
+  },
+  {
+   "value": 0.181058,
+   "what": "ratio Share of people using the internet: Kenya / Barbados"
+  },
+  {
+   "value": 55.3,
+   "what": "difference Share of people using the internet: Barbados vs Libya"
+  },
+  {
+   "value": 4.351515,
+   "what": "ratio Share of people using the internet: Barbados / Libya"
+  },
+  {
+   "value": 0.229805,
+   "what": "ratio Share of people using the internet: Libya / Barbados"
+  },
+  {
+   "value": 16.2,
+   "what": "difference Share of people using the internet: Barbados vs United Arab Emirates"
+  },
+  {
+   "value": 0.815909,
+   "what": "ratio Share of people using the internet: Barbados / United Arab Emirates"
+  },
+  {
+   "value": 1.225627,
+   "what": "ratio Share of people using the internet: United Arab Emirates / Barbados"
+  },
+  {
+   "value": 25.4,
+   "what": "difference Share of people using the internet: Central African Republic vs Cuba"
+  },
+  {
+   "value": 0.089606,
+   "what": "ratio Share of people using the internet: Central African Republic / Cuba"
+  },
+  {
+   "value": 11.16,
+   "what": "ratio Share of people using the internet: Cuba / Central African Republic"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Share of people using the internet: Central African Republic vs Democratic Republic of Congo"
+  },
+  {
+   "value": 1.136364,
+   "what": "ratio Share of people using the internet: Central African Republic / Democratic Republic of Congo"
+  },
+  {
+   "value": 0.88,
+   "what": "ratio Share of people using the internet: Democratic Republic of Congo / Central African Republic"
+  },
+  {
+   "value": 48.5,
+   "what": "difference Share of people using the internet: Central African Republic vs Dominica"
+  },
+  {
+   "value": 0.04902,
+   "what": "ratio Share of people using the internet: Central African Republic / Dominica"
+  },
+  {
+   "value": 20.4,
+   "what": "ratio Share of people using the internet: Dominica / Central African Republic"
+  },
+  {
+   "value": 10.5,
+   "what": "difference Share of people using the internet: Central African Republic vs Kenya"
+  },
+  {
+   "value": 0.192308,
+   "what": "ratio Share of people using the internet: Central African Republic / Kenya"
+  },
+  {
+   "value": 5.2,
+   "what": "ratio Share of people using the internet: Kenya / Central African Republic"
+  },
+  {
+   "value": 14.0,
+   "what": "difference Share of people using the internet: Central African Republic vs Libya"
+  },
+  {
+   "value": 0.151515,
+   "what": "ratio Share of people using the internet: Central African Republic / Libya"
+  },
+  {
+   "value": 6.6,
+   "what": "ratio Share of people using the internet: Libya / Central African Republic"
+  },
+  {
+   "value": 85.5,
+   "what": "difference Share of people using the internet: Central African Republic vs United Arab Emirates"
+  },
+  {
+   "value": 0.028409,
+   "what": "ratio Share of people using the internet: Central African Republic / United Arab Emirates"
+  },
+  {
+   "value": 35.2,
+   "what": "ratio Share of people using the internet: United Arab Emirates / Central African Republic"
+  },
+  {
+   "value": 25.7,
+   "what": "difference Share of people using the internet: Cuba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 12.681818,
+   "what": "ratio Share of people using the internet: Cuba / Democratic Republic of Congo"
+  },
+  {
+   "value": 0.078853,
+   "what": "ratio Share of people using the internet: Democratic Republic of Congo / Cuba"
+  },
+  {
+   "value": 23.1,
+   "what": "difference Share of people using the internet: Cuba vs Dominica"
+  },
+  {
+   "value": 0.547059,
+   "what": "ratio Share of people using the internet: Cuba / Dominica"
+  },
+  {
+   "value": 1.827957,
+   "what": "ratio Share of people using the internet: Dominica / Cuba"
+  },
+  {
+   "value": 14.9,
+   "what": "difference Share of people using the internet: Cuba vs Kenya"
+  },
+  {
+   "value": 2.146154,
+   "what": "ratio Share of people using the internet: Cuba / Kenya"
+  },
+  {
+   "value": 0.46595,
+   "what": "ratio Share of people using the internet: Kenya / Cuba"
+  },
+  {
+   "value": 11.4,
+   "what": "difference Share of people using the internet: Cuba vs Libya"
+  },
+  {
+   "value": 1.690909,
+   "what": "ratio Share of people using the internet: Cuba / Libya"
+  },
+  {
+   "value": 0.591398,
+   "what": "ratio Share of people using the internet: Libya / Cuba"
+  },
+  {
+   "value": 60.1,
+   "what": "difference Share of people using the internet: Cuba vs United Arab Emirates"
+  },
+  {
+   "value": 0.317045,
+   "what": "ratio Share of people using the internet: Cuba / United Arab Emirates"
+  },
+  {
+   "value": 3.154122,
+   "what": "ratio Share of people using the internet: United Arab Emirates / Cuba"
+  },
+  {
+   "value": 48.8,
+   "what": "difference Share of people using the internet: Democratic Republic of Congo vs Dominica"
+  },
+  {
+   "value": 0.043137,
+   "what": "ratio Share of people using the internet: Democratic Republic of Congo / Dominica"
+  },
+  {
+   "value": 23.181818,
+   "what": "ratio Share of people using the internet: Dominica / Democratic Republic of Congo"
+  },
+  {
+   "value": 10.8,
+   "what": "difference Share of people using the internet: Democratic Republic of Congo vs Kenya"
+  },
+  {
+   "value": 0.169231,
+   "what": "ratio Share of people using the internet: Democratic Republic of Congo / Kenya"
+  },
+  {
+   "value": 5.909091,
+   "what": "ratio Share of people using the internet: Kenya / Democratic Republic of Congo"
+  },
+  {
+   "value": 14.3,
+   "what": "difference Share of people using the internet: Democratic Republic of Congo vs Libya"
+  },
+  {
+   "value": 0.133333,
+   "what": "ratio Share of people using the internet: Democratic Republic of Congo / Libya"
+  },
+  {
+   "value": 7.5,
+   "what": "ratio Share of people using the internet: Libya / Democratic Republic of Congo"
+  },
+  {
+   "value": 85.8,
+   "what": "difference Share of people using the internet: Democratic Republic of Congo vs United Arab Emirates"
+  },
+  {
+   "value": 0.025,
+   "what": "ratio Share of people using the internet: Democratic Republic of Congo / United Arab Emirates"
+  },
+  {
+   "value": 40.0,
+   "what": "ratio Share of people using the internet: United Arab Emirates / Democratic Republic of Congo"
+  },
+  {
+   "value": 38.0,
+   "what": "difference Share of people using the internet: Dominica vs Kenya"
+  },
+  {
+   "value": 3.923077,
+   "what": "ratio Share of people using the internet: Dominica / Kenya"
+  },
+  {
+   "value": 0.254902,
+   "what": "ratio Share of people using the internet: Kenya / Dominica"
+  },
+  {
+   "value": 34.5,
+   "what": "difference Share of people using the internet: Dominica vs Libya"
+  },
+  {
+   "value": 3.090909,
+   "what": "ratio Share of people using the internet: Dominica / Libya"
+  },
+  {
+   "value": 0.323529,
+   "what": "ratio Share of people using the internet: Libya / Dominica"
+  },
+  {
+   "value": 37.0,
+   "what": "difference Share of people using the internet: Dominica vs United Arab Emirates"
+  },
+  {
+   "value": 0.579545,
+   "what": "ratio Share of people using the internet: Dominica / United Arab Emirates"
+  },
+  {
+   "value": 1.72549,
+   "what": "ratio Share of people using the internet: United Arab Emirates / Dominica"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Share of people using the internet: Kenya vs Libya"
+  },
+  {
+   "value": 0.787879,
+   "what": "ratio Share of people using the internet: Kenya / Libya"
+  },
+  {
+   "value": 1.269231,
+   "what": "ratio Share of people using the internet: Libya / Kenya"
+  },
+  {
+   "value": 75.0,
+   "what": "difference Share of people using the internet: Kenya vs United Arab Emirates"
+  },
+  {
+   "value": 0.147727,
+   "what": "ratio Share of people using the internet: Kenya / United Arab Emirates"
+  },
+  {
+   "value": 6.769231,
+   "what": "ratio Share of people using the internet: United Arab Emirates / Kenya"
+  },
+  {
+   "value": 71.5,
+   "what": "difference Share of people using the internet: Libya vs United Arab Emirates"
+  },
+  {
+   "value": 0.1875,
+   "what": "ratio Share of people using the internet: Libya / United Arab Emirates"
+  },
+  {
+   "value": 5.333333,
+   "what": "ratio Share of people using the internet: United Arab Emirates / Libya"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Armenia",
+   "Aruba",
+   "Barbados",
+   "Central African Republic",
+   "Cuba",
+   "Democratic Republic of Congo",
+   "Dominica",
+   "Kenya",
+   "Libya",
+   "United Arab Emirates"
+  ],
+  "series": [
+   "Share of people using the internet"
+  ]
+ }
+}

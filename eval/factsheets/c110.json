@@ -1,0 +1,1707 @@
+{
+ "id": "c110",
+ "type": "line",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Share of people with electricity, Peru, 2012-2023",
+ "x_label": "Year",
+ "y_label": "Share of people with electricity (%)",
+ "values": [
+  {
+   "x": "2012",
+   "series": "Peru",
+   "value": 91.1
+  },
+  {
+   "x": "2013",
+   "series": "Peru",
+   "value": 92.1
+  },
+  {
+   "x": "2014",
+   "series": "Peru",
+   "value": 92.9
+  },
+  {
+   "x": "2015",
+   "series": "Peru",
+   "value": 93.9
+  },
+  {
+   "x": "2016",
+   "series": "Peru",
+   "value": 94.2
+  },
+  {
+   "x": "2017",
+   "series": "Peru",
+   "value": 94.8
+  },
+  {
+   "x": "2018",
+   "series": "Peru",
+   "value": 95.2
+  },
+  {
+   "x": "2019",
+   "series": "Peru",
+   "value": 95.6
+  },
+  {
+   "x": "2020",
+   "series": "Peru",
+   "value": 96.2
+  },
+  {
+   "x": "2021",
+   "series": "Peru",
+   "value": 95.6
+  },
+  {
+   "x": "2022",
+   "series": "Peru",
+   "value": 96.2
+  },
+  {
+   "x": "2023",
+   "series": "Peru",
+   "value": 96.2
+  }
+ ],
+ "series": {
+  "Peru": {
+   "first": {
+    "at": "2012",
+    "value": 91.1
+   },
+   "last": {
+    "at": "2023",
+    "value": 96.2
+   },
+   "change": 5.1000000000000085,
+   "direction": "up",
+   "pct_change": 5.598243688254675,
+   "max": {
+    "at": "2020",
+    "value": 96.2
+   },
+   "min": {
+    "at": "2012",
+    "value": 91.1
+   },
+   "mean": 94.5,
+   "largest_step": {
+    "from": "2012",
+    "to": "2013",
+    "change": 1.0
+   },
+   "steps": [
+    {
+     "from": "2012",
+     "to": "2013",
+     "change": 1.0,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2014",
+     "change": 0.8000000000000114,
+     "direction": "up"
+    },
+    {
+     "from": "2014",
+     "to": "2015",
+     "change": 1.0,
+     "direction": "up"
+    },
+    {
+     "from": "2015",
+     "to": "2016",
+     "change": 0.29999999999999716,
+     "direction": "up"
+    },
+    {
+     "from": "2016",
+     "to": "2017",
+     "change": 0.5999999999999943,
+     "direction": "up"
+    },
+    {
+     "from": "2017",
+     "to": "2018",
+     "change": 0.4000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "2018",
+     "to": "2019",
+     "change": 0.3999999999999915,
+     "direction": "up"
+    },
+    {
+     "from": "2019",
+     "to": "2020",
+     "change": 0.6000000000000085,
+     "direction": "up"
+    },
+    {
+     "from": "2020",
+     "to": "2021",
+     "change": -0.6000000000000085,
+     "direction": "down"
+    },
+    {
+     "from": "2021",
+     "to": "2022",
+     "change": 0.6000000000000085,
+     "direction": "up"
+    },
+    {
+     "from": "2022",
+     "to": "2023",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "2012": {
+   "max": {
+    "series": "Peru",
+    "value": 91.1
+   },
+   "min": {
+    "series": "Peru",
+    "value": 91.1
+   }
+  },
+  "2013": {
+   "max": {
+    "series": "Peru",
+    "value": 92.1
+   },
+   "min": {
+    "series": "Peru",
+    "value": 92.1
+   }
+  },
+  "2014": {
+   "max": {
+    "series": "Peru",
+    "value": 92.9
+   },
+   "min": {
+    "series": "Peru",
+    "value": 92.9
+   }
+  },
+  "2015": {
+   "max": {
+    "series": "Peru",
+    "value": 93.9
+   },
+   "min": {
+    "series": "Peru",
+    "value": 93.9
+   }
+  },
+  "2016": {
+   "max": {
+    "series": "Peru",
+    "value": 94.2
+   },
+   "min": {
+    "series": "Peru",
+    "value": 94.2
+   }
+  },
+  "2017": {
+   "max": {
+    "series": "Peru",
+    "value": 94.8
+   },
+   "min": {
+    "series": "Peru",
+    "value": 94.8
+   }
+  },
+  "2018": {
+   "max": {
+    "series": "Peru",
+    "value": 95.2
+   },
+   "min": {
+    "series": "Peru",
+    "value": 95.2
+   }
+  },
+  "2019": {
+   "max": {
+    "series": "Peru",
+    "value": 95.6
+   },
+   "min": {
+    "series": "Peru",
+    "value": 95.6
+   }
+  },
+  "2020": {
+   "max": {
+    "series": "Peru",
+    "value": 96.2
+   },
+   "min": {
+    "series": "Peru",
+    "value": 96.2
+   }
+  },
+  "2021": {
+   "max": {
+    "series": "Peru",
+    "value": 95.6
+   },
+   "min": {
+    "series": "Peru",
+    "value": 95.6
+   }
+  },
+  "2022": {
+   "max": {
+    "series": "Peru",
+    "value": 96.2
+   },
+   "min": {
+    "series": "Peru",
+    "value": 96.2
+   }
+  },
+  "2023": {
+   "max": {
+    "series": "Peru",
+    "value": 96.2
+   },
+   "min": {
+    "series": "Peru",
+    "value": 96.2
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2023",
+   "series": "Peru",
+   "value": 96.2
+  },
+  "min": {
+   "x": "2012",
+   "series": "Peru",
+   "value": 91.1
+  }
+ },
+ "numbers": [
+  {
+   "value": 91.1,
+   "what": "value Peru at 2012"
+  },
+  {
+   "value": 92.1,
+   "what": "value Peru at 2013"
+  },
+  {
+   "value": 92.9,
+   "what": "value Peru at 2014"
+  },
+  {
+   "value": 93.9,
+   "what": "value Peru at 2015"
+  },
+  {
+   "value": 94.2,
+   "what": "value Peru at 2016"
+  },
+  {
+   "value": 94.8,
+   "what": "value Peru at 2017"
+  },
+  {
+   "value": 95.2,
+   "what": "value Peru at 2018"
+  },
+  {
+   "value": 95.6,
+   "what": "value Peru at 2019"
+  },
+  {
+   "value": 96.2,
+   "what": "value Peru at 2020"
+  },
+  {
+   "value": 95.6,
+   "what": "value Peru at 2021"
+  },
+  {
+   "value": 96.2,
+   "what": "value Peru at 2022"
+  },
+  {
+   "value": 96.2,
+   "what": "value Peru at 2023"
+  },
+  {
+   "value": 5.1,
+   "what": "change Peru 2012 to 2023"
+  },
+  {
+   "value": 94.5,
+   "what": "mean Peru"
+  },
+  {
+   "value": 5.598244,
+   "what": "percent change Peru"
+  },
+  {
+   "value": 1.0,
+   "what": "change Peru 2012 to 2013"
+  },
+  {
+   "value": 1.097695,
+   "what": "percent change Peru 2012 to 2013"
+  },
+  {
+   "value": 1.8,
+   "what": "change Peru 2012 to 2014"
+  },
+  {
+   "value": 1.975851,
+   "what": "percent change Peru 2012 to 2014"
+  },
+  {
+   "value": 2.8,
+   "what": "change Peru 2012 to 2015"
+  },
+  {
+   "value": 3.073546,
+   "what": "percent change Peru 2012 to 2015"
+  },
+  {
+   "value": 3.1,
+   "what": "change Peru 2012 to 2016"
+  },
+  {
+   "value": 3.402854,
+   "what": "percent change Peru 2012 to 2016"
+  },
+  {
+   "value": 3.7,
+   "what": "change Peru 2012 to 2017"
+  },
+  {
+   "value": 4.061471,
+   "what": "percent change Peru 2012 to 2017"
+  },
+  {
+   "value": 4.1,
+   "what": "change Peru 2012 to 2018"
+  },
+  {
+   "value": 4.500549,
+   "what": "percent change Peru 2012 to 2018"
+  },
+  {
+   "value": 4.5,
+   "what": "change Peru 2012 to 2019"
+  },
+  {
+   "value": 4.939627,
+   "what": "percent change Peru 2012 to 2019"
+  },
+  {
+   "value": 5.1,
+   "what": "change Peru 2012 to 2020"
+  },
+  {
+   "value": 5.598244,
+   "what": "percent change Peru 2012 to 2020"
+  },
+  {
+   "value": 4.5,
+   "what": "change Peru 2012 to 2021"
+  },
+  {
+   "value": 4.939627,
+   "what": "percent change Peru 2012 to 2021"
+  },
+  {
+   "value": 5.1,
+   "what": "change Peru 2012 to 2022"
+  },
+  {
+   "value": 5.598244,
+   "what": "percent change Peru 2012 to 2022"
+  },
+  {
+   "value": 5.1,
+   "what": "change Peru 2012 to 2023"
+  },
+  {
+   "value": 5.598244,
+   "what": "percent change Peru 2012 to 2023"
+  },
+  {
+   "value": 0.8,
+   "what": "change Peru 2013 to 2014"
+  },
+  {
+   "value": 0.868621,
+   "what": "percent change Peru 2013 to 2014"
+  },
+  {
+   "value": 1.8,
+   "what": "change Peru 2013 to 2015"
+  },
+  {
+   "value": 1.954397,
+   "what": "percent change Peru 2013 to 2015"
+  },
+  {
+   "value": 2.1,
+   "what": "change Peru 2013 to 2016"
+  },
+  {
+   "value": 2.28013,
+   "what": "percent change Peru 2013 to 2016"
+  },
+  {
+   "value": 2.7,
+   "what": "change Peru 2013 to 2017"
+  },
+  {
+   "value": 2.931596,
+   "what": "percent change Peru 2013 to 2017"
+  },
+  {
+   "value": 3.1,
+   "what": "change Peru 2013 to 2018"
+  },
+  {
+   "value": 3.365907,
+   "what": "percent change Peru 2013 to 2018"
+  },
+  {
+   "value": 3.5,
+   "what": "change Peru 2013 to 2019"
+  },
+  {
+   "value": 3.800217,
+   "what": "percent change Peru 2013 to 2019"
+  },
+  {
+   "value": 4.1,
+   "what": "change Peru 2013 to 2020"
+  },
+  {
+   "value": 4.451683,
+   "what": "percent change Peru 2013 to 2020"
+  },
+  {
+   "value": 3.5,
+   "what": "change Peru 2013 to 2021"
+  },
+  {
+   "value": 3.800217,
+   "what": "percent change Peru 2013 to 2021"
+  },
+  {
+   "value": 4.1,
+   "what": "change Peru 2013 to 2022"
+  },
+  {
+   "value": 4.451683,
+   "what": "percent change Peru 2013 to 2022"
+  },
+  {
+   "value": 4.1,
+   "what": "change Peru 2013 to 2023"
+  },
+  {
+   "value": 4.451683,
+   "what": "percent change Peru 2013 to 2023"
+  },
+  {
+   "value": 1.0,
+   "what": "change Peru 2014 to 2015"
+  },
+  {
+   "value": 1.076426,
+   "what": "percent change Peru 2014 to 2015"
+  },
+  {
+   "value": 1.3,
+   "what": "change Peru 2014 to 2016"
+  },
+  {
+   "value": 1.399354,
+   "what": "percent change Peru 2014 to 2016"
+  },
+  {
+   "value": 1.9,
+   "what": "change Peru 2014 to 2017"
+  },
+  {
+   "value": 2.04521,
+   "what": "percent change Peru 2014 to 2017"
+  },
+  {
+   "value": 2.3,
+   "what": "change Peru 2014 to 2018"
+  },
+  {
+   "value": 2.47578,
+   "what": "percent change Peru 2014 to 2018"
+  },
+  {
+   "value": 2.7,
+   "what": "change Peru 2014 to 2019"
+  },
+  {
+   "value": 2.906351,
+   "what": "percent change Peru 2014 to 2019"
+  },
+  {
+   "value": 3.3,
+   "what": "change Peru 2014 to 2020"
+  },
+  {
+   "value": 3.552207,
+   "what": "percent change Peru 2014 to 2020"
+  },
+  {
+   "value": 2.7,
+   "what": "change Peru 2014 to 2021"
+  },
+  {
+   "value": 2.906351,
+   "what": "percent change Peru 2014 to 2021"
+  },
+  {
+   "value": 3.3,
+   "what": "change Peru 2014 to 2022"
+  },
+  {
+   "value": 3.552207,
+   "what": "percent change Peru 2014 to 2022"
+  },
+  {
+   "value": 3.3,
+   "what": "change Peru 2014 to 2023"
+  },
+  {
+   "value": 3.552207,
+   "what": "percent change Peru 2014 to 2023"
+  },
+  {
+   "value": 0.3,
+   "what": "change Peru 2015 to 2016"
+  },
+  {
+   "value": 0.319489,
+   "what": "percent change Peru 2015 to 2016"
+  },
+  {
+   "value": 0.9,
+   "what": "change Peru 2015 to 2017"
+  },
+  {
+   "value": 0.958466,
+   "what": "percent change Peru 2015 to 2017"
+  },
+  {
+   "value": 1.3,
+   "what": "change Peru 2015 to 2018"
+  },
+  {
+   "value": 1.384452,
+   "what": "percent change Peru 2015 to 2018"
+  },
+  {
+   "value": 1.7,
+   "what": "change Peru 2015 to 2019"
+  },
+  {
+   "value": 1.810437,
+   "what": "percent change Peru 2015 to 2019"
+  },
+  {
+   "value": 2.3,
+   "what": "change Peru 2015 to 2020"
+  },
+  {
+   "value": 2.449414,
+   "what": "percent change Peru 2015 to 2020"
+  },
+  {
+   "value": 1.7,
+   "what": "change Peru 2015 to 2021"
+  },
+  {
+   "value": 1.810437,
+   "what": "percent change Peru 2015 to 2021"
+  },
+  {
+   "value": 2.3,
+   "what": "change Peru 2015 to 2022"
+  },
+  {
+   "value": 2.449414,
+   "what": "percent change Peru 2015 to 2022"
+  },
+  {
+   "value": 2.3,
+   "what": "change Peru 2015 to 2023"
+  },
+  {
+   "value": 2.449414,
+   "what": "percent change Peru 2015 to 2023"
+  },
+  {
+   "value": 0.6,
+   "what": "change Peru 2016 to 2017"
+  },
+  {
+   "value": 0.636943,
+   "what": "percent change Peru 2016 to 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "change Peru 2016 to 2018"
+  },
+  {
+   "value": 1.061571,
+   "what": "percent change Peru 2016 to 2018"
+  },
+  {
+   "value": 1.4,
+   "what": "change Peru 2016 to 2019"
+  },
+  {
+   "value": 1.4862,
+   "what": "percent change Peru 2016 to 2019"
+  },
+  {
+   "value": 2.0,
+   "what": "change Peru 2016 to 2020"
+  },
+  {
+   "value": 2.123142,
+   "what": "percent change Peru 2016 to 2020"
+  },
+  {
+   "value": 1.4,
+   "what": "change Peru 2016 to 2021"
+  },
+  {
+   "value": 1.4862,
+   "what": "percent change Peru 2016 to 2021"
+  },
+  {
+   "value": 2.0,
+   "what": "change Peru 2016 to 2022"
+  },
+  {
+   "value": 2.123142,
+   "what": "percent change Peru 2016 to 2022"
+  },
+  {
+   "value": 2.0,
+   "what": "change Peru 2016 to 2023"
+  },
+  {
+   "value": 2.123142,
+   "what": "percent change Peru 2016 to 2023"
+  },
+  {
+   "value": 0.4,
+   "what": "change Peru 2017 to 2018"
+  },
+  {
+   "value": 0.421941,
+   "what": "percent change Peru 2017 to 2018"
+  },
+  {
+   "value": 0.8,
+   "what": "change Peru 2017 to 2019"
+  },
+  {
+   "value": 0.843882,
+   "what": "percent change Peru 2017 to 2019"
+  },
+  {
+   "value": 1.4,
+   "what": "change Peru 2017 to 2020"
+  },
+  {
+   "value": 1.476793,
+   "what": "percent change Peru 2017 to 2020"
+  },
+  {
+   "value": 0.8,
+   "what": "change Peru 2017 to 2021"
+  },
+  {
+   "value": 0.843882,
+   "what": "percent change Peru 2017 to 2021"
+  },
+  {
+   "value": 1.4,
+   "what": "change Peru 2017 to 2022"
+  },
+  {
+   "value": 1.476793,
+   "what": "percent change Peru 2017 to 2022"
+  },
+  {
+   "value": 1.4,
+   "what": "change Peru 2017 to 2023"
+  },
+  {
+   "value": 1.476793,
+   "what": "percent change Peru 2017 to 2023"
+  },
+  {
+   "value": 0.4,
+   "what": "change Peru 2018 to 2019"
+  },
+  {
+   "value": 0.420168,
+   "what": "percent change Peru 2018 to 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "change Peru 2018 to 2020"
+  },
+  {
+   "value": 1.05042,
+   "what": "percent change Peru 2018 to 2020"
+  },
+  {
+   "value": 0.4,
+   "what": "change Peru 2018 to 2021"
+  },
+  {
+   "value": 0.420168,
+   "what": "percent change Peru 2018 to 2021"
+  },
+  {
+   "value": 1.0,
+   "what": "change Peru 2018 to 2022"
+  },
+  {
+   "value": 1.05042,
+   "what": "percent change Peru 2018 to 2022"
+  },
+  {
+   "value": 1.0,
+   "what": "change Peru 2018 to 2023"
+  },
+  {
+   "value": 1.05042,
+   "what": "percent change Peru 2018 to 2023"
+  },
+  {
+   "value": 0.6,
+   "what": "change Peru 2019 to 2020"
+  },
+  {
+   "value": 0.627615,
+   "what": "percent change Peru 2019 to 2020"
+  },
+  {
+   "value": 0.0,
+   "what": "change Peru 2019 to 2021"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Peru 2019 to 2021"
+  },
+  {
+   "value": 0.6,
+   "what": "change Peru 2019 to 2022"
+  },
+  {
+   "value": 0.627615,
+   "what": "percent change Peru 2019 to 2022"
+  },
+  {
+   "value": 0.6,
+   "what": "change Peru 2019 to 2023"
+  },
+  {
+   "value": 0.627615,
+   "what": "percent change Peru 2019 to 2023"
+  },
+  {
+   "value": 0.6,
+   "what": "change Peru 2020 to 2021"
+  },
+  {
+   "value": 0.623701,
+   "what": "percent change Peru 2020 to 2021"
+  },
+  {
+   "value": 0.0,
+   "what": "change Peru 2020 to 2022"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Peru 2020 to 2022"
+  },
+  {
+   "value": 0.0,
+   "what": "change Peru 2020 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Peru 2020 to 2023"
+  },
+  {
+   "value": 0.6,
+   "what": "change Peru 2021 to 2022"
+  },
+  {
+   "value": 0.627615,
+   "what": "percent change Peru 2021 to 2022"
+  },
+  {
+   "value": 0.6,
+   "what": "change Peru 2021 to 2023"
+  },
+  {
+   "value": 0.627615,
+   "what": "percent change Peru 2021 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change Peru 2022 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Peru 2022 to 2023"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Peru: 2012 vs 2013"
+  },
+  {
+   "value": 0.989142,
+   "what": "ratio Peru: 2012 / 2013"
+  },
+  {
+   "value": 1.010977,
+   "what": "ratio Peru: 2013 / 2012"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Peru: 2012 vs 2014"
+  },
+  {
+   "value": 0.980624,
+   "what": "ratio Peru: 2012 / 2014"
+  },
+  {
+   "value": 1.019759,
+   "what": "ratio Peru: 2014 / 2012"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Peru: 2012 vs 2015"
+  },
+  {
+   "value": 0.970181,
+   "what": "ratio Peru: 2012 / 2015"
+  },
+  {
+   "value": 1.030735,
+   "what": "ratio Peru: 2015 / 2012"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Peru: 2012 vs 2016"
+  },
+  {
+   "value": 0.967091,
+   "what": "ratio Peru: 2012 / 2016"
+  },
+  {
+   "value": 1.034029,
+   "what": "ratio Peru: 2016 / 2012"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Peru: 2012 vs 2017"
+  },
+  {
+   "value": 0.96097,
+   "what": "ratio Peru: 2012 / 2017"
+  },
+  {
+   "value": 1.040615,
+   "what": "ratio Peru: 2017 / 2012"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Peru: 2012 vs 2018"
+  },
+  {
+   "value": 0.956933,
+   "what": "ratio Peru: 2012 / 2018"
+  },
+  {
+   "value": 1.045005,
+   "what": "ratio Peru: 2018 / 2012"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Peru: 2012 vs 2019"
+  },
+  {
+   "value": 0.952929,
+   "what": "ratio Peru: 2012 / 2019"
+  },
+  {
+   "value": 1.049396,
+   "what": "ratio Peru: 2019 / 2012"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Peru: 2012 vs 2020"
+  },
+  {
+   "value": 0.946985,
+   "what": "ratio Peru: 2012 / 2020"
+  },
+  {
+   "value": 1.055982,
+   "what": "ratio Peru: 2020 / 2012"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Peru: 2012 vs 2021"
+  },
+  {
+   "value": 0.952929,
+   "what": "ratio Peru: 2012 / 2021"
+  },
+  {
+   "value": 1.049396,
+   "what": "ratio Peru: 2021 / 2012"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Peru: 2012 vs 2022"
+  },
+  {
+   "value": 0.946985,
+   "what": "ratio Peru: 2012 / 2022"
+  },
+  {
+   "value": 1.055982,
+   "what": "ratio Peru: 2022 / 2012"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Peru: 2012 vs 2023"
+  },
+  {
+   "value": 0.946985,
+   "what": "ratio Peru: 2012 / 2023"
+  },
+  {
+   "value": 1.055982,
+   "what": "ratio Peru: 2023 / 2012"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Peru: 2013 vs 2014"
+  },
+  {
+   "value": 0.991389,
+   "what": "ratio Peru: 2013 / 2014"
+  },
+  {
+   "value": 1.008686,
+   "what": "ratio Peru: 2014 / 2013"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Peru: 2013 vs 2015"
+  },
+  {
+   "value": 0.980831,
+   "what": "ratio Peru: 2013 / 2015"
+  },
+  {
+   "value": 1.019544,
+   "what": "ratio Peru: 2015 / 2013"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Peru: 2013 vs 2016"
+  },
+  {
+   "value": 0.977707,
+   "what": "ratio Peru: 2013 / 2016"
+  },
+  {
+   "value": 1.022801,
+   "what": "ratio Peru: 2016 / 2013"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Peru: 2013 vs 2017"
+  },
+  {
+   "value": 0.971519,
+   "what": "ratio Peru: 2013 / 2017"
+  },
+  {
+   "value": 1.029316,
+   "what": "ratio Peru: 2017 / 2013"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Peru: 2013 vs 2018"
+  },
+  {
+   "value": 0.967437,
+   "what": "ratio Peru: 2013 / 2018"
+  },
+  {
+   "value": 1.033659,
+   "what": "ratio Peru: 2018 / 2013"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Peru: 2013 vs 2019"
+  },
+  {
+   "value": 0.963389,
+   "what": "ratio Peru: 2013 / 2019"
+  },
+  {
+   "value": 1.038002,
+   "what": "ratio Peru: 2019 / 2013"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Peru: 2013 vs 2020"
+  },
+  {
+   "value": 0.95738,
+   "what": "ratio Peru: 2013 / 2020"
+  },
+  {
+   "value": 1.044517,
+   "what": "ratio Peru: 2020 / 2013"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Peru: 2013 vs 2021"
+  },
+  {
+   "value": 0.963389,
+   "what": "ratio Peru: 2013 / 2021"
+  },
+  {
+   "value": 1.038002,
+   "what": "ratio Peru: 2021 / 2013"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Peru: 2013 vs 2022"
+  },
+  {
+   "value": 0.95738,
+   "what": "ratio Peru: 2013 / 2022"
+  },
+  {
+   "value": 1.044517,
+   "what": "ratio Peru: 2022 / 2013"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Peru: 2013 vs 2023"
+  },
+  {
+   "value": 0.95738,
+   "what": "ratio Peru: 2013 / 2023"
+  },
+  {
+   "value": 1.044517,
+   "what": "ratio Peru: 2023 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Peru: 2014 vs 2015"
+  },
+  {
+   "value": 0.98935,
+   "what": "ratio Peru: 2014 / 2015"
+  },
+  {
+   "value": 1.010764,
+   "what": "ratio Peru: 2015 / 2014"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Peru: 2014 vs 2016"
+  },
+  {
+   "value": 0.9862,
+   "what": "ratio Peru: 2014 / 2016"
+  },
+  {
+   "value": 1.013994,
+   "what": "ratio Peru: 2016 / 2014"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Peru: 2014 vs 2017"
+  },
+  {
+   "value": 0.979958,
+   "what": "ratio Peru: 2014 / 2017"
+  },
+  {
+   "value": 1.020452,
+   "what": "ratio Peru: 2017 / 2014"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Peru: 2014 vs 2018"
+  },
+  {
+   "value": 0.97584,
+   "what": "ratio Peru: 2014 / 2018"
+  },
+  {
+   "value": 1.024758,
+   "what": "ratio Peru: 2018 / 2014"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Peru: 2014 vs 2019"
+  },
+  {
+   "value": 0.971757,
+   "what": "ratio Peru: 2014 / 2019"
+  },
+  {
+   "value": 1.029064,
+   "what": "ratio Peru: 2019 / 2014"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Peru: 2014 vs 2020"
+  },
+  {
+   "value": 0.965696,
+   "what": "ratio Peru: 2014 / 2020"
+  },
+  {
+   "value": 1.035522,
+   "what": "ratio Peru: 2020 / 2014"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Peru: 2014 vs 2021"
+  },
+  {
+   "value": 0.971757,
+   "what": "ratio Peru: 2014 / 2021"
+  },
+  {
+   "value": 1.029064,
+   "what": "ratio Peru: 2021 / 2014"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Peru: 2014 vs 2022"
+  },
+  {
+   "value": 0.965696,
+   "what": "ratio Peru: 2014 / 2022"
+  },
+  {
+   "value": 1.035522,
+   "what": "ratio Peru: 2022 / 2014"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Peru: 2014 vs 2023"
+  },
+  {
+   "value": 0.965696,
+   "what": "ratio Peru: 2014 / 2023"
+  },
+  {
+   "value": 1.035522,
+   "what": "ratio Peru: 2023 / 2014"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Peru: 2015 vs 2016"
+  },
+  {
+   "value": 0.996815,
+   "what": "ratio Peru: 2015 / 2016"
+  },
+  {
+   "value": 1.003195,
+   "what": "ratio Peru: 2016 / 2015"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Peru: 2015 vs 2017"
+  },
+  {
+   "value": 0.990506,
+   "what": "ratio Peru: 2015 / 2017"
+  },
+  {
+   "value": 1.009585,
+   "what": "ratio Peru: 2017 / 2015"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Peru: 2015 vs 2018"
+  },
+  {
+   "value": 0.986345,
+   "what": "ratio Peru: 2015 / 2018"
+  },
+  {
+   "value": 1.013845,
+   "what": "ratio Peru: 2018 / 2015"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Peru: 2015 vs 2019"
+  },
+  {
+   "value": 0.982218,
+   "what": "ratio Peru: 2015 / 2019"
+  },
+  {
+   "value": 1.018104,
+   "what": "ratio Peru: 2019 / 2015"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Peru: 2015 vs 2020"
+  },
+  {
+   "value": 0.976091,
+   "what": "ratio Peru: 2015 / 2020"
+  },
+  {
+   "value": 1.024494,
+   "what": "ratio Peru: 2020 / 2015"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Peru: 2015 vs 2021"
+  },
+  {
+   "value": 0.982218,
+   "what": "ratio Peru: 2015 / 2021"
+  },
+  {
+   "value": 1.018104,
+   "what": "ratio Peru: 2021 / 2015"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Peru: 2015 vs 2022"
+  },
+  {
+   "value": 0.976091,
+   "what": "ratio Peru: 2015 / 2022"
+  },
+  {
+   "value": 1.024494,
+   "what": "ratio Peru: 2022 / 2015"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Peru: 2015 vs 2023"
+  },
+  {
+   "value": 0.976091,
+   "what": "ratio Peru: 2015 / 2023"
+  },
+  {
+   "value": 1.024494,
+   "what": "ratio Peru: 2023 / 2015"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Peru: 2016 vs 2017"
+  },
+  {
+   "value": 0.993671,
+   "what": "ratio Peru: 2016 / 2017"
+  },
+  {
+   "value": 1.006369,
+   "what": "ratio Peru: 2017 / 2016"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Peru: 2016 vs 2018"
+  },
+  {
+   "value": 0.989496,
+   "what": "ratio Peru: 2016 / 2018"
+  },
+  {
+   "value": 1.010616,
+   "what": "ratio Peru: 2018 / 2016"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Peru: 2016 vs 2019"
+  },
+  {
+   "value": 0.985356,
+   "what": "ratio Peru: 2016 / 2019"
+  },
+  {
+   "value": 1.014862,
+   "what": "ratio Peru: 2019 / 2016"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Peru: 2016 vs 2020"
+  },
+  {
+   "value": 0.97921,
+   "what": "ratio Peru: 2016 / 2020"
+  },
+  {
+   "value": 1.021231,
+   "what": "ratio Peru: 2020 / 2016"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Peru: 2016 vs 2021"
+  },
+  {
+   "value": 0.985356,
+   "what": "ratio Peru: 2016 / 2021"
+  },
+  {
+   "value": 1.014862,
+   "what": "ratio Peru: 2021 / 2016"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Peru: 2016 vs 2022"
+  },
+  {
+   "value": 0.97921,
+   "what": "ratio Peru: 2016 / 2022"
+  },
+  {
+   "value": 1.021231,
+   "what": "ratio Peru: 2022 / 2016"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Peru: 2016 vs 2023"
+  },
+  {
+   "value": 0.97921,
+   "what": "ratio Peru: 2016 / 2023"
+  },
+  {
+   "value": 1.021231,
+   "what": "ratio Peru: 2023 / 2016"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Peru: 2017 vs 2018"
+  },
+  {
+   "value": 0.995798,
+   "what": "ratio Peru: 2017 / 2018"
+  },
+  {
+   "value": 1.004219,
+   "what": "ratio Peru: 2018 / 2017"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Peru: 2017 vs 2019"
+  },
+  {
+   "value": 0.991632,
+   "what": "ratio Peru: 2017 / 2019"
+  },
+  {
+   "value": 1.008439,
+   "what": "ratio Peru: 2019 / 2017"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Peru: 2017 vs 2020"
+  },
+  {
+   "value": 0.985447,
+   "what": "ratio Peru: 2017 / 2020"
+  },
+  {
+   "value": 1.014768,
+   "what": "ratio Peru: 2020 / 2017"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Peru: 2017 vs 2021"
+  },
+  {
+   "value": 0.991632,
+   "what": "ratio Peru: 2017 / 2021"
+  },
+  {
+   "value": 1.008439,
+   "what": "ratio Peru: 2021 / 2017"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Peru: 2017 vs 2022"
+  },
+  {
+   "value": 0.985447,
+   "what": "ratio Peru: 2017 / 2022"
+  },
+  {
+   "value": 1.014768,
+   "what": "ratio Peru: 2022 / 2017"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Peru: 2017 vs 2023"
+  },
+  {
+   "value": 0.985447,
+   "what": "ratio Peru: 2017 / 2023"
+  },
+  {
+   "value": 1.014768,
+   "what": "ratio Peru: 2023 / 2017"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Peru: 2018 vs 2019"
+  },
+  {
+   "value": 0.995816,
+   "what": "ratio Peru: 2018 / 2019"
+  },
+  {
+   "value": 1.004202,
+   "what": "ratio Peru: 2019 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Peru: 2018 vs 2020"
+  },
+  {
+   "value": 0.989605,
+   "what": "ratio Peru: 2018 / 2020"
+  },
+  {
+   "value": 1.010504,
+   "what": "ratio Peru: 2020 / 2018"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Peru: 2018 vs 2021"
+  },
+  {
+   "value": 0.995816,
+   "what": "ratio Peru: 2018 / 2021"
+  },
+  {
+   "value": 1.004202,
+   "what": "ratio Peru: 2021 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Peru: 2018 vs 2022"
+  },
+  {
+   "value": 0.989605,
+   "what": "ratio Peru: 2018 / 2022"
+  },
+  {
+   "value": 1.010504,
+   "what": "ratio Peru: 2022 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Peru: 2018 vs 2023"
+  },
+  {
+   "value": 0.989605,
+   "what": "ratio Peru: 2018 / 2023"
+  },
+  {
+   "value": 1.010504,
+   "what": "ratio Peru: 2023 / 2018"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Peru: 2019 vs 2020"
+  },
+  {
+   "value": 0.993763,
+   "what": "ratio Peru: 2019 / 2020"
+  },
+  {
+   "value": 1.006276,
+   "what": "ratio Peru: 2020 / 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Peru: 2019 vs 2021"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Peru: 2019 / 2021"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Peru: 2021 / 2019"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Peru: 2019 vs 2022"
+  },
+  {
+   "value": 0.993763,
+   "what": "ratio Peru: 2019 / 2022"
+  },
+  {
+   "value": 1.006276,
+   "what": "ratio Peru: 2022 / 2019"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Peru: 2019 vs 2023"
+  },
+  {
+   "value": 0.993763,
+   "what": "ratio Peru: 2019 / 2023"
+  },
+  {
+   "value": 1.006276,
+   "what": "ratio Peru: 2023 / 2019"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Peru: 2020 vs 2021"
+  },
+  {
+   "value": 1.006276,
+   "what": "ratio Peru: 2020 / 2021"
+  },
+  {
+   "value": 0.993763,
+   "what": "ratio Peru: 2021 / 2020"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Peru: 2020 vs 2022"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Peru: 2020 / 2022"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Peru: 2022 / 2020"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Peru: 2020 vs 2023"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Peru: 2020 / 2023"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Peru: 2023 / 2020"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Peru: 2021 vs 2022"
+  },
+  {
+   "value": 0.993763,
+   "what": "ratio Peru: 2021 / 2022"
+  },
+  {
+   "value": 1.006276,
+   "what": "ratio Peru: 2022 / 2021"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Peru: 2021 vs 2023"
+  },
+  {
+   "value": 0.993763,
+   "what": "ratio Peru: 2021 / 2023"
+  },
+  {
+   "value": 1.006276,
+   "what": "ratio Peru: 2023 / 2021"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Peru: 2022 vs 2023"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Peru: 2022 / 2023"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Peru: 2023 / 2022"
+  }
+ ],
+ "entities": {
+  "x": [
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023"
+  ],
+  "series": [
+   "Peru"
+  ]
+ }
+}

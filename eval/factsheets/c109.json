@@ -1,0 +1,1707 @@
+{
+ "id": "c109",
+ "type": "area",
+ "complexity": "1",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Life expectancy at birth, Zimbabwe, 1961-2016",
+ "x_label": "Year",
+ "y_label": "Life expectancy at birth (years)",
+ "values": [
+  {
+   "x": "1961",
+   "series": "Zimbabwe",
+   "value": 54.0
+  },
+  {
+   "x": "1966",
+   "series": "Zimbabwe",
+   "value": 56.4
+  },
+  {
+   "x": "1971",
+   "series": "Zimbabwe",
+   "value": 58.0
+  },
+  {
+   "x": "1976",
+   "series": "Zimbabwe",
+   "value": 57.6
+  },
+  {
+   "x": "1981",
+   "series": "Zimbabwe",
+   "value": 59.4
+  },
+  {
+   "x": "1986",
+   "series": "Zimbabwe",
+   "value": 61.0
+  },
+  {
+   "x": "1991",
+   "series": "Zimbabwe",
+   "value": 57.0
+  },
+  {
+   "x": "1996",
+   "series": "Zimbabwe",
+   "value": 49.0
+  },
+  {
+   "x": "2001",
+   "series": "Zimbabwe",
+   "value": 44.5
+  },
+  {
+   "x": "2006",
+   "series": "Zimbabwe",
+   "value": 47.1
+  },
+  {
+   "x": "2011",
+   "series": "Zimbabwe",
+   "value": 53.9
+  },
+  {
+   "x": "2016",
+   "series": "Zimbabwe",
+   "value": 59.8
+  }
+ ],
+ "series": {
+  "Zimbabwe": {
+   "first": {
+    "at": "1961",
+    "value": 54.0
+   },
+   "last": {
+    "at": "2016",
+    "value": 59.8
+   },
+   "change": 5.799999999999997,
+   "direction": "up",
+   "pct_change": 10.740740740740735,
+   "max": {
+    "at": "1986",
+    "value": 61.0
+   },
+   "min": {
+    "at": "2001",
+    "value": 44.5
+   },
+   "mean": 54.80833333333334,
+   "largest_step": {
+    "from": "1991",
+    "to": "1996",
+    "change": -8.0
+   },
+   "steps": [
+    {
+     "from": "1961",
+     "to": "1966",
+     "change": 2.3999999999999986,
+     "direction": "up"
+    },
+    {
+     "from": "1966",
+     "to": "1971",
+     "change": 1.6000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "1971",
+     "to": "1976",
+     "change": -0.3999999999999986,
+     "direction": "down"
+    },
+    {
+     "from": "1976",
+     "to": "1981",
+     "change": 1.7999999999999972,
+     "direction": "up"
+    },
+    {
+     "from": "1981",
+     "to": "1986",
+     "change": 1.6000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "1986",
+     "to": "1991",
+     "change": -4.0,
+     "direction": "down"
+    },
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": -8.0,
+     "direction": "down"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": -4.5,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 2.6000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 6.799999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2016",
+     "change": 5.899999999999999,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1961": {
+   "max": {
+    "series": "Zimbabwe",
+    "value": 54.0
+   },
+   "min": {
+    "series": "Zimbabwe",
+    "value": 54.0
+   }
+  },
+  "1966": {
+   "max": {
+    "series": "Zimbabwe",
+    "value": 56.4
+   },
+   "min": {
+    "series": "Zimbabwe",
+    "value": 56.4
+   }
+  },
+  "1971": {
+   "max": {
+    "series": "Zimbabwe",
+    "value": 58.0
+   },
+   "min": {
+    "series": "Zimbabwe",
+    "value": 58.0
+   }
+  },
+  "1976": {
+   "max": {
+    "series": "Zimbabwe",
+    "value": 57.6
+   },
+   "min": {
+    "series": "Zimbabwe",
+    "value": 57.6
+   }
+  },
+  "1981": {
+   "max": {
+    "series": "Zimbabwe",
+    "value": 59.4
+   },
+   "min": {
+    "series": "Zimbabwe",
+    "value": 59.4
+   }
+  },
+  "1986": {
+   "max": {
+    "series": "Zimbabwe",
+    "value": 61.0
+   },
+   "min": {
+    "series": "Zimbabwe",
+    "value": 61.0
+   }
+  },
+  "1991": {
+   "max": {
+    "series": "Zimbabwe",
+    "value": 57.0
+   },
+   "min": {
+    "series": "Zimbabwe",
+    "value": 57.0
+   }
+  },
+  "1996": {
+   "max": {
+    "series": "Zimbabwe",
+    "value": 49.0
+   },
+   "min": {
+    "series": "Zimbabwe",
+    "value": 49.0
+   }
+  },
+  "2001": {
+   "max": {
+    "series": "Zimbabwe",
+    "value": 44.5
+   },
+   "min": {
+    "series": "Zimbabwe",
+    "value": 44.5
+   }
+  },
+  "2006": {
+   "max": {
+    "series": "Zimbabwe",
+    "value": 47.1
+   },
+   "min": {
+    "series": "Zimbabwe",
+    "value": 47.1
+   }
+  },
+  "2011": {
+   "max": {
+    "series": "Zimbabwe",
+    "value": 53.9
+   },
+   "min": {
+    "series": "Zimbabwe",
+    "value": 53.9
+   }
+  },
+  "2016": {
+   "max": {
+    "series": "Zimbabwe",
+    "value": 59.8
+   },
+   "min": {
+    "series": "Zimbabwe",
+    "value": 59.8
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1986",
+   "series": "Zimbabwe",
+   "value": 61.0
+  },
+  "min": {
+   "x": "2001",
+   "series": "Zimbabwe",
+   "value": 44.5
+  }
+ },
+ "numbers": [
+  {
+   "value": 54.0,
+   "what": "value Zimbabwe at 1961"
+  },
+  {
+   "value": 56.4,
+   "what": "value Zimbabwe at 1966"
+  },
+  {
+   "value": 58.0,
+   "what": "value Zimbabwe at 1971"
+  },
+  {
+   "value": 57.6,
+   "what": "value Zimbabwe at 1976"
+  },
+  {
+   "value": 59.4,
+   "what": "value Zimbabwe at 1981"
+  },
+  {
+   "value": 61.0,
+   "what": "value Zimbabwe at 1986"
+  },
+  {
+   "value": 57.0,
+   "what": "value Zimbabwe at 1991"
+  },
+  {
+   "value": 49.0,
+   "what": "value Zimbabwe at 1996"
+  },
+  {
+   "value": 44.5,
+   "what": "value Zimbabwe at 2001"
+  },
+  {
+   "value": 47.1,
+   "what": "value Zimbabwe at 2006"
+  },
+  {
+   "value": 53.9,
+   "what": "value Zimbabwe at 2011"
+  },
+  {
+   "value": 59.8,
+   "what": "value Zimbabwe at 2016"
+  },
+  {
+   "value": 5.8,
+   "what": "change Zimbabwe 1961 to 2016"
+  },
+  {
+   "value": 54.808333,
+   "what": "mean Zimbabwe"
+  },
+  {
+   "value": 10.740741,
+   "what": "percent change Zimbabwe"
+  },
+  {
+   "value": 2.4,
+   "what": "change Zimbabwe 1961 to 1966"
+  },
+  {
+   "value": 4.444444,
+   "what": "percent change Zimbabwe 1961 to 1966"
+  },
+  {
+   "value": 4.0,
+   "what": "change Zimbabwe 1961 to 1971"
+  },
+  {
+   "value": 7.407407,
+   "what": "percent change Zimbabwe 1961 to 1971"
+  },
+  {
+   "value": 3.6,
+   "what": "change Zimbabwe 1961 to 1976"
+  },
+  {
+   "value": 6.666667,
+   "what": "percent change Zimbabwe 1961 to 1976"
+  },
+  {
+   "value": 5.4,
+   "what": "change Zimbabwe 1961 to 1981"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Zimbabwe 1961 to 1981"
+  },
+  {
+   "value": 7.0,
+   "what": "change Zimbabwe 1961 to 1986"
+  },
+  {
+   "value": 12.962963,
+   "what": "percent change Zimbabwe 1961 to 1986"
+  },
+  {
+   "value": 3.0,
+   "what": "change Zimbabwe 1961 to 1991"
+  },
+  {
+   "value": 5.555556,
+   "what": "percent change Zimbabwe 1961 to 1991"
+  },
+  {
+   "value": 5.0,
+   "what": "change Zimbabwe 1961 to 1996"
+  },
+  {
+   "value": 9.259259,
+   "what": "percent change Zimbabwe 1961 to 1996"
+  },
+  {
+   "value": 9.5,
+   "what": "change Zimbabwe 1961 to 2001"
+  },
+  {
+   "value": 17.592593,
+   "what": "percent change Zimbabwe 1961 to 2001"
+  },
+  {
+   "value": 6.9,
+   "what": "change Zimbabwe 1961 to 2006"
+  },
+  {
+   "value": 12.777778,
+   "what": "percent change Zimbabwe 1961 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Zimbabwe 1961 to 2011"
+  },
+  {
+   "value": 0.185185,
+   "what": "percent change Zimbabwe 1961 to 2011"
+  },
+  {
+   "value": 5.8,
+   "what": "change Zimbabwe 1961 to 2016"
+  },
+  {
+   "value": 10.740741,
+   "what": "percent change Zimbabwe 1961 to 2016"
+  },
+  {
+   "value": 1.6,
+   "what": "change Zimbabwe 1966 to 1971"
+  },
+  {
+   "value": 2.836879,
+   "what": "percent change Zimbabwe 1966 to 1971"
+  },
+  {
+   "value": 1.2,
+   "what": "change Zimbabwe 1966 to 1976"
+  },
+  {
+   "value": 2.12766,
+   "what": "percent change Zimbabwe 1966 to 1976"
+  },
+  {
+   "value": 3.0,
+   "what": "change Zimbabwe 1966 to 1981"
+  },
+  {
+   "value": 5.319149,
+   "what": "percent change Zimbabwe 1966 to 1981"
+  },
+  {
+   "value": 4.6,
+   "what": "change Zimbabwe 1966 to 1986"
+  },
+  {
+   "value": 8.156028,
+   "what": "percent change Zimbabwe 1966 to 1986"
+  },
+  {
+   "value": 0.6,
+   "what": "change Zimbabwe 1966 to 1991"
+  },
+  {
+   "value": 1.06383,
+   "what": "percent change Zimbabwe 1966 to 1991"
+  },
+  {
+   "value": 7.4,
+   "what": "change Zimbabwe 1966 to 1996"
+  },
+  {
+   "value": 13.120567,
+   "what": "percent change Zimbabwe 1966 to 1996"
+  },
+  {
+   "value": 11.9,
+   "what": "change Zimbabwe 1966 to 2001"
+  },
+  {
+   "value": 21.099291,
+   "what": "percent change Zimbabwe 1966 to 2001"
+  },
+  {
+   "value": 9.3,
+   "what": "change Zimbabwe 1966 to 2006"
+  },
+  {
+   "value": 16.489362,
+   "what": "percent change Zimbabwe 1966 to 2006"
+  },
+  {
+   "value": 2.5,
+   "what": "change Zimbabwe 1966 to 2011"
+  },
+  {
+   "value": 4.432624,
+   "what": "percent change Zimbabwe 1966 to 2011"
+  },
+  {
+   "value": 3.4,
+   "what": "change Zimbabwe 1966 to 2016"
+  },
+  {
+   "value": 6.028369,
+   "what": "percent change Zimbabwe 1966 to 2016"
+  },
+  {
+   "value": 0.4,
+   "what": "change Zimbabwe 1971 to 1976"
+  },
+  {
+   "value": 0.689655,
+   "what": "percent change Zimbabwe 1971 to 1976"
+  },
+  {
+   "value": 1.4,
+   "what": "change Zimbabwe 1971 to 1981"
+  },
+  {
+   "value": 2.413793,
+   "what": "percent change Zimbabwe 1971 to 1981"
+  },
+  {
+   "value": 3.0,
+   "what": "change Zimbabwe 1971 to 1986"
+  },
+  {
+   "value": 5.172414,
+   "what": "percent change Zimbabwe 1971 to 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "change Zimbabwe 1971 to 1991"
+  },
+  {
+   "value": 1.724138,
+   "what": "percent change Zimbabwe 1971 to 1991"
+  },
+  {
+   "value": 9.0,
+   "what": "change Zimbabwe 1971 to 1996"
+  },
+  {
+   "value": 15.517241,
+   "what": "percent change Zimbabwe 1971 to 1996"
+  },
+  {
+   "value": 13.5,
+   "what": "change Zimbabwe 1971 to 2001"
+  },
+  {
+   "value": 23.275862,
+   "what": "percent change Zimbabwe 1971 to 2001"
+  },
+  {
+   "value": 10.9,
+   "what": "change Zimbabwe 1971 to 2006"
+  },
+  {
+   "value": 18.793103,
+   "what": "percent change Zimbabwe 1971 to 2006"
+  },
+  {
+   "value": 4.1,
+   "what": "change Zimbabwe 1971 to 2011"
+  },
+  {
+   "value": 7.068966,
+   "what": "percent change Zimbabwe 1971 to 2011"
+  },
+  {
+   "value": 1.8,
+   "what": "change Zimbabwe 1971 to 2016"
+  },
+  {
+   "value": 3.103448,
+   "what": "percent change Zimbabwe 1971 to 2016"
+  },
+  {
+   "value": 1.8,
+   "what": "change Zimbabwe 1976 to 1981"
+  },
+  {
+   "value": 3.125,
+   "what": "percent change Zimbabwe 1976 to 1981"
+  },
+  {
+   "value": 3.4,
+   "what": "change Zimbabwe 1976 to 1986"
+  },
+  {
+   "value": 5.902778,
+   "what": "percent change Zimbabwe 1976 to 1986"
+  },
+  {
+   "value": 0.6,
+   "what": "change Zimbabwe 1976 to 1991"
+  },
+  {
+   "value": 1.041667,
+   "what": "percent change Zimbabwe 1976 to 1991"
+  },
+  {
+   "value": 8.6,
+   "what": "change Zimbabwe 1976 to 1996"
+  },
+  {
+   "value": 14.930556,
+   "what": "percent change Zimbabwe 1976 to 1996"
+  },
+  {
+   "value": 13.1,
+   "what": "change Zimbabwe 1976 to 2001"
+  },
+  {
+   "value": 22.743056,
+   "what": "percent change Zimbabwe 1976 to 2001"
+  },
+  {
+   "value": 10.5,
+   "what": "change Zimbabwe 1976 to 2006"
+  },
+  {
+   "value": 18.229167,
+   "what": "percent change Zimbabwe 1976 to 2006"
+  },
+  {
+   "value": 3.7,
+   "what": "change Zimbabwe 1976 to 2011"
+  },
+  {
+   "value": 6.423611,
+   "what": "percent change Zimbabwe 1976 to 2011"
+  },
+  {
+   "value": 2.2,
+   "what": "change Zimbabwe 1976 to 2016"
+  },
+  {
+   "value": 3.819444,
+   "what": "percent change Zimbabwe 1976 to 2016"
+  },
+  {
+   "value": 1.6,
+   "what": "change Zimbabwe 1981 to 1986"
+  },
+  {
+   "value": 2.693603,
+   "what": "percent change Zimbabwe 1981 to 1986"
+  },
+  {
+   "value": 2.4,
+   "what": "change Zimbabwe 1981 to 1991"
+  },
+  {
+   "value": 4.040404,
+   "what": "percent change Zimbabwe 1981 to 1991"
+  },
+  {
+   "value": 10.4,
+   "what": "change Zimbabwe 1981 to 1996"
+  },
+  {
+   "value": 17.508418,
+   "what": "percent change Zimbabwe 1981 to 1996"
+  },
+  {
+   "value": 14.9,
+   "what": "change Zimbabwe 1981 to 2001"
+  },
+  {
+   "value": 25.084175,
+   "what": "percent change Zimbabwe 1981 to 2001"
+  },
+  {
+   "value": 12.3,
+   "what": "change Zimbabwe 1981 to 2006"
+  },
+  {
+   "value": 20.707071,
+   "what": "percent change Zimbabwe 1981 to 2006"
+  },
+  {
+   "value": 5.5,
+   "what": "change Zimbabwe 1981 to 2011"
+  },
+  {
+   "value": 9.259259,
+   "what": "percent change Zimbabwe 1981 to 2011"
+  },
+  {
+   "value": 0.4,
+   "what": "change Zimbabwe 1981 to 2016"
+  },
+  {
+   "value": 0.673401,
+   "what": "percent change Zimbabwe 1981 to 2016"
+  },
+  {
+   "value": 4.0,
+   "what": "change Zimbabwe 1986 to 1991"
+  },
+  {
+   "value": 6.557377,
+   "what": "percent change Zimbabwe 1986 to 1991"
+  },
+  {
+   "value": 12.0,
+   "what": "change Zimbabwe 1986 to 1996"
+  },
+  {
+   "value": 19.672131,
+   "what": "percent change Zimbabwe 1986 to 1996"
+  },
+  {
+   "value": 16.5,
+   "what": "change Zimbabwe 1986 to 2001"
+  },
+  {
+   "value": 27.04918,
+   "what": "percent change Zimbabwe 1986 to 2001"
+  },
+  {
+   "value": 13.9,
+   "what": "change Zimbabwe 1986 to 2006"
+  },
+  {
+   "value": 22.786885,
+   "what": "percent change Zimbabwe 1986 to 2006"
+  },
+  {
+   "value": 7.1,
+   "what": "change Zimbabwe 1986 to 2011"
+  },
+  {
+   "value": 11.639344,
+   "what": "percent change Zimbabwe 1986 to 2011"
+  },
+  {
+   "value": 1.2,
+   "what": "change Zimbabwe 1986 to 2016"
+  },
+  {
+   "value": 1.967213,
+   "what": "percent change Zimbabwe 1986 to 2016"
+  },
+  {
+   "value": 8.0,
+   "what": "change Zimbabwe 1991 to 1996"
+  },
+  {
+   "value": 14.035088,
+   "what": "percent change Zimbabwe 1991 to 1996"
+  },
+  {
+   "value": 12.5,
+   "what": "change Zimbabwe 1991 to 2001"
+  },
+  {
+   "value": 21.929825,
+   "what": "percent change Zimbabwe 1991 to 2001"
+  },
+  {
+   "value": 9.9,
+   "what": "change Zimbabwe 1991 to 2006"
+  },
+  {
+   "value": 17.368421,
+   "what": "percent change Zimbabwe 1991 to 2006"
+  },
+  {
+   "value": 3.1,
+   "what": "change Zimbabwe 1991 to 2011"
+  },
+  {
+   "value": 5.438596,
+   "what": "percent change Zimbabwe 1991 to 2011"
+  },
+  {
+   "value": 2.8,
+   "what": "change Zimbabwe 1991 to 2016"
+  },
+  {
+   "value": 4.912281,
+   "what": "percent change Zimbabwe 1991 to 2016"
+  },
+  {
+   "value": 4.5,
+   "what": "change Zimbabwe 1996 to 2001"
+  },
+  {
+   "value": 9.183673,
+   "what": "percent change Zimbabwe 1996 to 2001"
+  },
+  {
+   "value": 1.9,
+   "what": "change Zimbabwe 1996 to 2006"
+  },
+  {
+   "value": 3.877551,
+   "what": "percent change Zimbabwe 1996 to 2006"
+  },
+  {
+   "value": 4.9,
+   "what": "change Zimbabwe 1996 to 2011"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Zimbabwe 1996 to 2011"
+  },
+  {
+   "value": 10.8,
+   "what": "change Zimbabwe 1996 to 2016"
+  },
+  {
+   "value": 22.040816,
+   "what": "percent change Zimbabwe 1996 to 2016"
+  },
+  {
+   "value": 2.6,
+   "what": "change Zimbabwe 2001 to 2006"
+  },
+  {
+   "value": 5.842697,
+   "what": "percent change Zimbabwe 2001 to 2006"
+  },
+  {
+   "value": 9.4,
+   "what": "change Zimbabwe 2001 to 2011"
+  },
+  {
+   "value": 21.123596,
+   "what": "percent change Zimbabwe 2001 to 2011"
+  },
+  {
+   "value": 15.3,
+   "what": "change Zimbabwe 2001 to 2016"
+  },
+  {
+   "value": 34.382022,
+   "what": "percent change Zimbabwe 2001 to 2016"
+  },
+  {
+   "value": 6.8,
+   "what": "change Zimbabwe 2006 to 2011"
+  },
+  {
+   "value": 14.437367,
+   "what": "percent change Zimbabwe 2006 to 2011"
+  },
+  {
+   "value": 12.7,
+   "what": "change Zimbabwe 2006 to 2016"
+  },
+  {
+   "value": 26.963907,
+   "what": "percent change Zimbabwe 2006 to 2016"
+  },
+  {
+   "value": 5.9,
+   "what": "change Zimbabwe 2011 to 2016"
+  },
+  {
+   "value": 10.946197,
+   "what": "percent change Zimbabwe 2011 to 2016"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Zimbabwe: 1961 vs 1966"
+  },
+  {
+   "value": 0.957447,
+   "what": "ratio Zimbabwe: 1961 / 1966"
+  },
+  {
+   "value": 1.044444,
+   "what": "ratio Zimbabwe: 1966 / 1961"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Zimbabwe: 1961 vs 1971"
+  },
+  {
+   "value": 0.931034,
+   "what": "ratio Zimbabwe: 1961 / 1971"
+  },
+  {
+   "value": 1.074074,
+   "what": "ratio Zimbabwe: 1971 / 1961"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Zimbabwe: 1961 vs 1976"
+  },
+  {
+   "value": 0.9375,
+   "what": "ratio Zimbabwe: 1961 / 1976"
+  },
+  {
+   "value": 1.066667,
+   "what": "ratio Zimbabwe: 1976 / 1961"
+  },
+  {
+   "value": 5.4,
+   "what": "difference Zimbabwe: 1961 vs 1981"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Zimbabwe: 1961 / 1981"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Zimbabwe: 1981 / 1961"
+  },
+  {
+   "value": 7.0,
+   "what": "difference Zimbabwe: 1961 vs 1986"
+  },
+  {
+   "value": 0.885246,
+   "what": "ratio Zimbabwe: 1961 / 1986"
+  },
+  {
+   "value": 1.12963,
+   "what": "ratio Zimbabwe: 1986 / 1961"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Zimbabwe: 1961 vs 1991"
+  },
+  {
+   "value": 0.947368,
+   "what": "ratio Zimbabwe: 1961 / 1991"
+  },
+  {
+   "value": 1.055556,
+   "what": "ratio Zimbabwe: 1991 / 1961"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Zimbabwe: 1961 vs 1996"
+  },
+  {
+   "value": 1.102041,
+   "what": "ratio Zimbabwe: 1961 / 1996"
+  },
+  {
+   "value": 0.907407,
+   "what": "ratio Zimbabwe: 1996 / 1961"
+  },
+  {
+   "value": 9.5,
+   "what": "difference Zimbabwe: 1961 vs 2001"
+  },
+  {
+   "value": 1.213483,
+   "what": "ratio Zimbabwe: 1961 / 2001"
+  },
+  {
+   "value": 0.824074,
+   "what": "ratio Zimbabwe: 2001 / 1961"
+  },
+  {
+   "value": 6.9,
+   "what": "difference Zimbabwe: 1961 vs 2006"
+  },
+  {
+   "value": 1.146497,
+   "what": "ratio Zimbabwe: 1961 / 2006"
+  },
+  {
+   "value": 0.872222,
+   "what": "ratio Zimbabwe: 2006 / 1961"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Zimbabwe: 1961 vs 2011"
+  },
+  {
+   "value": 1.001855,
+   "what": "ratio Zimbabwe: 1961 / 2011"
+  },
+  {
+   "value": 0.998148,
+   "what": "ratio Zimbabwe: 2011 / 1961"
+  },
+  {
+   "value": 5.8,
+   "what": "difference Zimbabwe: 1961 vs 2016"
+  },
+  {
+   "value": 0.90301,
+   "what": "ratio Zimbabwe: 1961 / 2016"
+  },
+  {
+   "value": 1.107407,
+   "what": "ratio Zimbabwe: 2016 / 1961"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Zimbabwe: 1966 vs 1971"
+  },
+  {
+   "value": 0.972414,
+   "what": "ratio Zimbabwe: 1966 / 1971"
+  },
+  {
+   "value": 1.028369,
+   "what": "ratio Zimbabwe: 1971 / 1966"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Zimbabwe: 1966 vs 1976"
+  },
+  {
+   "value": 0.979167,
+   "what": "ratio Zimbabwe: 1966 / 1976"
+  },
+  {
+   "value": 1.021277,
+   "what": "ratio Zimbabwe: 1976 / 1966"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Zimbabwe: 1966 vs 1981"
+  },
+  {
+   "value": 0.949495,
+   "what": "ratio Zimbabwe: 1966 / 1981"
+  },
+  {
+   "value": 1.053191,
+   "what": "ratio Zimbabwe: 1981 / 1966"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Zimbabwe: 1966 vs 1986"
+  },
+  {
+   "value": 0.92459,
+   "what": "ratio Zimbabwe: 1966 / 1986"
+  },
+  {
+   "value": 1.08156,
+   "what": "ratio Zimbabwe: 1986 / 1966"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Zimbabwe: 1966 vs 1991"
+  },
+  {
+   "value": 0.989474,
+   "what": "ratio Zimbabwe: 1966 / 1991"
+  },
+  {
+   "value": 1.010638,
+   "what": "ratio Zimbabwe: 1991 / 1966"
+  },
+  {
+   "value": 7.4,
+   "what": "difference Zimbabwe: 1966 vs 1996"
+  },
+  {
+   "value": 1.15102,
+   "what": "ratio Zimbabwe: 1966 / 1996"
+  },
+  {
+   "value": 0.868794,
+   "what": "ratio Zimbabwe: 1996 / 1966"
+  },
+  {
+   "value": 11.9,
+   "what": "difference Zimbabwe: 1966 vs 2001"
+  },
+  {
+   "value": 1.267416,
+   "what": "ratio Zimbabwe: 1966 / 2001"
+  },
+  {
+   "value": 0.789007,
+   "what": "ratio Zimbabwe: 2001 / 1966"
+  },
+  {
+   "value": 9.3,
+   "what": "difference Zimbabwe: 1966 vs 2006"
+  },
+  {
+   "value": 1.197452,
+   "what": "ratio Zimbabwe: 1966 / 2006"
+  },
+  {
+   "value": 0.835106,
+   "what": "ratio Zimbabwe: 2006 / 1966"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Zimbabwe: 1966 vs 2011"
+  },
+  {
+   "value": 1.046382,
+   "what": "ratio Zimbabwe: 1966 / 2011"
+  },
+  {
+   "value": 0.955674,
+   "what": "ratio Zimbabwe: 2011 / 1966"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Zimbabwe: 1966 vs 2016"
+  },
+  {
+   "value": 0.943144,
+   "what": "ratio Zimbabwe: 1966 / 2016"
+  },
+  {
+   "value": 1.060284,
+   "what": "ratio Zimbabwe: 2016 / 1966"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Zimbabwe: 1971 vs 1976"
+  },
+  {
+   "value": 1.006944,
+   "what": "ratio Zimbabwe: 1971 / 1976"
+  },
+  {
+   "value": 0.993103,
+   "what": "ratio Zimbabwe: 1976 / 1971"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Zimbabwe: 1971 vs 1981"
+  },
+  {
+   "value": 0.976431,
+   "what": "ratio Zimbabwe: 1971 / 1981"
+  },
+  {
+   "value": 1.024138,
+   "what": "ratio Zimbabwe: 1981 / 1971"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Zimbabwe: 1971 vs 1986"
+  },
+  {
+   "value": 0.95082,
+   "what": "ratio Zimbabwe: 1971 / 1986"
+  },
+  {
+   "value": 1.051724,
+   "what": "ratio Zimbabwe: 1986 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Zimbabwe: 1971 vs 1991"
+  },
+  {
+   "value": 1.017544,
+   "what": "ratio Zimbabwe: 1971 / 1991"
+  },
+  {
+   "value": 0.982759,
+   "what": "ratio Zimbabwe: 1991 / 1971"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Zimbabwe: 1971 vs 1996"
+  },
+  {
+   "value": 1.183673,
+   "what": "ratio Zimbabwe: 1971 / 1996"
+  },
+  {
+   "value": 0.844828,
+   "what": "ratio Zimbabwe: 1996 / 1971"
+  },
+  {
+   "value": 13.5,
+   "what": "difference Zimbabwe: 1971 vs 2001"
+  },
+  {
+   "value": 1.303371,
+   "what": "ratio Zimbabwe: 1971 / 2001"
+  },
+  {
+   "value": 0.767241,
+   "what": "ratio Zimbabwe: 2001 / 1971"
+  },
+  {
+   "value": 10.9,
+   "what": "difference Zimbabwe: 1971 vs 2006"
+  },
+  {
+   "value": 1.231423,
+   "what": "ratio Zimbabwe: 1971 / 2006"
+  },
+  {
+   "value": 0.812069,
+   "what": "ratio Zimbabwe: 2006 / 1971"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Zimbabwe: 1971 vs 2011"
+  },
+  {
+   "value": 1.076067,
+   "what": "ratio Zimbabwe: 1971 / 2011"
+  },
+  {
+   "value": 0.92931,
+   "what": "ratio Zimbabwe: 2011 / 1971"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Zimbabwe: 1971 vs 2016"
+  },
+  {
+   "value": 0.9699,
+   "what": "ratio Zimbabwe: 1971 / 2016"
+  },
+  {
+   "value": 1.031034,
+   "what": "ratio Zimbabwe: 2016 / 1971"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Zimbabwe: 1976 vs 1981"
+  },
+  {
+   "value": 0.969697,
+   "what": "ratio Zimbabwe: 1976 / 1981"
+  },
+  {
+   "value": 1.03125,
+   "what": "ratio Zimbabwe: 1981 / 1976"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Zimbabwe: 1976 vs 1986"
+  },
+  {
+   "value": 0.944262,
+   "what": "ratio Zimbabwe: 1976 / 1986"
+  },
+  {
+   "value": 1.059028,
+   "what": "ratio Zimbabwe: 1986 / 1976"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Zimbabwe: 1976 vs 1991"
+  },
+  {
+   "value": 1.010526,
+   "what": "ratio Zimbabwe: 1976 / 1991"
+  },
+  {
+   "value": 0.989583,
+   "what": "ratio Zimbabwe: 1991 / 1976"
+  },
+  {
+   "value": 8.6,
+   "what": "difference Zimbabwe: 1976 vs 1996"
+  },
+  {
+   "value": 1.17551,
+   "what": "ratio Zimbabwe: 1976 / 1996"
+  },
+  {
+   "value": 0.850694,
+   "what": "ratio Zimbabwe: 1996 / 1976"
+  },
+  {
+   "value": 13.1,
+   "what": "difference Zimbabwe: 1976 vs 2001"
+  },
+  {
+   "value": 1.294382,
+   "what": "ratio Zimbabwe: 1976 / 2001"
+  },
+  {
+   "value": 0.772569,
+   "what": "ratio Zimbabwe: 2001 / 1976"
+  },
+  {
+   "value": 10.5,
+   "what": "difference Zimbabwe: 1976 vs 2006"
+  },
+  {
+   "value": 1.22293,
+   "what": "ratio Zimbabwe: 1976 / 2006"
+  },
+  {
+   "value": 0.817708,
+   "what": "ratio Zimbabwe: 2006 / 1976"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Zimbabwe: 1976 vs 2011"
+  },
+  {
+   "value": 1.068646,
+   "what": "ratio Zimbabwe: 1976 / 2011"
+  },
+  {
+   "value": 0.935764,
+   "what": "ratio Zimbabwe: 2011 / 1976"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Zimbabwe: 1976 vs 2016"
+  },
+  {
+   "value": 0.963211,
+   "what": "ratio Zimbabwe: 1976 / 2016"
+  },
+  {
+   "value": 1.038194,
+   "what": "ratio Zimbabwe: 2016 / 1976"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Zimbabwe: 1981 vs 1986"
+  },
+  {
+   "value": 0.97377,
+   "what": "ratio Zimbabwe: 1981 / 1986"
+  },
+  {
+   "value": 1.026936,
+   "what": "ratio Zimbabwe: 1986 / 1981"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Zimbabwe: 1981 vs 1991"
+  },
+  {
+   "value": 1.042105,
+   "what": "ratio Zimbabwe: 1981 / 1991"
+  },
+  {
+   "value": 0.959596,
+   "what": "ratio Zimbabwe: 1991 / 1981"
+  },
+  {
+   "value": 10.4,
+   "what": "difference Zimbabwe: 1981 vs 1996"
+  },
+  {
+   "value": 1.212245,
+   "what": "ratio Zimbabwe: 1981 / 1996"
+  },
+  {
+   "value": 0.824916,
+   "what": "ratio Zimbabwe: 1996 / 1981"
+  },
+  {
+   "value": 14.9,
+   "what": "difference Zimbabwe: 1981 vs 2001"
+  },
+  {
+   "value": 1.334831,
+   "what": "ratio Zimbabwe: 1981 / 2001"
+  },
+  {
+   "value": 0.749158,
+   "what": "ratio Zimbabwe: 2001 / 1981"
+  },
+  {
+   "value": 12.3,
+   "what": "difference Zimbabwe: 1981 vs 2006"
+  },
+  {
+   "value": 1.261146,
+   "what": "ratio Zimbabwe: 1981 / 2006"
+  },
+  {
+   "value": 0.792929,
+   "what": "ratio Zimbabwe: 2006 / 1981"
+  },
+  {
+   "value": 5.5,
+   "what": "difference Zimbabwe: 1981 vs 2011"
+  },
+  {
+   "value": 1.102041,
+   "what": "ratio Zimbabwe: 1981 / 2011"
+  },
+  {
+   "value": 0.907407,
+   "what": "ratio Zimbabwe: 2011 / 1981"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Zimbabwe: 1981 vs 2016"
+  },
+  {
+   "value": 0.993311,
+   "what": "ratio Zimbabwe: 1981 / 2016"
+  },
+  {
+   "value": 1.006734,
+   "what": "ratio Zimbabwe: 2016 / 1981"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Zimbabwe: 1986 vs 1991"
+  },
+  {
+   "value": 1.070175,
+   "what": "ratio Zimbabwe: 1986 / 1991"
+  },
+  {
+   "value": 0.934426,
+   "what": "ratio Zimbabwe: 1991 / 1986"
+  },
+  {
+   "value": 12.0,
+   "what": "difference Zimbabwe: 1986 vs 1996"
+  },
+  {
+   "value": 1.244898,
+   "what": "ratio Zimbabwe: 1986 / 1996"
+  },
+  {
+   "value": 0.803279,
+   "what": "ratio Zimbabwe: 1996 / 1986"
+  },
+  {
+   "value": 16.5,
+   "what": "difference Zimbabwe: 1986 vs 2001"
+  },
+  {
+   "value": 1.370787,
+   "what": "ratio Zimbabwe: 1986 / 2001"
+  },
+  {
+   "value": 0.729508,
+   "what": "ratio Zimbabwe: 2001 / 1986"
+  },
+  {
+   "value": 13.9,
+   "what": "difference Zimbabwe: 1986 vs 2006"
+  },
+  {
+   "value": 1.295117,
+   "what": "ratio Zimbabwe: 1986 / 2006"
+  },
+  {
+   "value": 0.772131,
+   "what": "ratio Zimbabwe: 2006 / 1986"
+  },
+  {
+   "value": 7.1,
+   "what": "difference Zimbabwe: 1986 vs 2011"
+  },
+  {
+   "value": 1.131725,
+   "what": "ratio Zimbabwe: 1986 / 2011"
+  },
+  {
+   "value": 0.883607,
+   "what": "ratio Zimbabwe: 2011 / 1986"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Zimbabwe: 1986 vs 2016"
+  },
+  {
+   "value": 1.020067,
+   "what": "ratio Zimbabwe: 1986 / 2016"
+  },
+  {
+   "value": 0.980328,
+   "what": "ratio Zimbabwe: 2016 / 1986"
+  },
+  {
+   "value": 8.0,
+   "what": "difference Zimbabwe: 1991 vs 1996"
+  },
+  {
+   "value": 1.163265,
+   "what": "ratio Zimbabwe: 1991 / 1996"
+  },
+  {
+   "value": 0.859649,
+   "what": "ratio Zimbabwe: 1996 / 1991"
+  },
+  {
+   "value": 12.5,
+   "what": "difference Zimbabwe: 1991 vs 2001"
+  },
+  {
+   "value": 1.280899,
+   "what": "ratio Zimbabwe: 1991 / 2001"
+  },
+  {
+   "value": 0.780702,
+   "what": "ratio Zimbabwe: 2001 / 1991"
+  },
+  {
+   "value": 9.9,
+   "what": "difference Zimbabwe: 1991 vs 2006"
+  },
+  {
+   "value": 1.210191,
+   "what": "ratio Zimbabwe: 1991 / 2006"
+  },
+  {
+   "value": 0.826316,
+   "what": "ratio Zimbabwe: 2006 / 1991"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Zimbabwe: 1991 vs 2011"
+  },
+  {
+   "value": 1.057514,
+   "what": "ratio Zimbabwe: 1991 / 2011"
+  },
+  {
+   "value": 0.945614,
+   "what": "ratio Zimbabwe: 2011 / 1991"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Zimbabwe: 1991 vs 2016"
+  },
+  {
+   "value": 0.953177,
+   "what": "ratio Zimbabwe: 1991 / 2016"
+  },
+  {
+   "value": 1.049123,
+   "what": "ratio Zimbabwe: 2016 / 1991"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Zimbabwe: 1996 vs 2001"
+  },
+  {
+   "value": 1.101124,
+   "what": "ratio Zimbabwe: 1996 / 2001"
+  },
+  {
+   "value": 0.908163,
+   "what": "ratio Zimbabwe: 2001 / 1996"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Zimbabwe: 1996 vs 2006"
+  },
+  {
+   "value": 1.04034,
+   "what": "ratio Zimbabwe: 1996 / 2006"
+  },
+  {
+   "value": 0.961224,
+   "what": "ratio Zimbabwe: 2006 / 1996"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Zimbabwe: 1996 vs 2011"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Zimbabwe: 1996 / 2011"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Zimbabwe: 2011 / 1996"
+  },
+  {
+   "value": 10.8,
+   "what": "difference Zimbabwe: 1996 vs 2016"
+  },
+  {
+   "value": 0.819398,
+   "what": "ratio Zimbabwe: 1996 / 2016"
+  },
+  {
+   "value": 1.220408,
+   "what": "ratio Zimbabwe: 2016 / 1996"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Zimbabwe: 2001 vs 2006"
+  },
+  {
+   "value": 0.944798,
+   "what": "ratio Zimbabwe: 2001 / 2006"
+  },
+  {
+   "value": 1.058427,
+   "what": "ratio Zimbabwe: 2006 / 2001"
+  },
+  {
+   "value": 9.4,
+   "what": "difference Zimbabwe: 2001 vs 2011"
+  },
+  {
+   "value": 0.825603,
+   "what": "ratio Zimbabwe: 2001 / 2011"
+  },
+  {
+   "value": 1.211236,
+   "what": "ratio Zimbabwe: 2011 / 2001"
+  },
+  {
+   "value": 15.3,
+   "what": "difference Zimbabwe: 2001 vs 2016"
+  },
+  {
+   "value": 0.744147,
+   "what": "ratio Zimbabwe: 2001 / 2016"
+  },
+  {
+   "value": 1.34382,
+   "what": "ratio Zimbabwe: 2016 / 2001"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Zimbabwe: 2006 vs 2011"
+  },
+  {
+   "value": 0.87384,
+   "what": "ratio Zimbabwe: 2006 / 2011"
+  },
+  {
+   "value": 1.144374,
+   "what": "ratio Zimbabwe: 2011 / 2006"
+  },
+  {
+   "value": 12.7,
+   "what": "difference Zimbabwe: 2006 vs 2016"
+  },
+  {
+   "value": 0.787625,
+   "what": "ratio Zimbabwe: 2006 / 2016"
+  },
+  {
+   "value": 1.269639,
+   "what": "ratio Zimbabwe: 2016 / 2006"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Zimbabwe: 2011 vs 2016"
+  },
+  {
+   "value": 0.901338,
+   "what": "ratio Zimbabwe: 2011 / 2016"
+  },
+  {
+   "value": 1.109462,
+   "what": "ratio Zimbabwe: 2016 / 2011"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1961",
+   "1966",
+   "1971",
+   "1976",
+   "1981",
+   "1986",
+   "1991",
+   "1996",
+   "2001",
+   "2006",
+   "2011",
+   "2016"
+  ],
+  "series": [
+   "Zimbabwe"
+  ]
+ }
+}

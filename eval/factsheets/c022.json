@@ -1,0 +1,1461 @@
+{
+ "id": "c022",
+ "type": "line",
+ "complexity": "1",
+ "unit": "deaths per 100 births",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Child mortality, Azerbaijan, 1982-2002",
+ "x_label": "Year",
+ "y_label": "Child mortality (deaths per 100 births)",
+ "values": [
+  {
+   "x": "1982",
+   "series": "Azerbaijan",
+   "value": 11.1
+  },
+  {
+   "x": "1984",
+   "series": "Azerbaijan",
+   "value": 10.5
+  },
+  {
+   "x": "1986",
+   "series": "Azerbaijan",
+   "value": 10.1
+  },
+  {
+   "x": "1988",
+   "series": "Azerbaijan",
+   "value": 9.7
+  },
+  {
+   "x": "1990",
+   "series": "Azerbaijan",
+   "value": 9.5
+  },
+  {
+   "x": "1992",
+   "series": "Azerbaijan",
+   "value": 9.6
+  },
+  {
+   "x": "1994",
+   "series": "Azerbaijan",
+   "value": 9.5
+  },
+  {
+   "x": "1996",
+   "series": "Azerbaijan",
+   "value": 9.2
+  },
+  {
+   "x": "1998",
+   "series": "Azerbaijan",
+   "value": 8.4
+  },
+  {
+   "x": "2000",
+   "series": "Azerbaijan",
+   "value": 7.4
+  },
+  {
+   "x": "2002",
+   "series": "Azerbaijan",
+   "value": 6.4
+  }
+ ],
+ "series": {
+  "Azerbaijan": {
+   "first": {
+    "at": "1982",
+    "value": 11.1
+   },
+   "last": {
+    "at": "2002",
+    "value": 6.4
+   },
+   "change": -4.699999999999999,
+   "direction": "down",
+   "pct_change": -42.342342342342334,
+   "max": {
+    "at": "1982",
+    "value": 11.1
+   },
+   "min": {
+    "at": "2002",
+    "value": 6.4
+   },
+   "mean": 9.218181818181819,
+   "largest_step": {
+    "from": "1998",
+    "to": "2000",
+    "change": -1.0
+   },
+   "steps": [
+    {
+     "from": "1982",
+     "to": "1984",
+     "change": -0.5999999999999996,
+     "direction": "down"
+    },
+    {
+     "from": "1984",
+     "to": "1986",
+     "change": -0.40000000000000036,
+     "direction": "down"
+    },
+    {
+     "from": "1986",
+     "to": "1988",
+     "change": -0.40000000000000036,
+     "direction": "down"
+    },
+    {
+     "from": "1988",
+     "to": "1990",
+     "change": -0.1999999999999993,
+     "direction": "down"
+    },
+    {
+     "from": "1990",
+     "to": "1992",
+     "change": 0.09999999999999964,
+     "direction": "up"
+    },
+    {
+     "from": "1992",
+     "to": "1994",
+     "change": -0.09999999999999964,
+     "direction": "down"
+    },
+    {
+     "from": "1994",
+     "to": "1996",
+     "change": -0.3000000000000007,
+     "direction": "down"
+    },
+    {
+     "from": "1996",
+     "to": "1998",
+     "change": -0.7999999999999989,
+     "direction": "down"
+    },
+    {
+     "from": "1998",
+     "to": "2000",
+     "change": -1.0,
+     "direction": "down"
+    },
+    {
+     "from": "2000",
+     "to": "2002",
+     "change": -1.0,
+     "direction": "down"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1982": {
+   "max": {
+    "series": "Azerbaijan",
+    "value": 11.1
+   },
+   "min": {
+    "series": "Azerbaijan",
+    "value": 11.1
+   }
+  },
+  "1984": {
+   "max": {
+    "series": "Azerbaijan",
+    "value": 10.5
+   },
+   "min": {
+    "series": "Azerbaijan",
+    "value": 10.5
+   }
+  },
+  "1986": {
+   "max": {
+    "series": "Azerbaijan",
+    "value": 10.1
+   },
+   "min": {
+    "series": "Azerbaijan",
+    "value": 10.1
+   }
+  },
+  "1988": {
+   "max": {
+    "series": "Azerbaijan",
+    "value": 9.7
+   },
+   "min": {
+    "series": "Azerbaijan",
+    "value": 9.7
+   }
+  },
+  "1990": {
+   "max": {
+    "series": "Azerbaijan",
+    "value": 9.5
+   },
+   "min": {
+    "series": "Azerbaijan",
+    "value": 9.5
+   }
+  },
+  "1992": {
+   "max": {
+    "series": "Azerbaijan",
+    "value": 9.6
+   },
+   "min": {
+    "series": "Azerbaijan",
+    "value": 9.6
+   }
+  },
+  "1994": {
+   "max": {
+    "series": "Azerbaijan",
+    "value": 9.5
+   },
+   "min": {
+    "series": "Azerbaijan",
+    "value": 9.5
+   }
+  },
+  "1996": {
+   "max": {
+    "series": "Azerbaijan",
+    "value": 9.2
+   },
+   "min": {
+    "series": "Azerbaijan",
+    "value": 9.2
+   }
+  },
+  "1998": {
+   "max": {
+    "series": "Azerbaijan",
+    "value": 8.4
+   },
+   "min": {
+    "series": "Azerbaijan",
+    "value": 8.4
+   }
+  },
+  "2000": {
+   "max": {
+    "series": "Azerbaijan",
+    "value": 7.4
+   },
+   "min": {
+    "series": "Azerbaijan",
+    "value": 7.4
+   }
+  },
+  "2002": {
+   "max": {
+    "series": "Azerbaijan",
+    "value": 6.4
+   },
+   "min": {
+    "series": "Azerbaijan",
+    "value": 6.4
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1982",
+   "series": "Azerbaijan",
+   "value": 11.1
+  },
+  "min": {
+   "x": "2002",
+   "series": "Azerbaijan",
+   "value": 6.4
+  }
+ },
+ "numbers": [
+  {
+   "value": 11.1,
+   "what": "value Azerbaijan at 1982"
+  },
+  {
+   "value": 10.5,
+   "what": "value Azerbaijan at 1984"
+  },
+  {
+   "value": 10.1,
+   "what": "value Azerbaijan at 1986"
+  },
+  {
+   "value": 9.7,
+   "what": "value Azerbaijan at 1988"
+  },
+  {
+   "value": 9.5,
+   "what": "value Azerbaijan at 1990"
+  },
+  {
+   "value": 9.6,
+   "what": "value Azerbaijan at 1992"
+  },
+  {
+   "value": 9.5,
+   "what": "value Azerbaijan at 1994"
+  },
+  {
+   "value": 9.2,
+   "what": "value Azerbaijan at 1996"
+  },
+  {
+   "value": 8.4,
+   "what": "value Azerbaijan at 1998"
+  },
+  {
+   "value": 7.4,
+   "what": "value Azerbaijan at 2000"
+  },
+  {
+   "value": 6.4,
+   "what": "value Azerbaijan at 2002"
+  },
+  {
+   "value": 4.7,
+   "what": "change Azerbaijan 1982 to 2002"
+  },
+  {
+   "value": 9.218182,
+   "what": "mean Azerbaijan"
+  },
+  {
+   "value": 42.342342,
+   "what": "percent change Azerbaijan"
+  },
+  {
+   "value": 0.6,
+   "what": "change Azerbaijan 1982 to 1984"
+  },
+  {
+   "value": 5.405405,
+   "what": "percent change Azerbaijan 1982 to 1984"
+  },
+  {
+   "value": 1.0,
+   "what": "change Azerbaijan 1982 to 1986"
+  },
+  {
+   "value": 9.009009,
+   "what": "percent change Azerbaijan 1982 to 1986"
+  },
+  {
+   "value": 1.4,
+   "what": "change Azerbaijan 1982 to 1988"
+  },
+  {
+   "value": 12.612613,
+   "what": "percent change Azerbaijan 1982 to 1988"
+  },
+  {
+   "value": 1.6,
+   "what": "change Azerbaijan 1982 to 1990"
+  },
+  {
+   "value": 14.414414,
+   "what": "percent change Azerbaijan 1982 to 1990"
+  },
+  {
+   "value": 1.5,
+   "what": "change Azerbaijan 1982 to 1992"
+  },
+  {
+   "value": 13.513514,
+   "what": "percent change Azerbaijan 1982 to 1992"
+  },
+  {
+   "value": 1.6,
+   "what": "change Azerbaijan 1982 to 1994"
+  },
+  {
+   "value": 14.414414,
+   "what": "percent change Azerbaijan 1982 to 1994"
+  },
+  {
+   "value": 1.9,
+   "what": "change Azerbaijan 1982 to 1996"
+  },
+  {
+   "value": 17.117117,
+   "what": "percent change Azerbaijan 1982 to 1996"
+  },
+  {
+   "value": 2.7,
+   "what": "change Azerbaijan 1982 to 1998"
+  },
+  {
+   "value": 24.324324,
+   "what": "percent change Azerbaijan 1982 to 1998"
+  },
+  {
+   "value": 3.7,
+   "what": "change Azerbaijan 1982 to 2000"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Azerbaijan 1982 to 2000"
+  },
+  {
+   "value": 4.7,
+   "what": "change Azerbaijan 1982 to 2002"
+  },
+  {
+   "value": 42.342342,
+   "what": "percent change Azerbaijan 1982 to 2002"
+  },
+  {
+   "value": 0.4,
+   "what": "change Azerbaijan 1984 to 1986"
+  },
+  {
+   "value": 3.809524,
+   "what": "percent change Azerbaijan 1984 to 1986"
+  },
+  {
+   "value": 0.8,
+   "what": "change Azerbaijan 1984 to 1988"
+  },
+  {
+   "value": 7.619048,
+   "what": "percent change Azerbaijan 1984 to 1988"
+  },
+  {
+   "value": 1.0,
+   "what": "change Azerbaijan 1984 to 1990"
+  },
+  {
+   "value": 9.52381,
+   "what": "percent change Azerbaijan 1984 to 1990"
+  },
+  {
+   "value": 0.9,
+   "what": "change Azerbaijan 1984 to 1992"
+  },
+  {
+   "value": 8.571429,
+   "what": "percent change Azerbaijan 1984 to 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "change Azerbaijan 1984 to 1994"
+  },
+  {
+   "value": 9.52381,
+   "what": "percent change Azerbaijan 1984 to 1994"
+  },
+  {
+   "value": 1.3,
+   "what": "change Azerbaijan 1984 to 1996"
+  },
+  {
+   "value": 12.380952,
+   "what": "percent change Azerbaijan 1984 to 1996"
+  },
+  {
+   "value": 2.1,
+   "what": "change Azerbaijan 1984 to 1998"
+  },
+  {
+   "value": 20.0,
+   "what": "percent change Azerbaijan 1984 to 1998"
+  },
+  {
+   "value": 3.1,
+   "what": "change Azerbaijan 1984 to 2000"
+  },
+  {
+   "value": 29.52381,
+   "what": "percent change Azerbaijan 1984 to 2000"
+  },
+  {
+   "value": 4.1,
+   "what": "change Azerbaijan 1984 to 2002"
+  },
+  {
+   "value": 39.047619,
+   "what": "percent change Azerbaijan 1984 to 2002"
+  },
+  {
+   "value": 0.4,
+   "what": "change Azerbaijan 1986 to 1988"
+  },
+  {
+   "value": 3.960396,
+   "what": "percent change Azerbaijan 1986 to 1988"
+  },
+  {
+   "value": 0.6,
+   "what": "change Azerbaijan 1986 to 1990"
+  },
+  {
+   "value": 5.940594,
+   "what": "percent change Azerbaijan 1986 to 1990"
+  },
+  {
+   "value": 0.5,
+   "what": "change Azerbaijan 1986 to 1992"
+  },
+  {
+   "value": 4.950495,
+   "what": "percent change Azerbaijan 1986 to 1992"
+  },
+  {
+   "value": 0.6,
+   "what": "change Azerbaijan 1986 to 1994"
+  },
+  {
+   "value": 5.940594,
+   "what": "percent change Azerbaijan 1986 to 1994"
+  },
+  {
+   "value": 0.9,
+   "what": "change Azerbaijan 1986 to 1996"
+  },
+  {
+   "value": 8.910891,
+   "what": "percent change Azerbaijan 1986 to 1996"
+  },
+  {
+   "value": 1.7,
+   "what": "change Azerbaijan 1986 to 1998"
+  },
+  {
+   "value": 16.831683,
+   "what": "percent change Azerbaijan 1986 to 1998"
+  },
+  {
+   "value": 2.7,
+   "what": "change Azerbaijan 1986 to 2000"
+  },
+  {
+   "value": 26.732673,
+   "what": "percent change Azerbaijan 1986 to 2000"
+  },
+  {
+   "value": 3.7,
+   "what": "change Azerbaijan 1986 to 2002"
+  },
+  {
+   "value": 36.633663,
+   "what": "percent change Azerbaijan 1986 to 2002"
+  },
+  {
+   "value": 0.2,
+   "what": "change Azerbaijan 1988 to 1990"
+  },
+  {
+   "value": 2.061856,
+   "what": "percent change Azerbaijan 1988 to 1990"
+  },
+  {
+   "value": 0.1,
+   "what": "change Azerbaijan 1988 to 1992"
+  },
+  {
+   "value": 1.030928,
+   "what": "percent change Azerbaijan 1988 to 1992"
+  },
+  {
+   "value": 0.2,
+   "what": "change Azerbaijan 1988 to 1994"
+  },
+  {
+   "value": 2.061856,
+   "what": "percent change Azerbaijan 1988 to 1994"
+  },
+  {
+   "value": 0.5,
+   "what": "change Azerbaijan 1988 to 1996"
+  },
+  {
+   "value": 5.154639,
+   "what": "percent change Azerbaijan 1988 to 1996"
+  },
+  {
+   "value": 1.3,
+   "what": "change Azerbaijan 1988 to 1998"
+  },
+  {
+   "value": 13.402062,
+   "what": "percent change Azerbaijan 1988 to 1998"
+  },
+  {
+   "value": 2.3,
+   "what": "change Azerbaijan 1988 to 2000"
+  },
+  {
+   "value": 23.71134,
+   "what": "percent change Azerbaijan 1988 to 2000"
+  },
+  {
+   "value": 3.3,
+   "what": "change Azerbaijan 1988 to 2002"
+  },
+  {
+   "value": 34.020619,
+   "what": "percent change Azerbaijan 1988 to 2002"
+  },
+  {
+   "value": 0.1,
+   "what": "change Azerbaijan 1990 to 1992"
+  },
+  {
+   "value": 1.052632,
+   "what": "percent change Azerbaijan 1990 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "change Azerbaijan 1990 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Azerbaijan 1990 to 1994"
+  },
+  {
+   "value": 0.3,
+   "what": "change Azerbaijan 1990 to 1996"
+  },
+  {
+   "value": 3.157895,
+   "what": "percent change Azerbaijan 1990 to 1996"
+  },
+  {
+   "value": 1.1,
+   "what": "change Azerbaijan 1990 to 1998"
+  },
+  {
+   "value": 11.578947,
+   "what": "percent change Azerbaijan 1990 to 1998"
+  },
+  {
+   "value": 2.1,
+   "what": "change Azerbaijan 1990 to 2000"
+  },
+  {
+   "value": 22.105263,
+   "what": "percent change Azerbaijan 1990 to 2000"
+  },
+  {
+   "value": 3.1,
+   "what": "change Azerbaijan 1990 to 2002"
+  },
+  {
+   "value": 32.631579,
+   "what": "percent change Azerbaijan 1990 to 2002"
+  },
+  {
+   "value": 0.1,
+   "what": "change Azerbaijan 1992 to 1994"
+  },
+  {
+   "value": 1.041667,
+   "what": "percent change Azerbaijan 1992 to 1994"
+  },
+  {
+   "value": 0.4,
+   "what": "change Azerbaijan 1992 to 1996"
+  },
+  {
+   "value": 4.166667,
+   "what": "percent change Azerbaijan 1992 to 1996"
+  },
+  {
+   "value": 1.2,
+   "what": "change Azerbaijan 1992 to 1998"
+  },
+  {
+   "value": 12.5,
+   "what": "percent change Azerbaijan 1992 to 1998"
+  },
+  {
+   "value": 2.2,
+   "what": "change Azerbaijan 1992 to 2000"
+  },
+  {
+   "value": 22.916667,
+   "what": "percent change Azerbaijan 1992 to 2000"
+  },
+  {
+   "value": 3.2,
+   "what": "change Azerbaijan 1992 to 2002"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Azerbaijan 1992 to 2002"
+  },
+  {
+   "value": 0.3,
+   "what": "change Azerbaijan 1994 to 1996"
+  },
+  {
+   "value": 3.157895,
+   "what": "percent change Azerbaijan 1994 to 1996"
+  },
+  {
+   "value": 1.1,
+   "what": "change Azerbaijan 1994 to 1998"
+  },
+  {
+   "value": 11.578947,
+   "what": "percent change Azerbaijan 1994 to 1998"
+  },
+  {
+   "value": 2.1,
+   "what": "change Azerbaijan 1994 to 2000"
+  },
+  {
+   "value": 22.105263,
+   "what": "percent change Azerbaijan 1994 to 2000"
+  },
+  {
+   "value": 3.1,
+   "what": "change Azerbaijan 1994 to 2002"
+  },
+  {
+   "value": 32.631579,
+   "what": "percent change Azerbaijan 1994 to 2002"
+  },
+  {
+   "value": 0.8,
+   "what": "change Azerbaijan 1996 to 1998"
+  },
+  {
+   "value": 8.695652,
+   "what": "percent change Azerbaijan 1996 to 1998"
+  },
+  {
+   "value": 1.8,
+   "what": "change Azerbaijan 1996 to 2000"
+  },
+  {
+   "value": 19.565217,
+   "what": "percent change Azerbaijan 1996 to 2000"
+  },
+  {
+   "value": 2.8,
+   "what": "change Azerbaijan 1996 to 2002"
+  },
+  {
+   "value": 30.434783,
+   "what": "percent change Azerbaijan 1996 to 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "change Azerbaijan 1998 to 2000"
+  },
+  {
+   "value": 11.904762,
+   "what": "percent change Azerbaijan 1998 to 2000"
+  },
+  {
+   "value": 2.0,
+   "what": "change Azerbaijan 1998 to 2002"
+  },
+  {
+   "value": 23.809524,
+   "what": "percent change Azerbaijan 1998 to 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "change Azerbaijan 2000 to 2002"
+  },
+  {
+   "value": 13.513514,
+   "what": "percent change Azerbaijan 2000 to 2002"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Azerbaijan: 1982 vs 1984"
+  },
+  {
+   "value": 1.057143,
+   "what": "ratio Azerbaijan: 1982 / 1984"
+  },
+  {
+   "value": 0.945946,
+   "what": "ratio Azerbaijan: 1984 / 1982"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Azerbaijan: 1982 vs 1986"
+  },
+  {
+   "value": 1.09901,
+   "what": "ratio Azerbaijan: 1982 / 1986"
+  },
+  {
+   "value": 0.90991,
+   "what": "ratio Azerbaijan: 1986 / 1982"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Azerbaijan: 1982 vs 1988"
+  },
+  {
+   "value": 1.14433,
+   "what": "ratio Azerbaijan: 1982 / 1988"
+  },
+  {
+   "value": 0.873874,
+   "what": "ratio Azerbaijan: 1988 / 1982"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Azerbaijan: 1982 vs 1990"
+  },
+  {
+   "value": 1.168421,
+   "what": "ratio Azerbaijan: 1982 / 1990"
+  },
+  {
+   "value": 0.855856,
+   "what": "ratio Azerbaijan: 1990 / 1982"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Azerbaijan: 1982 vs 1992"
+  },
+  {
+   "value": 1.15625,
+   "what": "ratio Azerbaijan: 1982 / 1992"
+  },
+  {
+   "value": 0.864865,
+   "what": "ratio Azerbaijan: 1992 / 1982"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Azerbaijan: 1982 vs 1994"
+  },
+  {
+   "value": 1.168421,
+   "what": "ratio Azerbaijan: 1982 / 1994"
+  },
+  {
+   "value": 0.855856,
+   "what": "ratio Azerbaijan: 1994 / 1982"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Azerbaijan: 1982 vs 1996"
+  },
+  {
+   "value": 1.206522,
+   "what": "ratio Azerbaijan: 1982 / 1996"
+  },
+  {
+   "value": 0.828829,
+   "what": "ratio Azerbaijan: 1996 / 1982"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Azerbaijan: 1982 vs 1998"
+  },
+  {
+   "value": 1.321429,
+   "what": "ratio Azerbaijan: 1982 / 1998"
+  },
+  {
+   "value": 0.756757,
+   "what": "ratio Azerbaijan: 1998 / 1982"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Azerbaijan: 1982 vs 2000"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Azerbaijan: 1982 / 2000"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Azerbaijan: 2000 / 1982"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Azerbaijan: 1982 vs 2002"
+  },
+  {
+   "value": 1.734375,
+   "what": "ratio Azerbaijan: 1982 / 2002"
+  },
+  {
+   "value": 0.576577,
+   "what": "ratio Azerbaijan: 2002 / 1982"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Azerbaijan: 1984 vs 1986"
+  },
+  {
+   "value": 1.039604,
+   "what": "ratio Azerbaijan: 1984 / 1986"
+  },
+  {
+   "value": 0.961905,
+   "what": "ratio Azerbaijan: 1986 / 1984"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Azerbaijan: 1984 vs 1988"
+  },
+  {
+   "value": 1.082474,
+   "what": "ratio Azerbaijan: 1984 / 1988"
+  },
+  {
+   "value": 0.92381,
+   "what": "ratio Azerbaijan: 1988 / 1984"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Azerbaijan: 1984 vs 1990"
+  },
+  {
+   "value": 1.105263,
+   "what": "ratio Azerbaijan: 1984 / 1990"
+  },
+  {
+   "value": 0.904762,
+   "what": "ratio Azerbaijan: 1990 / 1984"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Azerbaijan: 1984 vs 1992"
+  },
+  {
+   "value": 1.09375,
+   "what": "ratio Azerbaijan: 1984 / 1992"
+  },
+  {
+   "value": 0.914286,
+   "what": "ratio Azerbaijan: 1992 / 1984"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Azerbaijan: 1984 vs 1994"
+  },
+  {
+   "value": 1.105263,
+   "what": "ratio Azerbaijan: 1984 / 1994"
+  },
+  {
+   "value": 0.904762,
+   "what": "ratio Azerbaijan: 1994 / 1984"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Azerbaijan: 1984 vs 1996"
+  },
+  {
+   "value": 1.141304,
+   "what": "ratio Azerbaijan: 1984 / 1996"
+  },
+  {
+   "value": 0.87619,
+   "what": "ratio Azerbaijan: 1996 / 1984"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Azerbaijan: 1984 vs 1998"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Azerbaijan: 1984 / 1998"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Azerbaijan: 1998 / 1984"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Azerbaijan: 1984 vs 2000"
+  },
+  {
+   "value": 1.418919,
+   "what": "ratio Azerbaijan: 1984 / 2000"
+  },
+  {
+   "value": 0.704762,
+   "what": "ratio Azerbaijan: 2000 / 1984"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Azerbaijan: 1984 vs 2002"
+  },
+  {
+   "value": 1.640625,
+   "what": "ratio Azerbaijan: 1984 / 2002"
+  },
+  {
+   "value": 0.609524,
+   "what": "ratio Azerbaijan: 2002 / 1984"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Azerbaijan: 1986 vs 1988"
+  },
+  {
+   "value": 1.041237,
+   "what": "ratio Azerbaijan: 1986 / 1988"
+  },
+  {
+   "value": 0.960396,
+   "what": "ratio Azerbaijan: 1988 / 1986"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Azerbaijan: 1986 vs 1990"
+  },
+  {
+   "value": 1.063158,
+   "what": "ratio Azerbaijan: 1986 / 1990"
+  },
+  {
+   "value": 0.940594,
+   "what": "ratio Azerbaijan: 1990 / 1986"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Azerbaijan: 1986 vs 1992"
+  },
+  {
+   "value": 1.052083,
+   "what": "ratio Azerbaijan: 1986 / 1992"
+  },
+  {
+   "value": 0.950495,
+   "what": "ratio Azerbaijan: 1992 / 1986"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Azerbaijan: 1986 vs 1994"
+  },
+  {
+   "value": 1.063158,
+   "what": "ratio Azerbaijan: 1986 / 1994"
+  },
+  {
+   "value": 0.940594,
+   "what": "ratio Azerbaijan: 1994 / 1986"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Azerbaijan: 1986 vs 1996"
+  },
+  {
+   "value": 1.097826,
+   "what": "ratio Azerbaijan: 1986 / 1996"
+  },
+  {
+   "value": 0.910891,
+   "what": "ratio Azerbaijan: 1996 / 1986"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Azerbaijan: 1986 vs 1998"
+  },
+  {
+   "value": 1.202381,
+   "what": "ratio Azerbaijan: 1986 / 1998"
+  },
+  {
+   "value": 0.831683,
+   "what": "ratio Azerbaijan: 1998 / 1986"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Azerbaijan: 1986 vs 2000"
+  },
+  {
+   "value": 1.364865,
+   "what": "ratio Azerbaijan: 1986 / 2000"
+  },
+  {
+   "value": 0.732673,
+   "what": "ratio Azerbaijan: 2000 / 1986"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Azerbaijan: 1986 vs 2002"
+  },
+  {
+   "value": 1.578125,
+   "what": "ratio Azerbaijan: 1986 / 2002"
+  },
+  {
+   "value": 0.633663,
+   "what": "ratio Azerbaijan: 2002 / 1986"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Azerbaijan: 1988 vs 1990"
+  },
+  {
+   "value": 1.021053,
+   "what": "ratio Azerbaijan: 1988 / 1990"
+  },
+  {
+   "value": 0.979381,
+   "what": "ratio Azerbaijan: 1990 / 1988"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Azerbaijan: 1988 vs 1992"
+  },
+  {
+   "value": 1.010417,
+   "what": "ratio Azerbaijan: 1988 / 1992"
+  },
+  {
+   "value": 0.989691,
+   "what": "ratio Azerbaijan: 1992 / 1988"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Azerbaijan: 1988 vs 1994"
+  },
+  {
+   "value": 1.021053,
+   "what": "ratio Azerbaijan: 1988 / 1994"
+  },
+  {
+   "value": 0.979381,
+   "what": "ratio Azerbaijan: 1994 / 1988"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Azerbaijan: 1988 vs 1996"
+  },
+  {
+   "value": 1.054348,
+   "what": "ratio Azerbaijan: 1988 / 1996"
+  },
+  {
+   "value": 0.948454,
+   "what": "ratio Azerbaijan: 1996 / 1988"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Azerbaijan: 1988 vs 1998"
+  },
+  {
+   "value": 1.154762,
+   "what": "ratio Azerbaijan: 1988 / 1998"
+  },
+  {
+   "value": 0.865979,
+   "what": "ratio Azerbaijan: 1998 / 1988"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Azerbaijan: 1988 vs 2000"
+  },
+  {
+   "value": 1.310811,
+   "what": "ratio Azerbaijan: 1988 / 2000"
+  },
+  {
+   "value": 0.762887,
+   "what": "ratio Azerbaijan: 2000 / 1988"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Azerbaijan: 1988 vs 2002"
+  },
+  {
+   "value": 1.515625,
+   "what": "ratio Azerbaijan: 1988 / 2002"
+  },
+  {
+   "value": 0.659794,
+   "what": "ratio Azerbaijan: 2002 / 1988"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Azerbaijan: 1990 vs 1992"
+  },
+  {
+   "value": 0.989583,
+   "what": "ratio Azerbaijan: 1990 / 1992"
+  },
+  {
+   "value": 1.010526,
+   "what": "ratio Azerbaijan: 1992 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Azerbaijan: 1990 vs 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Azerbaijan: 1990 / 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Azerbaijan: 1994 / 1990"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Azerbaijan: 1990 vs 1996"
+  },
+  {
+   "value": 1.032609,
+   "what": "ratio Azerbaijan: 1990 / 1996"
+  },
+  {
+   "value": 0.968421,
+   "what": "ratio Azerbaijan: 1996 / 1990"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Azerbaijan: 1990 vs 1998"
+  },
+  {
+   "value": 1.130952,
+   "what": "ratio Azerbaijan: 1990 / 1998"
+  },
+  {
+   "value": 0.884211,
+   "what": "ratio Azerbaijan: 1998 / 1990"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Azerbaijan: 1990 vs 2000"
+  },
+  {
+   "value": 1.283784,
+   "what": "ratio Azerbaijan: 1990 / 2000"
+  },
+  {
+   "value": 0.778947,
+   "what": "ratio Azerbaijan: 2000 / 1990"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Azerbaijan: 1990 vs 2002"
+  },
+  {
+   "value": 1.484375,
+   "what": "ratio Azerbaijan: 1990 / 2002"
+  },
+  {
+   "value": 0.673684,
+   "what": "ratio Azerbaijan: 2002 / 1990"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Azerbaijan: 1992 vs 1994"
+  },
+  {
+   "value": 1.010526,
+   "what": "ratio Azerbaijan: 1992 / 1994"
+  },
+  {
+   "value": 0.989583,
+   "what": "ratio Azerbaijan: 1994 / 1992"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Azerbaijan: 1992 vs 1996"
+  },
+  {
+   "value": 1.043478,
+   "what": "ratio Azerbaijan: 1992 / 1996"
+  },
+  {
+   "value": 0.958333,
+   "what": "ratio Azerbaijan: 1996 / 1992"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Azerbaijan: 1992 vs 1998"
+  },
+  {
+   "value": 1.142857,
+   "what": "ratio Azerbaijan: 1992 / 1998"
+  },
+  {
+   "value": 0.875,
+   "what": "ratio Azerbaijan: 1998 / 1992"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Azerbaijan: 1992 vs 2000"
+  },
+  {
+   "value": 1.297297,
+   "what": "ratio Azerbaijan: 1992 / 2000"
+  },
+  {
+   "value": 0.770833,
+   "what": "ratio Azerbaijan: 2000 / 1992"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Azerbaijan: 1992 vs 2002"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Azerbaijan: 1992 / 2002"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Azerbaijan: 2002 / 1992"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Azerbaijan: 1994 vs 1996"
+  },
+  {
+   "value": 1.032609,
+   "what": "ratio Azerbaijan: 1994 / 1996"
+  },
+  {
+   "value": 0.968421,
+   "what": "ratio Azerbaijan: 1996 / 1994"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Azerbaijan: 1994 vs 1998"
+  },
+  {
+   "value": 1.130952,
+   "what": "ratio Azerbaijan: 1994 / 1998"
+  },
+  {
+   "value": 0.884211,
+   "what": "ratio Azerbaijan: 1998 / 1994"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Azerbaijan: 1994 vs 2000"
+  },
+  {
+   "value": 1.283784,
+   "what": "ratio Azerbaijan: 1994 / 2000"
+  },
+  {
+   "value": 0.778947,
+   "what": "ratio Azerbaijan: 2000 / 1994"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Azerbaijan: 1994 vs 2002"
+  },
+  {
+   "value": 1.484375,
+   "what": "ratio Azerbaijan: 1994 / 2002"
+  },
+  {
+   "value": 0.673684,
+   "what": "ratio Azerbaijan: 2002 / 1994"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Azerbaijan: 1996 vs 1998"
+  },
+  {
+   "value": 1.095238,
+   "what": "ratio Azerbaijan: 1996 / 1998"
+  },
+  {
+   "value": 0.913043,
+   "what": "ratio Azerbaijan: 1998 / 1996"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Azerbaijan: 1996 vs 2000"
+  },
+  {
+   "value": 1.243243,
+   "what": "ratio Azerbaijan: 1996 / 2000"
+  },
+  {
+   "value": 0.804348,
+   "what": "ratio Azerbaijan: 2000 / 1996"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Azerbaijan: 1996 vs 2002"
+  },
+  {
+   "value": 1.4375,
+   "what": "ratio Azerbaijan: 1996 / 2002"
+  },
+  {
+   "value": 0.695652,
+   "what": "ratio Azerbaijan: 2002 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Azerbaijan: 1998 vs 2000"
+  },
+  {
+   "value": 1.135135,
+   "what": "ratio Azerbaijan: 1998 / 2000"
+  },
+  {
+   "value": 0.880952,
+   "what": "ratio Azerbaijan: 2000 / 1998"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Azerbaijan: 1998 vs 2002"
+  },
+  {
+   "value": 1.3125,
+   "what": "ratio Azerbaijan: 1998 / 2002"
+  },
+  {
+   "value": 0.761905,
+   "what": "ratio Azerbaijan: 2002 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Azerbaijan: 2000 vs 2002"
+  },
+  {
+   "value": 1.15625,
+   "what": "ratio Azerbaijan: 2000 / 2002"
+  },
+  {
+   "value": 0.864865,
+   "what": "ratio Azerbaijan: 2002 / 2000"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1982",
+   "1984",
+   "1986",
+   "1988",
+   "1990",
+   "1992",
+   "1994",
+   "1996",
+   "1998",
+   "2000",
+   "2002"
+  ],
+  "series": [
+   "Azerbaijan"
+  ]
+ }
+}

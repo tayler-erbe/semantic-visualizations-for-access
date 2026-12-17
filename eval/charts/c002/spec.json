@@ -1,0 +1,16 @@
+{
+  "type": "grouped_bar",
+  "complexity": "5+",
+  "dataset": "share-of-the-population-with-access-to-electricity",
+  "title": "Share of people with electricity by country, 1990 to 2010",
+  "x_label": "Country",
+  "y_label": "Share of people with electricity (%)",
+  "unit": "%",
+  "decimals": 1,
+  "x_is_year": false,
+  "id": "c002",
+  "source": "Our World in Data, grapher/share-of-the-population-with-access-to-electricity; Data compiled from multiple sources by the World Bank - with minor processing by Our World in Data",
+  "source_url": "https://ourworldindata.org/grapher/share-of-the-population-with-access-to-electricity",
+  "license": "CC BY 4.0 (Our World in Data)",
+  "retrieved": "2026-12-16"
+}

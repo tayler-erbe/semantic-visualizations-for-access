@@ -1,0 +1,16 @@
+{
+  "type": "grouped_bar",
+  "complexity": "2-4",
+  "dataset": "share-of-individuals-using-the-internet",
+  "title": "Share of people using the internet by country, 2005 to 2010",
+  "x_label": "Country",
+  "y_label": "Share of people using the internet (%)",
+  "unit": "%",
+  "decimals": 1,
+  "x_is_year": false,
+  "id": "c052",
+  "source": "Our World in Data, grapher/share-of-individuals-using-the-internet; World Telecommunication/ICT Indicators Database - International Telecommunication Union (ITU), via World Bank (2026) - with major processing by Our World in Data",
+  "source_url": "https://ourworldindata.org/grapher/share-of-individuals-using-the-internet",
+  "license": "CC BY 4.0 (Our World in Data)",
+  "retrieved": "2026-12-16"
+}

@@ -1,0 +1,364 @@
+{
+ "id": "c071",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of people living in cities by country, 2018",
+ "x_label": "Country",
+ "y_label": "Share of people living in cities (%)",
+ "values": [
+  {
+   "x": "Aruba",
+   "series": "Share of people living in cities",
+   "value": 62.5
+  },
+  {
+   "x": "Democratic Republic of Congo",
+   "series": "Share of people living in cities",
+   "value": 42.5
+  },
+  {
+   "x": "Eswatini",
+   "series": "Share of people living in cities",
+   "value": 24.1
+  },
+  {
+   "x": "Japan",
+   "series": "Share of people living in cities",
+   "value": 91.6
+  },
+  {
+   "x": "Liberia",
+   "series": "Share of people living in cities",
+   "value": 52.3
+  },
+  {
+   "x": "Portugal",
+   "series": "Share of people living in cities",
+   "value": 61.1
+  }
+ ],
+ "series": {
+  "Share of people living in cities": {
+   "max": {
+    "at": "Japan",
+    "value": 91.6
+   },
+   "min": {
+    "at": "Eswatini",
+    "value": 24.1
+   },
+   "mean": 55.68333333333334
+  }
+ },
+ "categories": {
+  "Aruba": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 62.5
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 62.5
+   }
+  },
+  "Democratic Republic of Congo": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 42.5
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 42.5
+   }
+  },
+  "Eswatini": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 24.1
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 24.1
+   }
+  },
+  "Japan": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 91.6
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 91.6
+   }
+  },
+  "Liberia": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 52.3
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 52.3
+   }
+  },
+  "Portugal": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 61.1
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 61.1
+   }
+  }
+ },
+ "ranks": {
+  "Share of people living in cities": [
+   "Japan",
+   "Aruba",
+   "Portugal",
+   "Liberia",
+   "Democratic Republic of Congo",
+   "Eswatini"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Japan",
+   "series": "Share of people living in cities",
+   "value": 91.6
+  },
+  "min": {
+   "x": "Eswatini",
+   "series": "Share of people living in cities",
+   "value": 24.1
+  }
+ },
+ "numbers": [
+  {
+   "value": 62.5,
+   "what": "value Share of people living in cities at Aruba"
+  },
+  {
+   "value": 42.5,
+   "what": "value Share of people living in cities at Democratic Republic of Congo"
+  },
+  {
+   "value": 24.1,
+   "what": "value Share of people living in cities at Eswatini"
+  },
+  {
+   "value": 91.6,
+   "what": "value Share of people living in cities at Japan"
+  },
+  {
+   "value": 52.3,
+   "what": "value Share of people living in cities at Liberia"
+  },
+  {
+   "value": 61.1,
+   "what": "value Share of people living in cities at Portugal"
+  },
+  {
+   "value": 55.683333,
+   "what": "mean Share of people living in cities"
+  },
+  {
+   "value": 20.0,
+   "what": "difference Share of people living in cities: Aruba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 1.470588,
+   "what": "ratio Share of people living in cities: Aruba / Democratic Republic of Congo"
+  },
+  {
+   "value": 0.68,
+   "what": "ratio Share of people living in cities: Democratic Republic of Congo / Aruba"
+  },
+  {
+   "value": 38.4,
+   "what": "difference Share of people living in cities: Aruba vs Eswatini"
+  },
+  {
+   "value": 2.593361,
+   "what": "ratio Share of people living in cities: Aruba / Eswatini"
+  },
+  {
+   "value": 0.3856,
+   "what": "ratio Share of people living in cities: Eswatini / Aruba"
+  },
+  {
+   "value": 29.1,
+   "what": "difference Share of people living in cities: Aruba vs Japan"
+  },
+  {
+   "value": 0.682314,
+   "what": "ratio Share of people living in cities: Aruba / Japan"
+  },
+  {
+   "value": 1.4656,
+   "what": "ratio Share of people living in cities: Japan / Aruba"
+  },
+  {
+   "value": 10.2,
+   "what": "difference Share of people living in cities: Aruba vs Liberia"
+  },
+  {
+   "value": 1.195029,
+   "what": "ratio Share of people living in cities: Aruba / Liberia"
+  },
+  {
+   "value": 0.8368,
+   "what": "ratio Share of people living in cities: Liberia / Aruba"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Share of people living in cities: Aruba vs Portugal"
+  },
+  {
+   "value": 1.022913,
+   "what": "ratio Share of people living in cities: Aruba / Portugal"
+  },
+  {
+   "value": 0.9776,
+   "what": "ratio Share of people living in cities: Portugal / Aruba"
+  },
+  {
+   "value": 18.4,
+   "what": "difference Share of people living in cities: Democratic Republic of Congo vs Eswatini"
+  },
+  {
+   "value": 1.763485,
+   "what": "ratio Share of people living in cities: Democratic Republic of Congo / Eswatini"
+  },
+  {
+   "value": 0.567059,
+   "what": "ratio Share of people living in cities: Eswatini / Democratic Republic of Congo"
+  },
+  {
+   "value": 49.1,
+   "what": "difference Share of people living in cities: Democratic Republic of Congo vs Japan"
+  },
+  {
+   "value": 0.463974,
+   "what": "ratio Share of people living in cities: Democratic Republic of Congo / Japan"
+  },
+  {
+   "value": 2.155294,
+   "what": "ratio Share of people living in cities: Japan / Democratic Republic of Congo"
+  },
+  {
+   "value": 9.8,
+   "what": "difference Share of people living in cities: Democratic Republic of Congo vs Liberia"
+  },
+  {
+   "value": 0.81262,
+   "what": "ratio Share of people living in cities: Democratic Republic of Congo / Liberia"
+  },
+  {
+   "value": 1.230588,
+   "what": "ratio Share of people living in cities: Liberia / Democratic Republic of Congo"
+  },
+  {
+   "value": 18.6,
+   "what": "difference Share of people living in cities: Democratic Republic of Congo vs Portugal"
+  },
+  {
+   "value": 0.695581,
+   "what": "ratio Share of people living in cities: Democratic Republic of Congo / Portugal"
+  },
+  {
+   "value": 1.437647,
+   "what": "ratio Share of people living in cities: Portugal / Democratic Republic of Congo"
+  },
+  {
+   "value": 67.5,
+   "what": "difference Share of people living in cities: Eswatini vs Japan"
+  },
+  {
+   "value": 0.2631,
+   "what": "ratio Share of people living in cities: Eswatini / Japan"
+  },
+  {
+   "value": 3.80083,
+   "what": "ratio Share of people living in cities: Japan / Eswatini"
+  },
+  {
+   "value": 28.2,
+   "what": "difference Share of people living in cities: Eswatini vs Liberia"
+  },
+  {
+   "value": 0.460803,
+   "what": "ratio Share of people living in cities: Eswatini / Liberia"
+  },
+  {
+   "value": 2.170124,
+   "what": "ratio Share of people living in cities: Liberia / Eswatini"
+  },
+  {
+   "value": 37.0,
+   "what": "difference Share of people living in cities: Eswatini vs Portugal"
+  },
+  {
+   "value": 0.394435,
+   "what": "ratio Share of people living in cities: Eswatini / Portugal"
+  },
+  {
+   "value": 2.53527,
+   "what": "ratio Share of people living in cities: Portugal / Eswatini"
+  },
+  {
+   "value": 39.3,
+   "what": "difference Share of people living in cities: Japan vs Liberia"
+  },
+  {
+   "value": 1.751434,
+   "what": "ratio Share of people living in cities: Japan / Liberia"
+  },
+  {
+   "value": 0.570961,
+   "what": "ratio Share of people living in cities: Liberia / Japan"
+  },
+  {
+   "value": 30.5,
+   "what": "difference Share of people living in cities: Japan vs Portugal"
+  },
+  {
+   "value": 1.499182,
+   "what": "ratio Share of people living in cities: Japan / Portugal"
+  },
+  {
+   "value": 0.667031,
+   "what": "ratio Share of people living in cities: Portugal / Japan"
+  },
+  {
+   "value": 8.8,
+   "what": "difference Share of people living in cities: Liberia vs Portugal"
+  },
+  {
+   "value": 0.855974,
+   "what": "ratio Share of people living in cities: Liberia / Portugal"
+  },
+  {
+   "value": 1.16826,
+   "what": "ratio Share of people living in cities: Portugal / Liberia"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Aruba",
+   "Democratic Republic of Congo",
+   "Eswatini",
+   "Japan",
+   "Liberia",
+   "Portugal"
+  ],
+  "series": [
+   "Share of people living in cities"
+  ]
+ }
+}

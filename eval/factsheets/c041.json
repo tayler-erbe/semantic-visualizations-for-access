@@ -1,0 +1,1883 @@
+{
+ "id": "c041",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Life expectancy at birth, 3 countries, 1988-2018",
+ "x_label": "Year",
+ "y_label": "Life expectancy at birth (years)",
+ "values": [
+  {
+   "x": "1988",
+   "series": "Cote d'Ivoire",
+   "value": 53.1
+  },
+  {
+   "x": "1993",
+   "series": "Cote d'Ivoire",
+   "value": 52.2
+  },
+  {
+   "x": "1998",
+   "series": "Cote d'Ivoire",
+   "value": 51.2
+  },
+  {
+   "x": "2003",
+   "series": "Cote d'Ivoire",
+   "value": 51.4
+  },
+  {
+   "x": "2008",
+   "series": "Cote d'Ivoire",
+   "value": 54.2
+  },
+  {
+   "x": "2013",
+   "series": "Cote d'Ivoire",
+   "value": 57.1
+  },
+  {
+   "x": "2018",
+   "series": "Cote d'Ivoire",
+   "value": 59.8
+  },
+  {
+   "x": "1988",
+   "series": "Grenada",
+   "value": 70.0
+  },
+  {
+   "x": "1993",
+   "series": "Grenada",
+   "value": 71.5
+  },
+  {
+   "x": "1998",
+   "series": "Grenada",
+   "value": 72.8
+  },
+  {
+   "x": "2003",
+   "series": "Grenada",
+   "value": 73.3
+  },
+  {
+   "x": "2008",
+   "series": "Grenada",
+   "value": 74.4
+  },
+  {
+   "x": "2013",
+   "series": "Grenada",
+   "value": 75.0
+  },
+  {
+   "x": "2018",
+   "series": "Grenada",
+   "value": 75.0
+  },
+  {
+   "x": "1988",
+   "series": "Kenya",
+   "value": 60.3
+  },
+  {
+   "x": "1993",
+   "series": "Kenya",
+   "value": 56.7
+  },
+  {
+   "x": "1998",
+   "series": "Kenya",
+   "value": 55.6
+  },
+  {
+   "x": "2003",
+   "series": "Kenya",
+   "value": 57.4
+  },
+  {
+   "x": "2008",
+   "series": "Kenya",
+   "value": 60.0
+  },
+  {
+   "x": "2013",
+   "series": "Kenya",
+   "value": 61.7
+  },
+  {
+   "x": "2018",
+   "series": "Kenya",
+   "value": 62.8
+  }
+ ],
+ "series": {
+  "Cote d'Ivoire": {
+   "first": {
+    "at": "1988",
+    "value": 53.1
+   },
+   "last": {
+    "at": "2018",
+    "value": 59.8
+   },
+   "change": 6.699999999999996,
+   "direction": "up",
+   "pct_change": 12.617702448210915,
+   "max": {
+    "at": "2018",
+    "value": 59.8
+   },
+   "min": {
+    "at": "1998",
+    "value": 51.2
+   },
+   "mean": 54.142857142857146,
+   "largest_step": {
+    "from": "2008",
+    "to": "2013",
+    "change": 2.8999999999999986
+   },
+   "steps": [
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": -0.8999999999999986,
+     "direction": "down"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": -1.0,
+     "direction": "down"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 0.19999999999999574,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 2.8000000000000043,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 2.8999999999999986,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2018",
+     "change": 2.6999999999999957,
+     "direction": "up"
+    }
+   ]
+  },
+  "Grenada": {
+   "first": {
+    "at": "1988",
+    "value": 70.0
+   },
+   "last": {
+    "at": "2018",
+    "value": 75.0
+   },
+   "change": 5.0,
+   "direction": "up",
+   "pct_change": 7.142857142857142,
+   "max": {
+    "at": "2013",
+    "value": 75.0
+   },
+   "min": {
+    "at": "1988",
+    "value": 70.0
+   },
+   "mean": 73.14285714285714,
+   "largest_step": {
+    "from": "1988",
+    "to": "1993",
+    "change": 1.5
+   },
+   "steps": [
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": 1.2999999999999972,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 0.5,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 1.1000000000000085,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 0.5999999999999943,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2018",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Kenya": {
+   "first": {
+    "at": "1988",
+    "value": 60.3
+   },
+   "last": {
+    "at": "2018",
+    "value": 62.8
+   },
+   "change": 2.5,
+   "direction": "up",
+   "pct_change": 4.1459369817578775,
+   "max": {
+    "at": "2018",
+    "value": 62.8
+   },
+   "min": {
+    "at": "1998",
+    "value": 55.6
+   },
+   "mean": 59.214285714285715,
+   "largest_step": {
+    "from": "1988",
+    "to": "1993",
+    "change": -3.5999999999999943
+   },
+   "steps": [
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": -3.5999999999999943,
+     "direction": "down"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": -1.1000000000000014,
+     "direction": "down"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 1.7999999999999972,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 2.6000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 1.7000000000000028,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2018",
+     "change": 1.0999999999999943,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1988": {
+   "max": {
+    "series": "Grenada",
+    "value": 70.0
+   },
+   "min": {
+    "series": "Cote d'Ivoire",
+    "value": 53.1
+   }
+  },
+  "1993": {
+   "max": {
+    "series": "Grenada",
+    "value": 71.5
+   },
+   "min": {
+    "series": "Cote d'Ivoire",
+    "value": 52.2
+   }
+  },
+  "1998": {
+   "max": {
+    "series": "Grenada",
+    "value": 72.8
+   },
+   "min": {
+    "series": "Cote d'Ivoire",
+    "value": 51.2
+   }
+  },
+  "2003": {
+   "max": {
+    "series": "Grenada",
+    "value": 73.3
+   },
+   "min": {
+    "series": "Cote d'Ivoire",
+    "value": 51.4
+   }
+  },
+  "2008": {
+   "max": {
+    "series": "Grenada",
+    "value": 74.4
+   },
+   "min": {
+    "series": "Cote d'Ivoire",
+    "value": 54.2
+   }
+  },
+  "2013": {
+   "max": {
+    "series": "Grenada",
+    "value": 75.0
+   },
+   "min": {
+    "series": "Cote d'Ivoire",
+    "value": 57.1
+   }
+  },
+  "2018": {
+   "max": {
+    "series": "Grenada",
+    "value": 75.0
+   },
+   "min": {
+    "series": "Cote d'Ivoire",
+    "value": 59.8
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2018",
+   "series": "Grenada",
+   "value": 75.0
+  },
+  "min": {
+   "x": "1998",
+   "series": "Cote d'Ivoire",
+   "value": 51.2
+  }
+ },
+ "numbers": [
+  {
+   "value": 53.1,
+   "what": "value Cote d'Ivoire at 1988"
+  },
+  {
+   "value": 52.2,
+   "what": "value Cote d'Ivoire at 1993"
+  },
+  {
+   "value": 51.2,
+   "what": "value Cote d'Ivoire at 1998"
+  },
+  {
+   "value": 51.4,
+   "what": "value Cote d'Ivoire at 2003"
+  },
+  {
+   "value": 54.2,
+   "what": "value Cote d'Ivoire at 2008"
+  },
+  {
+   "value": 57.1,
+   "what": "value Cote d'Ivoire at 2013"
+  },
+  {
+   "value": 59.8,
+   "what": "value Cote d'Ivoire at 2018"
+  },
+  {
+   "value": 70.0,
+   "what": "value Grenada at 1988"
+  },
+  {
+   "value": 71.5,
+   "what": "value Grenada at 1993"
+  },
+  {
+   "value": 72.8,
+   "what": "value Grenada at 1998"
+  },
+  {
+   "value": 73.3,
+   "what": "value Grenada at 2003"
+  },
+  {
+   "value": 74.4,
+   "what": "value Grenada at 2008"
+  },
+  {
+   "value": 75.0,
+   "what": "value Grenada at 2013"
+  },
+  {
+   "value": 75.0,
+   "what": "value Grenada at 2018"
+  },
+  {
+   "value": 60.3,
+   "what": "value Kenya at 1988"
+  },
+  {
+   "value": 56.7,
+   "what": "value Kenya at 1993"
+  },
+  {
+   "value": 55.6,
+   "what": "value Kenya at 1998"
+  },
+  {
+   "value": 57.4,
+   "what": "value Kenya at 2003"
+  },
+  {
+   "value": 60.0,
+   "what": "value Kenya at 2008"
+  },
+  {
+   "value": 61.7,
+   "what": "value Kenya at 2013"
+  },
+  {
+   "value": 62.8,
+   "what": "value Kenya at 2018"
+  },
+  {
+   "value": 6.7,
+   "what": "change Cote d'Ivoire 1988 to 2018"
+  },
+  {
+   "value": 54.142857,
+   "what": "mean Cote d'Ivoire"
+  },
+  {
+   "value": 12.617702,
+   "what": "percent change Cote d'Ivoire"
+  },
+  {
+   "value": 0.9,
+   "what": "change Cote d'Ivoire 1988 to 1993"
+  },
+  {
+   "value": 1.694915,
+   "what": "percent change Cote d'Ivoire 1988 to 1993"
+  },
+  {
+   "value": 1.9,
+   "what": "change Cote d'Ivoire 1988 to 1998"
+  },
+  {
+   "value": 3.578154,
+   "what": "percent change Cote d'Ivoire 1988 to 1998"
+  },
+  {
+   "value": 1.7,
+   "what": "change Cote d'Ivoire 1988 to 2003"
+  },
+  {
+   "value": 3.201507,
+   "what": "percent change Cote d'Ivoire 1988 to 2003"
+  },
+  {
+   "value": 1.1,
+   "what": "change Cote d'Ivoire 1988 to 2008"
+  },
+  {
+   "value": 2.071563,
+   "what": "percent change Cote d'Ivoire 1988 to 2008"
+  },
+  {
+   "value": 4.0,
+   "what": "change Cote d'Ivoire 1988 to 2013"
+  },
+  {
+   "value": 7.532957,
+   "what": "percent change Cote d'Ivoire 1988 to 2013"
+  },
+  {
+   "value": 6.7,
+   "what": "change Cote d'Ivoire 1988 to 2018"
+  },
+  {
+   "value": 12.617702,
+   "what": "percent change Cote d'Ivoire 1988 to 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "change Cote d'Ivoire 1993 to 1998"
+  },
+  {
+   "value": 1.915709,
+   "what": "percent change Cote d'Ivoire 1993 to 1998"
+  },
+  {
+   "value": 0.8,
+   "what": "change Cote d'Ivoire 1993 to 2003"
+  },
+  {
+   "value": 1.532567,
+   "what": "percent change Cote d'Ivoire 1993 to 2003"
+  },
+  {
+   "value": 2.0,
+   "what": "change Cote d'Ivoire 1993 to 2008"
+  },
+  {
+   "value": 3.831418,
+   "what": "percent change Cote d'Ivoire 1993 to 2008"
+  },
+  {
+   "value": 4.9,
+   "what": "change Cote d'Ivoire 1993 to 2013"
+  },
+  {
+   "value": 9.386973,
+   "what": "percent change Cote d'Ivoire 1993 to 2013"
+  },
+  {
+   "value": 7.6,
+   "what": "change Cote d'Ivoire 1993 to 2018"
+  },
+  {
+   "value": 14.559387,
+   "what": "percent change Cote d'Ivoire 1993 to 2018"
+  },
+  {
+   "value": 0.2,
+   "what": "change Cote d'Ivoire 1998 to 2003"
+  },
+  {
+   "value": 0.390625,
+   "what": "percent change Cote d'Ivoire 1998 to 2003"
+  },
+  {
+   "value": 3.0,
+   "what": "change Cote d'Ivoire 1998 to 2008"
+  },
+  {
+   "value": 5.859375,
+   "what": "percent change Cote d'Ivoire 1998 to 2008"
+  },
+  {
+   "value": 5.9,
+   "what": "change Cote d'Ivoire 1998 to 2013"
+  },
+  {
+   "value": 11.523437,
+   "what": "percent change Cote d'Ivoire 1998 to 2013"
+  },
+  {
+   "value": 8.6,
+   "what": "change Cote d'Ivoire 1998 to 2018"
+  },
+  {
+   "value": 16.796875,
+   "what": "percent change Cote d'Ivoire 1998 to 2018"
+  },
+  {
+   "value": 2.8,
+   "what": "change Cote d'Ivoire 2003 to 2008"
+  },
+  {
+   "value": 5.447471,
+   "what": "percent change Cote d'Ivoire 2003 to 2008"
+  },
+  {
+   "value": 5.7,
+   "what": "change Cote d'Ivoire 2003 to 2013"
+  },
+  {
+   "value": 11.089494,
+   "what": "percent change Cote d'Ivoire 2003 to 2013"
+  },
+  {
+   "value": 8.4,
+   "what": "change Cote d'Ivoire 2003 to 2018"
+  },
+  {
+   "value": 16.342412,
+   "what": "percent change Cote d'Ivoire 2003 to 2018"
+  },
+  {
+   "value": 2.9,
+   "what": "change Cote d'Ivoire 2008 to 2013"
+  },
+  {
+   "value": 5.350554,
+   "what": "percent change Cote d'Ivoire 2008 to 2013"
+  },
+  {
+   "value": 5.6,
+   "what": "change Cote d'Ivoire 2008 to 2018"
+  },
+  {
+   "value": 10.332103,
+   "what": "percent change Cote d'Ivoire 2008 to 2018"
+  },
+  {
+   "value": 2.7,
+   "what": "change Cote d'Ivoire 2013 to 2018"
+  },
+  {
+   "value": 4.728546,
+   "what": "percent change Cote d'Ivoire 2013 to 2018"
+  },
+  {
+   "value": 5.0,
+   "what": "change Grenada 1988 to 2018"
+  },
+  {
+   "value": 73.142857,
+   "what": "mean Grenada"
+  },
+  {
+   "value": 7.142857,
+   "what": "percent change Grenada"
+  },
+  {
+   "value": 1.5,
+   "what": "change Grenada 1988 to 1993"
+  },
+  {
+   "value": 2.142857,
+   "what": "percent change Grenada 1988 to 1993"
+  },
+  {
+   "value": 2.8,
+   "what": "change Grenada 1988 to 1998"
+  },
+  {
+   "value": 4.0,
+   "what": "percent change Grenada 1988 to 1998"
+  },
+  {
+   "value": 3.3,
+   "what": "change Grenada 1988 to 2003"
+  },
+  {
+   "value": 4.714286,
+   "what": "percent change Grenada 1988 to 2003"
+  },
+  {
+   "value": 4.4,
+   "what": "change Grenada 1988 to 2008"
+  },
+  {
+   "value": 6.285714,
+   "what": "percent change Grenada 1988 to 2008"
+  },
+  {
+   "value": 5.0,
+   "what": "change Grenada 1988 to 2013"
+  },
+  {
+   "value": 7.142857,
+   "what": "percent change Grenada 1988 to 2013"
+  },
+  {
+   "value": 5.0,
+   "what": "change Grenada 1988 to 2018"
+  },
+  {
+   "value": 7.142857,
+   "what": "percent change Grenada 1988 to 2018"
+  },
+  {
+   "value": 1.3,
+   "what": "change Grenada 1993 to 1998"
+  },
+  {
+   "value": 1.818182,
+   "what": "percent change Grenada 1993 to 1998"
+  },
+  {
+   "value": 1.8,
+   "what": "change Grenada 1993 to 2003"
+  },
+  {
+   "value": 2.517483,
+   "what": "percent change Grenada 1993 to 2003"
+  },
+  {
+   "value": 2.9,
+   "what": "change Grenada 1993 to 2008"
+  },
+  {
+   "value": 4.055944,
+   "what": "percent change Grenada 1993 to 2008"
+  },
+  {
+   "value": 3.5,
+   "what": "change Grenada 1993 to 2013"
+  },
+  {
+   "value": 4.895105,
+   "what": "percent change Grenada 1993 to 2013"
+  },
+  {
+   "value": 3.5,
+   "what": "change Grenada 1993 to 2018"
+  },
+  {
+   "value": 4.895105,
+   "what": "percent change Grenada 1993 to 2018"
+  },
+  {
+   "value": 0.5,
+   "what": "change Grenada 1998 to 2003"
+  },
+  {
+   "value": 0.686813,
+   "what": "percent change Grenada 1998 to 2003"
+  },
+  {
+   "value": 1.6,
+   "what": "change Grenada 1998 to 2008"
+  },
+  {
+   "value": 2.197802,
+   "what": "percent change Grenada 1998 to 2008"
+  },
+  {
+   "value": 2.2,
+   "what": "change Grenada 1998 to 2013"
+  },
+  {
+   "value": 3.021978,
+   "what": "percent change Grenada 1998 to 2013"
+  },
+  {
+   "value": 2.2,
+   "what": "change Grenada 1998 to 2018"
+  },
+  {
+   "value": 3.021978,
+   "what": "percent change Grenada 1998 to 2018"
+  },
+  {
+   "value": 1.1,
+   "what": "change Grenada 2003 to 2008"
+  },
+  {
+   "value": 1.500682,
+   "what": "percent change Grenada 2003 to 2008"
+  },
+  {
+   "value": 1.7,
+   "what": "change Grenada 2003 to 2013"
+  },
+  {
+   "value": 2.319236,
+   "what": "percent change Grenada 2003 to 2013"
+  },
+  {
+   "value": 1.7,
+   "what": "change Grenada 2003 to 2018"
+  },
+  {
+   "value": 2.319236,
+   "what": "percent change Grenada 2003 to 2018"
+  },
+  {
+   "value": 0.6,
+   "what": "change Grenada 2008 to 2013"
+  },
+  {
+   "value": 0.806452,
+   "what": "percent change Grenada 2008 to 2013"
+  },
+  {
+   "value": 0.6,
+   "what": "change Grenada 2008 to 2018"
+  },
+  {
+   "value": 0.806452,
+   "what": "percent change Grenada 2008 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change Grenada 2013 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Grenada 2013 to 2018"
+  },
+  {
+   "value": 2.5,
+   "what": "change Kenya 1988 to 2018"
+  },
+  {
+   "value": 59.214286,
+   "what": "mean Kenya"
+  },
+  {
+   "value": 4.145937,
+   "what": "percent change Kenya"
+  },
+  {
+   "value": 3.6,
+   "what": "change Kenya 1988 to 1993"
+  },
+  {
+   "value": 5.970149,
+   "what": "percent change Kenya 1988 to 1993"
+  },
+  {
+   "value": 4.7,
+   "what": "change Kenya 1988 to 1998"
+  },
+  {
+   "value": 7.794362,
+   "what": "percent change Kenya 1988 to 1998"
+  },
+  {
+   "value": 2.9,
+   "what": "change Kenya 1988 to 2003"
+  },
+  {
+   "value": 4.809287,
+   "what": "percent change Kenya 1988 to 2003"
+  },
+  {
+   "value": 0.3,
+   "what": "change Kenya 1988 to 2008"
+  },
+  {
+   "value": 0.497512,
+   "what": "percent change Kenya 1988 to 2008"
+  },
+  {
+   "value": 1.4,
+   "what": "change Kenya 1988 to 2013"
+  },
+  {
+   "value": 2.321725,
+   "what": "percent change Kenya 1988 to 2013"
+  },
+  {
+   "value": 2.5,
+   "what": "change Kenya 1988 to 2018"
+  },
+  {
+   "value": 4.145937,
+   "what": "percent change Kenya 1988 to 2018"
+  },
+  {
+   "value": 1.1,
+   "what": "change Kenya 1993 to 1998"
+  },
+  {
+   "value": 1.940035,
+   "what": "percent change Kenya 1993 to 1998"
+  },
+  {
+   "value": 0.7,
+   "what": "change Kenya 1993 to 2003"
+  },
+  {
+   "value": 1.234568,
+   "what": "percent change Kenya 1993 to 2003"
+  },
+  {
+   "value": 3.3,
+   "what": "change Kenya 1993 to 2008"
+  },
+  {
+   "value": 5.820106,
+   "what": "percent change Kenya 1993 to 2008"
+  },
+  {
+   "value": 5.0,
+   "what": "change Kenya 1993 to 2013"
+  },
+  {
+   "value": 8.818342,
+   "what": "percent change Kenya 1993 to 2013"
+  },
+  {
+   "value": 6.1,
+   "what": "change Kenya 1993 to 2018"
+  },
+  {
+   "value": 10.758377,
+   "what": "percent change Kenya 1993 to 2018"
+  },
+  {
+   "value": 1.8,
+   "what": "change Kenya 1998 to 2003"
+  },
+  {
+   "value": 3.23741,
+   "what": "percent change Kenya 1998 to 2003"
+  },
+  {
+   "value": 4.4,
+   "what": "change Kenya 1998 to 2008"
+  },
+  {
+   "value": 7.913669,
+   "what": "percent change Kenya 1998 to 2008"
+  },
+  {
+   "value": 6.1,
+   "what": "change Kenya 1998 to 2013"
+  },
+  {
+   "value": 10.971223,
+   "what": "percent change Kenya 1998 to 2013"
+  },
+  {
+   "value": 7.2,
+   "what": "change Kenya 1998 to 2018"
+  },
+  {
+   "value": 12.94964,
+   "what": "percent change Kenya 1998 to 2018"
+  },
+  {
+   "value": 2.6,
+   "what": "change Kenya 2003 to 2008"
+  },
+  {
+   "value": 4.529617,
+   "what": "percent change Kenya 2003 to 2008"
+  },
+  {
+   "value": 4.3,
+   "what": "change Kenya 2003 to 2013"
+  },
+  {
+   "value": 7.491289,
+   "what": "percent change Kenya 2003 to 2013"
+  },
+  {
+   "value": 5.4,
+   "what": "change Kenya 2003 to 2018"
+  },
+  {
+   "value": 9.407666,
+   "what": "percent change Kenya 2003 to 2018"
+  },
+  {
+   "value": 1.7,
+   "what": "change Kenya 2008 to 2013"
+  },
+  {
+   "value": 2.833333,
+   "what": "percent change Kenya 2008 to 2013"
+  },
+  {
+   "value": 2.8,
+   "what": "change Kenya 2008 to 2018"
+  },
+  {
+   "value": 4.666667,
+   "what": "percent change Kenya 2008 to 2018"
+  },
+  {
+   "value": 1.1,
+   "what": "change Kenya 2013 to 2018"
+  },
+  {
+   "value": 1.78282,
+   "what": "percent change Kenya 2013 to 2018"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Cote d'Ivoire: 1988 vs 1993"
+  },
+  {
+   "value": 1.017241,
+   "what": "ratio Cote d'Ivoire: 1988 / 1993"
+  },
+  {
+   "value": 0.983051,
+   "what": "ratio Cote d'Ivoire: 1993 / 1988"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Cote d'Ivoire: 1988 vs 1998"
+  },
+  {
+   "value": 1.037109,
+   "what": "ratio Cote d'Ivoire: 1988 / 1998"
+  },
+  {
+   "value": 0.964218,
+   "what": "ratio Cote d'Ivoire: 1998 / 1988"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Cote d'Ivoire: 1988 vs 2003"
+  },
+  {
+   "value": 1.033074,
+   "what": "ratio Cote d'Ivoire: 1988 / 2003"
+  },
+  {
+   "value": 0.967985,
+   "what": "ratio Cote d'Ivoire: 2003 / 1988"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Cote d'Ivoire: 1988 vs 2008"
+  },
+  {
+   "value": 0.979705,
+   "what": "ratio Cote d'Ivoire: 1988 / 2008"
+  },
+  {
+   "value": 1.020716,
+   "what": "ratio Cote d'Ivoire: 2008 / 1988"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Cote d'Ivoire: 1988 vs 2013"
+  },
+  {
+   "value": 0.929947,
+   "what": "ratio Cote d'Ivoire: 1988 / 2013"
+  },
+  {
+   "value": 1.07533,
+   "what": "ratio Cote d'Ivoire: 2013 / 1988"
+  },
+  {
+   "value": 6.7,
+   "what": "difference Cote d'Ivoire: 1988 vs 2018"
+  },
+  {
+   "value": 0.88796,
+   "what": "ratio Cote d'Ivoire: 1988 / 2018"
+  },
+  {
+   "value": 1.126177,
+   "what": "ratio Cote d'Ivoire: 2018 / 1988"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Cote d'Ivoire: 1993 vs 1998"
+  },
+  {
+   "value": 1.019531,
+   "what": "ratio Cote d'Ivoire: 1993 / 1998"
+  },
+  {
+   "value": 0.980843,
+   "what": "ratio Cote d'Ivoire: 1998 / 1993"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Cote d'Ivoire: 1993 vs 2003"
+  },
+  {
+   "value": 1.015564,
+   "what": "ratio Cote d'Ivoire: 1993 / 2003"
+  },
+  {
+   "value": 0.984674,
+   "what": "ratio Cote d'Ivoire: 2003 / 1993"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Cote d'Ivoire: 1993 vs 2008"
+  },
+  {
+   "value": 0.9631,
+   "what": "ratio Cote d'Ivoire: 1993 / 2008"
+  },
+  {
+   "value": 1.038314,
+   "what": "ratio Cote d'Ivoire: 2008 / 1993"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Cote d'Ivoire: 1993 vs 2013"
+  },
+  {
+   "value": 0.914186,
+   "what": "ratio Cote d'Ivoire: 1993 / 2013"
+  },
+  {
+   "value": 1.09387,
+   "what": "ratio Cote d'Ivoire: 2013 / 1993"
+  },
+  {
+   "value": 7.6,
+   "what": "difference Cote d'Ivoire: 1993 vs 2018"
+  },
+  {
+   "value": 0.87291,
+   "what": "ratio Cote d'Ivoire: 1993 / 2018"
+  },
+  {
+   "value": 1.145594,
+   "what": "ratio Cote d'Ivoire: 2018 / 1993"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Cote d'Ivoire: 1998 vs 2003"
+  },
+  {
+   "value": 0.996109,
+   "what": "ratio Cote d'Ivoire: 1998 / 2003"
+  },
+  {
+   "value": 1.003906,
+   "what": "ratio Cote d'Ivoire: 2003 / 1998"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Cote d'Ivoire: 1998 vs 2008"
+  },
+  {
+   "value": 0.944649,
+   "what": "ratio Cote d'Ivoire: 1998 / 2008"
+  },
+  {
+   "value": 1.058594,
+   "what": "ratio Cote d'Ivoire: 2008 / 1998"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Cote d'Ivoire: 1998 vs 2013"
+  },
+  {
+   "value": 0.896673,
+   "what": "ratio Cote d'Ivoire: 1998 / 2013"
+  },
+  {
+   "value": 1.115234,
+   "what": "ratio Cote d'Ivoire: 2013 / 1998"
+  },
+  {
+   "value": 8.6,
+   "what": "difference Cote d'Ivoire: 1998 vs 2018"
+  },
+  {
+   "value": 0.856187,
+   "what": "ratio Cote d'Ivoire: 1998 / 2018"
+  },
+  {
+   "value": 1.167969,
+   "what": "ratio Cote d'Ivoire: 2018 / 1998"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Cote d'Ivoire: 2003 vs 2008"
+  },
+  {
+   "value": 0.948339,
+   "what": "ratio Cote d'Ivoire: 2003 / 2008"
+  },
+  {
+   "value": 1.054475,
+   "what": "ratio Cote d'Ivoire: 2008 / 2003"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Cote d'Ivoire: 2003 vs 2013"
+  },
+  {
+   "value": 0.900175,
+   "what": "ratio Cote d'Ivoire: 2003 / 2013"
+  },
+  {
+   "value": 1.110895,
+   "what": "ratio Cote d'Ivoire: 2013 / 2003"
+  },
+  {
+   "value": 8.4,
+   "what": "difference Cote d'Ivoire: 2003 vs 2018"
+  },
+  {
+   "value": 0.859532,
+   "what": "ratio Cote d'Ivoire: 2003 / 2018"
+  },
+  {
+   "value": 1.163424,
+   "what": "ratio Cote d'Ivoire: 2018 / 2003"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Cote d'Ivoire: 2008 vs 2013"
+  },
+  {
+   "value": 0.949212,
+   "what": "ratio Cote d'Ivoire: 2008 / 2013"
+  },
+  {
+   "value": 1.053506,
+   "what": "ratio Cote d'Ivoire: 2013 / 2008"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Cote d'Ivoire: 2008 vs 2018"
+  },
+  {
+   "value": 0.906355,
+   "what": "ratio Cote d'Ivoire: 2008 / 2018"
+  },
+  {
+   "value": 1.103321,
+   "what": "ratio Cote d'Ivoire: 2018 / 2008"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Cote d'Ivoire: 2013 vs 2018"
+  },
+  {
+   "value": 0.954849,
+   "what": "ratio Cote d'Ivoire: 2013 / 2018"
+  },
+  {
+   "value": 1.047285,
+   "what": "ratio Cote d'Ivoire: 2018 / 2013"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Grenada: 1988 vs 1993"
+  },
+  {
+   "value": 0.979021,
+   "what": "ratio Grenada: 1988 / 1993"
+  },
+  {
+   "value": 1.021429,
+   "what": "ratio Grenada: 1993 / 1988"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Grenada: 1988 vs 1998"
+  },
+  {
+   "value": 0.961538,
+   "what": "ratio Grenada: 1988 / 1998"
+  },
+  {
+   "value": 1.04,
+   "what": "ratio Grenada: 1998 / 1988"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Grenada: 1988 vs 2003"
+  },
+  {
+   "value": 0.95498,
+   "what": "ratio Grenada: 1988 / 2003"
+  },
+  {
+   "value": 1.047143,
+   "what": "ratio Grenada: 2003 / 1988"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Grenada: 1988 vs 2008"
+  },
+  {
+   "value": 0.94086,
+   "what": "ratio Grenada: 1988 / 2008"
+  },
+  {
+   "value": 1.062857,
+   "what": "ratio Grenada: 2008 / 1988"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Grenada: 1988 vs 2013"
+  },
+  {
+   "value": 0.933333,
+   "what": "ratio Grenada: 1988 / 2013"
+  },
+  {
+   "value": 1.071429,
+   "what": "ratio Grenada: 2013 / 1988"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Grenada: 1988 vs 2018"
+  },
+  {
+   "value": 0.933333,
+   "what": "ratio Grenada: 1988 / 2018"
+  },
+  {
+   "value": 1.071429,
+   "what": "ratio Grenada: 2018 / 1988"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Grenada: 1993 vs 1998"
+  },
+  {
+   "value": 0.982143,
+   "what": "ratio Grenada: 1993 / 1998"
+  },
+  {
+   "value": 1.018182,
+   "what": "ratio Grenada: 1998 / 1993"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Grenada: 1993 vs 2003"
+  },
+  {
+   "value": 0.975443,
+   "what": "ratio Grenada: 1993 / 2003"
+  },
+  {
+   "value": 1.025175,
+   "what": "ratio Grenada: 2003 / 1993"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Grenada: 1993 vs 2008"
+  },
+  {
+   "value": 0.961022,
+   "what": "ratio Grenada: 1993 / 2008"
+  },
+  {
+   "value": 1.040559,
+   "what": "ratio Grenada: 2008 / 1993"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Grenada: 1993 vs 2013"
+  },
+  {
+   "value": 0.953333,
+   "what": "ratio Grenada: 1993 / 2013"
+  },
+  {
+   "value": 1.048951,
+   "what": "ratio Grenada: 2013 / 1993"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Grenada: 1993 vs 2018"
+  },
+  {
+   "value": 0.953333,
+   "what": "ratio Grenada: 1993 / 2018"
+  },
+  {
+   "value": 1.048951,
+   "what": "ratio Grenada: 2018 / 1993"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Grenada: 1998 vs 2003"
+  },
+  {
+   "value": 0.993179,
+   "what": "ratio Grenada: 1998 / 2003"
+  },
+  {
+   "value": 1.006868,
+   "what": "ratio Grenada: 2003 / 1998"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Grenada: 1998 vs 2008"
+  },
+  {
+   "value": 0.978495,
+   "what": "ratio Grenada: 1998 / 2008"
+  },
+  {
+   "value": 1.021978,
+   "what": "ratio Grenada: 2008 / 1998"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Grenada: 1998 vs 2013"
+  },
+  {
+   "value": 0.970667,
+   "what": "ratio Grenada: 1998 / 2013"
+  },
+  {
+   "value": 1.03022,
+   "what": "ratio Grenada: 2013 / 1998"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Grenada: 1998 vs 2018"
+  },
+  {
+   "value": 0.970667,
+   "what": "ratio Grenada: 1998 / 2018"
+  },
+  {
+   "value": 1.03022,
+   "what": "ratio Grenada: 2018 / 1998"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Grenada: 2003 vs 2008"
+  },
+  {
+   "value": 0.985215,
+   "what": "ratio Grenada: 2003 / 2008"
+  },
+  {
+   "value": 1.015007,
+   "what": "ratio Grenada: 2008 / 2003"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Grenada: 2003 vs 2013"
+  },
+  {
+   "value": 0.977333,
+   "what": "ratio Grenada: 2003 / 2013"
+  },
+  {
+   "value": 1.023192,
+   "what": "ratio Grenada: 2013 / 2003"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Grenada: 2003 vs 2018"
+  },
+  {
+   "value": 0.977333,
+   "what": "ratio Grenada: 2003 / 2018"
+  },
+  {
+   "value": 1.023192,
+   "what": "ratio Grenada: 2018 / 2003"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Grenada: 2008 vs 2013"
+  },
+  {
+   "value": 0.992,
+   "what": "ratio Grenada: 2008 / 2013"
+  },
+  {
+   "value": 1.008065,
+   "what": "ratio Grenada: 2013 / 2008"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Grenada: 2008 vs 2018"
+  },
+  {
+   "value": 0.992,
+   "what": "ratio Grenada: 2008 / 2018"
+  },
+  {
+   "value": 1.008065,
+   "what": "ratio Grenada: 2018 / 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Grenada: 2013 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Grenada: 2013 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Grenada: 2018 / 2013"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Kenya: 1988 vs 1993"
+  },
+  {
+   "value": 1.063492,
+   "what": "ratio Kenya: 1988 / 1993"
+  },
+  {
+   "value": 0.940299,
+   "what": "ratio Kenya: 1993 / 1988"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Kenya: 1988 vs 1998"
+  },
+  {
+   "value": 1.084532,
+   "what": "ratio Kenya: 1988 / 1998"
+  },
+  {
+   "value": 0.922056,
+   "what": "ratio Kenya: 1998 / 1988"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Kenya: 1988 vs 2003"
+  },
+  {
+   "value": 1.050523,
+   "what": "ratio Kenya: 1988 / 2003"
+  },
+  {
+   "value": 0.951907,
+   "what": "ratio Kenya: 2003 / 1988"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Kenya: 1988 vs 2008"
+  },
+  {
+   "value": 1.005,
+   "what": "ratio Kenya: 1988 / 2008"
+  },
+  {
+   "value": 0.995025,
+   "what": "ratio Kenya: 2008 / 1988"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Kenya: 1988 vs 2013"
+  },
+  {
+   "value": 0.97731,
+   "what": "ratio Kenya: 1988 / 2013"
+  },
+  {
+   "value": 1.023217,
+   "what": "ratio Kenya: 2013 / 1988"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Kenya: 1988 vs 2018"
+  },
+  {
+   "value": 0.960191,
+   "what": "ratio Kenya: 1988 / 2018"
+  },
+  {
+   "value": 1.041459,
+   "what": "ratio Kenya: 2018 / 1988"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Kenya: 1993 vs 1998"
+  },
+  {
+   "value": 1.019784,
+   "what": "ratio Kenya: 1993 / 1998"
+  },
+  {
+   "value": 0.9806,
+   "what": "ratio Kenya: 1998 / 1993"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Kenya: 1993 vs 2003"
+  },
+  {
+   "value": 0.987805,
+   "what": "ratio Kenya: 1993 / 2003"
+  },
+  {
+   "value": 1.012346,
+   "what": "ratio Kenya: 2003 / 1993"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Kenya: 1993 vs 2008"
+  },
+  {
+   "value": 0.945,
+   "what": "ratio Kenya: 1993 / 2008"
+  },
+  {
+   "value": 1.058201,
+   "what": "ratio Kenya: 2008 / 1993"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Kenya: 1993 vs 2013"
+  },
+  {
+   "value": 0.918963,
+   "what": "ratio Kenya: 1993 / 2013"
+  },
+  {
+   "value": 1.088183,
+   "what": "ratio Kenya: 2013 / 1993"
+  },
+  {
+   "value": 6.1,
+   "what": "difference Kenya: 1993 vs 2018"
+  },
+  {
+   "value": 0.902866,
+   "what": "ratio Kenya: 1993 / 2018"
+  },
+  {
+   "value": 1.107584,
+   "what": "ratio Kenya: 2018 / 1993"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Kenya: 1998 vs 2003"
+  },
+  {
+   "value": 0.968641,
+   "what": "ratio Kenya: 1998 / 2003"
+  },
+  {
+   "value": 1.032374,
+   "what": "ratio Kenya: 2003 / 1998"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Kenya: 1998 vs 2008"
+  },
+  {
+   "value": 0.926667,
+   "what": "ratio Kenya: 1998 / 2008"
+  },
+  {
+   "value": 1.079137,
+   "what": "ratio Kenya: 2008 / 1998"
+  },
+  {
+   "value": 6.1,
+   "what": "difference Kenya: 1998 vs 2013"
+  },
+  {
+   "value": 0.901135,
+   "what": "ratio Kenya: 1998 / 2013"
+  },
+  {
+   "value": 1.109712,
+   "what": "ratio Kenya: 2013 / 1998"
+  },
+  {
+   "value": 7.2,
+   "what": "difference Kenya: 1998 vs 2018"
+  },
+  {
+   "value": 0.88535,
+   "what": "ratio Kenya: 1998 / 2018"
+  },
+  {
+   "value": 1.129496,
+   "what": "ratio Kenya: 2018 / 1998"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Kenya: 2003 vs 2008"
+  },
+  {
+   "value": 0.956667,
+   "what": "ratio Kenya: 2003 / 2008"
+  },
+  {
+   "value": 1.045296,
+   "what": "ratio Kenya: 2008 / 2003"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Kenya: 2003 vs 2013"
+  },
+  {
+   "value": 0.930308,
+   "what": "ratio Kenya: 2003 / 2013"
+  },
+  {
+   "value": 1.074913,
+   "what": "ratio Kenya: 2013 / 2003"
+  },
+  {
+   "value": 5.4,
+   "what": "difference Kenya: 2003 vs 2018"
+  },
+  {
+   "value": 0.914013,
+   "what": "ratio Kenya: 2003 / 2018"
+  },
+  {
+   "value": 1.094077,
+   "what": "ratio Kenya: 2018 / 2003"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Kenya: 2008 vs 2013"
+  },
+  {
+   "value": 0.972447,
+   "what": "ratio Kenya: 2008 / 2013"
+  },
+  {
+   "value": 1.028333,
+   "what": "ratio Kenya: 2013 / 2008"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Kenya: 2008 vs 2018"
+  },
+  {
+   "value": 0.955414,
+   "what": "ratio Kenya: 2008 / 2018"
+  },
+  {
+   "value": 1.046667,
+   "what": "ratio Kenya: 2018 / 2008"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Kenya: 2013 vs 2018"
+  },
+  {
+   "value": 0.982484,
+   "what": "ratio Kenya: 2013 / 2018"
+  },
+  {
+   "value": 1.017828,
+   "what": "ratio Kenya: 2018 / 2013"
+  },
+  {
+   "value": 16.9,
+   "what": "difference at 1988: Cote d'Ivoire vs Grenada"
+  },
+  {
+   "value": 7.2,
+   "what": "difference at 1988: Cote d'Ivoire vs Kenya"
+  },
+  {
+   "value": 9.7,
+   "what": "difference at 1988: Grenada vs Kenya"
+  },
+  {
+   "value": 19.3,
+   "what": "difference at 1993: Cote d'Ivoire vs Grenada"
+  },
+  {
+   "value": 4.5,
+   "what": "difference at 1993: Cote d'Ivoire vs Kenya"
+  },
+  {
+   "value": 14.8,
+   "what": "difference at 1993: Grenada vs Kenya"
+  },
+  {
+   "value": 21.6,
+   "what": "difference at 1998: Cote d'Ivoire vs Grenada"
+  },
+  {
+   "value": 4.4,
+   "what": "difference at 1998: Cote d'Ivoire vs Kenya"
+  },
+  {
+   "value": 17.2,
+   "what": "difference at 1998: Grenada vs Kenya"
+  },
+  {
+   "value": 21.9,
+   "what": "difference at 2003: Cote d'Ivoire vs Grenada"
+  },
+  {
+   "value": 6.0,
+   "what": "difference at 2003: Cote d'Ivoire vs Kenya"
+  },
+  {
+   "value": 15.9,
+   "what": "difference at 2003: Grenada vs Kenya"
+  },
+  {
+   "value": 20.2,
+   "what": "difference at 2008: Cote d'Ivoire vs Grenada"
+  },
+  {
+   "value": 5.8,
+   "what": "difference at 2008: Cote d'Ivoire vs Kenya"
+  },
+  {
+   "value": 14.4,
+   "what": "difference at 2008: Grenada vs Kenya"
+  },
+  {
+   "value": 17.9,
+   "what": "difference at 2013: Cote d'Ivoire vs Grenada"
+  },
+  {
+   "value": 4.6,
+   "what": "difference at 2013: Cote d'Ivoire vs Kenya"
+  },
+  {
+   "value": 13.3,
+   "what": "difference at 2013: Grenada vs Kenya"
+  },
+  {
+   "value": 15.2,
+   "what": "difference at 2018: Cote d'Ivoire vs Grenada"
+  },
+  {
+   "value": 3.0,
+   "what": "difference at 2018: Cote d'Ivoire vs Kenya"
+  },
+  {
+   "value": 12.2,
+   "what": "difference at 2018: Grenada vs Kenya"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1988",
+   "1993",
+   "1998",
+   "2003",
+   "2008",
+   "2013",
+   "2018"
+  ],
+  "series": [
+   "Cote d'Ivoire",
+   "Grenada",
+   "Kenya"
+  ]
+ }
+}

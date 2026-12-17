@@ -1,0 +1,467 @@
+{
+ "id": "c080",
+ "type": "stacked_bar",
+ "complexity": "2-4",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from solar and bioenergy, 2013",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Guinea-Bissau",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Guinea-Bissau",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Iceland",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Iceland",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Israel",
+   "series": "Solar",
+   "value": 0.8
+  },
+  {
+   "x": "Israel",
+   "series": "Bioenergy",
+   "value": 0.1
+  },
+  {
+   "x": "Seychelles",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Seychelles",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Spain",
+   "series": "Solar",
+   "value": 4.7
+  },
+  {
+   "x": "Spain",
+   "series": "Bioenergy",
+   "value": 2.1
+  }
+ ],
+ "series": {
+  "Solar": {
+   "max": {
+    "at": "Spain",
+    "value": 4.7
+   },
+   "min": {
+    "at": "Guinea-Bissau",
+    "value": 0.0
+   },
+   "mean": 1.1
+  },
+  "Bioenergy": {
+   "max": {
+    "at": "Spain",
+    "value": 2.1
+   },
+   "min": {
+    "at": "Guinea-Bissau",
+    "value": 0.0
+   },
+   "mean": 0.44000000000000006
+  }
+ },
+ "categories": {
+  "Guinea-Bissau": {
+   "max": {
+    "series": "Solar",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Solar",
+    "value": 0.0
+   },
+   "total": 0.0
+  },
+  "Iceland": {
+   "max": {
+    "series": "Solar",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Solar",
+    "value": 0.0
+   },
+   "total": 0.0
+  },
+  "Israel": {
+   "max": {
+    "series": "Solar",
+    "value": 0.8
+   },
+   "min": {
+    "series": "Bioenergy",
+    "value": 0.1
+   },
+   "total": 0.9
+  },
+  "Seychelles": {
+   "max": {
+    "series": "Solar",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Solar",
+    "value": 0.0
+   },
+   "total": 0.0
+  },
+  "Spain": {
+   "max": {
+    "series": "Solar",
+    "value": 4.7
+   },
+   "min": {
+    "series": "Bioenergy",
+    "value": 2.1
+   },
+   "total": 6.800000000000001
+  }
+ },
+ "ranks": {
+  "Solar": [
+   "Spain",
+   "Israel",
+   "Guinea-Bissau",
+   "Iceland",
+   "Seychelles"
+  ],
+  "Bioenergy": [
+   "Spain",
+   "Israel",
+   "Guinea-Bissau",
+   "Iceland",
+   "Seychelles"
+  ],
+  "_total": [
+   "Spain",
+   "Israel",
+   "Guinea-Bissau",
+   "Iceland",
+   "Seychelles"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Spain",
+   "series": "Solar",
+   "value": 4.7
+  },
+  "min": {
+   "x": "Guinea-Bissau",
+   "series": "Solar",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.0,
+   "what": "value Solar at Guinea-Bissau"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Guinea-Bissau"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at Iceland"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Iceland"
+  },
+  {
+   "value": 0.8,
+   "what": "value Solar at Israel"
+  },
+  {
+   "value": 0.1,
+   "what": "value Bioenergy at Israel"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at Seychelles"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Seychelles"
+  },
+  {
+   "value": 4.7,
+   "what": "value Solar at Spain"
+  },
+  {
+   "value": 2.1,
+   "what": "value Bioenergy at Spain"
+  },
+  {
+   "value": 1.1,
+   "what": "mean Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Solar: Guinea-Bissau vs Iceland"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Solar: Guinea-Bissau vs Israel"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Guinea-Bissau / Israel"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Solar: Guinea-Bissau vs Seychelles"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Solar: Guinea-Bissau vs Spain"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Guinea-Bissau / Spain"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Solar: Iceland vs Israel"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Iceland / Israel"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Solar: Iceland vs Seychelles"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Solar: Iceland vs Spain"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Iceland / Spain"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Solar: Israel vs Seychelles"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Seychelles / Israel"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Solar: Israel vs Spain"
+  },
+  {
+   "value": 0.170213,
+   "what": "ratio Solar: Israel / Spain"
+  },
+  {
+   "value": 5.875,
+   "what": "ratio Solar: Spain / Israel"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Solar: Seychelles vs Spain"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Seychelles / Spain"
+  },
+  {
+   "value": 0.44,
+   "what": "mean Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Guinea-Bissau vs Iceland"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Bioenergy: Guinea-Bissau vs Israel"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Guinea-Bissau / Israel"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Guinea-Bissau vs Seychelles"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Bioenergy: Guinea-Bissau vs Spain"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Guinea-Bissau / Spain"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Bioenergy: Iceland vs Israel"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Iceland / Israel"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Iceland vs Seychelles"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Bioenergy: Iceland vs Spain"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Iceland / Spain"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Bioenergy: Israel vs Seychelles"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Seychelles / Israel"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Bioenergy: Israel vs Spain"
+  },
+  {
+   "value": 0.047619,
+   "what": "ratio Bioenergy: Israel / Spain"
+  },
+  {
+   "value": 21.0,
+   "what": "ratio Bioenergy: Spain / Israel"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Bioenergy: Seychelles vs Spain"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Seychelles / Spain"
+  },
+  {
+   "value": 0.0,
+   "what": "total at Guinea-Bissau"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Guinea-Bissau: Solar vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "total at Iceland"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Iceland: Solar vs Bioenergy"
+  },
+  {
+   "value": 0.9,
+   "what": "total at Israel"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at Israel: Solar vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "total at Seychelles"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Seychelles: Solar vs Bioenergy"
+  },
+  {
+   "value": 6.8,
+   "what": "total at Spain"
+  },
+  {
+   "value": 2.6,
+   "what": "difference at Spain: Solar vs Bioenergy"
+  },
+  {
+   "value": 5.9,
+   "what": "difference in total: Spain vs Israel"
+  },
+  {
+   "value": 6.8,
+   "what": "difference in total: Spain vs Guinea-Bissau"
+  },
+  {
+   "value": 6.8,
+   "what": "difference in total: Spain vs Iceland"
+  },
+  {
+   "value": 6.8,
+   "what": "difference in total: Spain vs Seychelles"
+  },
+  {
+   "value": 0.9,
+   "what": "difference in total: Israel vs Guinea-Bissau"
+  },
+  {
+   "value": 0.9,
+   "what": "difference in total: Israel vs Iceland"
+  },
+  {
+   "value": 0.9,
+   "what": "difference in total: Israel vs Seychelles"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Guinea-Bissau vs Iceland"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Guinea-Bissau vs Seychelles"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Iceland vs Seychelles"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Guinea-Bissau",
+   "Iceland",
+   "Israel",
+   "Seychelles",
+   "Spain"
+  ],
+  "series": [
+   "Solar",
+   "Bioenergy"
+  ]
+ }
+}

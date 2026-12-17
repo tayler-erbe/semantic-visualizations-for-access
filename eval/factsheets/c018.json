@@ -1,0 +1,519 @@
+{
+ "id": "c018",
+ "type": "horizontal_bar",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of people using the internet by country, 1998",
+ "x_label": "Country",
+ "y_label": "Share of people using the internet (%)",
+ "values": [
+  {
+   "x": "Belgium",
+   "series": "Share of people using the internet",
+   "value": 7.9
+  },
+  {
+   "x": "Canada",
+   "series": "Share of people using the internet",
+   "value": 24.9
+  },
+  {
+   "x": "Congo",
+   "series": "Share of people using the internet",
+   "value": 0.0
+  },
+  {
+   "x": "Democratic Republic of Congo",
+   "series": "Share of people using the internet",
+   "value": 0.0
+  },
+  {
+   "x": "Guinea",
+   "series": "Share of people using the internet",
+   "value": 0.0
+  },
+  {
+   "x": "Honduras",
+   "series": "Share of people using the internet",
+   "value": 0.3
+  },
+  {
+   "x": "Malawi",
+   "series": "Share of people using the internet",
+   "value": 0.0
+  },
+  {
+   "x": "Morocco",
+   "series": "Share of people using the internet",
+   "value": 0.1
+  },
+  {
+   "x": "Sierra Leone",
+   "series": "Share of people using the internet",
+   "value": 0.0
+  }
+ ],
+ "series": {
+  "Share of people using the internet": {
+   "max": {
+    "at": "Canada",
+    "value": 24.9
+   },
+   "min": {
+    "at": "Congo",
+    "value": 0.0
+   },
+   "mean": 3.688888888888888
+  }
+ },
+ "categories": {
+  "Belgium": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 7.9
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 7.9
+   }
+  },
+  "Canada": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 24.9
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 24.9
+   }
+  },
+  "Congo": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 0.0
+   }
+  },
+  "Democratic Republic of Congo": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 0.0
+   }
+  },
+  "Guinea": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 0.0
+   }
+  },
+  "Honduras": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 0.3
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 0.3
+   }
+  },
+  "Malawi": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 0.0
+   }
+  },
+  "Morocco": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 0.1
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 0.1
+   }
+  },
+  "Sierra Leone": {
+   "max": {
+    "series": "Share of people using the internet",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Share of people using the internet",
+    "value": 0.0
+   }
+  }
+ },
+ "ranks": {
+  "Share of people using the internet": [
+   "Canada",
+   "Belgium",
+   "Honduras",
+   "Morocco",
+   "Congo",
+   "Democratic Republic of Congo",
+   "Guinea",
+   "Malawi",
+   "Sierra Leone"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Canada",
+   "series": "Share of people using the internet",
+   "value": 24.9
+  },
+  "min": {
+   "x": "Congo",
+   "series": "Share of people using the internet",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 7.9,
+   "what": "value Share of people using the internet at Belgium"
+  },
+  {
+   "value": 24.9,
+   "what": "value Share of people using the internet at Canada"
+  },
+  {
+   "value": 0.0,
+   "what": "value Share of people using the internet at Congo"
+  },
+  {
+   "value": 0.0,
+   "what": "value Share of people using the internet at Democratic Republic of Congo"
+  },
+  {
+   "value": 0.0,
+   "what": "value Share of people using the internet at Guinea"
+  },
+  {
+   "value": 0.3,
+   "what": "value Share of people using the internet at Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "value Share of people using the internet at Malawi"
+  },
+  {
+   "value": 0.1,
+   "what": "value Share of people using the internet at Morocco"
+  },
+  {
+   "value": 0.0,
+   "what": "value Share of people using the internet at Sierra Leone"
+  },
+  {
+   "value": 3.688889,
+   "what": "mean Share of people using the internet"
+  },
+  {
+   "value": 17.0,
+   "what": "difference Share of people using the internet: Belgium vs Canada"
+  },
+  {
+   "value": 0.317269,
+   "what": "ratio Share of people using the internet: Belgium / Canada"
+  },
+  {
+   "value": 3.151899,
+   "what": "ratio Share of people using the internet: Canada / Belgium"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Share of people using the internet: Belgium vs Congo"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Congo / Belgium"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Share of people using the internet: Belgium vs Democratic Republic of Congo"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Democratic Republic of Congo / Belgium"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Share of people using the internet: Belgium vs Guinea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Guinea / Belgium"
+  },
+  {
+   "value": 7.6,
+   "what": "difference Share of people using the internet: Belgium vs Honduras"
+  },
+  {
+   "value": 26.333333,
+   "what": "ratio Share of people using the internet: Belgium / Honduras"
+  },
+  {
+   "value": 0.037975,
+   "what": "ratio Share of people using the internet: Honduras / Belgium"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Share of people using the internet: Belgium vs Malawi"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Malawi / Belgium"
+  },
+  {
+   "value": 7.8,
+   "what": "difference Share of people using the internet: Belgium vs Morocco"
+  },
+  {
+   "value": 79.0,
+   "what": "ratio Share of people using the internet: Belgium / Morocco"
+  },
+  {
+   "value": 0.012658,
+   "what": "ratio Share of people using the internet: Morocco / Belgium"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Share of people using the internet: Belgium vs Sierra Leone"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Sierra Leone / Belgium"
+  },
+  {
+   "value": 24.9,
+   "what": "difference Share of people using the internet: Canada vs Congo"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Congo / Canada"
+  },
+  {
+   "value": 24.9,
+   "what": "difference Share of people using the internet: Canada vs Democratic Republic of Congo"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Democratic Republic of Congo / Canada"
+  },
+  {
+   "value": 24.9,
+   "what": "difference Share of people using the internet: Canada vs Guinea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Guinea / Canada"
+  },
+  {
+   "value": 24.6,
+   "what": "difference Share of people using the internet: Canada vs Honduras"
+  },
+  {
+   "value": 83.0,
+   "what": "ratio Share of people using the internet: Canada / Honduras"
+  },
+  {
+   "value": 0.012048,
+   "what": "ratio Share of people using the internet: Honduras / Canada"
+  },
+  {
+   "value": 24.9,
+   "what": "difference Share of people using the internet: Canada vs Malawi"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Malawi / Canada"
+  },
+  {
+   "value": 24.8,
+   "what": "difference Share of people using the internet: Canada vs Morocco"
+  },
+  {
+   "value": 249.0,
+   "what": "ratio Share of people using the internet: Canada / Morocco"
+  },
+  {
+   "value": 0.004016,
+   "what": "ratio Share of people using the internet: Morocco / Canada"
+  },
+  {
+   "value": 24.9,
+   "what": "difference Share of people using the internet: Canada vs Sierra Leone"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Sierra Leone / Canada"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people using the internet: Congo vs Democratic Republic of Congo"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people using the internet: Congo vs Guinea"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Share of people using the internet: Congo vs Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Congo / Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people using the internet: Congo vs Malawi"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Share of people using the internet: Congo vs Morocco"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Congo / Morocco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people using the internet: Congo vs Sierra Leone"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people using the internet: Democratic Republic of Congo vs Guinea"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Share of people using the internet: Democratic Republic of Congo vs Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Democratic Republic of Congo / Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people using the internet: Democratic Republic of Congo vs Malawi"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Share of people using the internet: Democratic Republic of Congo vs Morocco"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Democratic Republic of Congo / Morocco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people using the internet: Democratic Republic of Congo vs Sierra Leone"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Share of people using the internet: Guinea vs Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Guinea / Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people using the internet: Guinea vs Malawi"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Share of people using the internet: Guinea vs Morocco"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Guinea / Morocco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people using the internet: Guinea vs Sierra Leone"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Share of people using the internet: Honduras vs Malawi"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Malawi / Honduras"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Share of people using the internet: Honduras vs Morocco"
+  },
+  {
+   "value": 3.0,
+   "what": "ratio Share of people using the internet: Honduras / Morocco"
+  },
+  {
+   "value": 0.333333,
+   "what": "ratio Share of people using the internet: Morocco / Honduras"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Share of people using the internet: Honduras vs Sierra Leone"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Sierra Leone / Honduras"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Share of people using the internet: Malawi vs Morocco"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Malawi / Morocco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people using the internet: Malawi vs Sierra Leone"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Share of people using the internet: Morocco vs Sierra Leone"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Share of people using the internet: Sierra Leone / Morocco"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Belgium",
+   "Canada",
+   "Congo",
+   "Democratic Republic of Congo",
+   "Guinea",
+   "Honduras",
+   "Malawi",
+   "Morocco",
+   "Sierra Leone"
+  ],
+  "series": [
+   "Share of people using the internet"
+  ]
+ }
+}

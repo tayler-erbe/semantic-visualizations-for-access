@@ -1,0 +1,7265 @@
+{
+ "id": "c097",
+ "type": "line",
+ "complexity": "5+",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Life expectancy at birth, 6 countries, 1974-2019",
+ "x_label": "Year",
+ "y_label": "Life expectancy at birth (years)",
+ "values": [
+  {
+   "x": "1974",
+   "series": "Belarus",
+   "value": 71.7
+  },
+  {
+   "x": "1979",
+   "series": "Belarus",
+   "value": 70.8
+  },
+  {
+   "x": "1984",
+   "series": "Belarus",
+   "value": 70.8
+  },
+  {
+   "x": "1989",
+   "series": "Belarus",
+   "value": 71.5
+  },
+  {
+   "x": "1994",
+   "series": "Belarus",
+   "value": 69.0
+  },
+  {
+   "x": "1999",
+   "series": "Belarus",
+   "value": 68.4
+  },
+  {
+   "x": "2004",
+   "series": "Belarus",
+   "value": 68.7
+  },
+  {
+   "x": "2009",
+   "series": "Belarus",
+   "value": 70.4
+  },
+  {
+   "x": "2014",
+   "series": "Belarus",
+   "value": 73.2
+  },
+  {
+   "x": "2019",
+   "series": "Belarus",
+   "value": 74.3
+  },
+  {
+   "x": "1974",
+   "series": "Cyprus",
+   "value": 54.6
+  },
+  {
+   "x": "1979",
+   "series": "Cyprus",
+   "value": 72.2
+  },
+  {
+   "x": "1984",
+   "series": "Cyprus",
+   "value": 74.0
+  },
+  {
+   "x": "1989",
+   "series": "Cyprus",
+   "value": 75.8
+  },
+  {
+   "x": "1994",
+   "series": "Cyprus",
+   "value": 76.4
+  },
+  {
+   "x": "1999",
+   "series": "Cyprus",
+   "value": 77.6
+  },
+  {
+   "x": "2004",
+   "series": "Cyprus",
+   "value": 79.0
+  },
+  {
+   "x": "2009",
+   "series": "Cyprus",
+   "value": 80.4
+  },
+  {
+   "x": "2014",
+   "series": "Cyprus",
+   "value": 81.3
+  },
+  {
+   "x": "2019",
+   "series": "Cyprus",
+   "value": 81.5
+  },
+  {
+   "x": "1974",
+   "series": "Mongolia",
+   "value": 54.0
+  },
+  {
+   "x": "1979",
+   "series": "Mongolia",
+   "value": 55.1
+  },
+  {
+   "x": "1984",
+   "series": "Mongolia",
+   "value": 56.1
+  },
+  {
+   "x": "1989",
+   "series": "Mongolia",
+   "value": 58.1
+  },
+  {
+   "x": "1994",
+   "series": "Mongolia",
+   "value": 60.9
+  },
+  {
+   "x": "1999",
+   "series": "Mongolia",
+   "value": 62.8
+  },
+  {
+   "x": "2004",
+   "series": "Mongolia",
+   "value": 64.3
+  },
+  {
+   "x": "2009",
+   "series": "Mongolia",
+   "value": 67.2
+  },
+  {
+   "x": "2014",
+   "series": "Mongolia",
+   "value": 68.7
+  },
+  {
+   "x": "2019",
+   "series": "Mongolia",
+   "value": 70.7
+  },
+  {
+   "x": "1974",
+   "series": "Saint Pierre and Miquelon",
+   "value": 69.2
+  },
+  {
+   "x": "1979",
+   "series": "Saint Pierre and Miquelon",
+   "value": 70.0
+  },
+  {
+   "x": "1984",
+   "series": "Saint Pierre and Miquelon",
+   "value": 71.5
+  },
+  {
+   "x": "1989",
+   "series": "Saint Pierre and Miquelon",
+   "value": 73.0
+  },
+  {
+   "x": "1994",
+   "series": "Saint Pierre and Miquelon",
+   "value": 73.7
+  },
+  {
+   "x": "1999",
+   "series": "Saint Pierre and Miquelon",
+   "value": 74.6
+  },
+  {
+   "x": "2004",
+   "series": "Saint Pierre and Miquelon",
+   "value": 75.7
+  },
+  {
+   "x": "2009",
+   "series": "Saint Pierre and Miquelon",
+   "value": 76.3
+  },
+  {
+   "x": "2014",
+   "series": "Saint Pierre and Miquelon",
+   "value": 76.5
+  },
+  {
+   "x": "2019",
+   "series": "Saint Pierre and Miquelon",
+   "value": 76.6
+  },
+  {
+   "x": "1974",
+   "series": "Somalia",
+   "value": 44.3
+  },
+  {
+   "x": "1979",
+   "series": "Somalia",
+   "value": 47.4
+  },
+  {
+   "x": "1984",
+   "series": "Somalia",
+   "value": 48.4
+  },
+  {
+   "x": "1989",
+   "series": "Somalia",
+   "value": 46.6
+  },
+  {
+   "x": "1994",
+   "series": "Somalia",
+   "value": 50.3
+  },
+  {
+   "x": "1999",
+   "series": "Somalia",
+   "value": 50.6
+  },
+  {
+   "x": "2004",
+   "series": "Somalia",
+   "value": 50.7
+  },
+  {
+   "x": "2009",
+   "series": "Somalia",
+   "value": 52.1
+  },
+  {
+   "x": "2014",
+   "series": "Somalia",
+   "value": 54.4
+  },
+  {
+   "x": "2019",
+   "series": "Somalia",
+   "value": 57.2
+  },
+  {
+   "x": "1974",
+   "series": "Tokelau",
+   "value": 63.3
+  },
+  {
+   "x": "1979",
+   "series": "Tokelau",
+   "value": 64.7
+  },
+  {
+   "x": "1984",
+   "series": "Tokelau",
+   "value": 66.9
+  },
+  {
+   "x": "1989",
+   "series": "Tokelau",
+   "value": 69.0
+  },
+  {
+   "x": "1994",
+   "series": "Tokelau",
+   "value": 70.9
+  },
+  {
+   "x": "1999",
+   "series": "Tokelau",
+   "value": 72.0
+  },
+  {
+   "x": "2004",
+   "series": "Tokelau",
+   "value": 73.1
+  },
+  {
+   "x": "2009",
+   "series": "Tokelau",
+   "value": 74.3
+  },
+  {
+   "x": "2014",
+   "series": "Tokelau",
+   "value": 75.5
+  },
+  {
+   "x": "2019",
+   "series": "Tokelau",
+   "value": 76.5
+  }
+ ],
+ "series": {
+  "Belarus": {
+   "first": {
+    "at": "1974",
+    "value": 71.7
+   },
+   "last": {
+    "at": "2019",
+    "value": 74.3
+   },
+   "change": 2.5999999999999943,
+   "direction": "up",
+   "pct_change": 3.6262203626220284,
+   "max": {
+    "at": "2019",
+    "value": 74.3
+   },
+   "min": {
+    "at": "1999",
+    "value": 68.4
+   },
+   "mean": 70.88,
+   "largest_step": {
+    "from": "2009",
+    "to": "2014",
+    "change": 2.799999999999997
+   },
+   "steps": [
+    {
+     "from": "1974",
+     "to": "1979",
+     "change": -0.9000000000000057,
+     "direction": "down"
+    },
+    {
+     "from": "1979",
+     "to": "1984",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1984",
+     "to": "1989",
+     "change": 0.7000000000000028,
+     "direction": "up"
+    },
+    {
+     "from": "1989",
+     "to": "1994",
+     "change": -2.5,
+     "direction": "down"
+    },
+    {
+     "from": "1994",
+     "to": "1999",
+     "change": -0.5999999999999943,
+     "direction": "down"
+    },
+    {
+     "from": "1999",
+     "to": "2004",
+     "change": 0.29999999999999716,
+     "direction": "up"
+    },
+    {
+     "from": "2004",
+     "to": "2009",
+     "change": 1.7000000000000028,
+     "direction": "up"
+    },
+    {
+     "from": "2009",
+     "to": "2014",
+     "change": 2.799999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "2014",
+     "to": "2019",
+     "change": 1.0999999999999943,
+     "direction": "up"
+    }
+   ]
+  },
+  "Cyprus": {
+   "first": {
+    "at": "1974",
+    "value": 54.6
+   },
+   "last": {
+    "at": "2019",
+    "value": 81.5
+   },
+   "change": 26.9,
+   "direction": "up",
+   "pct_change": 49.26739926739926,
+   "max": {
+    "at": "2019",
+    "value": 81.5
+   },
+   "min": {
+    "at": "1974",
+    "value": 54.6
+   },
+   "mean": 75.28,
+   "largest_step": {
+    "from": "1974",
+    "to": "1979",
+    "change": 17.6
+   },
+   "steps": [
+    {
+     "from": "1974",
+     "to": "1979",
+     "change": 17.6,
+     "direction": "up"
+    },
+    {
+     "from": "1979",
+     "to": "1984",
+     "change": 1.7999999999999972,
+     "direction": "up"
+    },
+    {
+     "from": "1984",
+     "to": "1989",
+     "change": 1.7999999999999972,
+     "direction": "up"
+    },
+    {
+     "from": "1989",
+     "to": "1994",
+     "change": 0.6000000000000085,
+     "direction": "up"
+    },
+    {
+     "from": "1994",
+     "to": "1999",
+     "change": 1.1999999999999886,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2004",
+     "change": 1.4000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "2004",
+     "to": "2009",
+     "change": 1.4000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "2009",
+     "to": "2014",
+     "change": 0.8999999999999915,
+     "direction": "up"
+    },
+    {
+     "from": "2014",
+     "to": "2019",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    }
+   ]
+  },
+  "Mongolia": {
+   "first": {
+    "at": "1974",
+    "value": 54.0
+   },
+   "last": {
+    "at": "2019",
+    "value": 70.7
+   },
+   "change": 16.700000000000003,
+   "direction": "up",
+   "pct_change": 30.925925925925927,
+   "max": {
+    "at": "2019",
+    "value": 70.7
+   },
+   "min": {
+    "at": "1974",
+    "value": 54.0
+   },
+   "mean": 61.79,
+   "largest_step": {
+    "from": "2004",
+    "to": "2009",
+    "change": 2.9000000000000057
+   },
+   "steps": [
+    {
+     "from": "1974",
+     "to": "1979",
+     "change": 1.1000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "1979",
+     "to": "1984",
+     "change": 1.0,
+     "direction": "up"
+    },
+    {
+     "from": "1984",
+     "to": "1989",
+     "change": 2.0,
+     "direction": "up"
+    },
+    {
+     "from": "1989",
+     "to": "1994",
+     "change": 2.799999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "1994",
+     "to": "1999",
+     "change": 1.8999999999999986,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2004",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "2004",
+     "to": "2009",
+     "change": 2.9000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "2009",
+     "to": "2014",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "2014",
+     "to": "2019",
+     "change": 2.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Saint Pierre and Miquelon": {
+   "first": {
+    "at": "1974",
+    "value": 69.2
+   },
+   "last": {
+    "at": "2019",
+    "value": 76.6
+   },
+   "change": 7.3999999999999915,
+   "direction": "up",
+   "pct_change": 10.693641618497098,
+   "max": {
+    "at": "2019",
+    "value": 76.6
+   },
+   "min": {
+    "at": "1974",
+    "value": 69.2
+   },
+   "mean": 73.71000000000001,
+   "largest_step": {
+    "from": "1979",
+    "to": "1984",
+    "change": 1.5
+   },
+   "steps": [
+    {
+     "from": "1974",
+     "to": "1979",
+     "change": 0.7999999999999972,
+     "direction": "up"
+    },
+    {
+     "from": "1979",
+     "to": "1984",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "1984",
+     "to": "1989",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "1989",
+     "to": "1994",
+     "change": 0.7000000000000028,
+     "direction": "up"
+    },
+    {
+     "from": "1994",
+     "to": "1999",
+     "change": 0.8999999999999915,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2004",
+     "change": 1.1000000000000085,
+     "direction": "up"
+    },
+    {
+     "from": "2004",
+     "to": "2009",
+     "change": 0.5999999999999943,
+     "direction": "up"
+    },
+    {
+     "from": "2009",
+     "to": "2014",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    },
+    {
+     "from": "2014",
+     "to": "2019",
+     "change": 0.09999999999999432,
+     "direction": "up"
+    }
+   ]
+  },
+  "Somalia": {
+   "first": {
+    "at": "1974",
+    "value": 44.3
+   },
+   "last": {
+    "at": "2019",
+    "value": 57.2
+   },
+   "change": 12.900000000000006,
+   "direction": "up",
+   "pct_change": 29.119638826185117,
+   "max": {
+    "at": "2019",
+    "value": 57.2
+   },
+   "min": {
+    "at": "1974",
+    "value": 44.3
+   },
+   "mean": 50.2,
+   "largest_step": {
+    "from": "1989",
+    "to": "1994",
+    "change": 3.6999999999999957
+   },
+   "steps": [
+    {
+     "from": "1974",
+     "to": "1979",
+     "change": 3.1000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "1979",
+     "to": "1984",
+     "change": 1.0,
+     "direction": "up"
+    },
+    {
+     "from": "1984",
+     "to": "1989",
+     "change": -1.7999999999999972,
+     "direction": "down"
+    },
+    {
+     "from": "1989",
+     "to": "1994",
+     "change": 3.6999999999999957,
+     "direction": "up"
+    },
+    {
+     "from": "1994",
+     "to": "1999",
+     "change": 0.30000000000000426,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2004",
+     "change": 0.10000000000000142,
+     "direction": "up"
+    },
+    {
+     "from": "2004",
+     "to": "2009",
+     "change": 1.3999999999999986,
+     "direction": "up"
+    },
+    {
+     "from": "2009",
+     "to": "2014",
+     "change": 2.299999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "2014",
+     "to": "2019",
+     "change": 2.8000000000000043,
+     "direction": "up"
+    }
+   ]
+  },
+  "Tokelau": {
+   "first": {
+    "at": "1974",
+    "value": 63.3
+   },
+   "last": {
+    "at": "2019",
+    "value": 76.5
+   },
+   "change": 13.200000000000003,
+   "direction": "up",
+   "pct_change": 20.853080568720383,
+   "max": {
+    "at": "2019",
+    "value": 76.5
+   },
+   "min": {
+    "at": "1974",
+    "value": 63.3
+   },
+   "mean": 70.62,
+   "largest_step": {
+    "from": "1979",
+    "to": "1984",
+    "change": 2.200000000000003
+   },
+   "steps": [
+    {
+     "from": "1974",
+     "to": "1979",
+     "change": 1.4000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "1979",
+     "to": "1984",
+     "change": 2.200000000000003,
+     "direction": "up"
+    },
+    {
+     "from": "1984",
+     "to": "1989",
+     "change": 2.0999999999999943,
+     "direction": "up"
+    },
+    {
+     "from": "1989",
+     "to": "1994",
+     "change": 1.9000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "1994",
+     "to": "1999",
+     "change": 1.0999999999999943,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2004",
+     "change": 1.0999999999999943,
+     "direction": "up"
+    },
+    {
+     "from": "2004",
+     "to": "2009",
+     "change": 1.2000000000000028,
+     "direction": "up"
+    },
+    {
+     "from": "2009",
+     "to": "2014",
+     "change": 1.2000000000000028,
+     "direction": "up"
+    },
+    {
+     "from": "2014",
+     "to": "2019",
+     "change": 1.0,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1974": {
+   "max": {
+    "series": "Belarus",
+    "value": 71.7
+   },
+   "min": {
+    "series": "Somalia",
+    "value": 44.3
+   }
+  },
+  "1979": {
+   "max": {
+    "series": "Cyprus",
+    "value": 72.2
+   },
+   "min": {
+    "series": "Somalia",
+    "value": 47.4
+   }
+  },
+  "1984": {
+   "max": {
+    "series": "Cyprus",
+    "value": 74.0
+   },
+   "min": {
+    "series": "Somalia",
+    "value": 48.4
+   }
+  },
+  "1989": {
+   "max": {
+    "series": "Cyprus",
+    "value": 75.8
+   },
+   "min": {
+    "series": "Somalia",
+    "value": 46.6
+   }
+  },
+  "1994": {
+   "max": {
+    "series": "Cyprus",
+    "value": 76.4
+   },
+   "min": {
+    "series": "Somalia",
+    "value": 50.3
+   }
+  },
+  "1999": {
+   "max": {
+    "series": "Cyprus",
+    "value": 77.6
+   },
+   "min": {
+    "series": "Somalia",
+    "value": 50.6
+   }
+  },
+  "2004": {
+   "max": {
+    "series": "Cyprus",
+    "value": 79.0
+   },
+   "min": {
+    "series": "Somalia",
+    "value": 50.7
+   }
+  },
+  "2009": {
+   "max": {
+    "series": "Cyprus",
+    "value": 80.4
+   },
+   "min": {
+    "series": "Somalia",
+    "value": 52.1
+   }
+  },
+  "2014": {
+   "max": {
+    "series": "Cyprus",
+    "value": 81.3
+   },
+   "min": {
+    "series": "Somalia",
+    "value": 54.4
+   }
+  },
+  "2019": {
+   "max": {
+    "series": "Cyprus",
+    "value": 81.5
+   },
+   "min": {
+    "series": "Somalia",
+    "value": 57.2
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2019",
+   "series": "Cyprus",
+   "value": 81.5
+  },
+  "min": {
+   "x": "1974",
+   "series": "Somalia",
+   "value": 44.3
+  }
+ },
+ "numbers": [
+  {
+   "value": 71.7,
+   "what": "value Belarus at 1974"
+  },
+  {
+   "value": 70.8,
+   "what": "value Belarus at 1979"
+  },
+  {
+   "value": 70.8,
+   "what": "value Belarus at 1984"
+  },
+  {
+   "value": 71.5,
+   "what": "value Belarus at 1989"
+  },
+  {
+   "value": 69.0,
+   "what": "value Belarus at 1994"
+  },
+  {
+   "value": 68.4,
+   "what": "value Belarus at 1999"
+  },
+  {
+   "value": 68.7,
+   "what": "value Belarus at 2004"
+  },
+  {
+   "value": 70.4,
+   "what": "value Belarus at 2009"
+  },
+  {
+   "value": 73.2,
+   "what": "value Belarus at 2014"
+  },
+  {
+   "value": 74.3,
+   "what": "value Belarus at 2019"
+  },
+  {
+   "value": 54.6,
+   "what": "value Cyprus at 1974"
+  },
+  {
+   "value": 72.2,
+   "what": "value Cyprus at 1979"
+  },
+  {
+   "value": 74.0,
+   "what": "value Cyprus at 1984"
+  },
+  {
+   "value": 75.8,
+   "what": "value Cyprus at 1989"
+  },
+  {
+   "value": 76.4,
+   "what": "value Cyprus at 1994"
+  },
+  {
+   "value": 77.6,
+   "what": "value Cyprus at 1999"
+  },
+  {
+   "value": 79.0,
+   "what": "value Cyprus at 2004"
+  },
+  {
+   "value": 80.4,
+   "what": "value Cyprus at 2009"
+  },
+  {
+   "value": 81.3,
+   "what": "value Cyprus at 2014"
+  },
+  {
+   "value": 81.5,
+   "what": "value Cyprus at 2019"
+  },
+  {
+   "value": 54.0,
+   "what": "value Mongolia at 1974"
+  },
+  {
+   "value": 55.1,
+   "what": "value Mongolia at 1979"
+  },
+  {
+   "value": 56.1,
+   "what": "value Mongolia at 1984"
+  },
+  {
+   "value": 58.1,
+   "what": "value Mongolia at 1989"
+  },
+  {
+   "value": 60.9,
+   "what": "value Mongolia at 1994"
+  },
+  {
+   "value": 62.8,
+   "what": "value Mongolia at 1999"
+  },
+  {
+   "value": 64.3,
+   "what": "value Mongolia at 2004"
+  },
+  {
+   "value": 67.2,
+   "what": "value Mongolia at 2009"
+  },
+  {
+   "value": 68.7,
+   "what": "value Mongolia at 2014"
+  },
+  {
+   "value": 70.7,
+   "what": "value Mongolia at 2019"
+  },
+  {
+   "value": 69.2,
+   "what": "value Saint Pierre and Miquelon at 1974"
+  },
+  {
+   "value": 70.0,
+   "what": "value Saint Pierre and Miquelon at 1979"
+  },
+  {
+   "value": 71.5,
+   "what": "value Saint Pierre and Miquelon at 1984"
+  },
+  {
+   "value": 73.0,
+   "what": "value Saint Pierre and Miquelon at 1989"
+  },
+  {
+   "value": 73.7,
+   "what": "value Saint Pierre and Miquelon at 1994"
+  },
+  {
+   "value": 74.6,
+   "what": "value Saint Pierre and Miquelon at 1999"
+  },
+  {
+   "value": 75.7,
+   "what": "value Saint Pierre and Miquelon at 2004"
+  },
+  {
+   "value": 76.3,
+   "what": "value Saint Pierre and Miquelon at 2009"
+  },
+  {
+   "value": 76.5,
+   "what": "value Saint Pierre and Miquelon at 2014"
+  },
+  {
+   "value": 76.6,
+   "what": "value Saint Pierre and Miquelon at 2019"
+  },
+  {
+   "value": 44.3,
+   "what": "value Somalia at 1974"
+  },
+  {
+   "value": 47.4,
+   "what": "value Somalia at 1979"
+  },
+  {
+   "value": 48.4,
+   "what": "value Somalia at 1984"
+  },
+  {
+   "value": 46.6,
+   "what": "value Somalia at 1989"
+  },
+  {
+   "value": 50.3,
+   "what": "value Somalia at 1994"
+  },
+  {
+   "value": 50.6,
+   "what": "value Somalia at 1999"
+  },
+  {
+   "value": 50.7,
+   "what": "value Somalia at 2004"
+  },
+  {
+   "value": 52.1,
+   "what": "value Somalia at 2009"
+  },
+  {
+   "value": 54.4,
+   "what": "value Somalia at 2014"
+  },
+  {
+   "value": 57.2,
+   "what": "value Somalia at 2019"
+  },
+  {
+   "value": 63.3,
+   "what": "value Tokelau at 1974"
+  },
+  {
+   "value": 64.7,
+   "what": "value Tokelau at 1979"
+  },
+  {
+   "value": 66.9,
+   "what": "value Tokelau at 1984"
+  },
+  {
+   "value": 69.0,
+   "what": "value Tokelau at 1989"
+  },
+  {
+   "value": 70.9,
+   "what": "value Tokelau at 1994"
+  },
+  {
+   "value": 72.0,
+   "what": "value Tokelau at 1999"
+  },
+  {
+   "value": 73.1,
+   "what": "value Tokelau at 2004"
+  },
+  {
+   "value": 74.3,
+   "what": "value Tokelau at 2009"
+  },
+  {
+   "value": 75.5,
+   "what": "value Tokelau at 2014"
+  },
+  {
+   "value": 76.5,
+   "what": "value Tokelau at 2019"
+  },
+  {
+   "value": 2.6,
+   "what": "change Belarus 1974 to 2019"
+  },
+  {
+   "value": 70.88,
+   "what": "mean Belarus"
+  },
+  {
+   "value": 3.62622,
+   "what": "percent change Belarus"
+  },
+  {
+   "value": 0.9,
+   "what": "change Belarus 1974 to 1979"
+  },
+  {
+   "value": 1.25523,
+   "what": "percent change Belarus 1974 to 1979"
+  },
+  {
+   "value": 0.9,
+   "what": "change Belarus 1974 to 1984"
+  },
+  {
+   "value": 1.25523,
+   "what": "percent change Belarus 1974 to 1984"
+  },
+  {
+   "value": 0.2,
+   "what": "change Belarus 1974 to 1989"
+  },
+  {
+   "value": 0.27894,
+   "what": "percent change Belarus 1974 to 1989"
+  },
+  {
+   "value": 2.7,
+   "what": "change Belarus 1974 to 1994"
+  },
+  {
+   "value": 3.76569,
+   "what": "percent change Belarus 1974 to 1994"
+  },
+  {
+   "value": 3.3,
+   "what": "change Belarus 1974 to 1999"
+  },
+  {
+   "value": 4.60251,
+   "what": "percent change Belarus 1974 to 1999"
+  },
+  {
+   "value": 3.0,
+   "what": "change Belarus 1974 to 2004"
+  },
+  {
+   "value": 4.1841,
+   "what": "percent change Belarus 1974 to 2004"
+  },
+  {
+   "value": 1.3,
+   "what": "change Belarus 1974 to 2009"
+  },
+  {
+   "value": 1.81311,
+   "what": "percent change Belarus 1974 to 2009"
+  },
+  {
+   "value": 1.5,
+   "what": "change Belarus 1974 to 2014"
+  },
+  {
+   "value": 2.09205,
+   "what": "percent change Belarus 1974 to 2014"
+  },
+  {
+   "value": 2.6,
+   "what": "change Belarus 1974 to 2019"
+  },
+  {
+   "value": 3.62622,
+   "what": "percent change Belarus 1974 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "change Belarus 1979 to 1984"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Belarus 1979 to 1984"
+  },
+  {
+   "value": 0.7,
+   "what": "change Belarus 1979 to 1989"
+  },
+  {
+   "value": 0.988701,
+   "what": "percent change Belarus 1979 to 1989"
+  },
+  {
+   "value": 1.8,
+   "what": "change Belarus 1979 to 1994"
+  },
+  {
+   "value": 2.542373,
+   "what": "percent change Belarus 1979 to 1994"
+  },
+  {
+   "value": 2.4,
+   "what": "change Belarus 1979 to 1999"
+  },
+  {
+   "value": 3.389831,
+   "what": "percent change Belarus 1979 to 1999"
+  },
+  {
+   "value": 2.1,
+   "what": "change Belarus 1979 to 2004"
+  },
+  {
+   "value": 2.966102,
+   "what": "percent change Belarus 1979 to 2004"
+  },
+  {
+   "value": 0.4,
+   "what": "change Belarus 1979 to 2009"
+  },
+  {
+   "value": 0.564972,
+   "what": "percent change Belarus 1979 to 2009"
+  },
+  {
+   "value": 2.4,
+   "what": "change Belarus 1979 to 2014"
+  },
+  {
+   "value": 3.389831,
+   "what": "percent change Belarus 1979 to 2014"
+  },
+  {
+   "value": 3.5,
+   "what": "change Belarus 1979 to 2019"
+  },
+  {
+   "value": 4.943503,
+   "what": "percent change Belarus 1979 to 2019"
+  },
+  {
+   "value": 0.7,
+   "what": "change Belarus 1984 to 1989"
+  },
+  {
+   "value": 0.988701,
+   "what": "percent change Belarus 1984 to 1989"
+  },
+  {
+   "value": 1.8,
+   "what": "change Belarus 1984 to 1994"
+  },
+  {
+   "value": 2.542373,
+   "what": "percent change Belarus 1984 to 1994"
+  },
+  {
+   "value": 2.4,
+   "what": "change Belarus 1984 to 1999"
+  },
+  {
+   "value": 3.389831,
+   "what": "percent change Belarus 1984 to 1999"
+  },
+  {
+   "value": 2.1,
+   "what": "change Belarus 1984 to 2004"
+  },
+  {
+   "value": 2.966102,
+   "what": "percent change Belarus 1984 to 2004"
+  },
+  {
+   "value": 0.4,
+   "what": "change Belarus 1984 to 2009"
+  },
+  {
+   "value": 0.564972,
+   "what": "percent change Belarus 1984 to 2009"
+  },
+  {
+   "value": 2.4,
+   "what": "change Belarus 1984 to 2014"
+  },
+  {
+   "value": 3.389831,
+   "what": "percent change Belarus 1984 to 2014"
+  },
+  {
+   "value": 3.5,
+   "what": "change Belarus 1984 to 2019"
+  },
+  {
+   "value": 4.943503,
+   "what": "percent change Belarus 1984 to 2019"
+  },
+  {
+   "value": 2.5,
+   "what": "change Belarus 1989 to 1994"
+  },
+  {
+   "value": 3.496503,
+   "what": "percent change Belarus 1989 to 1994"
+  },
+  {
+   "value": 3.1,
+   "what": "change Belarus 1989 to 1999"
+  },
+  {
+   "value": 4.335664,
+   "what": "percent change Belarus 1989 to 1999"
+  },
+  {
+   "value": 2.8,
+   "what": "change Belarus 1989 to 2004"
+  },
+  {
+   "value": 3.916084,
+   "what": "percent change Belarus 1989 to 2004"
+  },
+  {
+   "value": 1.1,
+   "what": "change Belarus 1989 to 2009"
+  },
+  {
+   "value": 1.538462,
+   "what": "percent change Belarus 1989 to 2009"
+  },
+  {
+   "value": 1.7,
+   "what": "change Belarus 1989 to 2014"
+  },
+  {
+   "value": 2.377622,
+   "what": "percent change Belarus 1989 to 2014"
+  },
+  {
+   "value": 2.8,
+   "what": "change Belarus 1989 to 2019"
+  },
+  {
+   "value": 3.916084,
+   "what": "percent change Belarus 1989 to 2019"
+  },
+  {
+   "value": 0.6,
+   "what": "change Belarus 1994 to 1999"
+  },
+  {
+   "value": 0.869565,
+   "what": "percent change Belarus 1994 to 1999"
+  },
+  {
+   "value": 0.3,
+   "what": "change Belarus 1994 to 2004"
+  },
+  {
+   "value": 0.434783,
+   "what": "percent change Belarus 1994 to 2004"
+  },
+  {
+   "value": 1.4,
+   "what": "change Belarus 1994 to 2009"
+  },
+  {
+   "value": 2.028986,
+   "what": "percent change Belarus 1994 to 2009"
+  },
+  {
+   "value": 4.2,
+   "what": "change Belarus 1994 to 2014"
+  },
+  {
+   "value": 6.086957,
+   "what": "percent change Belarus 1994 to 2014"
+  },
+  {
+   "value": 5.3,
+   "what": "change Belarus 1994 to 2019"
+  },
+  {
+   "value": 7.681159,
+   "what": "percent change Belarus 1994 to 2019"
+  },
+  {
+   "value": 0.3,
+   "what": "change Belarus 1999 to 2004"
+  },
+  {
+   "value": 0.438596,
+   "what": "percent change Belarus 1999 to 2004"
+  },
+  {
+   "value": 2.0,
+   "what": "change Belarus 1999 to 2009"
+  },
+  {
+   "value": 2.923977,
+   "what": "percent change Belarus 1999 to 2009"
+  },
+  {
+   "value": 4.8,
+   "what": "change Belarus 1999 to 2014"
+  },
+  {
+   "value": 7.017544,
+   "what": "percent change Belarus 1999 to 2014"
+  },
+  {
+   "value": 5.9,
+   "what": "change Belarus 1999 to 2019"
+  },
+  {
+   "value": 8.625731,
+   "what": "percent change Belarus 1999 to 2019"
+  },
+  {
+   "value": 1.7,
+   "what": "change Belarus 2004 to 2009"
+  },
+  {
+   "value": 2.474527,
+   "what": "percent change Belarus 2004 to 2009"
+  },
+  {
+   "value": 4.5,
+   "what": "change Belarus 2004 to 2014"
+  },
+  {
+   "value": 6.550218,
+   "what": "percent change Belarus 2004 to 2014"
+  },
+  {
+   "value": 5.6,
+   "what": "change Belarus 2004 to 2019"
+  },
+  {
+   "value": 8.151383,
+   "what": "percent change Belarus 2004 to 2019"
+  },
+  {
+   "value": 2.8,
+   "what": "change Belarus 2009 to 2014"
+  },
+  {
+   "value": 3.977273,
+   "what": "percent change Belarus 2009 to 2014"
+  },
+  {
+   "value": 3.9,
+   "what": "change Belarus 2009 to 2019"
+  },
+  {
+   "value": 5.539773,
+   "what": "percent change Belarus 2009 to 2019"
+  },
+  {
+   "value": 1.1,
+   "what": "change Belarus 2014 to 2019"
+  },
+  {
+   "value": 1.502732,
+   "what": "percent change Belarus 2014 to 2019"
+  },
+  {
+   "value": 26.9,
+   "what": "change Cyprus 1974 to 2019"
+  },
+  {
+   "value": 75.28,
+   "what": "mean Cyprus"
+  },
+  {
+   "value": 49.267399,
+   "what": "percent change Cyprus"
+  },
+  {
+   "value": 17.6,
+   "what": "change Cyprus 1974 to 1979"
+  },
+  {
+   "value": 32.234432,
+   "what": "percent change Cyprus 1974 to 1979"
+  },
+  {
+   "value": 19.4,
+   "what": "change Cyprus 1974 to 1984"
+  },
+  {
+   "value": 35.531136,
+   "what": "percent change Cyprus 1974 to 1984"
+  },
+  {
+   "value": 21.2,
+   "what": "change Cyprus 1974 to 1989"
+  },
+  {
+   "value": 38.827839,
+   "what": "percent change Cyprus 1974 to 1989"
+  },
+  {
+   "value": 21.8,
+   "what": "change Cyprus 1974 to 1994"
+  },
+  {
+   "value": 39.92674,
+   "what": "percent change Cyprus 1974 to 1994"
+  },
+  {
+   "value": 23.0,
+   "what": "change Cyprus 1974 to 1999"
+  },
+  {
+   "value": 42.124542,
+   "what": "percent change Cyprus 1974 to 1999"
+  },
+  {
+   "value": 24.4,
+   "what": "change Cyprus 1974 to 2004"
+  },
+  {
+   "value": 44.688645,
+   "what": "percent change Cyprus 1974 to 2004"
+  },
+  {
+   "value": 25.8,
+   "what": "change Cyprus 1974 to 2009"
+  },
+  {
+   "value": 47.252747,
+   "what": "percent change Cyprus 1974 to 2009"
+  },
+  {
+   "value": 26.7,
+   "what": "change Cyprus 1974 to 2014"
+  },
+  {
+   "value": 48.901099,
+   "what": "percent change Cyprus 1974 to 2014"
+  },
+  {
+   "value": 26.9,
+   "what": "change Cyprus 1974 to 2019"
+  },
+  {
+   "value": 49.267399,
+   "what": "percent change Cyprus 1974 to 2019"
+  },
+  {
+   "value": 1.8,
+   "what": "change Cyprus 1979 to 1984"
+  },
+  {
+   "value": 2.493075,
+   "what": "percent change Cyprus 1979 to 1984"
+  },
+  {
+   "value": 3.6,
+   "what": "change Cyprus 1979 to 1989"
+  },
+  {
+   "value": 4.98615,
+   "what": "percent change Cyprus 1979 to 1989"
+  },
+  {
+   "value": 4.2,
+   "what": "change Cyprus 1979 to 1994"
+  },
+  {
+   "value": 5.817175,
+   "what": "percent change Cyprus 1979 to 1994"
+  },
+  {
+   "value": 5.4,
+   "what": "change Cyprus 1979 to 1999"
+  },
+  {
+   "value": 7.479224,
+   "what": "percent change Cyprus 1979 to 1999"
+  },
+  {
+   "value": 6.8,
+   "what": "change Cyprus 1979 to 2004"
+  },
+  {
+   "value": 9.418283,
+   "what": "percent change Cyprus 1979 to 2004"
+  },
+  {
+   "value": 8.2,
+   "what": "change Cyprus 1979 to 2009"
+  },
+  {
+   "value": 11.357341,
+   "what": "percent change Cyprus 1979 to 2009"
+  },
+  {
+   "value": 9.1,
+   "what": "change Cyprus 1979 to 2014"
+  },
+  {
+   "value": 12.603878,
+   "what": "percent change Cyprus 1979 to 2014"
+  },
+  {
+   "value": 9.3,
+   "what": "change Cyprus 1979 to 2019"
+  },
+  {
+   "value": 12.880886,
+   "what": "percent change Cyprus 1979 to 2019"
+  },
+  {
+   "value": 1.8,
+   "what": "change Cyprus 1984 to 1989"
+  },
+  {
+   "value": 2.432432,
+   "what": "percent change Cyprus 1984 to 1989"
+  },
+  {
+   "value": 2.4,
+   "what": "change Cyprus 1984 to 1994"
+  },
+  {
+   "value": 3.243243,
+   "what": "percent change Cyprus 1984 to 1994"
+  },
+  {
+   "value": 3.6,
+   "what": "change Cyprus 1984 to 1999"
+  },
+  {
+   "value": 4.864865,
+   "what": "percent change Cyprus 1984 to 1999"
+  },
+  {
+   "value": 5.0,
+   "what": "change Cyprus 1984 to 2004"
+  },
+  {
+   "value": 6.756757,
+   "what": "percent change Cyprus 1984 to 2004"
+  },
+  {
+   "value": 6.4,
+   "what": "change Cyprus 1984 to 2009"
+  },
+  {
+   "value": 8.648649,
+   "what": "percent change Cyprus 1984 to 2009"
+  },
+  {
+   "value": 7.3,
+   "what": "change Cyprus 1984 to 2014"
+  },
+  {
+   "value": 9.864865,
+   "what": "percent change Cyprus 1984 to 2014"
+  },
+  {
+   "value": 7.5,
+   "what": "change Cyprus 1984 to 2019"
+  },
+  {
+   "value": 10.135135,
+   "what": "percent change Cyprus 1984 to 2019"
+  },
+  {
+   "value": 0.6,
+   "what": "change Cyprus 1989 to 1994"
+  },
+  {
+   "value": 0.791557,
+   "what": "percent change Cyprus 1989 to 1994"
+  },
+  {
+   "value": 1.8,
+   "what": "change Cyprus 1989 to 1999"
+  },
+  {
+   "value": 2.37467,
+   "what": "percent change Cyprus 1989 to 1999"
+  },
+  {
+   "value": 3.2,
+   "what": "change Cyprus 1989 to 2004"
+  },
+  {
+   "value": 4.221636,
+   "what": "percent change Cyprus 1989 to 2004"
+  },
+  {
+   "value": 4.6,
+   "what": "change Cyprus 1989 to 2009"
+  },
+  {
+   "value": 6.068602,
+   "what": "percent change Cyprus 1989 to 2009"
+  },
+  {
+   "value": 5.5,
+   "what": "change Cyprus 1989 to 2014"
+  },
+  {
+   "value": 7.255937,
+   "what": "percent change Cyprus 1989 to 2014"
+  },
+  {
+   "value": 5.7,
+   "what": "change Cyprus 1989 to 2019"
+  },
+  {
+   "value": 7.519789,
+   "what": "percent change Cyprus 1989 to 2019"
+  },
+  {
+   "value": 1.2,
+   "what": "change Cyprus 1994 to 1999"
+  },
+  {
+   "value": 1.570681,
+   "what": "percent change Cyprus 1994 to 1999"
+  },
+  {
+   "value": 2.6,
+   "what": "change Cyprus 1994 to 2004"
+  },
+  {
+   "value": 3.403141,
+   "what": "percent change Cyprus 1994 to 2004"
+  },
+  {
+   "value": 4.0,
+   "what": "change Cyprus 1994 to 2009"
+  },
+  {
+   "value": 5.235602,
+   "what": "percent change Cyprus 1994 to 2009"
+  },
+  {
+   "value": 4.9,
+   "what": "change Cyprus 1994 to 2014"
+  },
+  {
+   "value": 6.413613,
+   "what": "percent change Cyprus 1994 to 2014"
+  },
+  {
+   "value": 5.1,
+   "what": "change Cyprus 1994 to 2019"
+  },
+  {
+   "value": 6.675393,
+   "what": "percent change Cyprus 1994 to 2019"
+  },
+  {
+   "value": 1.4,
+   "what": "change Cyprus 1999 to 2004"
+  },
+  {
+   "value": 1.804124,
+   "what": "percent change Cyprus 1999 to 2004"
+  },
+  {
+   "value": 2.8,
+   "what": "change Cyprus 1999 to 2009"
+  },
+  {
+   "value": 3.608247,
+   "what": "percent change Cyprus 1999 to 2009"
+  },
+  {
+   "value": 3.7,
+   "what": "change Cyprus 1999 to 2014"
+  },
+  {
+   "value": 4.768041,
+   "what": "percent change Cyprus 1999 to 2014"
+  },
+  {
+   "value": 3.9,
+   "what": "change Cyprus 1999 to 2019"
+  },
+  {
+   "value": 5.025773,
+   "what": "percent change Cyprus 1999 to 2019"
+  },
+  {
+   "value": 1.4,
+   "what": "change Cyprus 2004 to 2009"
+  },
+  {
+   "value": 1.772152,
+   "what": "percent change Cyprus 2004 to 2009"
+  },
+  {
+   "value": 2.3,
+   "what": "change Cyprus 2004 to 2014"
+  },
+  {
+   "value": 2.911392,
+   "what": "percent change Cyprus 2004 to 2014"
+  },
+  {
+   "value": 2.5,
+   "what": "change Cyprus 2004 to 2019"
+  },
+  {
+   "value": 3.164557,
+   "what": "percent change Cyprus 2004 to 2019"
+  },
+  {
+   "value": 0.9,
+   "what": "change Cyprus 2009 to 2014"
+  },
+  {
+   "value": 1.119403,
+   "what": "percent change Cyprus 2009 to 2014"
+  },
+  {
+   "value": 1.1,
+   "what": "change Cyprus 2009 to 2019"
+  },
+  {
+   "value": 1.368159,
+   "what": "percent change Cyprus 2009 to 2019"
+  },
+  {
+   "value": 0.2,
+   "what": "change Cyprus 2014 to 2019"
+  },
+  {
+   "value": 0.246002,
+   "what": "percent change Cyprus 2014 to 2019"
+  },
+  {
+   "value": 16.7,
+   "what": "change Mongolia 1974 to 2019"
+  },
+  {
+   "value": 61.79,
+   "what": "mean Mongolia"
+  },
+  {
+   "value": 30.925926,
+   "what": "percent change Mongolia"
+  },
+  {
+   "value": 1.1,
+   "what": "change Mongolia 1974 to 1979"
+  },
+  {
+   "value": 2.037037,
+   "what": "percent change Mongolia 1974 to 1979"
+  },
+  {
+   "value": 2.1,
+   "what": "change Mongolia 1974 to 1984"
+  },
+  {
+   "value": 3.888889,
+   "what": "percent change Mongolia 1974 to 1984"
+  },
+  {
+   "value": 4.1,
+   "what": "change Mongolia 1974 to 1989"
+  },
+  {
+   "value": 7.592593,
+   "what": "percent change Mongolia 1974 to 1989"
+  },
+  {
+   "value": 6.9,
+   "what": "change Mongolia 1974 to 1994"
+  },
+  {
+   "value": 12.777778,
+   "what": "percent change Mongolia 1974 to 1994"
+  },
+  {
+   "value": 8.8,
+   "what": "change Mongolia 1974 to 1999"
+  },
+  {
+   "value": 16.296296,
+   "what": "percent change Mongolia 1974 to 1999"
+  },
+  {
+   "value": 10.3,
+   "what": "change Mongolia 1974 to 2004"
+  },
+  {
+   "value": 19.074074,
+   "what": "percent change Mongolia 1974 to 2004"
+  },
+  {
+   "value": 13.2,
+   "what": "change Mongolia 1974 to 2009"
+  },
+  {
+   "value": 24.444444,
+   "what": "percent change Mongolia 1974 to 2009"
+  },
+  {
+   "value": 14.7,
+   "what": "change Mongolia 1974 to 2014"
+  },
+  {
+   "value": 27.222222,
+   "what": "percent change Mongolia 1974 to 2014"
+  },
+  {
+   "value": 16.7,
+   "what": "change Mongolia 1974 to 2019"
+  },
+  {
+   "value": 30.925926,
+   "what": "percent change Mongolia 1974 to 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "change Mongolia 1979 to 1984"
+  },
+  {
+   "value": 1.814882,
+   "what": "percent change Mongolia 1979 to 1984"
+  },
+  {
+   "value": 3.0,
+   "what": "change Mongolia 1979 to 1989"
+  },
+  {
+   "value": 5.444646,
+   "what": "percent change Mongolia 1979 to 1989"
+  },
+  {
+   "value": 5.8,
+   "what": "change Mongolia 1979 to 1994"
+  },
+  {
+   "value": 10.526316,
+   "what": "percent change Mongolia 1979 to 1994"
+  },
+  {
+   "value": 7.7,
+   "what": "change Mongolia 1979 to 1999"
+  },
+  {
+   "value": 13.974592,
+   "what": "percent change Mongolia 1979 to 1999"
+  },
+  {
+   "value": 9.2,
+   "what": "change Mongolia 1979 to 2004"
+  },
+  {
+   "value": 16.696915,
+   "what": "percent change Mongolia 1979 to 2004"
+  },
+  {
+   "value": 12.1,
+   "what": "change Mongolia 1979 to 2009"
+  },
+  {
+   "value": 21.960073,
+   "what": "percent change Mongolia 1979 to 2009"
+  },
+  {
+   "value": 13.6,
+   "what": "change Mongolia 1979 to 2014"
+  },
+  {
+   "value": 24.682396,
+   "what": "percent change Mongolia 1979 to 2014"
+  },
+  {
+   "value": 15.6,
+   "what": "change Mongolia 1979 to 2019"
+  },
+  {
+   "value": 28.31216,
+   "what": "percent change Mongolia 1979 to 2019"
+  },
+  {
+   "value": 2.0,
+   "what": "change Mongolia 1984 to 1989"
+  },
+  {
+   "value": 3.565062,
+   "what": "percent change Mongolia 1984 to 1989"
+  },
+  {
+   "value": 4.8,
+   "what": "change Mongolia 1984 to 1994"
+  },
+  {
+   "value": 8.55615,
+   "what": "percent change Mongolia 1984 to 1994"
+  },
+  {
+   "value": 6.7,
+   "what": "change Mongolia 1984 to 1999"
+  },
+  {
+   "value": 11.942959,
+   "what": "percent change Mongolia 1984 to 1999"
+  },
+  {
+   "value": 8.2,
+   "what": "change Mongolia 1984 to 2004"
+  },
+  {
+   "value": 14.616756,
+   "what": "percent change Mongolia 1984 to 2004"
+  },
+  {
+   "value": 11.1,
+   "what": "change Mongolia 1984 to 2009"
+  },
+  {
+   "value": 19.786096,
+   "what": "percent change Mongolia 1984 to 2009"
+  },
+  {
+   "value": 12.6,
+   "what": "change Mongolia 1984 to 2014"
+  },
+  {
+   "value": 22.459893,
+   "what": "percent change Mongolia 1984 to 2014"
+  },
+  {
+   "value": 14.6,
+   "what": "change Mongolia 1984 to 2019"
+  },
+  {
+   "value": 26.024955,
+   "what": "percent change Mongolia 1984 to 2019"
+  },
+  {
+   "value": 2.8,
+   "what": "change Mongolia 1989 to 1994"
+  },
+  {
+   "value": 4.819277,
+   "what": "percent change Mongolia 1989 to 1994"
+  },
+  {
+   "value": 4.7,
+   "what": "change Mongolia 1989 to 1999"
+  },
+  {
+   "value": 8.089501,
+   "what": "percent change Mongolia 1989 to 1999"
+  },
+  {
+   "value": 6.2,
+   "what": "change Mongolia 1989 to 2004"
+  },
+  {
+   "value": 10.671256,
+   "what": "percent change Mongolia 1989 to 2004"
+  },
+  {
+   "value": 9.1,
+   "what": "change Mongolia 1989 to 2009"
+  },
+  {
+   "value": 15.662651,
+   "what": "percent change Mongolia 1989 to 2009"
+  },
+  {
+   "value": 10.6,
+   "what": "change Mongolia 1989 to 2014"
+  },
+  {
+   "value": 18.244406,
+   "what": "percent change Mongolia 1989 to 2014"
+  },
+  {
+   "value": 12.6,
+   "what": "change Mongolia 1989 to 2019"
+  },
+  {
+   "value": 21.686747,
+   "what": "percent change Mongolia 1989 to 2019"
+  },
+  {
+   "value": 1.9,
+   "what": "change Mongolia 1994 to 1999"
+  },
+  {
+   "value": 3.119869,
+   "what": "percent change Mongolia 1994 to 1999"
+  },
+  {
+   "value": 3.4,
+   "what": "change Mongolia 1994 to 2004"
+  },
+  {
+   "value": 5.582923,
+   "what": "percent change Mongolia 1994 to 2004"
+  },
+  {
+   "value": 6.3,
+   "what": "change Mongolia 1994 to 2009"
+  },
+  {
+   "value": 10.344828,
+   "what": "percent change Mongolia 1994 to 2009"
+  },
+  {
+   "value": 7.8,
+   "what": "change Mongolia 1994 to 2014"
+  },
+  {
+   "value": 12.807882,
+   "what": "percent change Mongolia 1994 to 2014"
+  },
+  {
+   "value": 9.8,
+   "what": "change Mongolia 1994 to 2019"
+  },
+  {
+   "value": 16.091954,
+   "what": "percent change Mongolia 1994 to 2019"
+  },
+  {
+   "value": 1.5,
+   "what": "change Mongolia 1999 to 2004"
+  },
+  {
+   "value": 2.388535,
+   "what": "percent change Mongolia 1999 to 2004"
+  },
+  {
+   "value": 4.4,
+   "what": "change Mongolia 1999 to 2009"
+  },
+  {
+   "value": 7.006369,
+   "what": "percent change Mongolia 1999 to 2009"
+  },
+  {
+   "value": 5.9,
+   "what": "change Mongolia 1999 to 2014"
+  },
+  {
+   "value": 9.394904,
+   "what": "percent change Mongolia 1999 to 2014"
+  },
+  {
+   "value": 7.9,
+   "what": "change Mongolia 1999 to 2019"
+  },
+  {
+   "value": 12.579618,
+   "what": "percent change Mongolia 1999 to 2019"
+  },
+  {
+   "value": 2.9,
+   "what": "change Mongolia 2004 to 2009"
+  },
+  {
+   "value": 4.510109,
+   "what": "percent change Mongolia 2004 to 2009"
+  },
+  {
+   "value": 4.4,
+   "what": "change Mongolia 2004 to 2014"
+  },
+  {
+   "value": 6.842924,
+   "what": "percent change Mongolia 2004 to 2014"
+  },
+  {
+   "value": 6.4,
+   "what": "change Mongolia 2004 to 2019"
+  },
+  {
+   "value": 9.953344,
+   "what": "percent change Mongolia 2004 to 2019"
+  },
+  {
+   "value": 1.5,
+   "what": "change Mongolia 2009 to 2014"
+  },
+  {
+   "value": 2.232143,
+   "what": "percent change Mongolia 2009 to 2014"
+  },
+  {
+   "value": 3.5,
+   "what": "change Mongolia 2009 to 2019"
+  },
+  {
+   "value": 5.208333,
+   "what": "percent change Mongolia 2009 to 2019"
+  },
+  {
+   "value": 2.0,
+   "what": "change Mongolia 2014 to 2019"
+  },
+  {
+   "value": 2.911208,
+   "what": "percent change Mongolia 2014 to 2019"
+  },
+  {
+   "value": 7.4,
+   "what": "change Saint Pierre and Miquelon 1974 to 2019"
+  },
+  {
+   "value": 73.71,
+   "what": "mean Saint Pierre and Miquelon"
+  },
+  {
+   "value": 10.693642,
+   "what": "percent change Saint Pierre and Miquelon"
+  },
+  {
+   "value": 0.8,
+   "what": "change Saint Pierre and Miquelon 1974 to 1979"
+  },
+  {
+   "value": 1.156069,
+   "what": "percent change Saint Pierre and Miquelon 1974 to 1979"
+  },
+  {
+   "value": 2.3,
+   "what": "change Saint Pierre and Miquelon 1974 to 1984"
+  },
+  {
+   "value": 3.323699,
+   "what": "percent change Saint Pierre and Miquelon 1974 to 1984"
+  },
+  {
+   "value": 3.8,
+   "what": "change Saint Pierre and Miquelon 1974 to 1989"
+  },
+  {
+   "value": 5.491329,
+   "what": "percent change Saint Pierre and Miquelon 1974 to 1989"
+  },
+  {
+   "value": 4.5,
+   "what": "change Saint Pierre and Miquelon 1974 to 1994"
+  },
+  {
+   "value": 6.50289,
+   "what": "percent change Saint Pierre and Miquelon 1974 to 1994"
+  },
+  {
+   "value": 5.4,
+   "what": "change Saint Pierre and Miquelon 1974 to 1999"
+  },
+  {
+   "value": 7.803468,
+   "what": "percent change Saint Pierre and Miquelon 1974 to 1999"
+  },
+  {
+   "value": 6.5,
+   "what": "change Saint Pierre and Miquelon 1974 to 2004"
+  },
+  {
+   "value": 9.393064,
+   "what": "percent change Saint Pierre and Miquelon 1974 to 2004"
+  },
+  {
+   "value": 7.1,
+   "what": "change Saint Pierre and Miquelon 1974 to 2009"
+  },
+  {
+   "value": 10.260116,
+   "what": "percent change Saint Pierre and Miquelon 1974 to 2009"
+  },
+  {
+   "value": 7.3,
+   "what": "change Saint Pierre and Miquelon 1974 to 2014"
+  },
+  {
+   "value": 10.549133,
+   "what": "percent change Saint Pierre and Miquelon 1974 to 2014"
+  },
+  {
+   "value": 7.4,
+   "what": "change Saint Pierre and Miquelon 1974 to 2019"
+  },
+  {
+   "value": 10.693642,
+   "what": "percent change Saint Pierre and Miquelon 1974 to 2019"
+  },
+  {
+   "value": 1.5,
+   "what": "change Saint Pierre and Miquelon 1979 to 1984"
+  },
+  {
+   "value": 2.142857,
+   "what": "percent change Saint Pierre and Miquelon 1979 to 1984"
+  },
+  {
+   "value": 3.0,
+   "what": "change Saint Pierre and Miquelon 1979 to 1989"
+  },
+  {
+   "value": 4.285714,
+   "what": "percent change Saint Pierre and Miquelon 1979 to 1989"
+  },
+  {
+   "value": 3.7,
+   "what": "change Saint Pierre and Miquelon 1979 to 1994"
+  },
+  {
+   "value": 5.285714,
+   "what": "percent change Saint Pierre and Miquelon 1979 to 1994"
+  },
+  {
+   "value": 4.6,
+   "what": "change Saint Pierre and Miquelon 1979 to 1999"
+  },
+  {
+   "value": 6.571429,
+   "what": "percent change Saint Pierre and Miquelon 1979 to 1999"
+  },
+  {
+   "value": 5.7,
+   "what": "change Saint Pierre and Miquelon 1979 to 2004"
+  },
+  {
+   "value": 8.142857,
+   "what": "percent change Saint Pierre and Miquelon 1979 to 2004"
+  },
+  {
+   "value": 6.3,
+   "what": "change Saint Pierre and Miquelon 1979 to 2009"
+  },
+  {
+   "value": 9.0,
+   "what": "percent change Saint Pierre and Miquelon 1979 to 2009"
+  },
+  {
+   "value": 6.5,
+   "what": "change Saint Pierre and Miquelon 1979 to 2014"
+  },
+  {
+   "value": 9.285714,
+   "what": "percent change Saint Pierre and Miquelon 1979 to 2014"
+  },
+  {
+   "value": 6.6,
+   "what": "change Saint Pierre and Miquelon 1979 to 2019"
+  },
+  {
+   "value": 9.428571,
+   "what": "percent change Saint Pierre and Miquelon 1979 to 2019"
+  },
+  {
+   "value": 1.5,
+   "what": "change Saint Pierre and Miquelon 1984 to 1989"
+  },
+  {
+   "value": 2.097902,
+   "what": "percent change Saint Pierre and Miquelon 1984 to 1989"
+  },
+  {
+   "value": 2.2,
+   "what": "change Saint Pierre and Miquelon 1984 to 1994"
+  },
+  {
+   "value": 3.076923,
+   "what": "percent change Saint Pierre and Miquelon 1984 to 1994"
+  },
+  {
+   "value": 3.1,
+   "what": "change Saint Pierre and Miquelon 1984 to 1999"
+  },
+  {
+   "value": 4.335664,
+   "what": "percent change Saint Pierre and Miquelon 1984 to 1999"
+  },
+  {
+   "value": 4.2,
+   "what": "change Saint Pierre and Miquelon 1984 to 2004"
+  },
+  {
+   "value": 5.874126,
+   "what": "percent change Saint Pierre and Miquelon 1984 to 2004"
+  },
+  {
+   "value": 4.8,
+   "what": "change Saint Pierre and Miquelon 1984 to 2009"
+  },
+  {
+   "value": 6.713287,
+   "what": "percent change Saint Pierre and Miquelon 1984 to 2009"
+  },
+  {
+   "value": 5.0,
+   "what": "change Saint Pierre and Miquelon 1984 to 2014"
+  },
+  {
+   "value": 6.993007,
+   "what": "percent change Saint Pierre and Miquelon 1984 to 2014"
+  },
+  {
+   "value": 5.1,
+   "what": "change Saint Pierre and Miquelon 1984 to 2019"
+  },
+  {
+   "value": 7.132867,
+   "what": "percent change Saint Pierre and Miquelon 1984 to 2019"
+  },
+  {
+   "value": 0.7,
+   "what": "change Saint Pierre and Miquelon 1989 to 1994"
+  },
+  {
+   "value": 0.958904,
+   "what": "percent change Saint Pierre and Miquelon 1989 to 1994"
+  },
+  {
+   "value": 1.6,
+   "what": "change Saint Pierre and Miquelon 1989 to 1999"
+  },
+  {
+   "value": 2.191781,
+   "what": "percent change Saint Pierre and Miquelon 1989 to 1999"
+  },
+  {
+   "value": 2.7,
+   "what": "change Saint Pierre and Miquelon 1989 to 2004"
+  },
+  {
+   "value": 3.69863,
+   "what": "percent change Saint Pierre and Miquelon 1989 to 2004"
+  },
+  {
+   "value": 3.3,
+   "what": "change Saint Pierre and Miquelon 1989 to 2009"
+  },
+  {
+   "value": 4.520548,
+   "what": "percent change Saint Pierre and Miquelon 1989 to 2009"
+  },
+  {
+   "value": 3.5,
+   "what": "change Saint Pierre and Miquelon 1989 to 2014"
+  },
+  {
+   "value": 4.794521,
+   "what": "percent change Saint Pierre and Miquelon 1989 to 2014"
+  },
+  {
+   "value": 3.6,
+   "what": "change Saint Pierre and Miquelon 1989 to 2019"
+  },
+  {
+   "value": 4.931507,
+   "what": "percent change Saint Pierre and Miquelon 1989 to 2019"
+  },
+  {
+   "value": 0.9,
+   "what": "change Saint Pierre and Miquelon 1994 to 1999"
+  },
+  {
+   "value": 1.221167,
+   "what": "percent change Saint Pierre and Miquelon 1994 to 1999"
+  },
+  {
+   "value": 2.0,
+   "what": "change Saint Pierre and Miquelon 1994 to 2004"
+  },
+  {
+   "value": 2.713704,
+   "what": "percent change Saint Pierre and Miquelon 1994 to 2004"
+  },
+  {
+   "value": 2.6,
+   "what": "change Saint Pierre and Miquelon 1994 to 2009"
+  },
+  {
+   "value": 3.527815,
+   "what": "percent change Saint Pierre and Miquelon 1994 to 2009"
+  },
+  {
+   "value": 2.8,
+   "what": "change Saint Pierre and Miquelon 1994 to 2014"
+  },
+  {
+   "value": 3.799186,
+   "what": "percent change Saint Pierre and Miquelon 1994 to 2014"
+  },
+  {
+   "value": 2.9,
+   "what": "change Saint Pierre and Miquelon 1994 to 2019"
+  },
+  {
+   "value": 3.934871,
+   "what": "percent change Saint Pierre and Miquelon 1994 to 2019"
+  },
+  {
+   "value": 1.1,
+   "what": "change Saint Pierre and Miquelon 1999 to 2004"
+  },
+  {
+   "value": 1.474531,
+   "what": "percent change Saint Pierre and Miquelon 1999 to 2004"
+  },
+  {
+   "value": 1.7,
+   "what": "change Saint Pierre and Miquelon 1999 to 2009"
+  },
+  {
+   "value": 2.27882,
+   "what": "percent change Saint Pierre and Miquelon 1999 to 2009"
+  },
+  {
+   "value": 1.9,
+   "what": "change Saint Pierre and Miquelon 1999 to 2014"
+  },
+  {
+   "value": 2.546917,
+   "what": "percent change Saint Pierre and Miquelon 1999 to 2014"
+  },
+  {
+   "value": 2.0,
+   "what": "change Saint Pierre and Miquelon 1999 to 2019"
+  },
+  {
+   "value": 2.680965,
+   "what": "percent change Saint Pierre and Miquelon 1999 to 2019"
+  },
+  {
+   "value": 0.6,
+   "what": "change Saint Pierre and Miquelon 2004 to 2009"
+  },
+  {
+   "value": 0.792602,
+   "what": "percent change Saint Pierre and Miquelon 2004 to 2009"
+  },
+  {
+   "value": 0.8,
+   "what": "change Saint Pierre and Miquelon 2004 to 2014"
+  },
+  {
+   "value": 1.056803,
+   "what": "percent change Saint Pierre and Miquelon 2004 to 2014"
+  },
+  {
+   "value": 0.9,
+   "what": "change Saint Pierre and Miquelon 2004 to 2019"
+  },
+  {
+   "value": 1.188904,
+   "what": "percent change Saint Pierre and Miquelon 2004 to 2019"
+  },
+  {
+   "value": 0.2,
+   "what": "change Saint Pierre and Miquelon 2009 to 2014"
+  },
+  {
+   "value": 0.262123,
+   "what": "percent change Saint Pierre and Miquelon 2009 to 2014"
+  },
+  {
+   "value": 0.3,
+   "what": "change Saint Pierre and Miquelon 2009 to 2019"
+  },
+  {
+   "value": 0.393185,
+   "what": "percent change Saint Pierre and Miquelon 2009 to 2019"
+  },
+  {
+   "value": 0.1,
+   "what": "change Saint Pierre and Miquelon 2014 to 2019"
+  },
+  {
+   "value": 0.130719,
+   "what": "percent change Saint Pierre and Miquelon 2014 to 2019"
+  },
+  {
+   "value": 12.9,
+   "what": "change Somalia 1974 to 2019"
+  },
+  {
+   "value": 50.2,
+   "what": "mean Somalia"
+  },
+  {
+   "value": 29.119639,
+   "what": "percent change Somalia"
+  },
+  {
+   "value": 3.1,
+   "what": "change Somalia 1974 to 1979"
+  },
+  {
+   "value": 6.997743,
+   "what": "percent change Somalia 1974 to 1979"
+  },
+  {
+   "value": 4.1,
+   "what": "change Somalia 1974 to 1984"
+  },
+  {
+   "value": 9.255079,
+   "what": "percent change Somalia 1974 to 1984"
+  },
+  {
+   "value": 2.3,
+   "what": "change Somalia 1974 to 1989"
+  },
+  {
+   "value": 5.191874,
+   "what": "percent change Somalia 1974 to 1989"
+  },
+  {
+   "value": 6.0,
+   "what": "change Somalia 1974 to 1994"
+  },
+  {
+   "value": 13.544018,
+   "what": "percent change Somalia 1974 to 1994"
+  },
+  {
+   "value": 6.3,
+   "what": "change Somalia 1974 to 1999"
+  },
+  {
+   "value": 14.221219,
+   "what": "percent change Somalia 1974 to 1999"
+  },
+  {
+   "value": 6.4,
+   "what": "change Somalia 1974 to 2004"
+  },
+  {
+   "value": 14.446953,
+   "what": "percent change Somalia 1974 to 2004"
+  },
+  {
+   "value": 7.8,
+   "what": "change Somalia 1974 to 2009"
+  },
+  {
+   "value": 17.607223,
+   "what": "percent change Somalia 1974 to 2009"
+  },
+  {
+   "value": 10.1,
+   "what": "change Somalia 1974 to 2014"
+  },
+  {
+   "value": 22.799097,
+   "what": "percent change Somalia 1974 to 2014"
+  },
+  {
+   "value": 12.9,
+   "what": "change Somalia 1974 to 2019"
+  },
+  {
+   "value": 29.119639,
+   "what": "percent change Somalia 1974 to 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "change Somalia 1979 to 1984"
+  },
+  {
+   "value": 2.109705,
+   "what": "percent change Somalia 1979 to 1984"
+  },
+  {
+   "value": 0.8,
+   "what": "change Somalia 1979 to 1989"
+  },
+  {
+   "value": 1.687764,
+   "what": "percent change Somalia 1979 to 1989"
+  },
+  {
+   "value": 2.9,
+   "what": "change Somalia 1979 to 1994"
+  },
+  {
+   "value": 6.118143,
+   "what": "percent change Somalia 1979 to 1994"
+  },
+  {
+   "value": 3.2,
+   "what": "change Somalia 1979 to 1999"
+  },
+  {
+   "value": 6.751055,
+   "what": "percent change Somalia 1979 to 1999"
+  },
+  {
+   "value": 3.3,
+   "what": "change Somalia 1979 to 2004"
+  },
+  {
+   "value": 6.962025,
+   "what": "percent change Somalia 1979 to 2004"
+  },
+  {
+   "value": 4.7,
+   "what": "change Somalia 1979 to 2009"
+  },
+  {
+   "value": 9.915612,
+   "what": "percent change Somalia 1979 to 2009"
+  },
+  {
+   "value": 7.0,
+   "what": "change Somalia 1979 to 2014"
+  },
+  {
+   "value": 14.767932,
+   "what": "percent change Somalia 1979 to 2014"
+  },
+  {
+   "value": 9.8,
+   "what": "change Somalia 1979 to 2019"
+  },
+  {
+   "value": 20.675105,
+   "what": "percent change Somalia 1979 to 2019"
+  },
+  {
+   "value": 1.8,
+   "what": "change Somalia 1984 to 1989"
+  },
+  {
+   "value": 3.719008,
+   "what": "percent change Somalia 1984 to 1989"
+  },
+  {
+   "value": 1.9,
+   "what": "change Somalia 1984 to 1994"
+  },
+  {
+   "value": 3.92562,
+   "what": "percent change Somalia 1984 to 1994"
+  },
+  {
+   "value": 2.2,
+   "what": "change Somalia 1984 to 1999"
+  },
+  {
+   "value": 4.545455,
+   "what": "percent change Somalia 1984 to 1999"
+  },
+  {
+   "value": 2.3,
+   "what": "change Somalia 1984 to 2004"
+  },
+  {
+   "value": 4.752066,
+   "what": "percent change Somalia 1984 to 2004"
+  },
+  {
+   "value": 3.7,
+   "what": "change Somalia 1984 to 2009"
+  },
+  {
+   "value": 7.644628,
+   "what": "percent change Somalia 1984 to 2009"
+  },
+  {
+   "value": 6.0,
+   "what": "change Somalia 1984 to 2014"
+  },
+  {
+   "value": 12.396694,
+   "what": "percent change Somalia 1984 to 2014"
+  },
+  {
+   "value": 8.8,
+   "what": "change Somalia 1984 to 2019"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Somalia 1984 to 2019"
+  },
+  {
+   "value": 3.7,
+   "what": "change Somalia 1989 to 1994"
+  },
+  {
+   "value": 7.939914,
+   "what": "percent change Somalia 1989 to 1994"
+  },
+  {
+   "value": 4.0,
+   "what": "change Somalia 1989 to 1999"
+  },
+  {
+   "value": 8.583691,
+   "what": "percent change Somalia 1989 to 1999"
+  },
+  {
+   "value": 4.1,
+   "what": "change Somalia 1989 to 2004"
+  },
+  {
+   "value": 8.798283,
+   "what": "percent change Somalia 1989 to 2004"
+  },
+  {
+   "value": 5.5,
+   "what": "change Somalia 1989 to 2009"
+  },
+  {
+   "value": 11.802575,
+   "what": "percent change Somalia 1989 to 2009"
+  },
+  {
+   "value": 7.8,
+   "what": "change Somalia 1989 to 2014"
+  },
+  {
+   "value": 16.738197,
+   "what": "percent change Somalia 1989 to 2014"
+  },
+  {
+   "value": 10.6,
+   "what": "change Somalia 1989 to 2019"
+  },
+  {
+   "value": 22.746781,
+   "what": "percent change Somalia 1989 to 2019"
+  },
+  {
+   "value": 0.3,
+   "what": "change Somalia 1994 to 1999"
+  },
+  {
+   "value": 0.596421,
+   "what": "percent change Somalia 1994 to 1999"
+  },
+  {
+   "value": 0.4,
+   "what": "change Somalia 1994 to 2004"
+  },
+  {
+   "value": 0.795229,
+   "what": "percent change Somalia 1994 to 2004"
+  },
+  {
+   "value": 1.8,
+   "what": "change Somalia 1994 to 2009"
+  },
+  {
+   "value": 3.578529,
+   "what": "percent change Somalia 1994 to 2009"
+  },
+  {
+   "value": 4.1,
+   "what": "change Somalia 1994 to 2014"
+  },
+  {
+   "value": 8.151093,
+   "what": "percent change Somalia 1994 to 2014"
+  },
+  {
+   "value": 6.9,
+   "what": "change Somalia 1994 to 2019"
+  },
+  {
+   "value": 13.717694,
+   "what": "percent change Somalia 1994 to 2019"
+  },
+  {
+   "value": 0.1,
+   "what": "change Somalia 1999 to 2004"
+  },
+  {
+   "value": 0.197628,
+   "what": "percent change Somalia 1999 to 2004"
+  },
+  {
+   "value": 1.5,
+   "what": "change Somalia 1999 to 2009"
+  },
+  {
+   "value": 2.964427,
+   "what": "percent change Somalia 1999 to 2009"
+  },
+  {
+   "value": 3.8,
+   "what": "change Somalia 1999 to 2014"
+  },
+  {
+   "value": 7.509881,
+   "what": "percent change Somalia 1999 to 2014"
+  },
+  {
+   "value": 6.6,
+   "what": "change Somalia 1999 to 2019"
+  },
+  {
+   "value": 13.043478,
+   "what": "percent change Somalia 1999 to 2019"
+  },
+  {
+   "value": 1.4,
+   "what": "change Somalia 2004 to 2009"
+  },
+  {
+   "value": 2.761341,
+   "what": "percent change Somalia 2004 to 2009"
+  },
+  {
+   "value": 3.7,
+   "what": "change Somalia 2004 to 2014"
+  },
+  {
+   "value": 7.29783,
+   "what": "percent change Somalia 2004 to 2014"
+  },
+  {
+   "value": 6.5,
+   "what": "change Somalia 2004 to 2019"
+  },
+  {
+   "value": 12.820513,
+   "what": "percent change Somalia 2004 to 2019"
+  },
+  {
+   "value": 2.3,
+   "what": "change Somalia 2009 to 2014"
+  },
+  {
+   "value": 4.414587,
+   "what": "percent change Somalia 2009 to 2014"
+  },
+  {
+   "value": 5.1,
+   "what": "change Somalia 2009 to 2019"
+  },
+  {
+   "value": 9.788868,
+   "what": "percent change Somalia 2009 to 2019"
+  },
+  {
+   "value": 2.8,
+   "what": "change Somalia 2014 to 2019"
+  },
+  {
+   "value": 5.147059,
+   "what": "percent change Somalia 2014 to 2019"
+  },
+  {
+   "value": 13.2,
+   "what": "change Tokelau 1974 to 2019"
+  },
+  {
+   "value": 70.62,
+   "what": "mean Tokelau"
+  },
+  {
+   "value": 20.853081,
+   "what": "percent change Tokelau"
+  },
+  {
+   "value": 1.4,
+   "what": "change Tokelau 1974 to 1979"
+  },
+  {
+   "value": 2.21169,
+   "what": "percent change Tokelau 1974 to 1979"
+  },
+  {
+   "value": 3.6,
+   "what": "change Tokelau 1974 to 1984"
+  },
+  {
+   "value": 5.687204,
+   "what": "percent change Tokelau 1974 to 1984"
+  },
+  {
+   "value": 5.7,
+   "what": "change Tokelau 1974 to 1989"
+  },
+  {
+   "value": 9.004739,
+   "what": "percent change Tokelau 1974 to 1989"
+  },
+  {
+   "value": 7.6,
+   "what": "change Tokelau 1974 to 1994"
+  },
+  {
+   "value": 12.006319,
+   "what": "percent change Tokelau 1974 to 1994"
+  },
+  {
+   "value": 8.7,
+   "what": "change Tokelau 1974 to 1999"
+  },
+  {
+   "value": 13.744076,
+   "what": "percent change Tokelau 1974 to 1999"
+  },
+  {
+   "value": 9.8,
+   "what": "change Tokelau 1974 to 2004"
+  },
+  {
+   "value": 15.481833,
+   "what": "percent change Tokelau 1974 to 2004"
+  },
+  {
+   "value": 11.0,
+   "what": "change Tokelau 1974 to 2009"
+  },
+  {
+   "value": 17.377567,
+   "what": "percent change Tokelau 1974 to 2009"
+  },
+  {
+   "value": 12.2,
+   "what": "change Tokelau 1974 to 2014"
+  },
+  {
+   "value": 19.273302,
+   "what": "percent change Tokelau 1974 to 2014"
+  },
+  {
+   "value": 13.2,
+   "what": "change Tokelau 1974 to 2019"
+  },
+  {
+   "value": 20.853081,
+   "what": "percent change Tokelau 1974 to 2019"
+  },
+  {
+   "value": 2.2,
+   "what": "change Tokelau 1979 to 1984"
+  },
+  {
+   "value": 3.400309,
+   "what": "percent change Tokelau 1979 to 1984"
+  },
+  {
+   "value": 4.3,
+   "what": "change Tokelau 1979 to 1989"
+  },
+  {
+   "value": 6.646059,
+   "what": "percent change Tokelau 1979 to 1989"
+  },
+  {
+   "value": 6.2,
+   "what": "change Tokelau 1979 to 1994"
+  },
+  {
+   "value": 9.582689,
+   "what": "percent change Tokelau 1979 to 1994"
+  },
+  {
+   "value": 7.3,
+   "what": "change Tokelau 1979 to 1999"
+  },
+  {
+   "value": 11.282844,
+   "what": "percent change Tokelau 1979 to 1999"
+  },
+  {
+   "value": 8.4,
+   "what": "change Tokelau 1979 to 2004"
+  },
+  {
+   "value": 12.982998,
+   "what": "percent change Tokelau 1979 to 2004"
+  },
+  {
+   "value": 9.6,
+   "what": "change Tokelau 1979 to 2009"
+  },
+  {
+   "value": 14.837713,
+   "what": "percent change Tokelau 1979 to 2009"
+  },
+  {
+   "value": 10.8,
+   "what": "change Tokelau 1979 to 2014"
+  },
+  {
+   "value": 16.692427,
+   "what": "percent change Tokelau 1979 to 2014"
+  },
+  {
+   "value": 11.8,
+   "what": "change Tokelau 1979 to 2019"
+  },
+  {
+   "value": 18.238022,
+   "what": "percent change Tokelau 1979 to 2019"
+  },
+  {
+   "value": 2.1,
+   "what": "change Tokelau 1984 to 1989"
+  },
+  {
+   "value": 3.139013,
+   "what": "percent change Tokelau 1984 to 1989"
+  },
+  {
+   "value": 4.0,
+   "what": "change Tokelau 1984 to 1994"
+  },
+  {
+   "value": 5.979073,
+   "what": "percent change Tokelau 1984 to 1994"
+  },
+  {
+   "value": 5.1,
+   "what": "change Tokelau 1984 to 1999"
+  },
+  {
+   "value": 7.623318,
+   "what": "percent change Tokelau 1984 to 1999"
+  },
+  {
+   "value": 6.2,
+   "what": "change Tokelau 1984 to 2004"
+  },
+  {
+   "value": 9.267564,
+   "what": "percent change Tokelau 1984 to 2004"
+  },
+  {
+   "value": 7.4,
+   "what": "change Tokelau 1984 to 2009"
+  },
+  {
+   "value": 11.061286,
+   "what": "percent change Tokelau 1984 to 2009"
+  },
+  {
+   "value": 8.6,
+   "what": "change Tokelau 1984 to 2014"
+  },
+  {
+   "value": 12.855007,
+   "what": "percent change Tokelau 1984 to 2014"
+  },
+  {
+   "value": 9.6,
+   "what": "change Tokelau 1984 to 2019"
+  },
+  {
+   "value": 14.349776,
+   "what": "percent change Tokelau 1984 to 2019"
+  },
+  {
+   "value": 1.9,
+   "what": "change Tokelau 1989 to 1994"
+  },
+  {
+   "value": 2.753623,
+   "what": "percent change Tokelau 1989 to 1994"
+  },
+  {
+   "value": 3.0,
+   "what": "change Tokelau 1989 to 1999"
+  },
+  {
+   "value": 4.347826,
+   "what": "percent change Tokelau 1989 to 1999"
+  },
+  {
+   "value": 4.1,
+   "what": "change Tokelau 1989 to 2004"
+  },
+  {
+   "value": 5.942029,
+   "what": "percent change Tokelau 1989 to 2004"
+  },
+  {
+   "value": 5.3,
+   "what": "change Tokelau 1989 to 2009"
+  },
+  {
+   "value": 7.681159,
+   "what": "percent change Tokelau 1989 to 2009"
+  },
+  {
+   "value": 6.5,
+   "what": "change Tokelau 1989 to 2014"
+  },
+  {
+   "value": 9.42029,
+   "what": "percent change Tokelau 1989 to 2014"
+  },
+  {
+   "value": 7.5,
+   "what": "change Tokelau 1989 to 2019"
+  },
+  {
+   "value": 10.869565,
+   "what": "percent change Tokelau 1989 to 2019"
+  },
+  {
+   "value": 1.1,
+   "what": "change Tokelau 1994 to 1999"
+  },
+  {
+   "value": 1.551481,
+   "what": "percent change Tokelau 1994 to 1999"
+  },
+  {
+   "value": 2.2,
+   "what": "change Tokelau 1994 to 2004"
+  },
+  {
+   "value": 3.102962,
+   "what": "percent change Tokelau 1994 to 2004"
+  },
+  {
+   "value": 3.4,
+   "what": "change Tokelau 1994 to 2009"
+  },
+  {
+   "value": 4.795487,
+   "what": "percent change Tokelau 1994 to 2009"
+  },
+  {
+   "value": 4.6,
+   "what": "change Tokelau 1994 to 2014"
+  },
+  {
+   "value": 6.488011,
+   "what": "percent change Tokelau 1994 to 2014"
+  },
+  {
+   "value": 5.6,
+   "what": "change Tokelau 1994 to 2019"
+  },
+  {
+   "value": 7.898449,
+   "what": "percent change Tokelau 1994 to 2019"
+  },
+  {
+   "value": 1.1,
+   "what": "change Tokelau 1999 to 2004"
+  },
+  {
+   "value": 1.527778,
+   "what": "percent change Tokelau 1999 to 2004"
+  },
+  {
+   "value": 2.3,
+   "what": "change Tokelau 1999 to 2009"
+  },
+  {
+   "value": 3.194444,
+   "what": "percent change Tokelau 1999 to 2009"
+  },
+  {
+   "value": 3.5,
+   "what": "change Tokelau 1999 to 2014"
+  },
+  {
+   "value": 4.861111,
+   "what": "percent change Tokelau 1999 to 2014"
+  },
+  {
+   "value": 4.5,
+   "what": "change Tokelau 1999 to 2019"
+  },
+  {
+   "value": 6.25,
+   "what": "percent change Tokelau 1999 to 2019"
+  },
+  {
+   "value": 1.2,
+   "what": "change Tokelau 2004 to 2009"
+  },
+  {
+   "value": 1.641587,
+   "what": "percent change Tokelau 2004 to 2009"
+  },
+  {
+   "value": 2.4,
+   "what": "change Tokelau 2004 to 2014"
+  },
+  {
+   "value": 3.283174,
+   "what": "percent change Tokelau 2004 to 2014"
+  },
+  {
+   "value": 3.4,
+   "what": "change Tokelau 2004 to 2019"
+  },
+  {
+   "value": 4.651163,
+   "what": "percent change Tokelau 2004 to 2019"
+  },
+  {
+   "value": 1.2,
+   "what": "change Tokelau 2009 to 2014"
+  },
+  {
+   "value": 1.615074,
+   "what": "percent change Tokelau 2009 to 2014"
+  },
+  {
+   "value": 2.2,
+   "what": "change Tokelau 2009 to 2019"
+  },
+  {
+   "value": 2.960969,
+   "what": "percent change Tokelau 2009 to 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "change Tokelau 2014 to 2019"
+  },
+  {
+   "value": 1.324503,
+   "what": "percent change Tokelau 2014 to 2019"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Belarus: 1974 vs 1979"
+  },
+  {
+   "value": 1.012712,
+   "what": "ratio Belarus: 1974 / 1979"
+  },
+  {
+   "value": 0.987448,
+   "what": "ratio Belarus: 1979 / 1974"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Belarus: 1974 vs 1984"
+  },
+  {
+   "value": 1.012712,
+   "what": "ratio Belarus: 1974 / 1984"
+  },
+  {
+   "value": 0.987448,
+   "what": "ratio Belarus: 1984 / 1974"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Belarus: 1974 vs 1989"
+  },
+  {
+   "value": 1.002797,
+   "what": "ratio Belarus: 1974 / 1989"
+  },
+  {
+   "value": 0.997211,
+   "what": "ratio Belarus: 1989 / 1974"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Belarus: 1974 vs 1994"
+  },
+  {
+   "value": 1.03913,
+   "what": "ratio Belarus: 1974 / 1994"
+  },
+  {
+   "value": 0.962343,
+   "what": "ratio Belarus: 1994 / 1974"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Belarus: 1974 vs 1999"
+  },
+  {
+   "value": 1.048246,
+   "what": "ratio Belarus: 1974 / 1999"
+  },
+  {
+   "value": 0.953975,
+   "what": "ratio Belarus: 1999 / 1974"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Belarus: 1974 vs 2004"
+  },
+  {
+   "value": 1.043668,
+   "what": "ratio Belarus: 1974 / 2004"
+  },
+  {
+   "value": 0.958159,
+   "what": "ratio Belarus: 2004 / 1974"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Belarus: 1974 vs 2009"
+  },
+  {
+   "value": 1.018466,
+   "what": "ratio Belarus: 1974 / 2009"
+  },
+  {
+   "value": 0.981869,
+   "what": "ratio Belarus: 2009 / 1974"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Belarus: 1974 vs 2014"
+  },
+  {
+   "value": 0.979508,
+   "what": "ratio Belarus: 1974 / 2014"
+  },
+  {
+   "value": 1.020921,
+   "what": "ratio Belarus: 2014 / 1974"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Belarus: 1974 vs 2019"
+  },
+  {
+   "value": 0.965007,
+   "what": "ratio Belarus: 1974 / 2019"
+  },
+  {
+   "value": 1.036262,
+   "what": "ratio Belarus: 2019 / 1974"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Belarus: 1979 vs 1984"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Belarus: 1979 / 1984"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Belarus: 1984 / 1979"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Belarus: 1979 vs 1989"
+  },
+  {
+   "value": 0.99021,
+   "what": "ratio Belarus: 1979 / 1989"
+  },
+  {
+   "value": 1.009887,
+   "what": "ratio Belarus: 1989 / 1979"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Belarus: 1979 vs 1994"
+  },
+  {
+   "value": 1.026087,
+   "what": "ratio Belarus: 1979 / 1994"
+  },
+  {
+   "value": 0.974576,
+   "what": "ratio Belarus: 1994 / 1979"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Belarus: 1979 vs 1999"
+  },
+  {
+   "value": 1.035088,
+   "what": "ratio Belarus: 1979 / 1999"
+  },
+  {
+   "value": 0.966102,
+   "what": "ratio Belarus: 1999 / 1979"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Belarus: 1979 vs 2004"
+  },
+  {
+   "value": 1.030568,
+   "what": "ratio Belarus: 1979 / 2004"
+  },
+  {
+   "value": 0.970339,
+   "what": "ratio Belarus: 2004 / 1979"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Belarus: 1979 vs 2009"
+  },
+  {
+   "value": 1.005682,
+   "what": "ratio Belarus: 1979 / 2009"
+  },
+  {
+   "value": 0.99435,
+   "what": "ratio Belarus: 2009 / 1979"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Belarus: 1979 vs 2014"
+  },
+  {
+   "value": 0.967213,
+   "what": "ratio Belarus: 1979 / 2014"
+  },
+  {
+   "value": 1.033898,
+   "what": "ratio Belarus: 2014 / 1979"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Belarus: 1979 vs 2019"
+  },
+  {
+   "value": 0.952894,
+   "what": "ratio Belarus: 1979 / 2019"
+  },
+  {
+   "value": 1.049435,
+   "what": "ratio Belarus: 2019 / 1979"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Belarus: 1984 vs 1989"
+  },
+  {
+   "value": 0.99021,
+   "what": "ratio Belarus: 1984 / 1989"
+  },
+  {
+   "value": 1.009887,
+   "what": "ratio Belarus: 1989 / 1984"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Belarus: 1984 vs 1994"
+  },
+  {
+   "value": 1.026087,
+   "what": "ratio Belarus: 1984 / 1994"
+  },
+  {
+   "value": 0.974576,
+   "what": "ratio Belarus: 1994 / 1984"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Belarus: 1984 vs 1999"
+  },
+  {
+   "value": 1.035088,
+   "what": "ratio Belarus: 1984 / 1999"
+  },
+  {
+   "value": 0.966102,
+   "what": "ratio Belarus: 1999 / 1984"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Belarus: 1984 vs 2004"
+  },
+  {
+   "value": 1.030568,
+   "what": "ratio Belarus: 1984 / 2004"
+  },
+  {
+   "value": 0.970339,
+   "what": "ratio Belarus: 2004 / 1984"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Belarus: 1984 vs 2009"
+  },
+  {
+   "value": 1.005682,
+   "what": "ratio Belarus: 1984 / 2009"
+  },
+  {
+   "value": 0.99435,
+   "what": "ratio Belarus: 2009 / 1984"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Belarus: 1984 vs 2014"
+  },
+  {
+   "value": 0.967213,
+   "what": "ratio Belarus: 1984 / 2014"
+  },
+  {
+   "value": 1.033898,
+   "what": "ratio Belarus: 2014 / 1984"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Belarus: 1984 vs 2019"
+  },
+  {
+   "value": 0.952894,
+   "what": "ratio Belarus: 1984 / 2019"
+  },
+  {
+   "value": 1.049435,
+   "what": "ratio Belarus: 2019 / 1984"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Belarus: 1989 vs 1994"
+  },
+  {
+   "value": 1.036232,
+   "what": "ratio Belarus: 1989 / 1994"
+  },
+  {
+   "value": 0.965035,
+   "what": "ratio Belarus: 1994 / 1989"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Belarus: 1989 vs 1999"
+  },
+  {
+   "value": 1.045322,
+   "what": "ratio Belarus: 1989 / 1999"
+  },
+  {
+   "value": 0.956643,
+   "what": "ratio Belarus: 1999 / 1989"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Belarus: 1989 vs 2004"
+  },
+  {
+   "value": 1.040757,
+   "what": "ratio Belarus: 1989 / 2004"
+  },
+  {
+   "value": 0.960839,
+   "what": "ratio Belarus: 2004 / 1989"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Belarus: 1989 vs 2009"
+  },
+  {
+   "value": 1.015625,
+   "what": "ratio Belarus: 1989 / 2009"
+  },
+  {
+   "value": 0.984615,
+   "what": "ratio Belarus: 2009 / 1989"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Belarus: 1989 vs 2014"
+  },
+  {
+   "value": 0.976776,
+   "what": "ratio Belarus: 1989 / 2014"
+  },
+  {
+   "value": 1.023776,
+   "what": "ratio Belarus: 2014 / 1989"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Belarus: 1989 vs 2019"
+  },
+  {
+   "value": 0.962315,
+   "what": "ratio Belarus: 1989 / 2019"
+  },
+  {
+   "value": 1.039161,
+   "what": "ratio Belarus: 2019 / 1989"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Belarus: 1994 vs 1999"
+  },
+  {
+   "value": 1.008772,
+   "what": "ratio Belarus: 1994 / 1999"
+  },
+  {
+   "value": 0.991304,
+   "what": "ratio Belarus: 1999 / 1994"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Belarus: 1994 vs 2004"
+  },
+  {
+   "value": 1.004367,
+   "what": "ratio Belarus: 1994 / 2004"
+  },
+  {
+   "value": 0.995652,
+   "what": "ratio Belarus: 2004 / 1994"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Belarus: 1994 vs 2009"
+  },
+  {
+   "value": 0.980114,
+   "what": "ratio Belarus: 1994 / 2009"
+  },
+  {
+   "value": 1.02029,
+   "what": "ratio Belarus: 2009 / 1994"
+  },
+  {
+   "value": 4.2,
+   "what": "difference Belarus: 1994 vs 2014"
+  },
+  {
+   "value": 0.942623,
+   "what": "ratio Belarus: 1994 / 2014"
+  },
+  {
+   "value": 1.06087,
+   "what": "ratio Belarus: 2014 / 1994"
+  },
+  {
+   "value": 5.3,
+   "what": "difference Belarus: 1994 vs 2019"
+  },
+  {
+   "value": 0.928668,
+   "what": "ratio Belarus: 1994 / 2019"
+  },
+  {
+   "value": 1.076812,
+   "what": "ratio Belarus: 2019 / 1994"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Belarus: 1999 vs 2004"
+  },
+  {
+   "value": 0.995633,
+   "what": "ratio Belarus: 1999 / 2004"
+  },
+  {
+   "value": 1.004386,
+   "what": "ratio Belarus: 2004 / 1999"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Belarus: 1999 vs 2009"
+  },
+  {
+   "value": 0.971591,
+   "what": "ratio Belarus: 1999 / 2009"
+  },
+  {
+   "value": 1.02924,
+   "what": "ratio Belarus: 2009 / 1999"
+  },
+  {
+   "value": 4.8,
+   "what": "difference Belarus: 1999 vs 2014"
+  },
+  {
+   "value": 0.934426,
+   "what": "ratio Belarus: 1999 / 2014"
+  },
+  {
+   "value": 1.070175,
+   "what": "ratio Belarus: 2014 / 1999"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Belarus: 1999 vs 2019"
+  },
+  {
+   "value": 0.920592,
+   "what": "ratio Belarus: 1999 / 2019"
+  },
+  {
+   "value": 1.086257,
+   "what": "ratio Belarus: 2019 / 1999"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Belarus: 2004 vs 2009"
+  },
+  {
+   "value": 0.975852,
+   "what": "ratio Belarus: 2004 / 2009"
+  },
+  {
+   "value": 1.024745,
+   "what": "ratio Belarus: 2009 / 2004"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Belarus: 2004 vs 2014"
+  },
+  {
+   "value": 0.938525,
+   "what": "ratio Belarus: 2004 / 2014"
+  },
+  {
+   "value": 1.065502,
+   "what": "ratio Belarus: 2014 / 2004"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Belarus: 2004 vs 2019"
+  },
+  {
+   "value": 0.92463,
+   "what": "ratio Belarus: 2004 / 2019"
+  },
+  {
+   "value": 1.081514,
+   "what": "ratio Belarus: 2019 / 2004"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Belarus: 2009 vs 2014"
+  },
+  {
+   "value": 0.961749,
+   "what": "ratio Belarus: 2009 / 2014"
+  },
+  {
+   "value": 1.039773,
+   "what": "ratio Belarus: 2014 / 2009"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Belarus: 2009 vs 2019"
+  },
+  {
+   "value": 0.94751,
+   "what": "ratio Belarus: 2009 / 2019"
+  },
+  {
+   "value": 1.055398,
+   "what": "ratio Belarus: 2019 / 2009"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Belarus: 2014 vs 2019"
+  },
+  {
+   "value": 0.985195,
+   "what": "ratio Belarus: 2014 / 2019"
+  },
+  {
+   "value": 1.015027,
+   "what": "ratio Belarus: 2019 / 2014"
+  },
+  {
+   "value": 17.6,
+   "what": "difference Cyprus: 1974 vs 1979"
+  },
+  {
+   "value": 0.756233,
+   "what": "ratio Cyprus: 1974 / 1979"
+  },
+  {
+   "value": 1.322344,
+   "what": "ratio Cyprus: 1979 / 1974"
+  },
+  {
+   "value": 19.4,
+   "what": "difference Cyprus: 1974 vs 1984"
+  },
+  {
+   "value": 0.737838,
+   "what": "ratio Cyprus: 1974 / 1984"
+  },
+  {
+   "value": 1.355311,
+   "what": "ratio Cyprus: 1984 / 1974"
+  },
+  {
+   "value": 21.2,
+   "what": "difference Cyprus: 1974 vs 1989"
+  },
+  {
+   "value": 0.720317,
+   "what": "ratio Cyprus: 1974 / 1989"
+  },
+  {
+   "value": 1.388278,
+   "what": "ratio Cyprus: 1989 / 1974"
+  },
+  {
+   "value": 21.8,
+   "what": "difference Cyprus: 1974 vs 1994"
+  },
+  {
+   "value": 0.71466,
+   "what": "ratio Cyprus: 1974 / 1994"
+  },
+  {
+   "value": 1.399267,
+   "what": "ratio Cyprus: 1994 / 1974"
+  },
+  {
+   "value": 23.0,
+   "what": "difference Cyprus: 1974 vs 1999"
+  },
+  {
+   "value": 0.703608,
+   "what": "ratio Cyprus: 1974 / 1999"
+  },
+  {
+   "value": 1.421245,
+   "what": "ratio Cyprus: 1999 / 1974"
+  },
+  {
+   "value": 24.4,
+   "what": "difference Cyprus: 1974 vs 2004"
+  },
+  {
+   "value": 0.691139,
+   "what": "ratio Cyprus: 1974 / 2004"
+  },
+  {
+   "value": 1.446886,
+   "what": "ratio Cyprus: 2004 / 1974"
+  },
+  {
+   "value": 25.8,
+   "what": "difference Cyprus: 1974 vs 2009"
+  },
+  {
+   "value": 0.679104,
+   "what": "ratio Cyprus: 1974 / 2009"
+  },
+  {
+   "value": 1.472527,
+   "what": "ratio Cyprus: 2009 / 1974"
+  },
+  {
+   "value": 26.7,
+   "what": "difference Cyprus: 1974 vs 2014"
+  },
+  {
+   "value": 0.671587,
+   "what": "ratio Cyprus: 1974 / 2014"
+  },
+  {
+   "value": 1.489011,
+   "what": "ratio Cyprus: 2014 / 1974"
+  },
+  {
+   "value": 26.9,
+   "what": "difference Cyprus: 1974 vs 2019"
+  },
+  {
+   "value": 0.669939,
+   "what": "ratio Cyprus: 1974 / 2019"
+  },
+  {
+   "value": 1.492674,
+   "what": "ratio Cyprus: 2019 / 1974"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Cyprus: 1979 vs 1984"
+  },
+  {
+   "value": 0.975676,
+   "what": "ratio Cyprus: 1979 / 1984"
+  },
+  {
+   "value": 1.024931,
+   "what": "ratio Cyprus: 1984 / 1979"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Cyprus: 1979 vs 1989"
+  },
+  {
+   "value": 0.952507,
+   "what": "ratio Cyprus: 1979 / 1989"
+  },
+  {
+   "value": 1.049861,
+   "what": "ratio Cyprus: 1989 / 1979"
+  },
+  {
+   "value": 4.2,
+   "what": "difference Cyprus: 1979 vs 1994"
+  },
+  {
+   "value": 0.945026,
+   "what": "ratio Cyprus: 1979 / 1994"
+  },
+  {
+   "value": 1.058172,
+   "what": "ratio Cyprus: 1994 / 1979"
+  },
+  {
+   "value": 5.4,
+   "what": "difference Cyprus: 1979 vs 1999"
+  },
+  {
+   "value": 0.930412,
+   "what": "ratio Cyprus: 1979 / 1999"
+  },
+  {
+   "value": 1.074792,
+   "what": "ratio Cyprus: 1999 / 1979"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Cyprus: 1979 vs 2004"
+  },
+  {
+   "value": 0.913924,
+   "what": "ratio Cyprus: 1979 / 2004"
+  },
+  {
+   "value": 1.094183,
+   "what": "ratio Cyprus: 2004 / 1979"
+  },
+  {
+   "value": 8.2,
+   "what": "difference Cyprus: 1979 vs 2009"
+  },
+  {
+   "value": 0.89801,
+   "what": "ratio Cyprus: 1979 / 2009"
+  },
+  {
+   "value": 1.113573,
+   "what": "ratio Cyprus: 2009 / 1979"
+  },
+  {
+   "value": 9.1,
+   "what": "difference Cyprus: 1979 vs 2014"
+  },
+  {
+   "value": 0.888069,
+   "what": "ratio Cyprus: 1979 / 2014"
+  },
+  {
+   "value": 1.126039,
+   "what": "ratio Cyprus: 2014 / 1979"
+  },
+  {
+   "value": 9.3,
+   "what": "difference Cyprus: 1979 vs 2019"
+  },
+  {
+   "value": 0.88589,
+   "what": "ratio Cyprus: 1979 / 2019"
+  },
+  {
+   "value": 1.128809,
+   "what": "ratio Cyprus: 2019 / 1979"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Cyprus: 1984 vs 1989"
+  },
+  {
+   "value": 0.976253,
+   "what": "ratio Cyprus: 1984 / 1989"
+  },
+  {
+   "value": 1.024324,
+   "what": "ratio Cyprus: 1989 / 1984"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Cyprus: 1984 vs 1994"
+  },
+  {
+   "value": 0.968586,
+   "what": "ratio Cyprus: 1984 / 1994"
+  },
+  {
+   "value": 1.032432,
+   "what": "ratio Cyprus: 1994 / 1984"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Cyprus: 1984 vs 1999"
+  },
+  {
+   "value": 0.953608,
+   "what": "ratio Cyprus: 1984 / 1999"
+  },
+  {
+   "value": 1.048649,
+   "what": "ratio Cyprus: 1999 / 1984"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Cyprus: 1984 vs 2004"
+  },
+  {
+   "value": 0.936709,
+   "what": "ratio Cyprus: 1984 / 2004"
+  },
+  {
+   "value": 1.067568,
+   "what": "ratio Cyprus: 2004 / 1984"
+  },
+  {
+   "value": 6.4,
+   "what": "difference Cyprus: 1984 vs 2009"
+  },
+  {
+   "value": 0.920398,
+   "what": "ratio Cyprus: 1984 / 2009"
+  },
+  {
+   "value": 1.086486,
+   "what": "ratio Cyprus: 2009 / 1984"
+  },
+  {
+   "value": 7.3,
+   "what": "difference Cyprus: 1984 vs 2014"
+  },
+  {
+   "value": 0.910209,
+   "what": "ratio Cyprus: 1984 / 2014"
+  },
+  {
+   "value": 1.098649,
+   "what": "ratio Cyprus: 2014 / 1984"
+  },
+  {
+   "value": 7.5,
+   "what": "difference Cyprus: 1984 vs 2019"
+  },
+  {
+   "value": 0.907975,
+   "what": "ratio Cyprus: 1984 / 2019"
+  },
+  {
+   "value": 1.101351,
+   "what": "ratio Cyprus: 2019 / 1984"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Cyprus: 1989 vs 1994"
+  },
+  {
+   "value": 0.992147,
+   "what": "ratio Cyprus: 1989 / 1994"
+  },
+  {
+   "value": 1.007916,
+   "what": "ratio Cyprus: 1994 / 1989"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Cyprus: 1989 vs 1999"
+  },
+  {
+   "value": 0.976804,
+   "what": "ratio Cyprus: 1989 / 1999"
+  },
+  {
+   "value": 1.023747,
+   "what": "ratio Cyprus: 1999 / 1989"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Cyprus: 1989 vs 2004"
+  },
+  {
+   "value": 0.959494,
+   "what": "ratio Cyprus: 1989 / 2004"
+  },
+  {
+   "value": 1.042216,
+   "what": "ratio Cyprus: 2004 / 1989"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Cyprus: 1989 vs 2009"
+  },
+  {
+   "value": 0.942786,
+   "what": "ratio Cyprus: 1989 / 2009"
+  },
+  {
+   "value": 1.060686,
+   "what": "ratio Cyprus: 2009 / 1989"
+  },
+  {
+   "value": 5.5,
+   "what": "difference Cyprus: 1989 vs 2014"
+  },
+  {
+   "value": 0.932349,
+   "what": "ratio Cyprus: 1989 / 2014"
+  },
+  {
+   "value": 1.072559,
+   "what": "ratio Cyprus: 2014 / 1989"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Cyprus: 1989 vs 2019"
+  },
+  {
+   "value": 0.930061,
+   "what": "ratio Cyprus: 1989 / 2019"
+  },
+  {
+   "value": 1.075198,
+   "what": "ratio Cyprus: 2019 / 1989"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Cyprus: 1994 vs 1999"
+  },
+  {
+   "value": 0.984536,
+   "what": "ratio Cyprus: 1994 / 1999"
+  },
+  {
+   "value": 1.015707,
+   "what": "ratio Cyprus: 1999 / 1994"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Cyprus: 1994 vs 2004"
+  },
+  {
+   "value": 0.967089,
+   "what": "ratio Cyprus: 1994 / 2004"
+  },
+  {
+   "value": 1.034031,
+   "what": "ratio Cyprus: 2004 / 1994"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Cyprus: 1994 vs 2009"
+  },
+  {
+   "value": 0.950249,
+   "what": "ratio Cyprus: 1994 / 2009"
+  },
+  {
+   "value": 1.052356,
+   "what": "ratio Cyprus: 2009 / 1994"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Cyprus: 1994 vs 2014"
+  },
+  {
+   "value": 0.939729,
+   "what": "ratio Cyprus: 1994 / 2014"
+  },
+  {
+   "value": 1.064136,
+   "what": "ratio Cyprus: 2014 / 1994"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Cyprus: 1994 vs 2019"
+  },
+  {
+   "value": 0.937423,
+   "what": "ratio Cyprus: 1994 / 2019"
+  },
+  {
+   "value": 1.066754,
+   "what": "ratio Cyprus: 2019 / 1994"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Cyprus: 1999 vs 2004"
+  },
+  {
+   "value": 0.982278,
+   "what": "ratio Cyprus: 1999 / 2004"
+  },
+  {
+   "value": 1.018041,
+   "what": "ratio Cyprus: 2004 / 1999"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Cyprus: 1999 vs 2009"
+  },
+  {
+   "value": 0.965174,
+   "what": "ratio Cyprus: 1999 / 2009"
+  },
+  {
+   "value": 1.036082,
+   "what": "ratio Cyprus: 2009 / 1999"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Cyprus: 1999 vs 2014"
+  },
+  {
+   "value": 0.95449,
+   "what": "ratio Cyprus: 1999 / 2014"
+  },
+  {
+   "value": 1.04768,
+   "what": "ratio Cyprus: 2014 / 1999"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Cyprus: 1999 vs 2019"
+  },
+  {
+   "value": 0.952147,
+   "what": "ratio Cyprus: 1999 / 2019"
+  },
+  {
+   "value": 1.050258,
+   "what": "ratio Cyprus: 2019 / 1999"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Cyprus: 2004 vs 2009"
+  },
+  {
+   "value": 0.982587,
+   "what": "ratio Cyprus: 2004 / 2009"
+  },
+  {
+   "value": 1.017722,
+   "what": "ratio Cyprus: 2009 / 2004"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Cyprus: 2004 vs 2014"
+  },
+  {
+   "value": 0.97171,
+   "what": "ratio Cyprus: 2004 / 2014"
+  },
+  {
+   "value": 1.029114,
+   "what": "ratio Cyprus: 2014 / 2004"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Cyprus: 2004 vs 2019"
+  },
+  {
+   "value": 0.969325,
+   "what": "ratio Cyprus: 2004 / 2019"
+  },
+  {
+   "value": 1.031646,
+   "what": "ratio Cyprus: 2019 / 2004"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Cyprus: 2009 vs 2014"
+  },
+  {
+   "value": 0.98893,
+   "what": "ratio Cyprus: 2009 / 2014"
+  },
+  {
+   "value": 1.011194,
+   "what": "ratio Cyprus: 2014 / 2009"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Cyprus: 2009 vs 2019"
+  },
+  {
+   "value": 0.986503,
+   "what": "ratio Cyprus: 2009 / 2019"
+  },
+  {
+   "value": 1.013682,
+   "what": "ratio Cyprus: 2019 / 2009"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Cyprus: 2014 vs 2019"
+  },
+  {
+   "value": 0.997546,
+   "what": "ratio Cyprus: 2014 / 2019"
+  },
+  {
+   "value": 1.00246,
+   "what": "ratio Cyprus: 2019 / 2014"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Mongolia: 1974 vs 1979"
+  },
+  {
+   "value": 0.980036,
+   "what": "ratio Mongolia: 1974 / 1979"
+  },
+  {
+   "value": 1.02037,
+   "what": "ratio Mongolia: 1979 / 1974"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Mongolia: 1974 vs 1984"
+  },
+  {
+   "value": 0.962567,
+   "what": "ratio Mongolia: 1974 / 1984"
+  },
+  {
+   "value": 1.038889,
+   "what": "ratio Mongolia: 1984 / 1974"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Mongolia: 1974 vs 1989"
+  },
+  {
+   "value": 0.929432,
+   "what": "ratio Mongolia: 1974 / 1989"
+  },
+  {
+   "value": 1.075926,
+   "what": "ratio Mongolia: 1989 / 1974"
+  },
+  {
+   "value": 6.9,
+   "what": "difference Mongolia: 1974 vs 1994"
+  },
+  {
+   "value": 0.8867,
+   "what": "ratio Mongolia: 1974 / 1994"
+  },
+  {
+   "value": 1.127778,
+   "what": "ratio Mongolia: 1994 / 1974"
+  },
+  {
+   "value": 8.8,
+   "what": "difference Mongolia: 1974 vs 1999"
+  },
+  {
+   "value": 0.859873,
+   "what": "ratio Mongolia: 1974 / 1999"
+  },
+  {
+   "value": 1.162963,
+   "what": "ratio Mongolia: 1999 / 1974"
+  },
+  {
+   "value": 10.3,
+   "what": "difference Mongolia: 1974 vs 2004"
+  },
+  {
+   "value": 0.839813,
+   "what": "ratio Mongolia: 1974 / 2004"
+  },
+  {
+   "value": 1.190741,
+   "what": "ratio Mongolia: 2004 / 1974"
+  },
+  {
+   "value": 13.2,
+   "what": "difference Mongolia: 1974 vs 2009"
+  },
+  {
+   "value": 0.803571,
+   "what": "ratio Mongolia: 1974 / 2009"
+  },
+  {
+   "value": 1.244444,
+   "what": "ratio Mongolia: 2009 / 1974"
+  },
+  {
+   "value": 14.7,
+   "what": "difference Mongolia: 1974 vs 2014"
+  },
+  {
+   "value": 0.786026,
+   "what": "ratio Mongolia: 1974 / 2014"
+  },
+  {
+   "value": 1.272222,
+   "what": "ratio Mongolia: 2014 / 1974"
+  },
+  {
+   "value": 16.7,
+   "what": "difference Mongolia: 1974 vs 2019"
+  },
+  {
+   "value": 0.763791,
+   "what": "ratio Mongolia: 1974 / 2019"
+  },
+  {
+   "value": 1.309259,
+   "what": "ratio Mongolia: 2019 / 1974"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Mongolia: 1979 vs 1984"
+  },
+  {
+   "value": 0.982175,
+   "what": "ratio Mongolia: 1979 / 1984"
+  },
+  {
+   "value": 1.018149,
+   "what": "ratio Mongolia: 1984 / 1979"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Mongolia: 1979 vs 1989"
+  },
+  {
+   "value": 0.948365,
+   "what": "ratio Mongolia: 1979 / 1989"
+  },
+  {
+   "value": 1.054446,
+   "what": "ratio Mongolia: 1989 / 1979"
+  },
+  {
+   "value": 5.8,
+   "what": "difference Mongolia: 1979 vs 1994"
+  },
+  {
+   "value": 0.904762,
+   "what": "ratio Mongolia: 1979 / 1994"
+  },
+  {
+   "value": 1.105263,
+   "what": "ratio Mongolia: 1994 / 1979"
+  },
+  {
+   "value": 7.7,
+   "what": "difference Mongolia: 1979 vs 1999"
+  },
+  {
+   "value": 0.877389,
+   "what": "ratio Mongolia: 1979 / 1999"
+  },
+  {
+   "value": 1.139746,
+   "what": "ratio Mongolia: 1999 / 1979"
+  },
+  {
+   "value": 9.2,
+   "what": "difference Mongolia: 1979 vs 2004"
+  },
+  {
+   "value": 0.856921,
+   "what": "ratio Mongolia: 1979 / 2004"
+  },
+  {
+   "value": 1.166969,
+   "what": "ratio Mongolia: 2004 / 1979"
+  },
+  {
+   "value": 12.1,
+   "what": "difference Mongolia: 1979 vs 2009"
+  },
+  {
+   "value": 0.81994,
+   "what": "ratio Mongolia: 1979 / 2009"
+  },
+  {
+   "value": 1.219601,
+   "what": "ratio Mongolia: 2009 / 1979"
+  },
+  {
+   "value": 13.6,
+   "what": "difference Mongolia: 1979 vs 2014"
+  },
+  {
+   "value": 0.802038,
+   "what": "ratio Mongolia: 1979 / 2014"
+  },
+  {
+   "value": 1.246824,
+   "what": "ratio Mongolia: 2014 / 1979"
+  },
+  {
+   "value": 15.6,
+   "what": "difference Mongolia: 1979 vs 2019"
+  },
+  {
+   "value": 0.779349,
+   "what": "ratio Mongolia: 1979 / 2019"
+  },
+  {
+   "value": 1.283122,
+   "what": "ratio Mongolia: 2019 / 1979"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Mongolia: 1984 vs 1989"
+  },
+  {
+   "value": 0.965577,
+   "what": "ratio Mongolia: 1984 / 1989"
+  },
+  {
+   "value": 1.035651,
+   "what": "ratio Mongolia: 1989 / 1984"
+  },
+  {
+   "value": 4.8,
+   "what": "difference Mongolia: 1984 vs 1994"
+  },
+  {
+   "value": 0.921182,
+   "what": "ratio Mongolia: 1984 / 1994"
+  },
+  {
+   "value": 1.085561,
+   "what": "ratio Mongolia: 1994 / 1984"
+  },
+  {
+   "value": 6.7,
+   "what": "difference Mongolia: 1984 vs 1999"
+  },
+  {
+   "value": 0.893312,
+   "what": "ratio Mongolia: 1984 / 1999"
+  },
+  {
+   "value": 1.11943,
+   "what": "ratio Mongolia: 1999 / 1984"
+  },
+  {
+   "value": 8.2,
+   "what": "difference Mongolia: 1984 vs 2004"
+  },
+  {
+   "value": 0.872473,
+   "what": "ratio Mongolia: 1984 / 2004"
+  },
+  {
+   "value": 1.146168,
+   "what": "ratio Mongolia: 2004 / 1984"
+  },
+  {
+   "value": 11.1,
+   "what": "difference Mongolia: 1984 vs 2009"
+  },
+  {
+   "value": 0.834821,
+   "what": "ratio Mongolia: 1984 / 2009"
+  },
+  {
+   "value": 1.197861,
+   "what": "ratio Mongolia: 2009 / 1984"
+  },
+  {
+   "value": 12.6,
+   "what": "difference Mongolia: 1984 vs 2014"
+  },
+  {
+   "value": 0.816594,
+   "what": "ratio Mongolia: 1984 / 2014"
+  },
+  {
+   "value": 1.224599,
+   "what": "ratio Mongolia: 2014 / 1984"
+  },
+  {
+   "value": 14.6,
+   "what": "difference Mongolia: 1984 vs 2019"
+  },
+  {
+   "value": 0.793494,
+   "what": "ratio Mongolia: 1984 / 2019"
+  },
+  {
+   "value": 1.26025,
+   "what": "ratio Mongolia: 2019 / 1984"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Mongolia: 1989 vs 1994"
+  },
+  {
+   "value": 0.954023,
+   "what": "ratio Mongolia: 1989 / 1994"
+  },
+  {
+   "value": 1.048193,
+   "what": "ratio Mongolia: 1994 / 1989"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Mongolia: 1989 vs 1999"
+  },
+  {
+   "value": 0.925159,
+   "what": "ratio Mongolia: 1989 / 1999"
+  },
+  {
+   "value": 1.080895,
+   "what": "ratio Mongolia: 1999 / 1989"
+  },
+  {
+   "value": 6.2,
+   "what": "difference Mongolia: 1989 vs 2004"
+  },
+  {
+   "value": 0.903577,
+   "what": "ratio Mongolia: 1989 / 2004"
+  },
+  {
+   "value": 1.106713,
+   "what": "ratio Mongolia: 2004 / 1989"
+  },
+  {
+   "value": 9.1,
+   "what": "difference Mongolia: 1989 vs 2009"
+  },
+  {
+   "value": 0.864583,
+   "what": "ratio Mongolia: 1989 / 2009"
+  },
+  {
+   "value": 1.156627,
+   "what": "ratio Mongolia: 2009 / 1989"
+  },
+  {
+   "value": 10.6,
+   "what": "difference Mongolia: 1989 vs 2014"
+  },
+  {
+   "value": 0.845706,
+   "what": "ratio Mongolia: 1989 / 2014"
+  },
+  {
+   "value": 1.182444,
+   "what": "ratio Mongolia: 2014 / 1989"
+  },
+  {
+   "value": 12.6,
+   "what": "difference Mongolia: 1989 vs 2019"
+  },
+  {
+   "value": 0.821782,
+   "what": "ratio Mongolia: 1989 / 2019"
+  },
+  {
+   "value": 1.216867,
+   "what": "ratio Mongolia: 2019 / 1989"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Mongolia: 1994 vs 1999"
+  },
+  {
+   "value": 0.969745,
+   "what": "ratio Mongolia: 1994 / 1999"
+  },
+  {
+   "value": 1.031199,
+   "what": "ratio Mongolia: 1999 / 1994"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Mongolia: 1994 vs 2004"
+  },
+  {
+   "value": 0.947123,
+   "what": "ratio Mongolia: 1994 / 2004"
+  },
+  {
+   "value": 1.055829,
+   "what": "ratio Mongolia: 2004 / 1994"
+  },
+  {
+   "value": 6.3,
+   "what": "difference Mongolia: 1994 vs 2009"
+  },
+  {
+   "value": 0.90625,
+   "what": "ratio Mongolia: 1994 / 2009"
+  },
+  {
+   "value": 1.103448,
+   "what": "ratio Mongolia: 2009 / 1994"
+  },
+  {
+   "value": 7.8,
+   "what": "difference Mongolia: 1994 vs 2014"
+  },
+  {
+   "value": 0.886463,
+   "what": "ratio Mongolia: 1994 / 2014"
+  },
+  {
+   "value": 1.128079,
+   "what": "ratio Mongolia: 2014 / 1994"
+  },
+  {
+   "value": 9.8,
+   "what": "difference Mongolia: 1994 vs 2019"
+  },
+  {
+   "value": 0.861386,
+   "what": "ratio Mongolia: 1994 / 2019"
+  },
+  {
+   "value": 1.16092,
+   "what": "ratio Mongolia: 2019 / 1994"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Mongolia: 1999 vs 2004"
+  },
+  {
+   "value": 0.976672,
+   "what": "ratio Mongolia: 1999 / 2004"
+  },
+  {
+   "value": 1.023885,
+   "what": "ratio Mongolia: 2004 / 1999"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Mongolia: 1999 vs 2009"
+  },
+  {
+   "value": 0.934524,
+   "what": "ratio Mongolia: 1999 / 2009"
+  },
+  {
+   "value": 1.070064,
+   "what": "ratio Mongolia: 2009 / 1999"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Mongolia: 1999 vs 2014"
+  },
+  {
+   "value": 0.914119,
+   "what": "ratio Mongolia: 1999 / 2014"
+  },
+  {
+   "value": 1.093949,
+   "what": "ratio Mongolia: 2014 / 1999"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Mongolia: 1999 vs 2019"
+  },
+  {
+   "value": 0.88826,
+   "what": "ratio Mongolia: 1999 / 2019"
+  },
+  {
+   "value": 1.125796,
+   "what": "ratio Mongolia: 2019 / 1999"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Mongolia: 2004 vs 2009"
+  },
+  {
+   "value": 0.956845,
+   "what": "ratio Mongolia: 2004 / 2009"
+  },
+  {
+   "value": 1.045101,
+   "what": "ratio Mongolia: 2009 / 2004"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Mongolia: 2004 vs 2014"
+  },
+  {
+   "value": 0.935953,
+   "what": "ratio Mongolia: 2004 / 2014"
+  },
+  {
+   "value": 1.068429,
+   "what": "ratio Mongolia: 2014 / 2004"
+  },
+  {
+   "value": 6.4,
+   "what": "difference Mongolia: 2004 vs 2019"
+  },
+  {
+   "value": 0.909477,
+   "what": "ratio Mongolia: 2004 / 2019"
+  },
+  {
+   "value": 1.099533,
+   "what": "ratio Mongolia: 2019 / 2004"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Mongolia: 2009 vs 2014"
+  },
+  {
+   "value": 0.978166,
+   "what": "ratio Mongolia: 2009 / 2014"
+  },
+  {
+   "value": 1.022321,
+   "what": "ratio Mongolia: 2014 / 2009"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Mongolia: 2009 vs 2019"
+  },
+  {
+   "value": 0.950495,
+   "what": "ratio Mongolia: 2009 / 2019"
+  },
+  {
+   "value": 1.052083,
+   "what": "ratio Mongolia: 2019 / 2009"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Mongolia: 2014 vs 2019"
+  },
+  {
+   "value": 0.971711,
+   "what": "ratio Mongolia: 2014 / 2019"
+  },
+  {
+   "value": 1.029112,
+   "what": "ratio Mongolia: 2019 / 2014"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Saint Pierre and Miquelon: 1974 vs 1979"
+  },
+  {
+   "value": 0.988571,
+   "what": "ratio Saint Pierre and Miquelon: 1974 / 1979"
+  },
+  {
+   "value": 1.011561,
+   "what": "ratio Saint Pierre and Miquelon: 1979 / 1974"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Saint Pierre and Miquelon: 1974 vs 1984"
+  },
+  {
+   "value": 0.967832,
+   "what": "ratio Saint Pierre and Miquelon: 1974 / 1984"
+  },
+  {
+   "value": 1.033237,
+   "what": "ratio Saint Pierre and Miquelon: 1984 / 1974"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Saint Pierre and Miquelon: 1974 vs 1989"
+  },
+  {
+   "value": 0.947945,
+   "what": "ratio Saint Pierre and Miquelon: 1974 / 1989"
+  },
+  {
+   "value": 1.054913,
+   "what": "ratio Saint Pierre and Miquelon: 1989 / 1974"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Saint Pierre and Miquelon: 1974 vs 1994"
+  },
+  {
+   "value": 0.938942,
+   "what": "ratio Saint Pierre and Miquelon: 1974 / 1994"
+  },
+  {
+   "value": 1.065029,
+   "what": "ratio Saint Pierre and Miquelon: 1994 / 1974"
+  },
+  {
+   "value": 5.4,
+   "what": "difference Saint Pierre and Miquelon: 1974 vs 1999"
+  },
+  {
+   "value": 0.927614,
+   "what": "ratio Saint Pierre and Miquelon: 1974 / 1999"
+  },
+  {
+   "value": 1.078035,
+   "what": "ratio Saint Pierre and Miquelon: 1999 / 1974"
+  },
+  {
+   "value": 6.5,
+   "what": "difference Saint Pierre and Miquelon: 1974 vs 2004"
+  },
+  {
+   "value": 0.914135,
+   "what": "ratio Saint Pierre and Miquelon: 1974 / 2004"
+  },
+  {
+   "value": 1.093931,
+   "what": "ratio Saint Pierre and Miquelon: 2004 / 1974"
+  },
+  {
+   "value": 7.1,
+   "what": "difference Saint Pierre and Miquelon: 1974 vs 2009"
+  },
+  {
+   "value": 0.906946,
+   "what": "ratio Saint Pierre and Miquelon: 1974 / 2009"
+  },
+  {
+   "value": 1.102601,
+   "what": "ratio Saint Pierre and Miquelon: 2009 / 1974"
+  },
+  {
+   "value": 7.3,
+   "what": "difference Saint Pierre and Miquelon: 1974 vs 2014"
+  },
+  {
+   "value": 0.904575,
+   "what": "ratio Saint Pierre and Miquelon: 1974 / 2014"
+  },
+  {
+   "value": 1.105491,
+   "what": "ratio Saint Pierre and Miquelon: 2014 / 1974"
+  },
+  {
+   "value": 7.4,
+   "what": "difference Saint Pierre and Miquelon: 1974 vs 2019"
+  },
+  {
+   "value": 0.903394,
+   "what": "ratio Saint Pierre and Miquelon: 1974 / 2019"
+  },
+  {
+   "value": 1.106936,
+   "what": "ratio Saint Pierre and Miquelon: 2019 / 1974"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Saint Pierre and Miquelon: 1979 vs 1984"
+  },
+  {
+   "value": 0.979021,
+   "what": "ratio Saint Pierre and Miquelon: 1979 / 1984"
+  },
+  {
+   "value": 1.021429,
+   "what": "ratio Saint Pierre and Miquelon: 1984 / 1979"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Saint Pierre and Miquelon: 1979 vs 1989"
+  },
+  {
+   "value": 0.958904,
+   "what": "ratio Saint Pierre and Miquelon: 1979 / 1989"
+  },
+  {
+   "value": 1.042857,
+   "what": "ratio Saint Pierre and Miquelon: 1989 / 1979"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Saint Pierre and Miquelon: 1979 vs 1994"
+  },
+  {
+   "value": 0.949796,
+   "what": "ratio Saint Pierre and Miquelon: 1979 / 1994"
+  },
+  {
+   "value": 1.052857,
+   "what": "ratio Saint Pierre and Miquelon: 1994 / 1979"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Saint Pierre and Miquelon: 1979 vs 1999"
+  },
+  {
+   "value": 0.938338,
+   "what": "ratio Saint Pierre and Miquelon: 1979 / 1999"
+  },
+  {
+   "value": 1.065714,
+   "what": "ratio Saint Pierre and Miquelon: 1999 / 1979"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Saint Pierre and Miquelon: 1979 vs 2004"
+  },
+  {
+   "value": 0.924703,
+   "what": "ratio Saint Pierre and Miquelon: 1979 / 2004"
+  },
+  {
+   "value": 1.081429,
+   "what": "ratio Saint Pierre and Miquelon: 2004 / 1979"
+  },
+  {
+   "value": 6.3,
+   "what": "difference Saint Pierre and Miquelon: 1979 vs 2009"
+  },
+  {
+   "value": 0.917431,
+   "what": "ratio Saint Pierre and Miquelon: 1979 / 2009"
+  },
+  {
+   "value": 1.09,
+   "what": "ratio Saint Pierre and Miquelon: 2009 / 1979"
+  },
+  {
+   "value": 6.5,
+   "what": "difference Saint Pierre and Miquelon: 1979 vs 2014"
+  },
+  {
+   "value": 0.915033,
+   "what": "ratio Saint Pierre and Miquelon: 1979 / 2014"
+  },
+  {
+   "value": 1.092857,
+   "what": "ratio Saint Pierre and Miquelon: 2014 / 1979"
+  },
+  {
+   "value": 6.6,
+   "what": "difference Saint Pierre and Miquelon: 1979 vs 2019"
+  },
+  {
+   "value": 0.913838,
+   "what": "ratio Saint Pierre and Miquelon: 1979 / 2019"
+  },
+  {
+   "value": 1.094286,
+   "what": "ratio Saint Pierre and Miquelon: 2019 / 1979"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Saint Pierre and Miquelon: 1984 vs 1989"
+  },
+  {
+   "value": 0.979452,
+   "what": "ratio Saint Pierre and Miquelon: 1984 / 1989"
+  },
+  {
+   "value": 1.020979,
+   "what": "ratio Saint Pierre and Miquelon: 1989 / 1984"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Saint Pierre and Miquelon: 1984 vs 1994"
+  },
+  {
+   "value": 0.970149,
+   "what": "ratio Saint Pierre and Miquelon: 1984 / 1994"
+  },
+  {
+   "value": 1.030769,
+   "what": "ratio Saint Pierre and Miquelon: 1994 / 1984"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Saint Pierre and Miquelon: 1984 vs 1999"
+  },
+  {
+   "value": 0.958445,
+   "what": "ratio Saint Pierre and Miquelon: 1984 / 1999"
+  },
+  {
+   "value": 1.043357,
+   "what": "ratio Saint Pierre and Miquelon: 1999 / 1984"
+  },
+  {
+   "value": 4.2,
+   "what": "difference Saint Pierre and Miquelon: 1984 vs 2004"
+  },
+  {
+   "value": 0.944518,
+   "what": "ratio Saint Pierre and Miquelon: 1984 / 2004"
+  },
+  {
+   "value": 1.058741,
+   "what": "ratio Saint Pierre and Miquelon: 2004 / 1984"
+  },
+  {
+   "value": 4.8,
+   "what": "difference Saint Pierre and Miquelon: 1984 vs 2009"
+  },
+  {
+   "value": 0.93709,
+   "what": "ratio Saint Pierre and Miquelon: 1984 / 2009"
+  },
+  {
+   "value": 1.067133,
+   "what": "ratio Saint Pierre and Miquelon: 2009 / 1984"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Saint Pierre and Miquelon: 1984 vs 2014"
+  },
+  {
+   "value": 0.934641,
+   "what": "ratio Saint Pierre and Miquelon: 1984 / 2014"
+  },
+  {
+   "value": 1.06993,
+   "what": "ratio Saint Pierre and Miquelon: 2014 / 1984"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Saint Pierre and Miquelon: 1984 vs 2019"
+  },
+  {
+   "value": 0.93342,
+   "what": "ratio Saint Pierre and Miquelon: 1984 / 2019"
+  },
+  {
+   "value": 1.071329,
+   "what": "ratio Saint Pierre and Miquelon: 2019 / 1984"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Saint Pierre and Miquelon: 1989 vs 1994"
+  },
+  {
+   "value": 0.990502,
+   "what": "ratio Saint Pierre and Miquelon: 1989 / 1994"
+  },
+  {
+   "value": 1.009589,
+   "what": "ratio Saint Pierre and Miquelon: 1994 / 1989"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Saint Pierre and Miquelon: 1989 vs 1999"
+  },
+  {
+   "value": 0.978552,
+   "what": "ratio Saint Pierre and Miquelon: 1989 / 1999"
+  },
+  {
+   "value": 1.021918,
+   "what": "ratio Saint Pierre and Miquelon: 1999 / 1989"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Saint Pierre and Miquelon: 1989 vs 2004"
+  },
+  {
+   "value": 0.964333,
+   "what": "ratio Saint Pierre and Miquelon: 1989 / 2004"
+  },
+  {
+   "value": 1.036986,
+   "what": "ratio Saint Pierre and Miquelon: 2004 / 1989"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Saint Pierre and Miquelon: 1989 vs 2009"
+  },
+  {
+   "value": 0.95675,
+   "what": "ratio Saint Pierre and Miquelon: 1989 / 2009"
+  },
+  {
+   "value": 1.045205,
+   "what": "ratio Saint Pierre and Miquelon: 2009 / 1989"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Saint Pierre and Miquelon: 1989 vs 2014"
+  },
+  {
+   "value": 0.954248,
+   "what": "ratio Saint Pierre and Miquelon: 1989 / 2014"
+  },
+  {
+   "value": 1.047945,
+   "what": "ratio Saint Pierre and Miquelon: 2014 / 1989"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Saint Pierre and Miquelon: 1989 vs 2019"
+  },
+  {
+   "value": 0.953003,
+   "what": "ratio Saint Pierre and Miquelon: 1989 / 2019"
+  },
+  {
+   "value": 1.049315,
+   "what": "ratio Saint Pierre and Miquelon: 2019 / 1989"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Saint Pierre and Miquelon: 1994 vs 1999"
+  },
+  {
+   "value": 0.987936,
+   "what": "ratio Saint Pierre and Miquelon: 1994 / 1999"
+  },
+  {
+   "value": 1.012212,
+   "what": "ratio Saint Pierre and Miquelon: 1999 / 1994"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Saint Pierre and Miquelon: 1994 vs 2004"
+  },
+  {
+   "value": 0.97358,
+   "what": "ratio Saint Pierre and Miquelon: 1994 / 2004"
+  },
+  {
+   "value": 1.027137,
+   "what": "ratio Saint Pierre and Miquelon: 2004 / 1994"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Saint Pierre and Miquelon: 1994 vs 2009"
+  },
+  {
+   "value": 0.965924,
+   "what": "ratio Saint Pierre and Miquelon: 1994 / 2009"
+  },
+  {
+   "value": 1.035278,
+   "what": "ratio Saint Pierre and Miquelon: 2009 / 1994"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Saint Pierre and Miquelon: 1994 vs 2014"
+  },
+  {
+   "value": 0.963399,
+   "what": "ratio Saint Pierre and Miquelon: 1994 / 2014"
+  },
+  {
+   "value": 1.037992,
+   "what": "ratio Saint Pierre and Miquelon: 2014 / 1994"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Saint Pierre and Miquelon: 1994 vs 2019"
+  },
+  {
+   "value": 0.962141,
+   "what": "ratio Saint Pierre and Miquelon: 1994 / 2019"
+  },
+  {
+   "value": 1.039349,
+   "what": "ratio Saint Pierre and Miquelon: 2019 / 1994"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Saint Pierre and Miquelon: 1999 vs 2004"
+  },
+  {
+   "value": 0.985469,
+   "what": "ratio Saint Pierre and Miquelon: 1999 / 2004"
+  },
+  {
+   "value": 1.014745,
+   "what": "ratio Saint Pierre and Miquelon: 2004 / 1999"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Saint Pierre and Miquelon: 1999 vs 2009"
+  },
+  {
+   "value": 0.97772,
+   "what": "ratio Saint Pierre and Miquelon: 1999 / 2009"
+  },
+  {
+   "value": 1.022788,
+   "what": "ratio Saint Pierre and Miquelon: 2009 / 1999"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Saint Pierre and Miquelon: 1999 vs 2014"
+  },
+  {
+   "value": 0.975163,
+   "what": "ratio Saint Pierre and Miquelon: 1999 / 2014"
+  },
+  {
+   "value": 1.025469,
+   "what": "ratio Saint Pierre and Miquelon: 2014 / 1999"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Saint Pierre and Miquelon: 1999 vs 2019"
+  },
+  {
+   "value": 0.97389,
+   "what": "ratio Saint Pierre and Miquelon: 1999 / 2019"
+  },
+  {
+   "value": 1.02681,
+   "what": "ratio Saint Pierre and Miquelon: 2019 / 1999"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Saint Pierre and Miquelon: 2004 vs 2009"
+  },
+  {
+   "value": 0.992136,
+   "what": "ratio Saint Pierre and Miquelon: 2004 / 2009"
+  },
+  {
+   "value": 1.007926,
+   "what": "ratio Saint Pierre and Miquelon: 2009 / 2004"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Saint Pierre and Miquelon: 2004 vs 2014"
+  },
+  {
+   "value": 0.989542,
+   "what": "ratio Saint Pierre and Miquelon: 2004 / 2014"
+  },
+  {
+   "value": 1.010568,
+   "what": "ratio Saint Pierre and Miquelon: 2014 / 2004"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Saint Pierre and Miquelon: 2004 vs 2019"
+  },
+  {
+   "value": 0.988251,
+   "what": "ratio Saint Pierre and Miquelon: 2004 / 2019"
+  },
+  {
+   "value": 1.011889,
+   "what": "ratio Saint Pierre and Miquelon: 2019 / 2004"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Saint Pierre and Miquelon: 2009 vs 2014"
+  },
+  {
+   "value": 0.997386,
+   "what": "ratio Saint Pierre and Miquelon: 2009 / 2014"
+  },
+  {
+   "value": 1.002621,
+   "what": "ratio Saint Pierre and Miquelon: 2014 / 2009"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Saint Pierre and Miquelon: 2009 vs 2019"
+  },
+  {
+   "value": 0.996084,
+   "what": "ratio Saint Pierre and Miquelon: 2009 / 2019"
+  },
+  {
+   "value": 1.003932,
+   "what": "ratio Saint Pierre and Miquelon: 2019 / 2009"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Saint Pierre and Miquelon: 2014 vs 2019"
+  },
+  {
+   "value": 0.998695,
+   "what": "ratio Saint Pierre and Miquelon: 2014 / 2019"
+  },
+  {
+   "value": 1.001307,
+   "what": "ratio Saint Pierre and Miquelon: 2019 / 2014"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Somalia: 1974 vs 1979"
+  },
+  {
+   "value": 0.934599,
+   "what": "ratio Somalia: 1974 / 1979"
+  },
+  {
+   "value": 1.069977,
+   "what": "ratio Somalia: 1979 / 1974"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Somalia: 1974 vs 1984"
+  },
+  {
+   "value": 0.915289,
+   "what": "ratio Somalia: 1974 / 1984"
+  },
+  {
+   "value": 1.092551,
+   "what": "ratio Somalia: 1984 / 1974"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Somalia: 1974 vs 1989"
+  },
+  {
+   "value": 0.950644,
+   "what": "ratio Somalia: 1974 / 1989"
+  },
+  {
+   "value": 1.051919,
+   "what": "ratio Somalia: 1989 / 1974"
+  },
+  {
+   "value": 6.0,
+   "what": "difference Somalia: 1974 vs 1994"
+  },
+  {
+   "value": 0.880716,
+   "what": "ratio Somalia: 1974 / 1994"
+  },
+  {
+   "value": 1.13544,
+   "what": "ratio Somalia: 1994 / 1974"
+  },
+  {
+   "value": 6.3,
+   "what": "difference Somalia: 1974 vs 1999"
+  },
+  {
+   "value": 0.875494,
+   "what": "ratio Somalia: 1974 / 1999"
+  },
+  {
+   "value": 1.142212,
+   "what": "ratio Somalia: 1999 / 1974"
+  },
+  {
+   "value": 6.4,
+   "what": "difference Somalia: 1974 vs 2004"
+  },
+  {
+   "value": 0.873767,
+   "what": "ratio Somalia: 1974 / 2004"
+  },
+  {
+   "value": 1.14447,
+   "what": "ratio Somalia: 2004 / 1974"
+  },
+  {
+   "value": 7.8,
+   "what": "difference Somalia: 1974 vs 2009"
+  },
+  {
+   "value": 0.850288,
+   "what": "ratio Somalia: 1974 / 2009"
+  },
+  {
+   "value": 1.176072,
+   "what": "ratio Somalia: 2009 / 1974"
+  },
+  {
+   "value": 10.1,
+   "what": "difference Somalia: 1974 vs 2014"
+  },
+  {
+   "value": 0.814338,
+   "what": "ratio Somalia: 1974 / 2014"
+  },
+  {
+   "value": 1.227991,
+   "what": "ratio Somalia: 2014 / 1974"
+  },
+  {
+   "value": 12.9,
+   "what": "difference Somalia: 1974 vs 2019"
+  },
+  {
+   "value": 0.774476,
+   "what": "ratio Somalia: 1974 / 2019"
+  },
+  {
+   "value": 1.291196,
+   "what": "ratio Somalia: 2019 / 1974"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Somalia: 1979 vs 1984"
+  },
+  {
+   "value": 0.979339,
+   "what": "ratio Somalia: 1979 / 1984"
+  },
+  {
+   "value": 1.021097,
+   "what": "ratio Somalia: 1984 / 1979"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Somalia: 1979 vs 1989"
+  },
+  {
+   "value": 1.017167,
+   "what": "ratio Somalia: 1979 / 1989"
+  },
+  {
+   "value": 0.983122,
+   "what": "ratio Somalia: 1989 / 1979"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Somalia: 1979 vs 1994"
+  },
+  {
+   "value": 0.942346,
+   "what": "ratio Somalia: 1979 / 1994"
+  },
+  {
+   "value": 1.061181,
+   "what": "ratio Somalia: 1994 / 1979"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Somalia: 1979 vs 1999"
+  },
+  {
+   "value": 0.936759,
+   "what": "ratio Somalia: 1979 / 1999"
+  },
+  {
+   "value": 1.067511,
+   "what": "ratio Somalia: 1999 / 1979"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Somalia: 1979 vs 2004"
+  },
+  {
+   "value": 0.934911,
+   "what": "ratio Somalia: 1979 / 2004"
+  },
+  {
+   "value": 1.06962,
+   "what": "ratio Somalia: 2004 / 1979"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Somalia: 1979 vs 2009"
+  },
+  {
+   "value": 0.909789,
+   "what": "ratio Somalia: 1979 / 2009"
+  },
+  {
+   "value": 1.099156,
+   "what": "ratio Somalia: 2009 / 1979"
+  },
+  {
+   "value": 7.0,
+   "what": "difference Somalia: 1979 vs 2014"
+  },
+  {
+   "value": 0.871324,
+   "what": "ratio Somalia: 1979 / 2014"
+  },
+  {
+   "value": 1.147679,
+   "what": "ratio Somalia: 2014 / 1979"
+  },
+  {
+   "value": 9.8,
+   "what": "difference Somalia: 1979 vs 2019"
+  },
+  {
+   "value": 0.828671,
+   "what": "ratio Somalia: 1979 / 2019"
+  },
+  {
+   "value": 1.206751,
+   "what": "ratio Somalia: 2019 / 1979"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Somalia: 1984 vs 1989"
+  },
+  {
+   "value": 1.038627,
+   "what": "ratio Somalia: 1984 / 1989"
+  },
+  {
+   "value": 0.96281,
+   "what": "ratio Somalia: 1989 / 1984"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Somalia: 1984 vs 1994"
+  },
+  {
+   "value": 0.962227,
+   "what": "ratio Somalia: 1984 / 1994"
+  },
+  {
+   "value": 1.039256,
+   "what": "ratio Somalia: 1994 / 1984"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Somalia: 1984 vs 1999"
+  },
+  {
+   "value": 0.956522,
+   "what": "ratio Somalia: 1984 / 1999"
+  },
+  {
+   "value": 1.045455,
+   "what": "ratio Somalia: 1999 / 1984"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Somalia: 1984 vs 2004"
+  },
+  {
+   "value": 0.954635,
+   "what": "ratio Somalia: 1984 / 2004"
+  },
+  {
+   "value": 1.047521,
+   "what": "ratio Somalia: 2004 / 1984"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Somalia: 1984 vs 2009"
+  },
+  {
+   "value": 0.928983,
+   "what": "ratio Somalia: 1984 / 2009"
+  },
+  {
+   "value": 1.076446,
+   "what": "ratio Somalia: 2009 / 1984"
+  },
+  {
+   "value": 6.0,
+   "what": "difference Somalia: 1984 vs 2014"
+  },
+  {
+   "value": 0.889706,
+   "what": "ratio Somalia: 1984 / 2014"
+  },
+  {
+   "value": 1.123967,
+   "what": "ratio Somalia: 2014 / 1984"
+  },
+  {
+   "value": 8.8,
+   "what": "difference Somalia: 1984 vs 2019"
+  },
+  {
+   "value": 0.846154,
+   "what": "ratio Somalia: 1984 / 2019"
+  },
+  {
+   "value": 1.181818,
+   "what": "ratio Somalia: 2019 / 1984"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Somalia: 1989 vs 1994"
+  },
+  {
+   "value": 0.926441,
+   "what": "ratio Somalia: 1989 / 1994"
+  },
+  {
+   "value": 1.079399,
+   "what": "ratio Somalia: 1994 / 1989"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Somalia: 1989 vs 1999"
+  },
+  {
+   "value": 0.920949,
+   "what": "ratio Somalia: 1989 / 1999"
+  },
+  {
+   "value": 1.085837,
+   "what": "ratio Somalia: 1999 / 1989"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Somalia: 1989 vs 2004"
+  },
+  {
+   "value": 0.919132,
+   "what": "ratio Somalia: 1989 / 2004"
+  },
+  {
+   "value": 1.087983,
+   "what": "ratio Somalia: 2004 / 1989"
+  },
+  {
+   "value": 5.5,
+   "what": "difference Somalia: 1989 vs 2009"
+  },
+  {
+   "value": 0.894434,
+   "what": "ratio Somalia: 1989 / 2009"
+  },
+  {
+   "value": 1.118026,
+   "what": "ratio Somalia: 2009 / 1989"
+  },
+  {
+   "value": 7.8,
+   "what": "difference Somalia: 1989 vs 2014"
+  },
+  {
+   "value": 0.856618,
+   "what": "ratio Somalia: 1989 / 2014"
+  },
+  {
+   "value": 1.167382,
+   "what": "ratio Somalia: 2014 / 1989"
+  },
+  {
+   "value": 10.6,
+   "what": "difference Somalia: 1989 vs 2019"
+  },
+  {
+   "value": 0.814685,
+   "what": "ratio Somalia: 1989 / 2019"
+  },
+  {
+   "value": 1.227468,
+   "what": "ratio Somalia: 2019 / 1989"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Somalia: 1994 vs 1999"
+  },
+  {
+   "value": 0.994071,
+   "what": "ratio Somalia: 1994 / 1999"
+  },
+  {
+   "value": 1.005964,
+   "what": "ratio Somalia: 1999 / 1994"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Somalia: 1994 vs 2004"
+  },
+  {
+   "value": 0.99211,
+   "what": "ratio Somalia: 1994 / 2004"
+  },
+  {
+   "value": 1.007952,
+   "what": "ratio Somalia: 2004 / 1994"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Somalia: 1994 vs 2009"
+  },
+  {
+   "value": 0.965451,
+   "what": "ratio Somalia: 1994 / 2009"
+  },
+  {
+   "value": 1.035785,
+   "what": "ratio Somalia: 2009 / 1994"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Somalia: 1994 vs 2014"
+  },
+  {
+   "value": 0.924632,
+   "what": "ratio Somalia: 1994 / 2014"
+  },
+  {
+   "value": 1.081511,
+   "what": "ratio Somalia: 2014 / 1994"
+  },
+  {
+   "value": 6.9,
+   "what": "difference Somalia: 1994 vs 2019"
+  },
+  {
+   "value": 0.879371,
+   "what": "ratio Somalia: 1994 / 2019"
+  },
+  {
+   "value": 1.137177,
+   "what": "ratio Somalia: 2019 / 1994"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Somalia: 1999 vs 2004"
+  },
+  {
+   "value": 0.998028,
+   "what": "ratio Somalia: 1999 / 2004"
+  },
+  {
+   "value": 1.001976,
+   "what": "ratio Somalia: 2004 / 1999"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Somalia: 1999 vs 2009"
+  },
+  {
+   "value": 0.971209,
+   "what": "ratio Somalia: 1999 / 2009"
+  },
+  {
+   "value": 1.029644,
+   "what": "ratio Somalia: 2009 / 1999"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Somalia: 1999 vs 2014"
+  },
+  {
+   "value": 0.930147,
+   "what": "ratio Somalia: 1999 / 2014"
+  },
+  {
+   "value": 1.075099,
+   "what": "ratio Somalia: 2014 / 1999"
+  },
+  {
+   "value": 6.6,
+   "what": "difference Somalia: 1999 vs 2019"
+  },
+  {
+   "value": 0.884615,
+   "what": "ratio Somalia: 1999 / 2019"
+  },
+  {
+   "value": 1.130435,
+   "what": "ratio Somalia: 2019 / 1999"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Somalia: 2004 vs 2009"
+  },
+  {
+   "value": 0.973129,
+   "what": "ratio Somalia: 2004 / 2009"
+  },
+  {
+   "value": 1.027613,
+   "what": "ratio Somalia: 2009 / 2004"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Somalia: 2004 vs 2014"
+  },
+  {
+   "value": 0.931985,
+   "what": "ratio Somalia: 2004 / 2014"
+  },
+  {
+   "value": 1.072978,
+   "what": "ratio Somalia: 2014 / 2004"
+  },
+  {
+   "value": 6.5,
+   "what": "difference Somalia: 2004 vs 2019"
+  },
+  {
+   "value": 0.886364,
+   "what": "ratio Somalia: 2004 / 2019"
+  },
+  {
+   "value": 1.128205,
+   "what": "ratio Somalia: 2019 / 2004"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Somalia: 2009 vs 2014"
+  },
+  {
+   "value": 0.957721,
+   "what": "ratio Somalia: 2009 / 2014"
+  },
+  {
+   "value": 1.044146,
+   "what": "ratio Somalia: 2014 / 2009"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Somalia: 2009 vs 2019"
+  },
+  {
+   "value": 0.910839,
+   "what": "ratio Somalia: 2009 / 2019"
+  },
+  {
+   "value": 1.097889,
+   "what": "ratio Somalia: 2019 / 2009"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Somalia: 2014 vs 2019"
+  },
+  {
+   "value": 0.951049,
+   "what": "ratio Somalia: 2014 / 2019"
+  },
+  {
+   "value": 1.051471,
+   "what": "ratio Somalia: 2019 / 2014"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Tokelau: 1974 vs 1979"
+  },
+  {
+   "value": 0.978362,
+   "what": "ratio Tokelau: 1974 / 1979"
+  },
+  {
+   "value": 1.022117,
+   "what": "ratio Tokelau: 1979 / 1974"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Tokelau: 1974 vs 1984"
+  },
+  {
+   "value": 0.946188,
+   "what": "ratio Tokelau: 1974 / 1984"
+  },
+  {
+   "value": 1.056872,
+   "what": "ratio Tokelau: 1984 / 1974"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Tokelau: 1974 vs 1989"
+  },
+  {
+   "value": 0.917391,
+   "what": "ratio Tokelau: 1974 / 1989"
+  },
+  {
+   "value": 1.090047,
+   "what": "ratio Tokelau: 1989 / 1974"
+  },
+  {
+   "value": 7.6,
+   "what": "difference Tokelau: 1974 vs 1994"
+  },
+  {
+   "value": 0.892807,
+   "what": "ratio Tokelau: 1974 / 1994"
+  },
+  {
+   "value": 1.120063,
+   "what": "ratio Tokelau: 1994 / 1974"
+  },
+  {
+   "value": 8.7,
+   "what": "difference Tokelau: 1974 vs 1999"
+  },
+  {
+   "value": 0.879167,
+   "what": "ratio Tokelau: 1974 / 1999"
+  },
+  {
+   "value": 1.137441,
+   "what": "ratio Tokelau: 1999 / 1974"
+  },
+  {
+   "value": 9.8,
+   "what": "difference Tokelau: 1974 vs 2004"
+  },
+  {
+   "value": 0.865937,
+   "what": "ratio Tokelau: 1974 / 2004"
+  },
+  {
+   "value": 1.154818,
+   "what": "ratio Tokelau: 2004 / 1974"
+  },
+  {
+   "value": 11.0,
+   "what": "difference Tokelau: 1974 vs 2009"
+  },
+  {
+   "value": 0.851952,
+   "what": "ratio Tokelau: 1974 / 2009"
+  },
+  {
+   "value": 1.173776,
+   "what": "ratio Tokelau: 2009 / 1974"
+  },
+  {
+   "value": 12.2,
+   "what": "difference Tokelau: 1974 vs 2014"
+  },
+  {
+   "value": 0.838411,
+   "what": "ratio Tokelau: 1974 / 2014"
+  },
+  {
+   "value": 1.192733,
+   "what": "ratio Tokelau: 2014 / 1974"
+  },
+  {
+   "value": 13.2,
+   "what": "difference Tokelau: 1974 vs 2019"
+  },
+  {
+   "value": 0.827451,
+   "what": "ratio Tokelau: 1974 / 2019"
+  },
+  {
+   "value": 1.208531,
+   "what": "ratio Tokelau: 2019 / 1974"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Tokelau: 1979 vs 1984"
+  },
+  {
+   "value": 0.967115,
+   "what": "ratio Tokelau: 1979 / 1984"
+  },
+  {
+   "value": 1.034003,
+   "what": "ratio Tokelau: 1984 / 1979"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Tokelau: 1979 vs 1989"
+  },
+  {
+   "value": 0.937681,
+   "what": "ratio Tokelau: 1979 / 1989"
+  },
+  {
+   "value": 1.066461,
+   "what": "ratio Tokelau: 1989 / 1979"
+  },
+  {
+   "value": 6.2,
+   "what": "difference Tokelau: 1979 vs 1994"
+  },
+  {
+   "value": 0.912553,
+   "what": "ratio Tokelau: 1979 / 1994"
+  },
+  {
+   "value": 1.095827,
+   "what": "ratio Tokelau: 1994 / 1979"
+  },
+  {
+   "value": 7.3,
+   "what": "difference Tokelau: 1979 vs 1999"
+  },
+  {
+   "value": 0.898611,
+   "what": "ratio Tokelau: 1979 / 1999"
+  },
+  {
+   "value": 1.112828,
+   "what": "ratio Tokelau: 1999 / 1979"
+  },
+  {
+   "value": 8.4,
+   "what": "difference Tokelau: 1979 vs 2004"
+  },
+  {
+   "value": 0.885089,
+   "what": "ratio Tokelau: 1979 / 2004"
+  },
+  {
+   "value": 1.12983,
+   "what": "ratio Tokelau: 2004 / 1979"
+  },
+  {
+   "value": 9.6,
+   "what": "difference Tokelau: 1979 vs 2009"
+  },
+  {
+   "value": 0.870794,
+   "what": "ratio Tokelau: 1979 / 2009"
+  },
+  {
+   "value": 1.148377,
+   "what": "ratio Tokelau: 2009 / 1979"
+  },
+  {
+   "value": 10.8,
+   "what": "difference Tokelau: 1979 vs 2014"
+  },
+  {
+   "value": 0.856954,
+   "what": "ratio Tokelau: 1979 / 2014"
+  },
+  {
+   "value": 1.166924,
+   "what": "ratio Tokelau: 2014 / 1979"
+  },
+  {
+   "value": 11.8,
+   "what": "difference Tokelau: 1979 vs 2019"
+  },
+  {
+   "value": 0.845752,
+   "what": "ratio Tokelau: 1979 / 2019"
+  },
+  {
+   "value": 1.18238,
+   "what": "ratio Tokelau: 2019 / 1979"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Tokelau: 1984 vs 1989"
+  },
+  {
+   "value": 0.969565,
+   "what": "ratio Tokelau: 1984 / 1989"
+  },
+  {
+   "value": 1.03139,
+   "what": "ratio Tokelau: 1989 / 1984"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Tokelau: 1984 vs 1994"
+  },
+  {
+   "value": 0.943583,
+   "what": "ratio Tokelau: 1984 / 1994"
+  },
+  {
+   "value": 1.059791,
+   "what": "ratio Tokelau: 1994 / 1984"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Tokelau: 1984 vs 1999"
+  },
+  {
+   "value": 0.929167,
+   "what": "ratio Tokelau: 1984 / 1999"
+  },
+  {
+   "value": 1.076233,
+   "what": "ratio Tokelau: 1999 / 1984"
+  },
+  {
+   "value": 6.2,
+   "what": "difference Tokelau: 1984 vs 2004"
+  },
+  {
+   "value": 0.915185,
+   "what": "ratio Tokelau: 1984 / 2004"
+  },
+  {
+   "value": 1.092676,
+   "what": "ratio Tokelau: 2004 / 1984"
+  },
+  {
+   "value": 7.4,
+   "what": "difference Tokelau: 1984 vs 2009"
+  },
+  {
+   "value": 0.900404,
+   "what": "ratio Tokelau: 1984 / 2009"
+  },
+  {
+   "value": 1.110613,
+   "what": "ratio Tokelau: 2009 / 1984"
+  },
+  {
+   "value": 8.6,
+   "what": "difference Tokelau: 1984 vs 2014"
+  },
+  {
+   "value": 0.886093,
+   "what": "ratio Tokelau: 1984 / 2014"
+  },
+  {
+   "value": 1.12855,
+   "what": "ratio Tokelau: 2014 / 1984"
+  },
+  {
+   "value": 9.6,
+   "what": "difference Tokelau: 1984 vs 2019"
+  },
+  {
+   "value": 0.87451,
+   "what": "ratio Tokelau: 1984 / 2019"
+  },
+  {
+   "value": 1.143498,
+   "what": "ratio Tokelau: 2019 / 1984"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Tokelau: 1989 vs 1994"
+  },
+  {
+   "value": 0.973202,
+   "what": "ratio Tokelau: 1989 / 1994"
+  },
+  {
+   "value": 1.027536,
+   "what": "ratio Tokelau: 1994 / 1989"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Tokelau: 1989 vs 1999"
+  },
+  {
+   "value": 0.958333,
+   "what": "ratio Tokelau: 1989 / 1999"
+  },
+  {
+   "value": 1.043478,
+   "what": "ratio Tokelau: 1999 / 1989"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Tokelau: 1989 vs 2004"
+  },
+  {
+   "value": 0.943912,
+   "what": "ratio Tokelau: 1989 / 2004"
+  },
+  {
+   "value": 1.05942,
+   "what": "ratio Tokelau: 2004 / 1989"
+  },
+  {
+   "value": 5.3,
+   "what": "difference Tokelau: 1989 vs 2009"
+  },
+  {
+   "value": 0.928668,
+   "what": "ratio Tokelau: 1989 / 2009"
+  },
+  {
+   "value": 1.076812,
+   "what": "ratio Tokelau: 2009 / 1989"
+  },
+  {
+   "value": 6.5,
+   "what": "difference Tokelau: 1989 vs 2014"
+  },
+  {
+   "value": 0.913907,
+   "what": "ratio Tokelau: 1989 / 2014"
+  },
+  {
+   "value": 1.094203,
+   "what": "ratio Tokelau: 2014 / 1989"
+  },
+  {
+   "value": 7.5,
+   "what": "difference Tokelau: 1989 vs 2019"
+  },
+  {
+   "value": 0.901961,
+   "what": "ratio Tokelau: 1989 / 2019"
+  },
+  {
+   "value": 1.108696,
+   "what": "ratio Tokelau: 2019 / 1989"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Tokelau: 1994 vs 1999"
+  },
+  {
+   "value": 0.984722,
+   "what": "ratio Tokelau: 1994 / 1999"
+  },
+  {
+   "value": 1.015515,
+   "what": "ratio Tokelau: 1999 / 1994"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Tokelau: 1994 vs 2004"
+  },
+  {
+   "value": 0.969904,
+   "what": "ratio Tokelau: 1994 / 2004"
+  },
+  {
+   "value": 1.03103,
+   "what": "ratio Tokelau: 2004 / 1994"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Tokelau: 1994 vs 2009"
+  },
+  {
+   "value": 0.95424,
+   "what": "ratio Tokelau: 1994 / 2009"
+  },
+  {
+   "value": 1.047955,
+   "what": "ratio Tokelau: 2009 / 1994"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Tokelau: 1994 vs 2014"
+  },
+  {
+   "value": 0.939073,
+   "what": "ratio Tokelau: 1994 / 2014"
+  },
+  {
+   "value": 1.06488,
+   "what": "ratio Tokelau: 2014 / 1994"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Tokelau: 1994 vs 2019"
+  },
+  {
+   "value": 0.926797,
+   "what": "ratio Tokelau: 1994 / 2019"
+  },
+  {
+   "value": 1.078984,
+   "what": "ratio Tokelau: 2019 / 1994"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Tokelau: 1999 vs 2004"
+  },
+  {
+   "value": 0.984952,
+   "what": "ratio Tokelau: 1999 / 2004"
+  },
+  {
+   "value": 1.015278,
+   "what": "ratio Tokelau: 2004 / 1999"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Tokelau: 1999 vs 2009"
+  },
+  {
+   "value": 0.969044,
+   "what": "ratio Tokelau: 1999 / 2009"
+  },
+  {
+   "value": 1.031944,
+   "what": "ratio Tokelau: 2009 / 1999"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Tokelau: 1999 vs 2014"
+  },
+  {
+   "value": 0.953642,
+   "what": "ratio Tokelau: 1999 / 2014"
+  },
+  {
+   "value": 1.048611,
+   "what": "ratio Tokelau: 2014 / 1999"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Tokelau: 1999 vs 2019"
+  },
+  {
+   "value": 0.941176,
+   "what": "ratio Tokelau: 1999 / 2019"
+  },
+  {
+   "value": 1.0625,
+   "what": "ratio Tokelau: 2019 / 1999"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Tokelau: 2004 vs 2009"
+  },
+  {
+   "value": 0.983849,
+   "what": "ratio Tokelau: 2004 / 2009"
+  },
+  {
+   "value": 1.016416,
+   "what": "ratio Tokelau: 2009 / 2004"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Tokelau: 2004 vs 2014"
+  },
+  {
+   "value": 0.968212,
+   "what": "ratio Tokelau: 2004 / 2014"
+  },
+  {
+   "value": 1.032832,
+   "what": "ratio Tokelau: 2014 / 2004"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Tokelau: 2004 vs 2019"
+  },
+  {
+   "value": 0.955556,
+   "what": "ratio Tokelau: 2004 / 2019"
+  },
+  {
+   "value": 1.046512,
+   "what": "ratio Tokelau: 2019 / 2004"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Tokelau: 2009 vs 2014"
+  },
+  {
+   "value": 0.984106,
+   "what": "ratio Tokelau: 2009 / 2014"
+  },
+  {
+   "value": 1.016151,
+   "what": "ratio Tokelau: 2014 / 2009"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Tokelau: 2009 vs 2019"
+  },
+  {
+   "value": 0.971242,
+   "what": "ratio Tokelau: 2009 / 2019"
+  },
+  {
+   "value": 1.02961,
+   "what": "ratio Tokelau: 2019 / 2009"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Tokelau: 2014 vs 2019"
+  },
+  {
+   "value": 0.986928,
+   "what": "ratio Tokelau: 2014 / 2019"
+  },
+  {
+   "value": 1.013245,
+   "what": "ratio Tokelau: 2019 / 2014"
+  },
+  {
+   "value": 17.1,
+   "what": "difference at 1974: Belarus vs Cyprus"
+  },
+  {
+   "value": 17.7,
+   "what": "difference at 1974: Belarus vs Mongolia"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at 1974: Belarus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 27.4,
+   "what": "difference at 1974: Belarus vs Somalia"
+  },
+  {
+   "value": 8.4,
+   "what": "difference at 1974: Belarus vs Tokelau"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 1974: Cyprus vs Mongolia"
+  },
+  {
+   "value": 14.6,
+   "what": "difference at 1974: Cyprus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 10.3,
+   "what": "difference at 1974: Cyprus vs Somalia"
+  },
+  {
+   "value": 8.7,
+   "what": "difference at 1974: Cyprus vs Tokelau"
+  },
+  {
+   "value": 15.2,
+   "what": "difference at 1974: Mongolia vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 9.7,
+   "what": "difference at 1974: Mongolia vs Somalia"
+  },
+  {
+   "value": 9.3,
+   "what": "difference at 1974: Mongolia vs Tokelau"
+  },
+  {
+   "value": 24.9,
+   "what": "difference at 1974: Saint Pierre and Miquelon vs Somalia"
+  },
+  {
+   "value": 5.9,
+   "what": "difference at 1974: Saint Pierre and Miquelon vs Tokelau"
+  },
+  {
+   "value": 19.0,
+   "what": "difference at 1974: Somalia vs Tokelau"
+  },
+  {
+   "value": 1.4,
+   "what": "difference at 1979: Belarus vs Cyprus"
+  },
+  {
+   "value": 15.7,
+   "what": "difference at 1979: Belarus vs Mongolia"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at 1979: Belarus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 23.4,
+   "what": "difference at 1979: Belarus vs Somalia"
+  },
+  {
+   "value": 6.1,
+   "what": "difference at 1979: Belarus vs Tokelau"
+  },
+  {
+   "value": 17.1,
+   "what": "difference at 1979: Cyprus vs Mongolia"
+  },
+  {
+   "value": 2.2,
+   "what": "difference at 1979: Cyprus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 24.8,
+   "what": "difference at 1979: Cyprus vs Somalia"
+  },
+  {
+   "value": 7.5,
+   "what": "difference at 1979: Cyprus vs Tokelau"
+  },
+  {
+   "value": 14.9,
+   "what": "difference at 1979: Mongolia vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 7.7,
+   "what": "difference at 1979: Mongolia vs Somalia"
+  },
+  {
+   "value": 9.6,
+   "what": "difference at 1979: Mongolia vs Tokelau"
+  },
+  {
+   "value": 22.6,
+   "what": "difference at 1979: Saint Pierre and Miquelon vs Somalia"
+  },
+  {
+   "value": 5.3,
+   "what": "difference at 1979: Saint Pierre and Miquelon vs Tokelau"
+  },
+  {
+   "value": 17.3,
+   "what": "difference at 1979: Somalia vs Tokelau"
+  },
+  {
+   "value": 3.2,
+   "what": "difference at 1984: Belarus vs Cyprus"
+  },
+  {
+   "value": 14.7,
+   "what": "difference at 1984: Belarus vs Mongolia"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 1984: Belarus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 22.4,
+   "what": "difference at 1984: Belarus vs Somalia"
+  },
+  {
+   "value": 3.9,
+   "what": "difference at 1984: Belarus vs Tokelau"
+  },
+  {
+   "value": 17.9,
+   "what": "difference at 1984: Cyprus vs Mongolia"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at 1984: Cyprus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 25.6,
+   "what": "difference at 1984: Cyprus vs Somalia"
+  },
+  {
+   "value": 7.1,
+   "what": "difference at 1984: Cyprus vs Tokelau"
+  },
+  {
+   "value": 15.4,
+   "what": "difference at 1984: Mongolia vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 7.7,
+   "what": "difference at 1984: Mongolia vs Somalia"
+  },
+  {
+   "value": 10.8,
+   "what": "difference at 1984: Mongolia vs Tokelau"
+  },
+  {
+   "value": 23.1,
+   "what": "difference at 1984: Saint Pierre and Miquelon vs Somalia"
+  },
+  {
+   "value": 4.6,
+   "what": "difference at 1984: Saint Pierre and Miquelon vs Tokelau"
+  },
+  {
+   "value": 18.5,
+   "what": "difference at 1984: Somalia vs Tokelau"
+  },
+  {
+   "value": 4.3,
+   "what": "difference at 1989: Belarus vs Cyprus"
+  },
+  {
+   "value": 13.4,
+   "what": "difference at 1989: Belarus vs Mongolia"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at 1989: Belarus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 24.9,
+   "what": "difference at 1989: Belarus vs Somalia"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at 1989: Belarus vs Tokelau"
+  },
+  {
+   "value": 17.7,
+   "what": "difference at 1989: Cyprus vs Mongolia"
+  },
+  {
+   "value": 2.8,
+   "what": "difference at 1989: Cyprus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 29.2,
+   "what": "difference at 1989: Cyprus vs Somalia"
+  },
+  {
+   "value": 6.8,
+   "what": "difference at 1989: Cyprus vs Tokelau"
+  },
+  {
+   "value": 14.9,
+   "what": "difference at 1989: Mongolia vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 11.5,
+   "what": "difference at 1989: Mongolia vs Somalia"
+  },
+  {
+   "value": 10.9,
+   "what": "difference at 1989: Mongolia vs Tokelau"
+  },
+  {
+   "value": 26.4,
+   "what": "difference at 1989: Saint Pierre and Miquelon vs Somalia"
+  },
+  {
+   "value": 4.0,
+   "what": "difference at 1989: Saint Pierre and Miquelon vs Tokelau"
+  },
+  {
+   "value": 22.4,
+   "what": "difference at 1989: Somalia vs Tokelau"
+  },
+  {
+   "value": 7.4,
+   "what": "difference at 1994: Belarus vs Cyprus"
+  },
+  {
+   "value": 8.1,
+   "what": "difference at 1994: Belarus vs Mongolia"
+  },
+  {
+   "value": 4.7,
+   "what": "difference at 1994: Belarus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 18.7,
+   "what": "difference at 1994: Belarus vs Somalia"
+  },
+  {
+   "value": 1.9,
+   "what": "difference at 1994: Belarus vs Tokelau"
+  },
+  {
+   "value": 15.5,
+   "what": "difference at 1994: Cyprus vs Mongolia"
+  },
+  {
+   "value": 2.7,
+   "what": "difference at 1994: Cyprus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 26.1,
+   "what": "difference at 1994: Cyprus vs Somalia"
+  },
+  {
+   "value": 5.5,
+   "what": "difference at 1994: Cyprus vs Tokelau"
+  },
+  {
+   "value": 12.8,
+   "what": "difference at 1994: Mongolia vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 10.6,
+   "what": "difference at 1994: Mongolia vs Somalia"
+  },
+  {
+   "value": 10.0,
+   "what": "difference at 1994: Mongolia vs Tokelau"
+  },
+  {
+   "value": 23.4,
+   "what": "difference at 1994: Saint Pierre and Miquelon vs Somalia"
+  },
+  {
+   "value": 2.8,
+   "what": "difference at 1994: Saint Pierre and Miquelon vs Tokelau"
+  },
+  {
+   "value": 20.6,
+   "what": "difference at 1994: Somalia vs Tokelau"
+  },
+  {
+   "value": 9.2,
+   "what": "difference at 1999: Belarus vs Cyprus"
+  },
+  {
+   "value": 5.6,
+   "what": "difference at 1999: Belarus vs Mongolia"
+  },
+  {
+   "value": 6.2,
+   "what": "difference at 1999: Belarus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 17.8,
+   "what": "difference at 1999: Belarus vs Somalia"
+  },
+  {
+   "value": 3.6,
+   "what": "difference at 1999: Belarus vs Tokelau"
+  },
+  {
+   "value": 14.8,
+   "what": "difference at 1999: Cyprus vs Mongolia"
+  },
+  {
+   "value": 3.0,
+   "what": "difference at 1999: Cyprus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 27.0,
+   "what": "difference at 1999: Cyprus vs Somalia"
+  },
+  {
+   "value": 5.6,
+   "what": "difference at 1999: Cyprus vs Tokelau"
+  },
+  {
+   "value": 11.8,
+   "what": "difference at 1999: Mongolia vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 12.2,
+   "what": "difference at 1999: Mongolia vs Somalia"
+  },
+  {
+   "value": 9.2,
+   "what": "difference at 1999: Mongolia vs Tokelau"
+  },
+  {
+   "value": 24.0,
+   "what": "difference at 1999: Saint Pierre and Miquelon vs Somalia"
+  },
+  {
+   "value": 2.6,
+   "what": "difference at 1999: Saint Pierre and Miquelon vs Tokelau"
+  },
+  {
+   "value": 21.4,
+   "what": "difference at 1999: Somalia vs Tokelau"
+  },
+  {
+   "value": 10.3,
+   "what": "difference at 2004: Belarus vs Cyprus"
+  },
+  {
+   "value": 4.4,
+   "what": "difference at 2004: Belarus vs Mongolia"
+  },
+  {
+   "value": 7.0,
+   "what": "difference at 2004: Belarus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 18.0,
+   "what": "difference at 2004: Belarus vs Somalia"
+  },
+  {
+   "value": 4.4,
+   "what": "difference at 2004: Belarus vs Tokelau"
+  },
+  {
+   "value": 14.7,
+   "what": "difference at 2004: Cyprus vs Mongolia"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 2004: Cyprus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 28.3,
+   "what": "difference at 2004: Cyprus vs Somalia"
+  },
+  {
+   "value": 5.9,
+   "what": "difference at 2004: Cyprus vs Tokelau"
+  },
+  {
+   "value": 11.4,
+   "what": "difference at 2004: Mongolia vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 13.6,
+   "what": "difference at 2004: Mongolia vs Somalia"
+  },
+  {
+   "value": 8.8,
+   "what": "difference at 2004: Mongolia vs Tokelau"
+  },
+  {
+   "value": 25.0,
+   "what": "difference at 2004: Saint Pierre and Miquelon vs Somalia"
+  },
+  {
+   "value": 2.6,
+   "what": "difference at 2004: Saint Pierre and Miquelon vs Tokelau"
+  },
+  {
+   "value": 22.4,
+   "what": "difference at 2004: Somalia vs Tokelau"
+  },
+  {
+   "value": 10.0,
+   "what": "difference at 2009: Belarus vs Cyprus"
+  },
+  {
+   "value": 3.2,
+   "what": "difference at 2009: Belarus vs Mongolia"
+  },
+  {
+   "value": 5.9,
+   "what": "difference at 2009: Belarus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 18.3,
+   "what": "difference at 2009: Belarus vs Somalia"
+  },
+  {
+   "value": 3.9,
+   "what": "difference at 2009: Belarus vs Tokelau"
+  },
+  {
+   "value": 13.2,
+   "what": "difference at 2009: Cyprus vs Mongolia"
+  },
+  {
+   "value": 4.1,
+   "what": "difference at 2009: Cyprus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 28.3,
+   "what": "difference at 2009: Cyprus vs Somalia"
+  },
+  {
+   "value": 6.1,
+   "what": "difference at 2009: Cyprus vs Tokelau"
+  },
+  {
+   "value": 9.1,
+   "what": "difference at 2009: Mongolia vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 15.1,
+   "what": "difference at 2009: Mongolia vs Somalia"
+  },
+  {
+   "value": 7.1,
+   "what": "difference at 2009: Mongolia vs Tokelau"
+  },
+  {
+   "value": 24.2,
+   "what": "difference at 2009: Saint Pierre and Miquelon vs Somalia"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at 2009: Saint Pierre and Miquelon vs Tokelau"
+  },
+  {
+   "value": 22.2,
+   "what": "difference at 2009: Somalia vs Tokelau"
+  },
+  {
+   "value": 8.1,
+   "what": "difference at 2014: Belarus vs Cyprus"
+  },
+  {
+   "value": 4.5,
+   "what": "difference at 2014: Belarus vs Mongolia"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 2014: Belarus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 18.8,
+   "what": "difference at 2014: Belarus vs Somalia"
+  },
+  {
+   "value": 2.3,
+   "what": "difference at 2014: Belarus vs Tokelau"
+  },
+  {
+   "value": 12.6,
+   "what": "difference at 2014: Cyprus vs Mongolia"
+  },
+  {
+   "value": 4.8,
+   "what": "difference at 2014: Cyprus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 26.9,
+   "what": "difference at 2014: Cyprus vs Somalia"
+  },
+  {
+   "value": 5.8,
+   "what": "difference at 2014: Cyprus vs Tokelau"
+  },
+  {
+   "value": 7.8,
+   "what": "difference at 2014: Mongolia vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 14.3,
+   "what": "difference at 2014: Mongolia vs Somalia"
+  },
+  {
+   "value": 6.8,
+   "what": "difference at 2014: Mongolia vs Tokelau"
+  },
+  {
+   "value": 22.1,
+   "what": "difference at 2014: Saint Pierre and Miquelon vs Somalia"
+  },
+  {
+   "value": 1.0,
+   "what": "difference at 2014: Saint Pierre and Miquelon vs Tokelau"
+  },
+  {
+   "value": 21.1,
+   "what": "difference at 2014: Somalia vs Tokelau"
+  },
+  {
+   "value": 7.2,
+   "what": "difference at 2019: Belarus vs Cyprus"
+  },
+  {
+   "value": 3.6,
+   "what": "difference at 2019: Belarus vs Mongolia"
+  },
+  {
+   "value": 2.3,
+   "what": "difference at 2019: Belarus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 17.1,
+   "what": "difference at 2019: Belarus vs Somalia"
+  },
+  {
+   "value": 2.2,
+   "what": "difference at 2019: Belarus vs Tokelau"
+  },
+  {
+   "value": 10.8,
+   "what": "difference at 2019: Cyprus vs Mongolia"
+  },
+  {
+   "value": 4.9,
+   "what": "difference at 2019: Cyprus vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 24.3,
+   "what": "difference at 2019: Cyprus vs Somalia"
+  },
+  {
+   "value": 5.0,
+   "what": "difference at 2019: Cyprus vs Tokelau"
+  },
+  {
+   "value": 5.9,
+   "what": "difference at 2019: Mongolia vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 13.5,
+   "what": "difference at 2019: Mongolia vs Somalia"
+  },
+  {
+   "value": 5.8,
+   "what": "difference at 2019: Mongolia vs Tokelau"
+  },
+  {
+   "value": 19.4,
+   "what": "difference at 2019: Saint Pierre and Miquelon vs Somalia"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2019: Saint Pierre and Miquelon vs Tokelau"
+  },
+  {
+   "value": 19.3,
+   "what": "difference at 2019: Somalia vs Tokelau"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1974",
+   "1979",
+   "1984",
+   "1989",
+   "1994",
+   "1999",
+   "2004",
+   "2009",
+   "2014",
+   "2019"
+  ],
+  "series": [
+   "Belarus",
+   "Cyprus",
+   "Mongolia",
+   "Saint Pierre and Miquelon",
+   "Somalia",
+   "Tokelau"
+  ]
+ }
+}

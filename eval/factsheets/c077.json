@@ -1,0 +1,677 @@
+{
+ "id": "c077",
+ "type": "line",
+ "complexity": "1",
+ "unit": "tonnes",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "CO2 emissions per person, Yemen, 2002-2014",
+ "x_label": "Year",
+ "y_label": "CO2 emissions per person (tonnes)",
+ "values": [
+  {
+   "x": "2002",
+   "series": "Yemen",
+   "value": 0.8
+  },
+  {
+   "x": "2004",
+   "series": "Yemen",
+   "value": 0.9
+  },
+  {
+   "x": "2006",
+   "series": "Yemen",
+   "value": 1.0
+  },
+  {
+   "x": "2008",
+   "series": "Yemen",
+   "value": 1.0
+  },
+  {
+   "x": "2010",
+   "series": "Yemen",
+   "value": 1.0
+  },
+  {
+   "x": "2012",
+   "series": "Yemen",
+   "value": 0.7
+  },
+  {
+   "x": "2014",
+   "series": "Yemen",
+   "value": 0.9
+  }
+ ],
+ "series": {
+  "Yemen": {
+   "first": {
+    "at": "2002",
+    "value": 0.8
+   },
+   "last": {
+    "at": "2014",
+    "value": 0.9
+   },
+   "change": 0.09999999999999998,
+   "direction": "up",
+   "pct_change": 12.499999999999996,
+   "max": {
+    "at": "2006",
+    "value": 1.0
+   },
+   "min": {
+    "at": "2012",
+    "value": 0.7
+   },
+   "mean": 0.9,
+   "largest_step": {
+    "from": "2010",
+    "to": "2012",
+    "change": -0.30000000000000004
+   },
+   "steps": [
+    {
+     "from": "2002",
+     "to": "2004",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "2004",
+     "to": "2006",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2008",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2008",
+     "to": "2010",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2010",
+     "to": "2012",
+     "change": -0.30000000000000004,
+     "direction": "down"
+    },
+    {
+     "from": "2012",
+     "to": "2014",
+     "change": 0.20000000000000007,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "2002": {
+   "max": {
+    "series": "Yemen",
+    "value": 0.8
+   },
+   "min": {
+    "series": "Yemen",
+    "value": 0.8
+   }
+  },
+  "2004": {
+   "max": {
+    "series": "Yemen",
+    "value": 0.9
+   },
+   "min": {
+    "series": "Yemen",
+    "value": 0.9
+   }
+  },
+  "2006": {
+   "max": {
+    "series": "Yemen",
+    "value": 1.0
+   },
+   "min": {
+    "series": "Yemen",
+    "value": 1.0
+   }
+  },
+  "2008": {
+   "max": {
+    "series": "Yemen",
+    "value": 1.0
+   },
+   "min": {
+    "series": "Yemen",
+    "value": 1.0
+   }
+  },
+  "2010": {
+   "max": {
+    "series": "Yemen",
+    "value": 1.0
+   },
+   "min": {
+    "series": "Yemen",
+    "value": 1.0
+   }
+  },
+  "2012": {
+   "max": {
+    "series": "Yemen",
+    "value": 0.7
+   },
+   "min": {
+    "series": "Yemen",
+    "value": 0.7
+   }
+  },
+  "2014": {
+   "max": {
+    "series": "Yemen",
+    "value": 0.9
+   },
+   "min": {
+    "series": "Yemen",
+    "value": 0.9
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2010",
+   "series": "Yemen",
+   "value": 1.0
+  },
+  "min": {
+   "x": "2012",
+   "series": "Yemen",
+   "value": 0.7
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.8,
+   "what": "value Yemen at 2002"
+  },
+  {
+   "value": 0.9,
+   "what": "value Yemen at 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "value Yemen at 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "value Yemen at 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "value Yemen at 2010"
+  },
+  {
+   "value": 0.7,
+   "what": "value Yemen at 2012"
+  },
+  {
+   "value": 0.9,
+   "what": "value Yemen at 2014"
+  },
+  {
+   "value": 0.1,
+   "what": "change Yemen 2002 to 2014"
+  },
+  {
+   "value": 0.9,
+   "what": "mean Yemen"
+  },
+  {
+   "value": 12.5,
+   "what": "percent change Yemen"
+  },
+  {
+   "value": 0.1,
+   "what": "change Yemen 2002 to 2004"
+  },
+  {
+   "value": 12.5,
+   "what": "percent change Yemen 2002 to 2004"
+  },
+  {
+   "value": 0.2,
+   "what": "change Yemen 2002 to 2006"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Yemen 2002 to 2006"
+  },
+  {
+   "value": 0.2,
+   "what": "change Yemen 2002 to 2008"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Yemen 2002 to 2008"
+  },
+  {
+   "value": 0.2,
+   "what": "change Yemen 2002 to 2010"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Yemen 2002 to 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "change Yemen 2002 to 2012"
+  },
+  {
+   "value": 12.5,
+   "what": "percent change Yemen 2002 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change Yemen 2002 to 2014"
+  },
+  {
+   "value": 12.5,
+   "what": "percent change Yemen 2002 to 2014"
+  },
+  {
+   "value": 0.1,
+   "what": "change Yemen 2004 to 2006"
+  },
+  {
+   "value": 11.111111,
+   "what": "percent change Yemen 2004 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Yemen 2004 to 2008"
+  },
+  {
+   "value": 11.111111,
+   "what": "percent change Yemen 2004 to 2008"
+  },
+  {
+   "value": 0.1,
+   "what": "change Yemen 2004 to 2010"
+  },
+  {
+   "value": 11.111111,
+   "what": "percent change Yemen 2004 to 2010"
+  },
+  {
+   "value": 0.2,
+   "what": "change Yemen 2004 to 2012"
+  },
+  {
+   "value": 22.222222,
+   "what": "percent change Yemen 2004 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Yemen 2004 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Yemen 2004 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Yemen 2006 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Yemen 2006 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Yemen 2006 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Yemen 2006 to 2010"
+  },
+  {
+   "value": 0.3,
+   "what": "change Yemen 2006 to 2012"
+  },
+  {
+   "value": 30.0,
+   "what": "percent change Yemen 2006 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change Yemen 2006 to 2014"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Yemen 2006 to 2014"
+  },
+  {
+   "value": 0.0,
+   "what": "change Yemen 2008 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Yemen 2008 to 2010"
+  },
+  {
+   "value": 0.3,
+   "what": "change Yemen 2008 to 2012"
+  },
+  {
+   "value": 30.0,
+   "what": "percent change Yemen 2008 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change Yemen 2008 to 2014"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Yemen 2008 to 2014"
+  },
+  {
+   "value": 0.3,
+   "what": "change Yemen 2010 to 2012"
+  },
+  {
+   "value": 30.0,
+   "what": "percent change Yemen 2010 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change Yemen 2010 to 2014"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Yemen 2010 to 2014"
+  },
+  {
+   "value": 0.2,
+   "what": "change Yemen 2012 to 2014"
+  },
+  {
+   "value": 28.571429,
+   "what": "percent change Yemen 2012 to 2014"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Yemen: 2002 vs 2004"
+  },
+  {
+   "value": 0.888889,
+   "what": "ratio Yemen: 2002 / 2004"
+  },
+  {
+   "value": 1.125,
+   "what": "ratio Yemen: 2004 / 2002"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Yemen: 2002 vs 2006"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Yemen: 2002 / 2006"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Yemen: 2006 / 2002"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Yemen: 2002 vs 2008"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Yemen: 2002 / 2008"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Yemen: 2008 / 2002"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Yemen: 2002 vs 2010"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Yemen: 2002 / 2010"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Yemen: 2010 / 2002"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Yemen: 2002 vs 2012"
+  },
+  {
+   "value": 1.142857,
+   "what": "ratio Yemen: 2002 / 2012"
+  },
+  {
+   "value": 0.875,
+   "what": "ratio Yemen: 2012 / 2002"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Yemen: 2002 vs 2014"
+  },
+  {
+   "value": 0.888889,
+   "what": "ratio Yemen: 2002 / 2014"
+  },
+  {
+   "value": 1.125,
+   "what": "ratio Yemen: 2014 / 2002"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Yemen: 2004 vs 2006"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Yemen: 2004 / 2006"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Yemen: 2006 / 2004"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Yemen: 2004 vs 2008"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Yemen: 2004 / 2008"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Yemen: 2008 / 2004"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Yemen: 2004 vs 2010"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Yemen: 2004 / 2010"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Yemen: 2010 / 2004"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Yemen: 2004 vs 2012"
+  },
+  {
+   "value": 1.285714,
+   "what": "ratio Yemen: 2004 / 2012"
+  },
+  {
+   "value": 0.777778,
+   "what": "ratio Yemen: 2012 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Yemen: 2004 vs 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Yemen: 2004 / 2014"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Yemen: 2014 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Yemen: 2006 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Yemen: 2006 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Yemen: 2008 / 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Yemen: 2006 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Yemen: 2006 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Yemen: 2010 / 2006"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Yemen: 2006 vs 2012"
+  },
+  {
+   "value": 1.428571,
+   "what": "ratio Yemen: 2006 / 2012"
+  },
+  {
+   "value": 0.7,
+   "what": "ratio Yemen: 2012 / 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Yemen: 2006 vs 2014"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Yemen: 2006 / 2014"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Yemen: 2014 / 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Yemen: 2008 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Yemen: 2008 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Yemen: 2010 / 2008"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Yemen: 2008 vs 2012"
+  },
+  {
+   "value": 1.428571,
+   "what": "ratio Yemen: 2008 / 2012"
+  },
+  {
+   "value": 0.7,
+   "what": "ratio Yemen: 2012 / 2008"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Yemen: 2008 vs 2014"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Yemen: 2008 / 2014"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Yemen: 2014 / 2008"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Yemen: 2010 vs 2012"
+  },
+  {
+   "value": 1.428571,
+   "what": "ratio Yemen: 2010 / 2012"
+  },
+  {
+   "value": 0.7,
+   "what": "ratio Yemen: 2012 / 2010"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Yemen: 2010 vs 2014"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Yemen: 2010 / 2014"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Yemen: 2014 / 2010"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Yemen: 2012 vs 2014"
+  },
+  {
+   "value": 0.777778,
+   "what": "ratio Yemen: 2012 / 2014"
+  },
+  {
+   "value": 1.285714,
+   "what": "ratio Yemen: 2014 / 2012"
+  }
+ ],
+ "entities": {
+  "x": [
+   "2002",
+   "2004",
+   "2006",
+   "2008",
+   "2010",
+   "2012",
+   "2014"
+  ],
+  "series": [
+   "Yemen"
+  ]
+ }
+}

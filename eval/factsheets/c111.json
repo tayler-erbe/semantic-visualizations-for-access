@@ -1,0 +1,1953 @@
+{
+ "id": "c111",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "births per woman",
+ "decimals": 2,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Children born per woman, 4 countries, 1986-2011",
+ "x_label": "Year",
+ "y_label": "Children born per woman (births per woman)",
+ "values": [
+  {
+   "x": "1986",
+   "series": "Finland",
+   "value": 1.6
+  },
+  {
+   "x": "1991",
+   "series": "Finland",
+   "value": 1.79
+  },
+  {
+   "x": "1996",
+   "series": "Finland",
+   "value": 1.77
+  },
+  {
+   "x": "2001",
+   "series": "Finland",
+   "value": 1.72
+  },
+  {
+   "x": "2006",
+   "series": "Finland",
+   "value": 1.83
+  },
+  {
+   "x": "2011",
+   "series": "Finland",
+   "value": 1.83
+  },
+  {
+   "x": "1986",
+   "series": "Honduras",
+   "value": 5.7
+  },
+  {
+   "x": "1991",
+   "series": "Honduras",
+   "value": 5.19
+  },
+  {
+   "x": "1996",
+   "series": "Honduras",
+   "value": 4.71
+  },
+  {
+   "x": "2001",
+   "series": "Honduras",
+   "value": 4.15
+  },
+  {
+   "x": "2006",
+   "series": "Honduras",
+   "value": 3.45
+  },
+  {
+   "x": "2011",
+   "series": "Honduras",
+   "value": 3.0
+  },
+  {
+   "x": "1986",
+   "series": "Seychelles",
+   "value": 3.07
+  },
+  {
+   "x": "1991",
+   "series": "Seychelles",
+   "value": 2.69
+  },
+  {
+   "x": "1996",
+   "series": "Seychelles",
+   "value": 2.31
+  },
+  {
+   "x": "2001",
+   "series": "Seychelles",
+   "value": 1.98
+  },
+  {
+   "x": "2006",
+   "series": "Seychelles",
+   "value": 2.1
+  },
+  {
+   "x": "2011",
+   "series": "Seychelles",
+   "value": 2.37
+  },
+  {
+   "x": "1986",
+   "series": "United Kingdom",
+   "value": 1.78
+  },
+  {
+   "x": "1991",
+   "series": "United Kingdom",
+   "value": 1.82
+  },
+  {
+   "x": "1996",
+   "series": "United Kingdom",
+   "value": 1.72
+  },
+  {
+   "x": "2001",
+   "series": "United Kingdom",
+   "value": 1.62
+  },
+  {
+   "x": "2006",
+   "series": "United Kingdom",
+   "value": 1.81
+  },
+  {
+   "x": "2011",
+   "series": "United Kingdom",
+   "value": 1.91
+  }
+ ],
+ "series": {
+  "Finland": {
+   "first": {
+    "at": "1986",
+    "value": 1.6
+   },
+   "last": {
+    "at": "2011",
+    "value": 1.83
+   },
+   "change": 0.22999999999999998,
+   "direction": "up",
+   "pct_change": 14.374999999999998,
+   "max": {
+    "at": "2006",
+    "value": 1.83
+   },
+   "min": {
+    "at": "1986",
+    "value": 1.6
+   },
+   "mean": 1.7566666666666668,
+   "largest_step": {
+    "from": "1986",
+    "to": "1991",
+    "change": 0.18999999999999995
+   },
+   "steps": [
+    {
+     "from": "1986",
+     "to": "1991",
+     "change": 0.18999999999999995,
+     "direction": "up"
+    },
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": -0.020000000000000018,
+     "direction": "down"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": -0.050000000000000044,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.1100000000000001,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Honduras": {
+   "first": {
+    "at": "1986",
+    "value": 5.7
+   },
+   "last": {
+    "at": "2011",
+    "value": 3.0
+   },
+   "change": -2.7,
+   "direction": "down",
+   "pct_change": -47.36842105263158,
+   "max": {
+    "at": "1986",
+    "value": 5.7
+   },
+   "min": {
+    "at": "2011",
+    "value": 3.0
+   },
+   "mean": 4.366666666666667,
+   "largest_step": {
+    "from": "2001",
+    "to": "2006",
+    "change": -0.7000000000000002
+   },
+   "steps": [
+    {
+     "from": "1986",
+     "to": "1991",
+     "change": -0.5099999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": -0.4800000000000004,
+     "direction": "down"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": -0.5599999999999996,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": -0.7000000000000002,
+     "direction": "down"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": -0.4500000000000002,
+     "direction": "down"
+    }
+   ]
+  },
+  "Seychelles": {
+   "first": {
+    "at": "1986",
+    "value": 3.07
+   },
+   "last": {
+    "at": "2011",
+    "value": 2.37
+   },
+   "change": -0.6999999999999997,
+   "direction": "down",
+   "pct_change": -22.801302931596084,
+   "max": {
+    "at": "1986",
+    "value": 3.07
+   },
+   "min": {
+    "at": "2001",
+    "value": 1.98
+   },
+   "mean": 2.42,
+   "largest_step": {
+    "from": "1986",
+    "to": "1991",
+    "change": -0.3799999999999999
+   },
+   "steps": [
+    {
+     "from": "1986",
+     "to": "1991",
+     "change": -0.3799999999999999,
+     "direction": "down"
+    },
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": -0.3799999999999999,
+     "direction": "down"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": -0.33000000000000007,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.1200000000000001,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 0.27,
+     "direction": "up"
+    }
+   ]
+  },
+  "United Kingdom": {
+   "first": {
+    "at": "1986",
+    "value": 1.78
+   },
+   "last": {
+    "at": "2011",
+    "value": 1.91
+   },
+   "change": 0.1299999999999999,
+   "direction": "up",
+   "pct_change": 7.303370786516848,
+   "max": {
+    "at": "2011",
+    "value": 1.91
+   },
+   "min": {
+    "at": "2001",
+    "value": 1.62
+   },
+   "mean": 1.7766666666666666,
+   "largest_step": {
+    "from": "2001",
+    "to": "2006",
+    "change": 0.18999999999999995
+   },
+   "steps": [
+    {
+     "from": "1986",
+     "to": "1991",
+     "change": 0.040000000000000036,
+     "direction": "up"
+    },
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": -0.10000000000000009,
+     "direction": "down"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": -0.09999999999999987,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.18999999999999995,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 0.09999999999999987,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1986": {
+   "max": {
+    "series": "Honduras",
+    "value": 5.7
+   },
+   "min": {
+    "series": "Finland",
+    "value": 1.6
+   }
+  },
+  "1991": {
+   "max": {
+    "series": "Honduras",
+    "value": 5.19
+   },
+   "min": {
+    "series": "Finland",
+    "value": 1.79
+   }
+  },
+  "1996": {
+   "max": {
+    "series": "Honduras",
+    "value": 4.71
+   },
+   "min": {
+    "series": "United Kingdom",
+    "value": 1.72
+   }
+  },
+  "2001": {
+   "max": {
+    "series": "Honduras",
+    "value": 4.15
+   },
+   "min": {
+    "series": "United Kingdom",
+    "value": 1.62
+   }
+  },
+  "2006": {
+   "max": {
+    "series": "Honduras",
+    "value": 3.45
+   },
+   "min": {
+    "series": "United Kingdom",
+    "value": 1.81
+   }
+  },
+  "2011": {
+   "max": {
+    "series": "Honduras",
+    "value": 3.0
+   },
+   "min": {
+    "series": "Finland",
+    "value": 1.83
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1986",
+   "series": "Honduras",
+   "value": 5.7
+  },
+  "min": {
+   "x": "1986",
+   "series": "Finland",
+   "value": 1.6
+  }
+ },
+ "numbers": [
+  {
+   "value": 1.6,
+   "what": "value Finland at 1986"
+  },
+  {
+   "value": 1.79,
+   "what": "value Finland at 1991"
+  },
+  {
+   "value": 1.77,
+   "what": "value Finland at 1996"
+  },
+  {
+   "value": 1.72,
+   "what": "value Finland at 2001"
+  },
+  {
+   "value": 1.83,
+   "what": "value Finland at 2006"
+  },
+  {
+   "value": 1.83,
+   "what": "value Finland at 2011"
+  },
+  {
+   "value": 5.7,
+   "what": "value Honduras at 1986"
+  },
+  {
+   "value": 5.19,
+   "what": "value Honduras at 1991"
+  },
+  {
+   "value": 4.71,
+   "what": "value Honduras at 1996"
+  },
+  {
+   "value": 4.15,
+   "what": "value Honduras at 2001"
+  },
+  {
+   "value": 3.45,
+   "what": "value Honduras at 2006"
+  },
+  {
+   "value": 3.0,
+   "what": "value Honduras at 2011"
+  },
+  {
+   "value": 3.07,
+   "what": "value Seychelles at 1986"
+  },
+  {
+   "value": 2.69,
+   "what": "value Seychelles at 1991"
+  },
+  {
+   "value": 2.31,
+   "what": "value Seychelles at 1996"
+  },
+  {
+   "value": 1.98,
+   "what": "value Seychelles at 2001"
+  },
+  {
+   "value": 2.1,
+   "what": "value Seychelles at 2006"
+  },
+  {
+   "value": 2.37,
+   "what": "value Seychelles at 2011"
+  },
+  {
+   "value": 1.78,
+   "what": "value United Kingdom at 1986"
+  },
+  {
+   "value": 1.82,
+   "what": "value United Kingdom at 1991"
+  },
+  {
+   "value": 1.72,
+   "what": "value United Kingdom at 1996"
+  },
+  {
+   "value": 1.62,
+   "what": "value United Kingdom at 2001"
+  },
+  {
+   "value": 1.81,
+   "what": "value United Kingdom at 2006"
+  },
+  {
+   "value": 1.91,
+   "what": "value United Kingdom at 2011"
+  },
+  {
+   "value": 0.23,
+   "what": "change Finland 1986 to 2011"
+  },
+  {
+   "value": 1.756667,
+   "what": "mean Finland"
+  },
+  {
+   "value": 14.375,
+   "what": "percent change Finland"
+  },
+  {
+   "value": 0.19,
+   "what": "change Finland 1986 to 1991"
+  },
+  {
+   "value": 11.875,
+   "what": "percent change Finland 1986 to 1991"
+  },
+  {
+   "value": 0.17,
+   "what": "change Finland 1986 to 1996"
+  },
+  {
+   "value": 10.625,
+   "what": "percent change Finland 1986 to 1996"
+  },
+  {
+   "value": 0.12,
+   "what": "change Finland 1986 to 2001"
+  },
+  {
+   "value": 7.5,
+   "what": "percent change Finland 1986 to 2001"
+  },
+  {
+   "value": 0.23,
+   "what": "change Finland 1986 to 2006"
+  },
+  {
+   "value": 14.375,
+   "what": "percent change Finland 1986 to 2006"
+  },
+  {
+   "value": 0.23,
+   "what": "change Finland 1986 to 2011"
+  },
+  {
+   "value": 14.375,
+   "what": "percent change Finland 1986 to 2011"
+  },
+  {
+   "value": 0.02,
+   "what": "change Finland 1991 to 1996"
+  },
+  {
+   "value": 1.117318,
+   "what": "percent change Finland 1991 to 1996"
+  },
+  {
+   "value": 0.07,
+   "what": "change Finland 1991 to 2001"
+  },
+  {
+   "value": 3.910615,
+   "what": "percent change Finland 1991 to 2001"
+  },
+  {
+   "value": 0.04,
+   "what": "change Finland 1991 to 2006"
+  },
+  {
+   "value": 2.234637,
+   "what": "percent change Finland 1991 to 2006"
+  },
+  {
+   "value": 0.04,
+   "what": "change Finland 1991 to 2011"
+  },
+  {
+   "value": 2.234637,
+   "what": "percent change Finland 1991 to 2011"
+  },
+  {
+   "value": 0.05,
+   "what": "change Finland 1996 to 2001"
+  },
+  {
+   "value": 2.824859,
+   "what": "percent change Finland 1996 to 2001"
+  },
+  {
+   "value": 0.06,
+   "what": "change Finland 1996 to 2006"
+  },
+  {
+   "value": 3.389831,
+   "what": "percent change Finland 1996 to 2006"
+  },
+  {
+   "value": 0.06,
+   "what": "change Finland 1996 to 2011"
+  },
+  {
+   "value": 3.389831,
+   "what": "percent change Finland 1996 to 2011"
+  },
+  {
+   "value": 0.11,
+   "what": "change Finland 2001 to 2006"
+  },
+  {
+   "value": 6.395349,
+   "what": "percent change Finland 2001 to 2006"
+  },
+  {
+   "value": 0.11,
+   "what": "change Finland 2001 to 2011"
+  },
+  {
+   "value": 6.395349,
+   "what": "percent change Finland 2001 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Finland 2006 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Finland 2006 to 2011"
+  },
+  {
+   "value": 2.7,
+   "what": "change Honduras 1986 to 2011"
+  },
+  {
+   "value": 4.366667,
+   "what": "mean Honduras"
+  },
+  {
+   "value": 47.368421,
+   "what": "percent change Honduras"
+  },
+  {
+   "value": 0.51,
+   "what": "change Honduras 1986 to 1991"
+  },
+  {
+   "value": 8.947368,
+   "what": "percent change Honduras 1986 to 1991"
+  },
+  {
+   "value": 0.99,
+   "what": "change Honduras 1986 to 1996"
+  },
+  {
+   "value": 17.368421,
+   "what": "percent change Honduras 1986 to 1996"
+  },
+  {
+   "value": 1.55,
+   "what": "change Honduras 1986 to 2001"
+  },
+  {
+   "value": 27.192982,
+   "what": "percent change Honduras 1986 to 2001"
+  },
+  {
+   "value": 2.25,
+   "what": "change Honduras 1986 to 2006"
+  },
+  {
+   "value": 39.473684,
+   "what": "percent change Honduras 1986 to 2006"
+  },
+  {
+   "value": 2.7,
+   "what": "change Honduras 1986 to 2011"
+  },
+  {
+   "value": 47.368421,
+   "what": "percent change Honduras 1986 to 2011"
+  },
+  {
+   "value": 0.48,
+   "what": "change Honduras 1991 to 1996"
+  },
+  {
+   "value": 9.248555,
+   "what": "percent change Honduras 1991 to 1996"
+  },
+  {
+   "value": 1.04,
+   "what": "change Honduras 1991 to 2001"
+  },
+  {
+   "value": 20.038536,
+   "what": "percent change Honduras 1991 to 2001"
+  },
+  {
+   "value": 1.74,
+   "what": "change Honduras 1991 to 2006"
+  },
+  {
+   "value": 33.526012,
+   "what": "percent change Honduras 1991 to 2006"
+  },
+  {
+   "value": 2.19,
+   "what": "change Honduras 1991 to 2011"
+  },
+  {
+   "value": 42.196532,
+   "what": "percent change Honduras 1991 to 2011"
+  },
+  {
+   "value": 0.56,
+   "what": "change Honduras 1996 to 2001"
+  },
+  {
+   "value": 11.889597,
+   "what": "percent change Honduras 1996 to 2001"
+  },
+  {
+   "value": 1.26,
+   "what": "change Honduras 1996 to 2006"
+  },
+  {
+   "value": 26.751592,
+   "what": "percent change Honduras 1996 to 2006"
+  },
+  {
+   "value": 1.71,
+   "what": "change Honduras 1996 to 2011"
+  },
+  {
+   "value": 36.305732,
+   "what": "percent change Honduras 1996 to 2011"
+  },
+  {
+   "value": 0.7,
+   "what": "change Honduras 2001 to 2006"
+  },
+  {
+   "value": 16.86747,
+   "what": "percent change Honduras 2001 to 2006"
+  },
+  {
+   "value": 1.15,
+   "what": "change Honduras 2001 to 2011"
+  },
+  {
+   "value": 27.710843,
+   "what": "percent change Honduras 2001 to 2011"
+  },
+  {
+   "value": 0.45,
+   "what": "change Honduras 2006 to 2011"
+  },
+  {
+   "value": 13.043478,
+   "what": "percent change Honduras 2006 to 2011"
+  },
+  {
+   "value": 0.7,
+   "what": "change Seychelles 1986 to 2011"
+  },
+  {
+   "value": 2.42,
+   "what": "mean Seychelles"
+  },
+  {
+   "value": 22.801303,
+   "what": "percent change Seychelles"
+  },
+  {
+   "value": 0.38,
+   "what": "change Seychelles 1986 to 1991"
+  },
+  {
+   "value": 12.37785,
+   "what": "percent change Seychelles 1986 to 1991"
+  },
+  {
+   "value": 0.76,
+   "what": "change Seychelles 1986 to 1996"
+  },
+  {
+   "value": 24.7557,
+   "what": "percent change Seychelles 1986 to 1996"
+  },
+  {
+   "value": 1.09,
+   "what": "change Seychelles 1986 to 2001"
+  },
+  {
+   "value": 35.504886,
+   "what": "percent change Seychelles 1986 to 2001"
+  },
+  {
+   "value": 0.97,
+   "what": "change Seychelles 1986 to 2006"
+  },
+  {
+   "value": 31.596091,
+   "what": "percent change Seychelles 1986 to 2006"
+  },
+  {
+   "value": 0.7,
+   "what": "change Seychelles 1986 to 2011"
+  },
+  {
+   "value": 22.801303,
+   "what": "percent change Seychelles 1986 to 2011"
+  },
+  {
+   "value": 0.38,
+   "what": "change Seychelles 1991 to 1996"
+  },
+  {
+   "value": 14.126394,
+   "what": "percent change Seychelles 1991 to 1996"
+  },
+  {
+   "value": 0.71,
+   "what": "change Seychelles 1991 to 2001"
+  },
+  {
+   "value": 26.394052,
+   "what": "percent change Seychelles 1991 to 2001"
+  },
+  {
+   "value": 0.59,
+   "what": "change Seychelles 1991 to 2006"
+  },
+  {
+   "value": 21.933086,
+   "what": "percent change Seychelles 1991 to 2006"
+  },
+  {
+   "value": 0.32,
+   "what": "change Seychelles 1991 to 2011"
+  },
+  {
+   "value": 11.895911,
+   "what": "percent change Seychelles 1991 to 2011"
+  },
+  {
+   "value": 0.33,
+   "what": "change Seychelles 1996 to 2001"
+  },
+  {
+   "value": 14.285714,
+   "what": "percent change Seychelles 1996 to 2001"
+  },
+  {
+   "value": 0.21,
+   "what": "change Seychelles 1996 to 2006"
+  },
+  {
+   "value": 9.090909,
+   "what": "percent change Seychelles 1996 to 2006"
+  },
+  {
+   "value": 0.06,
+   "what": "change Seychelles 1996 to 2011"
+  },
+  {
+   "value": 2.597403,
+   "what": "percent change Seychelles 1996 to 2011"
+  },
+  {
+   "value": 0.12,
+   "what": "change Seychelles 2001 to 2006"
+  },
+  {
+   "value": 6.060606,
+   "what": "percent change Seychelles 2001 to 2006"
+  },
+  {
+   "value": 0.39,
+   "what": "change Seychelles 2001 to 2011"
+  },
+  {
+   "value": 19.69697,
+   "what": "percent change Seychelles 2001 to 2011"
+  },
+  {
+   "value": 0.27,
+   "what": "change Seychelles 2006 to 2011"
+  },
+  {
+   "value": 12.857143,
+   "what": "percent change Seychelles 2006 to 2011"
+  },
+  {
+   "value": 0.13,
+   "what": "change United Kingdom 1986 to 2011"
+  },
+  {
+   "value": 1.776667,
+   "what": "mean United Kingdom"
+  },
+  {
+   "value": 7.303371,
+   "what": "percent change United Kingdom"
+  },
+  {
+   "value": 0.04,
+   "what": "change United Kingdom 1986 to 1991"
+  },
+  {
+   "value": 2.247191,
+   "what": "percent change United Kingdom 1986 to 1991"
+  },
+  {
+   "value": 0.06,
+   "what": "change United Kingdom 1986 to 1996"
+  },
+  {
+   "value": 3.370787,
+   "what": "percent change United Kingdom 1986 to 1996"
+  },
+  {
+   "value": 0.16,
+   "what": "change United Kingdom 1986 to 2001"
+  },
+  {
+   "value": 8.988764,
+   "what": "percent change United Kingdom 1986 to 2001"
+  },
+  {
+   "value": 0.03,
+   "what": "change United Kingdom 1986 to 2006"
+  },
+  {
+   "value": 1.685393,
+   "what": "percent change United Kingdom 1986 to 2006"
+  },
+  {
+   "value": 0.13,
+   "what": "change United Kingdom 1986 to 2011"
+  },
+  {
+   "value": 7.303371,
+   "what": "percent change United Kingdom 1986 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change United Kingdom 1991 to 1996"
+  },
+  {
+   "value": 5.494505,
+   "what": "percent change United Kingdom 1991 to 1996"
+  },
+  {
+   "value": 0.2,
+   "what": "change United Kingdom 1991 to 2001"
+  },
+  {
+   "value": 10.989011,
+   "what": "percent change United Kingdom 1991 to 2001"
+  },
+  {
+   "value": 0.01,
+   "what": "change United Kingdom 1991 to 2006"
+  },
+  {
+   "value": 0.549451,
+   "what": "percent change United Kingdom 1991 to 2006"
+  },
+  {
+   "value": 0.09,
+   "what": "change United Kingdom 1991 to 2011"
+  },
+  {
+   "value": 4.945055,
+   "what": "percent change United Kingdom 1991 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change United Kingdom 1996 to 2001"
+  },
+  {
+   "value": 5.813953,
+   "what": "percent change United Kingdom 1996 to 2001"
+  },
+  {
+   "value": 0.09,
+   "what": "change United Kingdom 1996 to 2006"
+  },
+  {
+   "value": 5.232558,
+   "what": "percent change United Kingdom 1996 to 2006"
+  },
+  {
+   "value": 0.19,
+   "what": "change United Kingdom 1996 to 2011"
+  },
+  {
+   "value": 11.046512,
+   "what": "percent change United Kingdom 1996 to 2011"
+  },
+  {
+   "value": 0.19,
+   "what": "change United Kingdom 2001 to 2006"
+  },
+  {
+   "value": 11.728395,
+   "what": "percent change United Kingdom 2001 to 2006"
+  },
+  {
+   "value": 0.29,
+   "what": "change United Kingdom 2001 to 2011"
+  },
+  {
+   "value": 17.901235,
+   "what": "percent change United Kingdom 2001 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change United Kingdom 2006 to 2011"
+  },
+  {
+   "value": 5.524862,
+   "what": "percent change United Kingdom 2006 to 2011"
+  },
+  {
+   "value": 0.19,
+   "what": "difference Finland: 1986 vs 1991"
+  },
+  {
+   "value": 0.893855,
+   "what": "ratio Finland: 1986 / 1991"
+  },
+  {
+   "value": 1.11875,
+   "what": "ratio Finland: 1991 / 1986"
+  },
+  {
+   "value": 0.17,
+   "what": "difference Finland: 1986 vs 1996"
+  },
+  {
+   "value": 0.903955,
+   "what": "ratio Finland: 1986 / 1996"
+  },
+  {
+   "value": 1.10625,
+   "what": "ratio Finland: 1996 / 1986"
+  },
+  {
+   "value": 0.12,
+   "what": "difference Finland: 1986 vs 2001"
+  },
+  {
+   "value": 0.930233,
+   "what": "ratio Finland: 1986 / 2001"
+  },
+  {
+   "value": 1.075,
+   "what": "ratio Finland: 2001 / 1986"
+  },
+  {
+   "value": 0.23,
+   "what": "difference Finland: 1986 vs 2006"
+  },
+  {
+   "value": 0.874317,
+   "what": "ratio Finland: 1986 / 2006"
+  },
+  {
+   "value": 1.14375,
+   "what": "ratio Finland: 2006 / 1986"
+  },
+  {
+   "value": 0.23,
+   "what": "difference Finland: 1986 vs 2011"
+  },
+  {
+   "value": 0.874317,
+   "what": "ratio Finland: 1986 / 2011"
+  },
+  {
+   "value": 1.14375,
+   "what": "ratio Finland: 2011 / 1986"
+  },
+  {
+   "value": 0.02,
+   "what": "difference Finland: 1991 vs 1996"
+  },
+  {
+   "value": 1.011299,
+   "what": "ratio Finland: 1991 / 1996"
+  },
+  {
+   "value": 0.988827,
+   "what": "ratio Finland: 1996 / 1991"
+  },
+  {
+   "value": 0.07,
+   "what": "difference Finland: 1991 vs 2001"
+  },
+  {
+   "value": 1.040698,
+   "what": "ratio Finland: 1991 / 2001"
+  },
+  {
+   "value": 0.960894,
+   "what": "ratio Finland: 2001 / 1991"
+  },
+  {
+   "value": 0.04,
+   "what": "difference Finland: 1991 vs 2006"
+  },
+  {
+   "value": 0.978142,
+   "what": "ratio Finland: 1991 / 2006"
+  },
+  {
+   "value": 1.022346,
+   "what": "ratio Finland: 2006 / 1991"
+  },
+  {
+   "value": 0.04,
+   "what": "difference Finland: 1991 vs 2011"
+  },
+  {
+   "value": 0.978142,
+   "what": "ratio Finland: 1991 / 2011"
+  },
+  {
+   "value": 1.022346,
+   "what": "ratio Finland: 2011 / 1991"
+  },
+  {
+   "value": 0.05,
+   "what": "difference Finland: 1996 vs 2001"
+  },
+  {
+   "value": 1.02907,
+   "what": "ratio Finland: 1996 / 2001"
+  },
+  {
+   "value": 0.971751,
+   "what": "ratio Finland: 2001 / 1996"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Finland: 1996 vs 2006"
+  },
+  {
+   "value": 0.967213,
+   "what": "ratio Finland: 1996 / 2006"
+  },
+  {
+   "value": 1.033898,
+   "what": "ratio Finland: 2006 / 1996"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Finland: 1996 vs 2011"
+  },
+  {
+   "value": 0.967213,
+   "what": "ratio Finland: 1996 / 2011"
+  },
+  {
+   "value": 1.033898,
+   "what": "ratio Finland: 2011 / 1996"
+  },
+  {
+   "value": 0.11,
+   "what": "difference Finland: 2001 vs 2006"
+  },
+  {
+   "value": 0.939891,
+   "what": "ratio Finland: 2001 / 2006"
+  },
+  {
+   "value": 1.063953,
+   "what": "ratio Finland: 2006 / 2001"
+  },
+  {
+   "value": 0.11,
+   "what": "difference Finland: 2001 vs 2011"
+  },
+  {
+   "value": 0.939891,
+   "what": "ratio Finland: 2001 / 2011"
+  },
+  {
+   "value": 1.063953,
+   "what": "ratio Finland: 2011 / 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Finland: 2006 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Finland: 2006 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Finland: 2011 / 2006"
+  },
+  {
+   "value": 0.51,
+   "what": "difference Honduras: 1986 vs 1991"
+  },
+  {
+   "value": 1.098266,
+   "what": "ratio Honduras: 1986 / 1991"
+  },
+  {
+   "value": 0.910526,
+   "what": "ratio Honduras: 1991 / 1986"
+  },
+  {
+   "value": 0.99,
+   "what": "difference Honduras: 1986 vs 1996"
+  },
+  {
+   "value": 1.210191,
+   "what": "ratio Honduras: 1986 / 1996"
+  },
+  {
+   "value": 0.826316,
+   "what": "ratio Honduras: 1996 / 1986"
+  },
+  {
+   "value": 1.55,
+   "what": "difference Honduras: 1986 vs 2001"
+  },
+  {
+   "value": 1.373494,
+   "what": "ratio Honduras: 1986 / 2001"
+  },
+  {
+   "value": 0.72807,
+   "what": "ratio Honduras: 2001 / 1986"
+  },
+  {
+   "value": 2.25,
+   "what": "difference Honduras: 1986 vs 2006"
+  },
+  {
+   "value": 1.652174,
+   "what": "ratio Honduras: 1986 / 2006"
+  },
+  {
+   "value": 0.605263,
+   "what": "ratio Honduras: 2006 / 1986"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Honduras: 1986 vs 2011"
+  },
+  {
+   "value": 1.9,
+   "what": "ratio Honduras: 1986 / 2011"
+  },
+  {
+   "value": 0.526316,
+   "what": "ratio Honduras: 2011 / 1986"
+  },
+  {
+   "value": 0.48,
+   "what": "difference Honduras: 1991 vs 1996"
+  },
+  {
+   "value": 1.101911,
+   "what": "ratio Honduras: 1991 / 1996"
+  },
+  {
+   "value": 0.907514,
+   "what": "ratio Honduras: 1996 / 1991"
+  },
+  {
+   "value": 1.04,
+   "what": "difference Honduras: 1991 vs 2001"
+  },
+  {
+   "value": 1.250602,
+   "what": "ratio Honduras: 1991 / 2001"
+  },
+  {
+   "value": 0.799615,
+   "what": "ratio Honduras: 2001 / 1991"
+  },
+  {
+   "value": 1.74,
+   "what": "difference Honduras: 1991 vs 2006"
+  },
+  {
+   "value": 1.504348,
+   "what": "ratio Honduras: 1991 / 2006"
+  },
+  {
+   "value": 0.66474,
+   "what": "ratio Honduras: 2006 / 1991"
+  },
+  {
+   "value": 2.19,
+   "what": "difference Honduras: 1991 vs 2011"
+  },
+  {
+   "value": 1.73,
+   "what": "ratio Honduras: 1991 / 2011"
+  },
+  {
+   "value": 0.578035,
+   "what": "ratio Honduras: 2011 / 1991"
+  },
+  {
+   "value": 0.56,
+   "what": "difference Honduras: 1996 vs 2001"
+  },
+  {
+   "value": 1.13494,
+   "what": "ratio Honduras: 1996 / 2001"
+  },
+  {
+   "value": 0.881104,
+   "what": "ratio Honduras: 2001 / 1996"
+  },
+  {
+   "value": 1.26,
+   "what": "difference Honduras: 1996 vs 2006"
+  },
+  {
+   "value": 1.365217,
+   "what": "ratio Honduras: 1996 / 2006"
+  },
+  {
+   "value": 0.732484,
+   "what": "ratio Honduras: 2006 / 1996"
+  },
+  {
+   "value": 1.71,
+   "what": "difference Honduras: 1996 vs 2011"
+  },
+  {
+   "value": 1.57,
+   "what": "ratio Honduras: 1996 / 2011"
+  },
+  {
+   "value": 0.636943,
+   "what": "ratio Honduras: 2011 / 1996"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Honduras: 2001 vs 2006"
+  },
+  {
+   "value": 1.202899,
+   "what": "ratio Honduras: 2001 / 2006"
+  },
+  {
+   "value": 0.831325,
+   "what": "ratio Honduras: 2006 / 2001"
+  },
+  {
+   "value": 1.15,
+   "what": "difference Honduras: 2001 vs 2011"
+  },
+  {
+   "value": 1.383333,
+   "what": "ratio Honduras: 2001 / 2011"
+  },
+  {
+   "value": 0.722892,
+   "what": "ratio Honduras: 2011 / 2001"
+  },
+  {
+   "value": 0.45,
+   "what": "difference Honduras: 2006 vs 2011"
+  },
+  {
+   "value": 1.15,
+   "what": "ratio Honduras: 2006 / 2011"
+  },
+  {
+   "value": 0.869565,
+   "what": "ratio Honduras: 2011 / 2006"
+  },
+  {
+   "value": 0.38,
+   "what": "difference Seychelles: 1986 vs 1991"
+  },
+  {
+   "value": 1.141264,
+   "what": "ratio Seychelles: 1986 / 1991"
+  },
+  {
+   "value": 0.876221,
+   "what": "ratio Seychelles: 1991 / 1986"
+  },
+  {
+   "value": 0.76,
+   "what": "difference Seychelles: 1986 vs 1996"
+  },
+  {
+   "value": 1.329004,
+   "what": "ratio Seychelles: 1986 / 1996"
+  },
+  {
+   "value": 0.752443,
+   "what": "ratio Seychelles: 1996 / 1986"
+  },
+  {
+   "value": 1.09,
+   "what": "difference Seychelles: 1986 vs 2001"
+  },
+  {
+   "value": 1.550505,
+   "what": "ratio Seychelles: 1986 / 2001"
+  },
+  {
+   "value": 0.644951,
+   "what": "ratio Seychelles: 2001 / 1986"
+  },
+  {
+   "value": 0.97,
+   "what": "difference Seychelles: 1986 vs 2006"
+  },
+  {
+   "value": 1.461905,
+   "what": "ratio Seychelles: 1986 / 2006"
+  },
+  {
+   "value": 0.684039,
+   "what": "ratio Seychelles: 2006 / 1986"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Seychelles: 1986 vs 2011"
+  },
+  {
+   "value": 1.295359,
+   "what": "ratio Seychelles: 1986 / 2011"
+  },
+  {
+   "value": 0.771987,
+   "what": "ratio Seychelles: 2011 / 1986"
+  },
+  {
+   "value": 0.38,
+   "what": "difference Seychelles: 1991 vs 1996"
+  },
+  {
+   "value": 1.164502,
+   "what": "ratio Seychelles: 1991 / 1996"
+  },
+  {
+   "value": 0.858736,
+   "what": "ratio Seychelles: 1996 / 1991"
+  },
+  {
+   "value": 0.71,
+   "what": "difference Seychelles: 1991 vs 2001"
+  },
+  {
+   "value": 1.358586,
+   "what": "ratio Seychelles: 1991 / 2001"
+  },
+  {
+   "value": 0.736059,
+   "what": "ratio Seychelles: 2001 / 1991"
+  },
+  {
+   "value": 0.59,
+   "what": "difference Seychelles: 1991 vs 2006"
+  },
+  {
+   "value": 1.280952,
+   "what": "ratio Seychelles: 1991 / 2006"
+  },
+  {
+   "value": 0.780669,
+   "what": "ratio Seychelles: 2006 / 1991"
+  },
+  {
+   "value": 0.32,
+   "what": "difference Seychelles: 1991 vs 2011"
+  },
+  {
+   "value": 1.135021,
+   "what": "ratio Seychelles: 1991 / 2011"
+  },
+  {
+   "value": 0.881041,
+   "what": "ratio Seychelles: 2011 / 1991"
+  },
+  {
+   "value": 0.33,
+   "what": "difference Seychelles: 1996 vs 2001"
+  },
+  {
+   "value": 1.166667,
+   "what": "ratio Seychelles: 1996 / 2001"
+  },
+  {
+   "value": 0.857143,
+   "what": "ratio Seychelles: 2001 / 1996"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Seychelles: 1996 vs 2006"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Seychelles: 1996 / 2006"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Seychelles: 2006 / 1996"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Seychelles: 1996 vs 2011"
+  },
+  {
+   "value": 0.974684,
+   "what": "ratio Seychelles: 1996 / 2011"
+  },
+  {
+   "value": 1.025974,
+   "what": "ratio Seychelles: 2011 / 1996"
+  },
+  {
+   "value": 0.12,
+   "what": "difference Seychelles: 2001 vs 2006"
+  },
+  {
+   "value": 0.942857,
+   "what": "ratio Seychelles: 2001 / 2006"
+  },
+  {
+   "value": 1.060606,
+   "what": "ratio Seychelles: 2006 / 2001"
+  },
+  {
+   "value": 0.39,
+   "what": "difference Seychelles: 2001 vs 2011"
+  },
+  {
+   "value": 0.835443,
+   "what": "ratio Seychelles: 2001 / 2011"
+  },
+  {
+   "value": 1.19697,
+   "what": "ratio Seychelles: 2011 / 2001"
+  },
+  {
+   "value": 0.27,
+   "what": "difference Seychelles: 2006 vs 2011"
+  },
+  {
+   "value": 0.886076,
+   "what": "ratio Seychelles: 2006 / 2011"
+  },
+  {
+   "value": 1.128571,
+   "what": "ratio Seychelles: 2011 / 2006"
+  },
+  {
+   "value": 0.04,
+   "what": "difference United Kingdom: 1986 vs 1991"
+  },
+  {
+   "value": 0.978022,
+   "what": "ratio United Kingdom: 1986 / 1991"
+  },
+  {
+   "value": 1.022472,
+   "what": "ratio United Kingdom: 1991 / 1986"
+  },
+  {
+   "value": 0.06,
+   "what": "difference United Kingdom: 1986 vs 1996"
+  },
+  {
+   "value": 1.034884,
+   "what": "ratio United Kingdom: 1986 / 1996"
+  },
+  {
+   "value": 0.966292,
+   "what": "ratio United Kingdom: 1996 / 1986"
+  },
+  {
+   "value": 0.16,
+   "what": "difference United Kingdom: 1986 vs 2001"
+  },
+  {
+   "value": 1.098765,
+   "what": "ratio United Kingdom: 1986 / 2001"
+  },
+  {
+   "value": 0.910112,
+   "what": "ratio United Kingdom: 2001 / 1986"
+  },
+  {
+   "value": 0.03,
+   "what": "difference United Kingdom: 1986 vs 2006"
+  },
+  {
+   "value": 0.983425,
+   "what": "ratio United Kingdom: 1986 / 2006"
+  },
+  {
+   "value": 1.016854,
+   "what": "ratio United Kingdom: 2006 / 1986"
+  },
+  {
+   "value": 0.13,
+   "what": "difference United Kingdom: 1986 vs 2011"
+  },
+  {
+   "value": 0.931937,
+   "what": "ratio United Kingdom: 1986 / 2011"
+  },
+  {
+   "value": 1.073034,
+   "what": "ratio United Kingdom: 2011 / 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "difference United Kingdom: 1991 vs 1996"
+  },
+  {
+   "value": 1.05814,
+   "what": "ratio United Kingdom: 1991 / 1996"
+  },
+  {
+   "value": 0.945055,
+   "what": "ratio United Kingdom: 1996 / 1991"
+  },
+  {
+   "value": 0.2,
+   "what": "difference United Kingdom: 1991 vs 2001"
+  },
+  {
+   "value": 1.123457,
+   "what": "ratio United Kingdom: 1991 / 2001"
+  },
+  {
+   "value": 0.89011,
+   "what": "ratio United Kingdom: 2001 / 1991"
+  },
+  {
+   "value": 0.01,
+   "what": "difference United Kingdom: 1991 vs 2006"
+  },
+  {
+   "value": 1.005525,
+   "what": "ratio United Kingdom: 1991 / 2006"
+  },
+  {
+   "value": 0.994505,
+   "what": "ratio United Kingdom: 2006 / 1991"
+  },
+  {
+   "value": 0.09,
+   "what": "difference United Kingdom: 1991 vs 2011"
+  },
+  {
+   "value": 0.95288,
+   "what": "ratio United Kingdom: 1991 / 2011"
+  },
+  {
+   "value": 1.049451,
+   "what": "ratio United Kingdom: 2011 / 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "difference United Kingdom: 1996 vs 2001"
+  },
+  {
+   "value": 1.061728,
+   "what": "ratio United Kingdom: 1996 / 2001"
+  },
+  {
+   "value": 0.94186,
+   "what": "ratio United Kingdom: 2001 / 1996"
+  },
+  {
+   "value": 0.09,
+   "what": "difference United Kingdom: 1996 vs 2006"
+  },
+  {
+   "value": 0.950276,
+   "what": "ratio United Kingdom: 1996 / 2006"
+  },
+  {
+   "value": 1.052326,
+   "what": "ratio United Kingdom: 2006 / 1996"
+  },
+  {
+   "value": 0.19,
+   "what": "difference United Kingdom: 1996 vs 2011"
+  },
+  {
+   "value": 0.900524,
+   "what": "ratio United Kingdom: 1996 / 2011"
+  },
+  {
+   "value": 1.110465,
+   "what": "ratio United Kingdom: 2011 / 1996"
+  },
+  {
+   "value": 0.19,
+   "what": "difference United Kingdom: 2001 vs 2006"
+  },
+  {
+   "value": 0.895028,
+   "what": "ratio United Kingdom: 2001 / 2006"
+  },
+  {
+   "value": 1.117284,
+   "what": "ratio United Kingdom: 2006 / 2001"
+  },
+  {
+   "value": 0.29,
+   "what": "difference United Kingdom: 2001 vs 2011"
+  },
+  {
+   "value": 0.848168,
+   "what": "ratio United Kingdom: 2001 / 2011"
+  },
+  {
+   "value": 1.179012,
+   "what": "ratio United Kingdom: 2011 / 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "difference United Kingdom: 2006 vs 2011"
+  },
+  {
+   "value": 0.947644,
+   "what": "ratio United Kingdom: 2006 / 2011"
+  },
+  {
+   "value": 1.055249,
+   "what": "ratio United Kingdom: 2011 / 2006"
+  },
+  {
+   "value": 4.1,
+   "what": "difference at 1986: Finland vs Honduras"
+  },
+  {
+   "value": 1.47,
+   "what": "difference at 1986: Finland vs Seychelles"
+  },
+  {
+   "value": 0.18,
+   "what": "difference at 1986: Finland vs United Kingdom"
+  },
+  {
+   "value": 2.63,
+   "what": "difference at 1986: Honduras vs Seychelles"
+  },
+  {
+   "value": 3.92,
+   "what": "difference at 1986: Honduras vs United Kingdom"
+  },
+  {
+   "value": 1.29,
+   "what": "difference at 1986: Seychelles vs United Kingdom"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at 1991: Finland vs Honduras"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 1991: Finland vs Seychelles"
+  },
+  {
+   "value": 0.03,
+   "what": "difference at 1991: Finland vs United Kingdom"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at 1991: Honduras vs Seychelles"
+  },
+  {
+   "value": 3.37,
+   "what": "difference at 1991: Honduras vs United Kingdom"
+  },
+  {
+   "value": 0.87,
+   "what": "difference at 1991: Seychelles vs United Kingdom"
+  },
+  {
+   "value": 2.94,
+   "what": "difference at 1996: Finland vs Honduras"
+  },
+  {
+   "value": 0.54,
+   "what": "difference at 1996: Finland vs Seychelles"
+  },
+  {
+   "value": 0.05,
+   "what": "difference at 1996: Finland vs United Kingdom"
+  },
+  {
+   "value": 2.4,
+   "what": "difference at 1996: Honduras vs Seychelles"
+  },
+  {
+   "value": 2.99,
+   "what": "difference at 1996: Honduras vs United Kingdom"
+  },
+  {
+   "value": 0.59,
+   "what": "difference at 1996: Seychelles vs United Kingdom"
+  },
+  {
+   "value": 2.43,
+   "what": "difference at 2001: Finland vs Honduras"
+  },
+  {
+   "value": 0.26,
+   "what": "difference at 2001: Finland vs Seychelles"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2001: Finland vs United Kingdom"
+  },
+  {
+   "value": 2.17,
+   "what": "difference at 2001: Honduras vs Seychelles"
+  },
+  {
+   "value": 2.53,
+   "what": "difference at 2001: Honduras vs United Kingdom"
+  },
+  {
+   "value": 0.36,
+   "what": "difference at 2001: Seychelles vs United Kingdom"
+  },
+  {
+   "value": 1.62,
+   "what": "difference at 2006: Finland vs Honduras"
+  },
+  {
+   "value": 0.27,
+   "what": "difference at 2006: Finland vs Seychelles"
+  },
+  {
+   "value": 0.02,
+   "what": "difference at 2006: Finland vs United Kingdom"
+  },
+  {
+   "value": 1.35,
+   "what": "difference at 2006: Honduras vs Seychelles"
+  },
+  {
+   "value": 1.64,
+   "what": "difference at 2006: Honduras vs United Kingdom"
+  },
+  {
+   "value": 0.29,
+   "what": "difference at 2006: Seychelles vs United Kingdom"
+  },
+  {
+   "value": 1.17,
+   "what": "difference at 2011: Finland vs Honduras"
+  },
+  {
+   "value": 0.54,
+   "what": "difference at 2011: Finland vs Seychelles"
+  },
+  {
+   "value": 0.08,
+   "what": "difference at 2011: Finland vs United Kingdom"
+  },
+  {
+   "value": 0.63,
+   "what": "difference at 2011: Honduras vs Seychelles"
+  },
+  {
+   "value": 1.09,
+   "what": "difference at 2011: Honduras vs United Kingdom"
+  },
+  {
+   "value": 0.46,
+   "what": "difference at 2011: Seychelles vs United Kingdom"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1986",
+   "1991",
+   "1996",
+   "2001",
+   "2006",
+   "2011"
+  ],
+  "series": [
+   "Finland",
+   "Honduras",
+   "Seychelles",
+   "United Kingdom"
+  ]
+ }
+}

@@ -1,0 +1,457 @@
+{
+ "id": "c070",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of people living in cities by country, 2008",
+ "x_label": "Country",
+ "y_label": "Share of people living in cities (%)",
+ "values": [
+  {
+   "x": "Andorra",
+   "series": "Share of people living in cities",
+   "value": 88.9
+  },
+  {
+   "x": "Cameroon",
+   "series": "Share of people living in cities",
+   "value": 50.1
+  },
+  {
+   "x": "Cayman Islands",
+   "series": "Share of people living in cities",
+   "value": 100.0
+  },
+  {
+   "x": "Chile",
+   "series": "Share of people living in cities",
+   "value": 86.9
+  },
+  {
+   "x": "Guyana",
+   "series": "Share of people living in cities",
+   "value": 26.9
+  },
+  {
+   "x": "Kenya",
+   "series": "Share of people living in cities",
+   "value": 31.4
+  },
+  {
+   "x": "Spain",
+   "series": "Share of people living in cities",
+   "value": 78.0
+  }
+ ],
+ "series": {
+  "Share of people living in cities": {
+   "max": {
+    "at": "Cayman Islands",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Guyana",
+    "value": 26.9
+   },
+   "mean": 66.02857142857142
+  }
+ },
+ "categories": {
+  "Andorra": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 88.9
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 88.9
+   }
+  },
+  "Cameroon": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 50.1
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 50.1
+   }
+  },
+  "Cayman Islands": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 100.0
+   }
+  },
+  "Chile": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 86.9
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 86.9
+   }
+  },
+  "Guyana": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 26.9
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 26.9
+   }
+  },
+  "Kenya": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 31.4
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 31.4
+   }
+  },
+  "Spain": {
+   "max": {
+    "series": "Share of people living in cities",
+    "value": 78.0
+   },
+   "min": {
+    "series": "Share of people living in cities",
+    "value": 78.0
+   }
+  }
+ },
+ "ranks": {
+  "Share of people living in cities": [
+   "Cayman Islands",
+   "Andorra",
+   "Chile",
+   "Spain",
+   "Cameroon",
+   "Kenya",
+   "Guyana"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Cayman Islands",
+   "series": "Share of people living in cities",
+   "value": 100.0
+  },
+  "min": {
+   "x": "Guyana",
+   "series": "Share of people living in cities",
+   "value": 26.9
+  }
+ },
+ "numbers": [
+  {
+   "value": 88.9,
+   "what": "value Share of people living in cities at Andorra"
+  },
+  {
+   "value": 50.1,
+   "what": "value Share of people living in cities at Cameroon"
+  },
+  {
+   "value": 100.0,
+   "what": "value Share of people living in cities at Cayman Islands"
+  },
+  {
+   "value": 86.9,
+   "what": "value Share of people living in cities at Chile"
+  },
+  {
+   "value": 26.9,
+   "what": "value Share of people living in cities at Guyana"
+  },
+  {
+   "value": 31.4,
+   "what": "value Share of people living in cities at Kenya"
+  },
+  {
+   "value": 78.0,
+   "what": "value Share of people living in cities at Spain"
+  },
+  {
+   "value": 66.028571,
+   "what": "mean Share of people living in cities"
+  },
+  {
+   "value": 38.8,
+   "what": "difference Share of people living in cities: Andorra vs Cameroon"
+  },
+  {
+   "value": 1.774451,
+   "what": "ratio Share of people living in cities: Andorra / Cameroon"
+  },
+  {
+   "value": 0.563555,
+   "what": "ratio Share of people living in cities: Cameroon / Andorra"
+  },
+  {
+   "value": 11.1,
+   "what": "difference Share of people living in cities: Andorra vs Cayman Islands"
+  },
+  {
+   "value": 0.889,
+   "what": "ratio Share of people living in cities: Andorra / Cayman Islands"
+  },
+  {
+   "value": 1.124859,
+   "what": "ratio Share of people living in cities: Cayman Islands / Andorra"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Share of people living in cities: Andorra vs Chile"
+  },
+  {
+   "value": 1.023015,
+   "what": "ratio Share of people living in cities: Andorra / Chile"
+  },
+  {
+   "value": 0.977503,
+   "what": "ratio Share of people living in cities: Chile / Andorra"
+  },
+  {
+   "value": 62.0,
+   "what": "difference Share of people living in cities: Andorra vs Guyana"
+  },
+  {
+   "value": 3.304833,
+   "what": "ratio Share of people living in cities: Andorra / Guyana"
+  },
+  {
+   "value": 0.302587,
+   "what": "ratio Share of people living in cities: Guyana / Andorra"
+  },
+  {
+   "value": 57.5,
+   "what": "difference Share of people living in cities: Andorra vs Kenya"
+  },
+  {
+   "value": 2.83121,
+   "what": "ratio Share of people living in cities: Andorra / Kenya"
+  },
+  {
+   "value": 0.353206,
+   "what": "ratio Share of people living in cities: Kenya / Andorra"
+  },
+  {
+   "value": 10.9,
+   "what": "difference Share of people living in cities: Andorra vs Spain"
+  },
+  {
+   "value": 1.139744,
+   "what": "ratio Share of people living in cities: Andorra / Spain"
+  },
+  {
+   "value": 0.87739,
+   "what": "ratio Share of people living in cities: Spain / Andorra"
+  },
+  {
+   "value": 49.9,
+   "what": "difference Share of people living in cities: Cameroon vs Cayman Islands"
+  },
+  {
+   "value": 0.501,
+   "what": "ratio Share of people living in cities: Cameroon / Cayman Islands"
+  },
+  {
+   "value": 1.996008,
+   "what": "ratio Share of people living in cities: Cayman Islands / Cameroon"
+  },
+  {
+   "value": 36.8,
+   "what": "difference Share of people living in cities: Cameroon vs Chile"
+  },
+  {
+   "value": 0.576525,
+   "what": "ratio Share of people living in cities: Cameroon / Chile"
+  },
+  {
+   "value": 1.734531,
+   "what": "ratio Share of people living in cities: Chile / Cameroon"
+  },
+  {
+   "value": 23.2,
+   "what": "difference Share of people living in cities: Cameroon vs Guyana"
+  },
+  {
+   "value": 1.862454,
+   "what": "ratio Share of people living in cities: Cameroon / Guyana"
+  },
+  {
+   "value": 0.536926,
+   "what": "ratio Share of people living in cities: Guyana / Cameroon"
+  },
+  {
+   "value": 18.7,
+   "what": "difference Share of people living in cities: Cameroon vs Kenya"
+  },
+  {
+   "value": 1.595541,
+   "what": "ratio Share of people living in cities: Cameroon / Kenya"
+  },
+  {
+   "value": 0.626747,
+   "what": "ratio Share of people living in cities: Kenya / Cameroon"
+  },
+  {
+   "value": 27.9,
+   "what": "difference Share of people living in cities: Cameroon vs Spain"
+  },
+  {
+   "value": 0.642308,
+   "what": "ratio Share of people living in cities: Cameroon / Spain"
+  },
+  {
+   "value": 1.556886,
+   "what": "ratio Share of people living in cities: Spain / Cameroon"
+  },
+  {
+   "value": 13.1,
+   "what": "difference Share of people living in cities: Cayman Islands vs Chile"
+  },
+  {
+   "value": 1.150748,
+   "what": "ratio Share of people living in cities: Cayman Islands / Chile"
+  },
+  {
+   "value": 0.869,
+   "what": "ratio Share of people living in cities: Chile / Cayman Islands"
+  },
+  {
+   "value": 73.1,
+   "what": "difference Share of people living in cities: Cayman Islands vs Guyana"
+  },
+  {
+   "value": 3.717472,
+   "what": "ratio Share of people living in cities: Cayman Islands / Guyana"
+  },
+  {
+   "value": 0.269,
+   "what": "ratio Share of people living in cities: Guyana / Cayman Islands"
+  },
+  {
+   "value": 68.6,
+   "what": "difference Share of people living in cities: Cayman Islands vs Kenya"
+  },
+  {
+   "value": 3.184713,
+   "what": "ratio Share of people living in cities: Cayman Islands / Kenya"
+  },
+  {
+   "value": 0.314,
+   "what": "ratio Share of people living in cities: Kenya / Cayman Islands"
+  },
+  {
+   "value": 22.0,
+   "what": "difference Share of people living in cities: Cayman Islands vs Spain"
+  },
+  {
+   "value": 1.282051,
+   "what": "ratio Share of people living in cities: Cayman Islands / Spain"
+  },
+  {
+   "value": 0.78,
+   "what": "ratio Share of people living in cities: Spain / Cayman Islands"
+  },
+  {
+   "value": 60.0,
+   "what": "difference Share of people living in cities: Chile vs Guyana"
+  },
+  {
+   "value": 3.230483,
+   "what": "ratio Share of people living in cities: Chile / Guyana"
+  },
+  {
+   "value": 0.309551,
+   "what": "ratio Share of people living in cities: Guyana / Chile"
+  },
+  {
+   "value": 55.5,
+   "what": "difference Share of people living in cities: Chile vs Kenya"
+  },
+  {
+   "value": 2.767516,
+   "what": "ratio Share of people living in cities: Chile / Kenya"
+  },
+  {
+   "value": 0.361335,
+   "what": "ratio Share of people living in cities: Kenya / Chile"
+  },
+  {
+   "value": 8.9,
+   "what": "difference Share of people living in cities: Chile vs Spain"
+  },
+  {
+   "value": 1.114103,
+   "what": "ratio Share of people living in cities: Chile / Spain"
+  },
+  {
+   "value": 0.897583,
+   "what": "ratio Share of people living in cities: Spain / Chile"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Share of people living in cities: Guyana vs Kenya"
+  },
+  {
+   "value": 0.856688,
+   "what": "ratio Share of people living in cities: Guyana / Kenya"
+  },
+  {
+   "value": 1.167286,
+   "what": "ratio Share of people living in cities: Kenya / Guyana"
+  },
+  {
+   "value": 51.1,
+   "what": "difference Share of people living in cities: Guyana vs Spain"
+  },
+  {
+   "value": 0.344872,
+   "what": "ratio Share of people living in cities: Guyana / Spain"
+  },
+  {
+   "value": 2.899628,
+   "what": "ratio Share of people living in cities: Spain / Guyana"
+  },
+  {
+   "value": 46.6,
+   "what": "difference Share of people living in cities: Kenya vs Spain"
+  },
+  {
+   "value": 0.402564,
+   "what": "ratio Share of people living in cities: Kenya / Spain"
+  },
+  {
+   "value": 2.484076,
+   "what": "ratio Share of people living in cities: Spain / Kenya"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Andorra",
+   "Cameroon",
+   "Cayman Islands",
+   "Chile",
+   "Guyana",
+   "Kenya",
+   "Spain"
+  ],
+  "series": [
+   "Share of people living in cities"
+  ]
+ }
+}

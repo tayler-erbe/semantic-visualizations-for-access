@@ -1,0 +1,593 @@
+{
+ "id": "c044",
+ "type": "area",
+ "complexity": "1",
+ "unit": "tonnes",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "CO2 emissions per person, Burundi, 1973-2013",
+ "x_label": "Year",
+ "y_label": "CO2 emissions per person (tonnes)",
+ "values": [
+  {
+   "x": "1973",
+   "series": "Burundi",
+   "value": 0.0
+  },
+  {
+   "x": "1978",
+   "series": "Burundi",
+   "value": 0.0
+  },
+  {
+   "x": "1983",
+   "series": "Burundi",
+   "value": 0.0
+  },
+  {
+   "x": "1988",
+   "series": "Burundi",
+   "value": 0.0
+  },
+  {
+   "x": "1993",
+   "series": "Burundi",
+   "value": 0.0
+  },
+  {
+   "x": "1998",
+   "series": "Burundi",
+   "value": 0.0
+  },
+  {
+   "x": "2003",
+   "series": "Burundi",
+   "value": 0.0
+  },
+  {
+   "x": "2008",
+   "series": "Burundi",
+   "value": 0.0
+  },
+  {
+   "x": "2013",
+   "series": "Burundi",
+   "value": 0.0
+  }
+ ],
+ "series": {
+  "Burundi": {
+   "first": {
+    "at": "1973",
+    "value": 0.0
+   },
+   "last": {
+    "at": "2013",
+    "value": 0.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": null,
+   "max": {
+    "at": "1973",
+    "value": 0.0
+   },
+   "min": {
+    "at": "1973",
+    "value": 0.0
+   },
+   "mean": 0.0,
+   "largest_step": {
+    "from": "1973",
+    "to": "1978",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "1973",
+     "to": "1978",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1978",
+     "to": "1983",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1983",
+     "to": "1988",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1973": {
+   "max": {
+    "series": "Burundi",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 0.0
+   }
+  },
+  "1978": {
+   "max": {
+    "series": "Burundi",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 0.0
+   }
+  },
+  "1983": {
+   "max": {
+    "series": "Burundi",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 0.0
+   }
+  },
+  "1988": {
+   "max": {
+    "series": "Burundi",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 0.0
+   }
+  },
+  "1993": {
+   "max": {
+    "series": "Burundi",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 0.0
+   }
+  },
+  "1998": {
+   "max": {
+    "series": "Burundi",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 0.0
+   }
+  },
+  "2003": {
+   "max": {
+    "series": "Burundi",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 0.0
+   }
+  },
+  "2008": {
+   "max": {
+    "series": "Burundi",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 0.0
+   }
+  },
+  "2013": {
+   "max": {
+    "series": "Burundi",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Burundi",
+    "value": 0.0
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2013",
+   "series": "Burundi",
+   "value": 0.0
+  },
+  "min": {
+   "x": "1973",
+   "series": "Burundi",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.0,
+   "what": "value Burundi at 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "value Burundi at 1978"
+  },
+  {
+   "value": 0.0,
+   "what": "value Burundi at 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "value Burundi at 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "value Burundi at 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "value Burundi at 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "value Burundi at 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "value Burundi at 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "value Burundi at 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1973 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "mean Burundi"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1973 to 1978"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1973 to 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1973 to 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1973 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1973 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1973 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1973 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1973 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1978 to 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1978 to 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1978 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1978 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1978 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1978 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1978 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1983 to 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1983 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1983 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1983 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1983 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1983 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1988 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1988 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1988 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1988 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1988 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1993 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1993 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1993 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1993 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1998 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1998 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 1998 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 2003 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 2003 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Burundi 2008 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1973 vs 1978"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1973 vs 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1973 vs 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1973 vs 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1973 vs 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1973 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1973 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1973 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1978 vs 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1978 vs 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1978 vs 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1978 vs 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1978 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1978 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1978 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1983 vs 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1983 vs 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1983 vs 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1983 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1983 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1983 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1988 vs 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1988 vs 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1988 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1988 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1988 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1993 vs 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1993 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1993 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1993 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1998 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1998 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 1998 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 2003 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 2003 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Burundi: 2008 vs 2013"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1973",
+   "1978",
+   "1983",
+   "1988",
+   "1993",
+   "1998",
+   "2003",
+   "2008",
+   "2013"
+  ],
+  "series": [
+   "Burundi"
+  ]
+ }
+}

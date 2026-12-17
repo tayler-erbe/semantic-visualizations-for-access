@@ -1,0 +1,562 @@
+{
+ "id": "c003",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "international $",
+ "decimals": 0,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "GDP per person by country, 2023",
+ "x_label": "Country",
+ "y_label": "GDP per person (international $)",
+ "values": [
+  {
+   "x": "Austria",
+   "series": "GDP per person",
+   "value": 64536.0
+  },
+  {
+   "x": "Azerbaijan",
+   "series": "GDP per person",
+   "value": 21311.0
+  },
+  {
+   "x": "Bahrain",
+   "series": "GDP per person",
+   "value": 57820.0
+  },
+  {
+   "x": "Brunei",
+   "series": "GDP per person",
+   "value": 76617.0
+  },
+  {
+   "x": "Kazakhstan",
+   "series": "GDP per person",
+   "value": 34703.0
+  },
+  {
+   "x": "Marshall Islands",
+   "series": "GDP per person",
+   "value": 6775.0
+  },
+  {
+   "x": "Romania",
+   "series": "GDP per person",
+   "value": 40117.0
+  },
+  {
+   "x": "Serbia",
+   "series": "GDP per person",
+   "value": 25735.0
+  }
+ ],
+ "series": {
+  "GDP per person": {
+   "max": {
+    "at": "Brunei",
+    "value": 76617.0
+   },
+   "min": {
+    "at": "Marshall Islands",
+    "value": 6775.0
+   },
+   "mean": 40951.75
+  }
+ },
+ "categories": {
+  "Austria": {
+   "max": {
+    "series": "GDP per person",
+    "value": 64536.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 64536.0
+   }
+  },
+  "Azerbaijan": {
+   "max": {
+    "series": "GDP per person",
+    "value": 21311.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 21311.0
+   }
+  },
+  "Bahrain": {
+   "max": {
+    "series": "GDP per person",
+    "value": 57820.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 57820.0
+   }
+  },
+  "Brunei": {
+   "max": {
+    "series": "GDP per person",
+    "value": 76617.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 76617.0
+   }
+  },
+  "Kazakhstan": {
+   "max": {
+    "series": "GDP per person",
+    "value": 34703.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 34703.0
+   }
+  },
+  "Marshall Islands": {
+   "max": {
+    "series": "GDP per person",
+    "value": 6775.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 6775.0
+   }
+  },
+  "Romania": {
+   "max": {
+    "series": "GDP per person",
+    "value": 40117.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 40117.0
+   }
+  },
+  "Serbia": {
+   "max": {
+    "series": "GDP per person",
+    "value": 25735.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 25735.0
+   }
+  }
+ },
+ "ranks": {
+  "GDP per person": [
+   "Brunei",
+   "Austria",
+   "Bahrain",
+   "Romania",
+   "Kazakhstan",
+   "Serbia",
+   "Azerbaijan",
+   "Marshall Islands"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Brunei",
+   "series": "GDP per person",
+   "value": 76617.0
+  },
+  "min": {
+   "x": "Marshall Islands",
+   "series": "GDP per person",
+   "value": 6775.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 64536.0,
+   "what": "value GDP per person at Austria"
+  },
+  {
+   "value": 21311.0,
+   "what": "value GDP per person at Azerbaijan"
+  },
+  {
+   "value": 57820.0,
+   "what": "value GDP per person at Bahrain"
+  },
+  {
+   "value": 76617.0,
+   "what": "value GDP per person at Brunei"
+  },
+  {
+   "value": 34703.0,
+   "what": "value GDP per person at Kazakhstan"
+  },
+  {
+   "value": 6775.0,
+   "what": "value GDP per person at Marshall Islands"
+  },
+  {
+   "value": 40117.0,
+   "what": "value GDP per person at Romania"
+  },
+  {
+   "value": 25735.0,
+   "what": "value GDP per person at Serbia"
+  },
+  {
+   "value": 40951.75,
+   "what": "mean GDP per person"
+  },
+  {
+   "value": 43225.0,
+   "what": "difference GDP per person: Austria vs Azerbaijan"
+  },
+  {
+   "value": 3.028295,
+   "what": "ratio GDP per person: Austria / Azerbaijan"
+  },
+  {
+   "value": 0.330219,
+   "what": "ratio GDP per person: Azerbaijan / Austria"
+  },
+  {
+   "value": 6716.0,
+   "what": "difference GDP per person: Austria vs Bahrain"
+  },
+  {
+   "value": 1.116154,
+   "what": "ratio GDP per person: Austria / Bahrain"
+  },
+  {
+   "value": 0.895934,
+   "what": "ratio GDP per person: Bahrain / Austria"
+  },
+  {
+   "value": 12081.0,
+   "what": "difference GDP per person: Austria vs Brunei"
+  },
+  {
+   "value": 0.84232,
+   "what": "ratio GDP per person: Austria / Brunei"
+  },
+  {
+   "value": 1.187198,
+   "what": "ratio GDP per person: Brunei / Austria"
+  },
+  {
+   "value": 29833.0,
+   "what": "difference GDP per person: Austria vs Kazakhstan"
+  },
+  {
+   "value": 1.859666,
+   "what": "ratio GDP per person: Austria / Kazakhstan"
+  },
+  {
+   "value": 0.537731,
+   "what": "ratio GDP per person: Kazakhstan / Austria"
+  },
+  {
+   "value": 57761.0,
+   "what": "difference GDP per person: Austria vs Marshall Islands"
+  },
+  {
+   "value": 9.525609,
+   "what": "ratio GDP per person: Austria / Marshall Islands"
+  },
+  {
+   "value": 0.10498,
+   "what": "ratio GDP per person: Marshall Islands / Austria"
+  },
+  {
+   "value": 24419.0,
+   "what": "difference GDP per person: Austria vs Romania"
+  },
+  {
+   "value": 1.608695,
+   "what": "ratio GDP per person: Austria / Romania"
+  },
+  {
+   "value": 0.621622,
+   "what": "ratio GDP per person: Romania / Austria"
+  },
+  {
+   "value": 38801.0,
+   "what": "difference GDP per person: Austria vs Serbia"
+  },
+  {
+   "value": 2.507713,
+   "what": "ratio GDP per person: Austria / Serbia"
+  },
+  {
+   "value": 0.39877,
+   "what": "ratio GDP per person: Serbia / Austria"
+  },
+  {
+   "value": 36509.0,
+   "what": "difference GDP per person: Azerbaijan vs Bahrain"
+  },
+  {
+   "value": 0.368575,
+   "what": "ratio GDP per person: Azerbaijan / Bahrain"
+  },
+  {
+   "value": 2.713153,
+   "what": "ratio GDP per person: Bahrain / Azerbaijan"
+  },
+  {
+   "value": 55306.0,
+   "what": "difference GDP per person: Azerbaijan vs Brunei"
+  },
+  {
+   "value": 0.27815,
+   "what": "ratio GDP per person: Azerbaijan / Brunei"
+  },
+  {
+   "value": 3.595186,
+   "what": "ratio GDP per person: Brunei / Azerbaijan"
+  },
+  {
+   "value": 13392.0,
+   "what": "difference GDP per person: Azerbaijan vs Kazakhstan"
+  },
+  {
+   "value": 0.614097,
+   "what": "ratio GDP per person: Azerbaijan / Kazakhstan"
+  },
+  {
+   "value": 1.628408,
+   "what": "ratio GDP per person: Kazakhstan / Azerbaijan"
+  },
+  {
+   "value": 14536.0,
+   "what": "difference GDP per person: Azerbaijan vs Marshall Islands"
+  },
+  {
+   "value": 3.145535,
+   "what": "ratio GDP per person: Azerbaijan / Marshall Islands"
+  },
+  {
+   "value": 0.317911,
+   "what": "ratio GDP per person: Marshall Islands / Azerbaijan"
+  },
+  {
+   "value": 18806.0,
+   "what": "difference GDP per person: Azerbaijan vs Romania"
+  },
+  {
+   "value": 0.531221,
+   "what": "ratio GDP per person: Azerbaijan / Romania"
+  },
+  {
+   "value": 1.882455,
+   "what": "ratio GDP per person: Romania / Azerbaijan"
+  },
+  {
+   "value": 4424.0,
+   "what": "difference GDP per person: Azerbaijan vs Serbia"
+  },
+  {
+   "value": 0.828094,
+   "what": "ratio GDP per person: Azerbaijan / Serbia"
+  },
+  {
+   "value": 1.207592,
+   "what": "ratio GDP per person: Serbia / Azerbaijan"
+  },
+  {
+   "value": 18797.0,
+   "what": "difference GDP per person: Bahrain vs Brunei"
+  },
+  {
+   "value": 0.754663,
+   "what": "ratio GDP per person: Bahrain / Brunei"
+  },
+  {
+   "value": 1.325095,
+   "what": "ratio GDP per person: Brunei / Bahrain"
+  },
+  {
+   "value": 23117.0,
+   "what": "difference GDP per person: Bahrain vs Kazakhstan"
+  },
+  {
+   "value": 1.666138,
+   "what": "ratio GDP per person: Bahrain / Kazakhstan"
+  },
+  {
+   "value": 0.60019,
+   "what": "ratio GDP per person: Kazakhstan / Bahrain"
+  },
+  {
+   "value": 51045.0,
+   "what": "difference GDP per person: Bahrain vs Marshall Islands"
+  },
+  {
+   "value": 8.534317,
+   "what": "ratio GDP per person: Bahrain / Marshall Islands"
+  },
+  {
+   "value": 0.117174,
+   "what": "ratio GDP per person: Marshall Islands / Bahrain"
+  },
+  {
+   "value": 17703.0,
+   "what": "difference GDP per person: Bahrain vs Romania"
+  },
+  {
+   "value": 1.441284,
+   "what": "ratio GDP per person: Bahrain / Romania"
+  },
+  {
+   "value": 0.693826,
+   "what": "ratio GDP per person: Romania / Bahrain"
+  },
+  {
+   "value": 32085.0,
+   "what": "difference GDP per person: Bahrain vs Serbia"
+  },
+  {
+   "value": 2.246746,
+   "what": "ratio GDP per person: Bahrain / Serbia"
+  },
+  {
+   "value": 0.445088,
+   "what": "ratio GDP per person: Serbia / Bahrain"
+  },
+  {
+   "value": 41914.0,
+   "what": "difference GDP per person: Brunei vs Kazakhstan"
+  },
+  {
+   "value": 2.207792,
+   "what": "ratio GDP per person: Brunei / Kazakhstan"
+  },
+  {
+   "value": 0.452941,
+   "what": "ratio GDP per person: Kazakhstan / Brunei"
+  },
+  {
+   "value": 69842.0,
+   "what": "difference GDP per person: Brunei vs Marshall Islands"
+  },
+  {
+   "value": 11.308782,
+   "what": "ratio GDP per person: Brunei / Marshall Islands"
+  },
+  {
+   "value": 0.088427,
+   "what": "ratio GDP per person: Marshall Islands / Brunei"
+  },
+  {
+   "value": 36500.0,
+   "what": "difference GDP per person: Brunei vs Romania"
+  },
+  {
+   "value": 1.909839,
+   "what": "ratio GDP per person: Brunei / Romania"
+  },
+  {
+   "value": 0.523604,
+   "what": "ratio GDP per person: Romania / Brunei"
+  },
+  {
+   "value": 50882.0,
+   "what": "difference GDP per person: Brunei vs Serbia"
+  },
+  {
+   "value": 2.977152,
+   "what": "ratio GDP per person: Brunei / Serbia"
+  },
+  {
+   "value": 0.335892,
+   "what": "ratio GDP per person: Serbia / Brunei"
+  },
+  {
+   "value": 27928.0,
+   "what": "difference GDP per person: Kazakhstan vs Marshall Islands"
+  },
+  {
+   "value": 5.122214,
+   "what": "ratio GDP per person: Kazakhstan / Marshall Islands"
+  },
+  {
+   "value": 0.195228,
+   "what": "ratio GDP per person: Marshall Islands / Kazakhstan"
+  },
+  {
+   "value": 5414.0,
+   "what": "difference GDP per person: Kazakhstan vs Romania"
+  },
+  {
+   "value": 0.865045,
+   "what": "ratio GDP per person: Kazakhstan / Romania"
+  },
+  {
+   "value": 1.15601,
+   "what": "ratio GDP per person: Romania / Kazakhstan"
+  },
+  {
+   "value": 8968.0,
+   "what": "difference GDP per person: Kazakhstan vs Serbia"
+  },
+  {
+   "value": 1.348475,
+   "what": "ratio GDP per person: Kazakhstan / Serbia"
+  },
+  {
+   "value": 0.741579,
+   "what": "ratio GDP per person: Serbia / Kazakhstan"
+  },
+  {
+   "value": 33342.0,
+   "what": "difference GDP per person: Marshall Islands vs Romania"
+  },
+  {
+   "value": 0.168881,
+   "what": "ratio GDP per person: Marshall Islands / Romania"
+  },
+  {
+   "value": 5.921328,
+   "what": "ratio GDP per person: Romania / Marshall Islands"
+  },
+  {
+   "value": 18960.0,
+   "what": "difference GDP per person: Marshall Islands vs Serbia"
+  },
+  {
+   "value": 0.26326,
+   "what": "ratio GDP per person: Marshall Islands / Serbia"
+  },
+  {
+   "value": 3.798524,
+   "what": "ratio GDP per person: Serbia / Marshall Islands"
+  },
+  {
+   "value": 14382.0,
+   "what": "difference GDP per person: Romania vs Serbia"
+  },
+  {
+   "value": 1.55885,
+   "what": "ratio GDP per person: Romania / Serbia"
+  },
+  {
+   "value": 0.641499,
+   "what": "ratio GDP per person: Serbia / Romania"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Austria",
+   "Azerbaijan",
+   "Bahrain",
+   "Brunei",
+   "Kazakhstan",
+   "Marshall Islands",
+   "Romania",
+   "Serbia"
+  ],
+  "series": [
+   "GDP per person"
+  ]
+ }
+}

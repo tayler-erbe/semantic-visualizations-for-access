@@ -1,0 +1,776 @@
+{
+ "id": "c081",
+ "type": "stacked_bar",
+ "complexity": "5+",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from coal, gas, hydro, wind and oil, 2011",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Burundi",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Burundi",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Burundi",
+   "series": "Hydro",
+   "value": 86.7
+  },
+  {
+   "x": "Burundi",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "Burundi",
+   "series": "Oil",
+   "value": 6.7
+  },
+  {
+   "x": "Saint Lucia",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Saint Lucia",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Saint Lucia",
+   "series": "Hydro",
+   "value": 0.0
+  },
+  {
+   "x": "Saint Lucia",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "Saint Lucia",
+   "series": "Oil",
+   "value": 100.0
+  },
+  {
+   "x": "Sudan",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Sudan",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Sudan",
+   "series": "Hydro",
+   "value": 75.2
+  },
+  {
+   "x": "Sudan",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "Sudan",
+   "series": "Oil",
+   "value": 23.4
+  },
+  {
+   "x": "United States Virgin Islands",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "United States Virgin Islands",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "United States Virgin Islands",
+   "series": "Hydro",
+   "value": 0.0
+  },
+  {
+   "x": "United States Virgin Islands",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "United States Virgin Islands",
+   "series": "Oil",
+   "value": 100.0
+  }
+ ],
+ "series": {
+  "Coal": {
+   "max": {
+    "at": "Burundi",
+    "value": 0.0
+   },
+   "min": {
+    "at": "Burundi",
+    "value": 0.0
+   },
+   "mean": 0.0
+  },
+  "Gas": {
+   "max": {
+    "at": "Burundi",
+    "value": 0.0
+   },
+   "min": {
+    "at": "Burundi",
+    "value": 0.0
+   },
+   "mean": 0.0
+  },
+  "Hydro": {
+   "max": {
+    "at": "Burundi",
+    "value": 86.7
+   },
+   "min": {
+    "at": "Saint Lucia",
+    "value": 0.0
+   },
+   "mean": 40.475
+  },
+  "Wind": {
+   "max": {
+    "at": "Burundi",
+    "value": 0.0
+   },
+   "min": {
+    "at": "Burundi",
+    "value": 0.0
+   },
+   "mean": 0.0
+  },
+  "Oil": {
+   "max": {
+    "at": "Saint Lucia",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Burundi",
+    "value": 6.7
+   },
+   "mean": 57.525
+  }
+ },
+ "categories": {
+  "Burundi": {
+   "max": {
+    "series": "Hydro",
+    "value": 86.7
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 93.4
+  },
+  "Saint Lucia": {
+   "max": {
+    "series": "Oil",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Sudan": {
+   "max": {
+    "series": "Hydro",
+    "value": 75.2
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 98.6
+  },
+  "United States Virgin Islands": {
+   "max": {
+    "series": "Oil",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.0
+  }
+ },
+ "ranks": {
+  "Coal": [
+   "Burundi",
+   "Saint Lucia",
+   "Sudan",
+   "United States Virgin Islands"
+  ],
+  "Gas": [
+   "Burundi",
+   "Saint Lucia",
+   "Sudan",
+   "United States Virgin Islands"
+  ],
+  "Hydro": [
+   "Burundi",
+   "Sudan",
+   "Saint Lucia",
+   "United States Virgin Islands"
+  ],
+  "Wind": [
+   "Burundi",
+   "Saint Lucia",
+   "Sudan",
+   "United States Virgin Islands"
+  ],
+  "Oil": [
+   "Saint Lucia",
+   "United States Virgin Islands",
+   "Sudan",
+   "Burundi"
+  ],
+  "_total": [
+   "Saint Lucia",
+   "United States Virgin Islands",
+   "Sudan",
+   "Burundi"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "United States Virgin Islands",
+   "series": "Oil",
+   "value": 100.0
+  },
+  "min": {
+   "x": "Burundi",
+   "series": "Coal",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.0,
+   "what": "value Coal at Burundi"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at Burundi"
+  },
+  {
+   "value": 86.7,
+   "what": "value Hydro at Burundi"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at Burundi"
+  },
+  {
+   "value": 6.7,
+   "what": "value Oil at Burundi"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Saint Lucia"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at Saint Lucia"
+  },
+  {
+   "value": 0.0,
+   "what": "value Hydro at Saint Lucia"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at Saint Lucia"
+  },
+  {
+   "value": 100.0,
+   "what": "value Oil at Saint Lucia"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at Sudan"
+  },
+  {
+   "value": 75.2,
+   "what": "value Hydro at Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at Sudan"
+  },
+  {
+   "value": 23.4,
+   "what": "value Oil at Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "value Hydro at United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at United States Virgin Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "value Oil at United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "mean Coal"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Burundi vs Saint Lucia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Burundi vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Burundi vs United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Saint Lucia vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Saint Lucia vs United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Sudan vs United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "mean Gas"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Burundi vs Saint Lucia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Burundi vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Burundi vs United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Saint Lucia vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Saint Lucia vs United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Sudan vs United States Virgin Islands"
+  },
+  {
+   "value": 40.475,
+   "what": "mean Hydro"
+  },
+  {
+   "value": 86.7,
+   "what": "difference Hydro: Burundi vs Saint Lucia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Saint Lucia / Burundi"
+  },
+  {
+   "value": 11.5,
+   "what": "difference Hydro: Burundi vs Sudan"
+  },
+  {
+   "value": 1.152926,
+   "what": "ratio Hydro: Burundi / Sudan"
+  },
+  {
+   "value": 0.867359,
+   "what": "ratio Hydro: Sudan / Burundi"
+  },
+  {
+   "value": 86.7,
+   "what": "difference Hydro: Burundi vs United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: United States Virgin Islands / Burundi"
+  },
+  {
+   "value": 75.2,
+   "what": "difference Hydro: Saint Lucia vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Saint Lucia / Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Hydro: Saint Lucia vs United States Virgin Islands"
+  },
+  {
+   "value": 75.2,
+   "what": "difference Hydro: Sudan vs United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: United States Virgin Islands / Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "mean Wind"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Burundi vs Saint Lucia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Burundi vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Burundi vs United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Saint Lucia vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Saint Lucia vs United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Sudan vs United States Virgin Islands"
+  },
+  {
+   "value": 57.525,
+   "what": "mean Oil"
+  },
+  {
+   "value": 93.3,
+   "what": "difference Oil: Burundi vs Saint Lucia"
+  },
+  {
+   "value": 0.067,
+   "what": "ratio Oil: Burundi / Saint Lucia"
+  },
+  {
+   "value": 14.925373,
+   "what": "ratio Oil: Saint Lucia / Burundi"
+  },
+  {
+   "value": 16.7,
+   "what": "difference Oil: Burundi vs Sudan"
+  },
+  {
+   "value": 0.286325,
+   "what": "ratio Oil: Burundi / Sudan"
+  },
+  {
+   "value": 3.492537,
+   "what": "ratio Oil: Sudan / Burundi"
+  },
+  {
+   "value": 93.3,
+   "what": "difference Oil: Burundi vs United States Virgin Islands"
+  },
+  {
+   "value": 0.067,
+   "what": "ratio Oil: Burundi / United States Virgin Islands"
+  },
+  {
+   "value": 14.925373,
+   "what": "ratio Oil: United States Virgin Islands / Burundi"
+  },
+  {
+   "value": 76.6,
+   "what": "difference Oil: Saint Lucia vs Sudan"
+  },
+  {
+   "value": 4.273504,
+   "what": "ratio Oil: Saint Lucia / Sudan"
+  },
+  {
+   "value": 0.234,
+   "what": "ratio Oil: Sudan / Saint Lucia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Oil: Saint Lucia vs United States Virgin Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Oil: Saint Lucia / United States Virgin Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Oil: United States Virgin Islands / Saint Lucia"
+  },
+  {
+   "value": 76.6,
+   "what": "difference Oil: Sudan vs United States Virgin Islands"
+  },
+  {
+   "value": 0.234,
+   "what": "ratio Oil: Sudan / United States Virgin Islands"
+  },
+  {
+   "value": 4.273504,
+   "what": "ratio Oil: United States Virgin Islands / Sudan"
+  },
+  {
+   "value": 93.4,
+   "what": "total at Burundi"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Burundi: Coal vs Gas"
+  },
+  {
+   "value": 86.7,
+   "what": "difference at Burundi: Coal vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Burundi: Coal vs Wind"
+  },
+  {
+   "value": 6.7,
+   "what": "difference at Burundi: Coal vs Oil"
+  },
+  {
+   "value": 86.7,
+   "what": "difference at Burundi: Gas vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Burundi: Gas vs Wind"
+  },
+  {
+   "value": 6.7,
+   "what": "difference at Burundi: Gas vs Oil"
+  },
+  {
+   "value": 86.7,
+   "what": "difference at Burundi: Hydro vs Wind"
+  },
+  {
+   "value": 80.0,
+   "what": "difference at Burundi: Hydro vs Oil"
+  },
+  {
+   "value": 6.7,
+   "what": "difference at Burundi: Wind vs Oil"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Saint Lucia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Saint Lucia: Coal vs Gas"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Saint Lucia: Coal vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Saint Lucia: Coal vs Wind"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Saint Lucia: Coal vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Saint Lucia: Gas vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Saint Lucia: Gas vs Wind"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Saint Lucia: Gas vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Saint Lucia: Hydro vs Wind"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Saint Lucia: Hydro vs Oil"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Saint Lucia: Wind vs Oil"
+  },
+  {
+   "value": 98.6,
+   "what": "total at Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Sudan: Coal vs Gas"
+  },
+  {
+   "value": 75.2,
+   "what": "difference at Sudan: Coal vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Sudan: Coal vs Wind"
+  },
+  {
+   "value": 23.4,
+   "what": "difference at Sudan: Coal vs Oil"
+  },
+  {
+   "value": 75.2,
+   "what": "difference at Sudan: Gas vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Sudan: Gas vs Wind"
+  },
+  {
+   "value": 23.4,
+   "what": "difference at Sudan: Gas vs Oil"
+  },
+  {
+   "value": 75.2,
+   "what": "difference at Sudan: Hydro vs Wind"
+  },
+  {
+   "value": 51.8,
+   "what": "difference at Sudan: Hydro vs Oil"
+  },
+  {
+   "value": 23.4,
+   "what": "difference at Sudan: Wind vs Oil"
+  },
+  {
+   "value": 100.0,
+   "what": "total at United States Virgin Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at United States Virgin Islands: Coal vs Gas"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at United States Virgin Islands: Coal vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at United States Virgin Islands: Coal vs Wind"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at United States Virgin Islands: Coal vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at United States Virgin Islands: Gas vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at United States Virgin Islands: Gas vs Wind"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at United States Virgin Islands: Gas vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at United States Virgin Islands: Hydro vs Wind"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at United States Virgin Islands: Hydro vs Oil"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at United States Virgin Islands: Wind vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Saint Lucia vs United States Virgin Islands"
+  },
+  {
+   "value": 1.4,
+   "what": "difference in total: Saint Lucia vs Sudan"
+  },
+  {
+   "value": 6.6,
+   "what": "difference in total: Saint Lucia vs Burundi"
+  },
+  {
+   "value": 1.4,
+   "what": "difference in total: United States Virgin Islands vs Sudan"
+  },
+  {
+   "value": 6.6,
+   "what": "difference in total: United States Virgin Islands vs Burundi"
+  },
+  {
+   "value": 5.2,
+   "what": "difference in total: Sudan vs Burundi"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Burundi",
+   "Saint Lucia",
+   "Sudan",
+   "United States Virgin Islands"
+  ],
+  "series": [
+   "Coal",
+   "Gas",
+   "Hydro",
+   "Wind",
+   "Oil"
+  ]
+ }
+}

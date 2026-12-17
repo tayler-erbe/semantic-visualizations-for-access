@@ -1,0 +1,7535 @@
+{
+ "id": "c011",
+ "type": "line",
+ "complexity": "5+",
+ "unit": "million people",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Population, 5 countries, 1968-2023",
+ "x_label": "Year",
+ "y_label": "Population (million people)",
+ "values": [
+  {
+   "x": "1968",
+   "series": "Bulgaria",
+   "value": 8.4
+  },
+  {
+   "x": "1973",
+   "series": "Bulgaria",
+   "value": 8.6
+  },
+  {
+   "x": "1978",
+   "series": "Bulgaria",
+   "value": 8.8
+  },
+  {
+   "x": "1983",
+   "series": "Bulgaria",
+   "value": 8.9
+  },
+  {
+   "x": "1988",
+   "series": "Bulgaria",
+   "value": 9.0
+  },
+  {
+   "x": "1993",
+   "series": "Bulgaria",
+   "value": 8.5
+  },
+  {
+   "x": "1998",
+   "series": "Bulgaria",
+   "value": 8.1
+  },
+  {
+   "x": "2003",
+   "series": "Bulgaria",
+   "value": 7.8
+  },
+  {
+   "x": "2008",
+   "series": "Bulgaria",
+   "value": 7.5
+  },
+  {
+   "x": "2013",
+   "series": "Bulgaria",
+   "value": 7.3
+  },
+  {
+   "x": "2018",
+   "series": "Bulgaria",
+   "value": 7.0
+  },
+  {
+   "x": "2023",
+   "series": "Bulgaria",
+   "value": 6.8
+  },
+  {
+   "x": "1968",
+   "series": "Democratic Republic of Congo",
+   "value": 19.0
+  },
+  {
+   "x": "1973",
+   "series": "Democratic Republic of Congo",
+   "value": 21.8
+  },
+  {
+   "x": "1978",
+   "series": "Democratic Republic of Congo",
+   "value": 25.0
+  },
+  {
+   "x": "1983",
+   "series": "Democratic Republic of Congo",
+   "value": 29.3
+  },
+  {
+   "x": "1988",
+   "series": "Democratic Republic of Congo",
+   "value": 34.4
+  },
+  {
+   "x": "1993",
+   "series": "Democratic Republic of Congo",
+   "value": 40.7
+  },
+  {
+   "x": "1998",
+   "series": "Democratic Republic of Congo",
+   "value": 47.3
+  },
+  {
+   "x": "2003",
+   "series": "Democratic Republic of Congo",
+   "value": 55.3
+  },
+  {
+   "x": "2008",
+   "series": "Democratic Republic of Congo",
+   "value": 64.4
+  },
+  {
+   "x": "2013",
+   "series": "Democratic Republic of Congo",
+   "value": 75.8
+  },
+  {
+   "x": "2018",
+   "series": "Democratic Republic of Congo",
+   "value": 90.0
+  },
+  {
+   "x": "2023",
+   "series": "Democratic Republic of Congo",
+   "value": 105.8
+  },
+  {
+   "x": "1968",
+   "series": "Mozambique",
+   "value": 7.9
+  },
+  {
+   "x": "1973",
+   "series": "Mozambique",
+   "value": 9.0
+  },
+  {
+   "x": "1978",
+   "series": "Mozambique",
+   "value": 10.6
+  },
+  {
+   "x": "1983",
+   "series": "Mozambique",
+   "value": 12.1
+  },
+  {
+   "x": "1988",
+   "series": "Mozambique",
+   "value": 12.8
+  },
+  {
+   "x": "1993",
+   "series": "Mozambique",
+   "value": 14.1
+  },
+  {
+   "x": "1998",
+   "series": "Mozambique",
+   "value": 17.3
+  },
+  {
+   "x": "2003",
+   "series": "Mozambique",
+   "value": 19.4
+  },
+  {
+   "x": "2008",
+   "series": "Mozambique",
+   "value": 21.8
+  },
+  {
+   "x": "2013",
+   "series": "Mozambique",
+   "value": 25.1
+  },
+  {
+   "x": "2018",
+   "series": "Mozambique",
+   "value": 29.0
+  },
+  {
+   "x": "2023",
+   "series": "Mozambique",
+   "value": 33.6
+  },
+  {
+   "x": "1968",
+   "series": "Qatar",
+   "value": 0.1
+  },
+  {
+   "x": "1973",
+   "series": "Qatar",
+   "value": 0.2
+  },
+  {
+   "x": "1978",
+   "series": "Qatar",
+   "value": 0.2
+  },
+  {
+   "x": "1983",
+   "series": "Qatar",
+   "value": 0.3
+  },
+  {
+   "x": "1988",
+   "series": "Qatar",
+   "value": 0.4
+  },
+  {
+   "x": "1993",
+   "series": "Qatar",
+   "value": 0.5
+  },
+  {
+   "x": "1998",
+   "series": "Qatar",
+   "value": 0.6
+  },
+  {
+   "x": "2003",
+   "series": "Qatar",
+   "value": 0.7
+  },
+  {
+   "x": "2008",
+   "series": "Qatar",
+   "value": 1.4
+  },
+  {
+   "x": "2013",
+   "series": "Qatar",
+   "value": 2.0
+  },
+  {
+   "x": "2018",
+   "series": "Qatar",
+   "value": 2.8
+  },
+  {
+   "x": "2023",
+   "series": "Qatar",
+   "value": 3.0
+  },
+  {
+   "x": "1968",
+   "series": "San Marino",
+   "value": 0.0
+  },
+  {
+   "x": "1973",
+   "series": "San Marino",
+   "value": 0.0
+  },
+  {
+   "x": "1978",
+   "series": "San Marino",
+   "value": 0.0
+  },
+  {
+   "x": "1983",
+   "series": "San Marino",
+   "value": 0.0
+  },
+  {
+   "x": "1988",
+   "series": "San Marino",
+   "value": 0.0
+  },
+  {
+   "x": "1993",
+   "series": "San Marino",
+   "value": 0.0
+  },
+  {
+   "x": "1998",
+   "series": "San Marino",
+   "value": 0.0
+  },
+  {
+   "x": "2003",
+   "series": "San Marino",
+   "value": 0.0
+  },
+  {
+   "x": "2008",
+   "series": "San Marino",
+   "value": 0.0
+  },
+  {
+   "x": "2013",
+   "series": "San Marino",
+   "value": 0.0
+  },
+  {
+   "x": "2018",
+   "series": "San Marino",
+   "value": 0.0
+  },
+  {
+   "x": "2023",
+   "series": "San Marino",
+   "value": 0.0
+  }
+ ],
+ "series": {
+  "Bulgaria": {
+   "first": {
+    "at": "1968",
+    "value": 8.4
+   },
+   "last": {
+    "at": "2023",
+    "value": 6.8
+   },
+   "change": -1.6000000000000005,
+   "direction": "down",
+   "pct_change": -19.04761904761905,
+   "max": {
+    "at": "1988",
+    "value": 9.0
+   },
+   "min": {
+    "at": "2023",
+    "value": 6.8
+   },
+   "mean": 8.058333333333334,
+   "largest_step": {
+    "from": "1988",
+    "to": "1993",
+    "change": -0.5
+   },
+   "steps": [
+    {
+     "from": "1968",
+     "to": "1973",
+     "change": 0.1999999999999993,
+     "direction": "up"
+    },
+    {
+     "from": "1973",
+     "to": "1978",
+     "change": 0.20000000000000107,
+     "direction": "up"
+    },
+    {
+     "from": "1978",
+     "to": "1983",
+     "change": 0.09999999999999964,
+     "direction": "up"
+    },
+    {
+     "from": "1983",
+     "to": "1988",
+     "change": 0.09999999999999964,
+     "direction": "up"
+    },
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": -0.5,
+     "direction": "down"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": -0.40000000000000036,
+     "direction": "down"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": -0.2999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": -0.2999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": -0.20000000000000018,
+     "direction": "down"
+    },
+    {
+     "from": "2013",
+     "to": "2018",
+     "change": -0.2999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "2018",
+     "to": "2023",
+     "change": -0.20000000000000018,
+     "direction": "down"
+    }
+   ]
+  },
+  "Democratic Republic of Congo": {
+   "first": {
+    "at": "1968",
+    "value": 19.0
+   },
+   "last": {
+    "at": "2023",
+    "value": 105.8
+   },
+   "change": 86.8,
+   "direction": "up",
+   "pct_change": 456.8421052631579,
+   "max": {
+    "at": "2023",
+    "value": 105.8
+   },
+   "min": {
+    "at": "1968",
+    "value": 19.0
+   },
+   "mean": 50.73333333333333,
+   "largest_step": {
+    "from": "2018",
+    "to": "2023",
+    "change": 15.799999999999997
+   },
+   "steps": [
+    {
+     "from": "1968",
+     "to": "1973",
+     "change": 2.8000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "1973",
+     "to": "1978",
+     "change": 3.1999999999999993,
+     "direction": "up"
+    },
+    {
+     "from": "1978",
+     "to": "1983",
+     "change": 4.300000000000001,
+     "direction": "up"
+    },
+    {
+     "from": "1983",
+     "to": "1988",
+     "change": 5.099999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": 6.300000000000004,
+     "direction": "up"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": 6.599999999999994,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 8.0,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 9.100000000000009,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 11.399999999999991,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2018",
+     "change": 14.200000000000003,
+     "direction": "up"
+    },
+    {
+     "from": "2018",
+     "to": "2023",
+     "change": 15.799999999999997,
+     "direction": "up"
+    }
+   ]
+  },
+  "Mozambique": {
+   "first": {
+    "at": "1968",
+    "value": 7.9
+   },
+   "last": {
+    "at": "2023",
+    "value": 33.6
+   },
+   "change": 25.700000000000003,
+   "direction": "up",
+   "pct_change": 325.3164556962025,
+   "max": {
+    "at": "2023",
+    "value": 33.6
+   },
+   "min": {
+    "at": "1968",
+    "value": 7.9
+   },
+   "mean": 17.724999999999998,
+   "largest_step": {
+    "from": "2018",
+    "to": "2023",
+    "change": 4.600000000000001
+   },
+   "steps": [
+    {
+     "from": "1968",
+     "to": "1973",
+     "change": 1.0999999999999996,
+     "direction": "up"
+    },
+    {
+     "from": "1973",
+     "to": "1978",
+     "change": 1.5999999999999996,
+     "direction": "up"
+    },
+    {
+     "from": "1978",
+     "to": "1983",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "1983",
+     "to": "1988",
+     "change": 0.7000000000000011,
+     "direction": "up"
+    },
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": 1.299999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": 3.200000000000001,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 2.099999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 2.400000000000002,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 3.3000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2018",
+     "change": 3.8999999999999986,
+     "direction": "up"
+    },
+    {
+     "from": "2018",
+     "to": "2023",
+     "change": 4.600000000000001,
+     "direction": "up"
+    }
+   ]
+  },
+  "Qatar": {
+   "first": {
+    "at": "1968",
+    "value": 0.1
+   },
+   "last": {
+    "at": "2023",
+    "value": 3.0
+   },
+   "change": 2.9,
+   "direction": "up",
+   "pct_change": 2899.9999999999995,
+   "max": {
+    "at": "2023",
+    "value": 3.0
+   },
+   "min": {
+    "at": "1968",
+    "value": 0.1
+   },
+   "mean": 1.0166666666666666,
+   "largest_step": {
+    "from": "2013",
+    "to": "2018",
+    "change": 0.7999999999999998
+   },
+   "steps": [
+    {
+     "from": "1968",
+     "to": "1973",
+     "change": 0.1,
+     "direction": "up"
+    },
+    {
+     "from": "1973",
+     "to": "1978",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1978",
+     "to": "1983",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "1983",
+     "to": "1988",
+     "change": 0.10000000000000003,
+     "direction": "up"
+    },
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 0.7,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 0.6000000000000001,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2018",
+     "change": 0.7999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "2018",
+     "to": "2023",
+     "change": 0.20000000000000018,
+     "direction": "up"
+    }
+   ]
+  },
+  "San Marino": {
+   "first": {
+    "at": "1968",
+    "value": 0.0
+   },
+   "last": {
+    "at": "2023",
+    "value": 0.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": null,
+   "max": {
+    "at": "1968",
+    "value": 0.0
+   },
+   "min": {
+    "at": "1968",
+    "value": 0.0
+   },
+   "mean": 0.0,
+   "largest_step": {
+    "from": "1968",
+    "to": "1973",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "1968",
+     "to": "1973",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1973",
+     "to": "1978",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1978",
+     "to": "1983",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1983",
+     "to": "1988",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2013",
+     "to": "2018",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2018",
+     "to": "2023",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1968": {
+   "max": {
+    "series": "Democratic Republic of Congo",
+    "value": 19.0
+   },
+   "min": {
+    "series": "San Marino",
+    "value": 0.0
+   }
+  },
+  "1973": {
+   "max": {
+    "series": "Democratic Republic of Congo",
+    "value": 21.8
+   },
+   "min": {
+    "series": "San Marino",
+    "value": 0.0
+   }
+  },
+  "1978": {
+   "max": {
+    "series": "Democratic Republic of Congo",
+    "value": 25.0
+   },
+   "min": {
+    "series": "San Marino",
+    "value": 0.0
+   }
+  },
+  "1983": {
+   "max": {
+    "series": "Democratic Republic of Congo",
+    "value": 29.3
+   },
+   "min": {
+    "series": "San Marino",
+    "value": 0.0
+   }
+  },
+  "1988": {
+   "max": {
+    "series": "Democratic Republic of Congo",
+    "value": 34.4
+   },
+   "min": {
+    "series": "San Marino",
+    "value": 0.0
+   }
+  },
+  "1993": {
+   "max": {
+    "series": "Democratic Republic of Congo",
+    "value": 40.7
+   },
+   "min": {
+    "series": "San Marino",
+    "value": 0.0
+   }
+  },
+  "1998": {
+   "max": {
+    "series": "Democratic Republic of Congo",
+    "value": 47.3
+   },
+   "min": {
+    "series": "San Marino",
+    "value": 0.0
+   }
+  },
+  "2003": {
+   "max": {
+    "series": "Democratic Republic of Congo",
+    "value": 55.3
+   },
+   "min": {
+    "series": "San Marino",
+    "value": 0.0
+   }
+  },
+  "2008": {
+   "max": {
+    "series": "Democratic Republic of Congo",
+    "value": 64.4
+   },
+   "min": {
+    "series": "San Marino",
+    "value": 0.0
+   }
+  },
+  "2013": {
+   "max": {
+    "series": "Democratic Republic of Congo",
+    "value": 75.8
+   },
+   "min": {
+    "series": "San Marino",
+    "value": 0.0
+   }
+  },
+  "2018": {
+   "max": {
+    "series": "Democratic Republic of Congo",
+    "value": 90.0
+   },
+   "min": {
+    "series": "San Marino",
+    "value": 0.0
+   }
+  },
+  "2023": {
+   "max": {
+    "series": "Democratic Republic of Congo",
+    "value": 105.8
+   },
+   "min": {
+    "series": "San Marino",
+    "value": 0.0
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2023",
+   "series": "Democratic Republic of Congo",
+   "value": 105.8
+  },
+  "min": {
+   "x": "1968",
+   "series": "San Marino",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 8.4,
+   "what": "value Bulgaria at 1968"
+  },
+  {
+   "value": 8.6,
+   "what": "value Bulgaria at 1973"
+  },
+  {
+   "value": 8.8,
+   "what": "value Bulgaria at 1978"
+  },
+  {
+   "value": 8.9,
+   "what": "value Bulgaria at 1983"
+  },
+  {
+   "value": 9.0,
+   "what": "value Bulgaria at 1988"
+  },
+  {
+   "value": 8.5,
+   "what": "value Bulgaria at 1993"
+  },
+  {
+   "value": 8.1,
+   "what": "value Bulgaria at 1998"
+  },
+  {
+   "value": 7.8,
+   "what": "value Bulgaria at 2003"
+  },
+  {
+   "value": 7.5,
+   "what": "value Bulgaria at 2008"
+  },
+  {
+   "value": 7.3,
+   "what": "value Bulgaria at 2013"
+  },
+  {
+   "value": 7.0,
+   "what": "value Bulgaria at 2018"
+  },
+  {
+   "value": 6.8,
+   "what": "value Bulgaria at 2023"
+  },
+  {
+   "value": 19.0,
+   "what": "value Democratic Republic of Congo at 1968"
+  },
+  {
+   "value": 21.8,
+   "what": "value Democratic Republic of Congo at 1973"
+  },
+  {
+   "value": 25.0,
+   "what": "value Democratic Republic of Congo at 1978"
+  },
+  {
+   "value": 29.3,
+   "what": "value Democratic Republic of Congo at 1983"
+  },
+  {
+   "value": 34.4,
+   "what": "value Democratic Republic of Congo at 1988"
+  },
+  {
+   "value": 40.7,
+   "what": "value Democratic Republic of Congo at 1993"
+  },
+  {
+   "value": 47.3,
+   "what": "value Democratic Republic of Congo at 1998"
+  },
+  {
+   "value": 55.3,
+   "what": "value Democratic Republic of Congo at 2003"
+  },
+  {
+   "value": 64.4,
+   "what": "value Democratic Republic of Congo at 2008"
+  },
+  {
+   "value": 75.8,
+   "what": "value Democratic Republic of Congo at 2013"
+  },
+  {
+   "value": 90.0,
+   "what": "value Democratic Republic of Congo at 2018"
+  },
+  {
+   "value": 105.8,
+   "what": "value Democratic Republic of Congo at 2023"
+  },
+  {
+   "value": 7.9,
+   "what": "value Mozambique at 1968"
+  },
+  {
+   "value": 9.0,
+   "what": "value Mozambique at 1973"
+  },
+  {
+   "value": 10.6,
+   "what": "value Mozambique at 1978"
+  },
+  {
+   "value": 12.1,
+   "what": "value Mozambique at 1983"
+  },
+  {
+   "value": 12.8,
+   "what": "value Mozambique at 1988"
+  },
+  {
+   "value": 14.1,
+   "what": "value Mozambique at 1993"
+  },
+  {
+   "value": 17.3,
+   "what": "value Mozambique at 1998"
+  },
+  {
+   "value": 19.4,
+   "what": "value Mozambique at 2003"
+  },
+  {
+   "value": 21.8,
+   "what": "value Mozambique at 2008"
+  },
+  {
+   "value": 25.1,
+   "what": "value Mozambique at 2013"
+  },
+  {
+   "value": 29.0,
+   "what": "value Mozambique at 2018"
+  },
+  {
+   "value": 33.6,
+   "what": "value Mozambique at 2023"
+  },
+  {
+   "value": 0.1,
+   "what": "value Qatar at 1968"
+  },
+  {
+   "value": 0.2,
+   "what": "value Qatar at 1973"
+  },
+  {
+   "value": 0.2,
+   "what": "value Qatar at 1978"
+  },
+  {
+   "value": 0.3,
+   "what": "value Qatar at 1983"
+  },
+  {
+   "value": 0.4,
+   "what": "value Qatar at 1988"
+  },
+  {
+   "value": 0.5,
+   "what": "value Qatar at 1993"
+  },
+  {
+   "value": 0.6,
+   "what": "value Qatar at 1998"
+  },
+  {
+   "value": 0.7,
+   "what": "value Qatar at 2003"
+  },
+  {
+   "value": 1.4,
+   "what": "value Qatar at 2008"
+  },
+  {
+   "value": 2.0,
+   "what": "value Qatar at 2013"
+  },
+  {
+   "value": 2.8,
+   "what": "value Qatar at 2018"
+  },
+  {
+   "value": 3.0,
+   "what": "value Qatar at 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "value San Marino at 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "value San Marino at 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "value San Marino at 1978"
+  },
+  {
+   "value": 0.0,
+   "what": "value San Marino at 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "value San Marino at 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "value San Marino at 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "value San Marino at 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "value San Marino at 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "value San Marino at 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "value San Marino at 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "value San Marino at 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "value San Marino at 2023"
+  },
+  {
+   "value": 1.6,
+   "what": "change Bulgaria 1968 to 2023"
+  },
+  {
+   "value": 8.058333,
+   "what": "mean Bulgaria"
+  },
+  {
+   "value": 19.047619,
+   "what": "percent change Bulgaria"
+  },
+  {
+   "value": 0.2,
+   "what": "change Bulgaria 1968 to 1973"
+  },
+  {
+   "value": 2.380952,
+   "what": "percent change Bulgaria 1968 to 1973"
+  },
+  {
+   "value": 0.4,
+   "what": "change Bulgaria 1968 to 1978"
+  },
+  {
+   "value": 4.761905,
+   "what": "percent change Bulgaria 1968 to 1978"
+  },
+  {
+   "value": 0.5,
+   "what": "change Bulgaria 1968 to 1983"
+  },
+  {
+   "value": 5.952381,
+   "what": "percent change Bulgaria 1968 to 1983"
+  },
+  {
+   "value": 0.6,
+   "what": "change Bulgaria 1968 to 1988"
+  },
+  {
+   "value": 7.142857,
+   "what": "percent change Bulgaria 1968 to 1988"
+  },
+  {
+   "value": 0.1,
+   "what": "change Bulgaria 1968 to 1993"
+  },
+  {
+   "value": 1.190476,
+   "what": "percent change Bulgaria 1968 to 1993"
+  },
+  {
+   "value": 0.3,
+   "what": "change Bulgaria 1968 to 1998"
+  },
+  {
+   "value": 3.571429,
+   "what": "percent change Bulgaria 1968 to 1998"
+  },
+  {
+   "value": 0.6,
+   "what": "change Bulgaria 1968 to 2003"
+  },
+  {
+   "value": 7.142857,
+   "what": "percent change Bulgaria 1968 to 2003"
+  },
+  {
+   "value": 0.9,
+   "what": "change Bulgaria 1968 to 2008"
+  },
+  {
+   "value": 10.714286,
+   "what": "percent change Bulgaria 1968 to 2008"
+  },
+  {
+   "value": 1.1,
+   "what": "change Bulgaria 1968 to 2013"
+  },
+  {
+   "value": 13.095238,
+   "what": "percent change Bulgaria 1968 to 2013"
+  },
+  {
+   "value": 1.4,
+   "what": "change Bulgaria 1968 to 2018"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Bulgaria 1968 to 2018"
+  },
+  {
+   "value": 1.6,
+   "what": "change Bulgaria 1968 to 2023"
+  },
+  {
+   "value": 19.047619,
+   "what": "percent change Bulgaria 1968 to 2023"
+  },
+  {
+   "value": 0.2,
+   "what": "change Bulgaria 1973 to 1978"
+  },
+  {
+   "value": 2.325581,
+   "what": "percent change Bulgaria 1973 to 1978"
+  },
+  {
+   "value": 0.3,
+   "what": "change Bulgaria 1973 to 1983"
+  },
+  {
+   "value": 3.488372,
+   "what": "percent change Bulgaria 1973 to 1983"
+  },
+  {
+   "value": 0.4,
+   "what": "change Bulgaria 1973 to 1988"
+  },
+  {
+   "value": 4.651163,
+   "what": "percent change Bulgaria 1973 to 1988"
+  },
+  {
+   "value": 0.1,
+   "what": "change Bulgaria 1973 to 1993"
+  },
+  {
+   "value": 1.162791,
+   "what": "percent change Bulgaria 1973 to 1993"
+  },
+  {
+   "value": 0.5,
+   "what": "change Bulgaria 1973 to 1998"
+  },
+  {
+   "value": 5.813953,
+   "what": "percent change Bulgaria 1973 to 1998"
+  },
+  {
+   "value": 0.8,
+   "what": "change Bulgaria 1973 to 2003"
+  },
+  {
+   "value": 9.302326,
+   "what": "percent change Bulgaria 1973 to 2003"
+  },
+  {
+   "value": 1.1,
+   "what": "change Bulgaria 1973 to 2008"
+  },
+  {
+   "value": 12.790698,
+   "what": "percent change Bulgaria 1973 to 2008"
+  },
+  {
+   "value": 1.3,
+   "what": "change Bulgaria 1973 to 2013"
+  },
+  {
+   "value": 15.116279,
+   "what": "percent change Bulgaria 1973 to 2013"
+  },
+  {
+   "value": 1.6,
+   "what": "change Bulgaria 1973 to 2018"
+  },
+  {
+   "value": 18.604651,
+   "what": "percent change Bulgaria 1973 to 2018"
+  },
+  {
+   "value": 1.8,
+   "what": "change Bulgaria 1973 to 2023"
+  },
+  {
+   "value": 20.930233,
+   "what": "percent change Bulgaria 1973 to 2023"
+  },
+  {
+   "value": 0.1,
+   "what": "change Bulgaria 1978 to 1983"
+  },
+  {
+   "value": 1.136364,
+   "what": "percent change Bulgaria 1978 to 1983"
+  },
+  {
+   "value": 0.2,
+   "what": "change Bulgaria 1978 to 1988"
+  },
+  {
+   "value": 2.272727,
+   "what": "percent change Bulgaria 1978 to 1988"
+  },
+  {
+   "value": 0.3,
+   "what": "change Bulgaria 1978 to 1993"
+  },
+  {
+   "value": 3.409091,
+   "what": "percent change Bulgaria 1978 to 1993"
+  },
+  {
+   "value": 0.7,
+   "what": "change Bulgaria 1978 to 1998"
+  },
+  {
+   "value": 7.954545,
+   "what": "percent change Bulgaria 1978 to 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "change Bulgaria 1978 to 2003"
+  },
+  {
+   "value": 11.363636,
+   "what": "percent change Bulgaria 1978 to 2003"
+  },
+  {
+   "value": 1.3,
+   "what": "change Bulgaria 1978 to 2008"
+  },
+  {
+   "value": 14.772727,
+   "what": "percent change Bulgaria 1978 to 2008"
+  },
+  {
+   "value": 1.5,
+   "what": "change Bulgaria 1978 to 2013"
+  },
+  {
+   "value": 17.045455,
+   "what": "percent change Bulgaria 1978 to 2013"
+  },
+  {
+   "value": 1.8,
+   "what": "change Bulgaria 1978 to 2018"
+  },
+  {
+   "value": 20.454545,
+   "what": "percent change Bulgaria 1978 to 2018"
+  },
+  {
+   "value": 2.0,
+   "what": "change Bulgaria 1978 to 2023"
+  },
+  {
+   "value": 22.727273,
+   "what": "percent change Bulgaria 1978 to 2023"
+  },
+  {
+   "value": 0.1,
+   "what": "change Bulgaria 1983 to 1988"
+  },
+  {
+   "value": 1.123596,
+   "what": "percent change Bulgaria 1983 to 1988"
+  },
+  {
+   "value": 0.4,
+   "what": "change Bulgaria 1983 to 1993"
+  },
+  {
+   "value": 4.494382,
+   "what": "percent change Bulgaria 1983 to 1993"
+  },
+  {
+   "value": 0.8,
+   "what": "change Bulgaria 1983 to 1998"
+  },
+  {
+   "value": 8.988764,
+   "what": "percent change Bulgaria 1983 to 1998"
+  },
+  {
+   "value": 1.1,
+   "what": "change Bulgaria 1983 to 2003"
+  },
+  {
+   "value": 12.359551,
+   "what": "percent change Bulgaria 1983 to 2003"
+  },
+  {
+   "value": 1.4,
+   "what": "change Bulgaria 1983 to 2008"
+  },
+  {
+   "value": 15.730337,
+   "what": "percent change Bulgaria 1983 to 2008"
+  },
+  {
+   "value": 1.6,
+   "what": "change Bulgaria 1983 to 2013"
+  },
+  {
+   "value": 17.977528,
+   "what": "percent change Bulgaria 1983 to 2013"
+  },
+  {
+   "value": 1.9,
+   "what": "change Bulgaria 1983 to 2018"
+  },
+  {
+   "value": 21.348315,
+   "what": "percent change Bulgaria 1983 to 2018"
+  },
+  {
+   "value": 2.1,
+   "what": "change Bulgaria 1983 to 2023"
+  },
+  {
+   "value": 23.595506,
+   "what": "percent change Bulgaria 1983 to 2023"
+  },
+  {
+   "value": 0.5,
+   "what": "change Bulgaria 1988 to 1993"
+  },
+  {
+   "value": 5.555556,
+   "what": "percent change Bulgaria 1988 to 1993"
+  },
+  {
+   "value": 0.9,
+   "what": "change Bulgaria 1988 to 1998"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Bulgaria 1988 to 1998"
+  },
+  {
+   "value": 1.2,
+   "what": "change Bulgaria 1988 to 2003"
+  },
+  {
+   "value": 13.333333,
+   "what": "percent change Bulgaria 1988 to 2003"
+  },
+  {
+   "value": 1.5,
+   "what": "change Bulgaria 1988 to 2008"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Bulgaria 1988 to 2008"
+  },
+  {
+   "value": 1.7,
+   "what": "change Bulgaria 1988 to 2013"
+  },
+  {
+   "value": 18.888889,
+   "what": "percent change Bulgaria 1988 to 2013"
+  },
+  {
+   "value": 2.0,
+   "what": "change Bulgaria 1988 to 2018"
+  },
+  {
+   "value": 22.222222,
+   "what": "percent change Bulgaria 1988 to 2018"
+  },
+  {
+   "value": 2.2,
+   "what": "change Bulgaria 1988 to 2023"
+  },
+  {
+   "value": 24.444444,
+   "what": "percent change Bulgaria 1988 to 2023"
+  },
+  {
+   "value": 0.4,
+   "what": "change Bulgaria 1993 to 1998"
+  },
+  {
+   "value": 4.705882,
+   "what": "percent change Bulgaria 1993 to 1998"
+  },
+  {
+   "value": 0.7,
+   "what": "change Bulgaria 1993 to 2003"
+  },
+  {
+   "value": 8.235294,
+   "what": "percent change Bulgaria 1993 to 2003"
+  },
+  {
+   "value": 1.0,
+   "what": "change Bulgaria 1993 to 2008"
+  },
+  {
+   "value": 11.764706,
+   "what": "percent change Bulgaria 1993 to 2008"
+  },
+  {
+   "value": 1.2,
+   "what": "change Bulgaria 1993 to 2013"
+  },
+  {
+   "value": 14.117647,
+   "what": "percent change Bulgaria 1993 to 2013"
+  },
+  {
+   "value": 1.5,
+   "what": "change Bulgaria 1993 to 2018"
+  },
+  {
+   "value": 17.647059,
+   "what": "percent change Bulgaria 1993 to 2018"
+  },
+  {
+   "value": 1.7,
+   "what": "change Bulgaria 1993 to 2023"
+  },
+  {
+   "value": 20.0,
+   "what": "percent change Bulgaria 1993 to 2023"
+  },
+  {
+   "value": 0.3,
+   "what": "change Bulgaria 1998 to 2003"
+  },
+  {
+   "value": 3.703704,
+   "what": "percent change Bulgaria 1998 to 2003"
+  },
+  {
+   "value": 0.6,
+   "what": "change Bulgaria 1998 to 2008"
+  },
+  {
+   "value": 7.407407,
+   "what": "percent change Bulgaria 1998 to 2008"
+  },
+  {
+   "value": 0.8,
+   "what": "change Bulgaria 1998 to 2013"
+  },
+  {
+   "value": 9.876543,
+   "what": "percent change Bulgaria 1998 to 2013"
+  },
+  {
+   "value": 1.1,
+   "what": "change Bulgaria 1998 to 2018"
+  },
+  {
+   "value": 13.580247,
+   "what": "percent change Bulgaria 1998 to 2018"
+  },
+  {
+   "value": 1.3,
+   "what": "change Bulgaria 1998 to 2023"
+  },
+  {
+   "value": 16.049383,
+   "what": "percent change Bulgaria 1998 to 2023"
+  },
+  {
+   "value": 0.3,
+   "what": "change Bulgaria 2003 to 2008"
+  },
+  {
+   "value": 3.846154,
+   "what": "percent change Bulgaria 2003 to 2008"
+  },
+  {
+   "value": 0.5,
+   "what": "change Bulgaria 2003 to 2013"
+  },
+  {
+   "value": 6.410256,
+   "what": "percent change Bulgaria 2003 to 2013"
+  },
+  {
+   "value": 0.8,
+   "what": "change Bulgaria 2003 to 2018"
+  },
+  {
+   "value": 10.25641,
+   "what": "percent change Bulgaria 2003 to 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "change Bulgaria 2003 to 2023"
+  },
+  {
+   "value": 12.820513,
+   "what": "percent change Bulgaria 2003 to 2023"
+  },
+  {
+   "value": 0.2,
+   "what": "change Bulgaria 2008 to 2013"
+  },
+  {
+   "value": 2.666667,
+   "what": "percent change Bulgaria 2008 to 2013"
+  },
+  {
+   "value": 0.5,
+   "what": "change Bulgaria 2008 to 2018"
+  },
+  {
+   "value": 6.666667,
+   "what": "percent change Bulgaria 2008 to 2018"
+  },
+  {
+   "value": 0.7,
+   "what": "change Bulgaria 2008 to 2023"
+  },
+  {
+   "value": 9.333333,
+   "what": "percent change Bulgaria 2008 to 2023"
+  },
+  {
+   "value": 0.3,
+   "what": "change Bulgaria 2013 to 2018"
+  },
+  {
+   "value": 4.109589,
+   "what": "percent change Bulgaria 2013 to 2018"
+  },
+  {
+   "value": 0.5,
+   "what": "change Bulgaria 2013 to 2023"
+  },
+  {
+   "value": 6.849315,
+   "what": "percent change Bulgaria 2013 to 2023"
+  },
+  {
+   "value": 0.2,
+   "what": "change Bulgaria 2018 to 2023"
+  },
+  {
+   "value": 2.857143,
+   "what": "percent change Bulgaria 2018 to 2023"
+  },
+  {
+   "value": 86.8,
+   "what": "change Democratic Republic of Congo 1968 to 2023"
+  },
+  {
+   "value": 50.733333,
+   "what": "mean Democratic Republic of Congo"
+  },
+  {
+   "value": 456.842105,
+   "what": "percent change Democratic Republic of Congo"
+  },
+  {
+   "value": 2.8,
+   "what": "change Democratic Republic of Congo 1968 to 1973"
+  },
+  {
+   "value": 14.736842,
+   "what": "percent change Democratic Republic of Congo 1968 to 1973"
+  },
+  {
+   "value": 6.0,
+   "what": "change Democratic Republic of Congo 1968 to 1978"
+  },
+  {
+   "value": 31.578947,
+   "what": "percent change Democratic Republic of Congo 1968 to 1978"
+  },
+  {
+   "value": 10.3,
+   "what": "change Democratic Republic of Congo 1968 to 1983"
+  },
+  {
+   "value": 54.210526,
+   "what": "percent change Democratic Republic of Congo 1968 to 1983"
+  },
+  {
+   "value": 15.4,
+   "what": "change Democratic Republic of Congo 1968 to 1988"
+  },
+  {
+   "value": 81.052632,
+   "what": "percent change Democratic Republic of Congo 1968 to 1988"
+  },
+  {
+   "value": 21.7,
+   "what": "change Democratic Republic of Congo 1968 to 1993"
+  },
+  {
+   "value": 114.210526,
+   "what": "percent change Democratic Republic of Congo 1968 to 1993"
+  },
+  {
+   "value": 28.3,
+   "what": "change Democratic Republic of Congo 1968 to 1998"
+  },
+  {
+   "value": 148.947368,
+   "what": "percent change Democratic Republic of Congo 1968 to 1998"
+  },
+  {
+   "value": 36.3,
+   "what": "change Democratic Republic of Congo 1968 to 2003"
+  },
+  {
+   "value": 191.052632,
+   "what": "percent change Democratic Republic of Congo 1968 to 2003"
+  },
+  {
+   "value": 45.4,
+   "what": "change Democratic Republic of Congo 1968 to 2008"
+  },
+  {
+   "value": 238.947368,
+   "what": "percent change Democratic Republic of Congo 1968 to 2008"
+  },
+  {
+   "value": 56.8,
+   "what": "change Democratic Republic of Congo 1968 to 2013"
+  },
+  {
+   "value": 298.947368,
+   "what": "percent change Democratic Republic of Congo 1968 to 2013"
+  },
+  {
+   "value": 71.0,
+   "what": "change Democratic Republic of Congo 1968 to 2018"
+  },
+  {
+   "value": 373.684211,
+   "what": "percent change Democratic Republic of Congo 1968 to 2018"
+  },
+  {
+   "value": 86.8,
+   "what": "change Democratic Republic of Congo 1968 to 2023"
+  },
+  {
+   "value": 456.842105,
+   "what": "percent change Democratic Republic of Congo 1968 to 2023"
+  },
+  {
+   "value": 3.2,
+   "what": "change Democratic Republic of Congo 1973 to 1978"
+  },
+  {
+   "value": 14.678899,
+   "what": "percent change Democratic Republic of Congo 1973 to 1978"
+  },
+  {
+   "value": 7.5,
+   "what": "change Democratic Republic of Congo 1973 to 1983"
+  },
+  {
+   "value": 34.40367,
+   "what": "percent change Democratic Republic of Congo 1973 to 1983"
+  },
+  {
+   "value": 12.6,
+   "what": "change Democratic Republic of Congo 1973 to 1988"
+  },
+  {
+   "value": 57.798165,
+   "what": "percent change Democratic Republic of Congo 1973 to 1988"
+  },
+  {
+   "value": 18.9,
+   "what": "change Democratic Republic of Congo 1973 to 1993"
+  },
+  {
+   "value": 86.697248,
+   "what": "percent change Democratic Republic of Congo 1973 to 1993"
+  },
+  {
+   "value": 25.5,
+   "what": "change Democratic Republic of Congo 1973 to 1998"
+  },
+  {
+   "value": 116.972477,
+   "what": "percent change Democratic Republic of Congo 1973 to 1998"
+  },
+  {
+   "value": 33.5,
+   "what": "change Democratic Republic of Congo 1973 to 2003"
+  },
+  {
+   "value": 153.669725,
+   "what": "percent change Democratic Republic of Congo 1973 to 2003"
+  },
+  {
+   "value": 42.6,
+   "what": "change Democratic Republic of Congo 1973 to 2008"
+  },
+  {
+   "value": 195.412844,
+   "what": "percent change Democratic Republic of Congo 1973 to 2008"
+  },
+  {
+   "value": 54.0,
+   "what": "change Democratic Republic of Congo 1973 to 2013"
+  },
+  {
+   "value": 247.706422,
+   "what": "percent change Democratic Republic of Congo 1973 to 2013"
+  },
+  {
+   "value": 68.2,
+   "what": "change Democratic Republic of Congo 1973 to 2018"
+  },
+  {
+   "value": 312.844037,
+   "what": "percent change Democratic Republic of Congo 1973 to 2018"
+  },
+  {
+   "value": 84.0,
+   "what": "change Democratic Republic of Congo 1973 to 2023"
+  },
+  {
+   "value": 385.321101,
+   "what": "percent change Democratic Republic of Congo 1973 to 2023"
+  },
+  {
+   "value": 4.3,
+   "what": "change Democratic Republic of Congo 1978 to 1983"
+  },
+  {
+   "value": 17.2,
+   "what": "percent change Democratic Republic of Congo 1978 to 1983"
+  },
+  {
+   "value": 9.4,
+   "what": "change Democratic Republic of Congo 1978 to 1988"
+  },
+  {
+   "value": 37.6,
+   "what": "percent change Democratic Republic of Congo 1978 to 1988"
+  },
+  {
+   "value": 15.7,
+   "what": "change Democratic Republic of Congo 1978 to 1993"
+  },
+  {
+   "value": 62.8,
+   "what": "percent change Democratic Republic of Congo 1978 to 1993"
+  },
+  {
+   "value": 22.3,
+   "what": "change Democratic Republic of Congo 1978 to 1998"
+  },
+  {
+   "value": 89.2,
+   "what": "percent change Democratic Republic of Congo 1978 to 1998"
+  },
+  {
+   "value": 30.3,
+   "what": "change Democratic Republic of Congo 1978 to 2003"
+  },
+  {
+   "value": 121.2,
+   "what": "percent change Democratic Republic of Congo 1978 to 2003"
+  },
+  {
+   "value": 39.4,
+   "what": "change Democratic Republic of Congo 1978 to 2008"
+  },
+  {
+   "value": 157.6,
+   "what": "percent change Democratic Republic of Congo 1978 to 2008"
+  },
+  {
+   "value": 50.8,
+   "what": "change Democratic Republic of Congo 1978 to 2013"
+  },
+  {
+   "value": 203.2,
+   "what": "percent change Democratic Republic of Congo 1978 to 2013"
+  },
+  {
+   "value": 65.0,
+   "what": "change Democratic Republic of Congo 1978 to 2018"
+  },
+  {
+   "value": 260.0,
+   "what": "percent change Democratic Republic of Congo 1978 to 2018"
+  },
+  {
+   "value": 80.8,
+   "what": "change Democratic Republic of Congo 1978 to 2023"
+  },
+  {
+   "value": 323.2,
+   "what": "percent change Democratic Republic of Congo 1978 to 2023"
+  },
+  {
+   "value": 5.1,
+   "what": "change Democratic Republic of Congo 1983 to 1988"
+  },
+  {
+   "value": 17.406143,
+   "what": "percent change Democratic Republic of Congo 1983 to 1988"
+  },
+  {
+   "value": 11.4,
+   "what": "change Democratic Republic of Congo 1983 to 1993"
+  },
+  {
+   "value": 38.90785,
+   "what": "percent change Democratic Republic of Congo 1983 to 1993"
+  },
+  {
+   "value": 18.0,
+   "what": "change Democratic Republic of Congo 1983 to 1998"
+  },
+  {
+   "value": 61.433447,
+   "what": "percent change Democratic Republic of Congo 1983 to 1998"
+  },
+  {
+   "value": 26.0,
+   "what": "change Democratic Republic of Congo 1983 to 2003"
+  },
+  {
+   "value": 88.737201,
+   "what": "percent change Democratic Republic of Congo 1983 to 2003"
+  },
+  {
+   "value": 35.1,
+   "what": "change Democratic Republic of Congo 1983 to 2008"
+  },
+  {
+   "value": 119.795222,
+   "what": "percent change Democratic Republic of Congo 1983 to 2008"
+  },
+  {
+   "value": 46.5,
+   "what": "change Democratic Republic of Congo 1983 to 2013"
+  },
+  {
+   "value": 158.703072,
+   "what": "percent change Democratic Republic of Congo 1983 to 2013"
+  },
+  {
+   "value": 60.7,
+   "what": "change Democratic Republic of Congo 1983 to 2018"
+  },
+  {
+   "value": 207.167235,
+   "what": "percent change Democratic Republic of Congo 1983 to 2018"
+  },
+  {
+   "value": 76.5,
+   "what": "change Democratic Republic of Congo 1983 to 2023"
+  },
+  {
+   "value": 261.09215,
+   "what": "percent change Democratic Republic of Congo 1983 to 2023"
+  },
+  {
+   "value": 6.3,
+   "what": "change Democratic Republic of Congo 1988 to 1993"
+  },
+  {
+   "value": 18.313953,
+   "what": "percent change Democratic Republic of Congo 1988 to 1993"
+  },
+  {
+   "value": 12.9,
+   "what": "change Democratic Republic of Congo 1988 to 1998"
+  },
+  {
+   "value": 37.5,
+   "what": "percent change Democratic Republic of Congo 1988 to 1998"
+  },
+  {
+   "value": 20.9,
+   "what": "change Democratic Republic of Congo 1988 to 2003"
+  },
+  {
+   "value": 60.755814,
+   "what": "percent change Democratic Republic of Congo 1988 to 2003"
+  },
+  {
+   "value": 30.0,
+   "what": "change Democratic Republic of Congo 1988 to 2008"
+  },
+  {
+   "value": 87.209302,
+   "what": "percent change Democratic Republic of Congo 1988 to 2008"
+  },
+  {
+   "value": 41.4,
+   "what": "change Democratic Republic of Congo 1988 to 2013"
+  },
+  {
+   "value": 120.348837,
+   "what": "percent change Democratic Republic of Congo 1988 to 2013"
+  },
+  {
+   "value": 55.6,
+   "what": "change Democratic Republic of Congo 1988 to 2018"
+  },
+  {
+   "value": 161.627907,
+   "what": "percent change Democratic Republic of Congo 1988 to 2018"
+  },
+  {
+   "value": 71.4,
+   "what": "change Democratic Republic of Congo 1988 to 2023"
+  },
+  {
+   "value": 207.55814,
+   "what": "percent change Democratic Republic of Congo 1988 to 2023"
+  },
+  {
+   "value": 6.6,
+   "what": "change Democratic Republic of Congo 1993 to 1998"
+  },
+  {
+   "value": 16.216216,
+   "what": "percent change Democratic Republic of Congo 1993 to 1998"
+  },
+  {
+   "value": 14.6,
+   "what": "change Democratic Republic of Congo 1993 to 2003"
+  },
+  {
+   "value": 35.872236,
+   "what": "percent change Democratic Republic of Congo 1993 to 2003"
+  },
+  {
+   "value": 23.7,
+   "what": "change Democratic Republic of Congo 1993 to 2008"
+  },
+  {
+   "value": 58.230958,
+   "what": "percent change Democratic Republic of Congo 1993 to 2008"
+  },
+  {
+   "value": 35.1,
+   "what": "change Democratic Republic of Congo 1993 to 2013"
+  },
+  {
+   "value": 86.240786,
+   "what": "percent change Democratic Republic of Congo 1993 to 2013"
+  },
+  {
+   "value": 49.3,
+   "what": "change Democratic Republic of Congo 1993 to 2018"
+  },
+  {
+   "value": 121.130221,
+   "what": "percent change Democratic Republic of Congo 1993 to 2018"
+  },
+  {
+   "value": 65.1,
+   "what": "change Democratic Republic of Congo 1993 to 2023"
+  },
+  {
+   "value": 159.95086,
+   "what": "percent change Democratic Republic of Congo 1993 to 2023"
+  },
+  {
+   "value": 8.0,
+   "what": "change Democratic Republic of Congo 1998 to 2003"
+  },
+  {
+   "value": 16.913319,
+   "what": "percent change Democratic Republic of Congo 1998 to 2003"
+  },
+  {
+   "value": 17.1,
+   "what": "change Democratic Republic of Congo 1998 to 2008"
+  },
+  {
+   "value": 36.15222,
+   "what": "percent change Democratic Republic of Congo 1998 to 2008"
+  },
+  {
+   "value": 28.5,
+   "what": "change Democratic Republic of Congo 1998 to 2013"
+  },
+  {
+   "value": 60.2537,
+   "what": "percent change Democratic Republic of Congo 1998 to 2013"
+  },
+  {
+   "value": 42.7,
+   "what": "change Democratic Republic of Congo 1998 to 2018"
+  },
+  {
+   "value": 90.274841,
+   "what": "percent change Democratic Republic of Congo 1998 to 2018"
+  },
+  {
+   "value": 58.5,
+   "what": "change Democratic Republic of Congo 1998 to 2023"
+  },
+  {
+   "value": 123.678647,
+   "what": "percent change Democratic Republic of Congo 1998 to 2023"
+  },
+  {
+   "value": 9.1,
+   "what": "change Democratic Republic of Congo 2003 to 2008"
+  },
+  {
+   "value": 16.455696,
+   "what": "percent change Democratic Republic of Congo 2003 to 2008"
+  },
+  {
+   "value": 20.5,
+   "what": "change Democratic Republic of Congo 2003 to 2013"
+  },
+  {
+   "value": 37.070524,
+   "what": "percent change Democratic Republic of Congo 2003 to 2013"
+  },
+  {
+   "value": 34.7,
+   "what": "change Democratic Republic of Congo 2003 to 2018"
+  },
+  {
+   "value": 62.748644,
+   "what": "percent change Democratic Republic of Congo 2003 to 2018"
+  },
+  {
+   "value": 50.5,
+   "what": "change Democratic Republic of Congo 2003 to 2023"
+  },
+  {
+   "value": 91.320072,
+   "what": "percent change Democratic Republic of Congo 2003 to 2023"
+  },
+  {
+   "value": 11.4,
+   "what": "change Democratic Republic of Congo 2008 to 2013"
+  },
+  {
+   "value": 17.701863,
+   "what": "percent change Democratic Republic of Congo 2008 to 2013"
+  },
+  {
+   "value": 25.6,
+   "what": "change Democratic Republic of Congo 2008 to 2018"
+  },
+  {
+   "value": 39.751553,
+   "what": "percent change Democratic Republic of Congo 2008 to 2018"
+  },
+  {
+   "value": 41.4,
+   "what": "change Democratic Republic of Congo 2008 to 2023"
+  },
+  {
+   "value": 64.285714,
+   "what": "percent change Democratic Republic of Congo 2008 to 2023"
+  },
+  {
+   "value": 14.2,
+   "what": "change Democratic Republic of Congo 2013 to 2018"
+  },
+  {
+   "value": 18.733509,
+   "what": "percent change Democratic Republic of Congo 2013 to 2018"
+  },
+  {
+   "value": 30.0,
+   "what": "change Democratic Republic of Congo 2013 to 2023"
+  },
+  {
+   "value": 39.577836,
+   "what": "percent change Democratic Republic of Congo 2013 to 2023"
+  },
+  {
+   "value": 15.8,
+   "what": "change Democratic Republic of Congo 2018 to 2023"
+  },
+  {
+   "value": 17.555556,
+   "what": "percent change Democratic Republic of Congo 2018 to 2023"
+  },
+  {
+   "value": 25.7,
+   "what": "change Mozambique 1968 to 2023"
+  },
+  {
+   "value": 17.725,
+   "what": "mean Mozambique"
+  },
+  {
+   "value": 325.316456,
+   "what": "percent change Mozambique"
+  },
+  {
+   "value": 1.1,
+   "what": "change Mozambique 1968 to 1973"
+  },
+  {
+   "value": 13.924051,
+   "what": "percent change Mozambique 1968 to 1973"
+  },
+  {
+   "value": 2.7,
+   "what": "change Mozambique 1968 to 1978"
+  },
+  {
+   "value": 34.177215,
+   "what": "percent change Mozambique 1968 to 1978"
+  },
+  {
+   "value": 4.2,
+   "what": "change Mozambique 1968 to 1983"
+  },
+  {
+   "value": 53.164557,
+   "what": "percent change Mozambique 1968 to 1983"
+  },
+  {
+   "value": 4.9,
+   "what": "change Mozambique 1968 to 1988"
+  },
+  {
+   "value": 62.025316,
+   "what": "percent change Mozambique 1968 to 1988"
+  },
+  {
+   "value": 6.2,
+   "what": "change Mozambique 1968 to 1993"
+  },
+  {
+   "value": 78.481013,
+   "what": "percent change Mozambique 1968 to 1993"
+  },
+  {
+   "value": 9.4,
+   "what": "change Mozambique 1968 to 1998"
+  },
+  {
+   "value": 118.987342,
+   "what": "percent change Mozambique 1968 to 1998"
+  },
+  {
+   "value": 11.5,
+   "what": "change Mozambique 1968 to 2003"
+  },
+  {
+   "value": 145.56962,
+   "what": "percent change Mozambique 1968 to 2003"
+  },
+  {
+   "value": 13.9,
+   "what": "change Mozambique 1968 to 2008"
+  },
+  {
+   "value": 175.949367,
+   "what": "percent change Mozambique 1968 to 2008"
+  },
+  {
+   "value": 17.2,
+   "what": "change Mozambique 1968 to 2013"
+  },
+  {
+   "value": 217.721519,
+   "what": "percent change Mozambique 1968 to 2013"
+  },
+  {
+   "value": 21.1,
+   "what": "change Mozambique 1968 to 2018"
+  },
+  {
+   "value": 267.088608,
+   "what": "percent change Mozambique 1968 to 2018"
+  },
+  {
+   "value": 25.7,
+   "what": "change Mozambique 1968 to 2023"
+  },
+  {
+   "value": 325.316456,
+   "what": "percent change Mozambique 1968 to 2023"
+  },
+  {
+   "value": 1.6,
+   "what": "change Mozambique 1973 to 1978"
+  },
+  {
+   "value": 17.777778,
+   "what": "percent change Mozambique 1973 to 1978"
+  },
+  {
+   "value": 3.1,
+   "what": "change Mozambique 1973 to 1983"
+  },
+  {
+   "value": 34.444444,
+   "what": "percent change Mozambique 1973 to 1983"
+  },
+  {
+   "value": 3.8,
+   "what": "change Mozambique 1973 to 1988"
+  },
+  {
+   "value": 42.222222,
+   "what": "percent change Mozambique 1973 to 1988"
+  },
+  {
+   "value": 5.1,
+   "what": "change Mozambique 1973 to 1993"
+  },
+  {
+   "value": 56.666667,
+   "what": "percent change Mozambique 1973 to 1993"
+  },
+  {
+   "value": 8.3,
+   "what": "change Mozambique 1973 to 1998"
+  },
+  {
+   "value": 92.222222,
+   "what": "percent change Mozambique 1973 to 1998"
+  },
+  {
+   "value": 10.4,
+   "what": "change Mozambique 1973 to 2003"
+  },
+  {
+   "value": 115.555556,
+   "what": "percent change Mozambique 1973 to 2003"
+  },
+  {
+   "value": 12.8,
+   "what": "change Mozambique 1973 to 2008"
+  },
+  {
+   "value": 142.222222,
+   "what": "percent change Mozambique 1973 to 2008"
+  },
+  {
+   "value": 16.1,
+   "what": "change Mozambique 1973 to 2013"
+  },
+  {
+   "value": 178.888889,
+   "what": "percent change Mozambique 1973 to 2013"
+  },
+  {
+   "value": 20.0,
+   "what": "change Mozambique 1973 to 2018"
+  },
+  {
+   "value": 222.222222,
+   "what": "percent change Mozambique 1973 to 2018"
+  },
+  {
+   "value": 24.6,
+   "what": "change Mozambique 1973 to 2023"
+  },
+  {
+   "value": 273.333333,
+   "what": "percent change Mozambique 1973 to 2023"
+  },
+  {
+   "value": 1.5,
+   "what": "change Mozambique 1978 to 1983"
+  },
+  {
+   "value": 14.150943,
+   "what": "percent change Mozambique 1978 to 1983"
+  },
+  {
+   "value": 2.2,
+   "what": "change Mozambique 1978 to 1988"
+  },
+  {
+   "value": 20.754717,
+   "what": "percent change Mozambique 1978 to 1988"
+  },
+  {
+   "value": 3.5,
+   "what": "change Mozambique 1978 to 1993"
+  },
+  {
+   "value": 33.018868,
+   "what": "percent change Mozambique 1978 to 1993"
+  },
+  {
+   "value": 6.7,
+   "what": "change Mozambique 1978 to 1998"
+  },
+  {
+   "value": 63.207547,
+   "what": "percent change Mozambique 1978 to 1998"
+  },
+  {
+   "value": 8.8,
+   "what": "change Mozambique 1978 to 2003"
+  },
+  {
+   "value": 83.018868,
+   "what": "percent change Mozambique 1978 to 2003"
+  },
+  {
+   "value": 11.2,
+   "what": "change Mozambique 1978 to 2008"
+  },
+  {
+   "value": 105.660377,
+   "what": "percent change Mozambique 1978 to 2008"
+  },
+  {
+   "value": 14.5,
+   "what": "change Mozambique 1978 to 2013"
+  },
+  {
+   "value": 136.792453,
+   "what": "percent change Mozambique 1978 to 2013"
+  },
+  {
+   "value": 18.4,
+   "what": "change Mozambique 1978 to 2018"
+  },
+  {
+   "value": 173.584906,
+   "what": "percent change Mozambique 1978 to 2018"
+  },
+  {
+   "value": 23.0,
+   "what": "change Mozambique 1978 to 2023"
+  },
+  {
+   "value": 216.981132,
+   "what": "percent change Mozambique 1978 to 2023"
+  },
+  {
+   "value": 0.7,
+   "what": "change Mozambique 1983 to 1988"
+  },
+  {
+   "value": 5.785124,
+   "what": "percent change Mozambique 1983 to 1988"
+  },
+  {
+   "value": 2.0,
+   "what": "change Mozambique 1983 to 1993"
+  },
+  {
+   "value": 16.528926,
+   "what": "percent change Mozambique 1983 to 1993"
+  },
+  {
+   "value": 5.2,
+   "what": "change Mozambique 1983 to 1998"
+  },
+  {
+   "value": 42.975207,
+   "what": "percent change Mozambique 1983 to 1998"
+  },
+  {
+   "value": 7.3,
+   "what": "change Mozambique 1983 to 2003"
+  },
+  {
+   "value": 60.330579,
+   "what": "percent change Mozambique 1983 to 2003"
+  },
+  {
+   "value": 9.7,
+   "what": "change Mozambique 1983 to 2008"
+  },
+  {
+   "value": 80.165289,
+   "what": "percent change Mozambique 1983 to 2008"
+  },
+  {
+   "value": 13.0,
+   "what": "change Mozambique 1983 to 2013"
+  },
+  {
+   "value": 107.438017,
+   "what": "percent change Mozambique 1983 to 2013"
+  },
+  {
+   "value": 16.9,
+   "what": "change Mozambique 1983 to 2018"
+  },
+  {
+   "value": 139.669421,
+   "what": "percent change Mozambique 1983 to 2018"
+  },
+  {
+   "value": 21.5,
+   "what": "change Mozambique 1983 to 2023"
+  },
+  {
+   "value": 177.68595,
+   "what": "percent change Mozambique 1983 to 2023"
+  },
+  {
+   "value": 1.3,
+   "what": "change Mozambique 1988 to 1993"
+  },
+  {
+   "value": 10.15625,
+   "what": "percent change Mozambique 1988 to 1993"
+  },
+  {
+   "value": 4.5,
+   "what": "change Mozambique 1988 to 1998"
+  },
+  {
+   "value": 35.15625,
+   "what": "percent change Mozambique 1988 to 1998"
+  },
+  {
+   "value": 6.6,
+   "what": "change Mozambique 1988 to 2003"
+  },
+  {
+   "value": 51.5625,
+   "what": "percent change Mozambique 1988 to 2003"
+  },
+  {
+   "value": 9.0,
+   "what": "change Mozambique 1988 to 2008"
+  },
+  {
+   "value": 70.3125,
+   "what": "percent change Mozambique 1988 to 2008"
+  },
+  {
+   "value": 12.3,
+   "what": "change Mozambique 1988 to 2013"
+  },
+  {
+   "value": 96.09375,
+   "what": "percent change Mozambique 1988 to 2013"
+  },
+  {
+   "value": 16.2,
+   "what": "change Mozambique 1988 to 2018"
+  },
+  {
+   "value": 126.5625,
+   "what": "percent change Mozambique 1988 to 2018"
+  },
+  {
+   "value": 20.8,
+   "what": "change Mozambique 1988 to 2023"
+  },
+  {
+   "value": 162.5,
+   "what": "percent change Mozambique 1988 to 2023"
+  },
+  {
+   "value": 3.2,
+   "what": "change Mozambique 1993 to 1998"
+  },
+  {
+   "value": 22.695035,
+   "what": "percent change Mozambique 1993 to 1998"
+  },
+  {
+   "value": 5.3,
+   "what": "change Mozambique 1993 to 2003"
+  },
+  {
+   "value": 37.588652,
+   "what": "percent change Mozambique 1993 to 2003"
+  },
+  {
+   "value": 7.7,
+   "what": "change Mozambique 1993 to 2008"
+  },
+  {
+   "value": 54.609929,
+   "what": "percent change Mozambique 1993 to 2008"
+  },
+  {
+   "value": 11.0,
+   "what": "change Mozambique 1993 to 2013"
+  },
+  {
+   "value": 78.014184,
+   "what": "percent change Mozambique 1993 to 2013"
+  },
+  {
+   "value": 14.9,
+   "what": "change Mozambique 1993 to 2018"
+  },
+  {
+   "value": 105.673759,
+   "what": "percent change Mozambique 1993 to 2018"
+  },
+  {
+   "value": 19.5,
+   "what": "change Mozambique 1993 to 2023"
+  },
+  {
+   "value": 138.297872,
+   "what": "percent change Mozambique 1993 to 2023"
+  },
+  {
+   "value": 2.1,
+   "what": "change Mozambique 1998 to 2003"
+  },
+  {
+   "value": 12.138728,
+   "what": "percent change Mozambique 1998 to 2003"
+  },
+  {
+   "value": 4.5,
+   "what": "change Mozambique 1998 to 2008"
+  },
+  {
+   "value": 26.011561,
+   "what": "percent change Mozambique 1998 to 2008"
+  },
+  {
+   "value": 7.8,
+   "what": "change Mozambique 1998 to 2013"
+  },
+  {
+   "value": 45.086705,
+   "what": "percent change Mozambique 1998 to 2013"
+  },
+  {
+   "value": 11.7,
+   "what": "change Mozambique 1998 to 2018"
+  },
+  {
+   "value": 67.630058,
+   "what": "percent change Mozambique 1998 to 2018"
+  },
+  {
+   "value": 16.3,
+   "what": "change Mozambique 1998 to 2023"
+  },
+  {
+   "value": 94.219653,
+   "what": "percent change Mozambique 1998 to 2023"
+  },
+  {
+   "value": 2.4,
+   "what": "change Mozambique 2003 to 2008"
+  },
+  {
+   "value": 12.371134,
+   "what": "percent change Mozambique 2003 to 2008"
+  },
+  {
+   "value": 5.7,
+   "what": "change Mozambique 2003 to 2013"
+  },
+  {
+   "value": 29.381443,
+   "what": "percent change Mozambique 2003 to 2013"
+  },
+  {
+   "value": 9.6,
+   "what": "change Mozambique 2003 to 2018"
+  },
+  {
+   "value": 49.484536,
+   "what": "percent change Mozambique 2003 to 2018"
+  },
+  {
+   "value": 14.2,
+   "what": "change Mozambique 2003 to 2023"
+  },
+  {
+   "value": 73.195876,
+   "what": "percent change Mozambique 2003 to 2023"
+  },
+  {
+   "value": 3.3,
+   "what": "change Mozambique 2008 to 2013"
+  },
+  {
+   "value": 15.137615,
+   "what": "percent change Mozambique 2008 to 2013"
+  },
+  {
+   "value": 7.2,
+   "what": "change Mozambique 2008 to 2018"
+  },
+  {
+   "value": 33.027523,
+   "what": "percent change Mozambique 2008 to 2018"
+  },
+  {
+   "value": 11.8,
+   "what": "change Mozambique 2008 to 2023"
+  },
+  {
+   "value": 54.12844,
+   "what": "percent change Mozambique 2008 to 2023"
+  },
+  {
+   "value": 3.9,
+   "what": "change Mozambique 2013 to 2018"
+  },
+  {
+   "value": 15.537849,
+   "what": "percent change Mozambique 2013 to 2018"
+  },
+  {
+   "value": 8.5,
+   "what": "change Mozambique 2013 to 2023"
+  },
+  {
+   "value": 33.864542,
+   "what": "percent change Mozambique 2013 to 2023"
+  },
+  {
+   "value": 4.6,
+   "what": "change Mozambique 2018 to 2023"
+  },
+  {
+   "value": 15.862069,
+   "what": "percent change Mozambique 2018 to 2023"
+  },
+  {
+   "value": 2.9,
+   "what": "change Qatar 1968 to 2023"
+  },
+  {
+   "value": 1.016667,
+   "what": "mean Qatar"
+  },
+  {
+   "value": 2900.0,
+   "what": "percent change Qatar"
+  },
+  {
+   "value": 0.1,
+   "what": "change Qatar 1968 to 1973"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Qatar 1968 to 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "change Qatar 1968 to 1978"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Qatar 1968 to 1978"
+  },
+  {
+   "value": 0.2,
+   "what": "change Qatar 1968 to 1983"
+  },
+  {
+   "value": 200.0,
+   "what": "percent change Qatar 1968 to 1983"
+  },
+  {
+   "value": 0.3,
+   "what": "change Qatar 1968 to 1988"
+  },
+  {
+   "value": 300.0,
+   "what": "percent change Qatar 1968 to 1988"
+  },
+  {
+   "value": 0.4,
+   "what": "change Qatar 1968 to 1993"
+  },
+  {
+   "value": 400.0,
+   "what": "percent change Qatar 1968 to 1993"
+  },
+  {
+   "value": 0.5,
+   "what": "change Qatar 1968 to 1998"
+  },
+  {
+   "value": 500.0,
+   "what": "percent change Qatar 1968 to 1998"
+  },
+  {
+   "value": 0.6,
+   "what": "change Qatar 1968 to 2003"
+  },
+  {
+   "value": 600.0,
+   "what": "percent change Qatar 1968 to 2003"
+  },
+  {
+   "value": 1.3,
+   "what": "change Qatar 1968 to 2008"
+  },
+  {
+   "value": 1300.0,
+   "what": "percent change Qatar 1968 to 2008"
+  },
+  {
+   "value": 1.9,
+   "what": "change Qatar 1968 to 2013"
+  },
+  {
+   "value": 1900.0,
+   "what": "percent change Qatar 1968 to 2013"
+  },
+  {
+   "value": 2.7,
+   "what": "change Qatar 1968 to 2018"
+  },
+  {
+   "value": 2700.0,
+   "what": "percent change Qatar 1968 to 2018"
+  },
+  {
+   "value": 2.9,
+   "what": "change Qatar 1968 to 2023"
+  },
+  {
+   "value": 2900.0,
+   "what": "percent change Qatar 1968 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change Qatar 1973 to 1978"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Qatar 1973 to 1978"
+  },
+  {
+   "value": 0.1,
+   "what": "change Qatar 1973 to 1983"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Qatar 1973 to 1983"
+  },
+  {
+   "value": 0.2,
+   "what": "change Qatar 1973 to 1988"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Qatar 1973 to 1988"
+  },
+  {
+   "value": 0.3,
+   "what": "change Qatar 1973 to 1993"
+  },
+  {
+   "value": 150.0,
+   "what": "percent change Qatar 1973 to 1993"
+  },
+  {
+   "value": 0.4,
+   "what": "change Qatar 1973 to 1998"
+  },
+  {
+   "value": 200.0,
+   "what": "percent change Qatar 1973 to 1998"
+  },
+  {
+   "value": 0.5,
+   "what": "change Qatar 1973 to 2003"
+  },
+  {
+   "value": 250.0,
+   "what": "percent change Qatar 1973 to 2003"
+  },
+  {
+   "value": 1.2,
+   "what": "change Qatar 1973 to 2008"
+  },
+  {
+   "value": 600.0,
+   "what": "percent change Qatar 1973 to 2008"
+  },
+  {
+   "value": 1.8,
+   "what": "change Qatar 1973 to 2013"
+  },
+  {
+   "value": 900.0,
+   "what": "percent change Qatar 1973 to 2013"
+  },
+  {
+   "value": 2.6,
+   "what": "change Qatar 1973 to 2018"
+  },
+  {
+   "value": 1300.0,
+   "what": "percent change Qatar 1973 to 2018"
+  },
+  {
+   "value": 2.8,
+   "what": "change Qatar 1973 to 2023"
+  },
+  {
+   "value": 1400.0,
+   "what": "percent change Qatar 1973 to 2023"
+  },
+  {
+   "value": 0.1,
+   "what": "change Qatar 1978 to 1983"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Qatar 1978 to 1983"
+  },
+  {
+   "value": 0.2,
+   "what": "change Qatar 1978 to 1988"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Qatar 1978 to 1988"
+  },
+  {
+   "value": 0.3,
+   "what": "change Qatar 1978 to 1993"
+  },
+  {
+   "value": 150.0,
+   "what": "percent change Qatar 1978 to 1993"
+  },
+  {
+   "value": 0.4,
+   "what": "change Qatar 1978 to 1998"
+  },
+  {
+   "value": 200.0,
+   "what": "percent change Qatar 1978 to 1998"
+  },
+  {
+   "value": 0.5,
+   "what": "change Qatar 1978 to 2003"
+  },
+  {
+   "value": 250.0,
+   "what": "percent change Qatar 1978 to 2003"
+  },
+  {
+   "value": 1.2,
+   "what": "change Qatar 1978 to 2008"
+  },
+  {
+   "value": 600.0,
+   "what": "percent change Qatar 1978 to 2008"
+  },
+  {
+   "value": 1.8,
+   "what": "change Qatar 1978 to 2013"
+  },
+  {
+   "value": 900.0,
+   "what": "percent change Qatar 1978 to 2013"
+  },
+  {
+   "value": 2.6,
+   "what": "change Qatar 1978 to 2018"
+  },
+  {
+   "value": 1300.0,
+   "what": "percent change Qatar 1978 to 2018"
+  },
+  {
+   "value": 2.8,
+   "what": "change Qatar 1978 to 2023"
+  },
+  {
+   "value": 1400.0,
+   "what": "percent change Qatar 1978 to 2023"
+  },
+  {
+   "value": 0.1,
+   "what": "change Qatar 1983 to 1988"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Qatar 1983 to 1988"
+  },
+  {
+   "value": 0.2,
+   "what": "change Qatar 1983 to 1993"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change Qatar 1983 to 1993"
+  },
+  {
+   "value": 0.3,
+   "what": "change Qatar 1983 to 1998"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Qatar 1983 to 1998"
+  },
+  {
+   "value": 0.4,
+   "what": "change Qatar 1983 to 2003"
+  },
+  {
+   "value": 133.333333,
+   "what": "percent change Qatar 1983 to 2003"
+  },
+  {
+   "value": 1.1,
+   "what": "change Qatar 1983 to 2008"
+  },
+  {
+   "value": 366.666667,
+   "what": "percent change Qatar 1983 to 2008"
+  },
+  {
+   "value": 1.7,
+   "what": "change Qatar 1983 to 2013"
+  },
+  {
+   "value": 566.666667,
+   "what": "percent change Qatar 1983 to 2013"
+  },
+  {
+   "value": 2.5,
+   "what": "change Qatar 1983 to 2018"
+  },
+  {
+   "value": 833.333333,
+   "what": "percent change Qatar 1983 to 2018"
+  },
+  {
+   "value": 2.7,
+   "what": "change Qatar 1983 to 2023"
+  },
+  {
+   "value": 900.0,
+   "what": "percent change Qatar 1983 to 2023"
+  },
+  {
+   "value": 0.1,
+   "what": "change Qatar 1988 to 1993"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Qatar 1988 to 1993"
+  },
+  {
+   "value": 0.2,
+   "what": "change Qatar 1988 to 1998"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Qatar 1988 to 1998"
+  },
+  {
+   "value": 0.3,
+   "what": "change Qatar 1988 to 2003"
+  },
+  {
+   "value": 75.0,
+   "what": "percent change Qatar 1988 to 2003"
+  },
+  {
+   "value": 1.0,
+   "what": "change Qatar 1988 to 2008"
+  },
+  {
+   "value": 250.0,
+   "what": "percent change Qatar 1988 to 2008"
+  },
+  {
+   "value": 1.6,
+   "what": "change Qatar 1988 to 2013"
+  },
+  {
+   "value": 400.0,
+   "what": "percent change Qatar 1988 to 2013"
+  },
+  {
+   "value": 2.4,
+   "what": "change Qatar 1988 to 2018"
+  },
+  {
+   "value": 600.0,
+   "what": "percent change Qatar 1988 to 2018"
+  },
+  {
+   "value": 2.6,
+   "what": "change Qatar 1988 to 2023"
+  },
+  {
+   "value": 650.0,
+   "what": "percent change Qatar 1988 to 2023"
+  },
+  {
+   "value": 0.1,
+   "what": "change Qatar 1993 to 1998"
+  },
+  {
+   "value": 20.0,
+   "what": "percent change Qatar 1993 to 1998"
+  },
+  {
+   "value": 0.2,
+   "what": "change Qatar 1993 to 2003"
+  },
+  {
+   "value": 40.0,
+   "what": "percent change Qatar 1993 to 2003"
+  },
+  {
+   "value": 0.9,
+   "what": "change Qatar 1993 to 2008"
+  },
+  {
+   "value": 180.0,
+   "what": "percent change Qatar 1993 to 2008"
+  },
+  {
+   "value": 1.5,
+   "what": "change Qatar 1993 to 2013"
+  },
+  {
+   "value": 300.0,
+   "what": "percent change Qatar 1993 to 2013"
+  },
+  {
+   "value": 2.3,
+   "what": "change Qatar 1993 to 2018"
+  },
+  {
+   "value": 460.0,
+   "what": "percent change Qatar 1993 to 2018"
+  },
+  {
+   "value": 2.5,
+   "what": "change Qatar 1993 to 2023"
+  },
+  {
+   "value": 500.0,
+   "what": "percent change Qatar 1993 to 2023"
+  },
+  {
+   "value": 0.1,
+   "what": "change Qatar 1998 to 2003"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Qatar 1998 to 2003"
+  },
+  {
+   "value": 0.8,
+   "what": "change Qatar 1998 to 2008"
+  },
+  {
+   "value": 133.333333,
+   "what": "percent change Qatar 1998 to 2008"
+  },
+  {
+   "value": 1.4,
+   "what": "change Qatar 1998 to 2013"
+  },
+  {
+   "value": 233.333333,
+   "what": "percent change Qatar 1998 to 2013"
+  },
+  {
+   "value": 2.2,
+   "what": "change Qatar 1998 to 2018"
+  },
+  {
+   "value": 366.666667,
+   "what": "percent change Qatar 1998 to 2018"
+  },
+  {
+   "value": 2.4,
+   "what": "change Qatar 1998 to 2023"
+  },
+  {
+   "value": 400.0,
+   "what": "percent change Qatar 1998 to 2023"
+  },
+  {
+   "value": 0.7,
+   "what": "change Qatar 2003 to 2008"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Qatar 2003 to 2008"
+  },
+  {
+   "value": 1.3,
+   "what": "change Qatar 2003 to 2013"
+  },
+  {
+   "value": 185.714286,
+   "what": "percent change Qatar 2003 to 2013"
+  },
+  {
+   "value": 2.1,
+   "what": "change Qatar 2003 to 2018"
+  },
+  {
+   "value": 300.0,
+   "what": "percent change Qatar 2003 to 2018"
+  },
+  {
+   "value": 2.3,
+   "what": "change Qatar 2003 to 2023"
+  },
+  {
+   "value": 328.571429,
+   "what": "percent change Qatar 2003 to 2023"
+  },
+  {
+   "value": 0.6,
+   "what": "change Qatar 2008 to 2013"
+  },
+  {
+   "value": 42.857143,
+   "what": "percent change Qatar 2008 to 2013"
+  },
+  {
+   "value": 1.4,
+   "what": "change Qatar 2008 to 2018"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Qatar 2008 to 2018"
+  },
+  {
+   "value": 1.6,
+   "what": "change Qatar 2008 to 2023"
+  },
+  {
+   "value": 114.285714,
+   "what": "percent change Qatar 2008 to 2023"
+  },
+  {
+   "value": 0.8,
+   "what": "change Qatar 2013 to 2018"
+  },
+  {
+   "value": 40.0,
+   "what": "percent change Qatar 2013 to 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "change Qatar 2013 to 2023"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Qatar 2013 to 2023"
+  },
+  {
+   "value": 0.2,
+   "what": "change Qatar 2018 to 2023"
+  },
+  {
+   "value": 7.142857,
+   "what": "percent change Qatar 2018 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "mean San Marino"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 1978"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1973 to 1978"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1973 to 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1973 to 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1973 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1973 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1973 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1973 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1973 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1973 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1973 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1978 to 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1978 to 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1978 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1978 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1978 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1978 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1978 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1978 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1978 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1983 to 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1983 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1983 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1983 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1983 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1983 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1983 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1983 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1988 to 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1988 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1988 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1988 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1988 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1988 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1988 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1993 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1993 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1993 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1993 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1993 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1993 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1998 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1998 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1998 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1998 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1998 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 2003 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 2003 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 2003 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 2003 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 2008 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 2008 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 2008 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 2013 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 2013 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 2018 to 2023"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Bulgaria: 1968 vs 1973"
+  },
+  {
+   "value": 0.976744,
+   "what": "ratio Bulgaria: 1968 / 1973"
+  },
+  {
+   "value": 1.02381,
+   "what": "ratio Bulgaria: 1973 / 1968"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Bulgaria: 1968 vs 1978"
+  },
+  {
+   "value": 0.954545,
+   "what": "ratio Bulgaria: 1968 / 1978"
+  },
+  {
+   "value": 1.047619,
+   "what": "ratio Bulgaria: 1978 / 1968"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Bulgaria: 1968 vs 1983"
+  },
+  {
+   "value": 0.94382,
+   "what": "ratio Bulgaria: 1968 / 1983"
+  },
+  {
+   "value": 1.059524,
+   "what": "ratio Bulgaria: 1983 / 1968"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Bulgaria: 1968 vs 1988"
+  },
+  {
+   "value": 0.933333,
+   "what": "ratio Bulgaria: 1968 / 1988"
+  },
+  {
+   "value": 1.071429,
+   "what": "ratio Bulgaria: 1988 / 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Bulgaria: 1968 vs 1993"
+  },
+  {
+   "value": 0.988235,
+   "what": "ratio Bulgaria: 1968 / 1993"
+  },
+  {
+   "value": 1.011905,
+   "what": "ratio Bulgaria: 1993 / 1968"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Bulgaria: 1968 vs 1998"
+  },
+  {
+   "value": 1.037037,
+   "what": "ratio Bulgaria: 1968 / 1998"
+  },
+  {
+   "value": 0.964286,
+   "what": "ratio Bulgaria: 1998 / 1968"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Bulgaria: 1968 vs 2003"
+  },
+  {
+   "value": 1.076923,
+   "what": "ratio Bulgaria: 1968 / 2003"
+  },
+  {
+   "value": 0.928571,
+   "what": "ratio Bulgaria: 2003 / 1968"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Bulgaria: 1968 vs 2008"
+  },
+  {
+   "value": 1.12,
+   "what": "ratio Bulgaria: 1968 / 2008"
+  },
+  {
+   "value": 0.892857,
+   "what": "ratio Bulgaria: 2008 / 1968"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Bulgaria: 1968 vs 2013"
+  },
+  {
+   "value": 1.150685,
+   "what": "ratio Bulgaria: 1968 / 2013"
+  },
+  {
+   "value": 0.869048,
+   "what": "ratio Bulgaria: 2013 / 1968"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Bulgaria: 1968 vs 2018"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Bulgaria: 1968 / 2018"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Bulgaria: 2018 / 1968"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Bulgaria: 1968 vs 2023"
+  },
+  {
+   "value": 1.235294,
+   "what": "ratio Bulgaria: 1968 / 2023"
+  },
+  {
+   "value": 0.809524,
+   "what": "ratio Bulgaria: 2023 / 1968"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Bulgaria: 1973 vs 1978"
+  },
+  {
+   "value": 0.977273,
+   "what": "ratio Bulgaria: 1973 / 1978"
+  },
+  {
+   "value": 1.023256,
+   "what": "ratio Bulgaria: 1978 / 1973"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Bulgaria: 1973 vs 1983"
+  },
+  {
+   "value": 0.966292,
+   "what": "ratio Bulgaria: 1973 / 1983"
+  },
+  {
+   "value": 1.034884,
+   "what": "ratio Bulgaria: 1983 / 1973"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Bulgaria: 1973 vs 1988"
+  },
+  {
+   "value": 0.955556,
+   "what": "ratio Bulgaria: 1973 / 1988"
+  },
+  {
+   "value": 1.046512,
+   "what": "ratio Bulgaria: 1988 / 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Bulgaria: 1973 vs 1993"
+  },
+  {
+   "value": 1.011765,
+   "what": "ratio Bulgaria: 1973 / 1993"
+  },
+  {
+   "value": 0.988372,
+   "what": "ratio Bulgaria: 1993 / 1973"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Bulgaria: 1973 vs 1998"
+  },
+  {
+   "value": 1.061728,
+   "what": "ratio Bulgaria: 1973 / 1998"
+  },
+  {
+   "value": 0.94186,
+   "what": "ratio Bulgaria: 1998 / 1973"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Bulgaria: 1973 vs 2003"
+  },
+  {
+   "value": 1.102564,
+   "what": "ratio Bulgaria: 1973 / 2003"
+  },
+  {
+   "value": 0.906977,
+   "what": "ratio Bulgaria: 2003 / 1973"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Bulgaria: 1973 vs 2008"
+  },
+  {
+   "value": 1.146667,
+   "what": "ratio Bulgaria: 1973 / 2008"
+  },
+  {
+   "value": 0.872093,
+   "what": "ratio Bulgaria: 2008 / 1973"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Bulgaria: 1973 vs 2013"
+  },
+  {
+   "value": 1.178082,
+   "what": "ratio Bulgaria: 1973 / 2013"
+  },
+  {
+   "value": 0.848837,
+   "what": "ratio Bulgaria: 2013 / 1973"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Bulgaria: 1973 vs 2018"
+  },
+  {
+   "value": 1.228571,
+   "what": "ratio Bulgaria: 1973 / 2018"
+  },
+  {
+   "value": 0.813953,
+   "what": "ratio Bulgaria: 2018 / 1973"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Bulgaria: 1973 vs 2023"
+  },
+  {
+   "value": 1.264706,
+   "what": "ratio Bulgaria: 1973 / 2023"
+  },
+  {
+   "value": 0.790698,
+   "what": "ratio Bulgaria: 2023 / 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Bulgaria: 1978 vs 1983"
+  },
+  {
+   "value": 0.988764,
+   "what": "ratio Bulgaria: 1978 / 1983"
+  },
+  {
+   "value": 1.011364,
+   "what": "ratio Bulgaria: 1983 / 1978"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Bulgaria: 1978 vs 1988"
+  },
+  {
+   "value": 0.977778,
+   "what": "ratio Bulgaria: 1978 / 1988"
+  },
+  {
+   "value": 1.022727,
+   "what": "ratio Bulgaria: 1988 / 1978"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Bulgaria: 1978 vs 1993"
+  },
+  {
+   "value": 1.035294,
+   "what": "ratio Bulgaria: 1978 / 1993"
+  },
+  {
+   "value": 0.965909,
+   "what": "ratio Bulgaria: 1993 / 1978"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Bulgaria: 1978 vs 1998"
+  },
+  {
+   "value": 1.08642,
+   "what": "ratio Bulgaria: 1978 / 1998"
+  },
+  {
+   "value": 0.920455,
+   "what": "ratio Bulgaria: 1998 / 1978"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Bulgaria: 1978 vs 2003"
+  },
+  {
+   "value": 1.128205,
+   "what": "ratio Bulgaria: 1978 / 2003"
+  },
+  {
+   "value": 0.886364,
+   "what": "ratio Bulgaria: 2003 / 1978"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Bulgaria: 1978 vs 2008"
+  },
+  {
+   "value": 1.173333,
+   "what": "ratio Bulgaria: 1978 / 2008"
+  },
+  {
+   "value": 0.852273,
+   "what": "ratio Bulgaria: 2008 / 1978"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Bulgaria: 1978 vs 2013"
+  },
+  {
+   "value": 1.205479,
+   "what": "ratio Bulgaria: 1978 / 2013"
+  },
+  {
+   "value": 0.829545,
+   "what": "ratio Bulgaria: 2013 / 1978"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Bulgaria: 1978 vs 2018"
+  },
+  {
+   "value": 1.257143,
+   "what": "ratio Bulgaria: 1978 / 2018"
+  },
+  {
+   "value": 0.795455,
+   "what": "ratio Bulgaria: 2018 / 1978"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Bulgaria: 1978 vs 2023"
+  },
+  {
+   "value": 1.294118,
+   "what": "ratio Bulgaria: 1978 / 2023"
+  },
+  {
+   "value": 0.772727,
+   "what": "ratio Bulgaria: 2023 / 1978"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Bulgaria: 1983 vs 1988"
+  },
+  {
+   "value": 0.988889,
+   "what": "ratio Bulgaria: 1983 / 1988"
+  },
+  {
+   "value": 1.011236,
+   "what": "ratio Bulgaria: 1988 / 1983"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Bulgaria: 1983 vs 1993"
+  },
+  {
+   "value": 1.047059,
+   "what": "ratio Bulgaria: 1983 / 1993"
+  },
+  {
+   "value": 0.955056,
+   "what": "ratio Bulgaria: 1993 / 1983"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Bulgaria: 1983 vs 1998"
+  },
+  {
+   "value": 1.098765,
+   "what": "ratio Bulgaria: 1983 / 1998"
+  },
+  {
+   "value": 0.910112,
+   "what": "ratio Bulgaria: 1998 / 1983"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Bulgaria: 1983 vs 2003"
+  },
+  {
+   "value": 1.141026,
+   "what": "ratio Bulgaria: 1983 / 2003"
+  },
+  {
+   "value": 0.876404,
+   "what": "ratio Bulgaria: 2003 / 1983"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Bulgaria: 1983 vs 2008"
+  },
+  {
+   "value": 1.186667,
+   "what": "ratio Bulgaria: 1983 / 2008"
+  },
+  {
+   "value": 0.842697,
+   "what": "ratio Bulgaria: 2008 / 1983"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Bulgaria: 1983 vs 2013"
+  },
+  {
+   "value": 1.219178,
+   "what": "ratio Bulgaria: 1983 / 2013"
+  },
+  {
+   "value": 0.820225,
+   "what": "ratio Bulgaria: 2013 / 1983"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Bulgaria: 1983 vs 2018"
+  },
+  {
+   "value": 1.271429,
+   "what": "ratio Bulgaria: 1983 / 2018"
+  },
+  {
+   "value": 0.786517,
+   "what": "ratio Bulgaria: 2018 / 1983"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Bulgaria: 1983 vs 2023"
+  },
+  {
+   "value": 1.308824,
+   "what": "ratio Bulgaria: 1983 / 2023"
+  },
+  {
+   "value": 0.764045,
+   "what": "ratio Bulgaria: 2023 / 1983"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Bulgaria: 1988 vs 1993"
+  },
+  {
+   "value": 1.058824,
+   "what": "ratio Bulgaria: 1988 / 1993"
+  },
+  {
+   "value": 0.944444,
+   "what": "ratio Bulgaria: 1993 / 1988"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Bulgaria: 1988 vs 1998"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Bulgaria: 1988 / 1998"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Bulgaria: 1998 / 1988"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Bulgaria: 1988 vs 2003"
+  },
+  {
+   "value": 1.153846,
+   "what": "ratio Bulgaria: 1988 / 2003"
+  },
+  {
+   "value": 0.866667,
+   "what": "ratio Bulgaria: 2003 / 1988"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Bulgaria: 1988 vs 2008"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Bulgaria: 1988 / 2008"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Bulgaria: 2008 / 1988"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Bulgaria: 1988 vs 2013"
+  },
+  {
+   "value": 1.232877,
+   "what": "ratio Bulgaria: 1988 / 2013"
+  },
+  {
+   "value": 0.811111,
+   "what": "ratio Bulgaria: 2013 / 1988"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Bulgaria: 1988 vs 2018"
+  },
+  {
+   "value": 1.285714,
+   "what": "ratio Bulgaria: 1988 / 2018"
+  },
+  {
+   "value": 0.777778,
+   "what": "ratio Bulgaria: 2018 / 1988"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Bulgaria: 1988 vs 2023"
+  },
+  {
+   "value": 1.323529,
+   "what": "ratio Bulgaria: 1988 / 2023"
+  },
+  {
+   "value": 0.755556,
+   "what": "ratio Bulgaria: 2023 / 1988"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Bulgaria: 1993 vs 1998"
+  },
+  {
+   "value": 1.049383,
+   "what": "ratio Bulgaria: 1993 / 1998"
+  },
+  {
+   "value": 0.952941,
+   "what": "ratio Bulgaria: 1998 / 1993"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Bulgaria: 1993 vs 2003"
+  },
+  {
+   "value": 1.089744,
+   "what": "ratio Bulgaria: 1993 / 2003"
+  },
+  {
+   "value": 0.917647,
+   "what": "ratio Bulgaria: 2003 / 1993"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Bulgaria: 1993 vs 2008"
+  },
+  {
+   "value": 1.133333,
+   "what": "ratio Bulgaria: 1993 / 2008"
+  },
+  {
+   "value": 0.882353,
+   "what": "ratio Bulgaria: 2008 / 1993"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Bulgaria: 1993 vs 2013"
+  },
+  {
+   "value": 1.164384,
+   "what": "ratio Bulgaria: 1993 / 2013"
+  },
+  {
+   "value": 0.858824,
+   "what": "ratio Bulgaria: 2013 / 1993"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Bulgaria: 1993 vs 2018"
+  },
+  {
+   "value": 1.214286,
+   "what": "ratio Bulgaria: 1993 / 2018"
+  },
+  {
+   "value": 0.823529,
+   "what": "ratio Bulgaria: 2018 / 1993"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Bulgaria: 1993 vs 2023"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Bulgaria: 1993 / 2023"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Bulgaria: 2023 / 1993"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Bulgaria: 1998 vs 2003"
+  },
+  {
+   "value": 1.038462,
+   "what": "ratio Bulgaria: 1998 / 2003"
+  },
+  {
+   "value": 0.962963,
+   "what": "ratio Bulgaria: 2003 / 1998"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Bulgaria: 1998 vs 2008"
+  },
+  {
+   "value": 1.08,
+   "what": "ratio Bulgaria: 1998 / 2008"
+  },
+  {
+   "value": 0.925926,
+   "what": "ratio Bulgaria: 2008 / 1998"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Bulgaria: 1998 vs 2013"
+  },
+  {
+   "value": 1.109589,
+   "what": "ratio Bulgaria: 1998 / 2013"
+  },
+  {
+   "value": 0.901235,
+   "what": "ratio Bulgaria: 2013 / 1998"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Bulgaria: 1998 vs 2018"
+  },
+  {
+   "value": 1.157143,
+   "what": "ratio Bulgaria: 1998 / 2018"
+  },
+  {
+   "value": 0.864198,
+   "what": "ratio Bulgaria: 2018 / 1998"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Bulgaria: 1998 vs 2023"
+  },
+  {
+   "value": 1.191176,
+   "what": "ratio Bulgaria: 1998 / 2023"
+  },
+  {
+   "value": 0.839506,
+   "what": "ratio Bulgaria: 2023 / 1998"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Bulgaria: 2003 vs 2008"
+  },
+  {
+   "value": 1.04,
+   "what": "ratio Bulgaria: 2003 / 2008"
+  },
+  {
+   "value": 0.961538,
+   "what": "ratio Bulgaria: 2008 / 2003"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Bulgaria: 2003 vs 2013"
+  },
+  {
+   "value": 1.068493,
+   "what": "ratio Bulgaria: 2003 / 2013"
+  },
+  {
+   "value": 0.935897,
+   "what": "ratio Bulgaria: 2013 / 2003"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Bulgaria: 2003 vs 2018"
+  },
+  {
+   "value": 1.114286,
+   "what": "ratio Bulgaria: 2003 / 2018"
+  },
+  {
+   "value": 0.897436,
+   "what": "ratio Bulgaria: 2018 / 2003"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Bulgaria: 2003 vs 2023"
+  },
+  {
+   "value": 1.147059,
+   "what": "ratio Bulgaria: 2003 / 2023"
+  },
+  {
+   "value": 0.871795,
+   "what": "ratio Bulgaria: 2023 / 2003"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Bulgaria: 2008 vs 2013"
+  },
+  {
+   "value": 1.027397,
+   "what": "ratio Bulgaria: 2008 / 2013"
+  },
+  {
+   "value": 0.973333,
+   "what": "ratio Bulgaria: 2013 / 2008"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Bulgaria: 2008 vs 2018"
+  },
+  {
+   "value": 1.071429,
+   "what": "ratio Bulgaria: 2008 / 2018"
+  },
+  {
+   "value": 0.933333,
+   "what": "ratio Bulgaria: 2018 / 2008"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Bulgaria: 2008 vs 2023"
+  },
+  {
+   "value": 1.102941,
+   "what": "ratio Bulgaria: 2008 / 2023"
+  },
+  {
+   "value": 0.906667,
+   "what": "ratio Bulgaria: 2023 / 2008"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Bulgaria: 2013 vs 2018"
+  },
+  {
+   "value": 1.042857,
+   "what": "ratio Bulgaria: 2013 / 2018"
+  },
+  {
+   "value": 0.958904,
+   "what": "ratio Bulgaria: 2018 / 2013"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Bulgaria: 2013 vs 2023"
+  },
+  {
+   "value": 1.073529,
+   "what": "ratio Bulgaria: 2013 / 2023"
+  },
+  {
+   "value": 0.931507,
+   "what": "ratio Bulgaria: 2023 / 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Bulgaria: 2018 vs 2023"
+  },
+  {
+   "value": 1.029412,
+   "what": "ratio Bulgaria: 2018 / 2023"
+  },
+  {
+   "value": 0.971429,
+   "what": "ratio Bulgaria: 2023 / 2018"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Democratic Republic of Congo: 1968 vs 1973"
+  },
+  {
+   "value": 0.87156,
+   "what": "ratio Democratic Republic of Congo: 1968 / 1973"
+  },
+  {
+   "value": 1.147368,
+   "what": "ratio Democratic Republic of Congo: 1973 / 1968"
+  },
+  {
+   "value": 6.0,
+   "what": "difference Democratic Republic of Congo: 1968 vs 1978"
+  },
+  {
+   "value": 0.76,
+   "what": "ratio Democratic Republic of Congo: 1968 / 1978"
+  },
+  {
+   "value": 1.315789,
+   "what": "ratio Democratic Republic of Congo: 1978 / 1968"
+  },
+  {
+   "value": 10.3,
+   "what": "difference Democratic Republic of Congo: 1968 vs 1983"
+  },
+  {
+   "value": 0.648464,
+   "what": "ratio Democratic Republic of Congo: 1968 / 1983"
+  },
+  {
+   "value": 1.542105,
+   "what": "ratio Democratic Republic of Congo: 1983 / 1968"
+  },
+  {
+   "value": 15.4,
+   "what": "difference Democratic Republic of Congo: 1968 vs 1988"
+  },
+  {
+   "value": 0.552326,
+   "what": "ratio Democratic Republic of Congo: 1968 / 1988"
+  },
+  {
+   "value": 1.810526,
+   "what": "ratio Democratic Republic of Congo: 1988 / 1968"
+  },
+  {
+   "value": 21.7,
+   "what": "difference Democratic Republic of Congo: 1968 vs 1993"
+  },
+  {
+   "value": 0.46683,
+   "what": "ratio Democratic Republic of Congo: 1968 / 1993"
+  },
+  {
+   "value": 2.142105,
+   "what": "ratio Democratic Republic of Congo: 1993 / 1968"
+  },
+  {
+   "value": 28.3,
+   "what": "difference Democratic Republic of Congo: 1968 vs 1998"
+  },
+  {
+   "value": 0.401691,
+   "what": "ratio Democratic Republic of Congo: 1968 / 1998"
+  },
+  {
+   "value": 2.489474,
+   "what": "ratio Democratic Republic of Congo: 1998 / 1968"
+  },
+  {
+   "value": 36.3,
+   "what": "difference Democratic Republic of Congo: 1968 vs 2003"
+  },
+  {
+   "value": 0.34358,
+   "what": "ratio Democratic Republic of Congo: 1968 / 2003"
+  },
+  {
+   "value": 2.910526,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1968"
+  },
+  {
+   "value": 45.4,
+   "what": "difference Democratic Republic of Congo: 1968 vs 2008"
+  },
+  {
+   "value": 0.295031,
+   "what": "ratio Democratic Republic of Congo: 1968 / 2008"
+  },
+  {
+   "value": 3.389474,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1968"
+  },
+  {
+   "value": 56.8,
+   "what": "difference Democratic Republic of Congo: 1968 vs 2013"
+  },
+  {
+   "value": 0.25066,
+   "what": "ratio Democratic Republic of Congo: 1968 / 2013"
+  },
+  {
+   "value": 3.989474,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1968"
+  },
+  {
+   "value": 71.0,
+   "what": "difference Democratic Republic of Congo: 1968 vs 2018"
+  },
+  {
+   "value": 0.211111,
+   "what": "ratio Democratic Republic of Congo: 1968 / 2018"
+  },
+  {
+   "value": 4.736842,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1968"
+  },
+  {
+   "value": 86.8,
+   "what": "difference Democratic Republic of Congo: 1968 vs 2023"
+  },
+  {
+   "value": 0.179584,
+   "what": "ratio Democratic Republic of Congo: 1968 / 2023"
+  },
+  {
+   "value": 5.568421,
+   "what": "ratio Democratic Republic of Congo: 2023 / 1968"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Democratic Republic of Congo: 1973 vs 1978"
+  },
+  {
+   "value": 0.872,
+   "what": "ratio Democratic Republic of Congo: 1973 / 1978"
+  },
+  {
+   "value": 1.146789,
+   "what": "ratio Democratic Republic of Congo: 1978 / 1973"
+  },
+  {
+   "value": 7.5,
+   "what": "difference Democratic Republic of Congo: 1973 vs 1983"
+  },
+  {
+   "value": 0.744027,
+   "what": "ratio Democratic Republic of Congo: 1973 / 1983"
+  },
+  {
+   "value": 1.344037,
+   "what": "ratio Democratic Republic of Congo: 1983 / 1973"
+  },
+  {
+   "value": 12.6,
+   "what": "difference Democratic Republic of Congo: 1973 vs 1988"
+  },
+  {
+   "value": 0.633721,
+   "what": "ratio Democratic Republic of Congo: 1973 / 1988"
+  },
+  {
+   "value": 1.577982,
+   "what": "ratio Democratic Republic of Congo: 1988 / 1973"
+  },
+  {
+   "value": 18.9,
+   "what": "difference Democratic Republic of Congo: 1973 vs 1993"
+  },
+  {
+   "value": 0.535627,
+   "what": "ratio Democratic Republic of Congo: 1973 / 1993"
+  },
+  {
+   "value": 1.866972,
+   "what": "ratio Democratic Republic of Congo: 1993 / 1973"
+  },
+  {
+   "value": 25.5,
+   "what": "difference Democratic Republic of Congo: 1973 vs 1998"
+  },
+  {
+   "value": 0.460888,
+   "what": "ratio Democratic Republic of Congo: 1973 / 1998"
+  },
+  {
+   "value": 2.169725,
+   "what": "ratio Democratic Republic of Congo: 1998 / 1973"
+  },
+  {
+   "value": 33.5,
+   "what": "difference Democratic Republic of Congo: 1973 vs 2003"
+  },
+  {
+   "value": 0.394213,
+   "what": "ratio Democratic Republic of Congo: 1973 / 2003"
+  },
+  {
+   "value": 2.536697,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1973"
+  },
+  {
+   "value": 42.6,
+   "what": "difference Democratic Republic of Congo: 1973 vs 2008"
+  },
+  {
+   "value": 0.338509,
+   "what": "ratio Democratic Republic of Congo: 1973 / 2008"
+  },
+  {
+   "value": 2.954128,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1973"
+  },
+  {
+   "value": 54.0,
+   "what": "difference Democratic Republic of Congo: 1973 vs 2013"
+  },
+  {
+   "value": 0.287599,
+   "what": "ratio Democratic Republic of Congo: 1973 / 2013"
+  },
+  {
+   "value": 3.477064,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1973"
+  },
+  {
+   "value": 68.2,
+   "what": "difference Democratic Republic of Congo: 1973 vs 2018"
+  },
+  {
+   "value": 0.242222,
+   "what": "ratio Democratic Republic of Congo: 1973 / 2018"
+  },
+  {
+   "value": 4.12844,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1973"
+  },
+  {
+   "value": 84.0,
+   "what": "difference Democratic Republic of Congo: 1973 vs 2023"
+  },
+  {
+   "value": 0.206049,
+   "what": "ratio Democratic Republic of Congo: 1973 / 2023"
+  },
+  {
+   "value": 4.853211,
+   "what": "ratio Democratic Republic of Congo: 2023 / 1973"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Democratic Republic of Congo: 1978 vs 1983"
+  },
+  {
+   "value": 0.853242,
+   "what": "ratio Democratic Republic of Congo: 1978 / 1983"
+  },
+  {
+   "value": 1.172,
+   "what": "ratio Democratic Republic of Congo: 1983 / 1978"
+  },
+  {
+   "value": 9.4,
+   "what": "difference Democratic Republic of Congo: 1978 vs 1988"
+  },
+  {
+   "value": 0.726744,
+   "what": "ratio Democratic Republic of Congo: 1978 / 1988"
+  },
+  {
+   "value": 1.376,
+   "what": "ratio Democratic Republic of Congo: 1988 / 1978"
+  },
+  {
+   "value": 15.7,
+   "what": "difference Democratic Republic of Congo: 1978 vs 1993"
+  },
+  {
+   "value": 0.614251,
+   "what": "ratio Democratic Republic of Congo: 1978 / 1993"
+  },
+  {
+   "value": 1.628,
+   "what": "ratio Democratic Republic of Congo: 1993 / 1978"
+  },
+  {
+   "value": 22.3,
+   "what": "difference Democratic Republic of Congo: 1978 vs 1998"
+  },
+  {
+   "value": 0.528541,
+   "what": "ratio Democratic Republic of Congo: 1978 / 1998"
+  },
+  {
+   "value": 1.892,
+   "what": "ratio Democratic Republic of Congo: 1998 / 1978"
+  },
+  {
+   "value": 30.3,
+   "what": "difference Democratic Republic of Congo: 1978 vs 2003"
+  },
+  {
+   "value": 0.45208,
+   "what": "ratio Democratic Republic of Congo: 1978 / 2003"
+  },
+  {
+   "value": 2.212,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1978"
+  },
+  {
+   "value": 39.4,
+   "what": "difference Democratic Republic of Congo: 1978 vs 2008"
+  },
+  {
+   "value": 0.388199,
+   "what": "ratio Democratic Republic of Congo: 1978 / 2008"
+  },
+  {
+   "value": 2.576,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1978"
+  },
+  {
+   "value": 50.8,
+   "what": "difference Democratic Republic of Congo: 1978 vs 2013"
+  },
+  {
+   "value": 0.329815,
+   "what": "ratio Democratic Republic of Congo: 1978 / 2013"
+  },
+  {
+   "value": 3.032,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1978"
+  },
+  {
+   "value": 65.0,
+   "what": "difference Democratic Republic of Congo: 1978 vs 2018"
+  },
+  {
+   "value": 0.277778,
+   "what": "ratio Democratic Republic of Congo: 1978 / 2018"
+  },
+  {
+   "value": 3.6,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1978"
+  },
+  {
+   "value": 80.8,
+   "what": "difference Democratic Republic of Congo: 1978 vs 2023"
+  },
+  {
+   "value": 0.236295,
+   "what": "ratio Democratic Republic of Congo: 1978 / 2023"
+  },
+  {
+   "value": 4.232,
+   "what": "ratio Democratic Republic of Congo: 2023 / 1978"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Democratic Republic of Congo: 1983 vs 1988"
+  },
+  {
+   "value": 0.851744,
+   "what": "ratio Democratic Republic of Congo: 1983 / 1988"
+  },
+  {
+   "value": 1.174061,
+   "what": "ratio Democratic Republic of Congo: 1988 / 1983"
+  },
+  {
+   "value": 11.4,
+   "what": "difference Democratic Republic of Congo: 1983 vs 1993"
+  },
+  {
+   "value": 0.719902,
+   "what": "ratio Democratic Republic of Congo: 1983 / 1993"
+  },
+  {
+   "value": 1.389078,
+   "what": "ratio Democratic Republic of Congo: 1993 / 1983"
+  },
+  {
+   "value": 18.0,
+   "what": "difference Democratic Republic of Congo: 1983 vs 1998"
+  },
+  {
+   "value": 0.61945,
+   "what": "ratio Democratic Republic of Congo: 1983 / 1998"
+  },
+  {
+   "value": 1.614334,
+   "what": "ratio Democratic Republic of Congo: 1998 / 1983"
+  },
+  {
+   "value": 26.0,
+   "what": "difference Democratic Republic of Congo: 1983 vs 2003"
+  },
+  {
+   "value": 0.529837,
+   "what": "ratio Democratic Republic of Congo: 1983 / 2003"
+  },
+  {
+   "value": 1.887372,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1983"
+  },
+  {
+   "value": 35.1,
+   "what": "difference Democratic Republic of Congo: 1983 vs 2008"
+  },
+  {
+   "value": 0.454969,
+   "what": "ratio Democratic Republic of Congo: 1983 / 2008"
+  },
+  {
+   "value": 2.197952,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1983"
+  },
+  {
+   "value": 46.5,
+   "what": "difference Democratic Republic of Congo: 1983 vs 2013"
+  },
+  {
+   "value": 0.386544,
+   "what": "ratio Democratic Republic of Congo: 1983 / 2013"
+  },
+  {
+   "value": 2.587031,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1983"
+  },
+  {
+   "value": 60.7,
+   "what": "difference Democratic Republic of Congo: 1983 vs 2018"
+  },
+  {
+   "value": 0.325556,
+   "what": "ratio Democratic Republic of Congo: 1983 / 2018"
+  },
+  {
+   "value": 3.071672,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1983"
+  },
+  {
+   "value": 76.5,
+   "what": "difference Democratic Republic of Congo: 1983 vs 2023"
+  },
+  {
+   "value": 0.276938,
+   "what": "ratio Democratic Republic of Congo: 1983 / 2023"
+  },
+  {
+   "value": 3.610922,
+   "what": "ratio Democratic Republic of Congo: 2023 / 1983"
+  },
+  {
+   "value": 6.3,
+   "what": "difference Democratic Republic of Congo: 1988 vs 1993"
+  },
+  {
+   "value": 0.845209,
+   "what": "ratio Democratic Republic of Congo: 1988 / 1993"
+  },
+  {
+   "value": 1.18314,
+   "what": "ratio Democratic Republic of Congo: 1993 / 1988"
+  },
+  {
+   "value": 12.9,
+   "what": "difference Democratic Republic of Congo: 1988 vs 1998"
+  },
+  {
+   "value": 0.727273,
+   "what": "ratio Democratic Republic of Congo: 1988 / 1998"
+  },
+  {
+   "value": 1.375,
+   "what": "ratio Democratic Republic of Congo: 1998 / 1988"
+  },
+  {
+   "value": 20.9,
+   "what": "difference Democratic Republic of Congo: 1988 vs 2003"
+  },
+  {
+   "value": 0.622061,
+   "what": "ratio Democratic Republic of Congo: 1988 / 2003"
+  },
+  {
+   "value": 1.607558,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1988"
+  },
+  {
+   "value": 30.0,
+   "what": "difference Democratic Republic of Congo: 1988 vs 2008"
+  },
+  {
+   "value": 0.534161,
+   "what": "ratio Democratic Republic of Congo: 1988 / 2008"
+  },
+  {
+   "value": 1.872093,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1988"
+  },
+  {
+   "value": 41.4,
+   "what": "difference Democratic Republic of Congo: 1988 vs 2013"
+  },
+  {
+   "value": 0.453826,
+   "what": "ratio Democratic Republic of Congo: 1988 / 2013"
+  },
+  {
+   "value": 2.203488,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1988"
+  },
+  {
+   "value": 55.6,
+   "what": "difference Democratic Republic of Congo: 1988 vs 2018"
+  },
+  {
+   "value": 0.382222,
+   "what": "ratio Democratic Republic of Congo: 1988 / 2018"
+  },
+  {
+   "value": 2.616279,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1988"
+  },
+  {
+   "value": 71.4,
+   "what": "difference Democratic Republic of Congo: 1988 vs 2023"
+  },
+  {
+   "value": 0.325142,
+   "what": "ratio Democratic Republic of Congo: 1988 / 2023"
+  },
+  {
+   "value": 3.075581,
+   "what": "ratio Democratic Republic of Congo: 2023 / 1988"
+  },
+  {
+   "value": 6.6,
+   "what": "difference Democratic Republic of Congo: 1993 vs 1998"
+  },
+  {
+   "value": 0.860465,
+   "what": "ratio Democratic Republic of Congo: 1993 / 1998"
+  },
+  {
+   "value": 1.162162,
+   "what": "ratio Democratic Republic of Congo: 1998 / 1993"
+  },
+  {
+   "value": 14.6,
+   "what": "difference Democratic Republic of Congo: 1993 vs 2003"
+  },
+  {
+   "value": 0.735986,
+   "what": "ratio Democratic Republic of Congo: 1993 / 2003"
+  },
+  {
+   "value": 1.358722,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1993"
+  },
+  {
+   "value": 23.7,
+   "what": "difference Democratic Republic of Congo: 1993 vs 2008"
+  },
+  {
+   "value": 0.631988,
+   "what": "ratio Democratic Republic of Congo: 1993 / 2008"
+  },
+  {
+   "value": 1.58231,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1993"
+  },
+  {
+   "value": 35.1,
+   "what": "difference Democratic Republic of Congo: 1993 vs 2013"
+  },
+  {
+   "value": 0.536939,
+   "what": "ratio Democratic Republic of Congo: 1993 / 2013"
+  },
+  {
+   "value": 1.862408,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1993"
+  },
+  {
+   "value": 49.3,
+   "what": "difference Democratic Republic of Congo: 1993 vs 2018"
+  },
+  {
+   "value": 0.452222,
+   "what": "ratio Democratic Republic of Congo: 1993 / 2018"
+  },
+  {
+   "value": 2.211302,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1993"
+  },
+  {
+   "value": 65.1,
+   "what": "difference Democratic Republic of Congo: 1993 vs 2023"
+  },
+  {
+   "value": 0.384688,
+   "what": "ratio Democratic Republic of Congo: 1993 / 2023"
+  },
+  {
+   "value": 2.599509,
+   "what": "ratio Democratic Republic of Congo: 2023 / 1993"
+  },
+  {
+   "value": 8.0,
+   "what": "difference Democratic Republic of Congo: 1998 vs 2003"
+  },
+  {
+   "value": 0.855335,
+   "what": "ratio Democratic Republic of Congo: 1998 / 2003"
+  },
+  {
+   "value": 1.169133,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1998"
+  },
+  {
+   "value": 17.1,
+   "what": "difference Democratic Republic of Congo: 1998 vs 2008"
+  },
+  {
+   "value": 0.734472,
+   "what": "ratio Democratic Republic of Congo: 1998 / 2008"
+  },
+  {
+   "value": 1.361522,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1998"
+  },
+  {
+   "value": 28.5,
+   "what": "difference Democratic Republic of Congo: 1998 vs 2013"
+  },
+  {
+   "value": 0.624011,
+   "what": "ratio Democratic Republic of Congo: 1998 / 2013"
+  },
+  {
+   "value": 1.602537,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1998"
+  },
+  {
+   "value": 42.7,
+   "what": "difference Democratic Republic of Congo: 1998 vs 2018"
+  },
+  {
+   "value": 0.525556,
+   "what": "ratio Democratic Republic of Congo: 1998 / 2018"
+  },
+  {
+   "value": 1.902748,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1998"
+  },
+  {
+   "value": 58.5,
+   "what": "difference Democratic Republic of Congo: 1998 vs 2023"
+  },
+  {
+   "value": 0.44707,
+   "what": "ratio Democratic Republic of Congo: 1998 / 2023"
+  },
+  {
+   "value": 2.236786,
+   "what": "ratio Democratic Republic of Congo: 2023 / 1998"
+  },
+  {
+   "value": 9.1,
+   "what": "difference Democratic Republic of Congo: 2003 vs 2008"
+  },
+  {
+   "value": 0.858696,
+   "what": "ratio Democratic Republic of Congo: 2003 / 2008"
+  },
+  {
+   "value": 1.164557,
+   "what": "ratio Democratic Republic of Congo: 2008 / 2003"
+  },
+  {
+   "value": 20.5,
+   "what": "difference Democratic Republic of Congo: 2003 vs 2013"
+  },
+  {
+   "value": 0.729551,
+   "what": "ratio Democratic Republic of Congo: 2003 / 2013"
+  },
+  {
+   "value": 1.370705,
+   "what": "ratio Democratic Republic of Congo: 2013 / 2003"
+  },
+  {
+   "value": 34.7,
+   "what": "difference Democratic Republic of Congo: 2003 vs 2018"
+  },
+  {
+   "value": 0.614444,
+   "what": "ratio Democratic Republic of Congo: 2003 / 2018"
+  },
+  {
+   "value": 1.627486,
+   "what": "ratio Democratic Republic of Congo: 2018 / 2003"
+  },
+  {
+   "value": 50.5,
+   "what": "difference Democratic Republic of Congo: 2003 vs 2023"
+  },
+  {
+   "value": 0.522684,
+   "what": "ratio Democratic Republic of Congo: 2003 / 2023"
+  },
+  {
+   "value": 1.913201,
+   "what": "ratio Democratic Republic of Congo: 2023 / 2003"
+  },
+  {
+   "value": 11.4,
+   "what": "difference Democratic Republic of Congo: 2008 vs 2013"
+  },
+  {
+   "value": 0.849604,
+   "what": "ratio Democratic Republic of Congo: 2008 / 2013"
+  },
+  {
+   "value": 1.177019,
+   "what": "ratio Democratic Republic of Congo: 2013 / 2008"
+  },
+  {
+   "value": 25.6,
+   "what": "difference Democratic Republic of Congo: 2008 vs 2018"
+  },
+  {
+   "value": 0.715556,
+   "what": "ratio Democratic Republic of Congo: 2008 / 2018"
+  },
+  {
+   "value": 1.397516,
+   "what": "ratio Democratic Republic of Congo: 2018 / 2008"
+  },
+  {
+   "value": 41.4,
+   "what": "difference Democratic Republic of Congo: 2008 vs 2023"
+  },
+  {
+   "value": 0.608696,
+   "what": "ratio Democratic Republic of Congo: 2008 / 2023"
+  },
+  {
+   "value": 1.642857,
+   "what": "ratio Democratic Republic of Congo: 2023 / 2008"
+  },
+  {
+   "value": 14.2,
+   "what": "difference Democratic Republic of Congo: 2013 vs 2018"
+  },
+  {
+   "value": 0.842222,
+   "what": "ratio Democratic Republic of Congo: 2013 / 2018"
+  },
+  {
+   "value": 1.187335,
+   "what": "ratio Democratic Republic of Congo: 2018 / 2013"
+  },
+  {
+   "value": 30.0,
+   "what": "difference Democratic Republic of Congo: 2013 vs 2023"
+  },
+  {
+   "value": 0.716446,
+   "what": "ratio Democratic Republic of Congo: 2013 / 2023"
+  },
+  {
+   "value": 1.395778,
+   "what": "ratio Democratic Republic of Congo: 2023 / 2013"
+  },
+  {
+   "value": 15.8,
+   "what": "difference Democratic Republic of Congo: 2018 vs 2023"
+  },
+  {
+   "value": 0.850662,
+   "what": "ratio Democratic Republic of Congo: 2018 / 2023"
+  },
+  {
+   "value": 1.175556,
+   "what": "ratio Democratic Republic of Congo: 2023 / 2018"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Mozambique: 1968 vs 1973"
+  },
+  {
+   "value": 0.877778,
+   "what": "ratio Mozambique: 1968 / 1973"
+  },
+  {
+   "value": 1.139241,
+   "what": "ratio Mozambique: 1973 / 1968"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Mozambique: 1968 vs 1978"
+  },
+  {
+   "value": 0.745283,
+   "what": "ratio Mozambique: 1968 / 1978"
+  },
+  {
+   "value": 1.341772,
+   "what": "ratio Mozambique: 1978 / 1968"
+  },
+  {
+   "value": 4.2,
+   "what": "difference Mozambique: 1968 vs 1983"
+  },
+  {
+   "value": 0.652893,
+   "what": "ratio Mozambique: 1968 / 1983"
+  },
+  {
+   "value": 1.531646,
+   "what": "ratio Mozambique: 1983 / 1968"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Mozambique: 1968 vs 1988"
+  },
+  {
+   "value": 0.617188,
+   "what": "ratio Mozambique: 1968 / 1988"
+  },
+  {
+   "value": 1.620253,
+   "what": "ratio Mozambique: 1988 / 1968"
+  },
+  {
+   "value": 6.2,
+   "what": "difference Mozambique: 1968 vs 1993"
+  },
+  {
+   "value": 0.560284,
+   "what": "ratio Mozambique: 1968 / 1993"
+  },
+  {
+   "value": 1.78481,
+   "what": "ratio Mozambique: 1993 / 1968"
+  },
+  {
+   "value": 9.4,
+   "what": "difference Mozambique: 1968 vs 1998"
+  },
+  {
+   "value": 0.456647,
+   "what": "ratio Mozambique: 1968 / 1998"
+  },
+  {
+   "value": 2.189873,
+   "what": "ratio Mozambique: 1998 / 1968"
+  },
+  {
+   "value": 11.5,
+   "what": "difference Mozambique: 1968 vs 2003"
+  },
+  {
+   "value": 0.407216,
+   "what": "ratio Mozambique: 1968 / 2003"
+  },
+  {
+   "value": 2.455696,
+   "what": "ratio Mozambique: 2003 / 1968"
+  },
+  {
+   "value": 13.9,
+   "what": "difference Mozambique: 1968 vs 2008"
+  },
+  {
+   "value": 0.362385,
+   "what": "ratio Mozambique: 1968 / 2008"
+  },
+  {
+   "value": 2.759494,
+   "what": "ratio Mozambique: 2008 / 1968"
+  },
+  {
+   "value": 17.2,
+   "what": "difference Mozambique: 1968 vs 2013"
+  },
+  {
+   "value": 0.314741,
+   "what": "ratio Mozambique: 1968 / 2013"
+  },
+  {
+   "value": 3.177215,
+   "what": "ratio Mozambique: 2013 / 1968"
+  },
+  {
+   "value": 21.1,
+   "what": "difference Mozambique: 1968 vs 2018"
+  },
+  {
+   "value": 0.272414,
+   "what": "ratio Mozambique: 1968 / 2018"
+  },
+  {
+   "value": 3.670886,
+   "what": "ratio Mozambique: 2018 / 1968"
+  },
+  {
+   "value": 25.7,
+   "what": "difference Mozambique: 1968 vs 2023"
+  },
+  {
+   "value": 0.235119,
+   "what": "ratio Mozambique: 1968 / 2023"
+  },
+  {
+   "value": 4.253165,
+   "what": "ratio Mozambique: 2023 / 1968"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Mozambique: 1973 vs 1978"
+  },
+  {
+   "value": 0.849057,
+   "what": "ratio Mozambique: 1973 / 1978"
+  },
+  {
+   "value": 1.177778,
+   "what": "ratio Mozambique: 1978 / 1973"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Mozambique: 1973 vs 1983"
+  },
+  {
+   "value": 0.743802,
+   "what": "ratio Mozambique: 1973 / 1983"
+  },
+  {
+   "value": 1.344444,
+   "what": "ratio Mozambique: 1983 / 1973"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Mozambique: 1973 vs 1988"
+  },
+  {
+   "value": 0.703125,
+   "what": "ratio Mozambique: 1973 / 1988"
+  },
+  {
+   "value": 1.422222,
+   "what": "ratio Mozambique: 1988 / 1973"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Mozambique: 1973 vs 1993"
+  },
+  {
+   "value": 0.638298,
+   "what": "ratio Mozambique: 1973 / 1993"
+  },
+  {
+   "value": 1.566667,
+   "what": "ratio Mozambique: 1993 / 1973"
+  },
+  {
+   "value": 8.3,
+   "what": "difference Mozambique: 1973 vs 1998"
+  },
+  {
+   "value": 0.520231,
+   "what": "ratio Mozambique: 1973 / 1998"
+  },
+  {
+   "value": 1.922222,
+   "what": "ratio Mozambique: 1998 / 1973"
+  },
+  {
+   "value": 10.4,
+   "what": "difference Mozambique: 1973 vs 2003"
+  },
+  {
+   "value": 0.463918,
+   "what": "ratio Mozambique: 1973 / 2003"
+  },
+  {
+   "value": 2.155556,
+   "what": "ratio Mozambique: 2003 / 1973"
+  },
+  {
+   "value": 12.8,
+   "what": "difference Mozambique: 1973 vs 2008"
+  },
+  {
+   "value": 0.412844,
+   "what": "ratio Mozambique: 1973 / 2008"
+  },
+  {
+   "value": 2.422222,
+   "what": "ratio Mozambique: 2008 / 1973"
+  },
+  {
+   "value": 16.1,
+   "what": "difference Mozambique: 1973 vs 2013"
+  },
+  {
+   "value": 0.358566,
+   "what": "ratio Mozambique: 1973 / 2013"
+  },
+  {
+   "value": 2.788889,
+   "what": "ratio Mozambique: 2013 / 1973"
+  },
+  {
+   "value": 20.0,
+   "what": "difference Mozambique: 1973 vs 2018"
+  },
+  {
+   "value": 0.310345,
+   "what": "ratio Mozambique: 1973 / 2018"
+  },
+  {
+   "value": 3.222222,
+   "what": "ratio Mozambique: 2018 / 1973"
+  },
+  {
+   "value": 24.6,
+   "what": "difference Mozambique: 1973 vs 2023"
+  },
+  {
+   "value": 0.267857,
+   "what": "ratio Mozambique: 1973 / 2023"
+  },
+  {
+   "value": 3.733333,
+   "what": "ratio Mozambique: 2023 / 1973"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Mozambique: 1978 vs 1983"
+  },
+  {
+   "value": 0.876033,
+   "what": "ratio Mozambique: 1978 / 1983"
+  },
+  {
+   "value": 1.141509,
+   "what": "ratio Mozambique: 1983 / 1978"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Mozambique: 1978 vs 1988"
+  },
+  {
+   "value": 0.828125,
+   "what": "ratio Mozambique: 1978 / 1988"
+  },
+  {
+   "value": 1.207547,
+   "what": "ratio Mozambique: 1988 / 1978"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Mozambique: 1978 vs 1993"
+  },
+  {
+   "value": 0.751773,
+   "what": "ratio Mozambique: 1978 / 1993"
+  },
+  {
+   "value": 1.330189,
+   "what": "ratio Mozambique: 1993 / 1978"
+  },
+  {
+   "value": 6.7,
+   "what": "difference Mozambique: 1978 vs 1998"
+  },
+  {
+   "value": 0.612717,
+   "what": "ratio Mozambique: 1978 / 1998"
+  },
+  {
+   "value": 1.632075,
+   "what": "ratio Mozambique: 1998 / 1978"
+  },
+  {
+   "value": 8.8,
+   "what": "difference Mozambique: 1978 vs 2003"
+  },
+  {
+   "value": 0.546392,
+   "what": "ratio Mozambique: 1978 / 2003"
+  },
+  {
+   "value": 1.830189,
+   "what": "ratio Mozambique: 2003 / 1978"
+  },
+  {
+   "value": 11.2,
+   "what": "difference Mozambique: 1978 vs 2008"
+  },
+  {
+   "value": 0.486239,
+   "what": "ratio Mozambique: 1978 / 2008"
+  },
+  {
+   "value": 2.056604,
+   "what": "ratio Mozambique: 2008 / 1978"
+  },
+  {
+   "value": 14.5,
+   "what": "difference Mozambique: 1978 vs 2013"
+  },
+  {
+   "value": 0.422311,
+   "what": "ratio Mozambique: 1978 / 2013"
+  },
+  {
+   "value": 2.367925,
+   "what": "ratio Mozambique: 2013 / 1978"
+  },
+  {
+   "value": 18.4,
+   "what": "difference Mozambique: 1978 vs 2018"
+  },
+  {
+   "value": 0.365517,
+   "what": "ratio Mozambique: 1978 / 2018"
+  },
+  {
+   "value": 2.735849,
+   "what": "ratio Mozambique: 2018 / 1978"
+  },
+  {
+   "value": 23.0,
+   "what": "difference Mozambique: 1978 vs 2023"
+  },
+  {
+   "value": 0.315476,
+   "what": "ratio Mozambique: 1978 / 2023"
+  },
+  {
+   "value": 3.169811,
+   "what": "ratio Mozambique: 2023 / 1978"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Mozambique: 1983 vs 1988"
+  },
+  {
+   "value": 0.945312,
+   "what": "ratio Mozambique: 1983 / 1988"
+  },
+  {
+   "value": 1.057851,
+   "what": "ratio Mozambique: 1988 / 1983"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Mozambique: 1983 vs 1993"
+  },
+  {
+   "value": 0.858156,
+   "what": "ratio Mozambique: 1983 / 1993"
+  },
+  {
+   "value": 1.165289,
+   "what": "ratio Mozambique: 1993 / 1983"
+  },
+  {
+   "value": 5.2,
+   "what": "difference Mozambique: 1983 vs 1998"
+  },
+  {
+   "value": 0.699422,
+   "what": "ratio Mozambique: 1983 / 1998"
+  },
+  {
+   "value": 1.429752,
+   "what": "ratio Mozambique: 1998 / 1983"
+  },
+  {
+   "value": 7.3,
+   "what": "difference Mozambique: 1983 vs 2003"
+  },
+  {
+   "value": 0.623711,
+   "what": "ratio Mozambique: 1983 / 2003"
+  },
+  {
+   "value": 1.603306,
+   "what": "ratio Mozambique: 2003 / 1983"
+  },
+  {
+   "value": 9.7,
+   "what": "difference Mozambique: 1983 vs 2008"
+  },
+  {
+   "value": 0.555046,
+   "what": "ratio Mozambique: 1983 / 2008"
+  },
+  {
+   "value": 1.801653,
+   "what": "ratio Mozambique: 2008 / 1983"
+  },
+  {
+   "value": 13.0,
+   "what": "difference Mozambique: 1983 vs 2013"
+  },
+  {
+   "value": 0.482072,
+   "what": "ratio Mozambique: 1983 / 2013"
+  },
+  {
+   "value": 2.07438,
+   "what": "ratio Mozambique: 2013 / 1983"
+  },
+  {
+   "value": 16.9,
+   "what": "difference Mozambique: 1983 vs 2018"
+  },
+  {
+   "value": 0.417241,
+   "what": "ratio Mozambique: 1983 / 2018"
+  },
+  {
+   "value": 2.396694,
+   "what": "ratio Mozambique: 2018 / 1983"
+  },
+  {
+   "value": 21.5,
+   "what": "difference Mozambique: 1983 vs 2023"
+  },
+  {
+   "value": 0.360119,
+   "what": "ratio Mozambique: 1983 / 2023"
+  },
+  {
+   "value": 2.77686,
+   "what": "ratio Mozambique: 2023 / 1983"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Mozambique: 1988 vs 1993"
+  },
+  {
+   "value": 0.907801,
+   "what": "ratio Mozambique: 1988 / 1993"
+  },
+  {
+   "value": 1.101562,
+   "what": "ratio Mozambique: 1993 / 1988"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Mozambique: 1988 vs 1998"
+  },
+  {
+   "value": 0.739884,
+   "what": "ratio Mozambique: 1988 / 1998"
+  },
+  {
+   "value": 1.351562,
+   "what": "ratio Mozambique: 1998 / 1988"
+  },
+  {
+   "value": 6.6,
+   "what": "difference Mozambique: 1988 vs 2003"
+  },
+  {
+   "value": 0.659794,
+   "what": "ratio Mozambique: 1988 / 2003"
+  },
+  {
+   "value": 1.515625,
+   "what": "ratio Mozambique: 2003 / 1988"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Mozambique: 1988 vs 2008"
+  },
+  {
+   "value": 0.587156,
+   "what": "ratio Mozambique: 1988 / 2008"
+  },
+  {
+   "value": 1.703125,
+   "what": "ratio Mozambique: 2008 / 1988"
+  },
+  {
+   "value": 12.3,
+   "what": "difference Mozambique: 1988 vs 2013"
+  },
+  {
+   "value": 0.50996,
+   "what": "ratio Mozambique: 1988 / 2013"
+  },
+  {
+   "value": 1.960938,
+   "what": "ratio Mozambique: 2013 / 1988"
+  },
+  {
+   "value": 16.2,
+   "what": "difference Mozambique: 1988 vs 2018"
+  },
+  {
+   "value": 0.441379,
+   "what": "ratio Mozambique: 1988 / 2018"
+  },
+  {
+   "value": 2.265625,
+   "what": "ratio Mozambique: 2018 / 1988"
+  },
+  {
+   "value": 20.8,
+   "what": "difference Mozambique: 1988 vs 2023"
+  },
+  {
+   "value": 0.380952,
+   "what": "ratio Mozambique: 1988 / 2023"
+  },
+  {
+   "value": 2.625,
+   "what": "ratio Mozambique: 2023 / 1988"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Mozambique: 1993 vs 1998"
+  },
+  {
+   "value": 0.815029,
+   "what": "ratio Mozambique: 1993 / 1998"
+  },
+  {
+   "value": 1.22695,
+   "what": "ratio Mozambique: 1998 / 1993"
+  },
+  {
+   "value": 5.3,
+   "what": "difference Mozambique: 1993 vs 2003"
+  },
+  {
+   "value": 0.726804,
+   "what": "ratio Mozambique: 1993 / 2003"
+  },
+  {
+   "value": 1.375887,
+   "what": "ratio Mozambique: 2003 / 1993"
+  },
+  {
+   "value": 7.7,
+   "what": "difference Mozambique: 1993 vs 2008"
+  },
+  {
+   "value": 0.646789,
+   "what": "ratio Mozambique: 1993 / 2008"
+  },
+  {
+   "value": 1.546099,
+   "what": "ratio Mozambique: 2008 / 1993"
+  },
+  {
+   "value": 11.0,
+   "what": "difference Mozambique: 1993 vs 2013"
+  },
+  {
+   "value": 0.561753,
+   "what": "ratio Mozambique: 1993 / 2013"
+  },
+  {
+   "value": 1.780142,
+   "what": "ratio Mozambique: 2013 / 1993"
+  },
+  {
+   "value": 14.9,
+   "what": "difference Mozambique: 1993 vs 2018"
+  },
+  {
+   "value": 0.486207,
+   "what": "ratio Mozambique: 1993 / 2018"
+  },
+  {
+   "value": 2.056738,
+   "what": "ratio Mozambique: 2018 / 1993"
+  },
+  {
+   "value": 19.5,
+   "what": "difference Mozambique: 1993 vs 2023"
+  },
+  {
+   "value": 0.419643,
+   "what": "ratio Mozambique: 1993 / 2023"
+  },
+  {
+   "value": 2.382979,
+   "what": "ratio Mozambique: 2023 / 1993"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Mozambique: 1998 vs 2003"
+  },
+  {
+   "value": 0.891753,
+   "what": "ratio Mozambique: 1998 / 2003"
+  },
+  {
+   "value": 1.121387,
+   "what": "ratio Mozambique: 2003 / 1998"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Mozambique: 1998 vs 2008"
+  },
+  {
+   "value": 0.793578,
+   "what": "ratio Mozambique: 1998 / 2008"
+  },
+  {
+   "value": 1.260116,
+   "what": "ratio Mozambique: 2008 / 1998"
+  },
+  {
+   "value": 7.8,
+   "what": "difference Mozambique: 1998 vs 2013"
+  },
+  {
+   "value": 0.689243,
+   "what": "ratio Mozambique: 1998 / 2013"
+  },
+  {
+   "value": 1.450867,
+   "what": "ratio Mozambique: 2013 / 1998"
+  },
+  {
+   "value": 11.7,
+   "what": "difference Mozambique: 1998 vs 2018"
+  },
+  {
+   "value": 0.596552,
+   "what": "ratio Mozambique: 1998 / 2018"
+  },
+  {
+   "value": 1.676301,
+   "what": "ratio Mozambique: 2018 / 1998"
+  },
+  {
+   "value": 16.3,
+   "what": "difference Mozambique: 1998 vs 2023"
+  },
+  {
+   "value": 0.514881,
+   "what": "ratio Mozambique: 1998 / 2023"
+  },
+  {
+   "value": 1.942197,
+   "what": "ratio Mozambique: 2023 / 1998"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Mozambique: 2003 vs 2008"
+  },
+  {
+   "value": 0.889908,
+   "what": "ratio Mozambique: 2003 / 2008"
+  },
+  {
+   "value": 1.123711,
+   "what": "ratio Mozambique: 2008 / 2003"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Mozambique: 2003 vs 2013"
+  },
+  {
+   "value": 0.772908,
+   "what": "ratio Mozambique: 2003 / 2013"
+  },
+  {
+   "value": 1.293814,
+   "what": "ratio Mozambique: 2013 / 2003"
+  },
+  {
+   "value": 9.6,
+   "what": "difference Mozambique: 2003 vs 2018"
+  },
+  {
+   "value": 0.668966,
+   "what": "ratio Mozambique: 2003 / 2018"
+  },
+  {
+   "value": 1.494845,
+   "what": "ratio Mozambique: 2018 / 2003"
+  },
+  {
+   "value": 14.2,
+   "what": "difference Mozambique: 2003 vs 2023"
+  },
+  {
+   "value": 0.577381,
+   "what": "ratio Mozambique: 2003 / 2023"
+  },
+  {
+   "value": 1.731959,
+   "what": "ratio Mozambique: 2023 / 2003"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Mozambique: 2008 vs 2013"
+  },
+  {
+   "value": 0.868526,
+   "what": "ratio Mozambique: 2008 / 2013"
+  },
+  {
+   "value": 1.151376,
+   "what": "ratio Mozambique: 2013 / 2008"
+  },
+  {
+   "value": 7.2,
+   "what": "difference Mozambique: 2008 vs 2018"
+  },
+  {
+   "value": 0.751724,
+   "what": "ratio Mozambique: 2008 / 2018"
+  },
+  {
+   "value": 1.330275,
+   "what": "ratio Mozambique: 2018 / 2008"
+  },
+  {
+   "value": 11.8,
+   "what": "difference Mozambique: 2008 vs 2023"
+  },
+  {
+   "value": 0.64881,
+   "what": "ratio Mozambique: 2008 / 2023"
+  },
+  {
+   "value": 1.541284,
+   "what": "ratio Mozambique: 2023 / 2008"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Mozambique: 2013 vs 2018"
+  },
+  {
+   "value": 0.865517,
+   "what": "ratio Mozambique: 2013 / 2018"
+  },
+  {
+   "value": 1.155378,
+   "what": "ratio Mozambique: 2018 / 2013"
+  },
+  {
+   "value": 8.5,
+   "what": "difference Mozambique: 2013 vs 2023"
+  },
+  {
+   "value": 0.747024,
+   "what": "ratio Mozambique: 2013 / 2023"
+  },
+  {
+   "value": 1.338645,
+   "what": "ratio Mozambique: 2023 / 2013"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Mozambique: 2018 vs 2023"
+  },
+  {
+   "value": 0.863095,
+   "what": "ratio Mozambique: 2018 / 2023"
+  },
+  {
+   "value": 1.158621,
+   "what": "ratio Mozambique: 2023 / 2018"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Qatar: 1968 vs 1973"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Qatar: 1968 / 1973"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Qatar: 1973 / 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Qatar: 1968 vs 1978"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Qatar: 1968 / 1978"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Qatar: 1978 / 1968"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Qatar: 1968 vs 1983"
+  },
+  {
+   "value": 0.333333,
+   "what": "ratio Qatar: 1968 / 1983"
+  },
+  {
+   "value": 3.0,
+   "what": "ratio Qatar: 1983 / 1968"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Qatar: 1968 vs 1988"
+  },
+  {
+   "value": 0.25,
+   "what": "ratio Qatar: 1968 / 1988"
+  },
+  {
+   "value": 4.0,
+   "what": "ratio Qatar: 1988 / 1968"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Qatar: 1968 vs 1993"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio Qatar: 1968 / 1993"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio Qatar: 1993 / 1968"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Qatar: 1968 vs 1998"
+  },
+  {
+   "value": 0.166667,
+   "what": "ratio Qatar: 1968 / 1998"
+  },
+  {
+   "value": 6.0,
+   "what": "ratio Qatar: 1998 / 1968"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Qatar: 1968 vs 2003"
+  },
+  {
+   "value": 0.142857,
+   "what": "ratio Qatar: 1968 / 2003"
+  },
+  {
+   "value": 7.0,
+   "what": "ratio Qatar: 2003 / 1968"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Qatar: 1968 vs 2008"
+  },
+  {
+   "value": 0.071429,
+   "what": "ratio Qatar: 1968 / 2008"
+  },
+  {
+   "value": 14.0,
+   "what": "ratio Qatar: 2008 / 1968"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Qatar: 1968 vs 2013"
+  },
+  {
+   "value": 0.05,
+   "what": "ratio Qatar: 1968 / 2013"
+  },
+  {
+   "value": 20.0,
+   "what": "ratio Qatar: 2013 / 1968"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Qatar: 1968 vs 2018"
+  },
+  {
+   "value": 0.035714,
+   "what": "ratio Qatar: 1968 / 2018"
+  },
+  {
+   "value": 28.0,
+   "what": "ratio Qatar: 2018 / 1968"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Qatar: 1968 vs 2023"
+  },
+  {
+   "value": 0.033333,
+   "what": "ratio Qatar: 1968 / 2023"
+  },
+  {
+   "value": 30.0,
+   "what": "ratio Qatar: 2023 / 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Qatar: 1973 vs 1978"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Qatar: 1973 / 1978"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Qatar: 1978 / 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Qatar: 1973 vs 1983"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Qatar: 1973 / 1983"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Qatar: 1983 / 1973"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Qatar: 1973 vs 1988"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Qatar: 1973 / 1988"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Qatar: 1988 / 1973"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Qatar: 1973 vs 1993"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio Qatar: 1973 / 1993"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio Qatar: 1993 / 1973"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Qatar: 1973 vs 1998"
+  },
+  {
+   "value": 0.333333,
+   "what": "ratio Qatar: 1973 / 1998"
+  },
+  {
+   "value": 3.0,
+   "what": "ratio Qatar: 1998 / 1973"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Qatar: 1973 vs 2003"
+  },
+  {
+   "value": 0.285714,
+   "what": "ratio Qatar: 1973 / 2003"
+  },
+  {
+   "value": 3.5,
+   "what": "ratio Qatar: 2003 / 1973"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Qatar: 1973 vs 2008"
+  },
+  {
+   "value": 0.142857,
+   "what": "ratio Qatar: 1973 / 2008"
+  },
+  {
+   "value": 7.0,
+   "what": "ratio Qatar: 2008 / 1973"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Qatar: 1973 vs 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "ratio Qatar: 1973 / 2013"
+  },
+  {
+   "value": 10.0,
+   "what": "ratio Qatar: 2013 / 1973"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Qatar: 1973 vs 2018"
+  },
+  {
+   "value": 0.071429,
+   "what": "ratio Qatar: 1973 / 2018"
+  },
+  {
+   "value": 14.0,
+   "what": "ratio Qatar: 2018 / 1973"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Qatar: 1973 vs 2023"
+  },
+  {
+   "value": 0.066667,
+   "what": "ratio Qatar: 1973 / 2023"
+  },
+  {
+   "value": 15.0,
+   "what": "ratio Qatar: 2023 / 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Qatar: 1978 vs 1983"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Qatar: 1978 / 1983"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Qatar: 1983 / 1978"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Qatar: 1978 vs 1988"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Qatar: 1978 / 1988"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Qatar: 1988 / 1978"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Qatar: 1978 vs 1993"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio Qatar: 1978 / 1993"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio Qatar: 1993 / 1978"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Qatar: 1978 vs 1998"
+  },
+  {
+   "value": 0.333333,
+   "what": "ratio Qatar: 1978 / 1998"
+  },
+  {
+   "value": 3.0,
+   "what": "ratio Qatar: 1998 / 1978"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Qatar: 1978 vs 2003"
+  },
+  {
+   "value": 0.285714,
+   "what": "ratio Qatar: 1978 / 2003"
+  },
+  {
+   "value": 3.5,
+   "what": "ratio Qatar: 2003 / 1978"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Qatar: 1978 vs 2008"
+  },
+  {
+   "value": 0.142857,
+   "what": "ratio Qatar: 1978 / 2008"
+  },
+  {
+   "value": 7.0,
+   "what": "ratio Qatar: 2008 / 1978"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Qatar: 1978 vs 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "ratio Qatar: 1978 / 2013"
+  },
+  {
+   "value": 10.0,
+   "what": "ratio Qatar: 2013 / 1978"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Qatar: 1978 vs 2018"
+  },
+  {
+   "value": 0.071429,
+   "what": "ratio Qatar: 1978 / 2018"
+  },
+  {
+   "value": 14.0,
+   "what": "ratio Qatar: 2018 / 1978"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Qatar: 1978 vs 2023"
+  },
+  {
+   "value": 0.066667,
+   "what": "ratio Qatar: 1978 / 2023"
+  },
+  {
+   "value": 15.0,
+   "what": "ratio Qatar: 2023 / 1978"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Qatar: 1983 vs 1988"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Qatar: 1983 / 1988"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Qatar: 1988 / 1983"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Qatar: 1983 vs 1993"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Qatar: 1983 / 1993"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Qatar: 1993 / 1983"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Qatar: 1983 vs 1998"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Qatar: 1983 / 1998"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Qatar: 1998 / 1983"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Qatar: 1983 vs 2003"
+  },
+  {
+   "value": 0.428571,
+   "what": "ratio Qatar: 1983 / 2003"
+  },
+  {
+   "value": 2.333333,
+   "what": "ratio Qatar: 2003 / 1983"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Qatar: 1983 vs 2008"
+  },
+  {
+   "value": 0.214286,
+   "what": "ratio Qatar: 1983 / 2008"
+  },
+  {
+   "value": 4.666667,
+   "what": "ratio Qatar: 2008 / 1983"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Qatar: 1983 vs 2013"
+  },
+  {
+   "value": 0.15,
+   "what": "ratio Qatar: 1983 / 2013"
+  },
+  {
+   "value": 6.666667,
+   "what": "ratio Qatar: 2013 / 1983"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Qatar: 1983 vs 2018"
+  },
+  {
+   "value": 0.107143,
+   "what": "ratio Qatar: 1983 / 2018"
+  },
+  {
+   "value": 9.333333,
+   "what": "ratio Qatar: 2018 / 1983"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Qatar: 1983 vs 2023"
+  },
+  {
+   "value": 0.1,
+   "what": "ratio Qatar: 1983 / 2023"
+  },
+  {
+   "value": 10.0,
+   "what": "ratio Qatar: 2023 / 1983"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Qatar: 1988 vs 1993"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Qatar: 1988 / 1993"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Qatar: 1993 / 1988"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Qatar: 1988 vs 1998"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Qatar: 1988 / 1998"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Qatar: 1998 / 1988"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Qatar: 1988 vs 2003"
+  },
+  {
+   "value": 0.571429,
+   "what": "ratio Qatar: 1988 / 2003"
+  },
+  {
+   "value": 1.75,
+   "what": "ratio Qatar: 2003 / 1988"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Qatar: 1988 vs 2008"
+  },
+  {
+   "value": 0.285714,
+   "what": "ratio Qatar: 1988 / 2008"
+  },
+  {
+   "value": 3.5,
+   "what": "ratio Qatar: 2008 / 1988"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Qatar: 1988 vs 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio Qatar: 1988 / 2013"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio Qatar: 2013 / 1988"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Qatar: 1988 vs 2018"
+  },
+  {
+   "value": 0.142857,
+   "what": "ratio Qatar: 1988 / 2018"
+  },
+  {
+   "value": 7.0,
+   "what": "ratio Qatar: 2018 / 1988"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Qatar: 1988 vs 2023"
+  },
+  {
+   "value": 0.133333,
+   "what": "ratio Qatar: 1988 / 2023"
+  },
+  {
+   "value": 7.5,
+   "what": "ratio Qatar: 2023 / 1988"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Qatar: 1993 vs 1998"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Qatar: 1993 / 1998"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Qatar: 1998 / 1993"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Qatar: 1993 vs 2003"
+  },
+  {
+   "value": 0.714286,
+   "what": "ratio Qatar: 1993 / 2003"
+  },
+  {
+   "value": 1.4,
+   "what": "ratio Qatar: 2003 / 1993"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Qatar: 1993 vs 2008"
+  },
+  {
+   "value": 0.357143,
+   "what": "ratio Qatar: 1993 / 2008"
+  },
+  {
+   "value": 2.8,
+   "what": "ratio Qatar: 2008 / 1993"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Qatar: 1993 vs 2013"
+  },
+  {
+   "value": 0.25,
+   "what": "ratio Qatar: 1993 / 2013"
+  },
+  {
+   "value": 4.0,
+   "what": "ratio Qatar: 2013 / 1993"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Qatar: 1993 vs 2018"
+  },
+  {
+   "value": 0.178571,
+   "what": "ratio Qatar: 1993 / 2018"
+  },
+  {
+   "value": 5.6,
+   "what": "ratio Qatar: 2018 / 1993"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Qatar: 1993 vs 2023"
+  },
+  {
+   "value": 0.166667,
+   "what": "ratio Qatar: 1993 / 2023"
+  },
+  {
+   "value": 6.0,
+   "what": "ratio Qatar: 2023 / 1993"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Qatar: 1998 vs 2003"
+  },
+  {
+   "value": 0.857143,
+   "what": "ratio Qatar: 1998 / 2003"
+  },
+  {
+   "value": 1.166667,
+   "what": "ratio Qatar: 2003 / 1998"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Qatar: 1998 vs 2008"
+  },
+  {
+   "value": 0.428571,
+   "what": "ratio Qatar: 1998 / 2008"
+  },
+  {
+   "value": 2.333333,
+   "what": "ratio Qatar: 2008 / 1998"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Qatar: 1998 vs 2013"
+  },
+  {
+   "value": 0.3,
+   "what": "ratio Qatar: 1998 / 2013"
+  },
+  {
+   "value": 3.333333,
+   "what": "ratio Qatar: 2013 / 1998"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Qatar: 1998 vs 2018"
+  },
+  {
+   "value": 0.214286,
+   "what": "ratio Qatar: 1998 / 2018"
+  },
+  {
+   "value": 4.666667,
+   "what": "ratio Qatar: 2018 / 1998"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Qatar: 1998 vs 2023"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio Qatar: 1998 / 2023"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio Qatar: 2023 / 1998"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Qatar: 2003 vs 2008"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Qatar: 2003 / 2008"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Qatar: 2008 / 2003"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Qatar: 2003 vs 2013"
+  },
+  {
+   "value": 0.35,
+   "what": "ratio Qatar: 2003 / 2013"
+  },
+  {
+   "value": 2.857143,
+   "what": "ratio Qatar: 2013 / 2003"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Qatar: 2003 vs 2018"
+  },
+  {
+   "value": 0.25,
+   "what": "ratio Qatar: 2003 / 2018"
+  },
+  {
+   "value": 4.0,
+   "what": "ratio Qatar: 2018 / 2003"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Qatar: 2003 vs 2023"
+  },
+  {
+   "value": 0.233333,
+   "what": "ratio Qatar: 2003 / 2023"
+  },
+  {
+   "value": 4.285714,
+   "what": "ratio Qatar: 2023 / 2003"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Qatar: 2008 vs 2013"
+  },
+  {
+   "value": 0.7,
+   "what": "ratio Qatar: 2008 / 2013"
+  },
+  {
+   "value": 1.428571,
+   "what": "ratio Qatar: 2013 / 2008"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Qatar: 2008 vs 2018"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Qatar: 2008 / 2018"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Qatar: 2018 / 2008"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Qatar: 2008 vs 2023"
+  },
+  {
+   "value": 0.466667,
+   "what": "ratio Qatar: 2008 / 2023"
+  },
+  {
+   "value": 2.142857,
+   "what": "ratio Qatar: 2023 / 2008"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Qatar: 2013 vs 2018"
+  },
+  {
+   "value": 0.714286,
+   "what": "ratio Qatar: 2013 / 2018"
+  },
+  {
+   "value": 1.4,
+   "what": "ratio Qatar: 2018 / 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Qatar: 2013 vs 2023"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Qatar: 2013 / 2023"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Qatar: 2023 / 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Qatar: 2018 vs 2023"
+  },
+  {
+   "value": 0.933333,
+   "what": "ratio Qatar: 2018 / 2023"
+  },
+  {
+   "value": 1.071429,
+   "what": "ratio Qatar: 2023 / 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 1978"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1973 vs 1978"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1973 vs 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1973 vs 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1973 vs 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1973 vs 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1973 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1973 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1973 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1973 vs 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1973 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1978 vs 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1978 vs 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1978 vs 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1978 vs 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1978 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1978 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1978 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1978 vs 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1978 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1983 vs 1988"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1983 vs 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1983 vs 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1983 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1983 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1983 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1983 vs 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1983 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1988 vs 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1988 vs 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1988 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1988 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1988 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1988 vs 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1988 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1993 vs 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1993 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1993 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1993 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1993 vs 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1993 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1998 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1998 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1998 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1998 vs 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1998 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 2003 vs 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 2003 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 2003 vs 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 2003 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 2008 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 2008 vs 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 2008 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 2013 vs 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 2013 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 2018 vs 2023"
+  },
+  {
+   "value": 10.6,
+   "what": "difference at 1968: Bulgaria vs Democratic Republic of Congo"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 1968: Bulgaria vs Mozambique"
+  },
+  {
+   "value": 8.3,
+   "what": "difference at 1968: Bulgaria vs Qatar"
+  },
+  {
+   "value": 8.4,
+   "what": "difference at 1968: Bulgaria vs San Marino"
+  },
+  {
+   "value": 11.1,
+   "what": "difference at 1968: Democratic Republic of Congo vs Mozambique"
+  },
+  {
+   "value": 18.9,
+   "what": "difference at 1968: Democratic Republic of Congo vs Qatar"
+  },
+  {
+   "value": 19.0,
+   "what": "difference at 1968: Democratic Republic of Congo vs San Marino"
+  },
+  {
+   "value": 7.8,
+   "what": "difference at 1968: Mozambique vs Qatar"
+  },
+  {
+   "value": 7.9,
+   "what": "difference at 1968: Mozambique vs San Marino"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 1968: Qatar vs San Marino"
+  },
+  {
+   "value": 13.2,
+   "what": "difference at 1973: Bulgaria vs Democratic Republic of Congo"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at 1973: Bulgaria vs Mozambique"
+  },
+  {
+   "value": 8.4,
+   "what": "difference at 1973: Bulgaria vs Qatar"
+  },
+  {
+   "value": 8.6,
+   "what": "difference at 1973: Bulgaria vs San Marino"
+  },
+  {
+   "value": 12.8,
+   "what": "difference at 1973: Democratic Republic of Congo vs Mozambique"
+  },
+  {
+   "value": 21.6,
+   "what": "difference at 1973: Democratic Republic of Congo vs Qatar"
+  },
+  {
+   "value": 21.8,
+   "what": "difference at 1973: Democratic Republic of Congo vs San Marino"
+  },
+  {
+   "value": 8.8,
+   "what": "difference at 1973: Mozambique vs Qatar"
+  },
+  {
+   "value": 9.0,
+   "what": "difference at 1973: Mozambique vs San Marino"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at 1973: Qatar vs San Marino"
+  },
+  {
+   "value": 16.2,
+   "what": "difference at 1978: Bulgaria vs Democratic Republic of Congo"
+  },
+  {
+   "value": 1.8,
+   "what": "difference at 1978: Bulgaria vs Mozambique"
+  },
+  {
+   "value": 8.6,
+   "what": "difference at 1978: Bulgaria vs Qatar"
+  },
+  {
+   "value": 8.8,
+   "what": "difference at 1978: Bulgaria vs San Marino"
+  },
+  {
+   "value": 14.4,
+   "what": "difference at 1978: Democratic Republic of Congo vs Mozambique"
+  },
+  {
+   "value": 24.8,
+   "what": "difference at 1978: Democratic Republic of Congo vs Qatar"
+  },
+  {
+   "value": 25.0,
+   "what": "difference at 1978: Democratic Republic of Congo vs San Marino"
+  },
+  {
+   "value": 10.4,
+   "what": "difference at 1978: Mozambique vs Qatar"
+  },
+  {
+   "value": 10.6,
+   "what": "difference at 1978: Mozambique vs San Marino"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at 1978: Qatar vs San Marino"
+  },
+  {
+   "value": 20.4,
+   "what": "difference at 1983: Bulgaria vs Democratic Republic of Congo"
+  },
+  {
+   "value": 3.2,
+   "what": "difference at 1983: Bulgaria vs Mozambique"
+  },
+  {
+   "value": 8.6,
+   "what": "difference at 1983: Bulgaria vs Qatar"
+  },
+  {
+   "value": 8.9,
+   "what": "difference at 1983: Bulgaria vs San Marino"
+  },
+  {
+   "value": 17.2,
+   "what": "difference at 1983: Democratic Republic of Congo vs Mozambique"
+  },
+  {
+   "value": 29.0,
+   "what": "difference at 1983: Democratic Republic of Congo vs Qatar"
+  },
+  {
+   "value": 29.3,
+   "what": "difference at 1983: Democratic Republic of Congo vs San Marino"
+  },
+  {
+   "value": 11.8,
+   "what": "difference at 1983: Mozambique vs Qatar"
+  },
+  {
+   "value": 12.1,
+   "what": "difference at 1983: Mozambique vs San Marino"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at 1983: Qatar vs San Marino"
+  },
+  {
+   "value": 25.4,
+   "what": "difference at 1988: Bulgaria vs Democratic Republic of Congo"
+  },
+  {
+   "value": 3.8,
+   "what": "difference at 1988: Bulgaria vs Mozambique"
+  },
+  {
+   "value": 8.6,
+   "what": "difference at 1988: Bulgaria vs Qatar"
+  },
+  {
+   "value": 9.0,
+   "what": "difference at 1988: Bulgaria vs San Marino"
+  },
+  {
+   "value": 21.6,
+   "what": "difference at 1988: Democratic Republic of Congo vs Mozambique"
+  },
+  {
+   "value": 34.0,
+   "what": "difference at 1988: Democratic Republic of Congo vs Qatar"
+  },
+  {
+   "value": 34.4,
+   "what": "difference at 1988: Democratic Republic of Congo vs San Marino"
+  },
+  {
+   "value": 12.4,
+   "what": "difference at 1988: Mozambique vs Qatar"
+  },
+  {
+   "value": 12.8,
+   "what": "difference at 1988: Mozambique vs San Marino"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at 1988: Qatar vs San Marino"
+  },
+  {
+   "value": 32.2,
+   "what": "difference at 1993: Bulgaria vs Democratic Republic of Congo"
+  },
+  {
+   "value": 5.6,
+   "what": "difference at 1993: Bulgaria vs Mozambique"
+  },
+  {
+   "value": 8.0,
+   "what": "difference at 1993: Bulgaria vs Qatar"
+  },
+  {
+   "value": 8.5,
+   "what": "difference at 1993: Bulgaria vs San Marino"
+  },
+  {
+   "value": 26.6,
+   "what": "difference at 1993: Democratic Republic of Congo vs Mozambique"
+  },
+  {
+   "value": 40.2,
+   "what": "difference at 1993: Democratic Republic of Congo vs Qatar"
+  },
+  {
+   "value": 40.7,
+   "what": "difference at 1993: Democratic Republic of Congo vs San Marino"
+  },
+  {
+   "value": 13.6,
+   "what": "difference at 1993: Mozambique vs Qatar"
+  },
+  {
+   "value": 14.1,
+   "what": "difference at 1993: Mozambique vs San Marino"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 1993: Qatar vs San Marino"
+  },
+  {
+   "value": 39.2,
+   "what": "difference at 1998: Bulgaria vs Democratic Republic of Congo"
+  },
+  {
+   "value": 9.2,
+   "what": "difference at 1998: Bulgaria vs Mozambique"
+  },
+  {
+   "value": 7.5,
+   "what": "difference at 1998: Bulgaria vs Qatar"
+  },
+  {
+   "value": 8.1,
+   "what": "difference at 1998: Bulgaria vs San Marino"
+  },
+  {
+   "value": 30.0,
+   "what": "difference at 1998: Democratic Republic of Congo vs Mozambique"
+  },
+  {
+   "value": 46.7,
+   "what": "difference at 1998: Democratic Republic of Congo vs Qatar"
+  },
+  {
+   "value": 47.3,
+   "what": "difference at 1998: Democratic Republic of Congo vs San Marino"
+  },
+  {
+   "value": 16.7,
+   "what": "difference at 1998: Mozambique vs Qatar"
+  },
+  {
+   "value": 17.3,
+   "what": "difference at 1998: Mozambique vs San Marino"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 1998: Qatar vs San Marino"
+  },
+  {
+   "value": 47.5,
+   "what": "difference at 2003: Bulgaria vs Democratic Republic of Congo"
+  },
+  {
+   "value": 11.6,
+   "what": "difference at 2003: Bulgaria vs Mozambique"
+  },
+  {
+   "value": 7.1,
+   "what": "difference at 2003: Bulgaria vs Qatar"
+  },
+  {
+   "value": 7.8,
+   "what": "difference at 2003: Bulgaria vs San Marino"
+  },
+  {
+   "value": 35.9,
+   "what": "difference at 2003: Democratic Republic of Congo vs Mozambique"
+  },
+  {
+   "value": 54.6,
+   "what": "difference at 2003: Democratic Republic of Congo vs Qatar"
+  },
+  {
+   "value": 55.3,
+   "what": "difference at 2003: Democratic Republic of Congo vs San Marino"
+  },
+  {
+   "value": 18.7,
+   "what": "difference at 2003: Mozambique vs Qatar"
+  },
+  {
+   "value": 19.4,
+   "what": "difference at 2003: Mozambique vs San Marino"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 2003: Qatar vs San Marino"
+  },
+  {
+   "value": 56.9,
+   "what": "difference at 2008: Bulgaria vs Democratic Republic of Congo"
+  },
+  {
+   "value": 14.3,
+   "what": "difference at 2008: Bulgaria vs Mozambique"
+  },
+  {
+   "value": 6.1,
+   "what": "difference at 2008: Bulgaria vs Qatar"
+  },
+  {
+   "value": 7.5,
+   "what": "difference at 2008: Bulgaria vs San Marino"
+  },
+  {
+   "value": 42.6,
+   "what": "difference at 2008: Democratic Republic of Congo vs Mozambique"
+  },
+  {
+   "value": 63.0,
+   "what": "difference at 2008: Democratic Republic of Congo vs Qatar"
+  },
+  {
+   "value": 64.4,
+   "what": "difference at 2008: Democratic Republic of Congo vs San Marino"
+  },
+  {
+   "value": 20.4,
+   "what": "difference at 2008: Mozambique vs Qatar"
+  },
+  {
+   "value": 21.8,
+   "what": "difference at 2008: Mozambique vs San Marino"
+  },
+  {
+   "value": 1.4,
+   "what": "difference at 2008: Qatar vs San Marino"
+  },
+  {
+   "value": 68.5,
+   "what": "difference at 2013: Bulgaria vs Democratic Republic of Congo"
+  },
+  {
+   "value": 17.8,
+   "what": "difference at 2013: Bulgaria vs Mozambique"
+  },
+  {
+   "value": 5.3,
+   "what": "difference at 2013: Bulgaria vs Qatar"
+  },
+  {
+   "value": 7.3,
+   "what": "difference at 2013: Bulgaria vs San Marino"
+  },
+  {
+   "value": 50.7,
+   "what": "difference at 2013: Democratic Republic of Congo vs Mozambique"
+  },
+  {
+   "value": 73.8,
+   "what": "difference at 2013: Democratic Republic of Congo vs Qatar"
+  },
+  {
+   "value": 75.8,
+   "what": "difference at 2013: Democratic Republic of Congo vs San Marino"
+  },
+  {
+   "value": 23.1,
+   "what": "difference at 2013: Mozambique vs Qatar"
+  },
+  {
+   "value": 25.1,
+   "what": "difference at 2013: Mozambique vs San Marino"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at 2013: Qatar vs San Marino"
+  },
+  {
+   "value": 83.0,
+   "what": "difference at 2018: Bulgaria vs Democratic Republic of Congo"
+  },
+  {
+   "value": 22.0,
+   "what": "difference at 2018: Bulgaria vs Mozambique"
+  },
+  {
+   "value": 4.2,
+   "what": "difference at 2018: Bulgaria vs Qatar"
+  },
+  {
+   "value": 7.0,
+   "what": "difference at 2018: Bulgaria vs San Marino"
+  },
+  {
+   "value": 61.0,
+   "what": "difference at 2018: Democratic Republic of Congo vs Mozambique"
+  },
+  {
+   "value": 87.2,
+   "what": "difference at 2018: Democratic Republic of Congo vs Qatar"
+  },
+  {
+   "value": 90.0,
+   "what": "difference at 2018: Democratic Republic of Congo vs San Marino"
+  },
+  {
+   "value": 26.2,
+   "what": "difference at 2018: Mozambique vs Qatar"
+  },
+  {
+   "value": 29.0,
+   "what": "difference at 2018: Mozambique vs San Marino"
+  },
+  {
+   "value": 2.8,
+   "what": "difference at 2018: Qatar vs San Marino"
+  },
+  {
+   "value": 99.0,
+   "what": "difference at 2023: Bulgaria vs Democratic Republic of Congo"
+  },
+  {
+   "value": 26.8,
+   "what": "difference at 2023: Bulgaria vs Mozambique"
+  },
+  {
+   "value": 3.8,
+   "what": "difference at 2023: Bulgaria vs Qatar"
+  },
+  {
+   "value": 6.8,
+   "what": "difference at 2023: Bulgaria vs San Marino"
+  },
+  {
+   "value": 72.2,
+   "what": "difference at 2023: Democratic Republic of Congo vs Mozambique"
+  },
+  {
+   "value": 102.8,
+   "what": "difference at 2023: Democratic Republic of Congo vs Qatar"
+  },
+  {
+   "value": 105.8,
+   "what": "difference at 2023: Democratic Republic of Congo vs San Marino"
+  },
+  {
+   "value": 30.6,
+   "what": "difference at 2023: Mozambique vs Qatar"
+  },
+  {
+   "value": 33.6,
+   "what": "difference at 2023: Mozambique vs San Marino"
+  },
+  {
+   "value": 3.0,
+   "what": "difference at 2023: Qatar vs San Marino"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1968",
+   "1973",
+   "1978",
+   "1983",
+   "1988",
+   "1993",
+   "1998",
+   "2003",
+   "2008",
+   "2013",
+   "2018",
+   "2023"
+  ],
+  "series": [
+   "Bulgaria",
+   "Democratic Republic of Congo",
+   "Mozambique",
+   "Qatar",
+   "San Marino"
+  ]
+ }
+}

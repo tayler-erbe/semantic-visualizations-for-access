@@ -1,0 +1,808 @@
+{
+ "id": "c060",
+ "type": "horizontal_bar",
+ "complexity": "1",
+ "unit": "tonnes",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "CO2 emissions per person by country, 2003",
+ "x_label": "Country",
+ "y_label": "CO2 emissions per person (tonnes)",
+ "values": [
+  {
+   "x": "Anguilla",
+   "series": "CO2 emissions per person",
+   "value": 7.4
+  },
+  {
+   "x": "Burkina Faso",
+   "series": "CO2 emissions per person",
+   "value": 0.1
+  },
+  {
+   "x": "Cambodia",
+   "series": "CO2 emissions per person",
+   "value": 0.2
+  },
+  {
+   "x": "Grenada",
+   "series": "CO2 emissions per person",
+   "value": 2.0
+  },
+  {
+   "x": "Iraq",
+   "series": "CO2 emissions per person",
+   "value": 3.8
+  },
+  {
+   "x": "Martinique",
+   "series": "CO2 emissions per person",
+   "value": 5.3
+  },
+  {
+   "x": "Morocco",
+   "series": "CO2 emissions per person",
+   "value": 1.2
+  },
+  {
+   "x": "Poland",
+   "series": "CO2 emissions per person",
+   "value": 8.3
+  },
+  {
+   "x": "Saint Helena",
+   "series": "CO2 emissions per person",
+   "value": 1.9
+  },
+  {
+   "x": "Sri Lanka",
+   "series": "CO2 emissions per person",
+   "value": 0.5
+  }
+ ],
+ "series": {
+  "CO2 emissions per person": {
+   "max": {
+    "at": "Poland",
+    "value": 8.3
+   },
+   "min": {
+    "at": "Burkina Faso",
+    "value": 0.1
+   },
+   "mean": 3.07
+  }
+ },
+ "categories": {
+  "Anguilla": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 7.4
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 7.4
+   }
+  },
+  "Burkina Faso": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 0.1
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 0.1
+   }
+  },
+  "Cambodia": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 0.2
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 0.2
+   }
+  },
+  "Grenada": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 2.0
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 2.0
+   }
+  },
+  "Iraq": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 3.8
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 3.8
+   }
+  },
+  "Martinique": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 5.3
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 5.3
+   }
+  },
+  "Morocco": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 1.2
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 1.2
+   }
+  },
+  "Poland": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 8.3
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 8.3
+   }
+  },
+  "Saint Helena": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 1.9
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 1.9
+   }
+  },
+  "Sri Lanka": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 0.5
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 0.5
+   }
+  }
+ },
+ "ranks": {
+  "CO2 emissions per person": [
+   "Poland",
+   "Anguilla",
+   "Martinique",
+   "Iraq",
+   "Grenada",
+   "Saint Helena",
+   "Morocco",
+   "Sri Lanka",
+   "Cambodia",
+   "Burkina Faso"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Poland",
+   "series": "CO2 emissions per person",
+   "value": 8.3
+  },
+  "min": {
+   "x": "Burkina Faso",
+   "series": "CO2 emissions per person",
+   "value": 0.1
+  }
+ },
+ "numbers": [
+  {
+   "value": 7.4,
+   "what": "value CO2 emissions per person at Anguilla"
+  },
+  {
+   "value": 0.1,
+   "what": "value CO2 emissions per person at Burkina Faso"
+  },
+  {
+   "value": 0.2,
+   "what": "value CO2 emissions per person at Cambodia"
+  },
+  {
+   "value": 2.0,
+   "what": "value CO2 emissions per person at Grenada"
+  },
+  {
+   "value": 3.8,
+   "what": "value CO2 emissions per person at Iraq"
+  },
+  {
+   "value": 5.3,
+   "what": "value CO2 emissions per person at Martinique"
+  },
+  {
+   "value": 1.2,
+   "what": "value CO2 emissions per person at Morocco"
+  },
+  {
+   "value": 8.3,
+   "what": "value CO2 emissions per person at Poland"
+  },
+  {
+   "value": 1.9,
+   "what": "value CO2 emissions per person at Saint Helena"
+  },
+  {
+   "value": 0.5,
+   "what": "value CO2 emissions per person at Sri Lanka"
+  },
+  {
+   "value": 3.07,
+   "what": "mean CO2 emissions per person"
+  },
+  {
+   "value": 7.3,
+   "what": "difference CO2 emissions per person: Anguilla vs Burkina Faso"
+  },
+  {
+   "value": 74.0,
+   "what": "ratio CO2 emissions per person: Anguilla / Burkina Faso"
+  },
+  {
+   "value": 0.013514,
+   "what": "ratio CO2 emissions per person: Burkina Faso / Anguilla"
+  },
+  {
+   "value": 7.2,
+   "what": "difference CO2 emissions per person: Anguilla vs Cambodia"
+  },
+  {
+   "value": 37.0,
+   "what": "ratio CO2 emissions per person: Anguilla / Cambodia"
+  },
+  {
+   "value": 0.027027,
+   "what": "ratio CO2 emissions per person: Cambodia / Anguilla"
+  },
+  {
+   "value": 5.4,
+   "what": "difference CO2 emissions per person: Anguilla vs Grenada"
+  },
+  {
+   "value": 3.7,
+   "what": "ratio CO2 emissions per person: Anguilla / Grenada"
+  },
+  {
+   "value": 0.27027,
+   "what": "ratio CO2 emissions per person: Grenada / Anguilla"
+  },
+  {
+   "value": 3.6,
+   "what": "difference CO2 emissions per person: Anguilla vs Iraq"
+  },
+  {
+   "value": 1.947368,
+   "what": "ratio CO2 emissions per person: Anguilla / Iraq"
+  },
+  {
+   "value": 0.513514,
+   "what": "ratio CO2 emissions per person: Iraq / Anguilla"
+  },
+  {
+   "value": 2.1,
+   "what": "difference CO2 emissions per person: Anguilla vs Martinique"
+  },
+  {
+   "value": 1.396226,
+   "what": "ratio CO2 emissions per person: Anguilla / Martinique"
+  },
+  {
+   "value": 0.716216,
+   "what": "ratio CO2 emissions per person: Martinique / Anguilla"
+  },
+  {
+   "value": 6.2,
+   "what": "difference CO2 emissions per person: Anguilla vs Morocco"
+  },
+  {
+   "value": 6.166667,
+   "what": "ratio CO2 emissions per person: Anguilla / Morocco"
+  },
+  {
+   "value": 0.162162,
+   "what": "ratio CO2 emissions per person: Morocco / Anguilla"
+  },
+  {
+   "value": 0.9,
+   "what": "difference CO2 emissions per person: Anguilla vs Poland"
+  },
+  {
+   "value": 0.891566,
+   "what": "ratio CO2 emissions per person: Anguilla / Poland"
+  },
+  {
+   "value": 1.121622,
+   "what": "ratio CO2 emissions per person: Poland / Anguilla"
+  },
+  {
+   "value": 5.5,
+   "what": "difference CO2 emissions per person: Anguilla vs Saint Helena"
+  },
+  {
+   "value": 3.894737,
+   "what": "ratio CO2 emissions per person: Anguilla / Saint Helena"
+  },
+  {
+   "value": 0.256757,
+   "what": "ratio CO2 emissions per person: Saint Helena / Anguilla"
+  },
+  {
+   "value": 6.9,
+   "what": "difference CO2 emissions per person: Anguilla vs Sri Lanka"
+  },
+  {
+   "value": 14.8,
+   "what": "ratio CO2 emissions per person: Anguilla / Sri Lanka"
+  },
+  {
+   "value": 0.067568,
+   "what": "ratio CO2 emissions per person: Sri Lanka / Anguilla"
+  },
+  {
+   "value": 0.1,
+   "what": "difference CO2 emissions per person: Burkina Faso vs Cambodia"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio CO2 emissions per person: Burkina Faso / Cambodia"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio CO2 emissions per person: Cambodia / Burkina Faso"
+  },
+  {
+   "value": 1.9,
+   "what": "difference CO2 emissions per person: Burkina Faso vs Grenada"
+  },
+  {
+   "value": 0.05,
+   "what": "ratio CO2 emissions per person: Burkina Faso / Grenada"
+  },
+  {
+   "value": 20.0,
+   "what": "ratio CO2 emissions per person: Grenada / Burkina Faso"
+  },
+  {
+   "value": 3.7,
+   "what": "difference CO2 emissions per person: Burkina Faso vs Iraq"
+  },
+  {
+   "value": 0.026316,
+   "what": "ratio CO2 emissions per person: Burkina Faso / Iraq"
+  },
+  {
+   "value": 38.0,
+   "what": "ratio CO2 emissions per person: Iraq / Burkina Faso"
+  },
+  {
+   "value": 5.2,
+   "what": "difference CO2 emissions per person: Burkina Faso vs Martinique"
+  },
+  {
+   "value": 0.018868,
+   "what": "ratio CO2 emissions per person: Burkina Faso / Martinique"
+  },
+  {
+   "value": 53.0,
+   "what": "ratio CO2 emissions per person: Martinique / Burkina Faso"
+  },
+  {
+   "value": 1.1,
+   "what": "difference CO2 emissions per person: Burkina Faso vs Morocco"
+  },
+  {
+   "value": 0.083333,
+   "what": "ratio CO2 emissions per person: Burkina Faso / Morocco"
+  },
+  {
+   "value": 12.0,
+   "what": "ratio CO2 emissions per person: Morocco / Burkina Faso"
+  },
+  {
+   "value": 8.2,
+   "what": "difference CO2 emissions per person: Burkina Faso vs Poland"
+  },
+  {
+   "value": 0.012048,
+   "what": "ratio CO2 emissions per person: Burkina Faso / Poland"
+  },
+  {
+   "value": 83.0,
+   "what": "ratio CO2 emissions per person: Poland / Burkina Faso"
+  },
+  {
+   "value": 1.8,
+   "what": "difference CO2 emissions per person: Burkina Faso vs Saint Helena"
+  },
+  {
+   "value": 0.052632,
+   "what": "ratio CO2 emissions per person: Burkina Faso / Saint Helena"
+  },
+  {
+   "value": 19.0,
+   "what": "ratio CO2 emissions per person: Saint Helena / Burkina Faso"
+  },
+  {
+   "value": 0.4,
+   "what": "difference CO2 emissions per person: Burkina Faso vs Sri Lanka"
+  },
+  {
+   "value": 0.2,
+   "what": "ratio CO2 emissions per person: Burkina Faso / Sri Lanka"
+  },
+  {
+   "value": 5.0,
+   "what": "ratio CO2 emissions per person: Sri Lanka / Burkina Faso"
+  },
+  {
+   "value": 1.8,
+   "what": "difference CO2 emissions per person: Cambodia vs Grenada"
+  },
+  {
+   "value": 0.1,
+   "what": "ratio CO2 emissions per person: Cambodia / Grenada"
+  },
+  {
+   "value": 10.0,
+   "what": "ratio CO2 emissions per person: Grenada / Cambodia"
+  },
+  {
+   "value": 3.6,
+   "what": "difference CO2 emissions per person: Cambodia vs Iraq"
+  },
+  {
+   "value": 0.052632,
+   "what": "ratio CO2 emissions per person: Cambodia / Iraq"
+  },
+  {
+   "value": 19.0,
+   "what": "ratio CO2 emissions per person: Iraq / Cambodia"
+  },
+  {
+   "value": 5.1,
+   "what": "difference CO2 emissions per person: Cambodia vs Martinique"
+  },
+  {
+   "value": 0.037736,
+   "what": "ratio CO2 emissions per person: Cambodia / Martinique"
+  },
+  {
+   "value": 26.5,
+   "what": "ratio CO2 emissions per person: Martinique / Cambodia"
+  },
+  {
+   "value": 1.0,
+   "what": "difference CO2 emissions per person: Cambodia vs Morocco"
+  },
+  {
+   "value": 0.166667,
+   "what": "ratio CO2 emissions per person: Cambodia / Morocco"
+  },
+  {
+   "value": 6.0,
+   "what": "ratio CO2 emissions per person: Morocco / Cambodia"
+  },
+  {
+   "value": 8.1,
+   "what": "difference CO2 emissions per person: Cambodia vs Poland"
+  },
+  {
+   "value": 0.024096,
+   "what": "ratio CO2 emissions per person: Cambodia / Poland"
+  },
+  {
+   "value": 41.5,
+   "what": "ratio CO2 emissions per person: Poland / Cambodia"
+  },
+  {
+   "value": 1.7,
+   "what": "difference CO2 emissions per person: Cambodia vs Saint Helena"
+  },
+  {
+   "value": 0.105263,
+   "what": "ratio CO2 emissions per person: Cambodia / Saint Helena"
+  },
+  {
+   "value": 9.5,
+   "what": "ratio CO2 emissions per person: Saint Helena / Cambodia"
+  },
+  {
+   "value": 0.3,
+   "what": "difference CO2 emissions per person: Cambodia vs Sri Lanka"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio CO2 emissions per person: Cambodia / Sri Lanka"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio CO2 emissions per person: Sri Lanka / Cambodia"
+  },
+  {
+   "value": 1.8,
+   "what": "difference CO2 emissions per person: Grenada vs Iraq"
+  },
+  {
+   "value": 0.526316,
+   "what": "ratio CO2 emissions per person: Grenada / Iraq"
+  },
+  {
+   "value": 1.9,
+   "what": "ratio CO2 emissions per person: Iraq / Grenada"
+  },
+  {
+   "value": 3.3,
+   "what": "difference CO2 emissions per person: Grenada vs Martinique"
+  },
+  {
+   "value": 0.377358,
+   "what": "ratio CO2 emissions per person: Grenada / Martinique"
+  },
+  {
+   "value": 2.65,
+   "what": "ratio CO2 emissions per person: Martinique / Grenada"
+  },
+  {
+   "value": 0.8,
+   "what": "difference CO2 emissions per person: Grenada vs Morocco"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio CO2 emissions per person: Grenada / Morocco"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio CO2 emissions per person: Morocco / Grenada"
+  },
+  {
+   "value": 6.3,
+   "what": "difference CO2 emissions per person: Grenada vs Poland"
+  },
+  {
+   "value": 0.240964,
+   "what": "ratio CO2 emissions per person: Grenada / Poland"
+  },
+  {
+   "value": 4.15,
+   "what": "ratio CO2 emissions per person: Poland / Grenada"
+  },
+  {
+   "value": 0.1,
+   "what": "difference CO2 emissions per person: Grenada vs Saint Helena"
+  },
+  {
+   "value": 1.052632,
+   "what": "ratio CO2 emissions per person: Grenada / Saint Helena"
+  },
+  {
+   "value": 0.95,
+   "what": "ratio CO2 emissions per person: Saint Helena / Grenada"
+  },
+  {
+   "value": 1.5,
+   "what": "difference CO2 emissions per person: Grenada vs Sri Lanka"
+  },
+  {
+   "value": 4.0,
+   "what": "ratio CO2 emissions per person: Grenada / Sri Lanka"
+  },
+  {
+   "value": 0.25,
+   "what": "ratio CO2 emissions per person: Sri Lanka / Grenada"
+  },
+  {
+   "value": 1.5,
+   "what": "difference CO2 emissions per person: Iraq vs Martinique"
+  },
+  {
+   "value": 0.716981,
+   "what": "ratio CO2 emissions per person: Iraq / Martinique"
+  },
+  {
+   "value": 1.394737,
+   "what": "ratio CO2 emissions per person: Martinique / Iraq"
+  },
+  {
+   "value": 2.6,
+   "what": "difference CO2 emissions per person: Iraq vs Morocco"
+  },
+  {
+   "value": 3.166667,
+   "what": "ratio CO2 emissions per person: Iraq / Morocco"
+  },
+  {
+   "value": 0.315789,
+   "what": "ratio CO2 emissions per person: Morocco / Iraq"
+  },
+  {
+   "value": 4.5,
+   "what": "difference CO2 emissions per person: Iraq vs Poland"
+  },
+  {
+   "value": 0.457831,
+   "what": "ratio CO2 emissions per person: Iraq / Poland"
+  },
+  {
+   "value": 2.184211,
+   "what": "ratio CO2 emissions per person: Poland / Iraq"
+  },
+  {
+   "value": 1.9,
+   "what": "difference CO2 emissions per person: Iraq vs Saint Helena"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio CO2 emissions per person: Iraq / Saint Helena"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio CO2 emissions per person: Saint Helena / Iraq"
+  },
+  {
+   "value": 3.3,
+   "what": "difference CO2 emissions per person: Iraq vs Sri Lanka"
+  },
+  {
+   "value": 7.6,
+   "what": "ratio CO2 emissions per person: Iraq / Sri Lanka"
+  },
+  {
+   "value": 0.131579,
+   "what": "ratio CO2 emissions per person: Sri Lanka / Iraq"
+  },
+  {
+   "value": 4.1,
+   "what": "difference CO2 emissions per person: Martinique vs Morocco"
+  },
+  {
+   "value": 4.416667,
+   "what": "ratio CO2 emissions per person: Martinique / Morocco"
+  },
+  {
+   "value": 0.226415,
+   "what": "ratio CO2 emissions per person: Morocco / Martinique"
+  },
+  {
+   "value": 3.0,
+   "what": "difference CO2 emissions per person: Martinique vs Poland"
+  },
+  {
+   "value": 0.638554,
+   "what": "ratio CO2 emissions per person: Martinique / Poland"
+  },
+  {
+   "value": 1.566038,
+   "what": "ratio CO2 emissions per person: Poland / Martinique"
+  },
+  {
+   "value": 3.4,
+   "what": "difference CO2 emissions per person: Martinique vs Saint Helena"
+  },
+  {
+   "value": 2.789474,
+   "what": "ratio CO2 emissions per person: Martinique / Saint Helena"
+  },
+  {
+   "value": 0.358491,
+   "what": "ratio CO2 emissions per person: Saint Helena / Martinique"
+  },
+  {
+   "value": 4.8,
+   "what": "difference CO2 emissions per person: Martinique vs Sri Lanka"
+  },
+  {
+   "value": 10.6,
+   "what": "ratio CO2 emissions per person: Martinique / Sri Lanka"
+  },
+  {
+   "value": 0.09434,
+   "what": "ratio CO2 emissions per person: Sri Lanka / Martinique"
+  },
+  {
+   "value": 7.1,
+   "what": "difference CO2 emissions per person: Morocco vs Poland"
+  },
+  {
+   "value": 0.144578,
+   "what": "ratio CO2 emissions per person: Morocco / Poland"
+  },
+  {
+   "value": 6.916667,
+   "what": "ratio CO2 emissions per person: Poland / Morocco"
+  },
+  {
+   "value": 0.7,
+   "what": "difference CO2 emissions per person: Morocco vs Saint Helena"
+  },
+  {
+   "value": 0.631579,
+   "what": "ratio CO2 emissions per person: Morocco / Saint Helena"
+  },
+  {
+   "value": 1.583333,
+   "what": "ratio CO2 emissions per person: Saint Helena / Morocco"
+  },
+  {
+   "value": 0.7,
+   "what": "difference CO2 emissions per person: Morocco vs Sri Lanka"
+  },
+  {
+   "value": 2.4,
+   "what": "ratio CO2 emissions per person: Morocco / Sri Lanka"
+  },
+  {
+   "value": 0.416667,
+   "what": "ratio CO2 emissions per person: Sri Lanka / Morocco"
+  },
+  {
+   "value": 6.4,
+   "what": "difference CO2 emissions per person: Poland vs Saint Helena"
+  },
+  {
+   "value": 4.368421,
+   "what": "ratio CO2 emissions per person: Poland / Saint Helena"
+  },
+  {
+   "value": 0.228916,
+   "what": "ratio CO2 emissions per person: Saint Helena / Poland"
+  },
+  {
+   "value": 7.8,
+   "what": "difference CO2 emissions per person: Poland vs Sri Lanka"
+  },
+  {
+   "value": 16.6,
+   "what": "ratio CO2 emissions per person: Poland / Sri Lanka"
+  },
+  {
+   "value": 0.060241,
+   "what": "ratio CO2 emissions per person: Sri Lanka / Poland"
+  },
+  {
+   "value": 1.4,
+   "what": "difference CO2 emissions per person: Saint Helena vs Sri Lanka"
+  },
+  {
+   "value": 3.8,
+   "what": "ratio CO2 emissions per person: Saint Helena / Sri Lanka"
+  },
+  {
+   "value": 0.263158,
+   "what": "ratio CO2 emissions per person: Sri Lanka / Saint Helena"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Anguilla",
+   "Burkina Faso",
+   "Cambodia",
+   "Grenada",
+   "Iraq",
+   "Martinique",
+   "Morocco",
+   "Poland",
+   "Saint Helena",
+   "Sri Lanka"
+  ],
+  "series": [
+   "CO2 emissions per person"
+  ]
+ }
+}

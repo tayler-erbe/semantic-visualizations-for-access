@@ -1,0 +1,2361 @@
+{
+ "id": "c064",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Share of people living in cities, 2 countries, 1969-1987",
+ "x_label": "Year",
+ "y_label": "Share of people living in cities (%)",
+ "values": [
+  {
+   "x": "1969",
+   "series": "Oman",
+   "value": 31.1
+  },
+  {
+   "x": "1971",
+   "series": "Oman",
+   "value": 35.4
+  },
+  {
+   "x": "1973",
+   "series": "Oman",
+   "value": 39.8
+  },
+  {
+   "x": "1975",
+   "series": "Oman",
+   "value": 44.3
+  },
+  {
+   "x": "1977",
+   "series": "Oman",
+   "value": 48.8
+  },
+  {
+   "x": "1979",
+   "series": "Oman",
+   "value": 53.2
+  },
+  {
+   "x": "1981",
+   "series": "Oman",
+   "value": 57.3
+  },
+  {
+   "x": "1983",
+   "series": "Oman",
+   "value": 61.1
+  },
+  {
+   "x": "1985",
+   "series": "Oman",
+   "value": 64.5
+  },
+  {
+   "x": "1987",
+   "series": "Oman",
+   "value": 67.3
+  },
+  {
+   "x": "1969",
+   "series": "Samoa",
+   "value": 20.0
+  },
+  {
+   "x": "1971",
+   "series": "Samoa",
+   "value": 20.6
+  },
+  {
+   "x": "1973",
+   "series": "Samoa",
+   "value": 20.9
+  },
+  {
+   "x": "1975",
+   "series": "Samoa",
+   "value": 21.0
+  },
+  {
+   "x": "1977",
+   "series": "Samoa",
+   "value": 21.1
+  },
+  {
+   "x": "1979",
+   "series": "Samoa",
+   "value": 21.2
+  },
+  {
+   "x": "1981",
+   "series": "Samoa",
+   "value": 21.2
+  },
+  {
+   "x": "1983",
+   "series": "Samoa",
+   "value": 21.0
+  },
+  {
+   "x": "1985",
+   "series": "Samoa",
+   "value": 20.6
+  },
+  {
+   "x": "1987",
+   "series": "Samoa",
+   "value": 20.5
+  }
+ ],
+ "series": {
+  "Oman": {
+   "first": {
+    "at": "1969",
+    "value": 31.1
+   },
+   "last": {
+    "at": "1987",
+    "value": 67.3
+   },
+   "change": 36.199999999999996,
+   "direction": "up",
+   "pct_change": 116.39871382636655,
+   "max": {
+    "at": "1987",
+    "value": 67.3
+   },
+   "min": {
+    "at": "1969",
+    "value": 31.1
+   },
+   "mean": 50.28,
+   "largest_step": {
+    "from": "1973",
+    "to": "1975",
+    "change": 4.5
+   },
+   "steps": [
+    {
+     "from": "1969",
+     "to": "1971",
+     "change": 4.299999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "1971",
+     "to": "1973",
+     "change": 4.399999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "1973",
+     "to": "1975",
+     "change": 4.5,
+     "direction": "up"
+    },
+    {
+     "from": "1975",
+     "to": "1977",
+     "change": 4.5,
+     "direction": "up"
+    },
+    {
+     "from": "1977",
+     "to": "1979",
+     "change": 4.400000000000006,
+     "direction": "up"
+    },
+    {
+     "from": "1979",
+     "to": "1981",
+     "change": 4.099999999999994,
+     "direction": "up"
+    },
+    {
+     "from": "1981",
+     "to": "1983",
+     "change": 3.8000000000000043,
+     "direction": "up"
+    },
+    {
+     "from": "1983",
+     "to": "1985",
+     "change": 3.3999999999999986,
+     "direction": "up"
+    },
+    {
+     "from": "1985",
+     "to": "1987",
+     "change": 2.799999999999997,
+     "direction": "up"
+    }
+   ]
+  },
+  "Samoa": {
+   "first": {
+    "at": "1969",
+    "value": 20.0
+   },
+   "last": {
+    "at": "1987",
+    "value": 20.5
+   },
+   "change": 0.5,
+   "direction": "up",
+   "pct_change": 2.5,
+   "max": {
+    "at": "1979",
+    "value": 21.2
+   },
+   "min": {
+    "at": "1969",
+    "value": 20.0
+   },
+   "mean": 20.81,
+   "largest_step": {
+    "from": "1969",
+    "to": "1971",
+    "change": 0.6000000000000014
+   },
+   "steps": [
+    {
+     "from": "1969",
+     "to": "1971",
+     "change": 0.6000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "1971",
+     "to": "1973",
+     "change": 0.29999999999999716,
+     "direction": "up"
+    },
+    {
+     "from": "1973",
+     "to": "1975",
+     "change": 0.10000000000000142,
+     "direction": "up"
+    },
+    {
+     "from": "1975",
+     "to": "1977",
+     "change": 0.10000000000000142,
+     "direction": "up"
+    },
+    {
+     "from": "1977",
+     "to": "1979",
+     "change": 0.09999999999999787,
+     "direction": "up"
+    },
+    {
+     "from": "1979",
+     "to": "1981",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1981",
+     "to": "1983",
+     "change": -0.1999999999999993,
+     "direction": "down"
+    },
+    {
+     "from": "1983",
+     "to": "1985",
+     "change": -0.3999999999999986,
+     "direction": "down"
+    },
+    {
+     "from": "1985",
+     "to": "1987",
+     "change": -0.10000000000000142,
+     "direction": "down"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1969": {
+   "max": {
+    "series": "Oman",
+    "value": 31.1
+   },
+   "min": {
+    "series": "Samoa",
+    "value": 20.0
+   }
+  },
+  "1971": {
+   "max": {
+    "series": "Oman",
+    "value": 35.4
+   },
+   "min": {
+    "series": "Samoa",
+    "value": 20.6
+   }
+  },
+  "1973": {
+   "max": {
+    "series": "Oman",
+    "value": 39.8
+   },
+   "min": {
+    "series": "Samoa",
+    "value": 20.9
+   }
+  },
+  "1975": {
+   "max": {
+    "series": "Oman",
+    "value": 44.3
+   },
+   "min": {
+    "series": "Samoa",
+    "value": 21.0
+   }
+  },
+  "1977": {
+   "max": {
+    "series": "Oman",
+    "value": 48.8
+   },
+   "min": {
+    "series": "Samoa",
+    "value": 21.1
+   }
+  },
+  "1979": {
+   "max": {
+    "series": "Oman",
+    "value": 53.2
+   },
+   "min": {
+    "series": "Samoa",
+    "value": 21.2
+   }
+  },
+  "1981": {
+   "max": {
+    "series": "Oman",
+    "value": 57.3
+   },
+   "min": {
+    "series": "Samoa",
+    "value": 21.2
+   }
+  },
+  "1983": {
+   "max": {
+    "series": "Oman",
+    "value": 61.1
+   },
+   "min": {
+    "series": "Samoa",
+    "value": 21.0
+   }
+  },
+  "1985": {
+   "max": {
+    "series": "Oman",
+    "value": 64.5
+   },
+   "min": {
+    "series": "Samoa",
+    "value": 20.6
+   }
+  },
+  "1987": {
+   "max": {
+    "series": "Oman",
+    "value": 67.3
+   },
+   "min": {
+    "series": "Samoa",
+    "value": 20.5
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1987",
+   "series": "Oman",
+   "value": 67.3
+  },
+  "min": {
+   "x": "1969",
+   "series": "Samoa",
+   "value": 20.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 31.1,
+   "what": "value Oman at 1969"
+  },
+  {
+   "value": 35.4,
+   "what": "value Oman at 1971"
+  },
+  {
+   "value": 39.8,
+   "what": "value Oman at 1973"
+  },
+  {
+   "value": 44.3,
+   "what": "value Oman at 1975"
+  },
+  {
+   "value": 48.8,
+   "what": "value Oman at 1977"
+  },
+  {
+   "value": 53.2,
+   "what": "value Oman at 1979"
+  },
+  {
+   "value": 57.3,
+   "what": "value Oman at 1981"
+  },
+  {
+   "value": 61.1,
+   "what": "value Oman at 1983"
+  },
+  {
+   "value": 64.5,
+   "what": "value Oman at 1985"
+  },
+  {
+   "value": 67.3,
+   "what": "value Oman at 1987"
+  },
+  {
+   "value": 20.0,
+   "what": "value Samoa at 1969"
+  },
+  {
+   "value": 20.6,
+   "what": "value Samoa at 1971"
+  },
+  {
+   "value": 20.9,
+   "what": "value Samoa at 1973"
+  },
+  {
+   "value": 21.0,
+   "what": "value Samoa at 1975"
+  },
+  {
+   "value": 21.1,
+   "what": "value Samoa at 1977"
+  },
+  {
+   "value": 21.2,
+   "what": "value Samoa at 1979"
+  },
+  {
+   "value": 21.2,
+   "what": "value Samoa at 1981"
+  },
+  {
+   "value": 21.0,
+   "what": "value Samoa at 1983"
+  },
+  {
+   "value": 20.6,
+   "what": "value Samoa at 1985"
+  },
+  {
+   "value": 20.5,
+   "what": "value Samoa at 1987"
+  },
+  {
+   "value": 36.2,
+   "what": "change Oman 1969 to 1987"
+  },
+  {
+   "value": 50.28,
+   "what": "mean Oman"
+  },
+  {
+   "value": 116.398714,
+   "what": "percent change Oman"
+  },
+  {
+   "value": 4.3,
+   "what": "change Oman 1969 to 1971"
+  },
+  {
+   "value": 13.826367,
+   "what": "percent change Oman 1969 to 1971"
+  },
+  {
+   "value": 8.7,
+   "what": "change Oman 1969 to 1973"
+  },
+  {
+   "value": 27.974277,
+   "what": "percent change Oman 1969 to 1973"
+  },
+  {
+   "value": 13.2,
+   "what": "change Oman 1969 to 1975"
+  },
+  {
+   "value": 42.44373,
+   "what": "percent change Oman 1969 to 1975"
+  },
+  {
+   "value": 17.7,
+   "what": "change Oman 1969 to 1977"
+  },
+  {
+   "value": 56.913183,
+   "what": "percent change Oman 1969 to 1977"
+  },
+  {
+   "value": 22.1,
+   "what": "change Oman 1969 to 1979"
+  },
+  {
+   "value": 71.061093,
+   "what": "percent change Oman 1969 to 1979"
+  },
+  {
+   "value": 26.2,
+   "what": "change Oman 1969 to 1981"
+  },
+  {
+   "value": 84.244373,
+   "what": "percent change Oman 1969 to 1981"
+  },
+  {
+   "value": 30.0,
+   "what": "change Oman 1969 to 1983"
+  },
+  {
+   "value": 96.463023,
+   "what": "percent change Oman 1969 to 1983"
+  },
+  {
+   "value": 33.4,
+   "what": "change Oman 1969 to 1985"
+  },
+  {
+   "value": 107.395498,
+   "what": "percent change Oman 1969 to 1985"
+  },
+  {
+   "value": 36.2,
+   "what": "change Oman 1969 to 1987"
+  },
+  {
+   "value": 116.398714,
+   "what": "percent change Oman 1969 to 1987"
+  },
+  {
+   "value": 4.4,
+   "what": "change Oman 1971 to 1973"
+  },
+  {
+   "value": 12.429379,
+   "what": "percent change Oman 1971 to 1973"
+  },
+  {
+   "value": 8.9,
+   "what": "change Oman 1971 to 1975"
+  },
+  {
+   "value": 25.141243,
+   "what": "percent change Oman 1971 to 1975"
+  },
+  {
+   "value": 13.4,
+   "what": "change Oman 1971 to 1977"
+  },
+  {
+   "value": 37.853107,
+   "what": "percent change Oman 1971 to 1977"
+  },
+  {
+   "value": 17.8,
+   "what": "change Oman 1971 to 1979"
+  },
+  {
+   "value": 50.282486,
+   "what": "percent change Oman 1971 to 1979"
+  },
+  {
+   "value": 21.9,
+   "what": "change Oman 1971 to 1981"
+  },
+  {
+   "value": 61.864407,
+   "what": "percent change Oman 1971 to 1981"
+  },
+  {
+   "value": 25.7,
+   "what": "change Oman 1971 to 1983"
+  },
+  {
+   "value": 72.59887,
+   "what": "percent change Oman 1971 to 1983"
+  },
+  {
+   "value": 29.1,
+   "what": "change Oman 1971 to 1985"
+  },
+  {
+   "value": 82.20339,
+   "what": "percent change Oman 1971 to 1985"
+  },
+  {
+   "value": 31.9,
+   "what": "change Oman 1971 to 1987"
+  },
+  {
+   "value": 90.112994,
+   "what": "percent change Oman 1971 to 1987"
+  },
+  {
+   "value": 4.5,
+   "what": "change Oman 1973 to 1975"
+  },
+  {
+   "value": 11.306533,
+   "what": "percent change Oman 1973 to 1975"
+  },
+  {
+   "value": 9.0,
+   "what": "change Oman 1973 to 1977"
+  },
+  {
+   "value": 22.613065,
+   "what": "percent change Oman 1973 to 1977"
+  },
+  {
+   "value": 13.4,
+   "what": "change Oman 1973 to 1979"
+  },
+  {
+   "value": 33.668342,
+   "what": "percent change Oman 1973 to 1979"
+  },
+  {
+   "value": 17.5,
+   "what": "change Oman 1973 to 1981"
+  },
+  {
+   "value": 43.969849,
+   "what": "percent change Oman 1973 to 1981"
+  },
+  {
+   "value": 21.3,
+   "what": "change Oman 1973 to 1983"
+  },
+  {
+   "value": 53.517588,
+   "what": "percent change Oman 1973 to 1983"
+  },
+  {
+   "value": 24.7,
+   "what": "change Oman 1973 to 1985"
+  },
+  {
+   "value": 62.060302,
+   "what": "percent change Oman 1973 to 1985"
+  },
+  {
+   "value": 27.5,
+   "what": "change Oman 1973 to 1987"
+  },
+  {
+   "value": 69.095477,
+   "what": "percent change Oman 1973 to 1987"
+  },
+  {
+   "value": 4.5,
+   "what": "change Oman 1975 to 1977"
+  },
+  {
+   "value": 10.158014,
+   "what": "percent change Oman 1975 to 1977"
+  },
+  {
+   "value": 8.9,
+   "what": "change Oman 1975 to 1979"
+  },
+  {
+   "value": 20.090293,
+   "what": "percent change Oman 1975 to 1979"
+  },
+  {
+   "value": 13.0,
+   "what": "change Oman 1975 to 1981"
+  },
+  {
+   "value": 29.345372,
+   "what": "percent change Oman 1975 to 1981"
+  },
+  {
+   "value": 16.8,
+   "what": "change Oman 1975 to 1983"
+  },
+  {
+   "value": 37.923251,
+   "what": "percent change Oman 1975 to 1983"
+  },
+  {
+   "value": 20.2,
+   "what": "change Oman 1975 to 1985"
+  },
+  {
+   "value": 45.598194,
+   "what": "percent change Oman 1975 to 1985"
+  },
+  {
+   "value": 23.0,
+   "what": "change Oman 1975 to 1987"
+  },
+  {
+   "value": 51.918736,
+   "what": "percent change Oman 1975 to 1987"
+  },
+  {
+   "value": 4.4,
+   "what": "change Oman 1977 to 1979"
+  },
+  {
+   "value": 9.016393,
+   "what": "percent change Oman 1977 to 1979"
+  },
+  {
+   "value": 8.5,
+   "what": "change Oman 1977 to 1981"
+  },
+  {
+   "value": 17.418033,
+   "what": "percent change Oman 1977 to 1981"
+  },
+  {
+   "value": 12.3,
+   "what": "change Oman 1977 to 1983"
+  },
+  {
+   "value": 25.204918,
+   "what": "percent change Oman 1977 to 1983"
+  },
+  {
+   "value": 15.7,
+   "what": "change Oman 1977 to 1985"
+  },
+  {
+   "value": 32.172131,
+   "what": "percent change Oman 1977 to 1985"
+  },
+  {
+   "value": 18.5,
+   "what": "change Oman 1977 to 1987"
+  },
+  {
+   "value": 37.909836,
+   "what": "percent change Oman 1977 to 1987"
+  },
+  {
+   "value": 4.1,
+   "what": "change Oman 1979 to 1981"
+  },
+  {
+   "value": 7.706767,
+   "what": "percent change Oman 1979 to 1981"
+  },
+  {
+   "value": 7.9,
+   "what": "change Oman 1979 to 1983"
+  },
+  {
+   "value": 14.849624,
+   "what": "percent change Oman 1979 to 1983"
+  },
+  {
+   "value": 11.3,
+   "what": "change Oman 1979 to 1985"
+  },
+  {
+   "value": 21.240602,
+   "what": "percent change Oman 1979 to 1985"
+  },
+  {
+   "value": 14.1,
+   "what": "change Oman 1979 to 1987"
+  },
+  {
+   "value": 26.503759,
+   "what": "percent change Oman 1979 to 1987"
+  },
+  {
+   "value": 3.8,
+   "what": "change Oman 1981 to 1983"
+  },
+  {
+   "value": 6.631763,
+   "what": "percent change Oman 1981 to 1983"
+  },
+  {
+   "value": 7.2,
+   "what": "change Oman 1981 to 1985"
+  },
+  {
+   "value": 12.565445,
+   "what": "percent change Oman 1981 to 1985"
+  },
+  {
+   "value": 10.0,
+   "what": "change Oman 1981 to 1987"
+  },
+  {
+   "value": 17.452007,
+   "what": "percent change Oman 1981 to 1987"
+  },
+  {
+   "value": 3.4,
+   "what": "change Oman 1983 to 1985"
+  },
+  {
+   "value": 5.564648,
+   "what": "percent change Oman 1983 to 1985"
+  },
+  {
+   "value": 6.2,
+   "what": "change Oman 1983 to 1987"
+  },
+  {
+   "value": 10.1473,
+   "what": "percent change Oman 1983 to 1987"
+  },
+  {
+   "value": 2.8,
+   "what": "change Oman 1985 to 1987"
+  },
+  {
+   "value": 4.341085,
+   "what": "percent change Oman 1985 to 1987"
+  },
+  {
+   "value": 0.5,
+   "what": "change Samoa 1969 to 1987"
+  },
+  {
+   "value": 20.81,
+   "what": "mean Samoa"
+  },
+  {
+   "value": 2.5,
+   "what": "percent change Samoa"
+  },
+  {
+   "value": 0.6,
+   "what": "change Samoa 1969 to 1971"
+  },
+  {
+   "value": 3.0,
+   "what": "percent change Samoa 1969 to 1971"
+  },
+  {
+   "value": 0.9,
+   "what": "change Samoa 1969 to 1973"
+  },
+  {
+   "value": 4.5,
+   "what": "percent change Samoa 1969 to 1973"
+  },
+  {
+   "value": 1.0,
+   "what": "change Samoa 1969 to 1975"
+  },
+  {
+   "value": 5.0,
+   "what": "percent change Samoa 1969 to 1975"
+  },
+  {
+   "value": 1.1,
+   "what": "change Samoa 1969 to 1977"
+  },
+  {
+   "value": 5.5,
+   "what": "percent change Samoa 1969 to 1977"
+  },
+  {
+   "value": 1.2,
+   "what": "change Samoa 1969 to 1979"
+  },
+  {
+   "value": 6.0,
+   "what": "percent change Samoa 1969 to 1979"
+  },
+  {
+   "value": 1.2,
+   "what": "change Samoa 1969 to 1981"
+  },
+  {
+   "value": 6.0,
+   "what": "percent change Samoa 1969 to 1981"
+  },
+  {
+   "value": 1.0,
+   "what": "change Samoa 1969 to 1983"
+  },
+  {
+   "value": 5.0,
+   "what": "percent change Samoa 1969 to 1983"
+  },
+  {
+   "value": 0.6,
+   "what": "change Samoa 1969 to 1985"
+  },
+  {
+   "value": 3.0,
+   "what": "percent change Samoa 1969 to 1985"
+  },
+  {
+   "value": 0.5,
+   "what": "change Samoa 1969 to 1987"
+  },
+  {
+   "value": 2.5,
+   "what": "percent change Samoa 1969 to 1987"
+  },
+  {
+   "value": 0.3,
+   "what": "change Samoa 1971 to 1973"
+  },
+  {
+   "value": 1.456311,
+   "what": "percent change Samoa 1971 to 1973"
+  },
+  {
+   "value": 0.4,
+   "what": "change Samoa 1971 to 1975"
+  },
+  {
+   "value": 1.941748,
+   "what": "percent change Samoa 1971 to 1975"
+  },
+  {
+   "value": 0.5,
+   "what": "change Samoa 1971 to 1977"
+  },
+  {
+   "value": 2.427184,
+   "what": "percent change Samoa 1971 to 1977"
+  },
+  {
+   "value": 0.6,
+   "what": "change Samoa 1971 to 1979"
+  },
+  {
+   "value": 2.912621,
+   "what": "percent change Samoa 1971 to 1979"
+  },
+  {
+   "value": 0.6,
+   "what": "change Samoa 1971 to 1981"
+  },
+  {
+   "value": 2.912621,
+   "what": "percent change Samoa 1971 to 1981"
+  },
+  {
+   "value": 0.4,
+   "what": "change Samoa 1971 to 1983"
+  },
+  {
+   "value": 1.941748,
+   "what": "percent change Samoa 1971 to 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "change Samoa 1971 to 1985"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Samoa 1971 to 1985"
+  },
+  {
+   "value": 0.1,
+   "what": "change Samoa 1971 to 1987"
+  },
+  {
+   "value": 0.485437,
+   "what": "percent change Samoa 1971 to 1987"
+  },
+  {
+   "value": 0.1,
+   "what": "change Samoa 1973 to 1975"
+  },
+  {
+   "value": 0.478469,
+   "what": "percent change Samoa 1973 to 1975"
+  },
+  {
+   "value": 0.2,
+   "what": "change Samoa 1973 to 1977"
+  },
+  {
+   "value": 0.956938,
+   "what": "percent change Samoa 1973 to 1977"
+  },
+  {
+   "value": 0.3,
+   "what": "change Samoa 1973 to 1979"
+  },
+  {
+   "value": 1.435407,
+   "what": "percent change Samoa 1973 to 1979"
+  },
+  {
+   "value": 0.3,
+   "what": "change Samoa 1973 to 1981"
+  },
+  {
+   "value": 1.435407,
+   "what": "percent change Samoa 1973 to 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "change Samoa 1973 to 1983"
+  },
+  {
+   "value": 0.478469,
+   "what": "percent change Samoa 1973 to 1983"
+  },
+  {
+   "value": 0.3,
+   "what": "change Samoa 1973 to 1985"
+  },
+  {
+   "value": 1.435407,
+   "what": "percent change Samoa 1973 to 1985"
+  },
+  {
+   "value": 0.4,
+   "what": "change Samoa 1973 to 1987"
+  },
+  {
+   "value": 1.913876,
+   "what": "percent change Samoa 1973 to 1987"
+  },
+  {
+   "value": 0.1,
+   "what": "change Samoa 1975 to 1977"
+  },
+  {
+   "value": 0.47619,
+   "what": "percent change Samoa 1975 to 1977"
+  },
+  {
+   "value": 0.2,
+   "what": "change Samoa 1975 to 1979"
+  },
+  {
+   "value": 0.952381,
+   "what": "percent change Samoa 1975 to 1979"
+  },
+  {
+   "value": 0.2,
+   "what": "change Samoa 1975 to 1981"
+  },
+  {
+   "value": 0.952381,
+   "what": "percent change Samoa 1975 to 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "change Samoa 1975 to 1983"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Samoa 1975 to 1983"
+  },
+  {
+   "value": 0.4,
+   "what": "change Samoa 1975 to 1985"
+  },
+  {
+   "value": 1.904762,
+   "what": "percent change Samoa 1975 to 1985"
+  },
+  {
+   "value": 0.5,
+   "what": "change Samoa 1975 to 1987"
+  },
+  {
+   "value": 2.380952,
+   "what": "percent change Samoa 1975 to 1987"
+  },
+  {
+   "value": 0.1,
+   "what": "change Samoa 1977 to 1979"
+  },
+  {
+   "value": 0.473934,
+   "what": "percent change Samoa 1977 to 1979"
+  },
+  {
+   "value": 0.1,
+   "what": "change Samoa 1977 to 1981"
+  },
+  {
+   "value": 0.473934,
+   "what": "percent change Samoa 1977 to 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "change Samoa 1977 to 1983"
+  },
+  {
+   "value": 0.473934,
+   "what": "percent change Samoa 1977 to 1983"
+  },
+  {
+   "value": 0.5,
+   "what": "change Samoa 1977 to 1985"
+  },
+  {
+   "value": 2.369668,
+   "what": "percent change Samoa 1977 to 1985"
+  },
+  {
+   "value": 0.6,
+   "what": "change Samoa 1977 to 1987"
+  },
+  {
+   "value": 2.843602,
+   "what": "percent change Samoa 1977 to 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "change Samoa 1979 to 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Samoa 1979 to 1981"
+  },
+  {
+   "value": 0.2,
+   "what": "change Samoa 1979 to 1983"
+  },
+  {
+   "value": 0.943396,
+   "what": "percent change Samoa 1979 to 1983"
+  },
+  {
+   "value": 0.6,
+   "what": "change Samoa 1979 to 1985"
+  },
+  {
+   "value": 2.830189,
+   "what": "percent change Samoa 1979 to 1985"
+  },
+  {
+   "value": 0.7,
+   "what": "change Samoa 1979 to 1987"
+  },
+  {
+   "value": 3.301887,
+   "what": "percent change Samoa 1979 to 1987"
+  },
+  {
+   "value": 0.2,
+   "what": "change Samoa 1981 to 1983"
+  },
+  {
+   "value": 0.943396,
+   "what": "percent change Samoa 1981 to 1983"
+  },
+  {
+   "value": 0.6,
+   "what": "change Samoa 1981 to 1985"
+  },
+  {
+   "value": 2.830189,
+   "what": "percent change Samoa 1981 to 1985"
+  },
+  {
+   "value": 0.7,
+   "what": "change Samoa 1981 to 1987"
+  },
+  {
+   "value": 3.301887,
+   "what": "percent change Samoa 1981 to 1987"
+  },
+  {
+   "value": 0.4,
+   "what": "change Samoa 1983 to 1985"
+  },
+  {
+   "value": 1.904762,
+   "what": "percent change Samoa 1983 to 1985"
+  },
+  {
+   "value": 0.5,
+   "what": "change Samoa 1983 to 1987"
+  },
+  {
+   "value": 2.380952,
+   "what": "percent change Samoa 1983 to 1987"
+  },
+  {
+   "value": 0.1,
+   "what": "change Samoa 1985 to 1987"
+  },
+  {
+   "value": 0.485437,
+   "what": "percent change Samoa 1985 to 1987"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Oman: 1969 vs 1971"
+  },
+  {
+   "value": 0.878531,
+   "what": "ratio Oman: 1969 / 1971"
+  },
+  {
+   "value": 1.138264,
+   "what": "ratio Oman: 1971 / 1969"
+  },
+  {
+   "value": 8.7,
+   "what": "difference Oman: 1969 vs 1973"
+  },
+  {
+   "value": 0.781407,
+   "what": "ratio Oman: 1969 / 1973"
+  },
+  {
+   "value": 1.279743,
+   "what": "ratio Oman: 1973 / 1969"
+  },
+  {
+   "value": 13.2,
+   "what": "difference Oman: 1969 vs 1975"
+  },
+  {
+   "value": 0.702032,
+   "what": "ratio Oman: 1969 / 1975"
+  },
+  {
+   "value": 1.424437,
+   "what": "ratio Oman: 1975 / 1969"
+  },
+  {
+   "value": 17.7,
+   "what": "difference Oman: 1969 vs 1977"
+  },
+  {
+   "value": 0.637295,
+   "what": "ratio Oman: 1969 / 1977"
+  },
+  {
+   "value": 1.569132,
+   "what": "ratio Oman: 1977 / 1969"
+  },
+  {
+   "value": 22.1,
+   "what": "difference Oman: 1969 vs 1979"
+  },
+  {
+   "value": 0.584586,
+   "what": "ratio Oman: 1969 / 1979"
+  },
+  {
+   "value": 1.710611,
+   "what": "ratio Oman: 1979 / 1969"
+  },
+  {
+   "value": 26.2,
+   "what": "difference Oman: 1969 vs 1981"
+  },
+  {
+   "value": 0.542757,
+   "what": "ratio Oman: 1969 / 1981"
+  },
+  {
+   "value": 1.842444,
+   "what": "ratio Oman: 1981 / 1969"
+  },
+  {
+   "value": 30.0,
+   "what": "difference Oman: 1969 vs 1983"
+  },
+  {
+   "value": 0.509002,
+   "what": "ratio Oman: 1969 / 1983"
+  },
+  {
+   "value": 1.96463,
+   "what": "ratio Oman: 1983 / 1969"
+  },
+  {
+   "value": 33.4,
+   "what": "difference Oman: 1969 vs 1985"
+  },
+  {
+   "value": 0.482171,
+   "what": "ratio Oman: 1969 / 1985"
+  },
+  {
+   "value": 2.073955,
+   "what": "ratio Oman: 1985 / 1969"
+  },
+  {
+   "value": 36.2,
+   "what": "difference Oman: 1969 vs 1987"
+  },
+  {
+   "value": 0.46211,
+   "what": "ratio Oman: 1969 / 1987"
+  },
+  {
+   "value": 2.163987,
+   "what": "ratio Oman: 1987 / 1969"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Oman: 1971 vs 1973"
+  },
+  {
+   "value": 0.889447,
+   "what": "ratio Oman: 1971 / 1973"
+  },
+  {
+   "value": 1.124294,
+   "what": "ratio Oman: 1973 / 1971"
+  },
+  {
+   "value": 8.9,
+   "what": "difference Oman: 1971 vs 1975"
+  },
+  {
+   "value": 0.799097,
+   "what": "ratio Oman: 1971 / 1975"
+  },
+  {
+   "value": 1.251412,
+   "what": "ratio Oman: 1975 / 1971"
+  },
+  {
+   "value": 13.4,
+   "what": "difference Oman: 1971 vs 1977"
+  },
+  {
+   "value": 0.72541,
+   "what": "ratio Oman: 1971 / 1977"
+  },
+  {
+   "value": 1.378531,
+   "what": "ratio Oman: 1977 / 1971"
+  },
+  {
+   "value": 17.8,
+   "what": "difference Oman: 1971 vs 1979"
+  },
+  {
+   "value": 0.665414,
+   "what": "ratio Oman: 1971 / 1979"
+  },
+  {
+   "value": 1.502825,
+   "what": "ratio Oman: 1979 / 1971"
+  },
+  {
+   "value": 21.9,
+   "what": "difference Oman: 1971 vs 1981"
+  },
+  {
+   "value": 0.617801,
+   "what": "ratio Oman: 1971 / 1981"
+  },
+  {
+   "value": 1.618644,
+   "what": "ratio Oman: 1981 / 1971"
+  },
+  {
+   "value": 25.7,
+   "what": "difference Oman: 1971 vs 1983"
+  },
+  {
+   "value": 0.579378,
+   "what": "ratio Oman: 1971 / 1983"
+  },
+  {
+   "value": 1.725989,
+   "what": "ratio Oman: 1983 / 1971"
+  },
+  {
+   "value": 29.1,
+   "what": "difference Oman: 1971 vs 1985"
+  },
+  {
+   "value": 0.548837,
+   "what": "ratio Oman: 1971 / 1985"
+  },
+  {
+   "value": 1.822034,
+   "what": "ratio Oman: 1985 / 1971"
+  },
+  {
+   "value": 31.9,
+   "what": "difference Oman: 1971 vs 1987"
+  },
+  {
+   "value": 0.526003,
+   "what": "ratio Oman: 1971 / 1987"
+  },
+  {
+   "value": 1.90113,
+   "what": "ratio Oman: 1987 / 1971"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Oman: 1973 vs 1975"
+  },
+  {
+   "value": 0.89842,
+   "what": "ratio Oman: 1973 / 1975"
+  },
+  {
+   "value": 1.113065,
+   "what": "ratio Oman: 1975 / 1973"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Oman: 1973 vs 1977"
+  },
+  {
+   "value": 0.815574,
+   "what": "ratio Oman: 1973 / 1977"
+  },
+  {
+   "value": 1.226131,
+   "what": "ratio Oman: 1977 / 1973"
+  },
+  {
+   "value": 13.4,
+   "what": "difference Oman: 1973 vs 1979"
+  },
+  {
+   "value": 0.74812,
+   "what": "ratio Oman: 1973 / 1979"
+  },
+  {
+   "value": 1.336683,
+   "what": "ratio Oman: 1979 / 1973"
+  },
+  {
+   "value": 17.5,
+   "what": "difference Oman: 1973 vs 1981"
+  },
+  {
+   "value": 0.69459,
+   "what": "ratio Oman: 1973 / 1981"
+  },
+  {
+   "value": 1.439698,
+   "what": "ratio Oman: 1981 / 1973"
+  },
+  {
+   "value": 21.3,
+   "what": "difference Oman: 1973 vs 1983"
+  },
+  {
+   "value": 0.651391,
+   "what": "ratio Oman: 1973 / 1983"
+  },
+  {
+   "value": 1.535176,
+   "what": "ratio Oman: 1983 / 1973"
+  },
+  {
+   "value": 24.7,
+   "what": "difference Oman: 1973 vs 1985"
+  },
+  {
+   "value": 0.617054,
+   "what": "ratio Oman: 1973 / 1985"
+  },
+  {
+   "value": 1.620603,
+   "what": "ratio Oman: 1985 / 1973"
+  },
+  {
+   "value": 27.5,
+   "what": "difference Oman: 1973 vs 1987"
+  },
+  {
+   "value": 0.591382,
+   "what": "ratio Oman: 1973 / 1987"
+  },
+  {
+   "value": 1.690955,
+   "what": "ratio Oman: 1987 / 1973"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Oman: 1975 vs 1977"
+  },
+  {
+   "value": 0.907787,
+   "what": "ratio Oman: 1975 / 1977"
+  },
+  {
+   "value": 1.10158,
+   "what": "ratio Oman: 1977 / 1975"
+  },
+  {
+   "value": 8.9,
+   "what": "difference Oman: 1975 vs 1979"
+  },
+  {
+   "value": 0.832707,
+   "what": "ratio Oman: 1975 / 1979"
+  },
+  {
+   "value": 1.200903,
+   "what": "ratio Oman: 1979 / 1975"
+  },
+  {
+   "value": 13.0,
+   "what": "difference Oman: 1975 vs 1981"
+  },
+  {
+   "value": 0.773124,
+   "what": "ratio Oman: 1975 / 1981"
+  },
+  {
+   "value": 1.293454,
+   "what": "ratio Oman: 1981 / 1975"
+  },
+  {
+   "value": 16.8,
+   "what": "difference Oman: 1975 vs 1983"
+  },
+  {
+   "value": 0.725041,
+   "what": "ratio Oman: 1975 / 1983"
+  },
+  {
+   "value": 1.379233,
+   "what": "ratio Oman: 1983 / 1975"
+  },
+  {
+   "value": 20.2,
+   "what": "difference Oman: 1975 vs 1985"
+  },
+  {
+   "value": 0.686822,
+   "what": "ratio Oman: 1975 / 1985"
+  },
+  {
+   "value": 1.455982,
+   "what": "ratio Oman: 1985 / 1975"
+  },
+  {
+   "value": 23.0,
+   "what": "difference Oman: 1975 vs 1987"
+  },
+  {
+   "value": 0.658247,
+   "what": "ratio Oman: 1975 / 1987"
+  },
+  {
+   "value": 1.519187,
+   "what": "ratio Oman: 1987 / 1975"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Oman: 1977 vs 1979"
+  },
+  {
+   "value": 0.917293,
+   "what": "ratio Oman: 1977 / 1979"
+  },
+  {
+   "value": 1.090164,
+   "what": "ratio Oman: 1979 / 1977"
+  },
+  {
+   "value": 8.5,
+   "what": "difference Oman: 1977 vs 1981"
+  },
+  {
+   "value": 0.851658,
+   "what": "ratio Oman: 1977 / 1981"
+  },
+  {
+   "value": 1.17418,
+   "what": "ratio Oman: 1981 / 1977"
+  },
+  {
+   "value": 12.3,
+   "what": "difference Oman: 1977 vs 1983"
+  },
+  {
+   "value": 0.798691,
+   "what": "ratio Oman: 1977 / 1983"
+  },
+  {
+   "value": 1.252049,
+   "what": "ratio Oman: 1983 / 1977"
+  },
+  {
+   "value": 15.7,
+   "what": "difference Oman: 1977 vs 1985"
+  },
+  {
+   "value": 0.756589,
+   "what": "ratio Oman: 1977 / 1985"
+  },
+  {
+   "value": 1.321721,
+   "what": "ratio Oman: 1985 / 1977"
+  },
+  {
+   "value": 18.5,
+   "what": "difference Oman: 1977 vs 1987"
+  },
+  {
+   "value": 0.725111,
+   "what": "ratio Oman: 1977 / 1987"
+  },
+  {
+   "value": 1.379098,
+   "what": "ratio Oman: 1987 / 1977"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Oman: 1979 vs 1981"
+  },
+  {
+   "value": 0.928447,
+   "what": "ratio Oman: 1979 / 1981"
+  },
+  {
+   "value": 1.077068,
+   "what": "ratio Oman: 1981 / 1979"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Oman: 1979 vs 1983"
+  },
+  {
+   "value": 0.870704,
+   "what": "ratio Oman: 1979 / 1983"
+  },
+  {
+   "value": 1.148496,
+   "what": "ratio Oman: 1983 / 1979"
+  },
+  {
+   "value": 11.3,
+   "what": "difference Oman: 1979 vs 1985"
+  },
+  {
+   "value": 0.824806,
+   "what": "ratio Oman: 1979 / 1985"
+  },
+  {
+   "value": 1.212406,
+   "what": "ratio Oman: 1985 / 1979"
+  },
+  {
+   "value": 14.1,
+   "what": "difference Oman: 1979 vs 1987"
+  },
+  {
+   "value": 0.79049,
+   "what": "ratio Oman: 1979 / 1987"
+  },
+  {
+   "value": 1.265038,
+   "what": "ratio Oman: 1987 / 1979"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Oman: 1981 vs 1983"
+  },
+  {
+   "value": 0.937807,
+   "what": "ratio Oman: 1981 / 1983"
+  },
+  {
+   "value": 1.066318,
+   "what": "ratio Oman: 1983 / 1981"
+  },
+  {
+   "value": 7.2,
+   "what": "difference Oman: 1981 vs 1985"
+  },
+  {
+   "value": 0.888372,
+   "what": "ratio Oman: 1981 / 1985"
+  },
+  {
+   "value": 1.125654,
+   "what": "ratio Oman: 1985 / 1981"
+  },
+  {
+   "value": 10.0,
+   "what": "difference Oman: 1981 vs 1987"
+  },
+  {
+   "value": 0.851412,
+   "what": "ratio Oman: 1981 / 1987"
+  },
+  {
+   "value": 1.17452,
+   "what": "ratio Oman: 1987 / 1981"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Oman: 1983 vs 1985"
+  },
+  {
+   "value": 0.947287,
+   "what": "ratio Oman: 1983 / 1985"
+  },
+  {
+   "value": 1.055646,
+   "what": "ratio Oman: 1985 / 1983"
+  },
+  {
+   "value": 6.2,
+   "what": "difference Oman: 1983 vs 1987"
+  },
+  {
+   "value": 0.907875,
+   "what": "ratio Oman: 1983 / 1987"
+  },
+  {
+   "value": 1.101473,
+   "what": "ratio Oman: 1987 / 1983"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Oman: 1985 vs 1987"
+  },
+  {
+   "value": 0.958395,
+   "what": "ratio Oman: 1985 / 1987"
+  },
+  {
+   "value": 1.043411,
+   "what": "ratio Oman: 1987 / 1985"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Samoa: 1969 vs 1971"
+  },
+  {
+   "value": 0.970874,
+   "what": "ratio Samoa: 1969 / 1971"
+  },
+  {
+   "value": 1.03,
+   "what": "ratio Samoa: 1971 / 1969"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Samoa: 1969 vs 1973"
+  },
+  {
+   "value": 0.956938,
+   "what": "ratio Samoa: 1969 / 1973"
+  },
+  {
+   "value": 1.045,
+   "what": "ratio Samoa: 1973 / 1969"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Samoa: 1969 vs 1975"
+  },
+  {
+   "value": 0.952381,
+   "what": "ratio Samoa: 1969 / 1975"
+  },
+  {
+   "value": 1.05,
+   "what": "ratio Samoa: 1975 / 1969"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Samoa: 1969 vs 1977"
+  },
+  {
+   "value": 0.947867,
+   "what": "ratio Samoa: 1969 / 1977"
+  },
+  {
+   "value": 1.055,
+   "what": "ratio Samoa: 1977 / 1969"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Samoa: 1969 vs 1979"
+  },
+  {
+   "value": 0.943396,
+   "what": "ratio Samoa: 1969 / 1979"
+  },
+  {
+   "value": 1.06,
+   "what": "ratio Samoa: 1979 / 1969"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Samoa: 1969 vs 1981"
+  },
+  {
+   "value": 0.943396,
+   "what": "ratio Samoa: 1969 / 1981"
+  },
+  {
+   "value": 1.06,
+   "what": "ratio Samoa: 1981 / 1969"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Samoa: 1969 vs 1983"
+  },
+  {
+   "value": 0.952381,
+   "what": "ratio Samoa: 1969 / 1983"
+  },
+  {
+   "value": 1.05,
+   "what": "ratio Samoa: 1983 / 1969"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Samoa: 1969 vs 1985"
+  },
+  {
+   "value": 0.970874,
+   "what": "ratio Samoa: 1969 / 1985"
+  },
+  {
+   "value": 1.03,
+   "what": "ratio Samoa: 1985 / 1969"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Samoa: 1969 vs 1987"
+  },
+  {
+   "value": 0.97561,
+   "what": "ratio Samoa: 1969 / 1987"
+  },
+  {
+   "value": 1.025,
+   "what": "ratio Samoa: 1987 / 1969"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Samoa: 1971 vs 1973"
+  },
+  {
+   "value": 0.985646,
+   "what": "ratio Samoa: 1971 / 1973"
+  },
+  {
+   "value": 1.014563,
+   "what": "ratio Samoa: 1973 / 1971"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Samoa: 1971 vs 1975"
+  },
+  {
+   "value": 0.980952,
+   "what": "ratio Samoa: 1971 / 1975"
+  },
+  {
+   "value": 1.019417,
+   "what": "ratio Samoa: 1975 / 1971"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Samoa: 1971 vs 1977"
+  },
+  {
+   "value": 0.976303,
+   "what": "ratio Samoa: 1971 / 1977"
+  },
+  {
+   "value": 1.024272,
+   "what": "ratio Samoa: 1977 / 1971"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Samoa: 1971 vs 1979"
+  },
+  {
+   "value": 0.971698,
+   "what": "ratio Samoa: 1971 / 1979"
+  },
+  {
+   "value": 1.029126,
+   "what": "ratio Samoa: 1979 / 1971"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Samoa: 1971 vs 1981"
+  },
+  {
+   "value": 0.971698,
+   "what": "ratio Samoa: 1971 / 1981"
+  },
+  {
+   "value": 1.029126,
+   "what": "ratio Samoa: 1981 / 1971"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Samoa: 1971 vs 1983"
+  },
+  {
+   "value": 0.980952,
+   "what": "ratio Samoa: 1971 / 1983"
+  },
+  {
+   "value": 1.019417,
+   "what": "ratio Samoa: 1983 / 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Samoa: 1971 vs 1985"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Samoa: 1971 / 1985"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Samoa: 1985 / 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Samoa: 1971 vs 1987"
+  },
+  {
+   "value": 1.004878,
+   "what": "ratio Samoa: 1971 / 1987"
+  },
+  {
+   "value": 0.995146,
+   "what": "ratio Samoa: 1987 / 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Samoa: 1973 vs 1975"
+  },
+  {
+   "value": 0.995238,
+   "what": "ratio Samoa: 1973 / 1975"
+  },
+  {
+   "value": 1.004785,
+   "what": "ratio Samoa: 1975 / 1973"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Samoa: 1973 vs 1977"
+  },
+  {
+   "value": 0.990521,
+   "what": "ratio Samoa: 1973 / 1977"
+  },
+  {
+   "value": 1.009569,
+   "what": "ratio Samoa: 1977 / 1973"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Samoa: 1973 vs 1979"
+  },
+  {
+   "value": 0.985849,
+   "what": "ratio Samoa: 1973 / 1979"
+  },
+  {
+   "value": 1.014354,
+   "what": "ratio Samoa: 1979 / 1973"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Samoa: 1973 vs 1981"
+  },
+  {
+   "value": 0.985849,
+   "what": "ratio Samoa: 1973 / 1981"
+  },
+  {
+   "value": 1.014354,
+   "what": "ratio Samoa: 1981 / 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Samoa: 1973 vs 1983"
+  },
+  {
+   "value": 0.995238,
+   "what": "ratio Samoa: 1973 / 1983"
+  },
+  {
+   "value": 1.004785,
+   "what": "ratio Samoa: 1983 / 1973"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Samoa: 1973 vs 1985"
+  },
+  {
+   "value": 1.014563,
+   "what": "ratio Samoa: 1973 / 1985"
+  },
+  {
+   "value": 0.985646,
+   "what": "ratio Samoa: 1985 / 1973"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Samoa: 1973 vs 1987"
+  },
+  {
+   "value": 1.019512,
+   "what": "ratio Samoa: 1973 / 1987"
+  },
+  {
+   "value": 0.980861,
+   "what": "ratio Samoa: 1987 / 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Samoa: 1975 vs 1977"
+  },
+  {
+   "value": 0.995261,
+   "what": "ratio Samoa: 1975 / 1977"
+  },
+  {
+   "value": 1.004762,
+   "what": "ratio Samoa: 1977 / 1975"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Samoa: 1975 vs 1979"
+  },
+  {
+   "value": 0.990566,
+   "what": "ratio Samoa: 1975 / 1979"
+  },
+  {
+   "value": 1.009524,
+   "what": "ratio Samoa: 1979 / 1975"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Samoa: 1975 vs 1981"
+  },
+  {
+   "value": 0.990566,
+   "what": "ratio Samoa: 1975 / 1981"
+  },
+  {
+   "value": 1.009524,
+   "what": "ratio Samoa: 1981 / 1975"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Samoa: 1975 vs 1983"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Samoa: 1975 / 1983"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Samoa: 1983 / 1975"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Samoa: 1975 vs 1985"
+  },
+  {
+   "value": 1.019417,
+   "what": "ratio Samoa: 1975 / 1985"
+  },
+  {
+   "value": 0.980952,
+   "what": "ratio Samoa: 1985 / 1975"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Samoa: 1975 vs 1987"
+  },
+  {
+   "value": 1.02439,
+   "what": "ratio Samoa: 1975 / 1987"
+  },
+  {
+   "value": 0.97619,
+   "what": "ratio Samoa: 1987 / 1975"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Samoa: 1977 vs 1979"
+  },
+  {
+   "value": 0.995283,
+   "what": "ratio Samoa: 1977 / 1979"
+  },
+  {
+   "value": 1.004739,
+   "what": "ratio Samoa: 1979 / 1977"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Samoa: 1977 vs 1981"
+  },
+  {
+   "value": 0.995283,
+   "what": "ratio Samoa: 1977 / 1981"
+  },
+  {
+   "value": 1.004739,
+   "what": "ratio Samoa: 1981 / 1977"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Samoa: 1977 vs 1983"
+  },
+  {
+   "value": 1.004762,
+   "what": "ratio Samoa: 1977 / 1983"
+  },
+  {
+   "value": 0.995261,
+   "what": "ratio Samoa: 1983 / 1977"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Samoa: 1977 vs 1985"
+  },
+  {
+   "value": 1.024272,
+   "what": "ratio Samoa: 1977 / 1985"
+  },
+  {
+   "value": 0.976303,
+   "what": "ratio Samoa: 1985 / 1977"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Samoa: 1977 vs 1987"
+  },
+  {
+   "value": 1.029268,
+   "what": "ratio Samoa: 1977 / 1987"
+  },
+  {
+   "value": 0.971564,
+   "what": "ratio Samoa: 1987 / 1977"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Samoa: 1979 vs 1981"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Samoa: 1979 / 1981"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Samoa: 1981 / 1979"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Samoa: 1979 vs 1983"
+  },
+  {
+   "value": 1.009524,
+   "what": "ratio Samoa: 1979 / 1983"
+  },
+  {
+   "value": 0.990566,
+   "what": "ratio Samoa: 1983 / 1979"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Samoa: 1979 vs 1985"
+  },
+  {
+   "value": 1.029126,
+   "what": "ratio Samoa: 1979 / 1985"
+  },
+  {
+   "value": 0.971698,
+   "what": "ratio Samoa: 1985 / 1979"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Samoa: 1979 vs 1987"
+  },
+  {
+   "value": 1.034146,
+   "what": "ratio Samoa: 1979 / 1987"
+  },
+  {
+   "value": 0.966981,
+   "what": "ratio Samoa: 1987 / 1979"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Samoa: 1981 vs 1983"
+  },
+  {
+   "value": 1.009524,
+   "what": "ratio Samoa: 1981 / 1983"
+  },
+  {
+   "value": 0.990566,
+   "what": "ratio Samoa: 1983 / 1981"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Samoa: 1981 vs 1985"
+  },
+  {
+   "value": 1.029126,
+   "what": "ratio Samoa: 1981 / 1985"
+  },
+  {
+   "value": 0.971698,
+   "what": "ratio Samoa: 1985 / 1981"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Samoa: 1981 vs 1987"
+  },
+  {
+   "value": 1.034146,
+   "what": "ratio Samoa: 1981 / 1987"
+  },
+  {
+   "value": 0.966981,
+   "what": "ratio Samoa: 1987 / 1981"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Samoa: 1983 vs 1985"
+  },
+  {
+   "value": 1.019417,
+   "what": "ratio Samoa: 1983 / 1985"
+  },
+  {
+   "value": 0.980952,
+   "what": "ratio Samoa: 1985 / 1983"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Samoa: 1983 vs 1987"
+  },
+  {
+   "value": 1.02439,
+   "what": "ratio Samoa: 1983 / 1987"
+  },
+  {
+   "value": 0.97619,
+   "what": "ratio Samoa: 1987 / 1983"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Samoa: 1985 vs 1987"
+  },
+  {
+   "value": 1.004878,
+   "what": "ratio Samoa: 1985 / 1987"
+  },
+  {
+   "value": 0.995146,
+   "what": "ratio Samoa: 1987 / 1985"
+  },
+  {
+   "value": 11.1,
+   "what": "difference at 1969: Oman vs Samoa"
+  },
+  {
+   "value": 14.8,
+   "what": "difference at 1971: Oman vs Samoa"
+  },
+  {
+   "value": 18.9,
+   "what": "difference at 1973: Oman vs Samoa"
+  },
+  {
+   "value": 23.3,
+   "what": "difference at 1975: Oman vs Samoa"
+  },
+  {
+   "value": 27.7,
+   "what": "difference at 1977: Oman vs Samoa"
+  },
+  {
+   "value": 32.0,
+   "what": "difference at 1979: Oman vs Samoa"
+  },
+  {
+   "value": 36.1,
+   "what": "difference at 1981: Oman vs Samoa"
+  },
+  {
+   "value": 40.1,
+   "what": "difference at 1983: Oman vs Samoa"
+  },
+  {
+   "value": 43.9,
+   "what": "difference at 1985: Oman vs Samoa"
+  },
+  {
+   "value": 46.8,
+   "what": "difference at 1987: Oman vs Samoa"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1969",
+   "1971",
+   "1973",
+   "1975",
+   "1977",
+   "1979",
+   "1981",
+   "1983",
+   "1985",
+   "1987"
+  ],
+  "series": [
+   "Oman",
+   "Samoa"
+  ]
+ }
+}

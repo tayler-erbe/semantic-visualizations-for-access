@@ -1,0 +1,562 @@
+{
+ "id": "c068",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "international $",
+ "decimals": 0,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "GDP per person by country, 2001",
+ "x_label": "Country",
+ "y_label": "GDP per person (international $)",
+ "values": [
+  {
+   "x": "Dominican Republic",
+   "series": "GDP per person",
+   "value": 10991.0
+  },
+  {
+   "x": "Equatorial Guinea",
+   "series": "GDP per person",
+   "value": 18032.0
+  },
+  {
+   "x": "Kenya",
+   "series": "GDP per person",
+   "value": 3778.0
+  },
+  {
+   "x": "Nicaragua",
+   "series": "GDP per person",
+   "value": 4958.0
+  },
+  {
+   "x": "Paraguay",
+   "series": "GDP per person",
+   "value": 9748.0
+  },
+  {
+   "x": "Togo",
+   "series": "GDP per person",
+   "value": 2284.0
+  },
+  {
+   "x": "Tuvalu",
+   "series": "GDP per person",
+   "value": 3903.0
+  },
+  {
+   "x": "Zimbabwe",
+   "series": "GDP per person",
+   "value": 6217.0
+  }
+ ],
+ "series": {
+  "GDP per person": {
+   "max": {
+    "at": "Equatorial Guinea",
+    "value": 18032.0
+   },
+   "min": {
+    "at": "Togo",
+    "value": 2284.0
+   },
+   "mean": 7488.875
+  }
+ },
+ "categories": {
+  "Dominican Republic": {
+   "max": {
+    "series": "GDP per person",
+    "value": 10991.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 10991.0
+   }
+  },
+  "Equatorial Guinea": {
+   "max": {
+    "series": "GDP per person",
+    "value": 18032.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 18032.0
+   }
+  },
+  "Kenya": {
+   "max": {
+    "series": "GDP per person",
+    "value": 3778.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 3778.0
+   }
+  },
+  "Nicaragua": {
+   "max": {
+    "series": "GDP per person",
+    "value": 4958.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 4958.0
+   }
+  },
+  "Paraguay": {
+   "max": {
+    "series": "GDP per person",
+    "value": 9748.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 9748.0
+   }
+  },
+  "Togo": {
+   "max": {
+    "series": "GDP per person",
+    "value": 2284.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 2284.0
+   }
+  },
+  "Tuvalu": {
+   "max": {
+    "series": "GDP per person",
+    "value": 3903.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 3903.0
+   }
+  },
+  "Zimbabwe": {
+   "max": {
+    "series": "GDP per person",
+    "value": 6217.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 6217.0
+   }
+  }
+ },
+ "ranks": {
+  "GDP per person": [
+   "Equatorial Guinea",
+   "Dominican Republic",
+   "Paraguay",
+   "Zimbabwe",
+   "Nicaragua",
+   "Tuvalu",
+   "Kenya",
+   "Togo"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Equatorial Guinea",
+   "series": "GDP per person",
+   "value": 18032.0
+  },
+  "min": {
+   "x": "Togo",
+   "series": "GDP per person",
+   "value": 2284.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 10991.0,
+   "what": "value GDP per person at Dominican Republic"
+  },
+  {
+   "value": 18032.0,
+   "what": "value GDP per person at Equatorial Guinea"
+  },
+  {
+   "value": 3778.0,
+   "what": "value GDP per person at Kenya"
+  },
+  {
+   "value": 4958.0,
+   "what": "value GDP per person at Nicaragua"
+  },
+  {
+   "value": 9748.0,
+   "what": "value GDP per person at Paraguay"
+  },
+  {
+   "value": 2284.0,
+   "what": "value GDP per person at Togo"
+  },
+  {
+   "value": 3903.0,
+   "what": "value GDP per person at Tuvalu"
+  },
+  {
+   "value": 6217.0,
+   "what": "value GDP per person at Zimbabwe"
+  },
+  {
+   "value": 7488.875,
+   "what": "mean GDP per person"
+  },
+  {
+   "value": 7041.0,
+   "what": "difference GDP per person: Dominican Republic vs Equatorial Guinea"
+  },
+  {
+   "value": 0.609528,
+   "what": "ratio GDP per person: Dominican Republic / Equatorial Guinea"
+  },
+  {
+   "value": 1.640615,
+   "what": "ratio GDP per person: Equatorial Guinea / Dominican Republic"
+  },
+  {
+   "value": 7213.0,
+   "what": "difference GDP per person: Dominican Republic vs Kenya"
+  },
+  {
+   "value": 2.909211,
+   "what": "ratio GDP per person: Dominican Republic / Kenya"
+  },
+  {
+   "value": 0.343736,
+   "what": "ratio GDP per person: Kenya / Dominican Republic"
+  },
+  {
+   "value": 6033.0,
+   "what": "difference GDP per person: Dominican Republic vs Nicaragua"
+  },
+  {
+   "value": 2.216821,
+   "what": "ratio GDP per person: Dominican Republic / Nicaragua"
+  },
+  {
+   "value": 0.451096,
+   "what": "ratio GDP per person: Nicaragua / Dominican Republic"
+  },
+  {
+   "value": 1243.0,
+   "what": "difference GDP per person: Dominican Republic vs Paraguay"
+  },
+  {
+   "value": 1.127513,
+   "what": "ratio GDP per person: Dominican Republic / Paraguay"
+  },
+  {
+   "value": 0.886907,
+   "what": "ratio GDP per person: Paraguay / Dominican Republic"
+  },
+  {
+   "value": 8707.0,
+   "what": "difference GDP per person: Dominican Republic vs Togo"
+  },
+  {
+   "value": 4.812172,
+   "what": "ratio GDP per person: Dominican Republic / Togo"
+  },
+  {
+   "value": 0.207806,
+   "what": "ratio GDP per person: Togo / Dominican Republic"
+  },
+  {
+   "value": 7088.0,
+   "what": "difference GDP per person: Dominican Republic vs Tuvalu"
+  },
+  {
+   "value": 2.816039,
+   "what": "ratio GDP per person: Dominican Republic / Tuvalu"
+  },
+  {
+   "value": 0.355109,
+   "what": "ratio GDP per person: Tuvalu / Dominican Republic"
+  },
+  {
+   "value": 4774.0,
+   "what": "difference GDP per person: Dominican Republic vs Zimbabwe"
+  },
+  {
+   "value": 1.767894,
+   "what": "ratio GDP per person: Dominican Republic / Zimbabwe"
+  },
+  {
+   "value": 0.565645,
+   "what": "ratio GDP per person: Zimbabwe / Dominican Republic"
+  },
+  {
+   "value": 14254.0,
+   "what": "difference GDP per person: Equatorial Guinea vs Kenya"
+  },
+  {
+   "value": 4.772896,
+   "what": "ratio GDP per person: Equatorial Guinea / Kenya"
+  },
+  {
+   "value": 0.209516,
+   "what": "ratio GDP per person: Kenya / Equatorial Guinea"
+  },
+  {
+   "value": 13074.0,
+   "what": "difference GDP per person: Equatorial Guinea vs Nicaragua"
+  },
+  {
+   "value": 3.63695,
+   "what": "ratio GDP per person: Equatorial Guinea / Nicaragua"
+  },
+  {
+   "value": 0.274956,
+   "what": "ratio GDP per person: Nicaragua / Equatorial Guinea"
+  },
+  {
+   "value": 8284.0,
+   "what": "difference GDP per person: Equatorial Guinea vs Paraguay"
+  },
+  {
+   "value": 1.849815,
+   "what": "ratio GDP per person: Equatorial Guinea / Paraguay"
+  },
+  {
+   "value": 0.540594,
+   "what": "ratio GDP per person: Paraguay / Equatorial Guinea"
+  },
+  {
+   "value": 15748.0,
+   "what": "difference GDP per person: Equatorial Guinea vs Togo"
+  },
+  {
+   "value": 7.894921,
+   "what": "ratio GDP per person: Equatorial Guinea / Togo"
+  },
+  {
+   "value": 0.126664,
+   "what": "ratio GDP per person: Togo / Equatorial Guinea"
+  },
+  {
+   "value": 14129.0,
+   "what": "difference GDP per person: Equatorial Guinea vs Tuvalu"
+  },
+  {
+   "value": 4.620036,
+   "what": "ratio GDP per person: Equatorial Guinea / Tuvalu"
+  },
+  {
+   "value": 0.216449,
+   "what": "ratio GDP per person: Tuvalu / Equatorial Guinea"
+  },
+  {
+   "value": 11815.0,
+   "what": "difference GDP per person: Equatorial Guinea vs Zimbabwe"
+  },
+  {
+   "value": 2.900434,
+   "what": "ratio GDP per person: Equatorial Guinea / Zimbabwe"
+  },
+  {
+   "value": 0.344776,
+   "what": "ratio GDP per person: Zimbabwe / Equatorial Guinea"
+  },
+  {
+   "value": 1180.0,
+   "what": "difference GDP per person: Kenya vs Nicaragua"
+  },
+  {
+   "value": 0.762001,
+   "what": "ratio GDP per person: Kenya / Nicaragua"
+  },
+  {
+   "value": 1.312335,
+   "what": "ratio GDP per person: Nicaragua / Kenya"
+  },
+  {
+   "value": 5970.0,
+   "what": "difference GDP per person: Kenya vs Paraguay"
+  },
+  {
+   "value": 0.387567,
+   "what": "ratio GDP per person: Kenya / Paraguay"
+  },
+  {
+   "value": 2.580201,
+   "what": "ratio GDP per person: Paraguay / Kenya"
+  },
+  {
+   "value": 1494.0,
+   "what": "difference GDP per person: Kenya vs Togo"
+  },
+  {
+   "value": 1.654116,
+   "what": "ratio GDP per person: Kenya / Togo"
+  },
+  {
+   "value": 0.604553,
+   "what": "ratio GDP per person: Togo / Kenya"
+  },
+  {
+   "value": 125.0,
+   "what": "difference GDP per person: Kenya vs Tuvalu"
+  },
+  {
+   "value": 0.967973,
+   "what": "ratio GDP per person: Kenya / Tuvalu"
+  },
+  {
+   "value": 1.033086,
+   "what": "ratio GDP per person: Tuvalu / Kenya"
+  },
+  {
+   "value": 2439.0,
+   "what": "difference GDP per person: Kenya vs Zimbabwe"
+  },
+  {
+   "value": 0.607689,
+   "what": "ratio GDP per person: Kenya / Zimbabwe"
+  },
+  {
+   "value": 1.64558,
+   "what": "ratio GDP per person: Zimbabwe / Kenya"
+  },
+  {
+   "value": 4790.0,
+   "what": "difference GDP per person: Nicaragua vs Paraguay"
+  },
+  {
+   "value": 0.508617,
+   "what": "ratio GDP per person: Nicaragua / Paraguay"
+  },
+  {
+   "value": 1.966115,
+   "what": "ratio GDP per person: Paraguay / Nicaragua"
+  },
+  {
+   "value": 2674.0,
+   "what": "difference GDP per person: Nicaragua vs Togo"
+  },
+  {
+   "value": 2.170753,
+   "what": "ratio GDP per person: Nicaragua / Togo"
+  },
+  {
+   "value": 0.46067,
+   "what": "ratio GDP per person: Togo / Nicaragua"
+  },
+  {
+   "value": 1055.0,
+   "what": "difference GDP per person: Nicaragua vs Tuvalu"
+  },
+  {
+   "value": 1.270305,
+   "what": "ratio GDP per person: Nicaragua / Tuvalu"
+  },
+  {
+   "value": 0.787213,
+   "what": "ratio GDP per person: Tuvalu / Nicaragua"
+  },
+  {
+   "value": 1259.0,
+   "what": "difference GDP per person: Nicaragua vs Zimbabwe"
+  },
+  {
+   "value": 0.797491,
+   "what": "ratio GDP per person: Nicaragua / Zimbabwe"
+  },
+  {
+   "value": 1.253933,
+   "what": "ratio GDP per person: Zimbabwe / Nicaragua"
+  },
+  {
+   "value": 7464.0,
+   "what": "difference GDP per person: Paraguay vs Togo"
+  },
+  {
+   "value": 4.267951,
+   "what": "ratio GDP per person: Paraguay / Togo"
+  },
+  {
+   "value": 0.234304,
+   "what": "ratio GDP per person: Togo / Paraguay"
+  },
+  {
+   "value": 5845.0,
+   "what": "difference GDP per person: Paraguay vs Tuvalu"
+  },
+  {
+   "value": 2.497566,
+   "what": "ratio GDP per person: Paraguay / Tuvalu"
+  },
+  {
+   "value": 0.40039,
+   "what": "ratio GDP per person: Tuvalu / Paraguay"
+  },
+  {
+   "value": 3531.0,
+   "what": "difference GDP per person: Paraguay vs Zimbabwe"
+  },
+  {
+   "value": 1.567959,
+   "what": "ratio GDP per person: Paraguay / Zimbabwe"
+  },
+  {
+   "value": 0.637772,
+   "what": "ratio GDP per person: Zimbabwe / Paraguay"
+  },
+  {
+   "value": 1619.0,
+   "what": "difference GDP per person: Togo vs Tuvalu"
+  },
+  {
+   "value": 0.585191,
+   "what": "ratio GDP per person: Togo / Tuvalu"
+  },
+  {
+   "value": 1.708844,
+   "what": "ratio GDP per person: Tuvalu / Togo"
+  },
+  {
+   "value": 3933.0,
+   "what": "difference GDP per person: Togo vs Zimbabwe"
+  },
+  {
+   "value": 0.36738,
+   "what": "ratio GDP per person: Togo / Zimbabwe"
+  },
+  {
+   "value": 2.721979,
+   "what": "ratio GDP per person: Zimbabwe / Togo"
+  },
+  {
+   "value": 2314.0,
+   "what": "difference GDP per person: Tuvalu vs Zimbabwe"
+  },
+  {
+   "value": 0.627795,
+   "what": "ratio GDP per person: Tuvalu / Zimbabwe"
+  },
+  {
+   "value": 1.592877,
+   "what": "ratio GDP per person: Zimbabwe / Tuvalu"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Dominican Republic",
+   "Equatorial Guinea",
+   "Kenya",
+   "Nicaragua",
+   "Paraguay",
+   "Togo",
+   "Tuvalu",
+   "Zimbabwe"
+  ],
+  "series": [
+   "GDP per person"
+  ]
+ }
+}

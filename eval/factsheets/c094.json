@@ -1,0 +1,580 @@
+{
+ "id": "c094",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "million tonnes",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Annual CO2 emissions by country, 1991 to 1996",
+ "x_label": "Country",
+ "y_label": "Annual CO2 emissions (million tonnes)",
+ "values": [
+  {
+   "x": "Chile",
+   "series": "1991",
+   "value": 31.2
+  },
+  {
+   "x": "Chile",
+   "series": "1996",
+   "value": 48.6
+  },
+  {
+   "x": "Denmark",
+   "series": "1991",
+   "value": 64.1
+  },
+  {
+   "x": "Denmark",
+   "series": "1996",
+   "value": 74.9
+  },
+  {
+   "x": "Egypt",
+   "series": "1991",
+   "value": 75.9
+  },
+  {
+   "x": "Egypt",
+   "series": "1996",
+   "value": 98.5
+  },
+  {
+   "x": "Switzerland",
+   "series": "1991",
+   "value": 46.1
+  },
+  {
+   "x": "Switzerland",
+   "series": "1996",
+   "value": 44.1
+  }
+ ],
+ "series": {
+  "Chile": {
+   "first": {
+    "at": "1991",
+    "value": 31.2
+   },
+   "last": {
+    "at": "1996",
+    "value": 48.6
+   },
+   "change": 17.400000000000002,
+   "direction": "up",
+   "pct_change": 55.76923076923078,
+   "max": {
+    "at": "1996",
+    "value": 48.6
+   },
+   "min": {
+    "at": "1991",
+    "value": 31.2
+   },
+   "mean": 39.9,
+   "largest_step": {
+    "from": "1991",
+    "to": "1996",
+    "change": 17.400000000000002
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 17.400000000000002,
+     "direction": "up"
+    }
+   ]
+  },
+  "Denmark": {
+   "first": {
+    "at": "1991",
+    "value": 64.1
+   },
+   "last": {
+    "at": "1996",
+    "value": 74.9
+   },
+   "change": 10.800000000000011,
+   "direction": "up",
+   "pct_change": 16.8486739469579,
+   "max": {
+    "at": "1996",
+    "value": 74.9
+   },
+   "min": {
+    "at": "1991",
+    "value": 64.1
+   },
+   "mean": 69.5,
+   "largest_step": {
+    "from": "1991",
+    "to": "1996",
+    "change": 10.800000000000011
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 10.800000000000011,
+     "direction": "up"
+    }
+   ]
+  },
+  "Egypt": {
+   "first": {
+    "at": "1991",
+    "value": 75.9
+   },
+   "last": {
+    "at": "1996",
+    "value": 98.5
+   },
+   "change": 22.599999999999994,
+   "direction": "up",
+   "pct_change": 29.7760210803689,
+   "max": {
+    "at": "1996",
+    "value": 98.5
+   },
+   "min": {
+    "at": "1991",
+    "value": 75.9
+   },
+   "mean": 87.2,
+   "largest_step": {
+    "from": "1991",
+    "to": "1996",
+    "change": 22.599999999999994
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 22.599999999999994,
+     "direction": "up"
+    }
+   ]
+  },
+  "Switzerland": {
+   "first": {
+    "at": "1991",
+    "value": 46.1
+   },
+   "last": {
+    "at": "1996",
+    "value": 44.1
+   },
+   "change": -2.0,
+   "direction": "down",
+   "pct_change": -4.3383947939262475,
+   "max": {
+    "at": "1991",
+    "value": 46.1
+   },
+   "min": {
+    "at": "1996",
+    "value": 44.1
+   },
+   "mean": 45.1,
+   "largest_step": {
+    "from": "1991",
+    "to": "1996",
+    "change": -2.0
+   },
+   "steps": [
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": -2.0,
+     "direction": "down"
+    }
+   ]
+  },
+  "1991": {
+   "max": {
+    "at": "Egypt",
+    "value": 75.9
+   },
+   "min": {
+    "at": "Chile",
+    "value": 31.2
+   },
+   "mean": 54.325
+  },
+  "1996": {
+   "max": {
+    "at": "Egypt",
+    "value": 98.5
+   },
+   "min": {
+    "at": "Switzerland",
+    "value": 44.1
+   },
+   "mean": 66.525
+  }
+ },
+ "categories": {
+  "Chile": {
+   "max": {
+    "series": "1996",
+    "value": 48.6
+   },
+   "min": {
+    "series": "1991",
+    "value": 31.2
+   }
+  },
+  "Denmark": {
+   "max": {
+    "series": "1996",
+    "value": 74.9
+   },
+   "min": {
+    "series": "1991",
+    "value": 64.1
+   }
+  },
+  "Egypt": {
+   "max": {
+    "series": "1996",
+    "value": 98.5
+   },
+   "min": {
+    "series": "1991",
+    "value": 75.9
+   }
+  },
+  "Switzerland": {
+   "max": {
+    "series": "1991",
+    "value": 46.1
+   },
+   "min": {
+    "series": "1996",
+    "value": 44.1
+   }
+  }
+ },
+ "ranks": {
+  "1991": [
+   "Egypt",
+   "Denmark",
+   "Switzerland",
+   "Chile"
+  ],
+  "1996": [
+   "Egypt",
+   "Denmark",
+   "Chile",
+   "Switzerland"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Egypt",
+   "series": "1996",
+   "value": 98.5
+  },
+  "min": {
+   "x": "Chile",
+   "series": "1991",
+   "value": 31.2
+  }
+ },
+ "numbers": [
+  {
+   "value": 31.2,
+   "what": "value 1991 at Chile"
+  },
+  {
+   "value": 48.6,
+   "what": "value 1996 at Chile"
+  },
+  {
+   "value": 64.1,
+   "what": "value 1991 at Denmark"
+  },
+  {
+   "value": 74.9,
+   "what": "value 1996 at Denmark"
+  },
+  {
+   "value": 75.9,
+   "what": "value 1991 at Egypt"
+  },
+  {
+   "value": 98.5,
+   "what": "value 1996 at Egypt"
+  },
+  {
+   "value": 46.1,
+   "what": "value 1991 at Switzerland"
+  },
+  {
+   "value": 44.1,
+   "what": "value 1996 at Switzerland"
+  },
+  {
+   "value": 17.4,
+   "what": "change Chile 1991 to 1996"
+  },
+  {
+   "value": 39.9,
+   "what": "mean Chile"
+  },
+  {
+   "value": 55.769231,
+   "what": "percent change Chile"
+  },
+  {
+   "value": 17.4,
+   "what": "change Chile 1991 to 1996"
+  },
+  {
+   "value": 55.769231,
+   "what": "percent change Chile 1991 to 1996"
+  },
+  {
+   "value": 10.8,
+   "what": "change Denmark 1991 to 1996"
+  },
+  {
+   "value": 69.5,
+   "what": "mean Denmark"
+  },
+  {
+   "value": 16.848674,
+   "what": "percent change Denmark"
+  },
+  {
+   "value": 10.8,
+   "what": "change Denmark 1991 to 1996"
+  },
+  {
+   "value": 16.848674,
+   "what": "percent change Denmark 1991 to 1996"
+  },
+  {
+   "value": 22.6,
+   "what": "change Egypt 1991 to 1996"
+  },
+  {
+   "value": 87.2,
+   "what": "mean Egypt"
+  },
+  {
+   "value": 29.776021,
+   "what": "percent change Egypt"
+  },
+  {
+   "value": 22.6,
+   "what": "change Egypt 1991 to 1996"
+  },
+  {
+   "value": 29.776021,
+   "what": "percent change Egypt 1991 to 1996"
+  },
+  {
+   "value": 2.0,
+   "what": "change Switzerland 1991 to 1996"
+  },
+  {
+   "value": 45.1,
+   "what": "mean Switzerland"
+  },
+  {
+   "value": 4.338395,
+   "what": "percent change Switzerland"
+  },
+  {
+   "value": 2.0,
+   "what": "change Switzerland 1991 to 1996"
+  },
+  {
+   "value": 4.338395,
+   "what": "percent change Switzerland 1991 to 1996"
+  },
+  {
+   "value": 54.325,
+   "what": "mean 1991"
+  },
+  {
+   "value": 32.9,
+   "what": "difference 1991: Chile vs Denmark"
+  },
+  {
+   "value": 0.486739,
+   "what": "ratio 1991: Chile / Denmark"
+  },
+  {
+   "value": 2.054487,
+   "what": "ratio 1991: Denmark / Chile"
+  },
+  {
+   "value": 44.7,
+   "what": "difference 1991: Chile vs Egypt"
+  },
+  {
+   "value": 0.411067,
+   "what": "ratio 1991: Chile / Egypt"
+  },
+  {
+   "value": 2.432692,
+   "what": "ratio 1991: Egypt / Chile"
+  },
+  {
+   "value": 14.9,
+   "what": "difference 1991: Chile vs Switzerland"
+  },
+  {
+   "value": 0.67679,
+   "what": "ratio 1991: Chile / Switzerland"
+  },
+  {
+   "value": 1.477564,
+   "what": "ratio 1991: Switzerland / Chile"
+  },
+  {
+   "value": 11.8,
+   "what": "difference 1991: Denmark vs Egypt"
+  },
+  {
+   "value": 0.844532,
+   "what": "ratio 1991: Denmark / Egypt"
+  },
+  {
+   "value": 1.184087,
+   "what": "ratio 1991: Egypt / Denmark"
+  },
+  {
+   "value": 18.0,
+   "what": "difference 1991: Denmark vs Switzerland"
+  },
+  {
+   "value": 1.390456,
+   "what": "ratio 1991: Denmark / Switzerland"
+  },
+  {
+   "value": 0.719189,
+   "what": "ratio 1991: Switzerland / Denmark"
+  },
+  {
+   "value": 29.8,
+   "what": "difference 1991: Egypt vs Switzerland"
+  },
+  {
+   "value": 1.646421,
+   "what": "ratio 1991: Egypt / Switzerland"
+  },
+  {
+   "value": 0.607378,
+   "what": "ratio 1991: Switzerland / Egypt"
+  },
+  {
+   "value": 66.525,
+   "what": "mean 1996"
+  },
+  {
+   "value": 26.3,
+   "what": "difference 1996: Chile vs Denmark"
+  },
+  {
+   "value": 0.648865,
+   "what": "ratio 1996: Chile / Denmark"
+  },
+  {
+   "value": 1.541152,
+   "what": "ratio 1996: Denmark / Chile"
+  },
+  {
+   "value": 49.9,
+   "what": "difference 1996: Chile vs Egypt"
+  },
+  {
+   "value": 0.493401,
+   "what": "ratio 1996: Chile / Egypt"
+  },
+  {
+   "value": 2.026749,
+   "what": "ratio 1996: Egypt / Chile"
+  },
+  {
+   "value": 4.5,
+   "what": "difference 1996: Chile vs Switzerland"
+  },
+  {
+   "value": 1.102041,
+   "what": "ratio 1996: Chile / Switzerland"
+  },
+  {
+   "value": 0.907407,
+   "what": "ratio 1996: Switzerland / Chile"
+  },
+  {
+   "value": 23.6,
+   "what": "difference 1996: Denmark vs Egypt"
+  },
+  {
+   "value": 0.760406,
+   "what": "ratio 1996: Denmark / Egypt"
+  },
+  {
+   "value": 1.315087,
+   "what": "ratio 1996: Egypt / Denmark"
+  },
+  {
+   "value": 30.8,
+   "what": "difference 1996: Denmark vs Switzerland"
+  },
+  {
+   "value": 1.698413,
+   "what": "ratio 1996: Denmark / Switzerland"
+  },
+  {
+   "value": 0.588785,
+   "what": "ratio 1996: Switzerland / Denmark"
+  },
+  {
+   "value": 54.4,
+   "what": "difference 1996: Egypt vs Switzerland"
+  },
+  {
+   "value": 2.23356,
+   "what": "ratio 1996: Egypt / Switzerland"
+  },
+  {
+   "value": 0.447716,
+   "what": "ratio 1996: Switzerland / Egypt"
+  },
+  {
+   "value": 17.4,
+   "what": "difference at Chile: 1991 vs 1996"
+  },
+  {
+   "value": 10.8,
+   "what": "difference at Denmark: 1991 vs 1996"
+  },
+  {
+   "value": 22.6,
+   "what": "difference at Egypt: 1991 vs 1996"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at Switzerland: 1991 vs 1996"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Chile",
+   "Denmark",
+   "Egypt",
+   "Switzerland"
+  ],
+  "series": [
+   "1991",
+   "1996"
+  ]
+ }
+}

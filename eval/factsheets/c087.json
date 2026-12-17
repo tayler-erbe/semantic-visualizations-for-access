@@ -1,0 +1,483 @@
+{
+ "id": "c087",
+ "type": "stacked_bar",
+ "complexity": "2-4",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from nuclear and oil, 2018",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Central African Republic",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "Central African Republic",
+   "series": "Oil",
+   "value": 0.0
+  },
+  {
+   "x": "Jordan",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "Jordan",
+   "series": "Oil",
+   "value": 6.2
+  },
+  {
+   "x": "Nicaragua",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "Nicaragua",
+   "series": "Oil",
+   "value": 41.3
+  },
+  {
+   "x": "Singapore",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "Singapore",
+   "series": "Oil",
+   "value": 0.6
+  },
+  {
+   "x": "United States",
+   "series": "Nuclear",
+   "value": 19.2
+  },
+  {
+   "x": "United States",
+   "series": "Oil",
+   "value": 1.0
+  }
+ ],
+ "series": {
+  "Nuclear": {
+   "max": {
+    "at": "United States",
+    "value": 19.2
+   },
+   "min": {
+    "at": "Central African Republic",
+    "value": 0.0
+   },
+   "mean": 3.84
+  },
+  "Oil": {
+   "max": {
+    "at": "Nicaragua",
+    "value": 41.3
+   },
+   "min": {
+    "at": "Central African Republic",
+    "value": 0.0
+   },
+   "mean": 9.819999999999999
+  }
+ },
+ "categories": {
+  "Central African Republic": {
+   "max": {
+    "series": "Nuclear",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Nuclear",
+    "value": 0.0
+   },
+   "total": 0.0
+  },
+  "Jordan": {
+   "max": {
+    "series": "Oil",
+    "value": 6.2
+   },
+   "min": {
+    "series": "Nuclear",
+    "value": 0.0
+   },
+   "total": 6.2
+  },
+  "Nicaragua": {
+   "max": {
+    "series": "Oil",
+    "value": 41.3
+   },
+   "min": {
+    "series": "Nuclear",
+    "value": 0.0
+   },
+   "total": 41.3
+  },
+  "Singapore": {
+   "max": {
+    "series": "Oil",
+    "value": 0.6
+   },
+   "min": {
+    "series": "Nuclear",
+    "value": 0.0
+   },
+   "total": 0.6
+  },
+  "United States": {
+   "max": {
+    "series": "Nuclear",
+    "value": 19.2
+   },
+   "min": {
+    "series": "Oil",
+    "value": 1.0
+   },
+   "total": 20.2
+  }
+ },
+ "ranks": {
+  "Nuclear": [
+   "United States",
+   "Central African Republic",
+   "Jordan",
+   "Nicaragua",
+   "Singapore"
+  ],
+  "Oil": [
+   "Nicaragua",
+   "Jordan",
+   "United States",
+   "Singapore",
+   "Central African Republic"
+  ],
+  "_total": [
+   "Nicaragua",
+   "United States",
+   "Jordan",
+   "Singapore",
+   "Central African Republic"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Nicaragua",
+   "series": "Oil",
+   "value": 41.3
+  },
+  "min": {
+   "x": "Central African Republic",
+   "series": "Nuclear",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.0,
+   "what": "value Nuclear at Central African Republic"
+  },
+  {
+   "value": 0.0,
+   "what": "value Oil at Central African Republic"
+  },
+  {
+   "value": 0.0,
+   "what": "value Nuclear at Jordan"
+  },
+  {
+   "value": 6.2,
+   "what": "value Oil at Jordan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Nuclear at Nicaragua"
+  },
+  {
+   "value": 41.3,
+   "what": "value Oil at Nicaragua"
+  },
+  {
+   "value": 0.0,
+   "what": "value Nuclear at Singapore"
+  },
+  {
+   "value": 0.6,
+   "what": "value Oil at Singapore"
+  },
+  {
+   "value": 19.2,
+   "what": "value Nuclear at United States"
+  },
+  {
+   "value": 1.0,
+   "what": "value Oil at United States"
+  },
+  {
+   "value": 3.84,
+   "what": "mean Nuclear"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Central African Republic vs Jordan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Central African Republic vs Nicaragua"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Central African Republic vs Singapore"
+  },
+  {
+   "value": 19.2,
+   "what": "difference Nuclear: Central African Republic vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Nuclear: Central African Republic / United States"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Jordan vs Nicaragua"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Jordan vs Singapore"
+  },
+  {
+   "value": 19.2,
+   "what": "difference Nuclear: Jordan vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Nuclear: Jordan / United States"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Nicaragua vs Singapore"
+  },
+  {
+   "value": 19.2,
+   "what": "difference Nuclear: Nicaragua vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Nuclear: Nicaragua / United States"
+  },
+  {
+   "value": 19.2,
+   "what": "difference Nuclear: Singapore vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Nuclear: Singapore / United States"
+  },
+  {
+   "value": 9.82,
+   "what": "mean Oil"
+  },
+  {
+   "value": 6.2,
+   "what": "difference Oil: Central African Republic vs Jordan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Central African Republic / Jordan"
+  },
+  {
+   "value": 41.3,
+   "what": "difference Oil: Central African Republic vs Nicaragua"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Central African Republic / Nicaragua"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Oil: Central African Republic vs Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Central African Republic / Singapore"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Oil: Central African Republic vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Central African Republic / United States"
+  },
+  {
+   "value": 35.1,
+   "what": "difference Oil: Jordan vs Nicaragua"
+  },
+  {
+   "value": 0.150121,
+   "what": "ratio Oil: Jordan / Nicaragua"
+  },
+  {
+   "value": 6.66129,
+   "what": "ratio Oil: Nicaragua / Jordan"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Oil: Jordan vs Singapore"
+  },
+  {
+   "value": 10.333333,
+   "what": "ratio Oil: Jordan / Singapore"
+  },
+  {
+   "value": 0.096774,
+   "what": "ratio Oil: Singapore / Jordan"
+  },
+  {
+   "value": 5.2,
+   "what": "difference Oil: Jordan vs United States"
+  },
+  {
+   "value": 6.2,
+   "what": "ratio Oil: Jordan / United States"
+  },
+  {
+   "value": 0.16129,
+   "what": "ratio Oil: United States / Jordan"
+  },
+  {
+   "value": 40.7,
+   "what": "difference Oil: Nicaragua vs Singapore"
+  },
+  {
+   "value": 68.833333,
+   "what": "ratio Oil: Nicaragua / Singapore"
+  },
+  {
+   "value": 0.014528,
+   "what": "ratio Oil: Singapore / Nicaragua"
+  },
+  {
+   "value": 40.3,
+   "what": "difference Oil: Nicaragua vs United States"
+  },
+  {
+   "value": 41.3,
+   "what": "ratio Oil: Nicaragua / United States"
+  },
+  {
+   "value": 0.024213,
+   "what": "ratio Oil: United States / Nicaragua"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Oil: Singapore vs United States"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Oil: Singapore / United States"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Oil: United States / Singapore"
+  },
+  {
+   "value": 0.0,
+   "what": "total at Central African Republic"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Central African Republic: Nuclear vs Oil"
+  },
+  {
+   "value": 6.2,
+   "what": "total at Jordan"
+  },
+  {
+   "value": 6.2,
+   "what": "difference at Jordan: Nuclear vs Oil"
+  },
+  {
+   "value": 41.3,
+   "what": "total at Nicaragua"
+  },
+  {
+   "value": 41.3,
+   "what": "difference at Nicaragua: Nuclear vs Oil"
+  },
+  {
+   "value": 0.6,
+   "what": "total at Singapore"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at Singapore: Nuclear vs Oil"
+  },
+  {
+   "value": 20.2,
+   "what": "total at United States"
+  },
+  {
+   "value": 18.2,
+   "what": "difference at United States: Nuclear vs Oil"
+  },
+  {
+   "value": 21.1,
+   "what": "difference in total: Nicaragua vs United States"
+  },
+  {
+   "value": 35.1,
+   "what": "difference in total: Nicaragua vs Jordan"
+  },
+  {
+   "value": 40.7,
+   "what": "difference in total: Nicaragua vs Singapore"
+  },
+  {
+   "value": 41.3,
+   "what": "difference in total: Nicaragua vs Central African Republic"
+  },
+  {
+   "value": 14.0,
+   "what": "difference in total: United States vs Jordan"
+  },
+  {
+   "value": 19.6,
+   "what": "difference in total: United States vs Singapore"
+  },
+  {
+   "value": 20.2,
+   "what": "difference in total: United States vs Central African Republic"
+  },
+  {
+   "value": 5.6,
+   "what": "difference in total: Jordan vs Singapore"
+  },
+  {
+   "value": 6.2,
+   "what": "difference in total: Jordan vs Central African Republic"
+  },
+  {
+   "value": 0.6,
+   "what": "difference in total: Singapore vs Central African Republic"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Central African Republic",
+   "Jordan",
+   "Nicaragua",
+   "Singapore",
+   "United States"
+  ],
+  "series": [
+   "Nuclear",
+   "Oil"
+  ]
+ }
+}

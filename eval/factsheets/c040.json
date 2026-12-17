@@ -1,0 +1,1029 @@
+{
+ "id": "c040",
+ "type": "line",
+ "complexity": "1",
+ "unit": "million tonnes",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Annual CO2 emissions, Greenland, 1965-1981",
+ "x_label": "Year",
+ "y_label": "Annual CO2 emissions (million tonnes)",
+ "values": [
+  {
+   "x": "1965",
+   "series": "Greenland",
+   "value": 0.3
+  },
+  {
+   "x": "1967",
+   "series": "Greenland",
+   "value": 0.4
+  },
+  {
+   "x": "1969",
+   "series": "Greenland",
+   "value": 0.4
+  },
+  {
+   "x": "1971",
+   "series": "Greenland",
+   "value": 0.4
+  },
+  {
+   "x": "1973",
+   "series": "Greenland",
+   "value": 0.5
+  },
+  {
+   "x": "1975",
+   "series": "Greenland",
+   "value": 0.5
+  },
+  {
+   "x": "1977",
+   "series": "Greenland",
+   "value": 0.7
+  },
+  {
+   "x": "1979",
+   "series": "Greenland",
+   "value": 0.5
+  },
+  {
+   "x": "1981",
+   "series": "Greenland",
+   "value": 0.5
+  }
+ ],
+ "series": {
+  "Greenland": {
+   "first": {
+    "at": "1965",
+    "value": 0.3
+   },
+   "last": {
+    "at": "1981",
+    "value": 0.5
+   },
+   "change": 0.2,
+   "direction": "up",
+   "pct_change": 66.66666666666667,
+   "max": {
+    "at": "1977",
+    "value": 0.7
+   },
+   "min": {
+    "at": "1965",
+    "value": 0.3
+   },
+   "mean": 0.4666666666666667,
+   "largest_step": {
+    "from": "1975",
+    "to": "1977",
+    "change": 0.19999999999999996
+   },
+   "steps": [
+    {
+     "from": "1965",
+     "to": "1967",
+     "change": 0.10000000000000003,
+     "direction": "up"
+    },
+    {
+     "from": "1967",
+     "to": "1969",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1969",
+     "to": "1971",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1971",
+     "to": "1973",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "1973",
+     "to": "1975",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1975",
+     "to": "1977",
+     "change": 0.19999999999999996,
+     "direction": "up"
+    },
+    {
+     "from": "1977",
+     "to": "1979",
+     "change": -0.19999999999999996,
+     "direction": "down"
+    },
+    {
+     "from": "1979",
+     "to": "1981",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1965": {
+   "max": {
+    "series": "Greenland",
+    "value": 0.3
+   },
+   "min": {
+    "series": "Greenland",
+    "value": 0.3
+   }
+  },
+  "1967": {
+   "max": {
+    "series": "Greenland",
+    "value": 0.4
+   },
+   "min": {
+    "series": "Greenland",
+    "value": 0.4
+   }
+  },
+  "1969": {
+   "max": {
+    "series": "Greenland",
+    "value": 0.4
+   },
+   "min": {
+    "series": "Greenland",
+    "value": 0.4
+   }
+  },
+  "1971": {
+   "max": {
+    "series": "Greenland",
+    "value": 0.4
+   },
+   "min": {
+    "series": "Greenland",
+    "value": 0.4
+   }
+  },
+  "1973": {
+   "max": {
+    "series": "Greenland",
+    "value": 0.5
+   },
+   "min": {
+    "series": "Greenland",
+    "value": 0.5
+   }
+  },
+  "1975": {
+   "max": {
+    "series": "Greenland",
+    "value": 0.5
+   },
+   "min": {
+    "series": "Greenland",
+    "value": 0.5
+   }
+  },
+  "1977": {
+   "max": {
+    "series": "Greenland",
+    "value": 0.7
+   },
+   "min": {
+    "series": "Greenland",
+    "value": 0.7
+   }
+  },
+  "1979": {
+   "max": {
+    "series": "Greenland",
+    "value": 0.5
+   },
+   "min": {
+    "series": "Greenland",
+    "value": 0.5
+   }
+  },
+  "1981": {
+   "max": {
+    "series": "Greenland",
+    "value": 0.5
+   },
+   "min": {
+    "series": "Greenland",
+    "value": 0.5
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1977",
+   "series": "Greenland",
+   "value": 0.7
+  },
+  "min": {
+   "x": "1965",
+   "series": "Greenland",
+   "value": 0.3
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.3,
+   "what": "value Greenland at 1965"
+  },
+  {
+   "value": 0.4,
+   "what": "value Greenland at 1967"
+  },
+  {
+   "value": 0.4,
+   "what": "value Greenland at 1969"
+  },
+  {
+   "value": 0.4,
+   "what": "value Greenland at 1971"
+  },
+  {
+   "value": 0.5,
+   "what": "value Greenland at 1973"
+  },
+  {
+   "value": 0.5,
+   "what": "value Greenland at 1975"
+  },
+  {
+   "value": 0.7,
+   "what": "value Greenland at 1977"
+  },
+  {
+   "value": 0.5,
+   "what": "value Greenland at 1979"
+  },
+  {
+   "value": 0.5,
+   "what": "value Greenland at 1981"
+  },
+  {
+   "value": 0.2,
+   "what": "change Greenland 1965 to 1981"
+  },
+  {
+   "value": 0.466667,
+   "what": "mean Greenland"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change Greenland"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1965 to 1967"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Greenland 1965 to 1967"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1965 to 1969"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Greenland 1965 to 1969"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1965 to 1971"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Greenland 1965 to 1971"
+  },
+  {
+   "value": 0.2,
+   "what": "change Greenland 1965 to 1973"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change Greenland 1965 to 1973"
+  },
+  {
+   "value": 0.2,
+   "what": "change Greenland 1965 to 1975"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change Greenland 1965 to 1975"
+  },
+  {
+   "value": 0.4,
+   "what": "change Greenland 1965 to 1977"
+  },
+  {
+   "value": 133.333333,
+   "what": "percent change Greenland 1965 to 1977"
+  },
+  {
+   "value": 0.2,
+   "what": "change Greenland 1965 to 1979"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change Greenland 1965 to 1979"
+  },
+  {
+   "value": 0.2,
+   "what": "change Greenland 1965 to 1981"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change Greenland 1965 to 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "change Greenland 1967 to 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Greenland 1967 to 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "change Greenland 1967 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Greenland 1967 to 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1967 to 1973"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Greenland 1967 to 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1967 to 1975"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Greenland 1967 to 1975"
+  },
+  {
+   "value": 0.3,
+   "what": "change Greenland 1967 to 1977"
+  },
+  {
+   "value": 75.0,
+   "what": "percent change Greenland 1967 to 1977"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1967 to 1979"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Greenland 1967 to 1979"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1967 to 1981"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Greenland 1967 to 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "change Greenland 1969 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Greenland 1969 to 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1969 to 1973"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Greenland 1969 to 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1969 to 1975"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Greenland 1969 to 1975"
+  },
+  {
+   "value": 0.3,
+   "what": "change Greenland 1969 to 1977"
+  },
+  {
+   "value": 75.0,
+   "what": "percent change Greenland 1969 to 1977"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1969 to 1979"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Greenland 1969 to 1979"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1969 to 1981"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Greenland 1969 to 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1971 to 1973"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Greenland 1971 to 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1971 to 1975"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Greenland 1971 to 1975"
+  },
+  {
+   "value": 0.3,
+   "what": "change Greenland 1971 to 1977"
+  },
+  {
+   "value": 75.0,
+   "what": "percent change Greenland 1971 to 1977"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1971 to 1979"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Greenland 1971 to 1979"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greenland 1971 to 1981"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Greenland 1971 to 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "change Greenland 1973 to 1975"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Greenland 1973 to 1975"
+  },
+  {
+   "value": 0.2,
+   "what": "change Greenland 1973 to 1977"
+  },
+  {
+   "value": 40.0,
+   "what": "percent change Greenland 1973 to 1977"
+  },
+  {
+   "value": 0.0,
+   "what": "change Greenland 1973 to 1979"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Greenland 1973 to 1979"
+  },
+  {
+   "value": 0.0,
+   "what": "change Greenland 1973 to 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Greenland 1973 to 1981"
+  },
+  {
+   "value": 0.2,
+   "what": "change Greenland 1975 to 1977"
+  },
+  {
+   "value": 40.0,
+   "what": "percent change Greenland 1975 to 1977"
+  },
+  {
+   "value": 0.0,
+   "what": "change Greenland 1975 to 1979"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Greenland 1975 to 1979"
+  },
+  {
+   "value": 0.0,
+   "what": "change Greenland 1975 to 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Greenland 1975 to 1981"
+  },
+  {
+   "value": 0.2,
+   "what": "change Greenland 1977 to 1979"
+  },
+  {
+   "value": 28.571429,
+   "what": "percent change Greenland 1977 to 1979"
+  },
+  {
+   "value": 0.2,
+   "what": "change Greenland 1977 to 1981"
+  },
+  {
+   "value": 28.571429,
+   "what": "percent change Greenland 1977 to 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "change Greenland 1979 to 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Greenland 1979 to 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1965 vs 1967"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Greenland: 1965 / 1967"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Greenland: 1967 / 1965"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1965 vs 1969"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Greenland: 1965 / 1969"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Greenland: 1969 / 1965"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1965 vs 1971"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Greenland: 1965 / 1971"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Greenland: 1971 / 1965"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Greenland: 1965 vs 1973"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Greenland: 1965 / 1973"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Greenland: 1973 / 1965"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Greenland: 1965 vs 1975"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Greenland: 1965 / 1975"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Greenland: 1975 / 1965"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Greenland: 1965 vs 1977"
+  },
+  {
+   "value": 0.428571,
+   "what": "ratio Greenland: 1965 / 1977"
+  },
+  {
+   "value": 2.333333,
+   "what": "ratio Greenland: 1977 / 1965"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Greenland: 1965 vs 1979"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Greenland: 1965 / 1979"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Greenland: 1979 / 1965"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Greenland: 1965 vs 1981"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Greenland: 1965 / 1981"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Greenland: 1981 / 1965"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Greenland: 1967 vs 1969"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1967 / 1969"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1969 / 1967"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Greenland: 1967 vs 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1967 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1971 / 1967"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1967 vs 1973"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Greenland: 1967 / 1973"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Greenland: 1973 / 1967"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1967 vs 1975"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Greenland: 1967 / 1975"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Greenland: 1975 / 1967"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Greenland: 1967 vs 1977"
+  },
+  {
+   "value": 0.571429,
+   "what": "ratio Greenland: 1967 / 1977"
+  },
+  {
+   "value": 1.75,
+   "what": "ratio Greenland: 1977 / 1967"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1967 vs 1979"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Greenland: 1967 / 1979"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Greenland: 1979 / 1967"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1967 vs 1981"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Greenland: 1967 / 1981"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Greenland: 1981 / 1967"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Greenland: 1969 vs 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1969 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1971 / 1969"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1969 vs 1973"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Greenland: 1969 / 1973"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Greenland: 1973 / 1969"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1969 vs 1975"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Greenland: 1969 / 1975"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Greenland: 1975 / 1969"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Greenland: 1969 vs 1977"
+  },
+  {
+   "value": 0.571429,
+   "what": "ratio Greenland: 1969 / 1977"
+  },
+  {
+   "value": 1.75,
+   "what": "ratio Greenland: 1977 / 1969"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1969 vs 1979"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Greenland: 1969 / 1979"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Greenland: 1979 / 1969"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1969 vs 1981"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Greenland: 1969 / 1981"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Greenland: 1981 / 1969"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1971 vs 1973"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Greenland: 1971 / 1973"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Greenland: 1973 / 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1971 vs 1975"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Greenland: 1971 / 1975"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Greenland: 1975 / 1971"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Greenland: 1971 vs 1977"
+  },
+  {
+   "value": 0.571429,
+   "what": "ratio Greenland: 1971 / 1977"
+  },
+  {
+   "value": 1.75,
+   "what": "ratio Greenland: 1977 / 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1971 vs 1979"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Greenland: 1971 / 1979"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Greenland: 1979 / 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greenland: 1971 vs 1981"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Greenland: 1971 / 1981"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Greenland: 1981 / 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Greenland: 1973 vs 1975"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1973 / 1975"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1975 / 1973"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Greenland: 1973 vs 1977"
+  },
+  {
+   "value": 0.714286,
+   "what": "ratio Greenland: 1973 / 1977"
+  },
+  {
+   "value": 1.4,
+   "what": "ratio Greenland: 1977 / 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Greenland: 1973 vs 1979"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1973 / 1979"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1979 / 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Greenland: 1973 vs 1981"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1973 / 1981"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1981 / 1973"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Greenland: 1975 vs 1977"
+  },
+  {
+   "value": 0.714286,
+   "what": "ratio Greenland: 1975 / 1977"
+  },
+  {
+   "value": 1.4,
+   "what": "ratio Greenland: 1977 / 1975"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Greenland: 1975 vs 1979"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1975 / 1979"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1979 / 1975"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Greenland: 1975 vs 1981"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1975 / 1981"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1981 / 1975"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Greenland: 1977 vs 1979"
+  },
+  {
+   "value": 1.4,
+   "what": "ratio Greenland: 1977 / 1979"
+  },
+  {
+   "value": 0.714286,
+   "what": "ratio Greenland: 1979 / 1977"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Greenland: 1977 vs 1981"
+  },
+  {
+   "value": 1.4,
+   "what": "ratio Greenland: 1977 / 1981"
+  },
+  {
+   "value": 0.714286,
+   "what": "ratio Greenland: 1981 / 1977"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Greenland: 1979 vs 1981"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1979 / 1981"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Greenland: 1981 / 1979"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1965",
+   "1967",
+   "1969",
+   "1971",
+   "1973",
+   "1975",
+   "1977",
+   "1979",
+   "1981"
+  ],
+  "series": [
+   "Greenland"
+  ]
+ }
+}

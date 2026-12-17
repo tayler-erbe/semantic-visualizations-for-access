@@ -1,0 +1,4733 @@
+{
+ "id": "c004",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "million tonnes",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Annual CO2 emissions, 4 countries, 1996-2005",
+ "x_label": "Year",
+ "y_label": "Annual CO2 emissions (million tonnes)",
+ "values": [
+  {
+   "x": "1996",
+   "series": "Algeria",
+   "value": 100.1
+  },
+  {
+   "x": "1997",
+   "series": "Algeria",
+   "value": 87.8
+  },
+  {
+   "x": "1998",
+   "series": "Algeria",
+   "value": 106.2
+  },
+  {
+   "x": "1999",
+   "series": "Algeria",
+   "value": 91.1
+  },
+  {
+   "x": "2000",
+   "series": "Algeria",
+   "value": 84.9
+  },
+  {
+   "x": "2001",
+   "series": "Algeria",
+   "value": 86.3
+  },
+  {
+   "x": "2002",
+   "series": "Algeria",
+   "value": 90.2
+  },
+  {
+   "x": "2003",
+   "series": "Algeria",
+   "value": 94.6
+  },
+  {
+   "x": "2004",
+   "series": "Algeria",
+   "value": 91.5
+  },
+  {
+   "x": "2005",
+   "series": "Algeria",
+   "value": 110.0
+  },
+  {
+   "x": "1996",
+   "series": "Antigua and Barbuda",
+   "value": 0.3
+  },
+  {
+   "x": "1997",
+   "series": "Antigua and Barbuda",
+   "value": 0.3
+  },
+  {
+   "x": "1998",
+   "series": "Antigua and Barbuda",
+   "value": 0.3
+  },
+  {
+   "x": "1999",
+   "series": "Antigua and Barbuda",
+   "value": 0.4
+  },
+  {
+   "x": "2000",
+   "series": "Antigua and Barbuda",
+   "value": 0.4
+  },
+  {
+   "x": "2001",
+   "series": "Antigua and Barbuda",
+   "value": 0.4
+  },
+  {
+   "x": "2002",
+   "series": "Antigua and Barbuda",
+   "value": 0.4
+  },
+  {
+   "x": "2003",
+   "series": "Antigua and Barbuda",
+   "value": 0.4
+  },
+  {
+   "x": "2004",
+   "series": "Antigua and Barbuda",
+   "value": 0.4
+  },
+  {
+   "x": "2005",
+   "series": "Antigua and Barbuda",
+   "value": 0.4
+  },
+  {
+   "x": "1996",
+   "series": "Canada",
+   "value": 509.0
+  },
+  {
+   "x": "1997",
+   "series": "Canada",
+   "value": 523.9
+  },
+  {
+   "x": "1998",
+   "series": "Canada",
+   "value": 531.8
+  },
+  {
+   "x": "1999",
+   "series": "Canada",
+   "value": 545.4
+  },
+  {
+   "x": "2000",
+   "series": "Canada",
+   "value": 567.9
+  },
+  {
+   "x": "2001",
+   "series": "Canada",
+   "value": 559.8
+  },
+  {
+   "x": "2002",
+   "series": "Canada",
+   "value": 565.4
+  },
+  {
+   "x": "2003",
+   "series": "Canada",
+   "value": 583.0
+  },
+  {
+   "x": "2004",
+   "series": "Canada",
+   "value": 578.1
+  },
+  {
+   "x": "2005",
+   "series": "Canada",
+   "value": 572.4
+  },
+  {
+   "x": "1996",
+   "series": "Luxembourg",
+   "value": 9.2
+  },
+  {
+   "x": "1997",
+   "series": "Luxembourg",
+   "value": 8.5
+  },
+  {
+   "x": "1998",
+   "series": "Luxembourg",
+   "value": 7.7
+  },
+  {
+   "x": "1999",
+   "series": "Luxembourg",
+   "value": 8.1
+  },
+  {
+   "x": "2000",
+   "series": "Luxembourg",
+   "value": 8.7
+  },
+  {
+   "x": "2001",
+   "series": "Luxembourg",
+   "value": 9.2
+  },
+  {
+   "x": "2002",
+   "series": "Luxembourg",
+   "value": 10.0
+  },
+  {
+   "x": "2003",
+   "series": "Luxembourg",
+   "value": 10.5
+  },
+  {
+   "x": "2004",
+   "series": "Luxembourg",
+   "value": 11.8
+  },
+  {
+   "x": "2005",
+   "series": "Luxembourg",
+   "value": 12.1
+  }
+ ],
+ "series": {
+  "Algeria": {
+   "first": {
+    "at": "1996",
+    "value": 100.1
+   },
+   "last": {
+    "at": "2005",
+    "value": 110.0
+   },
+   "change": 9.900000000000006,
+   "direction": "up",
+   "pct_change": 9.890109890109896,
+   "max": {
+    "at": "2005",
+    "value": 110.0
+   },
+   "min": {
+    "at": "2000",
+    "value": 84.9
+   },
+   "mean": 94.27000000000001,
+   "largest_step": {
+    "from": "2004",
+    "to": "2005",
+    "change": 18.5
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": -12.299999999999997,
+     "direction": "down"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": 18.400000000000006,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": -15.100000000000009,
+     "direction": "down"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": -6.199999999999989,
+     "direction": "down"
+    },
+    {
+     "from": "2000",
+     "to": "2001",
+     "change": 1.3999999999999915,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2002",
+     "change": 3.9000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "2002",
+     "to": "2003",
+     "change": 4.3999999999999915,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2004",
+     "change": -3.0999999999999943,
+     "direction": "down"
+    },
+    {
+     "from": "2004",
+     "to": "2005",
+     "change": 18.5,
+     "direction": "up"
+    }
+   ]
+  },
+  "Antigua and Barbuda": {
+   "first": {
+    "at": "1996",
+    "value": 0.3
+   },
+   "last": {
+    "at": "2005",
+    "value": 0.4
+   },
+   "change": 0.10000000000000003,
+   "direction": "up",
+   "pct_change": 33.33333333333335,
+   "max": {
+    "at": "1999",
+    "value": 0.4
+   },
+   "min": {
+    "at": "1996",
+    "value": 0.3
+   },
+   "mean": 0.37,
+   "largest_step": {
+    "from": "1998",
+    "to": "1999",
+    "change": 0.10000000000000003
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": 0.10000000000000003,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2000",
+     "to": "2001",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2001",
+     "to": "2002",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2002",
+     "to": "2003",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2003",
+     "to": "2004",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2004",
+     "to": "2005",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Canada": {
+   "first": {
+    "at": "1996",
+    "value": 509.0
+   },
+   "last": {
+    "at": "2005",
+    "value": 572.4
+   },
+   "change": 63.39999999999998,
+   "direction": "up",
+   "pct_change": 12.455795677799603,
+   "max": {
+    "at": "2003",
+    "value": 583.0
+   },
+   "min": {
+    "at": "1996",
+    "value": 509.0
+   },
+   "mean": 553.67,
+   "largest_step": {
+    "from": "1999",
+    "to": "2000",
+    "change": 22.5
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": 14.899999999999977,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": 7.899999999999977,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": 13.600000000000023,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": 22.5,
+     "direction": "up"
+    },
+    {
+     "from": "2000",
+     "to": "2001",
+     "change": -8.100000000000023,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2002",
+     "change": 5.600000000000023,
+     "direction": "up"
+    },
+    {
+     "from": "2002",
+     "to": "2003",
+     "change": 17.600000000000023,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2004",
+     "change": -4.899999999999977,
+     "direction": "down"
+    },
+    {
+     "from": "2004",
+     "to": "2005",
+     "change": -5.7000000000000455,
+     "direction": "down"
+    }
+   ]
+  },
+  "Luxembourg": {
+   "first": {
+    "at": "1996",
+    "value": 9.2
+   },
+   "last": {
+    "at": "2005",
+    "value": 12.1
+   },
+   "change": 2.9000000000000004,
+   "direction": "up",
+   "pct_change": 31.52173913043479,
+   "max": {
+    "at": "2005",
+    "value": 12.1
+   },
+   "min": {
+    "at": "1998",
+    "value": 7.7
+   },
+   "mean": 9.58,
+   "largest_step": {
+    "from": "2003",
+    "to": "2004",
+    "change": 1.3000000000000007
+   },
+   "steps": [
+    {
+     "from": "1996",
+     "to": "1997",
+     "change": -0.6999999999999993,
+     "direction": "down"
+    },
+    {
+     "from": "1997",
+     "to": "1998",
+     "change": -0.7999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "1998",
+     "to": "1999",
+     "change": 0.39999999999999947,
+     "direction": "up"
+    },
+    {
+     "from": "1999",
+     "to": "2000",
+     "change": 0.5999999999999996,
+     "direction": "up"
+    },
+    {
+     "from": "2000",
+     "to": "2001",
+     "change": 0.5,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2002",
+     "change": 0.8000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "2002",
+     "to": "2003",
+     "change": 0.5,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2004",
+     "change": 1.3000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "2004",
+     "to": "2005",
+     "change": 0.29999999999999893,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1996": {
+   "max": {
+    "series": "Canada",
+    "value": 509.0
+   },
+   "min": {
+    "series": "Antigua and Barbuda",
+    "value": 0.3
+   }
+  },
+  "1997": {
+   "max": {
+    "series": "Canada",
+    "value": 523.9
+   },
+   "min": {
+    "series": "Antigua and Barbuda",
+    "value": 0.3
+   }
+  },
+  "1998": {
+   "max": {
+    "series": "Canada",
+    "value": 531.8
+   },
+   "min": {
+    "series": "Antigua and Barbuda",
+    "value": 0.3
+   }
+  },
+  "1999": {
+   "max": {
+    "series": "Canada",
+    "value": 545.4
+   },
+   "min": {
+    "series": "Antigua and Barbuda",
+    "value": 0.4
+   }
+  },
+  "2000": {
+   "max": {
+    "series": "Canada",
+    "value": 567.9
+   },
+   "min": {
+    "series": "Antigua and Barbuda",
+    "value": 0.4
+   }
+  },
+  "2001": {
+   "max": {
+    "series": "Canada",
+    "value": 559.8
+   },
+   "min": {
+    "series": "Antigua and Barbuda",
+    "value": 0.4
+   }
+  },
+  "2002": {
+   "max": {
+    "series": "Canada",
+    "value": 565.4
+   },
+   "min": {
+    "series": "Antigua and Barbuda",
+    "value": 0.4
+   }
+  },
+  "2003": {
+   "max": {
+    "series": "Canada",
+    "value": 583.0
+   },
+   "min": {
+    "series": "Antigua and Barbuda",
+    "value": 0.4
+   }
+  },
+  "2004": {
+   "max": {
+    "series": "Canada",
+    "value": 578.1
+   },
+   "min": {
+    "series": "Antigua and Barbuda",
+    "value": 0.4
+   }
+  },
+  "2005": {
+   "max": {
+    "series": "Canada",
+    "value": 572.4
+   },
+   "min": {
+    "series": "Antigua and Barbuda",
+    "value": 0.4
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2003",
+   "series": "Canada",
+   "value": 583.0
+  },
+  "min": {
+   "x": "1996",
+   "series": "Antigua and Barbuda",
+   "value": 0.3
+  }
+ },
+ "numbers": [
+  {
+   "value": 100.1,
+   "what": "value Algeria at 1996"
+  },
+  {
+   "value": 87.8,
+   "what": "value Algeria at 1997"
+  },
+  {
+   "value": 106.2,
+   "what": "value Algeria at 1998"
+  },
+  {
+   "value": 91.1,
+   "what": "value Algeria at 1999"
+  },
+  {
+   "value": 84.9,
+   "what": "value Algeria at 2000"
+  },
+  {
+   "value": 86.3,
+   "what": "value Algeria at 2001"
+  },
+  {
+   "value": 90.2,
+   "what": "value Algeria at 2002"
+  },
+  {
+   "value": 94.6,
+   "what": "value Algeria at 2003"
+  },
+  {
+   "value": 91.5,
+   "what": "value Algeria at 2004"
+  },
+  {
+   "value": 110.0,
+   "what": "value Algeria at 2005"
+  },
+  {
+   "value": 0.3,
+   "what": "value Antigua and Barbuda at 1996"
+  },
+  {
+   "value": 0.3,
+   "what": "value Antigua and Barbuda at 1997"
+  },
+  {
+   "value": 0.3,
+   "what": "value Antigua and Barbuda at 1998"
+  },
+  {
+   "value": 0.4,
+   "what": "value Antigua and Barbuda at 1999"
+  },
+  {
+   "value": 0.4,
+   "what": "value Antigua and Barbuda at 2000"
+  },
+  {
+   "value": 0.4,
+   "what": "value Antigua and Barbuda at 2001"
+  },
+  {
+   "value": 0.4,
+   "what": "value Antigua and Barbuda at 2002"
+  },
+  {
+   "value": 0.4,
+   "what": "value Antigua and Barbuda at 2003"
+  },
+  {
+   "value": 0.4,
+   "what": "value Antigua and Barbuda at 2004"
+  },
+  {
+   "value": 0.4,
+   "what": "value Antigua and Barbuda at 2005"
+  },
+  {
+   "value": 509.0,
+   "what": "value Canada at 1996"
+  },
+  {
+   "value": 523.9,
+   "what": "value Canada at 1997"
+  },
+  {
+   "value": 531.8,
+   "what": "value Canada at 1998"
+  },
+  {
+   "value": 545.4,
+   "what": "value Canada at 1999"
+  },
+  {
+   "value": 567.9,
+   "what": "value Canada at 2000"
+  },
+  {
+   "value": 559.8,
+   "what": "value Canada at 2001"
+  },
+  {
+   "value": 565.4,
+   "what": "value Canada at 2002"
+  },
+  {
+   "value": 583.0,
+   "what": "value Canada at 2003"
+  },
+  {
+   "value": 578.1,
+   "what": "value Canada at 2004"
+  },
+  {
+   "value": 572.4,
+   "what": "value Canada at 2005"
+  },
+  {
+   "value": 9.2,
+   "what": "value Luxembourg at 1996"
+  },
+  {
+   "value": 8.5,
+   "what": "value Luxembourg at 1997"
+  },
+  {
+   "value": 7.7,
+   "what": "value Luxembourg at 1998"
+  },
+  {
+   "value": 8.1,
+   "what": "value Luxembourg at 1999"
+  },
+  {
+   "value": 8.7,
+   "what": "value Luxembourg at 2000"
+  },
+  {
+   "value": 9.2,
+   "what": "value Luxembourg at 2001"
+  },
+  {
+   "value": 10.0,
+   "what": "value Luxembourg at 2002"
+  },
+  {
+   "value": 10.5,
+   "what": "value Luxembourg at 2003"
+  },
+  {
+   "value": 11.8,
+   "what": "value Luxembourg at 2004"
+  },
+  {
+   "value": 12.1,
+   "what": "value Luxembourg at 2005"
+  },
+  {
+   "value": 9.9,
+   "what": "change Algeria 1996 to 2005"
+  },
+  {
+   "value": 94.27,
+   "what": "mean Algeria"
+  },
+  {
+   "value": 9.89011,
+   "what": "percent change Algeria"
+  },
+  {
+   "value": 12.3,
+   "what": "change Algeria 1996 to 1997"
+  },
+  {
+   "value": 12.287712,
+   "what": "percent change Algeria 1996 to 1997"
+  },
+  {
+   "value": 6.1,
+   "what": "change Algeria 1996 to 1998"
+  },
+  {
+   "value": 6.093906,
+   "what": "percent change Algeria 1996 to 1998"
+  },
+  {
+   "value": 9.0,
+   "what": "change Algeria 1996 to 1999"
+  },
+  {
+   "value": 8.991009,
+   "what": "percent change Algeria 1996 to 1999"
+  },
+  {
+   "value": 15.2,
+   "what": "change Algeria 1996 to 2000"
+  },
+  {
+   "value": 15.184815,
+   "what": "percent change Algeria 1996 to 2000"
+  },
+  {
+   "value": 13.8,
+   "what": "change Algeria 1996 to 2001"
+  },
+  {
+   "value": 13.786214,
+   "what": "percent change Algeria 1996 to 2001"
+  },
+  {
+   "value": 9.9,
+   "what": "change Algeria 1996 to 2002"
+  },
+  {
+   "value": 9.89011,
+   "what": "percent change Algeria 1996 to 2002"
+  },
+  {
+   "value": 5.5,
+   "what": "change Algeria 1996 to 2003"
+  },
+  {
+   "value": 5.494505,
+   "what": "percent change Algeria 1996 to 2003"
+  },
+  {
+   "value": 8.6,
+   "what": "change Algeria 1996 to 2004"
+  },
+  {
+   "value": 8.591409,
+   "what": "percent change Algeria 1996 to 2004"
+  },
+  {
+   "value": 9.9,
+   "what": "change Algeria 1996 to 2005"
+  },
+  {
+   "value": 9.89011,
+   "what": "percent change Algeria 1996 to 2005"
+  },
+  {
+   "value": 18.4,
+   "what": "change Algeria 1997 to 1998"
+  },
+  {
+   "value": 20.95672,
+   "what": "percent change Algeria 1997 to 1998"
+  },
+  {
+   "value": 3.3,
+   "what": "change Algeria 1997 to 1999"
+  },
+  {
+   "value": 3.758542,
+   "what": "percent change Algeria 1997 to 1999"
+  },
+  {
+   "value": 2.9,
+   "what": "change Algeria 1997 to 2000"
+  },
+  {
+   "value": 3.302961,
+   "what": "percent change Algeria 1997 to 2000"
+  },
+  {
+   "value": 1.5,
+   "what": "change Algeria 1997 to 2001"
+  },
+  {
+   "value": 1.708428,
+   "what": "percent change Algeria 1997 to 2001"
+  },
+  {
+   "value": 2.4,
+   "what": "change Algeria 1997 to 2002"
+  },
+  {
+   "value": 2.733485,
+   "what": "percent change Algeria 1997 to 2002"
+  },
+  {
+   "value": 6.8,
+   "what": "change Algeria 1997 to 2003"
+  },
+  {
+   "value": 7.744875,
+   "what": "percent change Algeria 1997 to 2003"
+  },
+  {
+   "value": 3.7,
+   "what": "change Algeria 1997 to 2004"
+  },
+  {
+   "value": 4.214123,
+   "what": "percent change Algeria 1997 to 2004"
+  },
+  {
+   "value": 22.2,
+   "what": "change Algeria 1997 to 2005"
+  },
+  {
+   "value": 25.284738,
+   "what": "percent change Algeria 1997 to 2005"
+  },
+  {
+   "value": 15.1,
+   "what": "change Algeria 1998 to 1999"
+  },
+  {
+   "value": 14.218456,
+   "what": "percent change Algeria 1998 to 1999"
+  },
+  {
+   "value": 21.3,
+   "what": "change Algeria 1998 to 2000"
+  },
+  {
+   "value": 20.056497,
+   "what": "percent change Algeria 1998 to 2000"
+  },
+  {
+   "value": 19.9,
+   "what": "change Algeria 1998 to 2001"
+  },
+  {
+   "value": 18.73823,
+   "what": "percent change Algeria 1998 to 2001"
+  },
+  {
+   "value": 16.0,
+   "what": "change Algeria 1998 to 2002"
+  },
+  {
+   "value": 15.065913,
+   "what": "percent change Algeria 1998 to 2002"
+  },
+  {
+   "value": 11.6,
+   "what": "change Algeria 1998 to 2003"
+  },
+  {
+   "value": 10.922787,
+   "what": "percent change Algeria 1998 to 2003"
+  },
+  {
+   "value": 14.7,
+   "what": "change Algeria 1998 to 2004"
+  },
+  {
+   "value": 13.841808,
+   "what": "percent change Algeria 1998 to 2004"
+  },
+  {
+   "value": 3.8,
+   "what": "change Algeria 1998 to 2005"
+  },
+  {
+   "value": 3.578154,
+   "what": "percent change Algeria 1998 to 2005"
+  },
+  {
+   "value": 6.2,
+   "what": "change Algeria 1999 to 2000"
+  },
+  {
+   "value": 6.805708,
+   "what": "percent change Algeria 1999 to 2000"
+  },
+  {
+   "value": 4.8,
+   "what": "change Algeria 1999 to 2001"
+  },
+  {
+   "value": 5.268935,
+   "what": "percent change Algeria 1999 to 2001"
+  },
+  {
+   "value": 0.9,
+   "what": "change Algeria 1999 to 2002"
+  },
+  {
+   "value": 0.987925,
+   "what": "percent change Algeria 1999 to 2002"
+  },
+  {
+   "value": 3.5,
+   "what": "change Algeria 1999 to 2003"
+  },
+  {
+   "value": 3.841932,
+   "what": "percent change Algeria 1999 to 2003"
+  },
+  {
+   "value": 0.4,
+   "what": "change Algeria 1999 to 2004"
+  },
+  {
+   "value": 0.439078,
+   "what": "percent change Algeria 1999 to 2004"
+  },
+  {
+   "value": 18.9,
+   "what": "change Algeria 1999 to 2005"
+  },
+  {
+   "value": 20.746432,
+   "what": "percent change Algeria 1999 to 2005"
+  },
+  {
+   "value": 1.4,
+   "what": "change Algeria 2000 to 2001"
+  },
+  {
+   "value": 1.648999,
+   "what": "percent change Algeria 2000 to 2001"
+  },
+  {
+   "value": 5.3,
+   "what": "change Algeria 2000 to 2002"
+  },
+  {
+   "value": 6.242638,
+   "what": "percent change Algeria 2000 to 2002"
+  },
+  {
+   "value": 9.7,
+   "what": "change Algeria 2000 to 2003"
+  },
+  {
+   "value": 11.425206,
+   "what": "percent change Algeria 2000 to 2003"
+  },
+  {
+   "value": 6.6,
+   "what": "change Algeria 2000 to 2004"
+  },
+  {
+   "value": 7.773852,
+   "what": "percent change Algeria 2000 to 2004"
+  },
+  {
+   "value": 25.1,
+   "what": "change Algeria 2000 to 2005"
+  },
+  {
+   "value": 29.564193,
+   "what": "percent change Algeria 2000 to 2005"
+  },
+  {
+   "value": 3.9,
+   "what": "change Algeria 2001 to 2002"
+  },
+  {
+   "value": 4.519119,
+   "what": "percent change Algeria 2001 to 2002"
+  },
+  {
+   "value": 8.3,
+   "what": "change Algeria 2001 to 2003"
+  },
+  {
+   "value": 9.617613,
+   "what": "percent change Algeria 2001 to 2003"
+  },
+  {
+   "value": 5.2,
+   "what": "change Algeria 2001 to 2004"
+  },
+  {
+   "value": 6.025492,
+   "what": "percent change Algeria 2001 to 2004"
+  },
+  {
+   "value": 23.7,
+   "what": "change Algeria 2001 to 2005"
+  },
+  {
+   "value": 27.462341,
+   "what": "percent change Algeria 2001 to 2005"
+  },
+  {
+   "value": 4.4,
+   "what": "change Algeria 2002 to 2003"
+  },
+  {
+   "value": 4.878049,
+   "what": "percent change Algeria 2002 to 2003"
+  },
+  {
+   "value": 1.3,
+   "what": "change Algeria 2002 to 2004"
+  },
+  {
+   "value": 1.441242,
+   "what": "percent change Algeria 2002 to 2004"
+  },
+  {
+   "value": 19.8,
+   "what": "change Algeria 2002 to 2005"
+  },
+  {
+   "value": 21.95122,
+   "what": "percent change Algeria 2002 to 2005"
+  },
+  {
+   "value": 3.1,
+   "what": "change Algeria 2003 to 2004"
+  },
+  {
+   "value": 3.276956,
+   "what": "percent change Algeria 2003 to 2004"
+  },
+  {
+   "value": 15.4,
+   "what": "change Algeria 2003 to 2005"
+  },
+  {
+   "value": 16.27907,
+   "what": "percent change Algeria 2003 to 2005"
+  },
+  {
+   "value": 18.5,
+   "what": "change Algeria 2004 to 2005"
+  },
+  {
+   "value": 20.218579,
+   "what": "percent change Algeria 2004 to 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1996 to 2005"
+  },
+  {
+   "value": 0.37,
+   "what": "mean Antigua and Barbuda"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 1996 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 1996 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 1996 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 1996 to 1998"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1996 to 1999"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1996 to 1999"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1996 to 2000"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1996 to 2000"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1996 to 2001"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1996 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1996 to 2002"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1996 to 2002"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1996 to 2003"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1996 to 2003"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1996 to 2004"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1996 to 2004"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1996 to 2005"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1996 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 1997 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 1997 to 1998"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1997 to 1999"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1997 to 1999"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1997 to 2000"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1997 to 2000"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1997 to 2001"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1997 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1997 to 2002"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1997 to 2002"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1997 to 2003"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1997 to 2003"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1997 to 2004"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1997 to 2004"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1997 to 2005"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1997 to 2005"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1998 to 1999"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1998 to 1999"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1998 to 2000"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1998 to 2000"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1998 to 2001"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1998 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1998 to 2002"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1998 to 2002"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1998 to 2003"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1998 to 2003"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1998 to 2004"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1998 to 2004"
+  },
+  {
+   "value": 0.1,
+   "what": "change Antigua and Barbuda 1998 to 2005"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Antigua and Barbuda 1998 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 1999 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 1999 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 1999 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 1999 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 1999 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 1999 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 1999 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 1999 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 1999 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 1999 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 1999 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 1999 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2000 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2000 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2000 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2000 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2000 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2000 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2000 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2000 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2000 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2000 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2001 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2001 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2001 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2001 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2001 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2001 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2001 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2001 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2002 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2002 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2002 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2002 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2002 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2002 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2003 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2003 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2003 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2003 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "change Antigua and Barbuda 2004 to 2005"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Antigua and Barbuda 2004 to 2005"
+  },
+  {
+   "value": 63.4,
+   "what": "change Canada 1996 to 2005"
+  },
+  {
+   "value": 553.67,
+   "what": "mean Canada"
+  },
+  {
+   "value": 12.455796,
+   "what": "percent change Canada"
+  },
+  {
+   "value": 14.9,
+   "what": "change Canada 1996 to 1997"
+  },
+  {
+   "value": 2.927308,
+   "what": "percent change Canada 1996 to 1997"
+  },
+  {
+   "value": 22.8,
+   "what": "change Canada 1996 to 1998"
+  },
+  {
+   "value": 4.479371,
+   "what": "percent change Canada 1996 to 1998"
+  },
+  {
+   "value": 36.4,
+   "what": "change Canada 1996 to 1999"
+  },
+  {
+   "value": 7.151277,
+   "what": "percent change Canada 1996 to 1999"
+  },
+  {
+   "value": 58.9,
+   "what": "change Canada 1996 to 2000"
+  },
+  {
+   "value": 11.571709,
+   "what": "percent change Canada 1996 to 2000"
+  },
+  {
+   "value": 50.8,
+   "what": "change Canada 1996 to 2001"
+  },
+  {
+   "value": 9.980354,
+   "what": "percent change Canada 1996 to 2001"
+  },
+  {
+   "value": 56.4,
+   "what": "change Canada 1996 to 2002"
+  },
+  {
+   "value": 11.08055,
+   "what": "percent change Canada 1996 to 2002"
+  },
+  {
+   "value": 74.0,
+   "what": "change Canada 1996 to 2003"
+  },
+  {
+   "value": 14.53831,
+   "what": "percent change Canada 1996 to 2003"
+  },
+  {
+   "value": 69.1,
+   "what": "change Canada 1996 to 2004"
+  },
+  {
+   "value": 13.575639,
+   "what": "percent change Canada 1996 to 2004"
+  },
+  {
+   "value": 63.4,
+   "what": "change Canada 1996 to 2005"
+  },
+  {
+   "value": 12.455796,
+   "what": "percent change Canada 1996 to 2005"
+  },
+  {
+   "value": 7.9,
+   "what": "change Canada 1997 to 1998"
+  },
+  {
+   "value": 1.507921,
+   "what": "percent change Canada 1997 to 1998"
+  },
+  {
+   "value": 21.5,
+   "what": "change Canada 1997 to 1999"
+  },
+  {
+   "value": 4.103837,
+   "what": "percent change Canada 1997 to 1999"
+  },
+  {
+   "value": 44.0,
+   "what": "change Canada 1997 to 2000"
+  },
+  {
+   "value": 8.398549,
+   "what": "percent change Canada 1997 to 2000"
+  },
+  {
+   "value": 35.9,
+   "what": "change Canada 1997 to 2001"
+  },
+  {
+   "value": 6.852453,
+   "what": "percent change Canada 1997 to 2001"
+  },
+  {
+   "value": 41.5,
+   "what": "change Canada 1997 to 2002"
+  },
+  {
+   "value": 7.921359,
+   "what": "percent change Canada 1997 to 2002"
+  },
+  {
+   "value": 59.1,
+   "what": "change Canada 1997 to 2003"
+  },
+  {
+   "value": 11.280779,
+   "what": "percent change Canada 1997 to 2003"
+  },
+  {
+   "value": 54.2,
+   "what": "change Canada 1997 to 2004"
+  },
+  {
+   "value": 10.345486,
+   "what": "percent change Canada 1997 to 2004"
+  },
+  {
+   "value": 48.5,
+   "what": "change Canada 1997 to 2005"
+  },
+  {
+   "value": 9.257492,
+   "what": "percent change Canada 1997 to 2005"
+  },
+  {
+   "value": 13.6,
+   "what": "change Canada 1998 to 1999"
+  },
+  {
+   "value": 2.557352,
+   "what": "percent change Canada 1998 to 1999"
+  },
+  {
+   "value": 36.1,
+   "what": "change Canada 1998 to 2000"
+  },
+  {
+   "value": 6.788266,
+   "what": "percent change Canada 1998 to 2000"
+  },
+  {
+   "value": 28.0,
+   "what": "change Canada 1998 to 2001"
+  },
+  {
+   "value": 5.265137,
+   "what": "percent change Canada 1998 to 2001"
+  },
+  {
+   "value": 33.6,
+   "what": "change Canada 1998 to 2002"
+  },
+  {
+   "value": 6.318165,
+   "what": "percent change Canada 1998 to 2002"
+  },
+  {
+   "value": 51.2,
+   "what": "change Canada 1998 to 2003"
+  },
+  {
+   "value": 9.62768,
+   "what": "percent change Canada 1998 to 2003"
+  },
+  {
+   "value": 46.3,
+   "what": "change Canada 1998 to 2004"
+  },
+  {
+   "value": 8.706281,
+   "what": "percent change Canada 1998 to 2004"
+  },
+  {
+   "value": 40.6,
+   "what": "change Canada 1998 to 2005"
+  },
+  {
+   "value": 7.634449,
+   "what": "percent change Canada 1998 to 2005"
+  },
+  {
+   "value": 22.5,
+   "what": "change Canada 1999 to 2000"
+  },
+  {
+   "value": 4.125413,
+   "what": "percent change Canada 1999 to 2000"
+  },
+  {
+   "value": 14.4,
+   "what": "change Canada 1999 to 2001"
+  },
+  {
+   "value": 2.640264,
+   "what": "percent change Canada 1999 to 2001"
+  },
+  {
+   "value": 20.0,
+   "what": "change Canada 1999 to 2002"
+  },
+  {
+   "value": 3.667033,
+   "what": "percent change Canada 1999 to 2002"
+  },
+  {
+   "value": 37.6,
+   "what": "change Canada 1999 to 2003"
+  },
+  {
+   "value": 6.894023,
+   "what": "percent change Canada 1999 to 2003"
+  },
+  {
+   "value": 32.7,
+   "what": "change Canada 1999 to 2004"
+  },
+  {
+   "value": 5.9956,
+   "what": "percent change Canada 1999 to 2004"
+  },
+  {
+   "value": 27.0,
+   "what": "change Canada 1999 to 2005"
+  },
+  {
+   "value": 4.950495,
+   "what": "percent change Canada 1999 to 2005"
+  },
+  {
+   "value": 8.1,
+   "what": "change Canada 2000 to 2001"
+  },
+  {
+   "value": 1.426307,
+   "what": "percent change Canada 2000 to 2001"
+  },
+  {
+   "value": 2.5,
+   "what": "change Canada 2000 to 2002"
+  },
+  {
+   "value": 0.440218,
+   "what": "percent change Canada 2000 to 2002"
+  },
+  {
+   "value": 15.1,
+   "what": "change Canada 2000 to 2003"
+  },
+  {
+   "value": 2.658919,
+   "what": "percent change Canada 2000 to 2003"
+  },
+  {
+   "value": 10.2,
+   "what": "change Canada 2000 to 2004"
+  },
+  {
+   "value": 1.796091,
+   "what": "percent change Canada 2000 to 2004"
+  },
+  {
+   "value": 4.5,
+   "what": "change Canada 2000 to 2005"
+  },
+  {
+   "value": 0.792393,
+   "what": "percent change Canada 2000 to 2005"
+  },
+  {
+   "value": 5.6,
+   "what": "change Canada 2001 to 2002"
+  },
+  {
+   "value": 1.000357,
+   "what": "percent change Canada 2001 to 2002"
+  },
+  {
+   "value": 23.2,
+   "what": "change Canada 2001 to 2003"
+  },
+  {
+   "value": 4.144337,
+   "what": "percent change Canada 2001 to 2003"
+  },
+  {
+   "value": 18.3,
+   "what": "change Canada 2001 to 2004"
+  },
+  {
+   "value": 3.269025,
+   "what": "percent change Canada 2001 to 2004"
+  },
+  {
+   "value": 12.6,
+   "what": "change Canada 2001 to 2005"
+  },
+  {
+   "value": 2.250804,
+   "what": "percent change Canada 2001 to 2005"
+  },
+  {
+   "value": 17.6,
+   "what": "change Canada 2002 to 2003"
+  },
+  {
+   "value": 3.11284,
+   "what": "percent change Canada 2002 to 2003"
+  },
+  {
+   "value": 12.7,
+   "what": "change Canada 2002 to 2004"
+  },
+  {
+   "value": 2.246197,
+   "what": "percent change Canada 2002 to 2004"
+  },
+  {
+   "value": 7.0,
+   "what": "change Canada 2002 to 2005"
+  },
+  {
+   "value": 1.238062,
+   "what": "percent change Canada 2002 to 2005"
+  },
+  {
+   "value": 4.9,
+   "what": "change Canada 2003 to 2004"
+  },
+  {
+   "value": 0.84048,
+   "what": "percent change Canada 2003 to 2004"
+  },
+  {
+   "value": 10.6,
+   "what": "change Canada 2003 to 2005"
+  },
+  {
+   "value": 1.818182,
+   "what": "percent change Canada 2003 to 2005"
+  },
+  {
+   "value": 5.7,
+   "what": "change Canada 2004 to 2005"
+  },
+  {
+   "value": 0.985989,
+   "what": "percent change Canada 2004 to 2005"
+  },
+  {
+   "value": 2.9,
+   "what": "change Luxembourg 1996 to 2005"
+  },
+  {
+   "value": 9.58,
+   "what": "mean Luxembourg"
+  },
+  {
+   "value": 31.521739,
+   "what": "percent change Luxembourg"
+  },
+  {
+   "value": 0.7,
+   "what": "change Luxembourg 1996 to 1997"
+  },
+  {
+   "value": 7.608696,
+   "what": "percent change Luxembourg 1996 to 1997"
+  },
+  {
+   "value": 1.5,
+   "what": "change Luxembourg 1996 to 1998"
+  },
+  {
+   "value": 16.304348,
+   "what": "percent change Luxembourg 1996 to 1998"
+  },
+  {
+   "value": 1.1,
+   "what": "change Luxembourg 1996 to 1999"
+  },
+  {
+   "value": 11.956522,
+   "what": "percent change Luxembourg 1996 to 1999"
+  },
+  {
+   "value": 0.5,
+   "what": "change Luxembourg 1996 to 2000"
+  },
+  {
+   "value": 5.434783,
+   "what": "percent change Luxembourg 1996 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Luxembourg 1996 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Luxembourg 1996 to 2001"
+  },
+  {
+   "value": 0.8,
+   "what": "change Luxembourg 1996 to 2002"
+  },
+  {
+   "value": 8.695652,
+   "what": "percent change Luxembourg 1996 to 2002"
+  },
+  {
+   "value": 1.3,
+   "what": "change Luxembourg 1996 to 2003"
+  },
+  {
+   "value": 14.130435,
+   "what": "percent change Luxembourg 1996 to 2003"
+  },
+  {
+   "value": 2.6,
+   "what": "change Luxembourg 1996 to 2004"
+  },
+  {
+   "value": 28.26087,
+   "what": "percent change Luxembourg 1996 to 2004"
+  },
+  {
+   "value": 2.9,
+   "what": "change Luxembourg 1996 to 2005"
+  },
+  {
+   "value": 31.521739,
+   "what": "percent change Luxembourg 1996 to 2005"
+  },
+  {
+   "value": 0.8,
+   "what": "change Luxembourg 1997 to 1998"
+  },
+  {
+   "value": 9.411765,
+   "what": "percent change Luxembourg 1997 to 1998"
+  },
+  {
+   "value": 0.4,
+   "what": "change Luxembourg 1997 to 1999"
+  },
+  {
+   "value": 4.705882,
+   "what": "percent change Luxembourg 1997 to 1999"
+  },
+  {
+   "value": 0.2,
+   "what": "change Luxembourg 1997 to 2000"
+  },
+  {
+   "value": 2.352941,
+   "what": "percent change Luxembourg 1997 to 2000"
+  },
+  {
+   "value": 0.7,
+   "what": "change Luxembourg 1997 to 2001"
+  },
+  {
+   "value": 8.235294,
+   "what": "percent change Luxembourg 1997 to 2001"
+  },
+  {
+   "value": 1.5,
+   "what": "change Luxembourg 1997 to 2002"
+  },
+  {
+   "value": 17.647059,
+   "what": "percent change Luxembourg 1997 to 2002"
+  },
+  {
+   "value": 2.0,
+   "what": "change Luxembourg 1997 to 2003"
+  },
+  {
+   "value": 23.529412,
+   "what": "percent change Luxembourg 1997 to 2003"
+  },
+  {
+   "value": 3.3,
+   "what": "change Luxembourg 1997 to 2004"
+  },
+  {
+   "value": 38.823529,
+   "what": "percent change Luxembourg 1997 to 2004"
+  },
+  {
+   "value": 3.6,
+   "what": "change Luxembourg 1997 to 2005"
+  },
+  {
+   "value": 42.352941,
+   "what": "percent change Luxembourg 1997 to 2005"
+  },
+  {
+   "value": 0.4,
+   "what": "change Luxembourg 1998 to 1999"
+  },
+  {
+   "value": 5.194805,
+   "what": "percent change Luxembourg 1998 to 1999"
+  },
+  {
+   "value": 1.0,
+   "what": "change Luxembourg 1998 to 2000"
+  },
+  {
+   "value": 12.987013,
+   "what": "percent change Luxembourg 1998 to 2000"
+  },
+  {
+   "value": 1.5,
+   "what": "change Luxembourg 1998 to 2001"
+  },
+  {
+   "value": 19.480519,
+   "what": "percent change Luxembourg 1998 to 2001"
+  },
+  {
+   "value": 2.3,
+   "what": "change Luxembourg 1998 to 2002"
+  },
+  {
+   "value": 29.87013,
+   "what": "percent change Luxembourg 1998 to 2002"
+  },
+  {
+   "value": 2.8,
+   "what": "change Luxembourg 1998 to 2003"
+  },
+  {
+   "value": 36.363636,
+   "what": "percent change Luxembourg 1998 to 2003"
+  },
+  {
+   "value": 4.1,
+   "what": "change Luxembourg 1998 to 2004"
+  },
+  {
+   "value": 53.246753,
+   "what": "percent change Luxembourg 1998 to 2004"
+  },
+  {
+   "value": 4.4,
+   "what": "change Luxembourg 1998 to 2005"
+  },
+  {
+   "value": 57.142857,
+   "what": "percent change Luxembourg 1998 to 2005"
+  },
+  {
+   "value": 0.6,
+   "what": "change Luxembourg 1999 to 2000"
+  },
+  {
+   "value": 7.407407,
+   "what": "percent change Luxembourg 1999 to 2000"
+  },
+  {
+   "value": 1.1,
+   "what": "change Luxembourg 1999 to 2001"
+  },
+  {
+   "value": 13.580247,
+   "what": "percent change Luxembourg 1999 to 2001"
+  },
+  {
+   "value": 1.9,
+   "what": "change Luxembourg 1999 to 2002"
+  },
+  {
+   "value": 23.45679,
+   "what": "percent change Luxembourg 1999 to 2002"
+  },
+  {
+   "value": 2.4,
+   "what": "change Luxembourg 1999 to 2003"
+  },
+  {
+   "value": 29.62963,
+   "what": "percent change Luxembourg 1999 to 2003"
+  },
+  {
+   "value": 3.7,
+   "what": "change Luxembourg 1999 to 2004"
+  },
+  {
+   "value": 45.679012,
+   "what": "percent change Luxembourg 1999 to 2004"
+  },
+  {
+   "value": 4.0,
+   "what": "change Luxembourg 1999 to 2005"
+  },
+  {
+   "value": 49.382716,
+   "what": "percent change Luxembourg 1999 to 2005"
+  },
+  {
+   "value": 0.5,
+   "what": "change Luxembourg 2000 to 2001"
+  },
+  {
+   "value": 5.747126,
+   "what": "percent change Luxembourg 2000 to 2001"
+  },
+  {
+   "value": 1.3,
+   "what": "change Luxembourg 2000 to 2002"
+  },
+  {
+   "value": 14.942529,
+   "what": "percent change Luxembourg 2000 to 2002"
+  },
+  {
+   "value": 1.8,
+   "what": "change Luxembourg 2000 to 2003"
+  },
+  {
+   "value": 20.689655,
+   "what": "percent change Luxembourg 2000 to 2003"
+  },
+  {
+   "value": 3.1,
+   "what": "change Luxembourg 2000 to 2004"
+  },
+  {
+   "value": 35.632184,
+   "what": "percent change Luxembourg 2000 to 2004"
+  },
+  {
+   "value": 3.4,
+   "what": "change Luxembourg 2000 to 2005"
+  },
+  {
+   "value": 39.08046,
+   "what": "percent change Luxembourg 2000 to 2005"
+  },
+  {
+   "value": 0.8,
+   "what": "change Luxembourg 2001 to 2002"
+  },
+  {
+   "value": 8.695652,
+   "what": "percent change Luxembourg 2001 to 2002"
+  },
+  {
+   "value": 1.3,
+   "what": "change Luxembourg 2001 to 2003"
+  },
+  {
+   "value": 14.130435,
+   "what": "percent change Luxembourg 2001 to 2003"
+  },
+  {
+   "value": 2.6,
+   "what": "change Luxembourg 2001 to 2004"
+  },
+  {
+   "value": 28.26087,
+   "what": "percent change Luxembourg 2001 to 2004"
+  },
+  {
+   "value": 2.9,
+   "what": "change Luxembourg 2001 to 2005"
+  },
+  {
+   "value": 31.521739,
+   "what": "percent change Luxembourg 2001 to 2005"
+  },
+  {
+   "value": 0.5,
+   "what": "change Luxembourg 2002 to 2003"
+  },
+  {
+   "value": 5.0,
+   "what": "percent change Luxembourg 2002 to 2003"
+  },
+  {
+   "value": 1.8,
+   "what": "change Luxembourg 2002 to 2004"
+  },
+  {
+   "value": 18.0,
+   "what": "percent change Luxembourg 2002 to 2004"
+  },
+  {
+   "value": 2.1,
+   "what": "change Luxembourg 2002 to 2005"
+  },
+  {
+   "value": 21.0,
+   "what": "percent change Luxembourg 2002 to 2005"
+  },
+  {
+   "value": 1.3,
+   "what": "change Luxembourg 2003 to 2004"
+  },
+  {
+   "value": 12.380952,
+   "what": "percent change Luxembourg 2003 to 2004"
+  },
+  {
+   "value": 1.6,
+   "what": "change Luxembourg 2003 to 2005"
+  },
+  {
+   "value": 15.238095,
+   "what": "percent change Luxembourg 2003 to 2005"
+  },
+  {
+   "value": 0.3,
+   "what": "change Luxembourg 2004 to 2005"
+  },
+  {
+   "value": 2.542373,
+   "what": "percent change Luxembourg 2004 to 2005"
+  },
+  {
+   "value": 12.3,
+   "what": "difference Algeria: 1996 vs 1997"
+  },
+  {
+   "value": 1.140091,
+   "what": "ratio Algeria: 1996 / 1997"
+  },
+  {
+   "value": 0.877123,
+   "what": "ratio Algeria: 1997 / 1996"
+  },
+  {
+   "value": 6.1,
+   "what": "difference Algeria: 1996 vs 1998"
+  },
+  {
+   "value": 0.942561,
+   "what": "ratio Algeria: 1996 / 1998"
+  },
+  {
+   "value": 1.060939,
+   "what": "ratio Algeria: 1998 / 1996"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Algeria: 1996 vs 1999"
+  },
+  {
+   "value": 1.098793,
+   "what": "ratio Algeria: 1996 / 1999"
+  },
+  {
+   "value": 0.91009,
+   "what": "ratio Algeria: 1999 / 1996"
+  },
+  {
+   "value": 15.2,
+   "what": "difference Algeria: 1996 vs 2000"
+  },
+  {
+   "value": 1.179034,
+   "what": "ratio Algeria: 1996 / 2000"
+  },
+  {
+   "value": 0.848152,
+   "what": "ratio Algeria: 2000 / 1996"
+  },
+  {
+   "value": 13.8,
+   "what": "difference Algeria: 1996 vs 2001"
+  },
+  {
+   "value": 1.159907,
+   "what": "ratio Algeria: 1996 / 2001"
+  },
+  {
+   "value": 0.862138,
+   "what": "ratio Algeria: 2001 / 1996"
+  },
+  {
+   "value": 9.9,
+   "what": "difference Algeria: 1996 vs 2002"
+  },
+  {
+   "value": 1.109756,
+   "what": "ratio Algeria: 1996 / 2002"
+  },
+  {
+   "value": 0.901099,
+   "what": "ratio Algeria: 2002 / 1996"
+  },
+  {
+   "value": 5.5,
+   "what": "difference Algeria: 1996 vs 2003"
+  },
+  {
+   "value": 1.05814,
+   "what": "ratio Algeria: 1996 / 2003"
+  },
+  {
+   "value": 0.945055,
+   "what": "ratio Algeria: 2003 / 1996"
+  },
+  {
+   "value": 8.6,
+   "what": "difference Algeria: 1996 vs 2004"
+  },
+  {
+   "value": 1.093989,
+   "what": "ratio Algeria: 1996 / 2004"
+  },
+  {
+   "value": 0.914086,
+   "what": "ratio Algeria: 2004 / 1996"
+  },
+  {
+   "value": 9.9,
+   "what": "difference Algeria: 1996 vs 2005"
+  },
+  {
+   "value": 0.91,
+   "what": "ratio Algeria: 1996 / 2005"
+  },
+  {
+   "value": 1.098901,
+   "what": "ratio Algeria: 2005 / 1996"
+  },
+  {
+   "value": 18.4,
+   "what": "difference Algeria: 1997 vs 1998"
+  },
+  {
+   "value": 0.826742,
+   "what": "ratio Algeria: 1997 / 1998"
+  },
+  {
+   "value": 1.209567,
+   "what": "ratio Algeria: 1998 / 1997"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Algeria: 1997 vs 1999"
+  },
+  {
+   "value": 0.963776,
+   "what": "ratio Algeria: 1997 / 1999"
+  },
+  {
+   "value": 1.037585,
+   "what": "ratio Algeria: 1999 / 1997"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Algeria: 1997 vs 2000"
+  },
+  {
+   "value": 1.034158,
+   "what": "ratio Algeria: 1997 / 2000"
+  },
+  {
+   "value": 0.96697,
+   "what": "ratio Algeria: 2000 / 1997"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Algeria: 1997 vs 2001"
+  },
+  {
+   "value": 1.017381,
+   "what": "ratio Algeria: 1997 / 2001"
+  },
+  {
+   "value": 0.982916,
+   "what": "ratio Algeria: 2001 / 1997"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Algeria: 1997 vs 2002"
+  },
+  {
+   "value": 0.973392,
+   "what": "ratio Algeria: 1997 / 2002"
+  },
+  {
+   "value": 1.027335,
+   "what": "ratio Algeria: 2002 / 1997"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Algeria: 1997 vs 2003"
+  },
+  {
+   "value": 0.928118,
+   "what": "ratio Algeria: 1997 / 2003"
+  },
+  {
+   "value": 1.077449,
+   "what": "ratio Algeria: 2003 / 1997"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Algeria: 1997 vs 2004"
+  },
+  {
+   "value": 0.959563,
+   "what": "ratio Algeria: 1997 / 2004"
+  },
+  {
+   "value": 1.042141,
+   "what": "ratio Algeria: 2004 / 1997"
+  },
+  {
+   "value": 22.2,
+   "what": "difference Algeria: 1997 vs 2005"
+  },
+  {
+   "value": 0.798182,
+   "what": "ratio Algeria: 1997 / 2005"
+  },
+  {
+   "value": 1.252847,
+   "what": "ratio Algeria: 2005 / 1997"
+  },
+  {
+   "value": 15.1,
+   "what": "difference Algeria: 1998 vs 1999"
+  },
+  {
+   "value": 1.165752,
+   "what": "ratio Algeria: 1998 / 1999"
+  },
+  {
+   "value": 0.857815,
+   "what": "ratio Algeria: 1999 / 1998"
+  },
+  {
+   "value": 21.3,
+   "what": "difference Algeria: 1998 vs 2000"
+  },
+  {
+   "value": 1.250883,
+   "what": "ratio Algeria: 1998 / 2000"
+  },
+  {
+   "value": 0.799435,
+   "what": "ratio Algeria: 2000 / 1998"
+  },
+  {
+   "value": 19.9,
+   "what": "difference Algeria: 1998 vs 2001"
+  },
+  {
+   "value": 1.230591,
+   "what": "ratio Algeria: 1998 / 2001"
+  },
+  {
+   "value": 0.812618,
+   "what": "ratio Algeria: 2001 / 1998"
+  },
+  {
+   "value": 16.0,
+   "what": "difference Algeria: 1998 vs 2002"
+  },
+  {
+   "value": 1.177384,
+   "what": "ratio Algeria: 1998 / 2002"
+  },
+  {
+   "value": 0.849341,
+   "what": "ratio Algeria: 2002 / 1998"
+  },
+  {
+   "value": 11.6,
+   "what": "difference Algeria: 1998 vs 2003"
+  },
+  {
+   "value": 1.122622,
+   "what": "ratio Algeria: 1998 / 2003"
+  },
+  {
+   "value": 0.890772,
+   "what": "ratio Algeria: 2003 / 1998"
+  },
+  {
+   "value": 14.7,
+   "what": "difference Algeria: 1998 vs 2004"
+  },
+  {
+   "value": 1.160656,
+   "what": "ratio Algeria: 1998 / 2004"
+  },
+  {
+   "value": 0.861582,
+   "what": "ratio Algeria: 2004 / 1998"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Algeria: 1998 vs 2005"
+  },
+  {
+   "value": 0.965455,
+   "what": "ratio Algeria: 1998 / 2005"
+  },
+  {
+   "value": 1.035782,
+   "what": "ratio Algeria: 2005 / 1998"
+  },
+  {
+   "value": 6.2,
+   "what": "difference Algeria: 1999 vs 2000"
+  },
+  {
+   "value": 1.073027,
+   "what": "ratio Algeria: 1999 / 2000"
+  },
+  {
+   "value": 0.931943,
+   "what": "ratio Algeria: 2000 / 1999"
+  },
+  {
+   "value": 4.8,
+   "what": "difference Algeria: 1999 vs 2001"
+  },
+  {
+   "value": 1.05562,
+   "what": "ratio Algeria: 1999 / 2001"
+  },
+  {
+   "value": 0.947311,
+   "what": "ratio Algeria: 2001 / 1999"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Algeria: 1999 vs 2002"
+  },
+  {
+   "value": 1.009978,
+   "what": "ratio Algeria: 1999 / 2002"
+  },
+  {
+   "value": 0.990121,
+   "what": "ratio Algeria: 2002 / 1999"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Algeria: 1999 vs 2003"
+  },
+  {
+   "value": 0.963002,
+   "what": "ratio Algeria: 1999 / 2003"
+  },
+  {
+   "value": 1.038419,
+   "what": "ratio Algeria: 2003 / 1999"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Algeria: 1999 vs 2004"
+  },
+  {
+   "value": 0.995628,
+   "what": "ratio Algeria: 1999 / 2004"
+  },
+  {
+   "value": 1.004391,
+   "what": "ratio Algeria: 2004 / 1999"
+  },
+  {
+   "value": 18.9,
+   "what": "difference Algeria: 1999 vs 2005"
+  },
+  {
+   "value": 0.828182,
+   "what": "ratio Algeria: 1999 / 2005"
+  },
+  {
+   "value": 1.207464,
+   "what": "ratio Algeria: 2005 / 1999"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Algeria: 2000 vs 2001"
+  },
+  {
+   "value": 0.983778,
+   "what": "ratio Algeria: 2000 / 2001"
+  },
+  {
+   "value": 1.01649,
+   "what": "ratio Algeria: 2001 / 2000"
+  },
+  {
+   "value": 5.3,
+   "what": "difference Algeria: 2000 vs 2002"
+  },
+  {
+   "value": 0.941242,
+   "what": "ratio Algeria: 2000 / 2002"
+  },
+  {
+   "value": 1.062426,
+   "what": "ratio Algeria: 2002 / 2000"
+  },
+  {
+   "value": 9.7,
+   "what": "difference Algeria: 2000 vs 2003"
+  },
+  {
+   "value": 0.897463,
+   "what": "ratio Algeria: 2000 / 2003"
+  },
+  {
+   "value": 1.114252,
+   "what": "ratio Algeria: 2003 / 2000"
+  },
+  {
+   "value": 6.6,
+   "what": "difference Algeria: 2000 vs 2004"
+  },
+  {
+   "value": 0.927869,
+   "what": "ratio Algeria: 2000 / 2004"
+  },
+  {
+   "value": 1.077739,
+   "what": "ratio Algeria: 2004 / 2000"
+  },
+  {
+   "value": 25.1,
+   "what": "difference Algeria: 2000 vs 2005"
+  },
+  {
+   "value": 0.771818,
+   "what": "ratio Algeria: 2000 / 2005"
+  },
+  {
+   "value": 1.295642,
+   "what": "ratio Algeria: 2005 / 2000"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Algeria: 2001 vs 2002"
+  },
+  {
+   "value": 0.956763,
+   "what": "ratio Algeria: 2001 / 2002"
+  },
+  {
+   "value": 1.045191,
+   "what": "ratio Algeria: 2002 / 2001"
+  },
+  {
+   "value": 8.3,
+   "what": "difference Algeria: 2001 vs 2003"
+  },
+  {
+   "value": 0.912262,
+   "what": "ratio Algeria: 2001 / 2003"
+  },
+  {
+   "value": 1.096176,
+   "what": "ratio Algeria: 2003 / 2001"
+  },
+  {
+   "value": 5.2,
+   "what": "difference Algeria: 2001 vs 2004"
+  },
+  {
+   "value": 0.943169,
+   "what": "ratio Algeria: 2001 / 2004"
+  },
+  {
+   "value": 1.060255,
+   "what": "ratio Algeria: 2004 / 2001"
+  },
+  {
+   "value": 23.7,
+   "what": "difference Algeria: 2001 vs 2005"
+  },
+  {
+   "value": 0.784545,
+   "what": "ratio Algeria: 2001 / 2005"
+  },
+  {
+   "value": 1.274623,
+   "what": "ratio Algeria: 2005 / 2001"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Algeria: 2002 vs 2003"
+  },
+  {
+   "value": 0.953488,
+   "what": "ratio Algeria: 2002 / 2003"
+  },
+  {
+   "value": 1.04878,
+   "what": "ratio Algeria: 2003 / 2002"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Algeria: 2002 vs 2004"
+  },
+  {
+   "value": 0.985792,
+   "what": "ratio Algeria: 2002 / 2004"
+  },
+  {
+   "value": 1.014412,
+   "what": "ratio Algeria: 2004 / 2002"
+  },
+  {
+   "value": 19.8,
+   "what": "difference Algeria: 2002 vs 2005"
+  },
+  {
+   "value": 0.82,
+   "what": "ratio Algeria: 2002 / 2005"
+  },
+  {
+   "value": 1.219512,
+   "what": "ratio Algeria: 2005 / 2002"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Algeria: 2003 vs 2004"
+  },
+  {
+   "value": 1.03388,
+   "what": "ratio Algeria: 2003 / 2004"
+  },
+  {
+   "value": 0.96723,
+   "what": "ratio Algeria: 2004 / 2003"
+  },
+  {
+   "value": 15.4,
+   "what": "difference Algeria: 2003 vs 2005"
+  },
+  {
+   "value": 0.86,
+   "what": "ratio Algeria: 2003 / 2005"
+  },
+  {
+   "value": 1.162791,
+   "what": "ratio Algeria: 2005 / 2003"
+  },
+  {
+   "value": 18.5,
+   "what": "difference Algeria: 2004 vs 2005"
+  },
+  {
+   "value": 0.831818,
+   "what": "ratio Algeria: 2004 / 2005"
+  },
+  {
+   "value": 1.202186,
+   "what": "ratio Algeria: 2005 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 1996 vs 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 1996 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 1997 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 1996 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 1996 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 1998 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1996 vs 1999"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1996 / 1999"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 1999 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1996 vs 2000"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1996 / 2000"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2000 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1996 vs 2001"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1996 / 2001"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2001 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1996 vs 2002"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1996 / 2002"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2002 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1996 vs 2003"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1996 / 2003"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2003 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1996 vs 2004"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1996 / 2004"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2004 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1996 vs 2005"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1996 / 2005"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2005 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 1997 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 1997 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 1998 / 1997"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1997 vs 1999"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1997 / 1999"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 1999 / 1997"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1997 vs 2000"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1997 / 2000"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2000 / 1997"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1997 vs 2001"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1997 / 2001"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2001 / 1997"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1997 vs 2002"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1997 / 2002"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2002 / 1997"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1997 vs 2003"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1997 / 2003"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2003 / 1997"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1997 vs 2004"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1997 / 2004"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2004 / 1997"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1997 vs 2005"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1997 / 2005"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2005 / 1997"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1998 vs 1999"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1998 / 1999"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 1999 / 1998"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1998 vs 2000"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1998 / 2000"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2000 / 1998"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1998 vs 2001"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1998 / 2001"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2001 / 1998"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1998 vs 2002"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1998 / 2002"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2002 / 1998"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1998 vs 2003"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1998 / 2003"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2003 / 1998"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1998 vs 2004"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1998 / 2004"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2004 / 1998"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Antigua and Barbuda: 1998 vs 2005"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Antigua and Barbuda: 1998 / 2005"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Antigua and Barbuda: 2005 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 1999 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 1999 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2000 / 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 1999 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 1999 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2001 / 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 1999 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 1999 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2002 / 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 1999 vs 2003"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 1999 / 2003"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2003 / 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 1999 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 1999 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2004 / 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 1999 vs 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 1999 / 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2005 / 1999"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2000 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2000 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2001 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2000 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2000 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2002 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2000 vs 2003"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2000 / 2003"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2003 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2000 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2000 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2004 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2000 vs 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2000 / 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2005 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2001 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2001 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2002 / 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2001 vs 2003"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2001 / 2003"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2003 / 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2001 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2001 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2004 / 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2001 vs 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2001 / 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2005 / 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2002 vs 2003"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2002 / 2003"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2003 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2002 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2002 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2004 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2002 vs 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2002 / 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2005 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2003 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2003 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2004 / 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2003 vs 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2003 / 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2005 / 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Antigua and Barbuda: 2004 vs 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2004 / 2005"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Antigua and Barbuda: 2005 / 2004"
+  },
+  {
+   "value": 14.9,
+   "what": "difference Canada: 1996 vs 1997"
+  },
+  {
+   "value": 0.971559,
+   "what": "ratio Canada: 1996 / 1997"
+  },
+  {
+   "value": 1.029273,
+   "what": "ratio Canada: 1997 / 1996"
+  },
+  {
+   "value": 22.8,
+   "what": "difference Canada: 1996 vs 1998"
+  },
+  {
+   "value": 0.957127,
+   "what": "ratio Canada: 1996 / 1998"
+  },
+  {
+   "value": 1.044794,
+   "what": "ratio Canada: 1998 / 1996"
+  },
+  {
+   "value": 36.4,
+   "what": "difference Canada: 1996 vs 1999"
+  },
+  {
+   "value": 0.93326,
+   "what": "ratio Canada: 1996 / 1999"
+  },
+  {
+   "value": 1.071513,
+   "what": "ratio Canada: 1999 / 1996"
+  },
+  {
+   "value": 58.9,
+   "what": "difference Canada: 1996 vs 2000"
+  },
+  {
+   "value": 0.896285,
+   "what": "ratio Canada: 1996 / 2000"
+  },
+  {
+   "value": 1.115717,
+   "what": "ratio Canada: 2000 / 1996"
+  },
+  {
+   "value": 50.8,
+   "what": "difference Canada: 1996 vs 2001"
+  },
+  {
+   "value": 0.909253,
+   "what": "ratio Canada: 1996 / 2001"
+  },
+  {
+   "value": 1.099804,
+   "what": "ratio Canada: 2001 / 1996"
+  },
+  {
+   "value": 56.4,
+   "what": "difference Canada: 1996 vs 2002"
+  },
+  {
+   "value": 0.900248,
+   "what": "ratio Canada: 1996 / 2002"
+  },
+  {
+   "value": 1.110806,
+   "what": "ratio Canada: 2002 / 1996"
+  },
+  {
+   "value": 74.0,
+   "what": "difference Canada: 1996 vs 2003"
+  },
+  {
+   "value": 0.87307,
+   "what": "ratio Canada: 1996 / 2003"
+  },
+  {
+   "value": 1.145383,
+   "what": "ratio Canada: 2003 / 1996"
+  },
+  {
+   "value": 69.1,
+   "what": "difference Canada: 1996 vs 2004"
+  },
+  {
+   "value": 0.880471,
+   "what": "ratio Canada: 1996 / 2004"
+  },
+  {
+   "value": 1.135756,
+   "what": "ratio Canada: 2004 / 1996"
+  },
+  {
+   "value": 63.4,
+   "what": "difference Canada: 1996 vs 2005"
+  },
+  {
+   "value": 0.889238,
+   "what": "ratio Canada: 1996 / 2005"
+  },
+  {
+   "value": 1.124558,
+   "what": "ratio Canada: 2005 / 1996"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Canada: 1997 vs 1998"
+  },
+  {
+   "value": 0.985145,
+   "what": "ratio Canada: 1997 / 1998"
+  },
+  {
+   "value": 1.015079,
+   "what": "ratio Canada: 1998 / 1997"
+  },
+  {
+   "value": 21.5,
+   "what": "difference Canada: 1997 vs 1999"
+  },
+  {
+   "value": 0.960579,
+   "what": "ratio Canada: 1997 / 1999"
+  },
+  {
+   "value": 1.041038,
+   "what": "ratio Canada: 1999 / 1997"
+  },
+  {
+   "value": 44.0,
+   "what": "difference Canada: 1997 vs 2000"
+  },
+  {
+   "value": 0.922522,
+   "what": "ratio Canada: 1997 / 2000"
+  },
+  {
+   "value": 1.083985,
+   "what": "ratio Canada: 2000 / 1997"
+  },
+  {
+   "value": 35.9,
+   "what": "difference Canada: 1997 vs 2001"
+  },
+  {
+   "value": 0.93587,
+   "what": "ratio Canada: 1997 / 2001"
+  },
+  {
+   "value": 1.068525,
+   "what": "ratio Canada: 2001 / 1997"
+  },
+  {
+   "value": 41.5,
+   "what": "difference Canada: 1997 vs 2002"
+  },
+  {
+   "value": 0.926601,
+   "what": "ratio Canada: 1997 / 2002"
+  },
+  {
+   "value": 1.079214,
+   "what": "ratio Canada: 2002 / 1997"
+  },
+  {
+   "value": 59.1,
+   "what": "difference Canada: 1997 vs 2003"
+  },
+  {
+   "value": 0.898628,
+   "what": "ratio Canada: 1997 / 2003"
+  },
+  {
+   "value": 1.112808,
+   "what": "ratio Canada: 2003 / 1997"
+  },
+  {
+   "value": 54.2,
+   "what": "difference Canada: 1997 vs 2004"
+  },
+  {
+   "value": 0.906245,
+   "what": "ratio Canada: 1997 / 2004"
+  },
+  {
+   "value": 1.103455,
+   "what": "ratio Canada: 2004 / 1997"
+  },
+  {
+   "value": 48.5,
+   "what": "difference Canada: 1997 vs 2005"
+  },
+  {
+   "value": 0.915269,
+   "what": "ratio Canada: 1997 / 2005"
+  },
+  {
+   "value": 1.092575,
+   "what": "ratio Canada: 2005 / 1997"
+  },
+  {
+   "value": 13.6,
+   "what": "difference Canada: 1998 vs 1999"
+  },
+  {
+   "value": 0.975064,
+   "what": "ratio Canada: 1998 / 1999"
+  },
+  {
+   "value": 1.025574,
+   "what": "ratio Canada: 1999 / 1998"
+  },
+  {
+   "value": 36.1,
+   "what": "difference Canada: 1998 vs 2000"
+  },
+  {
+   "value": 0.936432,
+   "what": "ratio Canada: 1998 / 2000"
+  },
+  {
+   "value": 1.067883,
+   "what": "ratio Canada: 2000 / 1998"
+  },
+  {
+   "value": 28.0,
+   "what": "difference Canada: 1998 vs 2001"
+  },
+  {
+   "value": 0.949982,
+   "what": "ratio Canada: 1998 / 2001"
+  },
+  {
+   "value": 1.052651,
+   "what": "ratio Canada: 2001 / 1998"
+  },
+  {
+   "value": 33.6,
+   "what": "difference Canada: 1998 vs 2002"
+  },
+  {
+   "value": 0.940573,
+   "what": "ratio Canada: 1998 / 2002"
+  },
+  {
+   "value": 1.063182,
+   "what": "ratio Canada: 2002 / 1998"
+  },
+  {
+   "value": 51.2,
+   "what": "difference Canada: 1998 vs 2003"
+  },
+  {
+   "value": 0.912178,
+   "what": "ratio Canada: 1998 / 2003"
+  },
+  {
+   "value": 1.096277,
+   "what": "ratio Canada: 2003 / 1998"
+  },
+  {
+   "value": 46.3,
+   "what": "difference Canada: 1998 vs 2004"
+  },
+  {
+   "value": 0.91991,
+   "what": "ratio Canada: 1998 / 2004"
+  },
+  {
+   "value": 1.087063,
+   "what": "ratio Canada: 2004 / 1998"
+  },
+  {
+   "value": 40.6,
+   "what": "difference Canada: 1998 vs 2005"
+  },
+  {
+   "value": 0.929071,
+   "what": "ratio Canada: 1998 / 2005"
+  },
+  {
+   "value": 1.076344,
+   "what": "ratio Canada: 2005 / 1998"
+  },
+  {
+   "value": 22.5,
+   "what": "difference Canada: 1999 vs 2000"
+  },
+  {
+   "value": 0.96038,
+   "what": "ratio Canada: 1999 / 2000"
+  },
+  {
+   "value": 1.041254,
+   "what": "ratio Canada: 2000 / 1999"
+  },
+  {
+   "value": 14.4,
+   "what": "difference Canada: 1999 vs 2001"
+  },
+  {
+   "value": 0.974277,
+   "what": "ratio Canada: 1999 / 2001"
+  },
+  {
+   "value": 1.026403,
+   "what": "ratio Canada: 2001 / 1999"
+  },
+  {
+   "value": 20.0,
+   "what": "difference Canada: 1999 vs 2002"
+  },
+  {
+   "value": 0.964627,
+   "what": "ratio Canada: 1999 / 2002"
+  },
+  {
+   "value": 1.03667,
+   "what": "ratio Canada: 2002 / 1999"
+  },
+  {
+   "value": 37.6,
+   "what": "difference Canada: 1999 vs 2003"
+  },
+  {
+   "value": 0.935506,
+   "what": "ratio Canada: 1999 / 2003"
+  },
+  {
+   "value": 1.06894,
+   "what": "ratio Canada: 2003 / 1999"
+  },
+  {
+   "value": 32.7,
+   "what": "difference Canada: 1999 vs 2004"
+  },
+  {
+   "value": 0.943435,
+   "what": "ratio Canada: 1999 / 2004"
+  },
+  {
+   "value": 1.059956,
+   "what": "ratio Canada: 2004 / 1999"
+  },
+  {
+   "value": 27.0,
+   "what": "difference Canada: 1999 vs 2005"
+  },
+  {
+   "value": 0.95283,
+   "what": "ratio Canada: 1999 / 2005"
+  },
+  {
+   "value": 1.049505,
+   "what": "ratio Canada: 2005 / 1999"
+  },
+  {
+   "value": 8.1,
+   "what": "difference Canada: 2000 vs 2001"
+  },
+  {
+   "value": 1.014469,
+   "what": "ratio Canada: 2000 / 2001"
+  },
+  {
+   "value": 0.985737,
+   "what": "ratio Canada: 2001 / 2000"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Canada: 2000 vs 2002"
+  },
+  {
+   "value": 1.004422,
+   "what": "ratio Canada: 2000 / 2002"
+  },
+  {
+   "value": 0.995598,
+   "what": "ratio Canada: 2002 / 2000"
+  },
+  {
+   "value": 15.1,
+   "what": "difference Canada: 2000 vs 2003"
+  },
+  {
+   "value": 0.974099,
+   "what": "ratio Canada: 2000 / 2003"
+  },
+  {
+   "value": 1.026589,
+   "what": "ratio Canada: 2003 / 2000"
+  },
+  {
+   "value": 10.2,
+   "what": "difference Canada: 2000 vs 2004"
+  },
+  {
+   "value": 0.982356,
+   "what": "ratio Canada: 2000 / 2004"
+  },
+  {
+   "value": 1.017961,
+   "what": "ratio Canada: 2004 / 2000"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Canada: 2000 vs 2005"
+  },
+  {
+   "value": 0.992138,
+   "what": "ratio Canada: 2000 / 2005"
+  },
+  {
+   "value": 1.007924,
+   "what": "ratio Canada: 2005 / 2000"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Canada: 2001 vs 2002"
+  },
+  {
+   "value": 0.990096,
+   "what": "ratio Canada: 2001 / 2002"
+  },
+  {
+   "value": 1.010004,
+   "what": "ratio Canada: 2002 / 2001"
+  },
+  {
+   "value": 23.2,
+   "what": "difference Canada: 2001 vs 2003"
+  },
+  {
+   "value": 0.960206,
+   "what": "ratio Canada: 2001 / 2003"
+  },
+  {
+   "value": 1.041443,
+   "what": "ratio Canada: 2003 / 2001"
+  },
+  {
+   "value": 18.3,
+   "what": "difference Canada: 2001 vs 2004"
+  },
+  {
+   "value": 0.968345,
+   "what": "ratio Canada: 2001 / 2004"
+  },
+  {
+   "value": 1.03269,
+   "what": "ratio Canada: 2004 / 2001"
+  },
+  {
+   "value": 12.6,
+   "what": "difference Canada: 2001 vs 2005"
+  },
+  {
+   "value": 0.977987,
+   "what": "ratio Canada: 2001 / 2005"
+  },
+  {
+   "value": 1.022508,
+   "what": "ratio Canada: 2005 / 2001"
+  },
+  {
+   "value": 17.6,
+   "what": "difference Canada: 2002 vs 2003"
+  },
+  {
+   "value": 0.969811,
+   "what": "ratio Canada: 2002 / 2003"
+  },
+  {
+   "value": 1.031128,
+   "what": "ratio Canada: 2003 / 2002"
+  },
+  {
+   "value": 12.7,
+   "what": "difference Canada: 2002 vs 2004"
+  },
+  {
+   "value": 0.978031,
+   "what": "ratio Canada: 2002 / 2004"
+  },
+  {
+   "value": 1.022462,
+   "what": "ratio Canada: 2004 / 2002"
+  },
+  {
+   "value": 7.0,
+   "what": "difference Canada: 2002 vs 2005"
+  },
+  {
+   "value": 0.987771,
+   "what": "ratio Canada: 2002 / 2005"
+  },
+  {
+   "value": 1.012381,
+   "what": "ratio Canada: 2005 / 2002"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Canada: 2003 vs 2004"
+  },
+  {
+   "value": 1.008476,
+   "what": "ratio Canada: 2003 / 2004"
+  },
+  {
+   "value": 0.991595,
+   "what": "ratio Canada: 2004 / 2003"
+  },
+  {
+   "value": 10.6,
+   "what": "difference Canada: 2003 vs 2005"
+  },
+  {
+   "value": 1.018519,
+   "what": "ratio Canada: 2003 / 2005"
+  },
+  {
+   "value": 0.981818,
+   "what": "ratio Canada: 2005 / 2003"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Canada: 2004 vs 2005"
+  },
+  {
+   "value": 1.009958,
+   "what": "ratio Canada: 2004 / 2005"
+  },
+  {
+   "value": 0.99014,
+   "what": "ratio Canada: 2005 / 2004"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Luxembourg: 1996 vs 1997"
+  },
+  {
+   "value": 1.082353,
+   "what": "ratio Luxembourg: 1996 / 1997"
+  },
+  {
+   "value": 0.923913,
+   "what": "ratio Luxembourg: 1997 / 1996"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Luxembourg: 1996 vs 1998"
+  },
+  {
+   "value": 1.194805,
+   "what": "ratio Luxembourg: 1996 / 1998"
+  },
+  {
+   "value": 0.836957,
+   "what": "ratio Luxembourg: 1998 / 1996"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Luxembourg: 1996 vs 1999"
+  },
+  {
+   "value": 1.135802,
+   "what": "ratio Luxembourg: 1996 / 1999"
+  },
+  {
+   "value": 0.880435,
+   "what": "ratio Luxembourg: 1999 / 1996"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Luxembourg: 1996 vs 2000"
+  },
+  {
+   "value": 1.057471,
+   "what": "ratio Luxembourg: 1996 / 2000"
+  },
+  {
+   "value": 0.945652,
+   "what": "ratio Luxembourg: 2000 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Luxembourg: 1996 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Luxembourg: 1996 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Luxembourg: 2001 / 1996"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Luxembourg: 1996 vs 2002"
+  },
+  {
+   "value": 0.92,
+   "what": "ratio Luxembourg: 1996 / 2002"
+  },
+  {
+   "value": 1.086957,
+   "what": "ratio Luxembourg: 2002 / 1996"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Luxembourg: 1996 vs 2003"
+  },
+  {
+   "value": 0.87619,
+   "what": "ratio Luxembourg: 1996 / 2003"
+  },
+  {
+   "value": 1.141304,
+   "what": "ratio Luxembourg: 2003 / 1996"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Luxembourg: 1996 vs 2004"
+  },
+  {
+   "value": 0.779661,
+   "what": "ratio Luxembourg: 1996 / 2004"
+  },
+  {
+   "value": 1.282609,
+   "what": "ratio Luxembourg: 2004 / 1996"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Luxembourg: 1996 vs 2005"
+  },
+  {
+   "value": 0.760331,
+   "what": "ratio Luxembourg: 1996 / 2005"
+  },
+  {
+   "value": 1.315217,
+   "what": "ratio Luxembourg: 2005 / 1996"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Luxembourg: 1997 vs 1998"
+  },
+  {
+   "value": 1.103896,
+   "what": "ratio Luxembourg: 1997 / 1998"
+  },
+  {
+   "value": 0.905882,
+   "what": "ratio Luxembourg: 1998 / 1997"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Luxembourg: 1997 vs 1999"
+  },
+  {
+   "value": 1.049383,
+   "what": "ratio Luxembourg: 1997 / 1999"
+  },
+  {
+   "value": 0.952941,
+   "what": "ratio Luxembourg: 1999 / 1997"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Luxembourg: 1997 vs 2000"
+  },
+  {
+   "value": 0.977011,
+   "what": "ratio Luxembourg: 1997 / 2000"
+  },
+  {
+   "value": 1.023529,
+   "what": "ratio Luxembourg: 2000 / 1997"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Luxembourg: 1997 vs 2001"
+  },
+  {
+   "value": 0.923913,
+   "what": "ratio Luxembourg: 1997 / 2001"
+  },
+  {
+   "value": 1.082353,
+   "what": "ratio Luxembourg: 2001 / 1997"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Luxembourg: 1997 vs 2002"
+  },
+  {
+   "value": 0.85,
+   "what": "ratio Luxembourg: 1997 / 2002"
+  },
+  {
+   "value": 1.176471,
+   "what": "ratio Luxembourg: 2002 / 1997"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Luxembourg: 1997 vs 2003"
+  },
+  {
+   "value": 0.809524,
+   "what": "ratio Luxembourg: 1997 / 2003"
+  },
+  {
+   "value": 1.235294,
+   "what": "ratio Luxembourg: 2003 / 1997"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Luxembourg: 1997 vs 2004"
+  },
+  {
+   "value": 0.720339,
+   "what": "ratio Luxembourg: 1997 / 2004"
+  },
+  {
+   "value": 1.388235,
+   "what": "ratio Luxembourg: 2004 / 1997"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Luxembourg: 1997 vs 2005"
+  },
+  {
+   "value": 0.702479,
+   "what": "ratio Luxembourg: 1997 / 2005"
+  },
+  {
+   "value": 1.423529,
+   "what": "ratio Luxembourg: 2005 / 1997"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Luxembourg: 1998 vs 1999"
+  },
+  {
+   "value": 0.950617,
+   "what": "ratio Luxembourg: 1998 / 1999"
+  },
+  {
+   "value": 1.051948,
+   "what": "ratio Luxembourg: 1999 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Luxembourg: 1998 vs 2000"
+  },
+  {
+   "value": 0.885057,
+   "what": "ratio Luxembourg: 1998 / 2000"
+  },
+  {
+   "value": 1.12987,
+   "what": "ratio Luxembourg: 2000 / 1998"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Luxembourg: 1998 vs 2001"
+  },
+  {
+   "value": 0.836957,
+   "what": "ratio Luxembourg: 1998 / 2001"
+  },
+  {
+   "value": 1.194805,
+   "what": "ratio Luxembourg: 2001 / 1998"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Luxembourg: 1998 vs 2002"
+  },
+  {
+   "value": 0.77,
+   "what": "ratio Luxembourg: 1998 / 2002"
+  },
+  {
+   "value": 1.298701,
+   "what": "ratio Luxembourg: 2002 / 1998"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Luxembourg: 1998 vs 2003"
+  },
+  {
+   "value": 0.733333,
+   "what": "ratio Luxembourg: 1998 / 2003"
+  },
+  {
+   "value": 1.363636,
+   "what": "ratio Luxembourg: 2003 / 1998"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Luxembourg: 1998 vs 2004"
+  },
+  {
+   "value": 0.652542,
+   "what": "ratio Luxembourg: 1998 / 2004"
+  },
+  {
+   "value": 1.532468,
+   "what": "ratio Luxembourg: 2004 / 1998"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Luxembourg: 1998 vs 2005"
+  },
+  {
+   "value": 0.636364,
+   "what": "ratio Luxembourg: 1998 / 2005"
+  },
+  {
+   "value": 1.571429,
+   "what": "ratio Luxembourg: 2005 / 1998"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Luxembourg: 1999 vs 2000"
+  },
+  {
+   "value": 0.931034,
+   "what": "ratio Luxembourg: 1999 / 2000"
+  },
+  {
+   "value": 1.074074,
+   "what": "ratio Luxembourg: 2000 / 1999"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Luxembourg: 1999 vs 2001"
+  },
+  {
+   "value": 0.880435,
+   "what": "ratio Luxembourg: 1999 / 2001"
+  },
+  {
+   "value": 1.135802,
+   "what": "ratio Luxembourg: 2001 / 1999"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Luxembourg: 1999 vs 2002"
+  },
+  {
+   "value": 0.81,
+   "what": "ratio Luxembourg: 1999 / 2002"
+  },
+  {
+   "value": 1.234568,
+   "what": "ratio Luxembourg: 2002 / 1999"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Luxembourg: 1999 vs 2003"
+  },
+  {
+   "value": 0.771429,
+   "what": "ratio Luxembourg: 1999 / 2003"
+  },
+  {
+   "value": 1.296296,
+   "what": "ratio Luxembourg: 2003 / 1999"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Luxembourg: 1999 vs 2004"
+  },
+  {
+   "value": 0.686441,
+   "what": "ratio Luxembourg: 1999 / 2004"
+  },
+  {
+   "value": 1.45679,
+   "what": "ratio Luxembourg: 2004 / 1999"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Luxembourg: 1999 vs 2005"
+  },
+  {
+   "value": 0.669421,
+   "what": "ratio Luxembourg: 1999 / 2005"
+  },
+  {
+   "value": 1.493827,
+   "what": "ratio Luxembourg: 2005 / 1999"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Luxembourg: 2000 vs 2001"
+  },
+  {
+   "value": 0.945652,
+   "what": "ratio Luxembourg: 2000 / 2001"
+  },
+  {
+   "value": 1.057471,
+   "what": "ratio Luxembourg: 2001 / 2000"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Luxembourg: 2000 vs 2002"
+  },
+  {
+   "value": 0.87,
+   "what": "ratio Luxembourg: 2000 / 2002"
+  },
+  {
+   "value": 1.149425,
+   "what": "ratio Luxembourg: 2002 / 2000"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Luxembourg: 2000 vs 2003"
+  },
+  {
+   "value": 0.828571,
+   "what": "ratio Luxembourg: 2000 / 2003"
+  },
+  {
+   "value": 1.206897,
+   "what": "ratio Luxembourg: 2003 / 2000"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Luxembourg: 2000 vs 2004"
+  },
+  {
+   "value": 0.737288,
+   "what": "ratio Luxembourg: 2000 / 2004"
+  },
+  {
+   "value": 1.356322,
+   "what": "ratio Luxembourg: 2004 / 2000"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Luxembourg: 2000 vs 2005"
+  },
+  {
+   "value": 0.719008,
+   "what": "ratio Luxembourg: 2000 / 2005"
+  },
+  {
+   "value": 1.390805,
+   "what": "ratio Luxembourg: 2005 / 2000"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Luxembourg: 2001 vs 2002"
+  },
+  {
+   "value": 0.92,
+   "what": "ratio Luxembourg: 2001 / 2002"
+  },
+  {
+   "value": 1.086957,
+   "what": "ratio Luxembourg: 2002 / 2001"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Luxembourg: 2001 vs 2003"
+  },
+  {
+   "value": 0.87619,
+   "what": "ratio Luxembourg: 2001 / 2003"
+  },
+  {
+   "value": 1.141304,
+   "what": "ratio Luxembourg: 2003 / 2001"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Luxembourg: 2001 vs 2004"
+  },
+  {
+   "value": 0.779661,
+   "what": "ratio Luxembourg: 2001 / 2004"
+  },
+  {
+   "value": 1.282609,
+   "what": "ratio Luxembourg: 2004 / 2001"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Luxembourg: 2001 vs 2005"
+  },
+  {
+   "value": 0.760331,
+   "what": "ratio Luxembourg: 2001 / 2005"
+  },
+  {
+   "value": 1.315217,
+   "what": "ratio Luxembourg: 2005 / 2001"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Luxembourg: 2002 vs 2003"
+  },
+  {
+   "value": 0.952381,
+   "what": "ratio Luxembourg: 2002 / 2003"
+  },
+  {
+   "value": 1.05,
+   "what": "ratio Luxembourg: 2003 / 2002"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Luxembourg: 2002 vs 2004"
+  },
+  {
+   "value": 0.847458,
+   "what": "ratio Luxembourg: 2002 / 2004"
+  },
+  {
+   "value": 1.18,
+   "what": "ratio Luxembourg: 2004 / 2002"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Luxembourg: 2002 vs 2005"
+  },
+  {
+   "value": 0.826446,
+   "what": "ratio Luxembourg: 2002 / 2005"
+  },
+  {
+   "value": 1.21,
+   "what": "ratio Luxembourg: 2005 / 2002"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Luxembourg: 2003 vs 2004"
+  },
+  {
+   "value": 0.889831,
+   "what": "ratio Luxembourg: 2003 / 2004"
+  },
+  {
+   "value": 1.12381,
+   "what": "ratio Luxembourg: 2004 / 2003"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Luxembourg: 2003 vs 2005"
+  },
+  {
+   "value": 0.867769,
+   "what": "ratio Luxembourg: 2003 / 2005"
+  },
+  {
+   "value": 1.152381,
+   "what": "ratio Luxembourg: 2005 / 2003"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Luxembourg: 2004 vs 2005"
+  },
+  {
+   "value": 0.975207,
+   "what": "ratio Luxembourg: 2004 / 2005"
+  },
+  {
+   "value": 1.025424,
+   "what": "ratio Luxembourg: 2005 / 2004"
+  },
+  {
+   "value": 99.8,
+   "what": "difference at 1996: Algeria vs Antigua and Barbuda"
+  },
+  {
+   "value": 408.9,
+   "what": "difference at 1996: Algeria vs Canada"
+  },
+  {
+   "value": 90.9,
+   "what": "difference at 1996: Algeria vs Luxembourg"
+  },
+  {
+   "value": 508.7,
+   "what": "difference at 1996: Antigua and Barbuda vs Canada"
+  },
+  {
+   "value": 8.9,
+   "what": "difference at 1996: Antigua and Barbuda vs Luxembourg"
+  },
+  {
+   "value": 499.8,
+   "what": "difference at 1996: Canada vs Luxembourg"
+  },
+  {
+   "value": 87.5,
+   "what": "difference at 1997: Algeria vs Antigua and Barbuda"
+  },
+  {
+   "value": 436.1,
+   "what": "difference at 1997: Algeria vs Canada"
+  },
+  {
+   "value": 79.3,
+   "what": "difference at 1997: Algeria vs Luxembourg"
+  },
+  {
+   "value": 523.6,
+   "what": "difference at 1997: Antigua and Barbuda vs Canada"
+  },
+  {
+   "value": 8.2,
+   "what": "difference at 1997: Antigua and Barbuda vs Luxembourg"
+  },
+  {
+   "value": 515.4,
+   "what": "difference at 1997: Canada vs Luxembourg"
+  },
+  {
+   "value": 105.9,
+   "what": "difference at 1998: Algeria vs Antigua and Barbuda"
+  },
+  {
+   "value": 425.6,
+   "what": "difference at 1998: Algeria vs Canada"
+  },
+  {
+   "value": 98.5,
+   "what": "difference at 1998: Algeria vs Luxembourg"
+  },
+  {
+   "value": 531.5,
+   "what": "difference at 1998: Antigua and Barbuda vs Canada"
+  },
+  {
+   "value": 7.4,
+   "what": "difference at 1998: Antigua and Barbuda vs Luxembourg"
+  },
+  {
+   "value": 524.1,
+   "what": "difference at 1998: Canada vs Luxembourg"
+  },
+  {
+   "value": 90.7,
+   "what": "difference at 1999: Algeria vs Antigua and Barbuda"
+  },
+  {
+   "value": 454.3,
+   "what": "difference at 1999: Algeria vs Canada"
+  },
+  {
+   "value": 83.0,
+   "what": "difference at 1999: Algeria vs Luxembourg"
+  },
+  {
+   "value": 545.0,
+   "what": "difference at 1999: Antigua and Barbuda vs Canada"
+  },
+  {
+   "value": 7.7,
+   "what": "difference at 1999: Antigua and Barbuda vs Luxembourg"
+  },
+  {
+   "value": 537.3,
+   "what": "difference at 1999: Canada vs Luxembourg"
+  },
+  {
+   "value": 84.5,
+   "what": "difference at 2000: Algeria vs Antigua and Barbuda"
+  },
+  {
+   "value": 483.0,
+   "what": "difference at 2000: Algeria vs Canada"
+  },
+  {
+   "value": 76.2,
+   "what": "difference at 2000: Algeria vs Luxembourg"
+  },
+  {
+   "value": 567.5,
+   "what": "difference at 2000: Antigua and Barbuda vs Canada"
+  },
+  {
+   "value": 8.3,
+   "what": "difference at 2000: Antigua and Barbuda vs Luxembourg"
+  },
+  {
+   "value": 559.2,
+   "what": "difference at 2000: Canada vs Luxembourg"
+  },
+  {
+   "value": 85.9,
+   "what": "difference at 2001: Algeria vs Antigua and Barbuda"
+  },
+  {
+   "value": 473.5,
+   "what": "difference at 2001: Algeria vs Canada"
+  },
+  {
+   "value": 77.1,
+   "what": "difference at 2001: Algeria vs Luxembourg"
+  },
+  {
+   "value": 559.4,
+   "what": "difference at 2001: Antigua and Barbuda vs Canada"
+  },
+  {
+   "value": 8.8,
+   "what": "difference at 2001: Antigua and Barbuda vs Luxembourg"
+  },
+  {
+   "value": 550.6,
+   "what": "difference at 2001: Canada vs Luxembourg"
+  },
+  {
+   "value": 89.8,
+   "what": "difference at 2002: Algeria vs Antigua and Barbuda"
+  },
+  {
+   "value": 475.2,
+   "what": "difference at 2002: Algeria vs Canada"
+  },
+  {
+   "value": 80.2,
+   "what": "difference at 2002: Algeria vs Luxembourg"
+  },
+  {
+   "value": 565.0,
+   "what": "difference at 2002: Antigua and Barbuda vs Canada"
+  },
+  {
+   "value": 9.6,
+   "what": "difference at 2002: Antigua and Barbuda vs Luxembourg"
+  },
+  {
+   "value": 555.4,
+   "what": "difference at 2002: Canada vs Luxembourg"
+  },
+  {
+   "value": 94.2,
+   "what": "difference at 2003: Algeria vs Antigua and Barbuda"
+  },
+  {
+   "value": 488.4,
+   "what": "difference at 2003: Algeria vs Canada"
+  },
+  {
+   "value": 84.1,
+   "what": "difference at 2003: Algeria vs Luxembourg"
+  },
+  {
+   "value": 582.6,
+   "what": "difference at 2003: Antigua and Barbuda vs Canada"
+  },
+  {
+   "value": 10.1,
+   "what": "difference at 2003: Antigua and Barbuda vs Luxembourg"
+  },
+  {
+   "value": 572.5,
+   "what": "difference at 2003: Canada vs Luxembourg"
+  },
+  {
+   "value": 91.1,
+   "what": "difference at 2004: Algeria vs Antigua and Barbuda"
+  },
+  {
+   "value": 486.6,
+   "what": "difference at 2004: Algeria vs Canada"
+  },
+  {
+   "value": 79.7,
+   "what": "difference at 2004: Algeria vs Luxembourg"
+  },
+  {
+   "value": 577.7,
+   "what": "difference at 2004: Antigua and Barbuda vs Canada"
+  },
+  {
+   "value": 11.4,
+   "what": "difference at 2004: Antigua and Barbuda vs Luxembourg"
+  },
+  {
+   "value": 566.3,
+   "what": "difference at 2004: Canada vs Luxembourg"
+  },
+  {
+   "value": 109.6,
+   "what": "difference at 2005: Algeria vs Antigua and Barbuda"
+  },
+  {
+   "value": 462.4,
+   "what": "difference at 2005: Algeria vs Canada"
+  },
+  {
+   "value": 97.9,
+   "what": "difference at 2005: Algeria vs Luxembourg"
+  },
+  {
+   "value": 572.0,
+   "what": "difference at 2005: Antigua and Barbuda vs Canada"
+  },
+  {
+   "value": 11.7,
+   "what": "difference at 2005: Antigua and Barbuda vs Luxembourg"
+  },
+  {
+   "value": 560.3,
+   "what": "difference at 2005: Canada vs Luxembourg"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1996",
+   "1997",
+   "1998",
+   "1999",
+   "2000",
+   "2001",
+   "2002",
+   "2003",
+   "2004",
+   "2005"
+  ],
+  "series": [
+   "Algeria",
+   "Antigua and Barbuda",
+   "Canada",
+   "Luxembourg"
+  ]
+ }
+}

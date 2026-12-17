@@ -1,0 +1,16 @@
+{
+  "type": "grouped_bar",
+  "complexity": "2-4",
+  "dataset": "annual-co2-emissions-per-country",
+  "title": "Annual CO2 emissions by country, 1998 to 2013",
+  "x_label": "Country",
+  "y_label": "Annual CO2 emissions (million tonnes)",
+  "unit": "million tonnes",
+  "decimals": 1,
+  "x_is_year": false,
+  "id": "c026",
+  "source": "Our World in Data, grapher/annual-co2-emissions-per-country; Global Carbon Budget (2026) - with major processing by Our World in Data",
+  "source_url": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+  "license": "CC BY 4.0 (Our World in Data)",
+  "retrieved": "2026-12-16"
+}

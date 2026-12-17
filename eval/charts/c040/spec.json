@@ -1,0 +1,16 @@
+{
+  "type": "line",
+  "complexity": "1",
+  "dataset": "annual-co2-emissions-per-country",
+  "title": "Annual CO2 emissions, Greenland, 1965-1981",
+  "x_label": "Year",
+  "y_label": "Annual CO2 emissions (million tonnes)",
+  "unit": "million tonnes",
+  "decimals": 1,
+  "x_is_year": true,
+  "id": "c040",
+  "source": "Our World in Data, grapher/annual-co2-emissions-per-country; Global Carbon Budget (2026) - with major processing by Our World in Data",
+  "source_url": "https://ourworldindata.org/grapher/annual-co2-emissions-per-country",
+  "license": "CC BY 4.0 (Our World in Data)",
+  "retrieved": "2026-12-16"
+}

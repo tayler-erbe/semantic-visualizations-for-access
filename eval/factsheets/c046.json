@@ -1,0 +1,344 @@
+{
+ "id": "c046",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "million people",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Population by country, 2020",
+ "x_label": "Country",
+ "y_label": "Population (million people)",
+ "values": [
+  {
+   "x": "Guadeloupe",
+   "series": "Population",
+   "value": 0.4
+  },
+  {
+   "x": "Ireland",
+   "series": "Population",
+   "value": 5.0
+  },
+  {
+   "x": "Lesotho",
+   "series": "Population",
+   "value": 2.2
+  },
+  {
+   "x": "New Zealand",
+   "series": "Population",
+   "value": 5.1
+  },
+  {
+   "x": "San Marino",
+   "series": "Population",
+   "value": 0.0
+  },
+  {
+   "x": "Trinidad and Tobago",
+   "series": "Population",
+   "value": 1.5
+  }
+ ],
+ "series": {
+  "Population": {
+   "max": {
+    "at": "New Zealand",
+    "value": 5.1
+   },
+   "min": {
+    "at": "San Marino",
+    "value": 0.0
+   },
+   "mean": 2.3666666666666667
+  }
+ },
+ "categories": {
+  "Guadeloupe": {
+   "max": {
+    "series": "Population",
+    "value": 0.4
+   },
+   "min": {
+    "series": "Population",
+    "value": 0.4
+   }
+  },
+  "Ireland": {
+   "max": {
+    "series": "Population",
+    "value": 5.0
+   },
+   "min": {
+    "series": "Population",
+    "value": 5.0
+   }
+  },
+  "Lesotho": {
+   "max": {
+    "series": "Population",
+    "value": 2.2
+   },
+   "min": {
+    "series": "Population",
+    "value": 2.2
+   }
+  },
+  "New Zealand": {
+   "max": {
+    "series": "Population",
+    "value": 5.1
+   },
+   "min": {
+    "series": "Population",
+    "value": 5.1
+   }
+  },
+  "San Marino": {
+   "max": {
+    "series": "Population",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Population",
+    "value": 0.0
+   }
+  },
+  "Trinidad and Tobago": {
+   "max": {
+    "series": "Population",
+    "value": 1.5
+   },
+   "min": {
+    "series": "Population",
+    "value": 1.5
+   }
+  }
+ },
+ "ranks": {
+  "Population": [
+   "New Zealand",
+   "Ireland",
+   "Lesotho",
+   "Trinidad and Tobago",
+   "Guadeloupe",
+   "San Marino"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "New Zealand",
+   "series": "Population",
+   "value": 5.1
+  },
+  "min": {
+   "x": "San Marino",
+   "series": "Population",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.4,
+   "what": "value Population at Guadeloupe"
+  },
+  {
+   "value": 5.0,
+   "what": "value Population at Ireland"
+  },
+  {
+   "value": 2.2,
+   "what": "value Population at Lesotho"
+  },
+  {
+   "value": 5.1,
+   "what": "value Population at New Zealand"
+  },
+  {
+   "value": 0.0,
+   "what": "value Population at San Marino"
+  },
+  {
+   "value": 1.5,
+   "what": "value Population at Trinidad and Tobago"
+  },
+  {
+   "value": 2.366667,
+   "what": "mean Population"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Population: Guadeloupe vs Ireland"
+  },
+  {
+   "value": 0.08,
+   "what": "ratio Population: Guadeloupe / Ireland"
+  },
+  {
+   "value": 12.5,
+   "what": "ratio Population: Ireland / Guadeloupe"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Population: Guadeloupe vs Lesotho"
+  },
+  {
+   "value": 0.181818,
+   "what": "ratio Population: Guadeloupe / Lesotho"
+  },
+  {
+   "value": 5.5,
+   "what": "ratio Population: Lesotho / Guadeloupe"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Population: Guadeloupe vs New Zealand"
+  },
+  {
+   "value": 0.078431,
+   "what": "ratio Population: Guadeloupe / New Zealand"
+  },
+  {
+   "value": 12.75,
+   "what": "ratio Population: New Zealand / Guadeloupe"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Population: Guadeloupe vs San Marino"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: San Marino / Guadeloupe"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Population: Guadeloupe vs Trinidad and Tobago"
+  },
+  {
+   "value": 0.266667,
+   "what": "ratio Population: Guadeloupe / Trinidad and Tobago"
+  },
+  {
+   "value": 3.75,
+   "what": "ratio Population: Trinidad and Tobago / Guadeloupe"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Population: Ireland vs Lesotho"
+  },
+  {
+   "value": 2.272727,
+   "what": "ratio Population: Ireland / Lesotho"
+  },
+  {
+   "value": 0.44,
+   "what": "ratio Population: Lesotho / Ireland"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Population: Ireland vs New Zealand"
+  },
+  {
+   "value": 0.980392,
+   "what": "ratio Population: Ireland / New Zealand"
+  },
+  {
+   "value": 1.02,
+   "what": "ratio Population: New Zealand / Ireland"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Population: Ireland vs San Marino"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: San Marino / Ireland"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Population: Ireland vs Trinidad and Tobago"
+  },
+  {
+   "value": 3.333333,
+   "what": "ratio Population: Ireland / Trinidad and Tobago"
+  },
+  {
+   "value": 0.3,
+   "what": "ratio Population: Trinidad and Tobago / Ireland"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Population: Lesotho vs New Zealand"
+  },
+  {
+   "value": 0.431373,
+   "what": "ratio Population: Lesotho / New Zealand"
+  },
+  {
+   "value": 2.318182,
+   "what": "ratio Population: New Zealand / Lesotho"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Population: Lesotho vs San Marino"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: San Marino / Lesotho"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Population: Lesotho vs Trinidad and Tobago"
+  },
+  {
+   "value": 1.466667,
+   "what": "ratio Population: Lesotho / Trinidad and Tobago"
+  },
+  {
+   "value": 0.681818,
+   "what": "ratio Population: Trinidad and Tobago / Lesotho"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Population: New Zealand vs San Marino"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: San Marino / New Zealand"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Population: New Zealand vs Trinidad and Tobago"
+  },
+  {
+   "value": 3.4,
+   "what": "ratio Population: New Zealand / Trinidad and Tobago"
+  },
+  {
+   "value": 0.294118,
+   "what": "ratio Population: Trinidad and Tobago / New Zealand"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Population: San Marino vs Trinidad and Tobago"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: San Marino / Trinidad and Tobago"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Guadeloupe",
+   "Ireland",
+   "Lesotho",
+   "New Zealand",
+   "San Marino",
+   "Trinidad and Tobago"
+  ],
+  "series": [
+   "Population"
+  ]
+ }
+}

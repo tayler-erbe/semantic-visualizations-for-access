@@ -1,0 +1,4923 @@
+{
+ "id": "c120",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Life expectancy at birth, 3 countries, 1963-2018",
+ "x_label": "Year",
+ "y_label": "Life expectancy at birth (years)",
+ "values": [
+  {
+   "x": "1963",
+   "series": "Cuba",
+   "value": 64.3
+  },
+  {
+   "x": "1968",
+   "series": "Cuba",
+   "value": 66.9
+  },
+  {
+   "x": "1973",
+   "series": "Cuba",
+   "value": 69.3
+  },
+  {
+   "x": "1978",
+   "series": "Cuba",
+   "value": 71.9
+  },
+  {
+   "x": "1983",
+   "series": "Cuba",
+   "value": 73.6
+  },
+  {
+   "x": "1988",
+   "series": "Cuba",
+   "value": 73.7
+  },
+  {
+   "x": "1993",
+   "series": "Cuba",
+   "value": 73.9
+  },
+  {
+   "x": "1998",
+   "series": "Cuba",
+   "value": 75.4
+  },
+  {
+   "x": "2003",
+   "series": "Cuba",
+   "value": 77.4
+  },
+  {
+   "x": "2008",
+   "series": "Cuba",
+   "value": 77.6
+  },
+  {
+   "x": "2013",
+   "series": "Cuba",
+   "value": 78.0
+  },
+  {
+   "x": "2018",
+   "series": "Cuba",
+   "value": 77.4
+  },
+  {
+   "x": "1963",
+   "series": "Democratic Republic of Congo",
+   "value": 40.6
+  },
+  {
+   "x": "1968",
+   "series": "Democratic Republic of Congo",
+   "value": 42.7
+  },
+  {
+   "x": "1973",
+   "series": "Democratic Republic of Congo",
+   "value": 44.1
+  },
+  {
+   "x": "1978",
+   "series": "Democratic Republic of Congo",
+   "value": 44.6
+  },
+  {
+   "x": "1983",
+   "series": "Democratic Republic of Congo",
+   "value": 46.2
+  },
+  {
+   "x": "1988",
+   "series": "Democratic Republic of Congo",
+   "value": 47.8
+  },
+  {
+   "x": "1993",
+   "series": "Democratic Republic of Congo",
+   "value": 49.6
+  },
+  {
+   "x": "1998",
+   "series": "Democratic Republic of Congo",
+   "value": 49.7
+  },
+  {
+   "x": "2003",
+   "series": "Democratic Republic of Congo",
+   "value": 53.0
+  },
+  {
+   "x": "2008",
+   "series": "Democratic Republic of Congo",
+   "value": 55.4
+  },
+  {
+   "x": "2013",
+   "series": "Democratic Republic of Congo",
+   "value": 57.8
+  },
+  {
+   "x": "2018",
+   "series": "Democratic Republic of Congo",
+   "value": 59.9
+  },
+  {
+   "x": "1963",
+   "series": "Kyrgyzstan",
+   "value": 56.0
+  },
+  {
+   "x": "1968",
+   "series": "Kyrgyzstan",
+   "value": 57.6
+  },
+  {
+   "x": "1973",
+   "series": "Kyrgyzstan",
+   "value": 59.2
+  },
+  {
+   "x": "1978",
+   "series": "Kyrgyzstan",
+   "value": 60.7
+  },
+  {
+   "x": "1983",
+   "series": "Kyrgyzstan",
+   "value": 62.3
+  },
+  {
+   "x": "1988",
+   "series": "Kyrgyzstan",
+   "value": 65.3
+  },
+  {
+   "x": "1993",
+   "series": "Kyrgyzstan",
+   "value": 63.6
+  },
+  {
+   "x": "1998",
+   "series": "Kyrgyzstan",
+   "value": 64.6
+  },
+  {
+   "x": "2003",
+   "series": "Kyrgyzstan",
+   "value": 65.4
+  },
+  {
+   "x": "2008",
+   "series": "Kyrgyzstan",
+   "value": 66.6
+  },
+  {
+   "x": "2013",
+   "series": "Kyrgyzstan",
+   "value": 68.5
+  },
+  {
+   "x": "2018",
+   "series": "Kyrgyzstan",
+   "value": 70.7
+  }
+ ],
+ "series": {
+  "Cuba": {
+   "first": {
+    "at": "1963",
+    "value": 64.3
+   },
+   "last": {
+    "at": "2018",
+    "value": 77.4
+   },
+   "change": 13.100000000000009,
+   "direction": "up",
+   "pct_change": 20.373250388802504,
+   "max": {
+    "at": "2013",
+    "value": 78.0
+   },
+   "min": {
+    "at": "1963",
+    "value": 64.3
+   },
+   "mean": 73.28333333333333,
+   "largest_step": {
+    "from": "1963",
+    "to": "1968",
+    "change": 2.6000000000000085
+   },
+   "steps": [
+    {
+     "from": "1963",
+     "to": "1968",
+     "change": 2.6000000000000085,
+     "direction": "up"
+    },
+    {
+     "from": "1968",
+     "to": "1973",
+     "change": 2.3999999999999915,
+     "direction": "up"
+    },
+    {
+     "from": "1973",
+     "to": "1978",
+     "change": 2.6000000000000085,
+     "direction": "up"
+    },
+    {
+     "from": "1978",
+     "to": "1983",
+     "change": 1.6999999999999886,
+     "direction": "up"
+    },
+    {
+     "from": "1983",
+     "to": "1988",
+     "change": 0.10000000000000853,
+     "direction": "up"
+    },
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 2.0,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 0.19999999999998863,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 0.4000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2018",
+     "change": -0.5999999999999943,
+     "direction": "down"
+    }
+   ]
+  },
+  "Democratic Republic of Congo": {
+   "first": {
+    "at": "1963",
+    "value": 40.6
+   },
+   "last": {
+    "at": "2018",
+    "value": 59.9
+   },
+   "change": 19.299999999999997,
+   "direction": "up",
+   "pct_change": 47.53694581280787,
+   "max": {
+    "at": "2018",
+    "value": 59.9
+   },
+   "min": {
+    "at": "1963",
+    "value": 40.6
+   },
+   "mean": 49.28333333333333,
+   "largest_step": {
+    "from": "1998",
+    "to": "2003",
+    "change": 3.299999999999997
+   },
+   "steps": [
+    {
+     "from": "1963",
+     "to": "1968",
+     "change": 2.1000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "1968",
+     "to": "1973",
+     "change": 1.3999999999999986,
+     "direction": "up"
+    },
+    {
+     "from": "1973",
+     "to": "1978",
+     "change": 0.5,
+     "direction": "up"
+    },
+    {
+     "from": "1978",
+     "to": "1983",
+     "change": 1.6000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "1983",
+     "to": "1988",
+     "change": 1.5999999999999943,
+     "direction": "up"
+    },
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": 1.8000000000000043,
+     "direction": "up"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": 0.10000000000000142,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 3.299999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 2.3999999999999986,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 2.3999999999999986,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2018",
+     "change": 2.1000000000000014,
+     "direction": "up"
+    }
+   ]
+  },
+  "Kyrgyzstan": {
+   "first": {
+    "at": "1963",
+    "value": 56.0
+   },
+   "last": {
+    "at": "2018",
+    "value": 70.7
+   },
+   "change": 14.700000000000003,
+   "direction": "up",
+   "pct_change": 26.250000000000007,
+   "max": {
+    "at": "2018",
+    "value": 70.7
+   },
+   "min": {
+    "at": "1963",
+    "value": 56.0
+   },
+   "mean": 63.375,
+   "largest_step": {
+    "from": "1983",
+    "to": "1988",
+    "change": 3.0
+   },
+   "steps": [
+    {
+     "from": "1963",
+     "to": "1968",
+     "change": 1.6000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "1968",
+     "to": "1973",
+     "change": 1.6000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "1973",
+     "to": "1978",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "1978",
+     "to": "1983",
+     "change": 1.5999999999999943,
+     "direction": "up"
+    },
+    {
+     "from": "1983",
+     "to": "1988",
+     "change": 3.0,
+     "direction": "up"
+    },
+    {
+     "from": "1988",
+     "to": "1993",
+     "change": -1.6999999999999957,
+     "direction": "down"
+    },
+    {
+     "from": "1993",
+     "to": "1998",
+     "change": 0.9999999999999929,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "2003",
+     "change": 0.8000000000000114,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2008",
+     "change": 1.1999999999999886,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2013",
+     "change": 1.9000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2018",
+     "change": 2.200000000000003,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1963": {
+   "max": {
+    "series": "Cuba",
+    "value": 64.3
+   },
+   "min": {
+    "series": "Democratic Republic of Congo",
+    "value": 40.6
+   }
+  },
+  "1968": {
+   "max": {
+    "series": "Cuba",
+    "value": 66.9
+   },
+   "min": {
+    "series": "Democratic Republic of Congo",
+    "value": 42.7
+   }
+  },
+  "1973": {
+   "max": {
+    "series": "Cuba",
+    "value": 69.3
+   },
+   "min": {
+    "series": "Democratic Republic of Congo",
+    "value": 44.1
+   }
+  },
+  "1978": {
+   "max": {
+    "series": "Cuba",
+    "value": 71.9
+   },
+   "min": {
+    "series": "Democratic Republic of Congo",
+    "value": 44.6
+   }
+  },
+  "1983": {
+   "max": {
+    "series": "Cuba",
+    "value": 73.6
+   },
+   "min": {
+    "series": "Democratic Republic of Congo",
+    "value": 46.2
+   }
+  },
+  "1988": {
+   "max": {
+    "series": "Cuba",
+    "value": 73.7
+   },
+   "min": {
+    "series": "Democratic Republic of Congo",
+    "value": 47.8
+   }
+  },
+  "1993": {
+   "max": {
+    "series": "Cuba",
+    "value": 73.9
+   },
+   "min": {
+    "series": "Democratic Republic of Congo",
+    "value": 49.6
+   }
+  },
+  "1998": {
+   "max": {
+    "series": "Cuba",
+    "value": 75.4
+   },
+   "min": {
+    "series": "Democratic Republic of Congo",
+    "value": 49.7
+   }
+  },
+  "2003": {
+   "max": {
+    "series": "Cuba",
+    "value": 77.4
+   },
+   "min": {
+    "series": "Democratic Republic of Congo",
+    "value": 53.0
+   }
+  },
+  "2008": {
+   "max": {
+    "series": "Cuba",
+    "value": 77.6
+   },
+   "min": {
+    "series": "Democratic Republic of Congo",
+    "value": 55.4
+   }
+  },
+  "2013": {
+   "max": {
+    "series": "Cuba",
+    "value": 78.0
+   },
+   "min": {
+    "series": "Democratic Republic of Congo",
+    "value": 57.8
+   }
+  },
+  "2018": {
+   "max": {
+    "series": "Cuba",
+    "value": 77.4
+   },
+   "min": {
+    "series": "Democratic Republic of Congo",
+    "value": 59.9
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2013",
+   "series": "Cuba",
+   "value": 78.0
+  },
+  "min": {
+   "x": "1963",
+   "series": "Democratic Republic of Congo",
+   "value": 40.6
+  }
+ },
+ "numbers": [
+  {
+   "value": 64.3,
+   "what": "value Cuba at 1963"
+  },
+  {
+   "value": 66.9,
+   "what": "value Cuba at 1968"
+  },
+  {
+   "value": 69.3,
+   "what": "value Cuba at 1973"
+  },
+  {
+   "value": 71.9,
+   "what": "value Cuba at 1978"
+  },
+  {
+   "value": 73.6,
+   "what": "value Cuba at 1983"
+  },
+  {
+   "value": 73.7,
+   "what": "value Cuba at 1988"
+  },
+  {
+   "value": 73.9,
+   "what": "value Cuba at 1993"
+  },
+  {
+   "value": 75.4,
+   "what": "value Cuba at 1998"
+  },
+  {
+   "value": 77.4,
+   "what": "value Cuba at 2003"
+  },
+  {
+   "value": 77.6,
+   "what": "value Cuba at 2008"
+  },
+  {
+   "value": 78.0,
+   "what": "value Cuba at 2013"
+  },
+  {
+   "value": 77.4,
+   "what": "value Cuba at 2018"
+  },
+  {
+   "value": 40.6,
+   "what": "value Democratic Republic of Congo at 1963"
+  },
+  {
+   "value": 42.7,
+   "what": "value Democratic Republic of Congo at 1968"
+  },
+  {
+   "value": 44.1,
+   "what": "value Democratic Republic of Congo at 1973"
+  },
+  {
+   "value": 44.6,
+   "what": "value Democratic Republic of Congo at 1978"
+  },
+  {
+   "value": 46.2,
+   "what": "value Democratic Republic of Congo at 1983"
+  },
+  {
+   "value": 47.8,
+   "what": "value Democratic Republic of Congo at 1988"
+  },
+  {
+   "value": 49.6,
+   "what": "value Democratic Republic of Congo at 1993"
+  },
+  {
+   "value": 49.7,
+   "what": "value Democratic Republic of Congo at 1998"
+  },
+  {
+   "value": 53.0,
+   "what": "value Democratic Republic of Congo at 2003"
+  },
+  {
+   "value": 55.4,
+   "what": "value Democratic Republic of Congo at 2008"
+  },
+  {
+   "value": 57.8,
+   "what": "value Democratic Republic of Congo at 2013"
+  },
+  {
+   "value": 59.9,
+   "what": "value Democratic Republic of Congo at 2018"
+  },
+  {
+   "value": 56.0,
+   "what": "value Kyrgyzstan at 1963"
+  },
+  {
+   "value": 57.6,
+   "what": "value Kyrgyzstan at 1968"
+  },
+  {
+   "value": 59.2,
+   "what": "value Kyrgyzstan at 1973"
+  },
+  {
+   "value": 60.7,
+   "what": "value Kyrgyzstan at 1978"
+  },
+  {
+   "value": 62.3,
+   "what": "value Kyrgyzstan at 1983"
+  },
+  {
+   "value": 65.3,
+   "what": "value Kyrgyzstan at 1988"
+  },
+  {
+   "value": 63.6,
+   "what": "value Kyrgyzstan at 1993"
+  },
+  {
+   "value": 64.6,
+   "what": "value Kyrgyzstan at 1998"
+  },
+  {
+   "value": 65.4,
+   "what": "value Kyrgyzstan at 2003"
+  },
+  {
+   "value": 66.6,
+   "what": "value Kyrgyzstan at 2008"
+  },
+  {
+   "value": 68.5,
+   "what": "value Kyrgyzstan at 2013"
+  },
+  {
+   "value": 70.7,
+   "what": "value Kyrgyzstan at 2018"
+  },
+  {
+   "value": 13.1,
+   "what": "change Cuba 1963 to 2018"
+  },
+  {
+   "value": 73.283333,
+   "what": "mean Cuba"
+  },
+  {
+   "value": 20.37325,
+   "what": "percent change Cuba"
+  },
+  {
+   "value": 2.6,
+   "what": "change Cuba 1963 to 1968"
+  },
+  {
+   "value": 4.043546,
+   "what": "percent change Cuba 1963 to 1968"
+  },
+  {
+   "value": 5.0,
+   "what": "change Cuba 1963 to 1973"
+  },
+  {
+   "value": 7.77605,
+   "what": "percent change Cuba 1963 to 1973"
+  },
+  {
+   "value": 7.6,
+   "what": "change Cuba 1963 to 1978"
+  },
+  {
+   "value": 11.819596,
+   "what": "percent change Cuba 1963 to 1978"
+  },
+  {
+   "value": 9.3,
+   "what": "change Cuba 1963 to 1983"
+  },
+  {
+   "value": 14.463453,
+   "what": "percent change Cuba 1963 to 1983"
+  },
+  {
+   "value": 9.4,
+   "what": "change Cuba 1963 to 1988"
+  },
+  {
+   "value": 14.618974,
+   "what": "percent change Cuba 1963 to 1988"
+  },
+  {
+   "value": 9.6,
+   "what": "change Cuba 1963 to 1993"
+  },
+  {
+   "value": 14.930016,
+   "what": "percent change Cuba 1963 to 1993"
+  },
+  {
+   "value": 11.1,
+   "what": "change Cuba 1963 to 1998"
+  },
+  {
+   "value": 17.26283,
+   "what": "percent change Cuba 1963 to 1998"
+  },
+  {
+   "value": 13.1,
+   "what": "change Cuba 1963 to 2003"
+  },
+  {
+   "value": 20.37325,
+   "what": "percent change Cuba 1963 to 2003"
+  },
+  {
+   "value": 13.3,
+   "what": "change Cuba 1963 to 2008"
+  },
+  {
+   "value": 20.684292,
+   "what": "percent change Cuba 1963 to 2008"
+  },
+  {
+   "value": 13.7,
+   "what": "change Cuba 1963 to 2013"
+  },
+  {
+   "value": 21.306376,
+   "what": "percent change Cuba 1963 to 2013"
+  },
+  {
+   "value": 13.1,
+   "what": "change Cuba 1963 to 2018"
+  },
+  {
+   "value": 20.37325,
+   "what": "percent change Cuba 1963 to 2018"
+  },
+  {
+   "value": 2.4,
+   "what": "change Cuba 1968 to 1973"
+  },
+  {
+   "value": 3.587444,
+   "what": "percent change Cuba 1968 to 1973"
+  },
+  {
+   "value": 5.0,
+   "what": "change Cuba 1968 to 1978"
+  },
+  {
+   "value": 7.473842,
+   "what": "percent change Cuba 1968 to 1978"
+  },
+  {
+   "value": 6.7,
+   "what": "change Cuba 1968 to 1983"
+  },
+  {
+   "value": 10.014948,
+   "what": "percent change Cuba 1968 to 1983"
+  },
+  {
+   "value": 6.8,
+   "what": "change Cuba 1968 to 1988"
+  },
+  {
+   "value": 10.164425,
+   "what": "percent change Cuba 1968 to 1988"
+  },
+  {
+   "value": 7.0,
+   "what": "change Cuba 1968 to 1993"
+  },
+  {
+   "value": 10.463378,
+   "what": "percent change Cuba 1968 to 1993"
+  },
+  {
+   "value": 8.5,
+   "what": "change Cuba 1968 to 1998"
+  },
+  {
+   "value": 12.705531,
+   "what": "percent change Cuba 1968 to 1998"
+  },
+  {
+   "value": 10.5,
+   "what": "change Cuba 1968 to 2003"
+  },
+  {
+   "value": 15.695067,
+   "what": "percent change Cuba 1968 to 2003"
+  },
+  {
+   "value": 10.7,
+   "what": "change Cuba 1968 to 2008"
+  },
+  {
+   "value": 15.994021,
+   "what": "percent change Cuba 1968 to 2008"
+  },
+  {
+   "value": 11.1,
+   "what": "change Cuba 1968 to 2013"
+  },
+  {
+   "value": 16.591928,
+   "what": "percent change Cuba 1968 to 2013"
+  },
+  {
+   "value": 10.5,
+   "what": "change Cuba 1968 to 2018"
+  },
+  {
+   "value": 15.695067,
+   "what": "percent change Cuba 1968 to 2018"
+  },
+  {
+   "value": 2.6,
+   "what": "change Cuba 1973 to 1978"
+  },
+  {
+   "value": 3.751804,
+   "what": "percent change Cuba 1973 to 1978"
+  },
+  {
+   "value": 4.3,
+   "what": "change Cuba 1973 to 1983"
+  },
+  {
+   "value": 6.204906,
+   "what": "percent change Cuba 1973 to 1983"
+  },
+  {
+   "value": 4.4,
+   "what": "change Cuba 1973 to 1988"
+  },
+  {
+   "value": 6.349206,
+   "what": "percent change Cuba 1973 to 1988"
+  },
+  {
+   "value": 4.6,
+   "what": "change Cuba 1973 to 1993"
+  },
+  {
+   "value": 6.637807,
+   "what": "percent change Cuba 1973 to 1993"
+  },
+  {
+   "value": 6.1,
+   "what": "change Cuba 1973 to 1998"
+  },
+  {
+   "value": 8.802309,
+   "what": "percent change Cuba 1973 to 1998"
+  },
+  {
+   "value": 8.1,
+   "what": "change Cuba 1973 to 2003"
+  },
+  {
+   "value": 11.688312,
+   "what": "percent change Cuba 1973 to 2003"
+  },
+  {
+   "value": 8.3,
+   "what": "change Cuba 1973 to 2008"
+  },
+  {
+   "value": 11.976912,
+   "what": "percent change Cuba 1973 to 2008"
+  },
+  {
+   "value": 8.7,
+   "what": "change Cuba 1973 to 2013"
+  },
+  {
+   "value": 12.554113,
+   "what": "percent change Cuba 1973 to 2013"
+  },
+  {
+   "value": 8.1,
+   "what": "change Cuba 1973 to 2018"
+  },
+  {
+   "value": 11.688312,
+   "what": "percent change Cuba 1973 to 2018"
+  },
+  {
+   "value": 1.7,
+   "what": "change Cuba 1978 to 1983"
+  },
+  {
+   "value": 2.364395,
+   "what": "percent change Cuba 1978 to 1983"
+  },
+  {
+   "value": 1.8,
+   "what": "change Cuba 1978 to 1988"
+  },
+  {
+   "value": 2.503477,
+   "what": "percent change Cuba 1978 to 1988"
+  },
+  {
+   "value": 2.0,
+   "what": "change Cuba 1978 to 1993"
+  },
+  {
+   "value": 2.781641,
+   "what": "percent change Cuba 1978 to 1993"
+  },
+  {
+   "value": 3.5,
+   "what": "change Cuba 1978 to 1998"
+  },
+  {
+   "value": 4.867872,
+   "what": "percent change Cuba 1978 to 1998"
+  },
+  {
+   "value": 5.5,
+   "what": "change Cuba 1978 to 2003"
+  },
+  {
+   "value": 7.649513,
+   "what": "percent change Cuba 1978 to 2003"
+  },
+  {
+   "value": 5.7,
+   "what": "change Cuba 1978 to 2008"
+  },
+  {
+   "value": 7.927677,
+   "what": "percent change Cuba 1978 to 2008"
+  },
+  {
+   "value": 6.1,
+   "what": "change Cuba 1978 to 2013"
+  },
+  {
+   "value": 8.484006,
+   "what": "percent change Cuba 1978 to 2013"
+  },
+  {
+   "value": 5.5,
+   "what": "change Cuba 1978 to 2018"
+  },
+  {
+   "value": 7.649513,
+   "what": "percent change Cuba 1978 to 2018"
+  },
+  {
+   "value": 0.1,
+   "what": "change Cuba 1983 to 1988"
+  },
+  {
+   "value": 0.13587,
+   "what": "percent change Cuba 1983 to 1988"
+  },
+  {
+   "value": 0.3,
+   "what": "change Cuba 1983 to 1993"
+  },
+  {
+   "value": 0.407609,
+   "what": "percent change Cuba 1983 to 1993"
+  },
+  {
+   "value": 1.8,
+   "what": "change Cuba 1983 to 1998"
+  },
+  {
+   "value": 2.445652,
+   "what": "percent change Cuba 1983 to 1998"
+  },
+  {
+   "value": 3.8,
+   "what": "change Cuba 1983 to 2003"
+  },
+  {
+   "value": 5.163043,
+   "what": "percent change Cuba 1983 to 2003"
+  },
+  {
+   "value": 4.0,
+   "what": "change Cuba 1983 to 2008"
+  },
+  {
+   "value": 5.434783,
+   "what": "percent change Cuba 1983 to 2008"
+  },
+  {
+   "value": 4.4,
+   "what": "change Cuba 1983 to 2013"
+  },
+  {
+   "value": 5.978261,
+   "what": "percent change Cuba 1983 to 2013"
+  },
+  {
+   "value": 3.8,
+   "what": "change Cuba 1983 to 2018"
+  },
+  {
+   "value": 5.163043,
+   "what": "percent change Cuba 1983 to 2018"
+  },
+  {
+   "value": 0.2,
+   "what": "change Cuba 1988 to 1993"
+  },
+  {
+   "value": 0.27137,
+   "what": "percent change Cuba 1988 to 1993"
+  },
+  {
+   "value": 1.7,
+   "what": "change Cuba 1988 to 1998"
+  },
+  {
+   "value": 2.306649,
+   "what": "percent change Cuba 1988 to 1998"
+  },
+  {
+   "value": 3.7,
+   "what": "change Cuba 1988 to 2003"
+  },
+  {
+   "value": 5.020353,
+   "what": "percent change Cuba 1988 to 2003"
+  },
+  {
+   "value": 3.9,
+   "what": "change Cuba 1988 to 2008"
+  },
+  {
+   "value": 5.291723,
+   "what": "percent change Cuba 1988 to 2008"
+  },
+  {
+   "value": 4.3,
+   "what": "change Cuba 1988 to 2013"
+  },
+  {
+   "value": 5.834464,
+   "what": "percent change Cuba 1988 to 2013"
+  },
+  {
+   "value": 3.7,
+   "what": "change Cuba 1988 to 2018"
+  },
+  {
+   "value": 5.020353,
+   "what": "percent change Cuba 1988 to 2018"
+  },
+  {
+   "value": 1.5,
+   "what": "change Cuba 1993 to 1998"
+  },
+  {
+   "value": 2.02977,
+   "what": "percent change Cuba 1993 to 1998"
+  },
+  {
+   "value": 3.5,
+   "what": "change Cuba 1993 to 2003"
+  },
+  {
+   "value": 4.73613,
+   "what": "percent change Cuba 1993 to 2003"
+  },
+  {
+   "value": 3.7,
+   "what": "change Cuba 1993 to 2008"
+  },
+  {
+   "value": 5.006766,
+   "what": "percent change Cuba 1993 to 2008"
+  },
+  {
+   "value": 4.1,
+   "what": "change Cuba 1993 to 2013"
+  },
+  {
+   "value": 5.548038,
+   "what": "percent change Cuba 1993 to 2013"
+  },
+  {
+   "value": 3.5,
+   "what": "change Cuba 1993 to 2018"
+  },
+  {
+   "value": 4.73613,
+   "what": "percent change Cuba 1993 to 2018"
+  },
+  {
+   "value": 2.0,
+   "what": "change Cuba 1998 to 2003"
+  },
+  {
+   "value": 2.65252,
+   "what": "percent change Cuba 1998 to 2003"
+  },
+  {
+   "value": 2.2,
+   "what": "change Cuba 1998 to 2008"
+  },
+  {
+   "value": 2.917772,
+   "what": "percent change Cuba 1998 to 2008"
+  },
+  {
+   "value": 2.6,
+   "what": "change Cuba 1998 to 2013"
+  },
+  {
+   "value": 3.448276,
+   "what": "percent change Cuba 1998 to 2013"
+  },
+  {
+   "value": 2.0,
+   "what": "change Cuba 1998 to 2018"
+  },
+  {
+   "value": 2.65252,
+   "what": "percent change Cuba 1998 to 2018"
+  },
+  {
+   "value": 0.2,
+   "what": "change Cuba 2003 to 2008"
+  },
+  {
+   "value": 0.258398,
+   "what": "percent change Cuba 2003 to 2008"
+  },
+  {
+   "value": 0.6,
+   "what": "change Cuba 2003 to 2013"
+  },
+  {
+   "value": 0.775194,
+   "what": "percent change Cuba 2003 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Cuba 2003 to 2018"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Cuba 2003 to 2018"
+  },
+  {
+   "value": 0.4,
+   "what": "change Cuba 2008 to 2013"
+  },
+  {
+   "value": 0.515464,
+   "what": "percent change Cuba 2008 to 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "change Cuba 2008 to 2018"
+  },
+  {
+   "value": 0.257732,
+   "what": "percent change Cuba 2008 to 2018"
+  },
+  {
+   "value": 0.6,
+   "what": "change Cuba 2013 to 2018"
+  },
+  {
+   "value": 0.769231,
+   "what": "percent change Cuba 2013 to 2018"
+  },
+  {
+   "value": 19.3,
+   "what": "change Democratic Republic of Congo 1963 to 2018"
+  },
+  {
+   "value": 49.283333,
+   "what": "mean Democratic Republic of Congo"
+  },
+  {
+   "value": 47.536946,
+   "what": "percent change Democratic Republic of Congo"
+  },
+  {
+   "value": 2.1,
+   "what": "change Democratic Republic of Congo 1963 to 1968"
+  },
+  {
+   "value": 5.172414,
+   "what": "percent change Democratic Republic of Congo 1963 to 1968"
+  },
+  {
+   "value": 3.5,
+   "what": "change Democratic Republic of Congo 1963 to 1973"
+  },
+  {
+   "value": 8.62069,
+   "what": "percent change Democratic Republic of Congo 1963 to 1973"
+  },
+  {
+   "value": 4.0,
+   "what": "change Democratic Republic of Congo 1963 to 1978"
+  },
+  {
+   "value": 9.852217,
+   "what": "percent change Democratic Republic of Congo 1963 to 1978"
+  },
+  {
+   "value": 5.6,
+   "what": "change Democratic Republic of Congo 1963 to 1983"
+  },
+  {
+   "value": 13.793103,
+   "what": "percent change Democratic Republic of Congo 1963 to 1983"
+  },
+  {
+   "value": 7.2,
+   "what": "change Democratic Republic of Congo 1963 to 1988"
+  },
+  {
+   "value": 17.73399,
+   "what": "percent change Democratic Republic of Congo 1963 to 1988"
+  },
+  {
+   "value": 9.0,
+   "what": "change Democratic Republic of Congo 1963 to 1993"
+  },
+  {
+   "value": 22.167488,
+   "what": "percent change Democratic Republic of Congo 1963 to 1993"
+  },
+  {
+   "value": 9.1,
+   "what": "change Democratic Republic of Congo 1963 to 1998"
+  },
+  {
+   "value": 22.413793,
+   "what": "percent change Democratic Republic of Congo 1963 to 1998"
+  },
+  {
+   "value": 12.4,
+   "what": "change Democratic Republic of Congo 1963 to 2003"
+  },
+  {
+   "value": 30.541872,
+   "what": "percent change Democratic Republic of Congo 1963 to 2003"
+  },
+  {
+   "value": 14.8,
+   "what": "change Democratic Republic of Congo 1963 to 2008"
+  },
+  {
+   "value": 36.453202,
+   "what": "percent change Democratic Republic of Congo 1963 to 2008"
+  },
+  {
+   "value": 17.2,
+   "what": "change Democratic Republic of Congo 1963 to 2013"
+  },
+  {
+   "value": 42.364532,
+   "what": "percent change Democratic Republic of Congo 1963 to 2013"
+  },
+  {
+   "value": 19.3,
+   "what": "change Democratic Republic of Congo 1963 to 2018"
+  },
+  {
+   "value": 47.536946,
+   "what": "percent change Democratic Republic of Congo 1963 to 2018"
+  },
+  {
+   "value": 1.4,
+   "what": "change Democratic Republic of Congo 1968 to 1973"
+  },
+  {
+   "value": 3.278689,
+   "what": "percent change Democratic Republic of Congo 1968 to 1973"
+  },
+  {
+   "value": 1.9,
+   "what": "change Democratic Republic of Congo 1968 to 1978"
+  },
+  {
+   "value": 4.449649,
+   "what": "percent change Democratic Republic of Congo 1968 to 1978"
+  },
+  {
+   "value": 3.5,
+   "what": "change Democratic Republic of Congo 1968 to 1983"
+  },
+  {
+   "value": 8.196721,
+   "what": "percent change Democratic Republic of Congo 1968 to 1983"
+  },
+  {
+   "value": 5.1,
+   "what": "change Democratic Republic of Congo 1968 to 1988"
+  },
+  {
+   "value": 11.943794,
+   "what": "percent change Democratic Republic of Congo 1968 to 1988"
+  },
+  {
+   "value": 6.9,
+   "what": "change Democratic Republic of Congo 1968 to 1993"
+  },
+  {
+   "value": 16.159251,
+   "what": "percent change Democratic Republic of Congo 1968 to 1993"
+  },
+  {
+   "value": 7.0,
+   "what": "change Democratic Republic of Congo 1968 to 1998"
+  },
+  {
+   "value": 16.393443,
+   "what": "percent change Democratic Republic of Congo 1968 to 1998"
+  },
+  {
+   "value": 10.3,
+   "what": "change Democratic Republic of Congo 1968 to 2003"
+  },
+  {
+   "value": 24.12178,
+   "what": "percent change Democratic Republic of Congo 1968 to 2003"
+  },
+  {
+   "value": 12.7,
+   "what": "change Democratic Republic of Congo 1968 to 2008"
+  },
+  {
+   "value": 29.742389,
+   "what": "percent change Democratic Republic of Congo 1968 to 2008"
+  },
+  {
+   "value": 15.1,
+   "what": "change Democratic Republic of Congo 1968 to 2013"
+  },
+  {
+   "value": 35.362998,
+   "what": "percent change Democratic Republic of Congo 1968 to 2013"
+  },
+  {
+   "value": 17.2,
+   "what": "change Democratic Republic of Congo 1968 to 2018"
+  },
+  {
+   "value": 40.28103,
+   "what": "percent change Democratic Republic of Congo 1968 to 2018"
+  },
+  {
+   "value": 0.5,
+   "what": "change Democratic Republic of Congo 1973 to 1978"
+  },
+  {
+   "value": 1.133787,
+   "what": "percent change Democratic Republic of Congo 1973 to 1978"
+  },
+  {
+   "value": 2.1,
+   "what": "change Democratic Republic of Congo 1973 to 1983"
+  },
+  {
+   "value": 4.761905,
+   "what": "percent change Democratic Republic of Congo 1973 to 1983"
+  },
+  {
+   "value": 3.7,
+   "what": "change Democratic Republic of Congo 1973 to 1988"
+  },
+  {
+   "value": 8.390023,
+   "what": "percent change Democratic Republic of Congo 1973 to 1988"
+  },
+  {
+   "value": 5.5,
+   "what": "change Democratic Republic of Congo 1973 to 1993"
+  },
+  {
+   "value": 12.471655,
+   "what": "percent change Democratic Republic of Congo 1973 to 1993"
+  },
+  {
+   "value": 5.6,
+   "what": "change Democratic Republic of Congo 1973 to 1998"
+  },
+  {
+   "value": 12.698413,
+   "what": "percent change Democratic Republic of Congo 1973 to 1998"
+  },
+  {
+   "value": 8.9,
+   "what": "change Democratic Republic of Congo 1973 to 2003"
+  },
+  {
+   "value": 20.181406,
+   "what": "percent change Democratic Republic of Congo 1973 to 2003"
+  },
+  {
+   "value": 11.3,
+   "what": "change Democratic Republic of Congo 1973 to 2008"
+  },
+  {
+   "value": 25.623583,
+   "what": "percent change Democratic Republic of Congo 1973 to 2008"
+  },
+  {
+   "value": 13.7,
+   "what": "change Democratic Republic of Congo 1973 to 2013"
+  },
+  {
+   "value": 31.06576,
+   "what": "percent change Democratic Republic of Congo 1973 to 2013"
+  },
+  {
+   "value": 15.8,
+   "what": "change Democratic Republic of Congo 1973 to 2018"
+  },
+  {
+   "value": 35.827664,
+   "what": "percent change Democratic Republic of Congo 1973 to 2018"
+  },
+  {
+   "value": 1.6,
+   "what": "change Democratic Republic of Congo 1978 to 1983"
+  },
+  {
+   "value": 3.587444,
+   "what": "percent change Democratic Republic of Congo 1978 to 1983"
+  },
+  {
+   "value": 3.2,
+   "what": "change Democratic Republic of Congo 1978 to 1988"
+  },
+  {
+   "value": 7.174888,
+   "what": "percent change Democratic Republic of Congo 1978 to 1988"
+  },
+  {
+   "value": 5.0,
+   "what": "change Democratic Republic of Congo 1978 to 1993"
+  },
+  {
+   "value": 11.210762,
+   "what": "percent change Democratic Republic of Congo 1978 to 1993"
+  },
+  {
+   "value": 5.1,
+   "what": "change Democratic Republic of Congo 1978 to 1998"
+  },
+  {
+   "value": 11.434978,
+   "what": "percent change Democratic Republic of Congo 1978 to 1998"
+  },
+  {
+   "value": 8.4,
+   "what": "change Democratic Republic of Congo 1978 to 2003"
+  },
+  {
+   "value": 18.834081,
+   "what": "percent change Democratic Republic of Congo 1978 to 2003"
+  },
+  {
+   "value": 10.8,
+   "what": "change Democratic Republic of Congo 1978 to 2008"
+  },
+  {
+   "value": 24.215247,
+   "what": "percent change Democratic Republic of Congo 1978 to 2008"
+  },
+  {
+   "value": 13.2,
+   "what": "change Democratic Republic of Congo 1978 to 2013"
+  },
+  {
+   "value": 29.596413,
+   "what": "percent change Democratic Republic of Congo 1978 to 2013"
+  },
+  {
+   "value": 15.3,
+   "what": "change Democratic Republic of Congo 1978 to 2018"
+  },
+  {
+   "value": 34.304933,
+   "what": "percent change Democratic Republic of Congo 1978 to 2018"
+  },
+  {
+   "value": 1.6,
+   "what": "change Democratic Republic of Congo 1983 to 1988"
+  },
+  {
+   "value": 3.463203,
+   "what": "percent change Democratic Republic of Congo 1983 to 1988"
+  },
+  {
+   "value": 3.4,
+   "what": "change Democratic Republic of Congo 1983 to 1993"
+  },
+  {
+   "value": 7.359307,
+   "what": "percent change Democratic Republic of Congo 1983 to 1993"
+  },
+  {
+   "value": 3.5,
+   "what": "change Democratic Republic of Congo 1983 to 1998"
+  },
+  {
+   "value": 7.575758,
+   "what": "percent change Democratic Republic of Congo 1983 to 1998"
+  },
+  {
+   "value": 6.8,
+   "what": "change Democratic Republic of Congo 1983 to 2003"
+  },
+  {
+   "value": 14.718615,
+   "what": "percent change Democratic Republic of Congo 1983 to 2003"
+  },
+  {
+   "value": 9.2,
+   "what": "change Democratic Republic of Congo 1983 to 2008"
+  },
+  {
+   "value": 19.91342,
+   "what": "percent change Democratic Republic of Congo 1983 to 2008"
+  },
+  {
+   "value": 11.6,
+   "what": "change Democratic Republic of Congo 1983 to 2013"
+  },
+  {
+   "value": 25.108225,
+   "what": "percent change Democratic Republic of Congo 1983 to 2013"
+  },
+  {
+   "value": 13.7,
+   "what": "change Democratic Republic of Congo 1983 to 2018"
+  },
+  {
+   "value": 29.65368,
+   "what": "percent change Democratic Republic of Congo 1983 to 2018"
+  },
+  {
+   "value": 1.8,
+   "what": "change Democratic Republic of Congo 1988 to 1993"
+  },
+  {
+   "value": 3.76569,
+   "what": "percent change Democratic Republic of Congo 1988 to 1993"
+  },
+  {
+   "value": 1.9,
+   "what": "change Democratic Republic of Congo 1988 to 1998"
+  },
+  {
+   "value": 3.974895,
+   "what": "percent change Democratic Republic of Congo 1988 to 1998"
+  },
+  {
+   "value": 5.2,
+   "what": "change Democratic Republic of Congo 1988 to 2003"
+  },
+  {
+   "value": 10.878661,
+   "what": "percent change Democratic Republic of Congo 1988 to 2003"
+  },
+  {
+   "value": 7.6,
+   "what": "change Democratic Republic of Congo 1988 to 2008"
+  },
+  {
+   "value": 15.899582,
+   "what": "percent change Democratic Republic of Congo 1988 to 2008"
+  },
+  {
+   "value": 10.0,
+   "what": "change Democratic Republic of Congo 1988 to 2013"
+  },
+  {
+   "value": 20.920502,
+   "what": "percent change Democratic Republic of Congo 1988 to 2013"
+  },
+  {
+   "value": 12.1,
+   "what": "change Democratic Republic of Congo 1988 to 2018"
+  },
+  {
+   "value": 25.313808,
+   "what": "percent change Democratic Republic of Congo 1988 to 2018"
+  },
+  {
+   "value": 0.1,
+   "what": "change Democratic Republic of Congo 1993 to 1998"
+  },
+  {
+   "value": 0.201613,
+   "what": "percent change Democratic Republic of Congo 1993 to 1998"
+  },
+  {
+   "value": 3.4,
+   "what": "change Democratic Republic of Congo 1993 to 2003"
+  },
+  {
+   "value": 6.854839,
+   "what": "percent change Democratic Republic of Congo 1993 to 2003"
+  },
+  {
+   "value": 5.8,
+   "what": "change Democratic Republic of Congo 1993 to 2008"
+  },
+  {
+   "value": 11.693548,
+   "what": "percent change Democratic Republic of Congo 1993 to 2008"
+  },
+  {
+   "value": 8.2,
+   "what": "change Democratic Republic of Congo 1993 to 2013"
+  },
+  {
+   "value": 16.532258,
+   "what": "percent change Democratic Republic of Congo 1993 to 2013"
+  },
+  {
+   "value": 10.3,
+   "what": "change Democratic Republic of Congo 1993 to 2018"
+  },
+  {
+   "value": 20.766129,
+   "what": "percent change Democratic Republic of Congo 1993 to 2018"
+  },
+  {
+   "value": 3.3,
+   "what": "change Democratic Republic of Congo 1998 to 2003"
+  },
+  {
+   "value": 6.639839,
+   "what": "percent change Democratic Republic of Congo 1998 to 2003"
+  },
+  {
+   "value": 5.7,
+   "what": "change Democratic Republic of Congo 1998 to 2008"
+  },
+  {
+   "value": 11.468813,
+   "what": "percent change Democratic Republic of Congo 1998 to 2008"
+  },
+  {
+   "value": 8.1,
+   "what": "change Democratic Republic of Congo 1998 to 2013"
+  },
+  {
+   "value": 16.297787,
+   "what": "percent change Democratic Republic of Congo 1998 to 2013"
+  },
+  {
+   "value": 10.2,
+   "what": "change Democratic Republic of Congo 1998 to 2018"
+  },
+  {
+   "value": 20.523139,
+   "what": "percent change Democratic Republic of Congo 1998 to 2018"
+  },
+  {
+   "value": 2.4,
+   "what": "change Democratic Republic of Congo 2003 to 2008"
+  },
+  {
+   "value": 4.528302,
+   "what": "percent change Democratic Republic of Congo 2003 to 2008"
+  },
+  {
+   "value": 4.8,
+   "what": "change Democratic Republic of Congo 2003 to 2013"
+  },
+  {
+   "value": 9.056604,
+   "what": "percent change Democratic Republic of Congo 2003 to 2013"
+  },
+  {
+   "value": 6.9,
+   "what": "change Democratic Republic of Congo 2003 to 2018"
+  },
+  {
+   "value": 13.018868,
+   "what": "percent change Democratic Republic of Congo 2003 to 2018"
+  },
+  {
+   "value": 2.4,
+   "what": "change Democratic Republic of Congo 2008 to 2013"
+  },
+  {
+   "value": 4.33213,
+   "what": "percent change Democratic Republic of Congo 2008 to 2013"
+  },
+  {
+   "value": 4.5,
+   "what": "change Democratic Republic of Congo 2008 to 2018"
+  },
+  {
+   "value": 8.122744,
+   "what": "percent change Democratic Republic of Congo 2008 to 2018"
+  },
+  {
+   "value": 2.1,
+   "what": "change Democratic Republic of Congo 2013 to 2018"
+  },
+  {
+   "value": 3.633218,
+   "what": "percent change Democratic Republic of Congo 2013 to 2018"
+  },
+  {
+   "value": 14.7,
+   "what": "change Kyrgyzstan 1963 to 2018"
+  },
+  {
+   "value": 63.375,
+   "what": "mean Kyrgyzstan"
+  },
+  {
+   "value": 26.25,
+   "what": "percent change Kyrgyzstan"
+  },
+  {
+   "value": 1.6,
+   "what": "change Kyrgyzstan 1963 to 1968"
+  },
+  {
+   "value": 2.857143,
+   "what": "percent change Kyrgyzstan 1963 to 1968"
+  },
+  {
+   "value": 3.2,
+   "what": "change Kyrgyzstan 1963 to 1973"
+  },
+  {
+   "value": 5.714286,
+   "what": "percent change Kyrgyzstan 1963 to 1973"
+  },
+  {
+   "value": 4.7,
+   "what": "change Kyrgyzstan 1963 to 1978"
+  },
+  {
+   "value": 8.392857,
+   "what": "percent change Kyrgyzstan 1963 to 1978"
+  },
+  {
+   "value": 6.3,
+   "what": "change Kyrgyzstan 1963 to 1983"
+  },
+  {
+   "value": 11.25,
+   "what": "percent change Kyrgyzstan 1963 to 1983"
+  },
+  {
+   "value": 9.3,
+   "what": "change Kyrgyzstan 1963 to 1988"
+  },
+  {
+   "value": 16.607143,
+   "what": "percent change Kyrgyzstan 1963 to 1988"
+  },
+  {
+   "value": 7.6,
+   "what": "change Kyrgyzstan 1963 to 1993"
+  },
+  {
+   "value": 13.571429,
+   "what": "percent change Kyrgyzstan 1963 to 1993"
+  },
+  {
+   "value": 8.6,
+   "what": "change Kyrgyzstan 1963 to 1998"
+  },
+  {
+   "value": 15.357143,
+   "what": "percent change Kyrgyzstan 1963 to 1998"
+  },
+  {
+   "value": 9.4,
+   "what": "change Kyrgyzstan 1963 to 2003"
+  },
+  {
+   "value": 16.785714,
+   "what": "percent change Kyrgyzstan 1963 to 2003"
+  },
+  {
+   "value": 10.6,
+   "what": "change Kyrgyzstan 1963 to 2008"
+  },
+  {
+   "value": 18.928571,
+   "what": "percent change Kyrgyzstan 1963 to 2008"
+  },
+  {
+   "value": 12.5,
+   "what": "change Kyrgyzstan 1963 to 2013"
+  },
+  {
+   "value": 22.321429,
+   "what": "percent change Kyrgyzstan 1963 to 2013"
+  },
+  {
+   "value": 14.7,
+   "what": "change Kyrgyzstan 1963 to 2018"
+  },
+  {
+   "value": 26.25,
+   "what": "percent change Kyrgyzstan 1963 to 2018"
+  },
+  {
+   "value": 1.6,
+   "what": "change Kyrgyzstan 1968 to 1973"
+  },
+  {
+   "value": 2.777778,
+   "what": "percent change Kyrgyzstan 1968 to 1973"
+  },
+  {
+   "value": 3.1,
+   "what": "change Kyrgyzstan 1968 to 1978"
+  },
+  {
+   "value": 5.381944,
+   "what": "percent change Kyrgyzstan 1968 to 1978"
+  },
+  {
+   "value": 4.7,
+   "what": "change Kyrgyzstan 1968 to 1983"
+  },
+  {
+   "value": 8.159722,
+   "what": "percent change Kyrgyzstan 1968 to 1983"
+  },
+  {
+   "value": 7.7,
+   "what": "change Kyrgyzstan 1968 to 1988"
+  },
+  {
+   "value": 13.368056,
+   "what": "percent change Kyrgyzstan 1968 to 1988"
+  },
+  {
+   "value": 6.0,
+   "what": "change Kyrgyzstan 1968 to 1993"
+  },
+  {
+   "value": 10.416667,
+   "what": "percent change Kyrgyzstan 1968 to 1993"
+  },
+  {
+   "value": 7.0,
+   "what": "change Kyrgyzstan 1968 to 1998"
+  },
+  {
+   "value": 12.152778,
+   "what": "percent change Kyrgyzstan 1968 to 1998"
+  },
+  {
+   "value": 7.8,
+   "what": "change Kyrgyzstan 1968 to 2003"
+  },
+  {
+   "value": 13.541667,
+   "what": "percent change Kyrgyzstan 1968 to 2003"
+  },
+  {
+   "value": 9.0,
+   "what": "change Kyrgyzstan 1968 to 2008"
+  },
+  {
+   "value": 15.625,
+   "what": "percent change Kyrgyzstan 1968 to 2008"
+  },
+  {
+   "value": 10.9,
+   "what": "change Kyrgyzstan 1968 to 2013"
+  },
+  {
+   "value": 18.923611,
+   "what": "percent change Kyrgyzstan 1968 to 2013"
+  },
+  {
+   "value": 13.1,
+   "what": "change Kyrgyzstan 1968 to 2018"
+  },
+  {
+   "value": 22.743056,
+   "what": "percent change Kyrgyzstan 1968 to 2018"
+  },
+  {
+   "value": 1.5,
+   "what": "change Kyrgyzstan 1973 to 1978"
+  },
+  {
+   "value": 2.533784,
+   "what": "percent change Kyrgyzstan 1973 to 1978"
+  },
+  {
+   "value": 3.1,
+   "what": "change Kyrgyzstan 1973 to 1983"
+  },
+  {
+   "value": 5.236486,
+   "what": "percent change Kyrgyzstan 1973 to 1983"
+  },
+  {
+   "value": 6.1,
+   "what": "change Kyrgyzstan 1973 to 1988"
+  },
+  {
+   "value": 10.304054,
+   "what": "percent change Kyrgyzstan 1973 to 1988"
+  },
+  {
+   "value": 4.4,
+   "what": "change Kyrgyzstan 1973 to 1993"
+  },
+  {
+   "value": 7.432432,
+   "what": "percent change Kyrgyzstan 1973 to 1993"
+  },
+  {
+   "value": 5.4,
+   "what": "change Kyrgyzstan 1973 to 1998"
+  },
+  {
+   "value": 9.121622,
+   "what": "percent change Kyrgyzstan 1973 to 1998"
+  },
+  {
+   "value": 6.2,
+   "what": "change Kyrgyzstan 1973 to 2003"
+  },
+  {
+   "value": 10.472973,
+   "what": "percent change Kyrgyzstan 1973 to 2003"
+  },
+  {
+   "value": 7.4,
+   "what": "change Kyrgyzstan 1973 to 2008"
+  },
+  {
+   "value": 12.5,
+   "what": "percent change Kyrgyzstan 1973 to 2008"
+  },
+  {
+   "value": 9.3,
+   "what": "change Kyrgyzstan 1973 to 2013"
+  },
+  {
+   "value": 15.709459,
+   "what": "percent change Kyrgyzstan 1973 to 2013"
+  },
+  {
+   "value": 11.5,
+   "what": "change Kyrgyzstan 1973 to 2018"
+  },
+  {
+   "value": 19.425676,
+   "what": "percent change Kyrgyzstan 1973 to 2018"
+  },
+  {
+   "value": 1.6,
+   "what": "change Kyrgyzstan 1978 to 1983"
+  },
+  {
+   "value": 2.635914,
+   "what": "percent change Kyrgyzstan 1978 to 1983"
+  },
+  {
+   "value": 4.6,
+   "what": "change Kyrgyzstan 1978 to 1988"
+  },
+  {
+   "value": 7.578254,
+   "what": "percent change Kyrgyzstan 1978 to 1988"
+  },
+  {
+   "value": 2.9,
+   "what": "change Kyrgyzstan 1978 to 1993"
+  },
+  {
+   "value": 4.777595,
+   "what": "percent change Kyrgyzstan 1978 to 1993"
+  },
+  {
+   "value": 3.9,
+   "what": "change Kyrgyzstan 1978 to 1998"
+  },
+  {
+   "value": 6.425041,
+   "what": "percent change Kyrgyzstan 1978 to 1998"
+  },
+  {
+   "value": 4.7,
+   "what": "change Kyrgyzstan 1978 to 2003"
+  },
+  {
+   "value": 7.742998,
+   "what": "percent change Kyrgyzstan 1978 to 2003"
+  },
+  {
+   "value": 5.9,
+   "what": "change Kyrgyzstan 1978 to 2008"
+  },
+  {
+   "value": 9.719934,
+   "what": "percent change Kyrgyzstan 1978 to 2008"
+  },
+  {
+   "value": 7.8,
+   "what": "change Kyrgyzstan 1978 to 2013"
+  },
+  {
+   "value": 12.850082,
+   "what": "percent change Kyrgyzstan 1978 to 2013"
+  },
+  {
+   "value": 10.0,
+   "what": "change Kyrgyzstan 1978 to 2018"
+  },
+  {
+   "value": 16.474465,
+   "what": "percent change Kyrgyzstan 1978 to 2018"
+  },
+  {
+   "value": 3.0,
+   "what": "change Kyrgyzstan 1983 to 1988"
+  },
+  {
+   "value": 4.815409,
+   "what": "percent change Kyrgyzstan 1983 to 1988"
+  },
+  {
+   "value": 1.3,
+   "what": "change Kyrgyzstan 1983 to 1993"
+  },
+  {
+   "value": 2.086677,
+   "what": "percent change Kyrgyzstan 1983 to 1993"
+  },
+  {
+   "value": 2.3,
+   "what": "change Kyrgyzstan 1983 to 1998"
+  },
+  {
+   "value": 3.691814,
+   "what": "percent change Kyrgyzstan 1983 to 1998"
+  },
+  {
+   "value": 3.1,
+   "what": "change Kyrgyzstan 1983 to 2003"
+  },
+  {
+   "value": 4.975923,
+   "what": "percent change Kyrgyzstan 1983 to 2003"
+  },
+  {
+   "value": 4.3,
+   "what": "change Kyrgyzstan 1983 to 2008"
+  },
+  {
+   "value": 6.902087,
+   "what": "percent change Kyrgyzstan 1983 to 2008"
+  },
+  {
+   "value": 6.2,
+   "what": "change Kyrgyzstan 1983 to 2013"
+  },
+  {
+   "value": 9.951846,
+   "what": "percent change Kyrgyzstan 1983 to 2013"
+  },
+  {
+   "value": 8.4,
+   "what": "change Kyrgyzstan 1983 to 2018"
+  },
+  {
+   "value": 13.483146,
+   "what": "percent change Kyrgyzstan 1983 to 2018"
+  },
+  {
+   "value": 1.7,
+   "what": "change Kyrgyzstan 1988 to 1993"
+  },
+  {
+   "value": 2.603369,
+   "what": "percent change Kyrgyzstan 1988 to 1993"
+  },
+  {
+   "value": 0.7,
+   "what": "change Kyrgyzstan 1988 to 1998"
+  },
+  {
+   "value": 1.071975,
+   "what": "percent change Kyrgyzstan 1988 to 1998"
+  },
+  {
+   "value": 0.1,
+   "what": "change Kyrgyzstan 1988 to 2003"
+  },
+  {
+   "value": 0.153139,
+   "what": "percent change Kyrgyzstan 1988 to 2003"
+  },
+  {
+   "value": 1.3,
+   "what": "change Kyrgyzstan 1988 to 2008"
+  },
+  {
+   "value": 1.990812,
+   "what": "percent change Kyrgyzstan 1988 to 2008"
+  },
+  {
+   "value": 3.2,
+   "what": "change Kyrgyzstan 1988 to 2013"
+  },
+  {
+   "value": 4.900459,
+   "what": "percent change Kyrgyzstan 1988 to 2013"
+  },
+  {
+   "value": 5.4,
+   "what": "change Kyrgyzstan 1988 to 2018"
+  },
+  {
+   "value": 8.269525,
+   "what": "percent change Kyrgyzstan 1988 to 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "change Kyrgyzstan 1993 to 1998"
+  },
+  {
+   "value": 1.572327,
+   "what": "percent change Kyrgyzstan 1993 to 1998"
+  },
+  {
+   "value": 1.8,
+   "what": "change Kyrgyzstan 1993 to 2003"
+  },
+  {
+   "value": 2.830189,
+   "what": "percent change Kyrgyzstan 1993 to 2003"
+  },
+  {
+   "value": 3.0,
+   "what": "change Kyrgyzstan 1993 to 2008"
+  },
+  {
+   "value": 4.716981,
+   "what": "percent change Kyrgyzstan 1993 to 2008"
+  },
+  {
+   "value": 4.9,
+   "what": "change Kyrgyzstan 1993 to 2013"
+  },
+  {
+   "value": 7.704403,
+   "what": "percent change Kyrgyzstan 1993 to 2013"
+  },
+  {
+   "value": 7.1,
+   "what": "change Kyrgyzstan 1993 to 2018"
+  },
+  {
+   "value": 11.163522,
+   "what": "percent change Kyrgyzstan 1993 to 2018"
+  },
+  {
+   "value": 0.8,
+   "what": "change Kyrgyzstan 1998 to 2003"
+  },
+  {
+   "value": 1.23839,
+   "what": "percent change Kyrgyzstan 1998 to 2003"
+  },
+  {
+   "value": 2.0,
+   "what": "change Kyrgyzstan 1998 to 2008"
+  },
+  {
+   "value": 3.095975,
+   "what": "percent change Kyrgyzstan 1998 to 2008"
+  },
+  {
+   "value": 3.9,
+   "what": "change Kyrgyzstan 1998 to 2013"
+  },
+  {
+   "value": 6.037152,
+   "what": "percent change Kyrgyzstan 1998 to 2013"
+  },
+  {
+   "value": 6.1,
+   "what": "change Kyrgyzstan 1998 to 2018"
+  },
+  {
+   "value": 9.442724,
+   "what": "percent change Kyrgyzstan 1998 to 2018"
+  },
+  {
+   "value": 1.2,
+   "what": "change Kyrgyzstan 2003 to 2008"
+  },
+  {
+   "value": 1.834862,
+   "what": "percent change Kyrgyzstan 2003 to 2008"
+  },
+  {
+   "value": 3.1,
+   "what": "change Kyrgyzstan 2003 to 2013"
+  },
+  {
+   "value": 4.740061,
+   "what": "percent change Kyrgyzstan 2003 to 2013"
+  },
+  {
+   "value": 5.3,
+   "what": "change Kyrgyzstan 2003 to 2018"
+  },
+  {
+   "value": 8.103976,
+   "what": "percent change Kyrgyzstan 2003 to 2018"
+  },
+  {
+   "value": 1.9,
+   "what": "change Kyrgyzstan 2008 to 2013"
+  },
+  {
+   "value": 2.852853,
+   "what": "percent change Kyrgyzstan 2008 to 2013"
+  },
+  {
+   "value": 4.1,
+   "what": "change Kyrgyzstan 2008 to 2018"
+  },
+  {
+   "value": 6.156156,
+   "what": "percent change Kyrgyzstan 2008 to 2018"
+  },
+  {
+   "value": 2.2,
+   "what": "change Kyrgyzstan 2013 to 2018"
+  },
+  {
+   "value": 3.211679,
+   "what": "percent change Kyrgyzstan 2013 to 2018"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Cuba: 1963 vs 1968"
+  },
+  {
+   "value": 0.961136,
+   "what": "ratio Cuba: 1963 / 1968"
+  },
+  {
+   "value": 1.040435,
+   "what": "ratio Cuba: 1968 / 1963"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Cuba: 1963 vs 1973"
+  },
+  {
+   "value": 0.92785,
+   "what": "ratio Cuba: 1963 / 1973"
+  },
+  {
+   "value": 1.07776,
+   "what": "ratio Cuba: 1973 / 1963"
+  },
+  {
+   "value": 7.6,
+   "what": "difference Cuba: 1963 vs 1978"
+  },
+  {
+   "value": 0.894298,
+   "what": "ratio Cuba: 1963 / 1978"
+  },
+  {
+   "value": 1.118196,
+   "what": "ratio Cuba: 1978 / 1963"
+  },
+  {
+   "value": 9.3,
+   "what": "difference Cuba: 1963 vs 1983"
+  },
+  {
+   "value": 0.873641,
+   "what": "ratio Cuba: 1963 / 1983"
+  },
+  {
+   "value": 1.144635,
+   "what": "ratio Cuba: 1983 / 1963"
+  },
+  {
+   "value": 9.4,
+   "what": "difference Cuba: 1963 vs 1988"
+  },
+  {
+   "value": 0.872456,
+   "what": "ratio Cuba: 1963 / 1988"
+  },
+  {
+   "value": 1.14619,
+   "what": "ratio Cuba: 1988 / 1963"
+  },
+  {
+   "value": 9.6,
+   "what": "difference Cuba: 1963 vs 1993"
+  },
+  {
+   "value": 0.870095,
+   "what": "ratio Cuba: 1963 / 1993"
+  },
+  {
+   "value": 1.1493,
+   "what": "ratio Cuba: 1993 / 1963"
+  },
+  {
+   "value": 11.1,
+   "what": "difference Cuba: 1963 vs 1998"
+  },
+  {
+   "value": 0.852785,
+   "what": "ratio Cuba: 1963 / 1998"
+  },
+  {
+   "value": 1.172628,
+   "what": "ratio Cuba: 1998 / 1963"
+  },
+  {
+   "value": 13.1,
+   "what": "difference Cuba: 1963 vs 2003"
+  },
+  {
+   "value": 0.830749,
+   "what": "ratio Cuba: 1963 / 2003"
+  },
+  {
+   "value": 1.203733,
+   "what": "ratio Cuba: 2003 / 1963"
+  },
+  {
+   "value": 13.3,
+   "what": "difference Cuba: 1963 vs 2008"
+  },
+  {
+   "value": 0.828608,
+   "what": "ratio Cuba: 1963 / 2008"
+  },
+  {
+   "value": 1.206843,
+   "what": "ratio Cuba: 2008 / 1963"
+  },
+  {
+   "value": 13.7,
+   "what": "difference Cuba: 1963 vs 2013"
+  },
+  {
+   "value": 0.824359,
+   "what": "ratio Cuba: 1963 / 2013"
+  },
+  {
+   "value": 1.213064,
+   "what": "ratio Cuba: 2013 / 1963"
+  },
+  {
+   "value": 13.1,
+   "what": "difference Cuba: 1963 vs 2018"
+  },
+  {
+   "value": 0.830749,
+   "what": "ratio Cuba: 1963 / 2018"
+  },
+  {
+   "value": 1.203733,
+   "what": "ratio Cuba: 2018 / 1963"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Cuba: 1968 vs 1973"
+  },
+  {
+   "value": 0.965368,
+   "what": "ratio Cuba: 1968 / 1973"
+  },
+  {
+   "value": 1.035874,
+   "what": "ratio Cuba: 1973 / 1968"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Cuba: 1968 vs 1978"
+  },
+  {
+   "value": 0.930459,
+   "what": "ratio Cuba: 1968 / 1978"
+  },
+  {
+   "value": 1.074738,
+   "what": "ratio Cuba: 1978 / 1968"
+  },
+  {
+   "value": 6.7,
+   "what": "difference Cuba: 1968 vs 1983"
+  },
+  {
+   "value": 0.908967,
+   "what": "ratio Cuba: 1968 / 1983"
+  },
+  {
+   "value": 1.100149,
+   "what": "ratio Cuba: 1983 / 1968"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Cuba: 1968 vs 1988"
+  },
+  {
+   "value": 0.907734,
+   "what": "ratio Cuba: 1968 / 1988"
+  },
+  {
+   "value": 1.101644,
+   "what": "ratio Cuba: 1988 / 1968"
+  },
+  {
+   "value": 7.0,
+   "what": "difference Cuba: 1968 vs 1993"
+  },
+  {
+   "value": 0.905277,
+   "what": "ratio Cuba: 1968 / 1993"
+  },
+  {
+   "value": 1.104634,
+   "what": "ratio Cuba: 1993 / 1968"
+  },
+  {
+   "value": 8.5,
+   "what": "difference Cuba: 1968 vs 1998"
+  },
+  {
+   "value": 0.887268,
+   "what": "ratio Cuba: 1968 / 1998"
+  },
+  {
+   "value": 1.127055,
+   "what": "ratio Cuba: 1998 / 1968"
+  },
+  {
+   "value": 10.5,
+   "what": "difference Cuba: 1968 vs 2003"
+  },
+  {
+   "value": 0.864341,
+   "what": "ratio Cuba: 1968 / 2003"
+  },
+  {
+   "value": 1.156951,
+   "what": "ratio Cuba: 2003 / 1968"
+  },
+  {
+   "value": 10.7,
+   "what": "difference Cuba: 1968 vs 2008"
+  },
+  {
+   "value": 0.862113,
+   "what": "ratio Cuba: 1968 / 2008"
+  },
+  {
+   "value": 1.15994,
+   "what": "ratio Cuba: 2008 / 1968"
+  },
+  {
+   "value": 11.1,
+   "what": "difference Cuba: 1968 vs 2013"
+  },
+  {
+   "value": 0.857692,
+   "what": "ratio Cuba: 1968 / 2013"
+  },
+  {
+   "value": 1.165919,
+   "what": "ratio Cuba: 2013 / 1968"
+  },
+  {
+   "value": 10.5,
+   "what": "difference Cuba: 1968 vs 2018"
+  },
+  {
+   "value": 0.864341,
+   "what": "ratio Cuba: 1968 / 2018"
+  },
+  {
+   "value": 1.156951,
+   "what": "ratio Cuba: 2018 / 1968"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Cuba: 1973 vs 1978"
+  },
+  {
+   "value": 0.963839,
+   "what": "ratio Cuba: 1973 / 1978"
+  },
+  {
+   "value": 1.037518,
+   "what": "ratio Cuba: 1978 / 1973"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Cuba: 1973 vs 1983"
+  },
+  {
+   "value": 0.941576,
+   "what": "ratio Cuba: 1973 / 1983"
+  },
+  {
+   "value": 1.062049,
+   "what": "ratio Cuba: 1983 / 1973"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Cuba: 1973 vs 1988"
+  },
+  {
+   "value": 0.940299,
+   "what": "ratio Cuba: 1973 / 1988"
+  },
+  {
+   "value": 1.063492,
+   "what": "ratio Cuba: 1988 / 1973"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Cuba: 1973 vs 1993"
+  },
+  {
+   "value": 0.937754,
+   "what": "ratio Cuba: 1973 / 1993"
+  },
+  {
+   "value": 1.066378,
+   "what": "ratio Cuba: 1993 / 1973"
+  },
+  {
+   "value": 6.1,
+   "what": "difference Cuba: 1973 vs 1998"
+  },
+  {
+   "value": 0.919098,
+   "what": "ratio Cuba: 1973 / 1998"
+  },
+  {
+   "value": 1.088023,
+   "what": "ratio Cuba: 1998 / 1973"
+  },
+  {
+   "value": 8.1,
+   "what": "difference Cuba: 1973 vs 2003"
+  },
+  {
+   "value": 0.895349,
+   "what": "ratio Cuba: 1973 / 2003"
+  },
+  {
+   "value": 1.116883,
+   "what": "ratio Cuba: 2003 / 1973"
+  },
+  {
+   "value": 8.3,
+   "what": "difference Cuba: 1973 vs 2008"
+  },
+  {
+   "value": 0.893041,
+   "what": "ratio Cuba: 1973 / 2008"
+  },
+  {
+   "value": 1.119769,
+   "what": "ratio Cuba: 2008 / 1973"
+  },
+  {
+   "value": 8.7,
+   "what": "difference Cuba: 1973 vs 2013"
+  },
+  {
+   "value": 0.888462,
+   "what": "ratio Cuba: 1973 / 2013"
+  },
+  {
+   "value": 1.125541,
+   "what": "ratio Cuba: 2013 / 1973"
+  },
+  {
+   "value": 8.1,
+   "what": "difference Cuba: 1973 vs 2018"
+  },
+  {
+   "value": 0.895349,
+   "what": "ratio Cuba: 1973 / 2018"
+  },
+  {
+   "value": 1.116883,
+   "what": "ratio Cuba: 2018 / 1973"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Cuba: 1978 vs 1983"
+  },
+  {
+   "value": 0.976902,
+   "what": "ratio Cuba: 1978 / 1983"
+  },
+  {
+   "value": 1.023644,
+   "what": "ratio Cuba: 1983 / 1978"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Cuba: 1978 vs 1988"
+  },
+  {
+   "value": 0.975577,
+   "what": "ratio Cuba: 1978 / 1988"
+  },
+  {
+   "value": 1.025035,
+   "what": "ratio Cuba: 1988 / 1978"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Cuba: 1978 vs 1993"
+  },
+  {
+   "value": 0.972936,
+   "what": "ratio Cuba: 1978 / 1993"
+  },
+  {
+   "value": 1.027816,
+   "what": "ratio Cuba: 1993 / 1978"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Cuba: 1978 vs 1998"
+  },
+  {
+   "value": 0.953581,
+   "what": "ratio Cuba: 1978 / 1998"
+  },
+  {
+   "value": 1.048679,
+   "what": "ratio Cuba: 1998 / 1978"
+  },
+  {
+   "value": 5.5,
+   "what": "difference Cuba: 1978 vs 2003"
+  },
+  {
+   "value": 0.928941,
+   "what": "ratio Cuba: 1978 / 2003"
+  },
+  {
+   "value": 1.076495,
+   "what": "ratio Cuba: 2003 / 1978"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Cuba: 1978 vs 2008"
+  },
+  {
+   "value": 0.926546,
+   "what": "ratio Cuba: 1978 / 2008"
+  },
+  {
+   "value": 1.079277,
+   "what": "ratio Cuba: 2008 / 1978"
+  },
+  {
+   "value": 6.1,
+   "what": "difference Cuba: 1978 vs 2013"
+  },
+  {
+   "value": 0.921795,
+   "what": "ratio Cuba: 1978 / 2013"
+  },
+  {
+   "value": 1.08484,
+   "what": "ratio Cuba: 2013 / 1978"
+  },
+  {
+   "value": 5.5,
+   "what": "difference Cuba: 1978 vs 2018"
+  },
+  {
+   "value": 0.928941,
+   "what": "ratio Cuba: 1978 / 2018"
+  },
+  {
+   "value": 1.076495,
+   "what": "ratio Cuba: 2018 / 1978"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Cuba: 1983 vs 1988"
+  },
+  {
+   "value": 0.998643,
+   "what": "ratio Cuba: 1983 / 1988"
+  },
+  {
+   "value": 1.001359,
+   "what": "ratio Cuba: 1988 / 1983"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Cuba: 1983 vs 1993"
+  },
+  {
+   "value": 0.99594,
+   "what": "ratio Cuba: 1983 / 1993"
+  },
+  {
+   "value": 1.004076,
+   "what": "ratio Cuba: 1993 / 1983"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Cuba: 1983 vs 1998"
+  },
+  {
+   "value": 0.976127,
+   "what": "ratio Cuba: 1983 / 1998"
+  },
+  {
+   "value": 1.024457,
+   "what": "ratio Cuba: 1998 / 1983"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Cuba: 1983 vs 2003"
+  },
+  {
+   "value": 0.950904,
+   "what": "ratio Cuba: 1983 / 2003"
+  },
+  {
+   "value": 1.05163,
+   "what": "ratio Cuba: 2003 / 1983"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Cuba: 1983 vs 2008"
+  },
+  {
+   "value": 0.948454,
+   "what": "ratio Cuba: 1983 / 2008"
+  },
+  {
+   "value": 1.054348,
+   "what": "ratio Cuba: 2008 / 1983"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Cuba: 1983 vs 2013"
+  },
+  {
+   "value": 0.94359,
+   "what": "ratio Cuba: 1983 / 2013"
+  },
+  {
+   "value": 1.059783,
+   "what": "ratio Cuba: 2013 / 1983"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Cuba: 1983 vs 2018"
+  },
+  {
+   "value": 0.950904,
+   "what": "ratio Cuba: 1983 / 2018"
+  },
+  {
+   "value": 1.05163,
+   "what": "ratio Cuba: 2018 / 1983"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Cuba: 1988 vs 1993"
+  },
+  {
+   "value": 0.997294,
+   "what": "ratio Cuba: 1988 / 1993"
+  },
+  {
+   "value": 1.002714,
+   "what": "ratio Cuba: 1993 / 1988"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Cuba: 1988 vs 1998"
+  },
+  {
+   "value": 0.977454,
+   "what": "ratio Cuba: 1988 / 1998"
+  },
+  {
+   "value": 1.023066,
+   "what": "ratio Cuba: 1998 / 1988"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Cuba: 1988 vs 2003"
+  },
+  {
+   "value": 0.952196,
+   "what": "ratio Cuba: 1988 / 2003"
+  },
+  {
+   "value": 1.050204,
+   "what": "ratio Cuba: 2003 / 1988"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Cuba: 1988 vs 2008"
+  },
+  {
+   "value": 0.949742,
+   "what": "ratio Cuba: 1988 / 2008"
+  },
+  {
+   "value": 1.052917,
+   "what": "ratio Cuba: 2008 / 1988"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Cuba: 1988 vs 2013"
+  },
+  {
+   "value": 0.944872,
+   "what": "ratio Cuba: 1988 / 2013"
+  },
+  {
+   "value": 1.058345,
+   "what": "ratio Cuba: 2013 / 1988"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Cuba: 1988 vs 2018"
+  },
+  {
+   "value": 0.952196,
+   "what": "ratio Cuba: 1988 / 2018"
+  },
+  {
+   "value": 1.050204,
+   "what": "ratio Cuba: 2018 / 1988"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Cuba: 1993 vs 1998"
+  },
+  {
+   "value": 0.980106,
+   "what": "ratio Cuba: 1993 / 1998"
+  },
+  {
+   "value": 1.020298,
+   "what": "ratio Cuba: 1998 / 1993"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Cuba: 1993 vs 2003"
+  },
+  {
+   "value": 0.95478,
+   "what": "ratio Cuba: 1993 / 2003"
+  },
+  {
+   "value": 1.047361,
+   "what": "ratio Cuba: 2003 / 1993"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Cuba: 1993 vs 2008"
+  },
+  {
+   "value": 0.95232,
+   "what": "ratio Cuba: 1993 / 2008"
+  },
+  {
+   "value": 1.050068,
+   "what": "ratio Cuba: 2008 / 1993"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Cuba: 1993 vs 2013"
+  },
+  {
+   "value": 0.947436,
+   "what": "ratio Cuba: 1993 / 2013"
+  },
+  {
+   "value": 1.05548,
+   "what": "ratio Cuba: 2013 / 1993"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Cuba: 1993 vs 2018"
+  },
+  {
+   "value": 0.95478,
+   "what": "ratio Cuba: 1993 / 2018"
+  },
+  {
+   "value": 1.047361,
+   "what": "ratio Cuba: 2018 / 1993"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Cuba: 1998 vs 2003"
+  },
+  {
+   "value": 0.97416,
+   "what": "ratio Cuba: 1998 / 2003"
+  },
+  {
+   "value": 1.026525,
+   "what": "ratio Cuba: 2003 / 1998"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Cuba: 1998 vs 2008"
+  },
+  {
+   "value": 0.971649,
+   "what": "ratio Cuba: 1998 / 2008"
+  },
+  {
+   "value": 1.029178,
+   "what": "ratio Cuba: 2008 / 1998"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Cuba: 1998 vs 2013"
+  },
+  {
+   "value": 0.966667,
+   "what": "ratio Cuba: 1998 / 2013"
+  },
+  {
+   "value": 1.034483,
+   "what": "ratio Cuba: 2013 / 1998"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Cuba: 1998 vs 2018"
+  },
+  {
+   "value": 0.97416,
+   "what": "ratio Cuba: 1998 / 2018"
+  },
+  {
+   "value": 1.026525,
+   "what": "ratio Cuba: 2018 / 1998"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Cuba: 2003 vs 2008"
+  },
+  {
+   "value": 0.997423,
+   "what": "ratio Cuba: 2003 / 2008"
+  },
+  {
+   "value": 1.002584,
+   "what": "ratio Cuba: 2008 / 2003"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Cuba: 2003 vs 2013"
+  },
+  {
+   "value": 0.992308,
+   "what": "ratio Cuba: 2003 / 2013"
+  },
+  {
+   "value": 1.007752,
+   "what": "ratio Cuba: 2013 / 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Cuba: 2003 vs 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Cuba: 2003 / 2018"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Cuba: 2018 / 2003"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Cuba: 2008 vs 2013"
+  },
+  {
+   "value": 0.994872,
+   "what": "ratio Cuba: 2008 / 2013"
+  },
+  {
+   "value": 1.005155,
+   "what": "ratio Cuba: 2013 / 2008"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Cuba: 2008 vs 2018"
+  },
+  {
+   "value": 1.002584,
+   "what": "ratio Cuba: 2008 / 2018"
+  },
+  {
+   "value": 0.997423,
+   "what": "ratio Cuba: 2018 / 2008"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Cuba: 2013 vs 2018"
+  },
+  {
+   "value": 1.007752,
+   "what": "ratio Cuba: 2013 / 2018"
+  },
+  {
+   "value": 0.992308,
+   "what": "ratio Cuba: 2018 / 2013"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Democratic Republic of Congo: 1963 vs 1968"
+  },
+  {
+   "value": 0.95082,
+   "what": "ratio Democratic Republic of Congo: 1963 / 1968"
+  },
+  {
+   "value": 1.051724,
+   "what": "ratio Democratic Republic of Congo: 1968 / 1963"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Democratic Republic of Congo: 1963 vs 1973"
+  },
+  {
+   "value": 0.920635,
+   "what": "ratio Democratic Republic of Congo: 1963 / 1973"
+  },
+  {
+   "value": 1.086207,
+   "what": "ratio Democratic Republic of Congo: 1973 / 1963"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Democratic Republic of Congo: 1963 vs 1978"
+  },
+  {
+   "value": 0.910314,
+   "what": "ratio Democratic Republic of Congo: 1963 / 1978"
+  },
+  {
+   "value": 1.098522,
+   "what": "ratio Democratic Republic of Congo: 1978 / 1963"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Democratic Republic of Congo: 1963 vs 1983"
+  },
+  {
+   "value": 0.878788,
+   "what": "ratio Democratic Republic of Congo: 1963 / 1983"
+  },
+  {
+   "value": 1.137931,
+   "what": "ratio Democratic Republic of Congo: 1983 / 1963"
+  },
+  {
+   "value": 7.2,
+   "what": "difference Democratic Republic of Congo: 1963 vs 1988"
+  },
+  {
+   "value": 0.849372,
+   "what": "ratio Democratic Republic of Congo: 1963 / 1988"
+  },
+  {
+   "value": 1.17734,
+   "what": "ratio Democratic Republic of Congo: 1988 / 1963"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Democratic Republic of Congo: 1963 vs 1993"
+  },
+  {
+   "value": 0.818548,
+   "what": "ratio Democratic Republic of Congo: 1963 / 1993"
+  },
+  {
+   "value": 1.221675,
+   "what": "ratio Democratic Republic of Congo: 1993 / 1963"
+  },
+  {
+   "value": 9.1,
+   "what": "difference Democratic Republic of Congo: 1963 vs 1998"
+  },
+  {
+   "value": 0.816901,
+   "what": "ratio Democratic Republic of Congo: 1963 / 1998"
+  },
+  {
+   "value": 1.224138,
+   "what": "ratio Democratic Republic of Congo: 1998 / 1963"
+  },
+  {
+   "value": 12.4,
+   "what": "difference Democratic Republic of Congo: 1963 vs 2003"
+  },
+  {
+   "value": 0.766038,
+   "what": "ratio Democratic Republic of Congo: 1963 / 2003"
+  },
+  {
+   "value": 1.305419,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1963"
+  },
+  {
+   "value": 14.8,
+   "what": "difference Democratic Republic of Congo: 1963 vs 2008"
+  },
+  {
+   "value": 0.732852,
+   "what": "ratio Democratic Republic of Congo: 1963 / 2008"
+  },
+  {
+   "value": 1.364532,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1963"
+  },
+  {
+   "value": 17.2,
+   "what": "difference Democratic Republic of Congo: 1963 vs 2013"
+  },
+  {
+   "value": 0.702422,
+   "what": "ratio Democratic Republic of Congo: 1963 / 2013"
+  },
+  {
+   "value": 1.423645,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1963"
+  },
+  {
+   "value": 19.3,
+   "what": "difference Democratic Republic of Congo: 1963 vs 2018"
+  },
+  {
+   "value": 0.677796,
+   "what": "ratio Democratic Republic of Congo: 1963 / 2018"
+  },
+  {
+   "value": 1.475369,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1963"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Democratic Republic of Congo: 1968 vs 1973"
+  },
+  {
+   "value": 0.968254,
+   "what": "ratio Democratic Republic of Congo: 1968 / 1973"
+  },
+  {
+   "value": 1.032787,
+   "what": "ratio Democratic Republic of Congo: 1973 / 1968"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Democratic Republic of Congo: 1968 vs 1978"
+  },
+  {
+   "value": 0.957399,
+   "what": "ratio Democratic Republic of Congo: 1968 / 1978"
+  },
+  {
+   "value": 1.044496,
+   "what": "ratio Democratic Republic of Congo: 1978 / 1968"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Democratic Republic of Congo: 1968 vs 1983"
+  },
+  {
+   "value": 0.924242,
+   "what": "ratio Democratic Republic of Congo: 1968 / 1983"
+  },
+  {
+   "value": 1.081967,
+   "what": "ratio Democratic Republic of Congo: 1983 / 1968"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Democratic Republic of Congo: 1968 vs 1988"
+  },
+  {
+   "value": 0.893305,
+   "what": "ratio Democratic Republic of Congo: 1968 / 1988"
+  },
+  {
+   "value": 1.119438,
+   "what": "ratio Democratic Republic of Congo: 1988 / 1968"
+  },
+  {
+   "value": 6.9,
+   "what": "difference Democratic Republic of Congo: 1968 vs 1993"
+  },
+  {
+   "value": 0.860887,
+   "what": "ratio Democratic Republic of Congo: 1968 / 1993"
+  },
+  {
+   "value": 1.161593,
+   "what": "ratio Democratic Republic of Congo: 1993 / 1968"
+  },
+  {
+   "value": 7.0,
+   "what": "difference Democratic Republic of Congo: 1968 vs 1998"
+  },
+  {
+   "value": 0.859155,
+   "what": "ratio Democratic Republic of Congo: 1968 / 1998"
+  },
+  {
+   "value": 1.163934,
+   "what": "ratio Democratic Republic of Congo: 1998 / 1968"
+  },
+  {
+   "value": 10.3,
+   "what": "difference Democratic Republic of Congo: 1968 vs 2003"
+  },
+  {
+   "value": 0.80566,
+   "what": "ratio Democratic Republic of Congo: 1968 / 2003"
+  },
+  {
+   "value": 1.241218,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1968"
+  },
+  {
+   "value": 12.7,
+   "what": "difference Democratic Republic of Congo: 1968 vs 2008"
+  },
+  {
+   "value": 0.770758,
+   "what": "ratio Democratic Republic of Congo: 1968 / 2008"
+  },
+  {
+   "value": 1.297424,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1968"
+  },
+  {
+   "value": 15.1,
+   "what": "difference Democratic Republic of Congo: 1968 vs 2013"
+  },
+  {
+   "value": 0.738754,
+   "what": "ratio Democratic Republic of Congo: 1968 / 2013"
+  },
+  {
+   "value": 1.35363,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1968"
+  },
+  {
+   "value": 17.2,
+   "what": "difference Democratic Republic of Congo: 1968 vs 2018"
+  },
+  {
+   "value": 0.712855,
+   "what": "ratio Democratic Republic of Congo: 1968 / 2018"
+  },
+  {
+   "value": 1.40281,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1968"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Democratic Republic of Congo: 1973 vs 1978"
+  },
+  {
+   "value": 0.988789,
+   "what": "ratio Democratic Republic of Congo: 1973 / 1978"
+  },
+  {
+   "value": 1.011338,
+   "what": "ratio Democratic Republic of Congo: 1978 / 1973"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Democratic Republic of Congo: 1973 vs 1983"
+  },
+  {
+   "value": 0.954545,
+   "what": "ratio Democratic Republic of Congo: 1973 / 1983"
+  },
+  {
+   "value": 1.047619,
+   "what": "ratio Democratic Republic of Congo: 1983 / 1973"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Democratic Republic of Congo: 1973 vs 1988"
+  },
+  {
+   "value": 0.922594,
+   "what": "ratio Democratic Republic of Congo: 1973 / 1988"
+  },
+  {
+   "value": 1.0839,
+   "what": "ratio Democratic Republic of Congo: 1988 / 1973"
+  },
+  {
+   "value": 5.5,
+   "what": "difference Democratic Republic of Congo: 1973 vs 1993"
+  },
+  {
+   "value": 0.889113,
+   "what": "ratio Democratic Republic of Congo: 1973 / 1993"
+  },
+  {
+   "value": 1.124717,
+   "what": "ratio Democratic Republic of Congo: 1993 / 1973"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Democratic Republic of Congo: 1973 vs 1998"
+  },
+  {
+   "value": 0.887324,
+   "what": "ratio Democratic Republic of Congo: 1973 / 1998"
+  },
+  {
+   "value": 1.126984,
+   "what": "ratio Democratic Republic of Congo: 1998 / 1973"
+  },
+  {
+   "value": 8.9,
+   "what": "difference Democratic Republic of Congo: 1973 vs 2003"
+  },
+  {
+   "value": 0.832075,
+   "what": "ratio Democratic Republic of Congo: 1973 / 2003"
+  },
+  {
+   "value": 1.201814,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1973"
+  },
+  {
+   "value": 11.3,
+   "what": "difference Democratic Republic of Congo: 1973 vs 2008"
+  },
+  {
+   "value": 0.796029,
+   "what": "ratio Democratic Republic of Congo: 1973 / 2008"
+  },
+  {
+   "value": 1.256236,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1973"
+  },
+  {
+   "value": 13.7,
+   "what": "difference Democratic Republic of Congo: 1973 vs 2013"
+  },
+  {
+   "value": 0.762976,
+   "what": "ratio Democratic Republic of Congo: 1973 / 2013"
+  },
+  {
+   "value": 1.310658,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1973"
+  },
+  {
+   "value": 15.8,
+   "what": "difference Democratic Republic of Congo: 1973 vs 2018"
+  },
+  {
+   "value": 0.736227,
+   "what": "ratio Democratic Republic of Congo: 1973 / 2018"
+  },
+  {
+   "value": 1.358277,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1973"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Democratic Republic of Congo: 1978 vs 1983"
+  },
+  {
+   "value": 0.965368,
+   "what": "ratio Democratic Republic of Congo: 1978 / 1983"
+  },
+  {
+   "value": 1.035874,
+   "what": "ratio Democratic Republic of Congo: 1983 / 1978"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Democratic Republic of Congo: 1978 vs 1988"
+  },
+  {
+   "value": 0.933054,
+   "what": "ratio Democratic Republic of Congo: 1978 / 1988"
+  },
+  {
+   "value": 1.071749,
+   "what": "ratio Democratic Republic of Congo: 1988 / 1978"
+  },
+  {
+   "value": 5.0,
+   "what": "difference Democratic Republic of Congo: 1978 vs 1993"
+  },
+  {
+   "value": 0.899194,
+   "what": "ratio Democratic Republic of Congo: 1978 / 1993"
+  },
+  {
+   "value": 1.112108,
+   "what": "ratio Democratic Republic of Congo: 1993 / 1978"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Democratic Republic of Congo: 1978 vs 1998"
+  },
+  {
+   "value": 0.897384,
+   "what": "ratio Democratic Republic of Congo: 1978 / 1998"
+  },
+  {
+   "value": 1.11435,
+   "what": "ratio Democratic Republic of Congo: 1998 / 1978"
+  },
+  {
+   "value": 8.4,
+   "what": "difference Democratic Republic of Congo: 1978 vs 2003"
+  },
+  {
+   "value": 0.841509,
+   "what": "ratio Democratic Republic of Congo: 1978 / 2003"
+  },
+  {
+   "value": 1.188341,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1978"
+  },
+  {
+   "value": 10.8,
+   "what": "difference Democratic Republic of Congo: 1978 vs 2008"
+  },
+  {
+   "value": 0.805054,
+   "what": "ratio Democratic Republic of Congo: 1978 / 2008"
+  },
+  {
+   "value": 1.242152,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1978"
+  },
+  {
+   "value": 13.2,
+   "what": "difference Democratic Republic of Congo: 1978 vs 2013"
+  },
+  {
+   "value": 0.771626,
+   "what": "ratio Democratic Republic of Congo: 1978 / 2013"
+  },
+  {
+   "value": 1.295964,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1978"
+  },
+  {
+   "value": 15.3,
+   "what": "difference Democratic Republic of Congo: 1978 vs 2018"
+  },
+  {
+   "value": 0.744574,
+   "what": "ratio Democratic Republic of Congo: 1978 / 2018"
+  },
+  {
+   "value": 1.343049,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1978"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Democratic Republic of Congo: 1983 vs 1988"
+  },
+  {
+   "value": 0.966527,
+   "what": "ratio Democratic Republic of Congo: 1983 / 1988"
+  },
+  {
+   "value": 1.034632,
+   "what": "ratio Democratic Republic of Congo: 1988 / 1983"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Democratic Republic of Congo: 1983 vs 1993"
+  },
+  {
+   "value": 0.931452,
+   "what": "ratio Democratic Republic of Congo: 1983 / 1993"
+  },
+  {
+   "value": 1.073593,
+   "what": "ratio Democratic Republic of Congo: 1993 / 1983"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Democratic Republic of Congo: 1983 vs 1998"
+  },
+  {
+   "value": 0.929577,
+   "what": "ratio Democratic Republic of Congo: 1983 / 1998"
+  },
+  {
+   "value": 1.075758,
+   "what": "ratio Democratic Republic of Congo: 1998 / 1983"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Democratic Republic of Congo: 1983 vs 2003"
+  },
+  {
+   "value": 0.871698,
+   "what": "ratio Democratic Republic of Congo: 1983 / 2003"
+  },
+  {
+   "value": 1.147186,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1983"
+  },
+  {
+   "value": 9.2,
+   "what": "difference Democratic Republic of Congo: 1983 vs 2008"
+  },
+  {
+   "value": 0.833935,
+   "what": "ratio Democratic Republic of Congo: 1983 / 2008"
+  },
+  {
+   "value": 1.199134,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1983"
+  },
+  {
+   "value": 11.6,
+   "what": "difference Democratic Republic of Congo: 1983 vs 2013"
+  },
+  {
+   "value": 0.799308,
+   "what": "ratio Democratic Republic of Congo: 1983 / 2013"
+  },
+  {
+   "value": 1.251082,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1983"
+  },
+  {
+   "value": 13.7,
+   "what": "difference Democratic Republic of Congo: 1983 vs 2018"
+  },
+  {
+   "value": 0.771285,
+   "what": "ratio Democratic Republic of Congo: 1983 / 2018"
+  },
+  {
+   "value": 1.296537,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1983"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Democratic Republic of Congo: 1988 vs 1993"
+  },
+  {
+   "value": 0.96371,
+   "what": "ratio Democratic Republic of Congo: 1988 / 1993"
+  },
+  {
+   "value": 1.037657,
+   "what": "ratio Democratic Republic of Congo: 1993 / 1988"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Democratic Republic of Congo: 1988 vs 1998"
+  },
+  {
+   "value": 0.961771,
+   "what": "ratio Democratic Republic of Congo: 1988 / 1998"
+  },
+  {
+   "value": 1.039749,
+   "what": "ratio Democratic Republic of Congo: 1998 / 1988"
+  },
+  {
+   "value": 5.2,
+   "what": "difference Democratic Republic of Congo: 1988 vs 2003"
+  },
+  {
+   "value": 0.901887,
+   "what": "ratio Democratic Republic of Congo: 1988 / 2003"
+  },
+  {
+   "value": 1.108787,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1988"
+  },
+  {
+   "value": 7.6,
+   "what": "difference Democratic Republic of Congo: 1988 vs 2008"
+  },
+  {
+   "value": 0.862816,
+   "what": "ratio Democratic Republic of Congo: 1988 / 2008"
+  },
+  {
+   "value": 1.158996,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1988"
+  },
+  {
+   "value": 10.0,
+   "what": "difference Democratic Republic of Congo: 1988 vs 2013"
+  },
+  {
+   "value": 0.82699,
+   "what": "ratio Democratic Republic of Congo: 1988 / 2013"
+  },
+  {
+   "value": 1.209205,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1988"
+  },
+  {
+   "value": 12.1,
+   "what": "difference Democratic Republic of Congo: 1988 vs 2018"
+  },
+  {
+   "value": 0.797997,
+   "what": "ratio Democratic Republic of Congo: 1988 / 2018"
+  },
+  {
+   "value": 1.253138,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1988"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Democratic Republic of Congo: 1993 vs 1998"
+  },
+  {
+   "value": 0.997988,
+   "what": "ratio Democratic Republic of Congo: 1993 / 1998"
+  },
+  {
+   "value": 1.002016,
+   "what": "ratio Democratic Republic of Congo: 1998 / 1993"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Democratic Republic of Congo: 1993 vs 2003"
+  },
+  {
+   "value": 0.935849,
+   "what": "ratio Democratic Republic of Congo: 1993 / 2003"
+  },
+  {
+   "value": 1.068548,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1993"
+  },
+  {
+   "value": 5.8,
+   "what": "difference Democratic Republic of Congo: 1993 vs 2008"
+  },
+  {
+   "value": 0.895307,
+   "what": "ratio Democratic Republic of Congo: 1993 / 2008"
+  },
+  {
+   "value": 1.116935,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1993"
+  },
+  {
+   "value": 8.2,
+   "what": "difference Democratic Republic of Congo: 1993 vs 2013"
+  },
+  {
+   "value": 0.858131,
+   "what": "ratio Democratic Republic of Congo: 1993 / 2013"
+  },
+  {
+   "value": 1.165323,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1993"
+  },
+  {
+   "value": 10.3,
+   "what": "difference Democratic Republic of Congo: 1993 vs 2018"
+  },
+  {
+   "value": 0.828047,
+   "what": "ratio Democratic Republic of Congo: 1993 / 2018"
+  },
+  {
+   "value": 1.207661,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1993"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Democratic Republic of Congo: 1998 vs 2003"
+  },
+  {
+   "value": 0.937736,
+   "what": "ratio Democratic Republic of Congo: 1998 / 2003"
+  },
+  {
+   "value": 1.066398,
+   "what": "ratio Democratic Republic of Congo: 2003 / 1998"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Democratic Republic of Congo: 1998 vs 2008"
+  },
+  {
+   "value": 0.897112,
+   "what": "ratio Democratic Republic of Congo: 1998 / 2008"
+  },
+  {
+   "value": 1.114688,
+   "what": "ratio Democratic Republic of Congo: 2008 / 1998"
+  },
+  {
+   "value": 8.1,
+   "what": "difference Democratic Republic of Congo: 1998 vs 2013"
+  },
+  {
+   "value": 0.859862,
+   "what": "ratio Democratic Republic of Congo: 1998 / 2013"
+  },
+  {
+   "value": 1.162978,
+   "what": "ratio Democratic Republic of Congo: 2013 / 1998"
+  },
+  {
+   "value": 10.2,
+   "what": "difference Democratic Republic of Congo: 1998 vs 2018"
+  },
+  {
+   "value": 0.829716,
+   "what": "ratio Democratic Republic of Congo: 1998 / 2018"
+  },
+  {
+   "value": 1.205231,
+   "what": "ratio Democratic Republic of Congo: 2018 / 1998"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Democratic Republic of Congo: 2003 vs 2008"
+  },
+  {
+   "value": 0.956679,
+   "what": "ratio Democratic Republic of Congo: 2003 / 2008"
+  },
+  {
+   "value": 1.045283,
+   "what": "ratio Democratic Republic of Congo: 2008 / 2003"
+  },
+  {
+   "value": 4.8,
+   "what": "difference Democratic Republic of Congo: 2003 vs 2013"
+  },
+  {
+   "value": 0.916955,
+   "what": "ratio Democratic Republic of Congo: 2003 / 2013"
+  },
+  {
+   "value": 1.090566,
+   "what": "ratio Democratic Republic of Congo: 2013 / 2003"
+  },
+  {
+   "value": 6.9,
+   "what": "difference Democratic Republic of Congo: 2003 vs 2018"
+  },
+  {
+   "value": 0.884808,
+   "what": "ratio Democratic Republic of Congo: 2003 / 2018"
+  },
+  {
+   "value": 1.130189,
+   "what": "ratio Democratic Republic of Congo: 2018 / 2003"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Democratic Republic of Congo: 2008 vs 2013"
+  },
+  {
+   "value": 0.958478,
+   "what": "ratio Democratic Republic of Congo: 2008 / 2013"
+  },
+  {
+   "value": 1.043321,
+   "what": "ratio Democratic Republic of Congo: 2013 / 2008"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Democratic Republic of Congo: 2008 vs 2018"
+  },
+  {
+   "value": 0.924875,
+   "what": "ratio Democratic Republic of Congo: 2008 / 2018"
+  },
+  {
+   "value": 1.081227,
+   "what": "ratio Democratic Republic of Congo: 2018 / 2008"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Democratic Republic of Congo: 2013 vs 2018"
+  },
+  {
+   "value": 0.964942,
+   "what": "ratio Democratic Republic of Congo: 2013 / 2018"
+  },
+  {
+   "value": 1.036332,
+   "what": "ratio Democratic Republic of Congo: 2018 / 2013"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Kyrgyzstan: 1963 vs 1968"
+  },
+  {
+   "value": 0.972222,
+   "what": "ratio Kyrgyzstan: 1963 / 1968"
+  },
+  {
+   "value": 1.028571,
+   "what": "ratio Kyrgyzstan: 1968 / 1963"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Kyrgyzstan: 1963 vs 1973"
+  },
+  {
+   "value": 0.945946,
+   "what": "ratio Kyrgyzstan: 1963 / 1973"
+  },
+  {
+   "value": 1.057143,
+   "what": "ratio Kyrgyzstan: 1973 / 1963"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Kyrgyzstan: 1963 vs 1978"
+  },
+  {
+   "value": 0.92257,
+   "what": "ratio Kyrgyzstan: 1963 / 1978"
+  },
+  {
+   "value": 1.083929,
+   "what": "ratio Kyrgyzstan: 1978 / 1963"
+  },
+  {
+   "value": 6.3,
+   "what": "difference Kyrgyzstan: 1963 vs 1983"
+  },
+  {
+   "value": 0.898876,
+   "what": "ratio Kyrgyzstan: 1963 / 1983"
+  },
+  {
+   "value": 1.1125,
+   "what": "ratio Kyrgyzstan: 1983 / 1963"
+  },
+  {
+   "value": 9.3,
+   "what": "difference Kyrgyzstan: 1963 vs 1988"
+  },
+  {
+   "value": 0.85758,
+   "what": "ratio Kyrgyzstan: 1963 / 1988"
+  },
+  {
+   "value": 1.166071,
+   "what": "ratio Kyrgyzstan: 1988 / 1963"
+  },
+  {
+   "value": 7.6,
+   "what": "difference Kyrgyzstan: 1963 vs 1993"
+  },
+  {
+   "value": 0.880503,
+   "what": "ratio Kyrgyzstan: 1963 / 1993"
+  },
+  {
+   "value": 1.135714,
+   "what": "ratio Kyrgyzstan: 1993 / 1963"
+  },
+  {
+   "value": 8.6,
+   "what": "difference Kyrgyzstan: 1963 vs 1998"
+  },
+  {
+   "value": 0.866873,
+   "what": "ratio Kyrgyzstan: 1963 / 1998"
+  },
+  {
+   "value": 1.153571,
+   "what": "ratio Kyrgyzstan: 1998 / 1963"
+  },
+  {
+   "value": 9.4,
+   "what": "difference Kyrgyzstan: 1963 vs 2003"
+  },
+  {
+   "value": 0.856269,
+   "what": "ratio Kyrgyzstan: 1963 / 2003"
+  },
+  {
+   "value": 1.167857,
+   "what": "ratio Kyrgyzstan: 2003 / 1963"
+  },
+  {
+   "value": 10.6,
+   "what": "difference Kyrgyzstan: 1963 vs 2008"
+  },
+  {
+   "value": 0.840841,
+   "what": "ratio Kyrgyzstan: 1963 / 2008"
+  },
+  {
+   "value": 1.189286,
+   "what": "ratio Kyrgyzstan: 2008 / 1963"
+  },
+  {
+   "value": 12.5,
+   "what": "difference Kyrgyzstan: 1963 vs 2013"
+  },
+  {
+   "value": 0.817518,
+   "what": "ratio Kyrgyzstan: 1963 / 2013"
+  },
+  {
+   "value": 1.223214,
+   "what": "ratio Kyrgyzstan: 2013 / 1963"
+  },
+  {
+   "value": 14.7,
+   "what": "difference Kyrgyzstan: 1963 vs 2018"
+  },
+  {
+   "value": 0.792079,
+   "what": "ratio Kyrgyzstan: 1963 / 2018"
+  },
+  {
+   "value": 1.2625,
+   "what": "ratio Kyrgyzstan: 2018 / 1963"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Kyrgyzstan: 1968 vs 1973"
+  },
+  {
+   "value": 0.972973,
+   "what": "ratio Kyrgyzstan: 1968 / 1973"
+  },
+  {
+   "value": 1.027778,
+   "what": "ratio Kyrgyzstan: 1973 / 1968"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Kyrgyzstan: 1968 vs 1978"
+  },
+  {
+   "value": 0.948929,
+   "what": "ratio Kyrgyzstan: 1968 / 1978"
+  },
+  {
+   "value": 1.053819,
+   "what": "ratio Kyrgyzstan: 1978 / 1968"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Kyrgyzstan: 1968 vs 1983"
+  },
+  {
+   "value": 0.924559,
+   "what": "ratio Kyrgyzstan: 1968 / 1983"
+  },
+  {
+   "value": 1.081597,
+   "what": "ratio Kyrgyzstan: 1983 / 1968"
+  },
+  {
+   "value": 7.7,
+   "what": "difference Kyrgyzstan: 1968 vs 1988"
+  },
+  {
+   "value": 0.882083,
+   "what": "ratio Kyrgyzstan: 1968 / 1988"
+  },
+  {
+   "value": 1.133681,
+   "what": "ratio Kyrgyzstan: 1988 / 1968"
+  },
+  {
+   "value": 6.0,
+   "what": "difference Kyrgyzstan: 1968 vs 1993"
+  },
+  {
+   "value": 0.90566,
+   "what": "ratio Kyrgyzstan: 1968 / 1993"
+  },
+  {
+   "value": 1.104167,
+   "what": "ratio Kyrgyzstan: 1993 / 1968"
+  },
+  {
+   "value": 7.0,
+   "what": "difference Kyrgyzstan: 1968 vs 1998"
+  },
+  {
+   "value": 0.891641,
+   "what": "ratio Kyrgyzstan: 1968 / 1998"
+  },
+  {
+   "value": 1.121528,
+   "what": "ratio Kyrgyzstan: 1998 / 1968"
+  },
+  {
+   "value": 7.8,
+   "what": "difference Kyrgyzstan: 1968 vs 2003"
+  },
+  {
+   "value": 0.880734,
+   "what": "ratio Kyrgyzstan: 1968 / 2003"
+  },
+  {
+   "value": 1.135417,
+   "what": "ratio Kyrgyzstan: 2003 / 1968"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Kyrgyzstan: 1968 vs 2008"
+  },
+  {
+   "value": 0.864865,
+   "what": "ratio Kyrgyzstan: 1968 / 2008"
+  },
+  {
+   "value": 1.15625,
+   "what": "ratio Kyrgyzstan: 2008 / 1968"
+  },
+  {
+   "value": 10.9,
+   "what": "difference Kyrgyzstan: 1968 vs 2013"
+  },
+  {
+   "value": 0.840876,
+   "what": "ratio Kyrgyzstan: 1968 / 2013"
+  },
+  {
+   "value": 1.189236,
+   "what": "ratio Kyrgyzstan: 2013 / 1968"
+  },
+  {
+   "value": 13.1,
+   "what": "difference Kyrgyzstan: 1968 vs 2018"
+  },
+  {
+   "value": 0.81471,
+   "what": "ratio Kyrgyzstan: 1968 / 2018"
+  },
+  {
+   "value": 1.227431,
+   "what": "ratio Kyrgyzstan: 2018 / 1968"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Kyrgyzstan: 1973 vs 1978"
+  },
+  {
+   "value": 0.975288,
+   "what": "ratio Kyrgyzstan: 1973 / 1978"
+  },
+  {
+   "value": 1.025338,
+   "what": "ratio Kyrgyzstan: 1978 / 1973"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Kyrgyzstan: 1973 vs 1983"
+  },
+  {
+   "value": 0.950241,
+   "what": "ratio Kyrgyzstan: 1973 / 1983"
+  },
+  {
+   "value": 1.052365,
+   "what": "ratio Kyrgyzstan: 1983 / 1973"
+  },
+  {
+   "value": 6.1,
+   "what": "difference Kyrgyzstan: 1973 vs 1988"
+  },
+  {
+   "value": 0.906585,
+   "what": "ratio Kyrgyzstan: 1973 / 1988"
+  },
+  {
+   "value": 1.103041,
+   "what": "ratio Kyrgyzstan: 1988 / 1973"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Kyrgyzstan: 1973 vs 1993"
+  },
+  {
+   "value": 0.930818,
+   "what": "ratio Kyrgyzstan: 1973 / 1993"
+  },
+  {
+   "value": 1.074324,
+   "what": "ratio Kyrgyzstan: 1993 / 1973"
+  },
+  {
+   "value": 5.4,
+   "what": "difference Kyrgyzstan: 1973 vs 1998"
+  },
+  {
+   "value": 0.916409,
+   "what": "ratio Kyrgyzstan: 1973 / 1998"
+  },
+  {
+   "value": 1.091216,
+   "what": "ratio Kyrgyzstan: 1998 / 1973"
+  },
+  {
+   "value": 6.2,
+   "what": "difference Kyrgyzstan: 1973 vs 2003"
+  },
+  {
+   "value": 0.905199,
+   "what": "ratio Kyrgyzstan: 1973 / 2003"
+  },
+  {
+   "value": 1.10473,
+   "what": "ratio Kyrgyzstan: 2003 / 1973"
+  },
+  {
+   "value": 7.4,
+   "what": "difference Kyrgyzstan: 1973 vs 2008"
+  },
+  {
+   "value": 0.888889,
+   "what": "ratio Kyrgyzstan: 1973 / 2008"
+  },
+  {
+   "value": 1.125,
+   "what": "ratio Kyrgyzstan: 2008 / 1973"
+  },
+  {
+   "value": 9.3,
+   "what": "difference Kyrgyzstan: 1973 vs 2013"
+  },
+  {
+   "value": 0.864234,
+   "what": "ratio Kyrgyzstan: 1973 / 2013"
+  },
+  {
+   "value": 1.157095,
+   "what": "ratio Kyrgyzstan: 2013 / 1973"
+  },
+  {
+   "value": 11.5,
+   "what": "difference Kyrgyzstan: 1973 vs 2018"
+  },
+  {
+   "value": 0.837341,
+   "what": "ratio Kyrgyzstan: 1973 / 2018"
+  },
+  {
+   "value": 1.194257,
+   "what": "ratio Kyrgyzstan: 2018 / 1973"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Kyrgyzstan: 1978 vs 1983"
+  },
+  {
+   "value": 0.974318,
+   "what": "ratio Kyrgyzstan: 1978 / 1983"
+  },
+  {
+   "value": 1.026359,
+   "what": "ratio Kyrgyzstan: 1983 / 1978"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Kyrgyzstan: 1978 vs 1988"
+  },
+  {
+   "value": 0.929556,
+   "what": "ratio Kyrgyzstan: 1978 / 1988"
+  },
+  {
+   "value": 1.075783,
+   "what": "ratio Kyrgyzstan: 1988 / 1978"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Kyrgyzstan: 1978 vs 1993"
+  },
+  {
+   "value": 0.954403,
+   "what": "ratio Kyrgyzstan: 1978 / 1993"
+  },
+  {
+   "value": 1.047776,
+   "what": "ratio Kyrgyzstan: 1993 / 1978"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Kyrgyzstan: 1978 vs 1998"
+  },
+  {
+   "value": 0.939628,
+   "what": "ratio Kyrgyzstan: 1978 / 1998"
+  },
+  {
+   "value": 1.06425,
+   "what": "ratio Kyrgyzstan: 1998 / 1978"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Kyrgyzstan: 1978 vs 2003"
+  },
+  {
+   "value": 0.928135,
+   "what": "ratio Kyrgyzstan: 1978 / 2003"
+  },
+  {
+   "value": 1.07743,
+   "what": "ratio Kyrgyzstan: 2003 / 1978"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Kyrgyzstan: 1978 vs 2008"
+  },
+  {
+   "value": 0.911411,
+   "what": "ratio Kyrgyzstan: 1978 / 2008"
+  },
+  {
+   "value": 1.097199,
+   "what": "ratio Kyrgyzstan: 2008 / 1978"
+  },
+  {
+   "value": 7.8,
+   "what": "difference Kyrgyzstan: 1978 vs 2013"
+  },
+  {
+   "value": 0.886131,
+   "what": "ratio Kyrgyzstan: 1978 / 2013"
+  },
+  {
+   "value": 1.128501,
+   "what": "ratio Kyrgyzstan: 2013 / 1978"
+  },
+  {
+   "value": 10.0,
+   "what": "difference Kyrgyzstan: 1978 vs 2018"
+  },
+  {
+   "value": 0.858557,
+   "what": "ratio Kyrgyzstan: 1978 / 2018"
+  },
+  {
+   "value": 1.164745,
+   "what": "ratio Kyrgyzstan: 2018 / 1978"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Kyrgyzstan: 1983 vs 1988"
+  },
+  {
+   "value": 0.954058,
+   "what": "ratio Kyrgyzstan: 1983 / 1988"
+  },
+  {
+   "value": 1.048154,
+   "what": "ratio Kyrgyzstan: 1988 / 1983"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Kyrgyzstan: 1983 vs 1993"
+  },
+  {
+   "value": 0.97956,
+   "what": "ratio Kyrgyzstan: 1983 / 1993"
+  },
+  {
+   "value": 1.020867,
+   "what": "ratio Kyrgyzstan: 1993 / 1983"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Kyrgyzstan: 1983 vs 1998"
+  },
+  {
+   "value": 0.964396,
+   "what": "ratio Kyrgyzstan: 1983 / 1998"
+  },
+  {
+   "value": 1.036918,
+   "what": "ratio Kyrgyzstan: 1998 / 1983"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Kyrgyzstan: 1983 vs 2003"
+  },
+  {
+   "value": 0.952599,
+   "what": "ratio Kyrgyzstan: 1983 / 2003"
+  },
+  {
+   "value": 1.049759,
+   "what": "ratio Kyrgyzstan: 2003 / 1983"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Kyrgyzstan: 1983 vs 2008"
+  },
+  {
+   "value": 0.935435,
+   "what": "ratio Kyrgyzstan: 1983 / 2008"
+  },
+  {
+   "value": 1.069021,
+   "what": "ratio Kyrgyzstan: 2008 / 1983"
+  },
+  {
+   "value": 6.2,
+   "what": "difference Kyrgyzstan: 1983 vs 2013"
+  },
+  {
+   "value": 0.909489,
+   "what": "ratio Kyrgyzstan: 1983 / 2013"
+  },
+  {
+   "value": 1.099518,
+   "what": "ratio Kyrgyzstan: 2013 / 1983"
+  },
+  {
+   "value": 8.4,
+   "what": "difference Kyrgyzstan: 1983 vs 2018"
+  },
+  {
+   "value": 0.881188,
+   "what": "ratio Kyrgyzstan: 1983 / 2018"
+  },
+  {
+   "value": 1.134831,
+   "what": "ratio Kyrgyzstan: 2018 / 1983"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Kyrgyzstan: 1988 vs 1993"
+  },
+  {
+   "value": 1.02673,
+   "what": "ratio Kyrgyzstan: 1988 / 1993"
+  },
+  {
+   "value": 0.973966,
+   "what": "ratio Kyrgyzstan: 1993 / 1988"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Kyrgyzstan: 1988 vs 1998"
+  },
+  {
+   "value": 1.010836,
+   "what": "ratio Kyrgyzstan: 1988 / 1998"
+  },
+  {
+   "value": 0.98928,
+   "what": "ratio Kyrgyzstan: 1998 / 1988"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Kyrgyzstan: 1988 vs 2003"
+  },
+  {
+   "value": 0.998471,
+   "what": "ratio Kyrgyzstan: 1988 / 2003"
+  },
+  {
+   "value": 1.001531,
+   "what": "ratio Kyrgyzstan: 2003 / 1988"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Kyrgyzstan: 1988 vs 2008"
+  },
+  {
+   "value": 0.98048,
+   "what": "ratio Kyrgyzstan: 1988 / 2008"
+  },
+  {
+   "value": 1.019908,
+   "what": "ratio Kyrgyzstan: 2008 / 1988"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Kyrgyzstan: 1988 vs 2013"
+  },
+  {
+   "value": 0.953285,
+   "what": "ratio Kyrgyzstan: 1988 / 2013"
+  },
+  {
+   "value": 1.049005,
+   "what": "ratio Kyrgyzstan: 2013 / 1988"
+  },
+  {
+   "value": 5.4,
+   "what": "difference Kyrgyzstan: 1988 vs 2018"
+  },
+  {
+   "value": 0.923621,
+   "what": "ratio Kyrgyzstan: 1988 / 2018"
+  },
+  {
+   "value": 1.082695,
+   "what": "ratio Kyrgyzstan: 2018 / 1988"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Kyrgyzstan: 1993 vs 1998"
+  },
+  {
+   "value": 0.98452,
+   "what": "ratio Kyrgyzstan: 1993 / 1998"
+  },
+  {
+   "value": 1.015723,
+   "what": "ratio Kyrgyzstan: 1998 / 1993"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Kyrgyzstan: 1993 vs 2003"
+  },
+  {
+   "value": 0.972477,
+   "what": "ratio Kyrgyzstan: 1993 / 2003"
+  },
+  {
+   "value": 1.028302,
+   "what": "ratio Kyrgyzstan: 2003 / 1993"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Kyrgyzstan: 1993 vs 2008"
+  },
+  {
+   "value": 0.954955,
+   "what": "ratio Kyrgyzstan: 1993 / 2008"
+  },
+  {
+   "value": 1.04717,
+   "what": "ratio Kyrgyzstan: 2008 / 1993"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Kyrgyzstan: 1993 vs 2013"
+  },
+  {
+   "value": 0.928467,
+   "what": "ratio Kyrgyzstan: 1993 / 2013"
+  },
+  {
+   "value": 1.077044,
+   "what": "ratio Kyrgyzstan: 2013 / 1993"
+  },
+  {
+   "value": 7.1,
+   "what": "difference Kyrgyzstan: 1993 vs 2018"
+  },
+  {
+   "value": 0.899576,
+   "what": "ratio Kyrgyzstan: 1993 / 2018"
+  },
+  {
+   "value": 1.111635,
+   "what": "ratio Kyrgyzstan: 2018 / 1993"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Kyrgyzstan: 1998 vs 2003"
+  },
+  {
+   "value": 0.987768,
+   "what": "ratio Kyrgyzstan: 1998 / 2003"
+  },
+  {
+   "value": 1.012384,
+   "what": "ratio Kyrgyzstan: 2003 / 1998"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Kyrgyzstan: 1998 vs 2008"
+  },
+  {
+   "value": 0.96997,
+   "what": "ratio Kyrgyzstan: 1998 / 2008"
+  },
+  {
+   "value": 1.03096,
+   "what": "ratio Kyrgyzstan: 2008 / 1998"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Kyrgyzstan: 1998 vs 2013"
+  },
+  {
+   "value": 0.943066,
+   "what": "ratio Kyrgyzstan: 1998 / 2013"
+  },
+  {
+   "value": 1.060372,
+   "what": "ratio Kyrgyzstan: 2013 / 1998"
+  },
+  {
+   "value": 6.1,
+   "what": "difference Kyrgyzstan: 1998 vs 2018"
+  },
+  {
+   "value": 0.91372,
+   "what": "ratio Kyrgyzstan: 1998 / 2018"
+  },
+  {
+   "value": 1.094427,
+   "what": "ratio Kyrgyzstan: 2018 / 1998"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Kyrgyzstan: 2003 vs 2008"
+  },
+  {
+   "value": 0.981982,
+   "what": "ratio Kyrgyzstan: 2003 / 2008"
+  },
+  {
+   "value": 1.018349,
+   "what": "ratio Kyrgyzstan: 2008 / 2003"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Kyrgyzstan: 2003 vs 2013"
+  },
+  {
+   "value": 0.954745,
+   "what": "ratio Kyrgyzstan: 2003 / 2013"
+  },
+  {
+   "value": 1.047401,
+   "what": "ratio Kyrgyzstan: 2013 / 2003"
+  },
+  {
+   "value": 5.3,
+   "what": "difference Kyrgyzstan: 2003 vs 2018"
+  },
+  {
+   "value": 0.925035,
+   "what": "ratio Kyrgyzstan: 2003 / 2018"
+  },
+  {
+   "value": 1.08104,
+   "what": "ratio Kyrgyzstan: 2018 / 2003"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Kyrgyzstan: 2008 vs 2013"
+  },
+  {
+   "value": 0.972263,
+   "what": "ratio Kyrgyzstan: 2008 / 2013"
+  },
+  {
+   "value": 1.028529,
+   "what": "ratio Kyrgyzstan: 2013 / 2008"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Kyrgyzstan: 2008 vs 2018"
+  },
+  {
+   "value": 0.942008,
+   "what": "ratio Kyrgyzstan: 2008 / 2018"
+  },
+  {
+   "value": 1.061562,
+   "what": "ratio Kyrgyzstan: 2018 / 2008"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Kyrgyzstan: 2013 vs 2018"
+  },
+  {
+   "value": 0.968883,
+   "what": "ratio Kyrgyzstan: 2013 / 2018"
+  },
+  {
+   "value": 1.032117,
+   "what": "ratio Kyrgyzstan: 2018 / 2013"
+  },
+  {
+   "value": 23.7,
+   "what": "difference at 1963: Cuba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 8.3,
+   "what": "difference at 1963: Cuba vs Kyrgyzstan"
+  },
+  {
+   "value": 15.4,
+   "what": "difference at 1963: Democratic Republic of Congo vs Kyrgyzstan"
+  },
+  {
+   "value": 24.2,
+   "what": "difference at 1968: Cuba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 9.3,
+   "what": "difference at 1968: Cuba vs Kyrgyzstan"
+  },
+  {
+   "value": 14.9,
+   "what": "difference at 1968: Democratic Republic of Congo vs Kyrgyzstan"
+  },
+  {
+   "value": 25.2,
+   "what": "difference at 1973: Cuba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 10.1,
+   "what": "difference at 1973: Cuba vs Kyrgyzstan"
+  },
+  {
+   "value": 15.1,
+   "what": "difference at 1973: Democratic Republic of Congo vs Kyrgyzstan"
+  },
+  {
+   "value": 27.3,
+   "what": "difference at 1978: Cuba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 11.2,
+   "what": "difference at 1978: Cuba vs Kyrgyzstan"
+  },
+  {
+   "value": 16.1,
+   "what": "difference at 1978: Democratic Republic of Congo vs Kyrgyzstan"
+  },
+  {
+   "value": 27.4,
+   "what": "difference at 1983: Cuba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 11.3,
+   "what": "difference at 1983: Cuba vs Kyrgyzstan"
+  },
+  {
+   "value": 16.1,
+   "what": "difference at 1983: Democratic Republic of Congo vs Kyrgyzstan"
+  },
+  {
+   "value": 25.9,
+   "what": "difference at 1988: Cuba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 8.4,
+   "what": "difference at 1988: Cuba vs Kyrgyzstan"
+  },
+  {
+   "value": 17.5,
+   "what": "difference at 1988: Democratic Republic of Congo vs Kyrgyzstan"
+  },
+  {
+   "value": 24.3,
+   "what": "difference at 1993: Cuba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 10.3,
+   "what": "difference at 1993: Cuba vs Kyrgyzstan"
+  },
+  {
+   "value": 14.0,
+   "what": "difference at 1993: Democratic Republic of Congo vs Kyrgyzstan"
+  },
+  {
+   "value": 25.7,
+   "what": "difference at 1998: Cuba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 10.8,
+   "what": "difference at 1998: Cuba vs Kyrgyzstan"
+  },
+  {
+   "value": 14.9,
+   "what": "difference at 1998: Democratic Republic of Congo vs Kyrgyzstan"
+  },
+  {
+   "value": 24.4,
+   "what": "difference at 2003: Cuba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 12.0,
+   "what": "difference at 2003: Cuba vs Kyrgyzstan"
+  },
+  {
+   "value": 12.4,
+   "what": "difference at 2003: Democratic Republic of Congo vs Kyrgyzstan"
+  },
+  {
+   "value": 22.2,
+   "what": "difference at 2008: Cuba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 11.0,
+   "what": "difference at 2008: Cuba vs Kyrgyzstan"
+  },
+  {
+   "value": 11.2,
+   "what": "difference at 2008: Democratic Republic of Congo vs Kyrgyzstan"
+  },
+  {
+   "value": 20.2,
+   "what": "difference at 2013: Cuba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 9.5,
+   "what": "difference at 2013: Cuba vs Kyrgyzstan"
+  },
+  {
+   "value": 10.7,
+   "what": "difference at 2013: Democratic Republic of Congo vs Kyrgyzstan"
+  },
+  {
+   "value": 17.5,
+   "what": "difference at 2018: Cuba vs Democratic Republic of Congo"
+  },
+  {
+   "value": 6.7,
+   "what": "difference at 2018: Cuba vs Kyrgyzstan"
+  },
+  {
+   "value": 10.8,
+   "what": "difference at 2018: Democratic Republic of Congo vs Kyrgyzstan"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1963",
+   "1968",
+   "1973",
+   "1978",
+   "1983",
+   "1988",
+   "1993",
+   "1998",
+   "2003",
+   "2008",
+   "2013",
+   "2018"
+  ],
+  "series": [
+   "Cuba",
+   "Democratic Republic of Congo",
+   "Kyrgyzstan"
+  ]
+ }
+}

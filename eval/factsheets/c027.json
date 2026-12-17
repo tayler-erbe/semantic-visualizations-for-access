@@ -1,0 +1,1461 @@
+{
+ "id": "c027",
+ "type": "area",
+ "complexity": "1",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Life expectancy at birth, Nigeria, 1960-1970",
+ "x_label": "Year",
+ "y_label": "Life expectancy at birth (years)",
+ "values": [
+  {
+   "x": "1960",
+   "series": "Nigeria",
+   "value": 37.2
+  },
+  {
+   "x": "1961",
+   "series": "Nigeria",
+   "value": 37.4
+  },
+  {
+   "x": "1962",
+   "series": "Nigeria",
+   "value": 37.6
+  },
+  {
+   "x": "1963",
+   "series": "Nigeria",
+   "value": 37.8
+  },
+  {
+   "x": "1964",
+   "series": "Nigeria",
+   "value": 38.0
+  },
+  {
+   "x": "1965",
+   "series": "Nigeria",
+   "value": 38.2
+  },
+  {
+   "x": "1966",
+   "series": "Nigeria",
+   "value": 38.4
+  },
+  {
+   "x": "1967",
+   "series": "Nigeria",
+   "value": 37.5
+  },
+  {
+   "x": "1968",
+   "series": "Nigeria",
+   "value": 38.6
+  },
+  {
+   "x": "1969",
+   "series": "Nigeria",
+   "value": 38.9
+  },
+  {
+   "x": "1970",
+   "series": "Nigeria",
+   "value": 40.0
+  }
+ ],
+ "series": {
+  "Nigeria": {
+   "first": {
+    "at": "1960",
+    "value": 37.2
+   },
+   "last": {
+    "at": "1970",
+    "value": 40.0
+   },
+   "change": 2.799999999999997,
+   "direction": "up",
+   "pct_change": 7.526881720430099,
+   "max": {
+    "at": "1970",
+    "value": 40.0
+   },
+   "min": {
+    "at": "1960",
+    "value": 37.2
+   },
+   "mean": 38.14545454545455,
+   "largest_step": {
+    "from": "1967",
+    "to": "1968",
+    "change": 1.1000000000000014
+   },
+   "steps": [
+    {
+     "from": "1960",
+     "to": "1961",
+     "change": 0.19999999999999574,
+     "direction": "up"
+    },
+    {
+     "from": "1961",
+     "to": "1962",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    },
+    {
+     "from": "1962",
+     "to": "1963",
+     "change": 0.19999999999999574,
+     "direction": "up"
+    },
+    {
+     "from": "1963",
+     "to": "1964",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    },
+    {
+     "from": "1964",
+     "to": "1965",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    },
+    {
+     "from": "1965",
+     "to": "1966",
+     "change": 0.19999999999999574,
+     "direction": "up"
+    },
+    {
+     "from": "1966",
+     "to": "1967",
+     "change": -0.8999999999999986,
+     "direction": "down"
+    },
+    {
+     "from": "1967",
+     "to": "1968",
+     "change": 1.1000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "1968",
+     "to": "1969",
+     "change": 0.29999999999999716,
+     "direction": "up"
+    },
+    {
+     "from": "1969",
+     "to": "1970",
+     "change": 1.1000000000000014,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1960": {
+   "max": {
+    "series": "Nigeria",
+    "value": 37.2
+   },
+   "min": {
+    "series": "Nigeria",
+    "value": 37.2
+   }
+  },
+  "1961": {
+   "max": {
+    "series": "Nigeria",
+    "value": 37.4
+   },
+   "min": {
+    "series": "Nigeria",
+    "value": 37.4
+   }
+  },
+  "1962": {
+   "max": {
+    "series": "Nigeria",
+    "value": 37.6
+   },
+   "min": {
+    "series": "Nigeria",
+    "value": 37.6
+   }
+  },
+  "1963": {
+   "max": {
+    "series": "Nigeria",
+    "value": 37.8
+   },
+   "min": {
+    "series": "Nigeria",
+    "value": 37.8
+   }
+  },
+  "1964": {
+   "max": {
+    "series": "Nigeria",
+    "value": 38.0
+   },
+   "min": {
+    "series": "Nigeria",
+    "value": 38.0
+   }
+  },
+  "1965": {
+   "max": {
+    "series": "Nigeria",
+    "value": 38.2
+   },
+   "min": {
+    "series": "Nigeria",
+    "value": 38.2
+   }
+  },
+  "1966": {
+   "max": {
+    "series": "Nigeria",
+    "value": 38.4
+   },
+   "min": {
+    "series": "Nigeria",
+    "value": 38.4
+   }
+  },
+  "1967": {
+   "max": {
+    "series": "Nigeria",
+    "value": 37.5
+   },
+   "min": {
+    "series": "Nigeria",
+    "value": 37.5
+   }
+  },
+  "1968": {
+   "max": {
+    "series": "Nigeria",
+    "value": 38.6
+   },
+   "min": {
+    "series": "Nigeria",
+    "value": 38.6
+   }
+  },
+  "1969": {
+   "max": {
+    "series": "Nigeria",
+    "value": 38.9
+   },
+   "min": {
+    "series": "Nigeria",
+    "value": 38.9
+   }
+  },
+  "1970": {
+   "max": {
+    "series": "Nigeria",
+    "value": 40.0
+   },
+   "min": {
+    "series": "Nigeria",
+    "value": 40.0
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1970",
+   "series": "Nigeria",
+   "value": 40.0
+  },
+  "min": {
+   "x": "1960",
+   "series": "Nigeria",
+   "value": 37.2
+  }
+ },
+ "numbers": [
+  {
+   "value": 37.2,
+   "what": "value Nigeria at 1960"
+  },
+  {
+   "value": 37.4,
+   "what": "value Nigeria at 1961"
+  },
+  {
+   "value": 37.6,
+   "what": "value Nigeria at 1962"
+  },
+  {
+   "value": 37.8,
+   "what": "value Nigeria at 1963"
+  },
+  {
+   "value": 38.0,
+   "what": "value Nigeria at 1964"
+  },
+  {
+   "value": 38.2,
+   "what": "value Nigeria at 1965"
+  },
+  {
+   "value": 38.4,
+   "what": "value Nigeria at 1966"
+  },
+  {
+   "value": 37.5,
+   "what": "value Nigeria at 1967"
+  },
+  {
+   "value": 38.6,
+   "what": "value Nigeria at 1968"
+  },
+  {
+   "value": 38.9,
+   "what": "value Nigeria at 1969"
+  },
+  {
+   "value": 40.0,
+   "what": "value Nigeria at 1970"
+  },
+  {
+   "value": 2.8,
+   "what": "change Nigeria 1960 to 1970"
+  },
+  {
+   "value": 38.145455,
+   "what": "mean Nigeria"
+  },
+  {
+   "value": 7.526882,
+   "what": "percent change Nigeria"
+  },
+  {
+   "value": 0.2,
+   "what": "change Nigeria 1960 to 1961"
+  },
+  {
+   "value": 0.537634,
+   "what": "percent change Nigeria 1960 to 1961"
+  },
+  {
+   "value": 0.4,
+   "what": "change Nigeria 1960 to 1962"
+  },
+  {
+   "value": 1.075269,
+   "what": "percent change Nigeria 1960 to 1962"
+  },
+  {
+   "value": 0.6,
+   "what": "change Nigeria 1960 to 1963"
+  },
+  {
+   "value": 1.612903,
+   "what": "percent change Nigeria 1960 to 1963"
+  },
+  {
+   "value": 0.8,
+   "what": "change Nigeria 1960 to 1964"
+  },
+  {
+   "value": 2.150538,
+   "what": "percent change Nigeria 1960 to 1964"
+  },
+  {
+   "value": 1.0,
+   "what": "change Nigeria 1960 to 1965"
+  },
+  {
+   "value": 2.688172,
+   "what": "percent change Nigeria 1960 to 1965"
+  },
+  {
+   "value": 1.2,
+   "what": "change Nigeria 1960 to 1966"
+  },
+  {
+   "value": 3.225806,
+   "what": "percent change Nigeria 1960 to 1966"
+  },
+  {
+   "value": 0.3,
+   "what": "change Nigeria 1960 to 1967"
+  },
+  {
+   "value": 0.806452,
+   "what": "percent change Nigeria 1960 to 1967"
+  },
+  {
+   "value": 1.4,
+   "what": "change Nigeria 1960 to 1968"
+  },
+  {
+   "value": 3.763441,
+   "what": "percent change Nigeria 1960 to 1968"
+  },
+  {
+   "value": 1.7,
+   "what": "change Nigeria 1960 to 1969"
+  },
+  {
+   "value": 4.569892,
+   "what": "percent change Nigeria 1960 to 1969"
+  },
+  {
+   "value": 2.8,
+   "what": "change Nigeria 1960 to 1970"
+  },
+  {
+   "value": 7.526882,
+   "what": "percent change Nigeria 1960 to 1970"
+  },
+  {
+   "value": 0.2,
+   "what": "change Nigeria 1961 to 1962"
+  },
+  {
+   "value": 0.534759,
+   "what": "percent change Nigeria 1961 to 1962"
+  },
+  {
+   "value": 0.4,
+   "what": "change Nigeria 1961 to 1963"
+  },
+  {
+   "value": 1.069519,
+   "what": "percent change Nigeria 1961 to 1963"
+  },
+  {
+   "value": 0.6,
+   "what": "change Nigeria 1961 to 1964"
+  },
+  {
+   "value": 1.604278,
+   "what": "percent change Nigeria 1961 to 1964"
+  },
+  {
+   "value": 0.8,
+   "what": "change Nigeria 1961 to 1965"
+  },
+  {
+   "value": 2.139037,
+   "what": "percent change Nigeria 1961 to 1965"
+  },
+  {
+   "value": 1.0,
+   "what": "change Nigeria 1961 to 1966"
+  },
+  {
+   "value": 2.673797,
+   "what": "percent change Nigeria 1961 to 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "change Nigeria 1961 to 1967"
+  },
+  {
+   "value": 0.26738,
+   "what": "percent change Nigeria 1961 to 1967"
+  },
+  {
+   "value": 1.2,
+   "what": "change Nigeria 1961 to 1968"
+  },
+  {
+   "value": 3.208556,
+   "what": "percent change Nigeria 1961 to 1968"
+  },
+  {
+   "value": 1.5,
+   "what": "change Nigeria 1961 to 1969"
+  },
+  {
+   "value": 4.010695,
+   "what": "percent change Nigeria 1961 to 1969"
+  },
+  {
+   "value": 2.6,
+   "what": "change Nigeria 1961 to 1970"
+  },
+  {
+   "value": 6.951872,
+   "what": "percent change Nigeria 1961 to 1970"
+  },
+  {
+   "value": 0.2,
+   "what": "change Nigeria 1962 to 1963"
+  },
+  {
+   "value": 0.531915,
+   "what": "percent change Nigeria 1962 to 1963"
+  },
+  {
+   "value": 0.4,
+   "what": "change Nigeria 1962 to 1964"
+  },
+  {
+   "value": 1.06383,
+   "what": "percent change Nigeria 1962 to 1964"
+  },
+  {
+   "value": 0.6,
+   "what": "change Nigeria 1962 to 1965"
+  },
+  {
+   "value": 1.595745,
+   "what": "percent change Nigeria 1962 to 1965"
+  },
+  {
+   "value": 0.8,
+   "what": "change Nigeria 1962 to 1966"
+  },
+  {
+   "value": 2.12766,
+   "what": "percent change Nigeria 1962 to 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "change Nigeria 1962 to 1967"
+  },
+  {
+   "value": 0.265957,
+   "what": "percent change Nigeria 1962 to 1967"
+  },
+  {
+   "value": 1.0,
+   "what": "change Nigeria 1962 to 1968"
+  },
+  {
+   "value": 2.659574,
+   "what": "percent change Nigeria 1962 to 1968"
+  },
+  {
+   "value": 1.3,
+   "what": "change Nigeria 1962 to 1969"
+  },
+  {
+   "value": 3.457447,
+   "what": "percent change Nigeria 1962 to 1969"
+  },
+  {
+   "value": 2.4,
+   "what": "change Nigeria 1962 to 1970"
+  },
+  {
+   "value": 6.382979,
+   "what": "percent change Nigeria 1962 to 1970"
+  },
+  {
+   "value": 0.2,
+   "what": "change Nigeria 1963 to 1964"
+  },
+  {
+   "value": 0.529101,
+   "what": "percent change Nigeria 1963 to 1964"
+  },
+  {
+   "value": 0.4,
+   "what": "change Nigeria 1963 to 1965"
+  },
+  {
+   "value": 1.058201,
+   "what": "percent change Nigeria 1963 to 1965"
+  },
+  {
+   "value": 0.6,
+   "what": "change Nigeria 1963 to 1966"
+  },
+  {
+   "value": 1.587302,
+   "what": "percent change Nigeria 1963 to 1966"
+  },
+  {
+   "value": 0.3,
+   "what": "change Nigeria 1963 to 1967"
+  },
+  {
+   "value": 0.793651,
+   "what": "percent change Nigeria 1963 to 1967"
+  },
+  {
+   "value": 0.8,
+   "what": "change Nigeria 1963 to 1968"
+  },
+  {
+   "value": 2.116402,
+   "what": "percent change Nigeria 1963 to 1968"
+  },
+  {
+   "value": 1.1,
+   "what": "change Nigeria 1963 to 1969"
+  },
+  {
+   "value": 2.910053,
+   "what": "percent change Nigeria 1963 to 1969"
+  },
+  {
+   "value": 2.2,
+   "what": "change Nigeria 1963 to 1970"
+  },
+  {
+   "value": 5.820106,
+   "what": "percent change Nigeria 1963 to 1970"
+  },
+  {
+   "value": 0.2,
+   "what": "change Nigeria 1964 to 1965"
+  },
+  {
+   "value": 0.526316,
+   "what": "percent change Nigeria 1964 to 1965"
+  },
+  {
+   "value": 0.4,
+   "what": "change Nigeria 1964 to 1966"
+  },
+  {
+   "value": 1.052632,
+   "what": "percent change Nigeria 1964 to 1966"
+  },
+  {
+   "value": 0.5,
+   "what": "change Nigeria 1964 to 1967"
+  },
+  {
+   "value": 1.315789,
+   "what": "percent change Nigeria 1964 to 1967"
+  },
+  {
+   "value": 0.6,
+   "what": "change Nigeria 1964 to 1968"
+  },
+  {
+   "value": 1.578947,
+   "what": "percent change Nigeria 1964 to 1968"
+  },
+  {
+   "value": 0.9,
+   "what": "change Nigeria 1964 to 1969"
+  },
+  {
+   "value": 2.368421,
+   "what": "percent change Nigeria 1964 to 1969"
+  },
+  {
+   "value": 2.0,
+   "what": "change Nigeria 1964 to 1970"
+  },
+  {
+   "value": 5.263158,
+   "what": "percent change Nigeria 1964 to 1970"
+  },
+  {
+   "value": 0.2,
+   "what": "change Nigeria 1965 to 1966"
+  },
+  {
+   "value": 0.52356,
+   "what": "percent change Nigeria 1965 to 1966"
+  },
+  {
+   "value": 0.7,
+   "what": "change Nigeria 1965 to 1967"
+  },
+  {
+   "value": 1.832461,
+   "what": "percent change Nigeria 1965 to 1967"
+  },
+  {
+   "value": 0.4,
+   "what": "change Nigeria 1965 to 1968"
+  },
+  {
+   "value": 1.04712,
+   "what": "percent change Nigeria 1965 to 1968"
+  },
+  {
+   "value": 0.7,
+   "what": "change Nigeria 1965 to 1969"
+  },
+  {
+   "value": 1.832461,
+   "what": "percent change Nigeria 1965 to 1969"
+  },
+  {
+   "value": 1.8,
+   "what": "change Nigeria 1965 to 1970"
+  },
+  {
+   "value": 4.712042,
+   "what": "percent change Nigeria 1965 to 1970"
+  },
+  {
+   "value": 0.9,
+   "what": "change Nigeria 1966 to 1967"
+  },
+  {
+   "value": 2.34375,
+   "what": "percent change Nigeria 1966 to 1967"
+  },
+  {
+   "value": 0.2,
+   "what": "change Nigeria 1966 to 1968"
+  },
+  {
+   "value": 0.520833,
+   "what": "percent change Nigeria 1966 to 1968"
+  },
+  {
+   "value": 0.5,
+   "what": "change Nigeria 1966 to 1969"
+  },
+  {
+   "value": 1.302083,
+   "what": "percent change Nigeria 1966 to 1969"
+  },
+  {
+   "value": 1.6,
+   "what": "change Nigeria 1966 to 1970"
+  },
+  {
+   "value": 4.166667,
+   "what": "percent change Nigeria 1966 to 1970"
+  },
+  {
+   "value": 1.1,
+   "what": "change Nigeria 1967 to 1968"
+  },
+  {
+   "value": 2.933333,
+   "what": "percent change Nigeria 1967 to 1968"
+  },
+  {
+   "value": 1.4,
+   "what": "change Nigeria 1967 to 1969"
+  },
+  {
+   "value": 3.733333,
+   "what": "percent change Nigeria 1967 to 1969"
+  },
+  {
+   "value": 2.5,
+   "what": "change Nigeria 1967 to 1970"
+  },
+  {
+   "value": 6.666667,
+   "what": "percent change Nigeria 1967 to 1970"
+  },
+  {
+   "value": 0.3,
+   "what": "change Nigeria 1968 to 1969"
+  },
+  {
+   "value": 0.777202,
+   "what": "percent change Nigeria 1968 to 1969"
+  },
+  {
+   "value": 1.4,
+   "what": "change Nigeria 1968 to 1970"
+  },
+  {
+   "value": 3.626943,
+   "what": "percent change Nigeria 1968 to 1970"
+  },
+  {
+   "value": 1.1,
+   "what": "change Nigeria 1969 to 1970"
+  },
+  {
+   "value": 2.827763,
+   "what": "percent change Nigeria 1969 to 1970"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Nigeria: 1960 vs 1961"
+  },
+  {
+   "value": 0.994652,
+   "what": "ratio Nigeria: 1960 / 1961"
+  },
+  {
+   "value": 1.005376,
+   "what": "ratio Nigeria: 1961 / 1960"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Nigeria: 1960 vs 1962"
+  },
+  {
+   "value": 0.989362,
+   "what": "ratio Nigeria: 1960 / 1962"
+  },
+  {
+   "value": 1.010753,
+   "what": "ratio Nigeria: 1962 / 1960"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Nigeria: 1960 vs 1963"
+  },
+  {
+   "value": 0.984127,
+   "what": "ratio Nigeria: 1960 / 1963"
+  },
+  {
+   "value": 1.016129,
+   "what": "ratio Nigeria: 1963 / 1960"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Nigeria: 1960 vs 1964"
+  },
+  {
+   "value": 0.978947,
+   "what": "ratio Nigeria: 1960 / 1964"
+  },
+  {
+   "value": 1.021505,
+   "what": "ratio Nigeria: 1964 / 1960"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Nigeria: 1960 vs 1965"
+  },
+  {
+   "value": 0.973822,
+   "what": "ratio Nigeria: 1960 / 1965"
+  },
+  {
+   "value": 1.026882,
+   "what": "ratio Nigeria: 1965 / 1960"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Nigeria: 1960 vs 1966"
+  },
+  {
+   "value": 0.96875,
+   "what": "ratio Nigeria: 1960 / 1966"
+  },
+  {
+   "value": 1.032258,
+   "what": "ratio Nigeria: 1966 / 1960"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Nigeria: 1960 vs 1967"
+  },
+  {
+   "value": 0.992,
+   "what": "ratio Nigeria: 1960 / 1967"
+  },
+  {
+   "value": 1.008065,
+   "what": "ratio Nigeria: 1967 / 1960"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Nigeria: 1960 vs 1968"
+  },
+  {
+   "value": 0.963731,
+   "what": "ratio Nigeria: 1960 / 1968"
+  },
+  {
+   "value": 1.037634,
+   "what": "ratio Nigeria: 1968 / 1960"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Nigeria: 1960 vs 1969"
+  },
+  {
+   "value": 0.956298,
+   "what": "ratio Nigeria: 1960 / 1969"
+  },
+  {
+   "value": 1.045699,
+   "what": "ratio Nigeria: 1969 / 1960"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Nigeria: 1960 vs 1970"
+  },
+  {
+   "value": 0.93,
+   "what": "ratio Nigeria: 1960 / 1970"
+  },
+  {
+   "value": 1.075269,
+   "what": "ratio Nigeria: 1970 / 1960"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Nigeria: 1961 vs 1962"
+  },
+  {
+   "value": 0.994681,
+   "what": "ratio Nigeria: 1961 / 1962"
+  },
+  {
+   "value": 1.005348,
+   "what": "ratio Nigeria: 1962 / 1961"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Nigeria: 1961 vs 1963"
+  },
+  {
+   "value": 0.989418,
+   "what": "ratio Nigeria: 1961 / 1963"
+  },
+  {
+   "value": 1.010695,
+   "what": "ratio Nigeria: 1963 / 1961"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Nigeria: 1961 vs 1964"
+  },
+  {
+   "value": 0.984211,
+   "what": "ratio Nigeria: 1961 / 1964"
+  },
+  {
+   "value": 1.016043,
+   "what": "ratio Nigeria: 1964 / 1961"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Nigeria: 1961 vs 1965"
+  },
+  {
+   "value": 0.979058,
+   "what": "ratio Nigeria: 1961 / 1965"
+  },
+  {
+   "value": 1.02139,
+   "what": "ratio Nigeria: 1965 / 1961"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Nigeria: 1961 vs 1966"
+  },
+  {
+   "value": 0.973958,
+   "what": "ratio Nigeria: 1961 / 1966"
+  },
+  {
+   "value": 1.026738,
+   "what": "ratio Nigeria: 1966 / 1961"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Nigeria: 1961 vs 1967"
+  },
+  {
+   "value": 0.997333,
+   "what": "ratio Nigeria: 1961 / 1967"
+  },
+  {
+   "value": 1.002674,
+   "what": "ratio Nigeria: 1967 / 1961"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Nigeria: 1961 vs 1968"
+  },
+  {
+   "value": 0.968912,
+   "what": "ratio Nigeria: 1961 / 1968"
+  },
+  {
+   "value": 1.032086,
+   "what": "ratio Nigeria: 1968 / 1961"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Nigeria: 1961 vs 1969"
+  },
+  {
+   "value": 0.96144,
+   "what": "ratio Nigeria: 1961 / 1969"
+  },
+  {
+   "value": 1.040107,
+   "what": "ratio Nigeria: 1969 / 1961"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Nigeria: 1961 vs 1970"
+  },
+  {
+   "value": 0.935,
+   "what": "ratio Nigeria: 1961 / 1970"
+  },
+  {
+   "value": 1.069519,
+   "what": "ratio Nigeria: 1970 / 1961"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Nigeria: 1962 vs 1963"
+  },
+  {
+   "value": 0.994709,
+   "what": "ratio Nigeria: 1962 / 1963"
+  },
+  {
+   "value": 1.005319,
+   "what": "ratio Nigeria: 1963 / 1962"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Nigeria: 1962 vs 1964"
+  },
+  {
+   "value": 0.989474,
+   "what": "ratio Nigeria: 1962 / 1964"
+  },
+  {
+   "value": 1.010638,
+   "what": "ratio Nigeria: 1964 / 1962"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Nigeria: 1962 vs 1965"
+  },
+  {
+   "value": 0.984293,
+   "what": "ratio Nigeria: 1962 / 1965"
+  },
+  {
+   "value": 1.015957,
+   "what": "ratio Nigeria: 1965 / 1962"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Nigeria: 1962 vs 1966"
+  },
+  {
+   "value": 0.979167,
+   "what": "ratio Nigeria: 1962 / 1966"
+  },
+  {
+   "value": 1.021277,
+   "what": "ratio Nigeria: 1966 / 1962"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Nigeria: 1962 vs 1967"
+  },
+  {
+   "value": 1.002667,
+   "what": "ratio Nigeria: 1962 / 1967"
+  },
+  {
+   "value": 0.99734,
+   "what": "ratio Nigeria: 1967 / 1962"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Nigeria: 1962 vs 1968"
+  },
+  {
+   "value": 0.974093,
+   "what": "ratio Nigeria: 1962 / 1968"
+  },
+  {
+   "value": 1.026596,
+   "what": "ratio Nigeria: 1968 / 1962"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Nigeria: 1962 vs 1969"
+  },
+  {
+   "value": 0.966581,
+   "what": "ratio Nigeria: 1962 / 1969"
+  },
+  {
+   "value": 1.034574,
+   "what": "ratio Nigeria: 1969 / 1962"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Nigeria: 1962 vs 1970"
+  },
+  {
+   "value": 0.94,
+   "what": "ratio Nigeria: 1962 / 1970"
+  },
+  {
+   "value": 1.06383,
+   "what": "ratio Nigeria: 1970 / 1962"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Nigeria: 1963 vs 1964"
+  },
+  {
+   "value": 0.994737,
+   "what": "ratio Nigeria: 1963 / 1964"
+  },
+  {
+   "value": 1.005291,
+   "what": "ratio Nigeria: 1964 / 1963"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Nigeria: 1963 vs 1965"
+  },
+  {
+   "value": 0.989529,
+   "what": "ratio Nigeria: 1963 / 1965"
+  },
+  {
+   "value": 1.010582,
+   "what": "ratio Nigeria: 1965 / 1963"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Nigeria: 1963 vs 1966"
+  },
+  {
+   "value": 0.984375,
+   "what": "ratio Nigeria: 1963 / 1966"
+  },
+  {
+   "value": 1.015873,
+   "what": "ratio Nigeria: 1966 / 1963"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Nigeria: 1963 vs 1967"
+  },
+  {
+   "value": 1.008,
+   "what": "ratio Nigeria: 1963 / 1967"
+  },
+  {
+   "value": 0.992063,
+   "what": "ratio Nigeria: 1967 / 1963"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Nigeria: 1963 vs 1968"
+  },
+  {
+   "value": 0.979275,
+   "what": "ratio Nigeria: 1963 / 1968"
+  },
+  {
+   "value": 1.021164,
+   "what": "ratio Nigeria: 1968 / 1963"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Nigeria: 1963 vs 1969"
+  },
+  {
+   "value": 0.971722,
+   "what": "ratio Nigeria: 1963 / 1969"
+  },
+  {
+   "value": 1.029101,
+   "what": "ratio Nigeria: 1969 / 1963"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Nigeria: 1963 vs 1970"
+  },
+  {
+   "value": 0.945,
+   "what": "ratio Nigeria: 1963 / 1970"
+  },
+  {
+   "value": 1.058201,
+   "what": "ratio Nigeria: 1970 / 1963"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Nigeria: 1964 vs 1965"
+  },
+  {
+   "value": 0.994764,
+   "what": "ratio Nigeria: 1964 / 1965"
+  },
+  {
+   "value": 1.005263,
+   "what": "ratio Nigeria: 1965 / 1964"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Nigeria: 1964 vs 1966"
+  },
+  {
+   "value": 0.989583,
+   "what": "ratio Nigeria: 1964 / 1966"
+  },
+  {
+   "value": 1.010526,
+   "what": "ratio Nigeria: 1966 / 1964"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Nigeria: 1964 vs 1967"
+  },
+  {
+   "value": 1.013333,
+   "what": "ratio Nigeria: 1964 / 1967"
+  },
+  {
+   "value": 0.986842,
+   "what": "ratio Nigeria: 1967 / 1964"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Nigeria: 1964 vs 1968"
+  },
+  {
+   "value": 0.984456,
+   "what": "ratio Nigeria: 1964 / 1968"
+  },
+  {
+   "value": 1.015789,
+   "what": "ratio Nigeria: 1968 / 1964"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Nigeria: 1964 vs 1969"
+  },
+  {
+   "value": 0.976864,
+   "what": "ratio Nigeria: 1964 / 1969"
+  },
+  {
+   "value": 1.023684,
+   "what": "ratio Nigeria: 1969 / 1964"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Nigeria: 1964 vs 1970"
+  },
+  {
+   "value": 0.95,
+   "what": "ratio Nigeria: 1964 / 1970"
+  },
+  {
+   "value": 1.052632,
+   "what": "ratio Nigeria: 1970 / 1964"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Nigeria: 1965 vs 1966"
+  },
+  {
+   "value": 0.994792,
+   "what": "ratio Nigeria: 1965 / 1966"
+  },
+  {
+   "value": 1.005236,
+   "what": "ratio Nigeria: 1966 / 1965"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Nigeria: 1965 vs 1967"
+  },
+  {
+   "value": 1.018667,
+   "what": "ratio Nigeria: 1965 / 1967"
+  },
+  {
+   "value": 0.981675,
+   "what": "ratio Nigeria: 1967 / 1965"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Nigeria: 1965 vs 1968"
+  },
+  {
+   "value": 0.989637,
+   "what": "ratio Nigeria: 1965 / 1968"
+  },
+  {
+   "value": 1.010471,
+   "what": "ratio Nigeria: 1968 / 1965"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Nigeria: 1965 vs 1969"
+  },
+  {
+   "value": 0.982005,
+   "what": "ratio Nigeria: 1965 / 1969"
+  },
+  {
+   "value": 1.018325,
+   "what": "ratio Nigeria: 1969 / 1965"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Nigeria: 1965 vs 1970"
+  },
+  {
+   "value": 0.955,
+   "what": "ratio Nigeria: 1965 / 1970"
+  },
+  {
+   "value": 1.04712,
+   "what": "ratio Nigeria: 1970 / 1965"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Nigeria: 1966 vs 1967"
+  },
+  {
+   "value": 1.024,
+   "what": "ratio Nigeria: 1966 / 1967"
+  },
+  {
+   "value": 0.976562,
+   "what": "ratio Nigeria: 1967 / 1966"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Nigeria: 1966 vs 1968"
+  },
+  {
+   "value": 0.994819,
+   "what": "ratio Nigeria: 1966 / 1968"
+  },
+  {
+   "value": 1.005208,
+   "what": "ratio Nigeria: 1968 / 1966"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Nigeria: 1966 vs 1969"
+  },
+  {
+   "value": 0.987147,
+   "what": "ratio Nigeria: 1966 / 1969"
+  },
+  {
+   "value": 1.013021,
+   "what": "ratio Nigeria: 1969 / 1966"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Nigeria: 1966 vs 1970"
+  },
+  {
+   "value": 0.96,
+   "what": "ratio Nigeria: 1966 / 1970"
+  },
+  {
+   "value": 1.041667,
+   "what": "ratio Nigeria: 1970 / 1966"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Nigeria: 1967 vs 1968"
+  },
+  {
+   "value": 0.971503,
+   "what": "ratio Nigeria: 1967 / 1968"
+  },
+  {
+   "value": 1.029333,
+   "what": "ratio Nigeria: 1968 / 1967"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Nigeria: 1967 vs 1969"
+  },
+  {
+   "value": 0.96401,
+   "what": "ratio Nigeria: 1967 / 1969"
+  },
+  {
+   "value": 1.037333,
+   "what": "ratio Nigeria: 1969 / 1967"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Nigeria: 1967 vs 1970"
+  },
+  {
+   "value": 0.9375,
+   "what": "ratio Nigeria: 1967 / 1970"
+  },
+  {
+   "value": 1.066667,
+   "what": "ratio Nigeria: 1970 / 1967"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Nigeria: 1968 vs 1969"
+  },
+  {
+   "value": 0.992288,
+   "what": "ratio Nigeria: 1968 / 1969"
+  },
+  {
+   "value": 1.007772,
+   "what": "ratio Nigeria: 1969 / 1968"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Nigeria: 1968 vs 1970"
+  },
+  {
+   "value": 0.965,
+   "what": "ratio Nigeria: 1968 / 1970"
+  },
+  {
+   "value": 1.036269,
+   "what": "ratio Nigeria: 1970 / 1968"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Nigeria: 1969 vs 1970"
+  },
+  {
+   "value": 0.9725,
+   "what": "ratio Nigeria: 1969 / 1970"
+  },
+  {
+   "value": 1.028278,
+   "what": "ratio Nigeria: 1970 / 1969"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1960",
+   "1961",
+   "1962",
+   "1963",
+   "1964",
+   "1965",
+   "1966",
+   "1967",
+   "1968",
+   "1969",
+   "1970"
+  ],
+  "series": [
+   "Nigeria"
+  ]
+ }
+}

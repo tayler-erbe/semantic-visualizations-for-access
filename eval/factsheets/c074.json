@@ -1,0 +1,283 @@
+{
+ "id": "c074",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "international $",
+ "decimals": 0,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "GDP per person by country, 2016",
+ "x_label": "Country",
+ "y_label": "GDP per person (international $)",
+ "values": [
+  {
+   "x": "Brunei",
+   "series": "GDP per person",
+   "value": 78881.0
+  },
+  {
+   "x": "Burkina Faso",
+   "series": "GDP per person",
+   "value": 2163.0
+  },
+  {
+   "x": "Estonia",
+   "series": "GDP per person",
+   "value": 37467.0
+  },
+  {
+   "x": "Morocco",
+   "series": "GDP per person",
+   "value": 8142.0
+  },
+  {
+   "x": "Saudi Arabia",
+   "series": "GDP per person",
+   "value": 57308.0
+  }
+ ],
+ "series": {
+  "GDP per person": {
+   "max": {
+    "at": "Brunei",
+    "value": 78881.0
+   },
+   "min": {
+    "at": "Burkina Faso",
+    "value": 2163.0
+   },
+   "mean": 36792.2
+  }
+ },
+ "categories": {
+  "Brunei": {
+   "max": {
+    "series": "GDP per person",
+    "value": 78881.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 78881.0
+   }
+  },
+  "Burkina Faso": {
+   "max": {
+    "series": "GDP per person",
+    "value": 2163.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 2163.0
+   }
+  },
+  "Estonia": {
+   "max": {
+    "series": "GDP per person",
+    "value": 37467.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 37467.0
+   }
+  },
+  "Morocco": {
+   "max": {
+    "series": "GDP per person",
+    "value": 8142.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 8142.0
+   }
+  },
+  "Saudi Arabia": {
+   "max": {
+    "series": "GDP per person",
+    "value": 57308.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 57308.0
+   }
+  }
+ },
+ "ranks": {
+  "GDP per person": [
+   "Brunei",
+   "Saudi Arabia",
+   "Estonia",
+   "Morocco",
+   "Burkina Faso"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Brunei",
+   "series": "GDP per person",
+   "value": 78881.0
+  },
+  "min": {
+   "x": "Burkina Faso",
+   "series": "GDP per person",
+   "value": 2163.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 78881.0,
+   "what": "value GDP per person at Brunei"
+  },
+  {
+   "value": 2163.0,
+   "what": "value GDP per person at Burkina Faso"
+  },
+  {
+   "value": 37467.0,
+   "what": "value GDP per person at Estonia"
+  },
+  {
+   "value": 8142.0,
+   "what": "value GDP per person at Morocco"
+  },
+  {
+   "value": 57308.0,
+   "what": "value GDP per person at Saudi Arabia"
+  },
+  {
+   "value": 36792.2,
+   "what": "mean GDP per person"
+  },
+  {
+   "value": 76718.0,
+   "what": "difference GDP per person: Brunei vs Burkina Faso"
+  },
+  {
+   "value": 36.468331,
+   "what": "ratio GDP per person: Brunei / Burkina Faso"
+  },
+  {
+   "value": 0.027421,
+   "what": "ratio GDP per person: Burkina Faso / Brunei"
+  },
+  {
+   "value": 41414.0,
+   "what": "difference GDP per person: Brunei vs Estonia"
+  },
+  {
+   "value": 2.105346,
+   "what": "ratio GDP per person: Brunei / Estonia"
+  },
+  {
+   "value": 0.474981,
+   "what": "ratio GDP per person: Estonia / Brunei"
+  },
+  {
+   "value": 70739.0,
+   "what": "difference GDP per person: Brunei vs Morocco"
+  },
+  {
+   "value": 9.68816,
+   "what": "ratio GDP per person: Brunei / Morocco"
+  },
+  {
+   "value": 0.103219,
+   "what": "ratio GDP per person: Morocco / Brunei"
+  },
+  {
+   "value": 21573.0,
+   "what": "difference GDP per person: Brunei vs Saudi Arabia"
+  },
+  {
+   "value": 1.37644,
+   "what": "ratio GDP per person: Brunei / Saudi Arabia"
+  },
+  {
+   "value": 0.726512,
+   "what": "ratio GDP per person: Saudi Arabia / Brunei"
+  },
+  {
+   "value": 35304.0,
+   "what": "difference GDP per person: Burkina Faso vs Estonia"
+  },
+  {
+   "value": 0.057731,
+   "what": "ratio GDP per person: Burkina Faso / Estonia"
+  },
+  {
+   "value": 17.321775,
+   "what": "ratio GDP per person: Estonia / Burkina Faso"
+  },
+  {
+   "value": 5979.0,
+   "what": "difference GDP per person: Burkina Faso vs Morocco"
+  },
+  {
+   "value": 0.26566,
+   "what": "ratio GDP per person: Burkina Faso / Morocco"
+  },
+  {
+   "value": 3.764216,
+   "what": "ratio GDP per person: Morocco / Burkina Faso"
+  },
+  {
+   "value": 55145.0,
+   "what": "difference GDP per person: Burkina Faso vs Saudi Arabia"
+  },
+  {
+   "value": 0.037743,
+   "what": "ratio GDP per person: Burkina Faso / Saudi Arabia"
+  },
+  {
+   "value": 26.494683,
+   "what": "ratio GDP per person: Saudi Arabia / Burkina Faso"
+  },
+  {
+   "value": 29325.0,
+   "what": "difference GDP per person: Estonia vs Morocco"
+  },
+  {
+   "value": 4.601695,
+   "what": "ratio GDP per person: Estonia / Morocco"
+  },
+  {
+   "value": 0.217311,
+   "what": "ratio GDP per person: Morocco / Estonia"
+  },
+  {
+   "value": 19841.0,
+   "what": "difference GDP per person: Estonia vs Saudi Arabia"
+  },
+  {
+   "value": 0.653783,
+   "what": "ratio GDP per person: Estonia / Saudi Arabia"
+  },
+  {
+   "value": 1.529559,
+   "what": "ratio GDP per person: Saudi Arabia / Estonia"
+  },
+  {
+   "value": 49166.0,
+   "what": "difference GDP per person: Morocco vs Saudi Arabia"
+  },
+  {
+   "value": 0.142074,
+   "what": "ratio GDP per person: Morocco / Saudi Arabia"
+  },
+  {
+   "value": 7.038565,
+   "what": "ratio GDP per person: Saudi Arabia / Morocco"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Brunei",
+   "Burkina Faso",
+   "Estonia",
+   "Morocco",
+   "Saudi Arabia"
+  ],
+  "series": [
+   "GDP per person"
+  ]
+ }
+}

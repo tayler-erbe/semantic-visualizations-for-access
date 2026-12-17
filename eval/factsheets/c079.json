@@ -1,0 +1,1128 @@
+{
+ "id": "c079",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Share of people with electricity by country, 1993 to 2023",
+ "x_label": "Country",
+ "y_label": "Share of people with electricity (%)",
+ "values": [
+  {
+   "x": "Austria",
+   "series": "1993",
+   "value": 100.0
+  },
+  {
+   "x": "Austria",
+   "series": "2003",
+   "value": 100.0
+  },
+  {
+   "x": "Austria",
+   "series": "2013",
+   "value": 100.0
+  },
+  {
+   "x": "Austria",
+   "series": "2023",
+   "value": 100.0
+  },
+  {
+   "x": "Canada",
+   "series": "1993",
+   "value": 100.0
+  },
+  {
+   "x": "Canada",
+   "series": "2003",
+   "value": 100.0
+  },
+  {
+   "x": "Canada",
+   "series": "2013",
+   "value": 100.0
+  },
+  {
+   "x": "Canada",
+   "series": "2023",
+   "value": 100.0
+  },
+  {
+   "x": "Cayman Islands",
+   "series": "1993",
+   "value": 100.0
+  },
+  {
+   "x": "Cayman Islands",
+   "series": "2003",
+   "value": 100.0
+  },
+  {
+   "x": "Cayman Islands",
+   "series": "2013",
+   "value": 100.0
+  },
+  {
+   "x": "Cayman Islands",
+   "series": "2023",
+   "value": 100.0
+  },
+  {
+   "x": "Gibraltar",
+   "series": "1993",
+   "value": 100.0
+  },
+  {
+   "x": "Gibraltar",
+   "series": "2003",
+   "value": 99.8
+  },
+  {
+   "x": "Gibraltar",
+   "series": "2013",
+   "value": 99.9
+  },
+  {
+   "x": "Gibraltar",
+   "series": "2023",
+   "value": 100.0
+  }
+ ],
+ "series": {
+  "Austria": {
+   "first": {
+    "at": "1993",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2023",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "1993",
+    "value": 100.0
+   },
+   "min": {
+    "at": "1993",
+    "value": 100.0
+   },
+   "mean": 100.0,
+   "largest_step": {
+    "from": "1993",
+    "to": "2003",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "1993",
+     "to": "2003",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2003",
+     "to": "2013",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2013",
+     "to": "2023",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Canada": {
+   "first": {
+    "at": "1993",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2023",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "1993",
+    "value": 100.0
+   },
+   "min": {
+    "at": "1993",
+    "value": 100.0
+   },
+   "mean": 100.0,
+   "largest_step": {
+    "from": "1993",
+    "to": "2003",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "1993",
+     "to": "2003",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2003",
+     "to": "2013",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2013",
+     "to": "2023",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Cayman Islands": {
+   "first": {
+    "at": "1993",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2023",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "1993",
+    "value": 100.0
+   },
+   "min": {
+    "at": "1993",
+    "value": 100.0
+   },
+   "mean": 100.0,
+   "largest_step": {
+    "from": "1993",
+    "to": "2003",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "1993",
+     "to": "2003",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2003",
+     "to": "2013",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2013",
+     "to": "2023",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Gibraltar": {
+   "first": {
+    "at": "1993",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2023",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "1993",
+    "value": 100.0
+   },
+   "min": {
+    "at": "2003",
+    "value": 99.8
+   },
+   "mean": 99.925,
+   "largest_step": {
+    "from": "1993",
+    "to": "2003",
+    "change": -0.20000000000000284
+   },
+   "steps": [
+    {
+     "from": "1993",
+     "to": "2003",
+     "change": -0.20000000000000284,
+     "direction": "down"
+    },
+    {
+     "from": "2003",
+     "to": "2013",
+     "change": 0.10000000000000853,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2023",
+     "change": 0.09999999999999432,
+     "direction": "up"
+    }
+   ]
+  },
+  "1993": {
+   "max": {
+    "at": "Austria",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Austria",
+    "value": 100.0
+   },
+   "mean": 100.0
+  },
+  "2003": {
+   "max": {
+    "at": "Austria",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Gibraltar",
+    "value": 99.8
+   },
+   "mean": 99.95
+  },
+  "2013": {
+   "max": {
+    "at": "Austria",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Gibraltar",
+    "value": 99.9
+   },
+   "mean": 99.975
+  },
+  "2023": {
+   "max": {
+    "at": "Austria",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Austria",
+    "value": 100.0
+   },
+   "mean": 100.0
+  }
+ },
+ "categories": {
+  "Austria": {
+   "max": {
+    "series": "1993",
+    "value": 100.0
+   },
+   "min": {
+    "series": "1993",
+    "value": 100.0
+   }
+  },
+  "Canada": {
+   "max": {
+    "series": "1993",
+    "value": 100.0
+   },
+   "min": {
+    "series": "1993",
+    "value": 100.0
+   }
+  },
+  "Cayman Islands": {
+   "max": {
+    "series": "1993",
+    "value": 100.0
+   },
+   "min": {
+    "series": "1993",
+    "value": 100.0
+   }
+  },
+  "Gibraltar": {
+   "max": {
+    "series": "1993",
+    "value": 100.0
+   },
+   "min": {
+    "series": "2003",
+    "value": 99.8
+   }
+  }
+ },
+ "ranks": {
+  "1993": [
+   "Austria",
+   "Canada",
+   "Cayman Islands",
+   "Gibraltar"
+  ],
+  "2003": [
+   "Austria",
+   "Canada",
+   "Cayman Islands",
+   "Gibraltar"
+  ],
+  "2013": [
+   "Austria",
+   "Canada",
+   "Cayman Islands",
+   "Gibraltar"
+  ],
+  "2023": [
+   "Austria",
+   "Canada",
+   "Cayman Islands",
+   "Gibraltar"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Gibraltar",
+   "series": "2023",
+   "value": 100.0
+  },
+  "min": {
+   "x": "Gibraltar",
+   "series": "2003",
+   "value": 99.8
+  }
+ },
+ "numbers": [
+  {
+   "value": 100.0,
+   "what": "value 1993 at Austria"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2003 at Austria"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2013 at Austria"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2023 at Austria"
+  },
+  {
+   "value": 100.0,
+   "what": "value 1993 at Canada"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2003 at Canada"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2013 at Canada"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2023 at Canada"
+  },
+  {
+   "value": 100.0,
+   "what": "value 1993 at Cayman Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2003 at Cayman Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2013 at Cayman Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2023 at Cayman Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "value 1993 at Gibraltar"
+  },
+  {
+   "value": 99.8,
+   "what": "value 2003 at Gibraltar"
+  },
+  {
+   "value": 99.9,
+   "what": "value 2013 at Gibraltar"
+  },
+  {
+   "value": 100.0,
+   "what": "value 2023 at Gibraltar"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 1993 to 2023"
+  },
+  {
+   "value": 100.0,
+   "what": "mean Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 1993 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 1993 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 1993 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 1993 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 1993 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 1993 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2003 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2003 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2003 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2003 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change Austria 2013 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Austria 2013 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change Canada 1993 to 2023"
+  },
+  {
+   "value": 100.0,
+   "what": "mean Canada"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Canada"
+  },
+  {
+   "value": 0.0,
+   "what": "change Canada 1993 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Canada 1993 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change Canada 1993 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Canada 1993 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Canada 1993 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Canada 1993 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change Canada 2003 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Canada 2003 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Canada 2003 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Canada 2003 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change Canada 2013 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Canada 2013 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change Cayman Islands 1993 to 2023"
+  },
+  {
+   "value": 100.0,
+   "what": "mean Cayman Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Cayman Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "change Cayman Islands 1993 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Cayman Islands 1993 to 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "change Cayman Islands 1993 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Cayman Islands 1993 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Cayman Islands 1993 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Cayman Islands 1993 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change Cayman Islands 2003 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Cayman Islands 2003 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Cayman Islands 2003 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Cayman Islands 2003 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change Cayman Islands 2013 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Cayman Islands 2013 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "change Gibraltar 1993 to 2023"
+  },
+  {
+   "value": 99.925,
+   "what": "mean Gibraltar"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Gibraltar"
+  },
+  {
+   "value": 0.2,
+   "what": "change Gibraltar 1993 to 2003"
+  },
+  {
+   "value": 0.2,
+   "what": "percent change Gibraltar 1993 to 2003"
+  },
+  {
+   "value": 0.1,
+   "what": "change Gibraltar 1993 to 2013"
+  },
+  {
+   "value": 0.1,
+   "what": "percent change Gibraltar 1993 to 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "change Gibraltar 1993 to 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Gibraltar 1993 to 2023"
+  },
+  {
+   "value": 0.1,
+   "what": "change Gibraltar 2003 to 2013"
+  },
+  {
+   "value": 0.1002,
+   "what": "percent change Gibraltar 2003 to 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "change Gibraltar 2003 to 2023"
+  },
+  {
+   "value": 0.200401,
+   "what": "percent change Gibraltar 2003 to 2023"
+  },
+  {
+   "value": 0.1,
+   "what": "change Gibraltar 2013 to 2023"
+  },
+  {
+   "value": 0.1001,
+   "what": "percent change Gibraltar 2013 to 2023"
+  },
+  {
+   "value": 100.0,
+   "what": "mean 1993"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 1993: Austria vs Canada"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1993: Austria / Canada"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1993: Canada / Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 1993: Austria vs Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1993: Austria / Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1993: Cayman Islands / Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 1993: Austria vs Gibraltar"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1993: Austria / Gibraltar"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1993: Gibraltar / Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 1993: Canada vs Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1993: Canada / Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1993: Cayman Islands / Canada"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 1993: Canada vs Gibraltar"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1993: Canada / Gibraltar"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1993: Gibraltar / Canada"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 1993: Cayman Islands vs Gibraltar"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1993: Cayman Islands / Gibraltar"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 1993: Gibraltar / Cayman Islands"
+  },
+  {
+   "value": 99.95,
+   "what": "mean 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2003: Austria vs Canada"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2003: Austria / Canada"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2003: Canada / Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2003: Austria vs Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2003: Austria / Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2003: Cayman Islands / Austria"
+  },
+  {
+   "value": 0.2,
+   "what": "difference 2003: Austria vs Gibraltar"
+  },
+  {
+   "value": 1.002004,
+   "what": "ratio 2003: Austria / Gibraltar"
+  },
+  {
+   "value": 0.998,
+   "what": "ratio 2003: Gibraltar / Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2003: Canada vs Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2003: Canada / Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2003: Cayman Islands / Canada"
+  },
+  {
+   "value": 0.2,
+   "what": "difference 2003: Canada vs Gibraltar"
+  },
+  {
+   "value": 1.002004,
+   "what": "ratio 2003: Canada / Gibraltar"
+  },
+  {
+   "value": 0.998,
+   "what": "ratio 2003: Gibraltar / Canada"
+  },
+  {
+   "value": 0.2,
+   "what": "difference 2003: Cayman Islands vs Gibraltar"
+  },
+  {
+   "value": 1.002004,
+   "what": "ratio 2003: Cayman Islands / Gibraltar"
+  },
+  {
+   "value": 0.998,
+   "what": "ratio 2003: Gibraltar / Cayman Islands"
+  },
+  {
+   "value": 99.975,
+   "what": "mean 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2013: Austria vs Canada"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2013: Austria / Canada"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2013: Canada / Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2013: Austria vs Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2013: Austria / Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2013: Cayman Islands / Austria"
+  },
+  {
+   "value": 0.1,
+   "what": "difference 2013: Austria vs Gibraltar"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio 2013: Austria / Gibraltar"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio 2013: Gibraltar / Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2013: Canada vs Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2013: Canada / Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2013: Cayman Islands / Canada"
+  },
+  {
+   "value": 0.1,
+   "what": "difference 2013: Canada vs Gibraltar"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio 2013: Canada / Gibraltar"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio 2013: Gibraltar / Canada"
+  },
+  {
+   "value": 0.1,
+   "what": "difference 2013: Cayman Islands vs Gibraltar"
+  },
+  {
+   "value": 1.001001,
+   "what": "ratio 2013: Cayman Islands / Gibraltar"
+  },
+  {
+   "value": 0.999,
+   "what": "ratio 2013: Gibraltar / Cayman Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "mean 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2023: Austria vs Canada"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2023: Austria / Canada"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2023: Canada / Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2023: Austria vs Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2023: Austria / Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2023: Cayman Islands / Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2023: Austria vs Gibraltar"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2023: Austria / Gibraltar"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2023: Gibraltar / Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2023: Canada vs Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2023: Canada / Cayman Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2023: Cayman Islands / Canada"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2023: Canada vs Gibraltar"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2023: Canada / Gibraltar"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2023: Gibraltar / Canada"
+  },
+  {
+   "value": 0.0,
+   "what": "difference 2023: Cayman Islands vs Gibraltar"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2023: Cayman Islands / Gibraltar"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio 2023: Gibraltar / Cayman Islands"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Austria: 1993 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Austria: 1993 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Austria: 1993 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Austria: 2003 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Austria: 2003 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Austria: 2013 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Canada: 1993 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Canada: 1993 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Canada: 1993 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Canada: 2003 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Canada: 2003 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Canada: 2013 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Cayman Islands: 1993 vs 2003"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Cayman Islands: 1993 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Cayman Islands: 1993 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Cayman Islands: 2003 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Cayman Islands: 2003 vs 2023"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Cayman Islands: 2013 vs 2023"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Gibraltar: 1993 vs 2003"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Gibraltar: 1993 vs 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Gibraltar: 1993 vs 2023"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Gibraltar: 2003 vs 2013"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Gibraltar: 2003 vs 2023"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Gibraltar: 2013 vs 2023"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Austria",
+   "Canada",
+   "Cayman Islands",
+   "Gibraltar"
+  ],
+  "series": [
+   "1993",
+   "2003",
+   "2013",
+   "2023"
+  ]
+ }
+}

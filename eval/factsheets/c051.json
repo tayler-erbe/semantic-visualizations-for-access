@@ -1,0 +1,2361 @@
+{
+ "id": "c051",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Median age, 2 countries, 1964-1973",
+ "x_label": "Year",
+ "y_label": "Median age (years)",
+ "values": [
+  {
+   "x": "1964",
+   "series": "Myanmar",
+   "value": 19.1
+  },
+  {
+   "x": "1965",
+   "series": "Myanmar",
+   "value": 18.9
+  },
+  {
+   "x": "1966",
+   "series": "Myanmar",
+   "value": 18.8
+  },
+  {
+   "x": "1967",
+   "series": "Myanmar",
+   "value": 18.6
+  },
+  {
+   "x": "1968",
+   "series": "Myanmar",
+   "value": 18.5
+  },
+  {
+   "x": "1969",
+   "series": "Myanmar",
+   "value": 18.5
+  },
+  {
+   "x": "1970",
+   "series": "Myanmar",
+   "value": 18.5
+  },
+  {
+   "x": "1971",
+   "series": "Myanmar",
+   "value": 18.5
+  },
+  {
+   "x": "1972",
+   "series": "Myanmar",
+   "value": 18.6
+  },
+  {
+   "x": "1973",
+   "series": "Myanmar",
+   "value": 18.6
+  },
+  {
+   "x": "1964",
+   "series": "San Marino",
+   "value": 29.8
+  },
+  {
+   "x": "1965",
+   "series": "San Marino",
+   "value": 29.9
+  },
+  {
+   "x": "1966",
+   "series": "San Marino",
+   "value": 29.9
+  },
+  {
+   "x": "1967",
+   "series": "San Marino",
+   "value": 29.9
+  },
+  {
+   "x": "1968",
+   "series": "San Marino",
+   "value": 29.9
+  },
+  {
+   "x": "1969",
+   "series": "San Marino",
+   "value": 29.9
+  },
+  {
+   "x": "1970",
+   "series": "San Marino",
+   "value": 29.9
+  },
+  {
+   "x": "1971",
+   "series": "San Marino",
+   "value": 29.9
+  },
+  {
+   "x": "1972",
+   "series": "San Marino",
+   "value": 29.9
+  },
+  {
+   "x": "1973",
+   "series": "San Marino",
+   "value": 30.1
+  }
+ ],
+ "series": {
+  "Myanmar": {
+   "first": {
+    "at": "1964",
+    "value": 19.1
+   },
+   "last": {
+    "at": "1973",
+    "value": 18.6
+   },
+   "change": -0.5,
+   "direction": "down",
+   "pct_change": -2.6178010471204183,
+   "max": {
+    "at": "1964",
+    "value": 19.1
+   },
+   "min": {
+    "at": "1968",
+    "value": 18.5
+   },
+   "mean": 18.66,
+   "largest_step": {
+    "from": "1964",
+    "to": "1965",
+    "change": -0.20000000000000284
+   },
+   "steps": [
+    {
+     "from": "1964",
+     "to": "1965",
+     "change": -0.20000000000000284,
+     "direction": "down"
+    },
+    {
+     "from": "1965",
+     "to": "1966",
+     "change": -0.09999999999999787,
+     "direction": "down"
+    },
+    {
+     "from": "1966",
+     "to": "1967",
+     "change": -0.1999999999999993,
+     "direction": "down"
+    },
+    {
+     "from": "1967",
+     "to": "1968",
+     "change": -0.10000000000000142,
+     "direction": "down"
+    },
+    {
+     "from": "1968",
+     "to": "1969",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1969",
+     "to": "1970",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1970",
+     "to": "1971",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1971",
+     "to": "1972",
+     "change": 0.10000000000000142,
+     "direction": "up"
+    },
+    {
+     "from": "1972",
+     "to": "1973",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "San Marino": {
+   "first": {
+    "at": "1964",
+    "value": 29.8
+   },
+   "last": {
+    "at": "1973",
+    "value": 30.1
+   },
+   "change": 0.3000000000000007,
+   "direction": "up",
+   "pct_change": 1.0067114093959755,
+   "max": {
+    "at": "1973",
+    "value": 30.1
+   },
+   "min": {
+    "at": "1964",
+    "value": 29.8
+   },
+   "mean": 29.909999999999997,
+   "largest_step": {
+    "from": "1972",
+    "to": "1973",
+    "change": 0.20000000000000284
+   },
+   "steps": [
+    {
+     "from": "1964",
+     "to": "1965",
+     "change": 0.09999999999999787,
+     "direction": "up"
+    },
+    {
+     "from": "1965",
+     "to": "1966",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1966",
+     "to": "1967",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1967",
+     "to": "1968",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1968",
+     "to": "1969",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1969",
+     "to": "1970",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1970",
+     "to": "1971",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1971",
+     "to": "1972",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1972",
+     "to": "1973",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1964": {
+   "max": {
+    "series": "San Marino",
+    "value": 29.8
+   },
+   "min": {
+    "series": "Myanmar",
+    "value": 19.1
+   }
+  },
+  "1965": {
+   "max": {
+    "series": "San Marino",
+    "value": 29.9
+   },
+   "min": {
+    "series": "Myanmar",
+    "value": 18.9
+   }
+  },
+  "1966": {
+   "max": {
+    "series": "San Marino",
+    "value": 29.9
+   },
+   "min": {
+    "series": "Myanmar",
+    "value": 18.8
+   }
+  },
+  "1967": {
+   "max": {
+    "series": "San Marino",
+    "value": 29.9
+   },
+   "min": {
+    "series": "Myanmar",
+    "value": 18.6
+   }
+  },
+  "1968": {
+   "max": {
+    "series": "San Marino",
+    "value": 29.9
+   },
+   "min": {
+    "series": "Myanmar",
+    "value": 18.5
+   }
+  },
+  "1969": {
+   "max": {
+    "series": "San Marino",
+    "value": 29.9
+   },
+   "min": {
+    "series": "Myanmar",
+    "value": 18.5
+   }
+  },
+  "1970": {
+   "max": {
+    "series": "San Marino",
+    "value": 29.9
+   },
+   "min": {
+    "series": "Myanmar",
+    "value": 18.5
+   }
+  },
+  "1971": {
+   "max": {
+    "series": "San Marino",
+    "value": 29.9
+   },
+   "min": {
+    "series": "Myanmar",
+    "value": 18.5
+   }
+  },
+  "1972": {
+   "max": {
+    "series": "San Marino",
+    "value": 29.9
+   },
+   "min": {
+    "series": "Myanmar",
+    "value": 18.6
+   }
+  },
+  "1973": {
+   "max": {
+    "series": "San Marino",
+    "value": 30.1
+   },
+   "min": {
+    "series": "Myanmar",
+    "value": 18.6
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1973",
+   "series": "San Marino",
+   "value": 30.1
+  },
+  "min": {
+   "x": "1968",
+   "series": "Myanmar",
+   "value": 18.5
+  }
+ },
+ "numbers": [
+  {
+   "value": 19.1,
+   "what": "value Myanmar at 1964"
+  },
+  {
+   "value": 18.9,
+   "what": "value Myanmar at 1965"
+  },
+  {
+   "value": 18.8,
+   "what": "value Myanmar at 1966"
+  },
+  {
+   "value": 18.6,
+   "what": "value Myanmar at 1967"
+  },
+  {
+   "value": 18.5,
+   "what": "value Myanmar at 1968"
+  },
+  {
+   "value": 18.5,
+   "what": "value Myanmar at 1969"
+  },
+  {
+   "value": 18.5,
+   "what": "value Myanmar at 1970"
+  },
+  {
+   "value": 18.5,
+   "what": "value Myanmar at 1971"
+  },
+  {
+   "value": 18.6,
+   "what": "value Myanmar at 1972"
+  },
+  {
+   "value": 18.6,
+   "what": "value Myanmar at 1973"
+  },
+  {
+   "value": 29.8,
+   "what": "value San Marino at 1964"
+  },
+  {
+   "value": 29.9,
+   "what": "value San Marino at 1965"
+  },
+  {
+   "value": 29.9,
+   "what": "value San Marino at 1966"
+  },
+  {
+   "value": 29.9,
+   "what": "value San Marino at 1967"
+  },
+  {
+   "value": 29.9,
+   "what": "value San Marino at 1968"
+  },
+  {
+   "value": 29.9,
+   "what": "value San Marino at 1969"
+  },
+  {
+   "value": 29.9,
+   "what": "value San Marino at 1970"
+  },
+  {
+   "value": 29.9,
+   "what": "value San Marino at 1971"
+  },
+  {
+   "value": 29.9,
+   "what": "value San Marino at 1972"
+  },
+  {
+   "value": 30.1,
+   "what": "value San Marino at 1973"
+  },
+  {
+   "value": 0.5,
+   "what": "change Myanmar 1964 to 1973"
+  },
+  {
+   "value": 18.66,
+   "what": "mean Myanmar"
+  },
+  {
+   "value": 2.617801,
+   "what": "percent change Myanmar"
+  },
+  {
+   "value": 0.2,
+   "what": "change Myanmar 1964 to 1965"
+  },
+  {
+   "value": 1.04712,
+   "what": "percent change Myanmar 1964 to 1965"
+  },
+  {
+   "value": 0.3,
+   "what": "change Myanmar 1964 to 1966"
+  },
+  {
+   "value": 1.570681,
+   "what": "percent change Myanmar 1964 to 1966"
+  },
+  {
+   "value": 0.5,
+   "what": "change Myanmar 1964 to 1967"
+  },
+  {
+   "value": 2.617801,
+   "what": "percent change Myanmar 1964 to 1967"
+  },
+  {
+   "value": 0.6,
+   "what": "change Myanmar 1964 to 1968"
+  },
+  {
+   "value": 3.141361,
+   "what": "percent change Myanmar 1964 to 1968"
+  },
+  {
+   "value": 0.6,
+   "what": "change Myanmar 1964 to 1969"
+  },
+  {
+   "value": 3.141361,
+   "what": "percent change Myanmar 1964 to 1969"
+  },
+  {
+   "value": 0.6,
+   "what": "change Myanmar 1964 to 1970"
+  },
+  {
+   "value": 3.141361,
+   "what": "percent change Myanmar 1964 to 1970"
+  },
+  {
+   "value": 0.6,
+   "what": "change Myanmar 1964 to 1971"
+  },
+  {
+   "value": 3.141361,
+   "what": "percent change Myanmar 1964 to 1971"
+  },
+  {
+   "value": 0.5,
+   "what": "change Myanmar 1964 to 1972"
+  },
+  {
+   "value": 2.617801,
+   "what": "percent change Myanmar 1964 to 1972"
+  },
+  {
+   "value": 0.5,
+   "what": "change Myanmar 1964 to 1973"
+  },
+  {
+   "value": 2.617801,
+   "what": "percent change Myanmar 1964 to 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "change Myanmar 1965 to 1966"
+  },
+  {
+   "value": 0.529101,
+   "what": "percent change Myanmar 1965 to 1966"
+  },
+  {
+   "value": 0.3,
+   "what": "change Myanmar 1965 to 1967"
+  },
+  {
+   "value": 1.587302,
+   "what": "percent change Myanmar 1965 to 1967"
+  },
+  {
+   "value": 0.4,
+   "what": "change Myanmar 1965 to 1968"
+  },
+  {
+   "value": 2.116402,
+   "what": "percent change Myanmar 1965 to 1968"
+  },
+  {
+   "value": 0.4,
+   "what": "change Myanmar 1965 to 1969"
+  },
+  {
+   "value": 2.116402,
+   "what": "percent change Myanmar 1965 to 1969"
+  },
+  {
+   "value": 0.4,
+   "what": "change Myanmar 1965 to 1970"
+  },
+  {
+   "value": 2.116402,
+   "what": "percent change Myanmar 1965 to 1970"
+  },
+  {
+   "value": 0.4,
+   "what": "change Myanmar 1965 to 1971"
+  },
+  {
+   "value": 2.116402,
+   "what": "percent change Myanmar 1965 to 1971"
+  },
+  {
+   "value": 0.3,
+   "what": "change Myanmar 1965 to 1972"
+  },
+  {
+   "value": 1.587302,
+   "what": "percent change Myanmar 1965 to 1972"
+  },
+  {
+   "value": 0.3,
+   "what": "change Myanmar 1965 to 1973"
+  },
+  {
+   "value": 1.587302,
+   "what": "percent change Myanmar 1965 to 1973"
+  },
+  {
+   "value": 0.2,
+   "what": "change Myanmar 1966 to 1967"
+  },
+  {
+   "value": 1.06383,
+   "what": "percent change Myanmar 1966 to 1967"
+  },
+  {
+   "value": 0.3,
+   "what": "change Myanmar 1966 to 1968"
+  },
+  {
+   "value": 1.595745,
+   "what": "percent change Myanmar 1966 to 1968"
+  },
+  {
+   "value": 0.3,
+   "what": "change Myanmar 1966 to 1969"
+  },
+  {
+   "value": 1.595745,
+   "what": "percent change Myanmar 1966 to 1969"
+  },
+  {
+   "value": 0.3,
+   "what": "change Myanmar 1966 to 1970"
+  },
+  {
+   "value": 1.595745,
+   "what": "percent change Myanmar 1966 to 1970"
+  },
+  {
+   "value": 0.3,
+   "what": "change Myanmar 1966 to 1971"
+  },
+  {
+   "value": 1.595745,
+   "what": "percent change Myanmar 1966 to 1971"
+  },
+  {
+   "value": 0.2,
+   "what": "change Myanmar 1966 to 1972"
+  },
+  {
+   "value": 1.06383,
+   "what": "percent change Myanmar 1966 to 1972"
+  },
+  {
+   "value": 0.2,
+   "what": "change Myanmar 1966 to 1973"
+  },
+  {
+   "value": 1.06383,
+   "what": "percent change Myanmar 1966 to 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "change Myanmar 1967 to 1968"
+  },
+  {
+   "value": 0.537634,
+   "what": "percent change Myanmar 1967 to 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "change Myanmar 1967 to 1969"
+  },
+  {
+   "value": 0.537634,
+   "what": "percent change Myanmar 1967 to 1969"
+  },
+  {
+   "value": 0.1,
+   "what": "change Myanmar 1967 to 1970"
+  },
+  {
+   "value": 0.537634,
+   "what": "percent change Myanmar 1967 to 1970"
+  },
+  {
+   "value": 0.1,
+   "what": "change Myanmar 1967 to 1971"
+  },
+  {
+   "value": 0.537634,
+   "what": "percent change Myanmar 1967 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "change Myanmar 1967 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Myanmar 1967 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "change Myanmar 1967 to 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Myanmar 1967 to 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "change Myanmar 1968 to 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Myanmar 1968 to 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "change Myanmar 1968 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Myanmar 1968 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "change Myanmar 1968 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Myanmar 1968 to 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "change Myanmar 1968 to 1972"
+  },
+  {
+   "value": 0.540541,
+   "what": "percent change Myanmar 1968 to 1972"
+  },
+  {
+   "value": 0.1,
+   "what": "change Myanmar 1968 to 1973"
+  },
+  {
+   "value": 0.540541,
+   "what": "percent change Myanmar 1968 to 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "change Myanmar 1969 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Myanmar 1969 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "change Myanmar 1969 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Myanmar 1969 to 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "change Myanmar 1969 to 1972"
+  },
+  {
+   "value": 0.540541,
+   "what": "percent change Myanmar 1969 to 1972"
+  },
+  {
+   "value": 0.1,
+   "what": "change Myanmar 1969 to 1973"
+  },
+  {
+   "value": 0.540541,
+   "what": "percent change Myanmar 1969 to 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "change Myanmar 1970 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Myanmar 1970 to 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "change Myanmar 1970 to 1972"
+  },
+  {
+   "value": 0.540541,
+   "what": "percent change Myanmar 1970 to 1972"
+  },
+  {
+   "value": 0.1,
+   "what": "change Myanmar 1970 to 1973"
+  },
+  {
+   "value": 0.540541,
+   "what": "percent change Myanmar 1970 to 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "change Myanmar 1971 to 1972"
+  },
+  {
+   "value": 0.540541,
+   "what": "percent change Myanmar 1971 to 1972"
+  },
+  {
+   "value": 0.1,
+   "what": "change Myanmar 1971 to 1973"
+  },
+  {
+   "value": 0.540541,
+   "what": "percent change Myanmar 1971 to 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "change Myanmar 1972 to 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Myanmar 1972 to 1973"
+  },
+  {
+   "value": 0.3,
+   "what": "change San Marino 1964 to 1973"
+  },
+  {
+   "value": 29.91,
+   "what": "mean San Marino"
+  },
+  {
+   "value": 1.006711,
+   "what": "percent change San Marino"
+  },
+  {
+   "value": 0.1,
+   "what": "change San Marino 1964 to 1965"
+  },
+  {
+   "value": 0.33557,
+   "what": "percent change San Marino 1964 to 1965"
+  },
+  {
+   "value": 0.1,
+   "what": "change San Marino 1964 to 1966"
+  },
+  {
+   "value": 0.33557,
+   "what": "percent change San Marino 1964 to 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "change San Marino 1964 to 1967"
+  },
+  {
+   "value": 0.33557,
+   "what": "percent change San Marino 1964 to 1967"
+  },
+  {
+   "value": 0.1,
+   "what": "change San Marino 1964 to 1968"
+  },
+  {
+   "value": 0.33557,
+   "what": "percent change San Marino 1964 to 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "change San Marino 1964 to 1969"
+  },
+  {
+   "value": 0.33557,
+   "what": "percent change San Marino 1964 to 1969"
+  },
+  {
+   "value": 0.1,
+   "what": "change San Marino 1964 to 1970"
+  },
+  {
+   "value": 0.33557,
+   "what": "percent change San Marino 1964 to 1970"
+  },
+  {
+   "value": 0.1,
+   "what": "change San Marino 1964 to 1971"
+  },
+  {
+   "value": 0.33557,
+   "what": "percent change San Marino 1964 to 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "change San Marino 1964 to 1972"
+  },
+  {
+   "value": 0.33557,
+   "what": "percent change San Marino 1964 to 1972"
+  },
+  {
+   "value": 0.3,
+   "what": "change San Marino 1964 to 1973"
+  },
+  {
+   "value": 1.006711,
+   "what": "percent change San Marino 1964 to 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1965 to 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1965 to 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1965 to 1967"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1965 to 1967"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1965 to 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1965 to 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1965 to 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1965 to 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1965 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1965 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1965 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1965 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1965 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1965 to 1972"
+  },
+  {
+   "value": 0.2,
+   "what": "change San Marino 1965 to 1973"
+  },
+  {
+   "value": 0.668896,
+   "what": "percent change San Marino 1965 to 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1966 to 1967"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1966 to 1967"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1966 to 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1966 to 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1966 to 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1966 to 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1966 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1966 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1966 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1966 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1966 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1966 to 1972"
+  },
+  {
+   "value": 0.2,
+   "what": "change San Marino 1966 to 1973"
+  },
+  {
+   "value": 0.668896,
+   "what": "percent change San Marino 1966 to 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1967 to 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1967 to 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1967 to 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1967 to 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1967 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1967 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1967 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1967 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1967 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1967 to 1972"
+  },
+  {
+   "value": 0.2,
+   "what": "change San Marino 1967 to 1973"
+  },
+  {
+   "value": 0.668896,
+   "what": "percent change San Marino 1967 to 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1968 to 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1968 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1968 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1968 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1968 to 1972"
+  },
+  {
+   "value": 0.2,
+   "what": "change San Marino 1968 to 1973"
+  },
+  {
+   "value": 0.668896,
+   "what": "percent change San Marino 1968 to 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1969 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1969 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1969 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1969 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1969 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1969 to 1972"
+  },
+  {
+   "value": 0.2,
+   "what": "change San Marino 1969 to 1973"
+  },
+  {
+   "value": 0.668896,
+   "what": "percent change San Marino 1969 to 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1970 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1970 to 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1970 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1970 to 1972"
+  },
+  {
+   "value": 0.2,
+   "what": "change San Marino 1970 to 1973"
+  },
+  {
+   "value": 0.668896,
+   "what": "percent change San Marino 1970 to 1973"
+  },
+  {
+   "value": 0.0,
+   "what": "change San Marino 1971 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change San Marino 1971 to 1972"
+  },
+  {
+   "value": 0.2,
+   "what": "change San Marino 1971 to 1973"
+  },
+  {
+   "value": 0.668896,
+   "what": "percent change San Marino 1971 to 1973"
+  },
+  {
+   "value": 0.2,
+   "what": "change San Marino 1972 to 1973"
+  },
+  {
+   "value": 0.668896,
+   "what": "percent change San Marino 1972 to 1973"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Myanmar: 1964 vs 1965"
+  },
+  {
+   "value": 1.010582,
+   "what": "ratio Myanmar: 1964 / 1965"
+  },
+  {
+   "value": 0.989529,
+   "what": "ratio Myanmar: 1965 / 1964"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Myanmar: 1964 vs 1966"
+  },
+  {
+   "value": 1.015957,
+   "what": "ratio Myanmar: 1964 / 1966"
+  },
+  {
+   "value": 0.984293,
+   "what": "ratio Myanmar: 1966 / 1964"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Myanmar: 1964 vs 1967"
+  },
+  {
+   "value": 1.026882,
+   "what": "ratio Myanmar: 1964 / 1967"
+  },
+  {
+   "value": 0.973822,
+   "what": "ratio Myanmar: 1967 / 1964"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Myanmar: 1964 vs 1968"
+  },
+  {
+   "value": 1.032432,
+   "what": "ratio Myanmar: 1964 / 1968"
+  },
+  {
+   "value": 0.968586,
+   "what": "ratio Myanmar: 1968 / 1964"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Myanmar: 1964 vs 1969"
+  },
+  {
+   "value": 1.032432,
+   "what": "ratio Myanmar: 1964 / 1969"
+  },
+  {
+   "value": 0.968586,
+   "what": "ratio Myanmar: 1969 / 1964"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Myanmar: 1964 vs 1970"
+  },
+  {
+   "value": 1.032432,
+   "what": "ratio Myanmar: 1964 / 1970"
+  },
+  {
+   "value": 0.968586,
+   "what": "ratio Myanmar: 1970 / 1964"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Myanmar: 1964 vs 1971"
+  },
+  {
+   "value": 1.032432,
+   "what": "ratio Myanmar: 1964 / 1971"
+  },
+  {
+   "value": 0.968586,
+   "what": "ratio Myanmar: 1971 / 1964"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Myanmar: 1964 vs 1972"
+  },
+  {
+   "value": 1.026882,
+   "what": "ratio Myanmar: 1964 / 1972"
+  },
+  {
+   "value": 0.973822,
+   "what": "ratio Myanmar: 1972 / 1964"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Myanmar: 1964 vs 1973"
+  },
+  {
+   "value": 1.026882,
+   "what": "ratio Myanmar: 1964 / 1973"
+  },
+  {
+   "value": 0.973822,
+   "what": "ratio Myanmar: 1973 / 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Myanmar: 1965 vs 1966"
+  },
+  {
+   "value": 1.005319,
+   "what": "ratio Myanmar: 1965 / 1966"
+  },
+  {
+   "value": 0.994709,
+   "what": "ratio Myanmar: 1966 / 1965"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Myanmar: 1965 vs 1967"
+  },
+  {
+   "value": 1.016129,
+   "what": "ratio Myanmar: 1965 / 1967"
+  },
+  {
+   "value": 0.984127,
+   "what": "ratio Myanmar: 1967 / 1965"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Myanmar: 1965 vs 1968"
+  },
+  {
+   "value": 1.021622,
+   "what": "ratio Myanmar: 1965 / 1968"
+  },
+  {
+   "value": 0.978836,
+   "what": "ratio Myanmar: 1968 / 1965"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Myanmar: 1965 vs 1969"
+  },
+  {
+   "value": 1.021622,
+   "what": "ratio Myanmar: 1965 / 1969"
+  },
+  {
+   "value": 0.978836,
+   "what": "ratio Myanmar: 1969 / 1965"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Myanmar: 1965 vs 1970"
+  },
+  {
+   "value": 1.021622,
+   "what": "ratio Myanmar: 1965 / 1970"
+  },
+  {
+   "value": 0.978836,
+   "what": "ratio Myanmar: 1970 / 1965"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Myanmar: 1965 vs 1971"
+  },
+  {
+   "value": 1.021622,
+   "what": "ratio Myanmar: 1965 / 1971"
+  },
+  {
+   "value": 0.978836,
+   "what": "ratio Myanmar: 1971 / 1965"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Myanmar: 1965 vs 1972"
+  },
+  {
+   "value": 1.016129,
+   "what": "ratio Myanmar: 1965 / 1972"
+  },
+  {
+   "value": 0.984127,
+   "what": "ratio Myanmar: 1972 / 1965"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Myanmar: 1965 vs 1973"
+  },
+  {
+   "value": 1.016129,
+   "what": "ratio Myanmar: 1965 / 1973"
+  },
+  {
+   "value": 0.984127,
+   "what": "ratio Myanmar: 1973 / 1965"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Myanmar: 1966 vs 1967"
+  },
+  {
+   "value": 1.010753,
+   "what": "ratio Myanmar: 1966 / 1967"
+  },
+  {
+   "value": 0.989362,
+   "what": "ratio Myanmar: 1967 / 1966"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Myanmar: 1966 vs 1968"
+  },
+  {
+   "value": 1.016216,
+   "what": "ratio Myanmar: 1966 / 1968"
+  },
+  {
+   "value": 0.984043,
+   "what": "ratio Myanmar: 1968 / 1966"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Myanmar: 1966 vs 1969"
+  },
+  {
+   "value": 1.016216,
+   "what": "ratio Myanmar: 1966 / 1969"
+  },
+  {
+   "value": 0.984043,
+   "what": "ratio Myanmar: 1969 / 1966"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Myanmar: 1966 vs 1970"
+  },
+  {
+   "value": 1.016216,
+   "what": "ratio Myanmar: 1966 / 1970"
+  },
+  {
+   "value": 0.984043,
+   "what": "ratio Myanmar: 1970 / 1966"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Myanmar: 1966 vs 1971"
+  },
+  {
+   "value": 1.016216,
+   "what": "ratio Myanmar: 1966 / 1971"
+  },
+  {
+   "value": 0.984043,
+   "what": "ratio Myanmar: 1971 / 1966"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Myanmar: 1966 vs 1972"
+  },
+  {
+   "value": 1.010753,
+   "what": "ratio Myanmar: 1966 / 1972"
+  },
+  {
+   "value": 0.989362,
+   "what": "ratio Myanmar: 1972 / 1966"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Myanmar: 1966 vs 1973"
+  },
+  {
+   "value": 1.010753,
+   "what": "ratio Myanmar: 1966 / 1973"
+  },
+  {
+   "value": 0.989362,
+   "what": "ratio Myanmar: 1973 / 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Myanmar: 1967 vs 1968"
+  },
+  {
+   "value": 1.005405,
+   "what": "ratio Myanmar: 1967 / 1968"
+  },
+  {
+   "value": 0.994624,
+   "what": "ratio Myanmar: 1968 / 1967"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Myanmar: 1967 vs 1969"
+  },
+  {
+   "value": 1.005405,
+   "what": "ratio Myanmar: 1967 / 1969"
+  },
+  {
+   "value": 0.994624,
+   "what": "ratio Myanmar: 1969 / 1967"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Myanmar: 1967 vs 1970"
+  },
+  {
+   "value": 1.005405,
+   "what": "ratio Myanmar: 1967 / 1970"
+  },
+  {
+   "value": 0.994624,
+   "what": "ratio Myanmar: 1970 / 1967"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Myanmar: 1967 vs 1971"
+  },
+  {
+   "value": 1.005405,
+   "what": "ratio Myanmar: 1967 / 1971"
+  },
+  {
+   "value": 0.994624,
+   "what": "ratio Myanmar: 1971 / 1967"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Myanmar: 1967 vs 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1967 / 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1972 / 1967"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Myanmar: 1967 vs 1973"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1967 / 1973"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1973 / 1967"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Myanmar: 1968 vs 1969"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1968 / 1969"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1969 / 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Myanmar: 1968 vs 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1968 / 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1970 / 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Myanmar: 1968 vs 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1968 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1971 / 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Myanmar: 1968 vs 1972"
+  },
+  {
+   "value": 0.994624,
+   "what": "ratio Myanmar: 1968 / 1972"
+  },
+  {
+   "value": 1.005405,
+   "what": "ratio Myanmar: 1972 / 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Myanmar: 1968 vs 1973"
+  },
+  {
+   "value": 0.994624,
+   "what": "ratio Myanmar: 1968 / 1973"
+  },
+  {
+   "value": 1.005405,
+   "what": "ratio Myanmar: 1973 / 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Myanmar: 1969 vs 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1969 / 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1970 / 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Myanmar: 1969 vs 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1969 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1971 / 1969"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Myanmar: 1969 vs 1972"
+  },
+  {
+   "value": 0.994624,
+   "what": "ratio Myanmar: 1969 / 1972"
+  },
+  {
+   "value": 1.005405,
+   "what": "ratio Myanmar: 1972 / 1969"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Myanmar: 1969 vs 1973"
+  },
+  {
+   "value": 0.994624,
+   "what": "ratio Myanmar: 1969 / 1973"
+  },
+  {
+   "value": 1.005405,
+   "what": "ratio Myanmar: 1973 / 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Myanmar: 1970 vs 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1970 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1971 / 1970"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Myanmar: 1970 vs 1972"
+  },
+  {
+   "value": 0.994624,
+   "what": "ratio Myanmar: 1970 / 1972"
+  },
+  {
+   "value": 1.005405,
+   "what": "ratio Myanmar: 1972 / 1970"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Myanmar: 1970 vs 1973"
+  },
+  {
+   "value": 0.994624,
+   "what": "ratio Myanmar: 1970 / 1973"
+  },
+  {
+   "value": 1.005405,
+   "what": "ratio Myanmar: 1973 / 1970"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Myanmar: 1971 vs 1972"
+  },
+  {
+   "value": 0.994624,
+   "what": "ratio Myanmar: 1971 / 1972"
+  },
+  {
+   "value": 1.005405,
+   "what": "ratio Myanmar: 1972 / 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Myanmar: 1971 vs 1973"
+  },
+  {
+   "value": 0.994624,
+   "what": "ratio Myanmar: 1971 / 1973"
+  },
+  {
+   "value": 1.005405,
+   "what": "ratio Myanmar: 1973 / 1971"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Myanmar: 1972 vs 1973"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1972 / 1973"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Myanmar: 1973 / 1972"
+  },
+  {
+   "value": 0.1,
+   "what": "difference San Marino: 1964 vs 1965"
+  },
+  {
+   "value": 0.996656,
+   "what": "ratio San Marino: 1964 / 1965"
+  },
+  {
+   "value": 1.003356,
+   "what": "ratio San Marino: 1965 / 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "difference San Marino: 1964 vs 1966"
+  },
+  {
+   "value": 0.996656,
+   "what": "ratio San Marino: 1964 / 1966"
+  },
+  {
+   "value": 1.003356,
+   "what": "ratio San Marino: 1966 / 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "difference San Marino: 1964 vs 1967"
+  },
+  {
+   "value": 0.996656,
+   "what": "ratio San Marino: 1964 / 1967"
+  },
+  {
+   "value": 1.003356,
+   "what": "ratio San Marino: 1967 / 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "difference San Marino: 1964 vs 1968"
+  },
+  {
+   "value": 0.996656,
+   "what": "ratio San Marino: 1964 / 1968"
+  },
+  {
+   "value": 1.003356,
+   "what": "ratio San Marino: 1968 / 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "difference San Marino: 1964 vs 1969"
+  },
+  {
+   "value": 0.996656,
+   "what": "ratio San Marino: 1964 / 1969"
+  },
+  {
+   "value": 1.003356,
+   "what": "ratio San Marino: 1969 / 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "difference San Marino: 1964 vs 1970"
+  },
+  {
+   "value": 0.996656,
+   "what": "ratio San Marino: 1964 / 1970"
+  },
+  {
+   "value": 1.003356,
+   "what": "ratio San Marino: 1970 / 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "difference San Marino: 1964 vs 1971"
+  },
+  {
+   "value": 0.996656,
+   "what": "ratio San Marino: 1964 / 1971"
+  },
+  {
+   "value": 1.003356,
+   "what": "ratio San Marino: 1971 / 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "difference San Marino: 1964 vs 1972"
+  },
+  {
+   "value": 0.996656,
+   "what": "ratio San Marino: 1964 / 1972"
+  },
+  {
+   "value": 1.003356,
+   "what": "ratio San Marino: 1972 / 1964"
+  },
+  {
+   "value": 0.3,
+   "what": "difference San Marino: 1964 vs 1973"
+  },
+  {
+   "value": 0.990033,
+   "what": "ratio San Marino: 1964 / 1973"
+  },
+  {
+   "value": 1.010067,
+   "what": "ratio San Marino: 1973 / 1964"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1965 vs 1966"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1965 / 1966"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1966 / 1965"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1965 vs 1967"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1965 / 1967"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1967 / 1965"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1965 vs 1968"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1965 / 1968"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1968 / 1965"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1965 vs 1969"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1965 / 1969"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1969 / 1965"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1965 vs 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1965 / 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1970 / 1965"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1965 vs 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1965 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1971 / 1965"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1965 vs 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1965 / 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1972 / 1965"
+  },
+  {
+   "value": 0.2,
+   "what": "difference San Marino: 1965 vs 1973"
+  },
+  {
+   "value": 0.993355,
+   "what": "ratio San Marino: 1965 / 1973"
+  },
+  {
+   "value": 1.006689,
+   "what": "ratio San Marino: 1973 / 1965"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1966 vs 1967"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1966 / 1967"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1967 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1966 vs 1968"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1966 / 1968"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1968 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1966 vs 1969"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1966 / 1969"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1969 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1966 vs 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1966 / 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1970 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1966 vs 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1966 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1971 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1966 vs 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1966 / 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1972 / 1966"
+  },
+  {
+   "value": 0.2,
+   "what": "difference San Marino: 1966 vs 1973"
+  },
+  {
+   "value": 0.993355,
+   "what": "ratio San Marino: 1966 / 1973"
+  },
+  {
+   "value": 1.006689,
+   "what": "ratio San Marino: 1973 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1967 vs 1968"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1967 / 1968"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1968 / 1967"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1967 vs 1969"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1967 / 1969"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1969 / 1967"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1967 vs 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1967 / 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1970 / 1967"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1967 vs 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1967 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1971 / 1967"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1967 vs 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1967 / 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1972 / 1967"
+  },
+  {
+   "value": 0.2,
+   "what": "difference San Marino: 1967 vs 1973"
+  },
+  {
+   "value": 0.993355,
+   "what": "ratio San Marino: 1967 / 1973"
+  },
+  {
+   "value": 1.006689,
+   "what": "ratio San Marino: 1973 / 1967"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 1969"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1968 / 1969"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1969 / 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1968 / 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1970 / 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1968 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1971 / 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1968 vs 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1968 / 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1972 / 1968"
+  },
+  {
+   "value": 0.2,
+   "what": "difference San Marino: 1968 vs 1973"
+  },
+  {
+   "value": 0.993355,
+   "what": "ratio San Marino: 1968 / 1973"
+  },
+  {
+   "value": 1.006689,
+   "what": "ratio San Marino: 1973 / 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1969 vs 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1969 / 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1970 / 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1969 vs 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1969 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1971 / 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1969 vs 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1969 / 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1972 / 1969"
+  },
+  {
+   "value": 0.2,
+   "what": "difference San Marino: 1969 vs 1973"
+  },
+  {
+   "value": 0.993355,
+   "what": "ratio San Marino: 1969 / 1973"
+  },
+  {
+   "value": 1.006689,
+   "what": "ratio San Marino: 1973 / 1969"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1970 vs 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1970 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1971 / 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1970 vs 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1970 / 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1972 / 1970"
+  },
+  {
+   "value": 0.2,
+   "what": "difference San Marino: 1970 vs 1973"
+  },
+  {
+   "value": 0.993355,
+   "what": "ratio San Marino: 1970 / 1973"
+  },
+  {
+   "value": 1.006689,
+   "what": "ratio San Marino: 1973 / 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "difference San Marino: 1971 vs 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1971 / 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio San Marino: 1972 / 1971"
+  },
+  {
+   "value": 0.2,
+   "what": "difference San Marino: 1971 vs 1973"
+  },
+  {
+   "value": 0.993355,
+   "what": "ratio San Marino: 1971 / 1973"
+  },
+  {
+   "value": 1.006689,
+   "what": "ratio San Marino: 1973 / 1971"
+  },
+  {
+   "value": 0.2,
+   "what": "difference San Marino: 1972 vs 1973"
+  },
+  {
+   "value": 0.993355,
+   "what": "ratio San Marino: 1972 / 1973"
+  },
+  {
+   "value": 1.006689,
+   "what": "ratio San Marino: 1973 / 1972"
+  },
+  {
+   "value": 10.7,
+   "what": "difference at 1964: Myanmar vs San Marino"
+  },
+  {
+   "value": 11.0,
+   "what": "difference at 1965: Myanmar vs San Marino"
+  },
+  {
+   "value": 11.1,
+   "what": "difference at 1966: Myanmar vs San Marino"
+  },
+  {
+   "value": 11.3,
+   "what": "difference at 1967: Myanmar vs San Marino"
+  },
+  {
+   "value": 11.4,
+   "what": "difference at 1968: Myanmar vs San Marino"
+  },
+  {
+   "value": 11.4,
+   "what": "difference at 1969: Myanmar vs San Marino"
+  },
+  {
+   "value": 11.4,
+   "what": "difference at 1970: Myanmar vs San Marino"
+  },
+  {
+   "value": 11.4,
+   "what": "difference at 1971: Myanmar vs San Marino"
+  },
+  {
+   "value": 11.3,
+   "what": "difference at 1972: Myanmar vs San Marino"
+  },
+  {
+   "value": 11.5,
+   "what": "difference at 1973: Myanmar vs San Marino"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1964",
+   "1965",
+   "1966",
+   "1967",
+   "1968",
+   "1969",
+   "1970",
+   "1971",
+   "1972",
+   "1973"
+  ],
+  "series": [
+   "Myanmar",
+   "San Marino"
+  ]
+ }
+}

@@ -1,0 +1,2809 @@
+{
+ "id": "c035",
+ "type": "line",
+ "complexity": "5+",
+ "unit": "million people",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Population, 5 countries, 1960-1972",
+ "x_label": "Year",
+ "y_label": "Population (million people)",
+ "values": [
+  {
+   "x": "1960",
+   "series": "Guernsey",
+   "value": 0.0
+  },
+  {
+   "x": "1962",
+   "series": "Guernsey",
+   "value": 0.0
+  },
+  {
+   "x": "1964",
+   "series": "Guernsey",
+   "value": 0.0
+  },
+  {
+   "x": "1966",
+   "series": "Guernsey",
+   "value": 0.1
+  },
+  {
+   "x": "1968",
+   "series": "Guernsey",
+   "value": 0.1
+  },
+  {
+   "x": "1970",
+   "series": "Guernsey",
+   "value": 0.1
+  },
+  {
+   "x": "1972",
+   "series": "Guernsey",
+   "value": 0.1
+  },
+  {
+   "x": "1960",
+   "series": "Israel",
+   "value": 1.9
+  },
+  {
+   "x": "1962",
+   "series": "Israel",
+   "value": 2.0
+  },
+  {
+   "x": "1964",
+   "series": "Israel",
+   "value": 2.2
+  },
+  {
+   "x": "1966",
+   "series": "Israel",
+   "value": 2.4
+  },
+  {
+   "x": "1968",
+   "series": "Israel",
+   "value": 2.6
+  },
+  {
+   "x": "1970",
+   "series": "Israel",
+   "value": 2.9
+  },
+  {
+   "x": "1972",
+   "series": "Israel",
+   "value": 3.1
+  },
+  {
+   "x": "1960",
+   "series": "Lesotho",
+   "value": 0.7
+  },
+  {
+   "x": "1962",
+   "series": "Lesotho",
+   "value": 0.8
+  },
+  {
+   "x": "1964",
+   "series": "Lesotho",
+   "value": 0.8
+  },
+  {
+   "x": "1966",
+   "series": "Lesotho",
+   "value": 0.9
+  },
+  {
+   "x": "1968",
+   "series": "Lesotho",
+   "value": 0.9
+  },
+  {
+   "x": "1970",
+   "series": "Lesotho",
+   "value": 1.0
+  },
+  {
+   "x": "1972",
+   "series": "Lesotho",
+   "value": 1.1
+  },
+  {
+   "x": "1960",
+   "series": "Palau",
+   "value": 0.0
+  },
+  {
+   "x": "1962",
+   "series": "Palau",
+   "value": 0.0
+  },
+  {
+   "x": "1964",
+   "series": "Palau",
+   "value": 0.0
+  },
+  {
+   "x": "1966",
+   "series": "Palau",
+   "value": 0.0
+  },
+  {
+   "x": "1968",
+   "series": "Palau",
+   "value": 0.0
+  },
+  {
+   "x": "1970",
+   "series": "Palau",
+   "value": 0.0
+  },
+  {
+   "x": "1972",
+   "series": "Palau",
+   "value": 0.0
+  },
+  {
+   "x": "1960",
+   "series": "Thailand",
+   "value": 26.9
+  },
+  {
+   "x": "1962",
+   "series": "Thailand",
+   "value": 28.5
+  },
+  {
+   "x": "1964",
+   "series": "Thailand",
+   "value": 30.2
+  },
+  {
+   "x": "1966",
+   "series": "Thailand",
+   "value": 32.1
+  },
+  {
+   "x": "1968",
+   "series": "Thailand",
+   "value": 34.0
+  },
+  {
+   "x": "1970",
+   "series": "Thailand",
+   "value": 36.0
+  },
+  {
+   "x": "1972",
+   "series": "Thailand",
+   "value": 37.9
+  }
+ ],
+ "series": {
+  "Guernsey": {
+   "first": {
+    "at": "1960",
+    "value": 0.0
+   },
+   "last": {
+    "at": "1972",
+    "value": 0.1
+   },
+   "change": 0.1,
+   "direction": "up",
+   "pct_change": null,
+   "max": {
+    "at": "1966",
+    "value": 0.1
+   },
+   "min": {
+    "at": "1960",
+    "value": 0.0
+   },
+   "mean": 0.05714285714285715,
+   "largest_step": {
+    "from": "1964",
+    "to": "1966",
+    "change": 0.1
+   },
+   "steps": [
+    {
+     "from": "1960",
+     "to": "1962",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1962",
+     "to": "1964",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1964",
+     "to": "1966",
+     "change": 0.1,
+     "direction": "up"
+    },
+    {
+     "from": "1966",
+     "to": "1968",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1968",
+     "to": "1970",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1970",
+     "to": "1972",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Israel": {
+   "first": {
+    "at": "1960",
+    "value": 1.9
+   },
+   "last": {
+    "at": "1972",
+    "value": 3.1
+   },
+   "change": 1.2000000000000002,
+   "direction": "up",
+   "pct_change": 63.15789473684211,
+   "max": {
+    "at": "1972",
+    "value": 3.1
+   },
+   "min": {
+    "at": "1960",
+    "value": 1.9
+   },
+   "mean": 2.442857142857143,
+   "largest_step": {
+    "from": "1968",
+    "to": "1970",
+    "change": 0.2999999999999998
+   },
+   "steps": [
+    {
+     "from": "1960",
+     "to": "1962",
+     "change": 0.10000000000000009,
+     "direction": "up"
+    },
+    {
+     "from": "1962",
+     "to": "1964",
+     "change": 0.20000000000000018,
+     "direction": "up"
+    },
+    {
+     "from": "1964",
+     "to": "1966",
+     "change": 0.19999999999999973,
+     "direction": "up"
+    },
+    {
+     "from": "1966",
+     "to": "1968",
+     "change": 0.20000000000000018,
+     "direction": "up"
+    },
+    {
+     "from": "1968",
+     "to": "1970",
+     "change": 0.2999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "1970",
+     "to": "1972",
+     "change": 0.20000000000000018,
+     "direction": "up"
+    }
+   ]
+  },
+  "Lesotho": {
+   "first": {
+    "at": "1960",
+    "value": 0.7
+   },
+   "last": {
+    "at": "1972",
+    "value": 1.1
+   },
+   "change": 0.40000000000000013,
+   "direction": "up",
+   "pct_change": 57.14285714285716,
+   "max": {
+    "at": "1972",
+    "value": 1.1
+   },
+   "min": {
+    "at": "1960",
+    "value": 0.7
+   },
+   "mean": 0.8857142857142858,
+   "largest_step": {
+    "from": "1960",
+    "to": "1962",
+    "change": 0.10000000000000009
+   },
+   "steps": [
+    {
+     "from": "1960",
+     "to": "1962",
+     "change": 0.10000000000000009,
+     "direction": "up"
+    },
+    {
+     "from": "1962",
+     "to": "1964",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1964",
+     "to": "1966",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "1966",
+     "to": "1968",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1968",
+     "to": "1970",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "1970",
+     "to": "1972",
+     "change": 0.10000000000000009,
+     "direction": "up"
+    }
+   ]
+  },
+  "Palau": {
+   "first": {
+    "at": "1960",
+    "value": 0.0
+   },
+   "last": {
+    "at": "1972",
+    "value": 0.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": null,
+   "max": {
+    "at": "1960",
+    "value": 0.0
+   },
+   "min": {
+    "at": "1960",
+    "value": 0.0
+   },
+   "mean": 0.0,
+   "largest_step": {
+    "from": "1960",
+    "to": "1962",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "1960",
+     "to": "1962",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1962",
+     "to": "1964",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1964",
+     "to": "1966",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1966",
+     "to": "1968",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1968",
+     "to": "1970",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1970",
+     "to": "1972",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Thailand": {
+   "first": {
+    "at": "1960",
+    "value": 26.9
+   },
+   "last": {
+    "at": "1972",
+    "value": 37.9
+   },
+   "change": 11.0,
+   "direction": "up",
+   "pct_change": 40.89219330855019,
+   "max": {
+    "at": "1972",
+    "value": 37.9
+   },
+   "min": {
+    "at": "1960",
+    "value": 26.9
+   },
+   "mean": 32.22857142857143,
+   "largest_step": {
+    "from": "1968",
+    "to": "1970",
+    "change": 2.0
+   },
+   "steps": [
+    {
+     "from": "1960",
+     "to": "1962",
+     "change": 1.6000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "1962",
+     "to": "1964",
+     "change": 1.6999999999999993,
+     "direction": "up"
+    },
+    {
+     "from": "1964",
+     "to": "1966",
+     "change": 1.9000000000000021,
+     "direction": "up"
+    },
+    {
+     "from": "1966",
+     "to": "1968",
+     "change": 1.8999999999999986,
+     "direction": "up"
+    },
+    {
+     "from": "1968",
+     "to": "1970",
+     "change": 2.0,
+     "direction": "up"
+    },
+    {
+     "from": "1970",
+     "to": "1972",
+     "change": 1.8999999999999986,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1960": {
+   "max": {
+    "series": "Thailand",
+    "value": 26.9
+   },
+   "min": {
+    "series": "Guernsey",
+    "value": 0.0
+   }
+  },
+  "1962": {
+   "max": {
+    "series": "Thailand",
+    "value": 28.5
+   },
+   "min": {
+    "series": "Guernsey",
+    "value": 0.0
+   }
+  },
+  "1964": {
+   "max": {
+    "series": "Thailand",
+    "value": 30.2
+   },
+   "min": {
+    "series": "Guernsey",
+    "value": 0.0
+   }
+  },
+  "1966": {
+   "max": {
+    "series": "Thailand",
+    "value": 32.1
+   },
+   "min": {
+    "series": "Palau",
+    "value": 0.0
+   }
+  },
+  "1968": {
+   "max": {
+    "series": "Thailand",
+    "value": 34.0
+   },
+   "min": {
+    "series": "Palau",
+    "value": 0.0
+   }
+  },
+  "1970": {
+   "max": {
+    "series": "Thailand",
+    "value": 36.0
+   },
+   "min": {
+    "series": "Palau",
+    "value": 0.0
+   }
+  },
+  "1972": {
+   "max": {
+    "series": "Thailand",
+    "value": 37.9
+   },
+   "min": {
+    "series": "Palau",
+    "value": 0.0
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1972",
+   "series": "Thailand",
+   "value": 37.9
+  },
+  "min": {
+   "x": "1960",
+   "series": "Guernsey",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.0,
+   "what": "value Guernsey at 1960"
+  },
+  {
+   "value": 0.0,
+   "what": "value Guernsey at 1962"
+  },
+  {
+   "value": 0.0,
+   "what": "value Guernsey at 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "value Guernsey at 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "value Guernsey at 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "value Guernsey at 1970"
+  },
+  {
+   "value": 0.1,
+   "what": "value Guernsey at 1972"
+  },
+  {
+   "value": 1.9,
+   "what": "value Israel at 1960"
+  },
+  {
+   "value": 2.0,
+   "what": "value Israel at 1962"
+  },
+  {
+   "value": 2.2,
+   "what": "value Israel at 1964"
+  },
+  {
+   "value": 2.4,
+   "what": "value Israel at 1966"
+  },
+  {
+   "value": 2.6,
+   "what": "value Israel at 1968"
+  },
+  {
+   "value": 2.9,
+   "what": "value Israel at 1970"
+  },
+  {
+   "value": 3.1,
+   "what": "value Israel at 1972"
+  },
+  {
+   "value": 0.7,
+   "what": "value Lesotho at 1960"
+  },
+  {
+   "value": 0.8,
+   "what": "value Lesotho at 1962"
+  },
+  {
+   "value": 0.8,
+   "what": "value Lesotho at 1964"
+  },
+  {
+   "value": 0.9,
+   "what": "value Lesotho at 1966"
+  },
+  {
+   "value": 0.9,
+   "what": "value Lesotho at 1968"
+  },
+  {
+   "value": 1.0,
+   "what": "value Lesotho at 1970"
+  },
+  {
+   "value": 1.1,
+   "what": "value Lesotho at 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "value Palau at 1960"
+  },
+  {
+   "value": 0.0,
+   "what": "value Palau at 1962"
+  },
+  {
+   "value": 0.0,
+   "what": "value Palau at 1964"
+  },
+  {
+   "value": 0.0,
+   "what": "value Palau at 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "value Palau at 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "value Palau at 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "value Palau at 1972"
+  },
+  {
+   "value": 26.9,
+   "what": "value Thailand at 1960"
+  },
+  {
+   "value": 28.5,
+   "what": "value Thailand at 1962"
+  },
+  {
+   "value": 30.2,
+   "what": "value Thailand at 1964"
+  },
+  {
+   "value": 32.1,
+   "what": "value Thailand at 1966"
+  },
+  {
+   "value": 34.0,
+   "what": "value Thailand at 1968"
+  },
+  {
+   "value": 36.0,
+   "what": "value Thailand at 1970"
+  },
+  {
+   "value": 37.9,
+   "what": "value Thailand at 1972"
+  },
+  {
+   "value": 0.1,
+   "what": "change Guernsey 1960 to 1972"
+  },
+  {
+   "value": 0.057143,
+   "what": "mean Guernsey"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guernsey 1960 to 1962"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guernsey 1960 to 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "change Guernsey 1960 to 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "change Guernsey 1960 to 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "change Guernsey 1960 to 1970"
+  },
+  {
+   "value": 0.1,
+   "what": "change Guernsey 1960 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guernsey 1962 to 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "change Guernsey 1962 to 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "change Guernsey 1962 to 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "change Guernsey 1962 to 1970"
+  },
+  {
+   "value": 0.1,
+   "what": "change Guernsey 1962 to 1972"
+  },
+  {
+   "value": 0.1,
+   "what": "change Guernsey 1964 to 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "change Guernsey 1964 to 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "change Guernsey 1964 to 1970"
+  },
+  {
+   "value": 0.1,
+   "what": "change Guernsey 1964 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guernsey 1966 to 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Guernsey 1966 to 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guernsey 1966 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Guernsey 1966 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guernsey 1966 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Guernsey 1966 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guernsey 1968 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Guernsey 1968 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guernsey 1968 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Guernsey 1968 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "change Guernsey 1970 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Guernsey 1970 to 1972"
+  },
+  {
+   "value": 1.2,
+   "what": "change Israel 1960 to 1972"
+  },
+  {
+   "value": 2.442857,
+   "what": "mean Israel"
+  },
+  {
+   "value": 63.157895,
+   "what": "percent change Israel"
+  },
+  {
+   "value": 0.1,
+   "what": "change Israel 1960 to 1962"
+  },
+  {
+   "value": 5.263158,
+   "what": "percent change Israel 1960 to 1962"
+  },
+  {
+   "value": 0.3,
+   "what": "change Israel 1960 to 1964"
+  },
+  {
+   "value": 15.789474,
+   "what": "percent change Israel 1960 to 1964"
+  },
+  {
+   "value": 0.5,
+   "what": "change Israel 1960 to 1966"
+  },
+  {
+   "value": 26.315789,
+   "what": "percent change Israel 1960 to 1966"
+  },
+  {
+   "value": 0.7,
+   "what": "change Israel 1960 to 1968"
+  },
+  {
+   "value": 36.842105,
+   "what": "percent change Israel 1960 to 1968"
+  },
+  {
+   "value": 1.0,
+   "what": "change Israel 1960 to 1970"
+  },
+  {
+   "value": 52.631579,
+   "what": "percent change Israel 1960 to 1970"
+  },
+  {
+   "value": 1.2,
+   "what": "change Israel 1960 to 1972"
+  },
+  {
+   "value": 63.157895,
+   "what": "percent change Israel 1960 to 1972"
+  },
+  {
+   "value": 0.2,
+   "what": "change Israel 1962 to 1964"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Israel 1962 to 1964"
+  },
+  {
+   "value": 0.4,
+   "what": "change Israel 1962 to 1966"
+  },
+  {
+   "value": 20.0,
+   "what": "percent change Israel 1962 to 1966"
+  },
+  {
+   "value": 0.6,
+   "what": "change Israel 1962 to 1968"
+  },
+  {
+   "value": 30.0,
+   "what": "percent change Israel 1962 to 1968"
+  },
+  {
+   "value": 0.9,
+   "what": "change Israel 1962 to 1970"
+  },
+  {
+   "value": 45.0,
+   "what": "percent change Israel 1962 to 1970"
+  },
+  {
+   "value": 1.1,
+   "what": "change Israel 1962 to 1972"
+  },
+  {
+   "value": 55.0,
+   "what": "percent change Israel 1962 to 1972"
+  },
+  {
+   "value": 0.2,
+   "what": "change Israel 1964 to 1966"
+  },
+  {
+   "value": 9.090909,
+   "what": "percent change Israel 1964 to 1966"
+  },
+  {
+   "value": 0.4,
+   "what": "change Israel 1964 to 1968"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Israel 1964 to 1968"
+  },
+  {
+   "value": 0.7,
+   "what": "change Israel 1964 to 1970"
+  },
+  {
+   "value": 31.818182,
+   "what": "percent change Israel 1964 to 1970"
+  },
+  {
+   "value": 0.9,
+   "what": "change Israel 1964 to 1972"
+  },
+  {
+   "value": 40.909091,
+   "what": "percent change Israel 1964 to 1972"
+  },
+  {
+   "value": 0.2,
+   "what": "change Israel 1966 to 1968"
+  },
+  {
+   "value": 8.333333,
+   "what": "percent change Israel 1966 to 1968"
+  },
+  {
+   "value": 0.5,
+   "what": "change Israel 1966 to 1970"
+  },
+  {
+   "value": 20.833333,
+   "what": "percent change Israel 1966 to 1970"
+  },
+  {
+   "value": 0.7,
+   "what": "change Israel 1966 to 1972"
+  },
+  {
+   "value": 29.166667,
+   "what": "percent change Israel 1966 to 1972"
+  },
+  {
+   "value": 0.3,
+   "what": "change Israel 1968 to 1970"
+  },
+  {
+   "value": 11.538462,
+   "what": "percent change Israel 1968 to 1970"
+  },
+  {
+   "value": 0.5,
+   "what": "change Israel 1968 to 1972"
+  },
+  {
+   "value": 19.230769,
+   "what": "percent change Israel 1968 to 1972"
+  },
+  {
+   "value": 0.2,
+   "what": "change Israel 1970 to 1972"
+  },
+  {
+   "value": 6.896552,
+   "what": "percent change Israel 1970 to 1972"
+  },
+  {
+   "value": 0.4,
+   "what": "change Lesotho 1960 to 1972"
+  },
+  {
+   "value": 0.885714,
+   "what": "mean Lesotho"
+  },
+  {
+   "value": 57.142857,
+   "what": "percent change Lesotho"
+  },
+  {
+   "value": 0.1,
+   "what": "change Lesotho 1960 to 1962"
+  },
+  {
+   "value": 14.285714,
+   "what": "percent change Lesotho 1960 to 1962"
+  },
+  {
+   "value": 0.1,
+   "what": "change Lesotho 1960 to 1964"
+  },
+  {
+   "value": 14.285714,
+   "what": "percent change Lesotho 1960 to 1964"
+  },
+  {
+   "value": 0.2,
+   "what": "change Lesotho 1960 to 1966"
+  },
+  {
+   "value": 28.571429,
+   "what": "percent change Lesotho 1960 to 1966"
+  },
+  {
+   "value": 0.2,
+   "what": "change Lesotho 1960 to 1968"
+  },
+  {
+   "value": 28.571429,
+   "what": "percent change Lesotho 1960 to 1968"
+  },
+  {
+   "value": 0.3,
+   "what": "change Lesotho 1960 to 1970"
+  },
+  {
+   "value": 42.857143,
+   "what": "percent change Lesotho 1960 to 1970"
+  },
+  {
+   "value": 0.4,
+   "what": "change Lesotho 1960 to 1972"
+  },
+  {
+   "value": 57.142857,
+   "what": "percent change Lesotho 1960 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "change Lesotho 1962 to 1964"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Lesotho 1962 to 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "change Lesotho 1962 to 1966"
+  },
+  {
+   "value": 12.5,
+   "what": "percent change Lesotho 1962 to 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "change Lesotho 1962 to 1968"
+  },
+  {
+   "value": 12.5,
+   "what": "percent change Lesotho 1962 to 1968"
+  },
+  {
+   "value": 0.2,
+   "what": "change Lesotho 1962 to 1970"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Lesotho 1962 to 1970"
+  },
+  {
+   "value": 0.3,
+   "what": "change Lesotho 1962 to 1972"
+  },
+  {
+   "value": 37.5,
+   "what": "percent change Lesotho 1962 to 1972"
+  },
+  {
+   "value": 0.1,
+   "what": "change Lesotho 1964 to 1966"
+  },
+  {
+   "value": 12.5,
+   "what": "percent change Lesotho 1964 to 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "change Lesotho 1964 to 1968"
+  },
+  {
+   "value": 12.5,
+   "what": "percent change Lesotho 1964 to 1968"
+  },
+  {
+   "value": 0.2,
+   "what": "change Lesotho 1964 to 1970"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Lesotho 1964 to 1970"
+  },
+  {
+   "value": 0.3,
+   "what": "change Lesotho 1964 to 1972"
+  },
+  {
+   "value": 37.5,
+   "what": "percent change Lesotho 1964 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "change Lesotho 1966 to 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Lesotho 1966 to 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "change Lesotho 1966 to 1970"
+  },
+  {
+   "value": 11.111111,
+   "what": "percent change Lesotho 1966 to 1970"
+  },
+  {
+   "value": 0.2,
+   "what": "change Lesotho 1966 to 1972"
+  },
+  {
+   "value": 22.222222,
+   "what": "percent change Lesotho 1966 to 1972"
+  },
+  {
+   "value": 0.1,
+   "what": "change Lesotho 1968 to 1970"
+  },
+  {
+   "value": 11.111111,
+   "what": "percent change Lesotho 1968 to 1970"
+  },
+  {
+   "value": 0.2,
+   "what": "change Lesotho 1968 to 1972"
+  },
+  {
+   "value": 22.222222,
+   "what": "percent change Lesotho 1968 to 1972"
+  },
+  {
+   "value": 0.1,
+   "what": "change Lesotho 1970 to 1972"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Lesotho 1970 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1960 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "mean Palau"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1960 to 1962"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1960 to 1964"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1960 to 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1960 to 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1960 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1960 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1962 to 1964"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1962 to 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1962 to 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1962 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1962 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1964 to 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1964 to 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1964 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1964 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1966 to 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1966 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1966 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1968 to 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1968 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "change Palau 1970 to 1972"
+  },
+  {
+   "value": 11.0,
+   "what": "change Thailand 1960 to 1972"
+  },
+  {
+   "value": 32.228571,
+   "what": "mean Thailand"
+  },
+  {
+   "value": 40.892193,
+   "what": "percent change Thailand"
+  },
+  {
+   "value": 1.6,
+   "what": "change Thailand 1960 to 1962"
+  },
+  {
+   "value": 5.947955,
+   "what": "percent change Thailand 1960 to 1962"
+  },
+  {
+   "value": 3.3,
+   "what": "change Thailand 1960 to 1964"
+  },
+  {
+   "value": 12.267658,
+   "what": "percent change Thailand 1960 to 1964"
+  },
+  {
+   "value": 5.2,
+   "what": "change Thailand 1960 to 1966"
+  },
+  {
+   "value": 19.330855,
+   "what": "percent change Thailand 1960 to 1966"
+  },
+  {
+   "value": 7.1,
+   "what": "change Thailand 1960 to 1968"
+  },
+  {
+   "value": 26.394052,
+   "what": "percent change Thailand 1960 to 1968"
+  },
+  {
+   "value": 9.1,
+   "what": "change Thailand 1960 to 1970"
+  },
+  {
+   "value": 33.828996,
+   "what": "percent change Thailand 1960 to 1970"
+  },
+  {
+   "value": 11.0,
+   "what": "change Thailand 1960 to 1972"
+  },
+  {
+   "value": 40.892193,
+   "what": "percent change Thailand 1960 to 1972"
+  },
+  {
+   "value": 1.7,
+   "what": "change Thailand 1962 to 1964"
+  },
+  {
+   "value": 5.964912,
+   "what": "percent change Thailand 1962 to 1964"
+  },
+  {
+   "value": 3.6,
+   "what": "change Thailand 1962 to 1966"
+  },
+  {
+   "value": 12.631579,
+   "what": "percent change Thailand 1962 to 1966"
+  },
+  {
+   "value": 5.5,
+   "what": "change Thailand 1962 to 1968"
+  },
+  {
+   "value": 19.298246,
+   "what": "percent change Thailand 1962 to 1968"
+  },
+  {
+   "value": 7.5,
+   "what": "change Thailand 1962 to 1970"
+  },
+  {
+   "value": 26.315789,
+   "what": "percent change Thailand 1962 to 1970"
+  },
+  {
+   "value": 9.4,
+   "what": "change Thailand 1962 to 1972"
+  },
+  {
+   "value": 32.982456,
+   "what": "percent change Thailand 1962 to 1972"
+  },
+  {
+   "value": 1.9,
+   "what": "change Thailand 1964 to 1966"
+  },
+  {
+   "value": 6.291391,
+   "what": "percent change Thailand 1964 to 1966"
+  },
+  {
+   "value": 3.8,
+   "what": "change Thailand 1964 to 1968"
+  },
+  {
+   "value": 12.582781,
+   "what": "percent change Thailand 1964 to 1968"
+  },
+  {
+   "value": 5.8,
+   "what": "change Thailand 1964 to 1970"
+  },
+  {
+   "value": 19.205298,
+   "what": "percent change Thailand 1964 to 1970"
+  },
+  {
+   "value": 7.7,
+   "what": "change Thailand 1964 to 1972"
+  },
+  {
+   "value": 25.496689,
+   "what": "percent change Thailand 1964 to 1972"
+  },
+  {
+   "value": 1.9,
+   "what": "change Thailand 1966 to 1968"
+  },
+  {
+   "value": 5.919003,
+   "what": "percent change Thailand 1966 to 1968"
+  },
+  {
+   "value": 3.9,
+   "what": "change Thailand 1966 to 1970"
+  },
+  {
+   "value": 12.149533,
+   "what": "percent change Thailand 1966 to 1970"
+  },
+  {
+   "value": 5.8,
+   "what": "change Thailand 1966 to 1972"
+  },
+  {
+   "value": 18.068536,
+   "what": "percent change Thailand 1966 to 1972"
+  },
+  {
+   "value": 2.0,
+   "what": "change Thailand 1968 to 1970"
+  },
+  {
+   "value": 5.882353,
+   "what": "percent change Thailand 1968 to 1970"
+  },
+  {
+   "value": 3.9,
+   "what": "change Thailand 1968 to 1972"
+  },
+  {
+   "value": 11.470588,
+   "what": "percent change Thailand 1968 to 1972"
+  },
+  {
+   "value": 1.9,
+   "what": "change Thailand 1970 to 1972"
+  },
+  {
+   "value": 5.277778,
+   "what": "percent change Thailand 1970 to 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Guernsey: 1960 vs 1962"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Guernsey: 1960 vs 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Guernsey: 1960 vs 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Guernsey: 1960 / 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Guernsey: 1960 vs 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Guernsey: 1960 / 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Guernsey: 1960 vs 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Guernsey: 1960 / 1970"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Guernsey: 1960 vs 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Guernsey: 1960 / 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Guernsey: 1962 vs 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Guernsey: 1962 vs 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Guernsey: 1962 / 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Guernsey: 1962 vs 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Guernsey: 1962 / 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Guernsey: 1962 vs 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Guernsey: 1962 / 1970"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Guernsey: 1962 vs 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Guernsey: 1962 / 1972"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Guernsey: 1964 vs 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Guernsey: 1964 / 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Guernsey: 1964 vs 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Guernsey: 1964 / 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Guernsey: 1964 vs 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Guernsey: 1964 / 1970"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Guernsey: 1964 vs 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Guernsey: 1964 / 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Guernsey: 1966 vs 1968"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Guernsey: 1966 / 1968"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Guernsey: 1968 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Guernsey: 1966 vs 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Guernsey: 1966 / 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Guernsey: 1970 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Guernsey: 1966 vs 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Guernsey: 1966 / 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Guernsey: 1972 / 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Guernsey: 1968 vs 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Guernsey: 1968 / 1970"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Guernsey: 1970 / 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Guernsey: 1968 vs 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Guernsey: 1968 / 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Guernsey: 1972 / 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Guernsey: 1970 vs 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Guernsey: 1970 / 1972"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Guernsey: 1972 / 1970"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Israel: 1960 vs 1962"
+  },
+  {
+   "value": 0.95,
+   "what": "ratio Israel: 1960 / 1962"
+  },
+  {
+   "value": 1.052632,
+   "what": "ratio Israel: 1962 / 1960"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Israel: 1960 vs 1964"
+  },
+  {
+   "value": 0.863636,
+   "what": "ratio Israel: 1960 / 1964"
+  },
+  {
+   "value": 1.157895,
+   "what": "ratio Israel: 1964 / 1960"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Israel: 1960 vs 1966"
+  },
+  {
+   "value": 0.791667,
+   "what": "ratio Israel: 1960 / 1966"
+  },
+  {
+   "value": 1.263158,
+   "what": "ratio Israel: 1966 / 1960"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Israel: 1960 vs 1968"
+  },
+  {
+   "value": 0.730769,
+   "what": "ratio Israel: 1960 / 1968"
+  },
+  {
+   "value": 1.368421,
+   "what": "ratio Israel: 1968 / 1960"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Israel: 1960 vs 1970"
+  },
+  {
+   "value": 0.655172,
+   "what": "ratio Israel: 1960 / 1970"
+  },
+  {
+   "value": 1.526316,
+   "what": "ratio Israel: 1970 / 1960"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Israel: 1960 vs 1972"
+  },
+  {
+   "value": 0.612903,
+   "what": "ratio Israel: 1960 / 1972"
+  },
+  {
+   "value": 1.631579,
+   "what": "ratio Israel: 1972 / 1960"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Israel: 1962 vs 1964"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Israel: 1962 / 1964"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Israel: 1964 / 1962"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Israel: 1962 vs 1966"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Israel: 1962 / 1966"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Israel: 1966 / 1962"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Israel: 1962 vs 1968"
+  },
+  {
+   "value": 0.769231,
+   "what": "ratio Israel: 1962 / 1968"
+  },
+  {
+   "value": 1.3,
+   "what": "ratio Israel: 1968 / 1962"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Israel: 1962 vs 1970"
+  },
+  {
+   "value": 0.689655,
+   "what": "ratio Israel: 1962 / 1970"
+  },
+  {
+   "value": 1.45,
+   "what": "ratio Israel: 1970 / 1962"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Israel: 1962 vs 1972"
+  },
+  {
+   "value": 0.645161,
+   "what": "ratio Israel: 1962 / 1972"
+  },
+  {
+   "value": 1.55,
+   "what": "ratio Israel: 1972 / 1962"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Israel: 1964 vs 1966"
+  },
+  {
+   "value": 0.916667,
+   "what": "ratio Israel: 1964 / 1966"
+  },
+  {
+   "value": 1.090909,
+   "what": "ratio Israel: 1966 / 1964"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Israel: 1964 vs 1968"
+  },
+  {
+   "value": 0.846154,
+   "what": "ratio Israel: 1964 / 1968"
+  },
+  {
+   "value": 1.181818,
+   "what": "ratio Israel: 1968 / 1964"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Israel: 1964 vs 1970"
+  },
+  {
+   "value": 0.758621,
+   "what": "ratio Israel: 1964 / 1970"
+  },
+  {
+   "value": 1.318182,
+   "what": "ratio Israel: 1970 / 1964"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Israel: 1964 vs 1972"
+  },
+  {
+   "value": 0.709677,
+   "what": "ratio Israel: 1964 / 1972"
+  },
+  {
+   "value": 1.409091,
+   "what": "ratio Israel: 1972 / 1964"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Israel: 1966 vs 1968"
+  },
+  {
+   "value": 0.923077,
+   "what": "ratio Israel: 1966 / 1968"
+  },
+  {
+   "value": 1.083333,
+   "what": "ratio Israel: 1968 / 1966"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Israel: 1966 vs 1970"
+  },
+  {
+   "value": 0.827586,
+   "what": "ratio Israel: 1966 / 1970"
+  },
+  {
+   "value": 1.208333,
+   "what": "ratio Israel: 1970 / 1966"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Israel: 1966 vs 1972"
+  },
+  {
+   "value": 0.774194,
+   "what": "ratio Israel: 1966 / 1972"
+  },
+  {
+   "value": 1.291667,
+   "what": "ratio Israel: 1972 / 1966"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Israel: 1968 vs 1970"
+  },
+  {
+   "value": 0.896552,
+   "what": "ratio Israel: 1968 / 1970"
+  },
+  {
+   "value": 1.115385,
+   "what": "ratio Israel: 1970 / 1968"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Israel: 1968 vs 1972"
+  },
+  {
+   "value": 0.83871,
+   "what": "ratio Israel: 1968 / 1972"
+  },
+  {
+   "value": 1.192308,
+   "what": "ratio Israel: 1972 / 1968"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Israel: 1970 vs 1972"
+  },
+  {
+   "value": 0.935484,
+   "what": "ratio Israel: 1970 / 1972"
+  },
+  {
+   "value": 1.068966,
+   "what": "ratio Israel: 1972 / 1970"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Lesotho: 1960 vs 1962"
+  },
+  {
+   "value": 0.875,
+   "what": "ratio Lesotho: 1960 / 1962"
+  },
+  {
+   "value": 1.142857,
+   "what": "ratio Lesotho: 1962 / 1960"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Lesotho: 1960 vs 1964"
+  },
+  {
+   "value": 0.875,
+   "what": "ratio Lesotho: 1960 / 1964"
+  },
+  {
+   "value": 1.142857,
+   "what": "ratio Lesotho: 1964 / 1960"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Lesotho: 1960 vs 1966"
+  },
+  {
+   "value": 0.777778,
+   "what": "ratio Lesotho: 1960 / 1966"
+  },
+  {
+   "value": 1.285714,
+   "what": "ratio Lesotho: 1966 / 1960"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Lesotho: 1960 vs 1968"
+  },
+  {
+   "value": 0.777778,
+   "what": "ratio Lesotho: 1960 / 1968"
+  },
+  {
+   "value": 1.285714,
+   "what": "ratio Lesotho: 1968 / 1960"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Lesotho: 1960 vs 1970"
+  },
+  {
+   "value": 0.7,
+   "what": "ratio Lesotho: 1960 / 1970"
+  },
+  {
+   "value": 1.428571,
+   "what": "ratio Lesotho: 1970 / 1960"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Lesotho: 1960 vs 1972"
+  },
+  {
+   "value": 0.636364,
+   "what": "ratio Lesotho: 1960 / 1972"
+  },
+  {
+   "value": 1.571429,
+   "what": "ratio Lesotho: 1972 / 1960"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Lesotho: 1962 vs 1964"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Lesotho: 1962 / 1964"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Lesotho: 1964 / 1962"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Lesotho: 1962 vs 1966"
+  },
+  {
+   "value": 0.888889,
+   "what": "ratio Lesotho: 1962 / 1966"
+  },
+  {
+   "value": 1.125,
+   "what": "ratio Lesotho: 1966 / 1962"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Lesotho: 1962 vs 1968"
+  },
+  {
+   "value": 0.888889,
+   "what": "ratio Lesotho: 1962 / 1968"
+  },
+  {
+   "value": 1.125,
+   "what": "ratio Lesotho: 1968 / 1962"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Lesotho: 1962 vs 1970"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Lesotho: 1962 / 1970"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Lesotho: 1970 / 1962"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Lesotho: 1962 vs 1972"
+  },
+  {
+   "value": 0.727273,
+   "what": "ratio Lesotho: 1962 / 1972"
+  },
+  {
+   "value": 1.375,
+   "what": "ratio Lesotho: 1972 / 1962"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Lesotho: 1964 vs 1966"
+  },
+  {
+   "value": 0.888889,
+   "what": "ratio Lesotho: 1964 / 1966"
+  },
+  {
+   "value": 1.125,
+   "what": "ratio Lesotho: 1966 / 1964"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Lesotho: 1964 vs 1968"
+  },
+  {
+   "value": 0.888889,
+   "what": "ratio Lesotho: 1964 / 1968"
+  },
+  {
+   "value": 1.125,
+   "what": "ratio Lesotho: 1968 / 1964"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Lesotho: 1964 vs 1970"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Lesotho: 1964 / 1970"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Lesotho: 1970 / 1964"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Lesotho: 1964 vs 1972"
+  },
+  {
+   "value": 0.727273,
+   "what": "ratio Lesotho: 1964 / 1972"
+  },
+  {
+   "value": 1.375,
+   "what": "ratio Lesotho: 1972 / 1964"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Lesotho: 1966 vs 1968"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Lesotho: 1966 / 1968"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Lesotho: 1968 / 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Lesotho: 1966 vs 1970"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Lesotho: 1966 / 1970"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Lesotho: 1970 / 1966"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Lesotho: 1966 vs 1972"
+  },
+  {
+   "value": 0.818182,
+   "what": "ratio Lesotho: 1966 / 1972"
+  },
+  {
+   "value": 1.222222,
+   "what": "ratio Lesotho: 1972 / 1966"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Lesotho: 1968 vs 1970"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Lesotho: 1968 / 1970"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Lesotho: 1970 / 1968"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Lesotho: 1968 vs 1972"
+  },
+  {
+   "value": 0.818182,
+   "what": "ratio Lesotho: 1968 / 1972"
+  },
+  {
+   "value": 1.222222,
+   "what": "ratio Lesotho: 1972 / 1968"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Lesotho: 1970 vs 1972"
+  },
+  {
+   "value": 0.909091,
+   "what": "ratio Lesotho: 1970 / 1972"
+  },
+  {
+   "value": 1.1,
+   "what": "ratio Lesotho: 1972 / 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1960 vs 1962"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1960 vs 1964"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1960 vs 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1960 vs 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1960 vs 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1960 vs 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1962 vs 1964"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1962 vs 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1962 vs 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1962 vs 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1962 vs 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1964 vs 1966"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1964 vs 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1964 vs 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1964 vs 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1966 vs 1968"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1966 vs 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1966 vs 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1968 vs 1970"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1968 vs 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Palau: 1970 vs 1972"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Thailand: 1960 vs 1962"
+  },
+  {
+   "value": 0.94386,
+   "what": "ratio Thailand: 1960 / 1962"
+  },
+  {
+   "value": 1.05948,
+   "what": "ratio Thailand: 1962 / 1960"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Thailand: 1960 vs 1964"
+  },
+  {
+   "value": 0.890728,
+   "what": "ratio Thailand: 1960 / 1964"
+  },
+  {
+   "value": 1.122677,
+   "what": "ratio Thailand: 1964 / 1960"
+  },
+  {
+   "value": 5.2,
+   "what": "difference Thailand: 1960 vs 1966"
+  },
+  {
+   "value": 0.838006,
+   "what": "ratio Thailand: 1960 / 1966"
+  },
+  {
+   "value": 1.193309,
+   "what": "ratio Thailand: 1966 / 1960"
+  },
+  {
+   "value": 7.1,
+   "what": "difference Thailand: 1960 vs 1968"
+  },
+  {
+   "value": 0.791176,
+   "what": "ratio Thailand: 1960 / 1968"
+  },
+  {
+   "value": 1.263941,
+   "what": "ratio Thailand: 1968 / 1960"
+  },
+  {
+   "value": 9.1,
+   "what": "difference Thailand: 1960 vs 1970"
+  },
+  {
+   "value": 0.747222,
+   "what": "ratio Thailand: 1960 / 1970"
+  },
+  {
+   "value": 1.33829,
+   "what": "ratio Thailand: 1970 / 1960"
+  },
+  {
+   "value": 11.0,
+   "what": "difference Thailand: 1960 vs 1972"
+  },
+  {
+   "value": 0.709763,
+   "what": "ratio Thailand: 1960 / 1972"
+  },
+  {
+   "value": 1.408922,
+   "what": "ratio Thailand: 1972 / 1960"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Thailand: 1962 vs 1964"
+  },
+  {
+   "value": 0.943709,
+   "what": "ratio Thailand: 1962 / 1964"
+  },
+  {
+   "value": 1.059649,
+   "what": "ratio Thailand: 1964 / 1962"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Thailand: 1962 vs 1966"
+  },
+  {
+   "value": 0.88785,
+   "what": "ratio Thailand: 1962 / 1966"
+  },
+  {
+   "value": 1.126316,
+   "what": "ratio Thailand: 1966 / 1962"
+  },
+  {
+   "value": 5.5,
+   "what": "difference Thailand: 1962 vs 1968"
+  },
+  {
+   "value": 0.838235,
+   "what": "ratio Thailand: 1962 / 1968"
+  },
+  {
+   "value": 1.192982,
+   "what": "ratio Thailand: 1968 / 1962"
+  },
+  {
+   "value": 7.5,
+   "what": "difference Thailand: 1962 vs 1970"
+  },
+  {
+   "value": 0.791667,
+   "what": "ratio Thailand: 1962 / 1970"
+  },
+  {
+   "value": 1.263158,
+   "what": "ratio Thailand: 1970 / 1962"
+  },
+  {
+   "value": 9.4,
+   "what": "difference Thailand: 1962 vs 1972"
+  },
+  {
+   "value": 0.751979,
+   "what": "ratio Thailand: 1962 / 1972"
+  },
+  {
+   "value": 1.329825,
+   "what": "ratio Thailand: 1972 / 1962"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Thailand: 1964 vs 1966"
+  },
+  {
+   "value": 0.94081,
+   "what": "ratio Thailand: 1964 / 1966"
+  },
+  {
+   "value": 1.062914,
+   "what": "ratio Thailand: 1966 / 1964"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Thailand: 1964 vs 1968"
+  },
+  {
+   "value": 0.888235,
+   "what": "ratio Thailand: 1964 / 1968"
+  },
+  {
+   "value": 1.125828,
+   "what": "ratio Thailand: 1968 / 1964"
+  },
+  {
+   "value": 5.8,
+   "what": "difference Thailand: 1964 vs 1970"
+  },
+  {
+   "value": 0.838889,
+   "what": "ratio Thailand: 1964 / 1970"
+  },
+  {
+   "value": 1.192053,
+   "what": "ratio Thailand: 1970 / 1964"
+  },
+  {
+   "value": 7.7,
+   "what": "difference Thailand: 1964 vs 1972"
+  },
+  {
+   "value": 0.796834,
+   "what": "ratio Thailand: 1964 / 1972"
+  },
+  {
+   "value": 1.254967,
+   "what": "ratio Thailand: 1972 / 1964"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Thailand: 1966 vs 1968"
+  },
+  {
+   "value": 0.944118,
+   "what": "ratio Thailand: 1966 / 1968"
+  },
+  {
+   "value": 1.05919,
+   "what": "ratio Thailand: 1968 / 1966"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Thailand: 1966 vs 1970"
+  },
+  {
+   "value": 0.891667,
+   "what": "ratio Thailand: 1966 / 1970"
+  },
+  {
+   "value": 1.121495,
+   "what": "ratio Thailand: 1970 / 1966"
+  },
+  {
+   "value": 5.8,
+   "what": "difference Thailand: 1966 vs 1972"
+  },
+  {
+   "value": 0.846966,
+   "what": "ratio Thailand: 1966 / 1972"
+  },
+  {
+   "value": 1.180685,
+   "what": "ratio Thailand: 1972 / 1966"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Thailand: 1968 vs 1970"
+  },
+  {
+   "value": 0.944444,
+   "what": "ratio Thailand: 1968 / 1970"
+  },
+  {
+   "value": 1.058824,
+   "what": "ratio Thailand: 1970 / 1968"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Thailand: 1968 vs 1972"
+  },
+  {
+   "value": 0.897098,
+   "what": "ratio Thailand: 1968 / 1972"
+  },
+  {
+   "value": 1.114706,
+   "what": "ratio Thailand: 1972 / 1968"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Thailand: 1970 vs 1972"
+  },
+  {
+   "value": 0.949868,
+   "what": "ratio Thailand: 1970 / 1972"
+  },
+  {
+   "value": 1.052778,
+   "what": "ratio Thailand: 1972 / 1970"
+  },
+  {
+   "value": 1.9,
+   "what": "difference at 1960: Guernsey vs Israel"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 1960: Guernsey vs Lesotho"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1960: Guernsey vs Palau"
+  },
+  {
+   "value": 26.9,
+   "what": "difference at 1960: Guernsey vs Thailand"
+  },
+  {
+   "value": 1.2,
+   "what": "difference at 1960: Israel vs Lesotho"
+  },
+  {
+   "value": 1.9,
+   "what": "difference at 1960: Israel vs Palau"
+  },
+  {
+   "value": 25.0,
+   "what": "difference at 1960: Israel vs Thailand"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 1960: Lesotho vs Palau"
+  },
+  {
+   "value": 26.2,
+   "what": "difference at 1960: Lesotho vs Thailand"
+  },
+  {
+   "value": 26.9,
+   "what": "difference at 1960: Palau vs Thailand"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at 1962: Guernsey vs Israel"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at 1962: Guernsey vs Lesotho"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1962: Guernsey vs Palau"
+  },
+  {
+   "value": 28.5,
+   "what": "difference at 1962: Guernsey vs Thailand"
+  },
+  {
+   "value": 1.2,
+   "what": "difference at 1962: Israel vs Lesotho"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at 1962: Israel vs Palau"
+  },
+  {
+   "value": 26.5,
+   "what": "difference at 1962: Israel vs Thailand"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at 1962: Lesotho vs Palau"
+  },
+  {
+   "value": 27.7,
+   "what": "difference at 1962: Lesotho vs Thailand"
+  },
+  {
+   "value": 28.5,
+   "what": "difference at 1962: Palau vs Thailand"
+  },
+  {
+   "value": 2.2,
+   "what": "difference at 1964: Guernsey vs Israel"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at 1964: Guernsey vs Lesotho"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1964: Guernsey vs Palau"
+  },
+  {
+   "value": 30.2,
+   "what": "difference at 1964: Guernsey vs Thailand"
+  },
+  {
+   "value": 1.4,
+   "what": "difference at 1964: Israel vs Lesotho"
+  },
+  {
+   "value": 2.2,
+   "what": "difference at 1964: Israel vs Palau"
+  },
+  {
+   "value": 28.0,
+   "what": "difference at 1964: Israel vs Thailand"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at 1964: Lesotho vs Palau"
+  },
+  {
+   "value": 29.4,
+   "what": "difference at 1964: Lesotho vs Thailand"
+  },
+  {
+   "value": 30.2,
+   "what": "difference at 1964: Palau vs Thailand"
+  },
+  {
+   "value": 2.3,
+   "what": "difference at 1966: Guernsey vs Israel"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at 1966: Guernsey vs Lesotho"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 1966: Guernsey vs Palau"
+  },
+  {
+   "value": 32.0,
+   "what": "difference at 1966: Guernsey vs Thailand"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at 1966: Israel vs Lesotho"
+  },
+  {
+   "value": 2.4,
+   "what": "difference at 1966: Israel vs Palau"
+  },
+  {
+   "value": 29.7,
+   "what": "difference at 1966: Israel vs Thailand"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 1966: Lesotho vs Palau"
+  },
+  {
+   "value": 31.2,
+   "what": "difference at 1966: Lesotho vs Thailand"
+  },
+  {
+   "value": 32.1,
+   "what": "difference at 1966: Palau vs Thailand"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at 1968: Guernsey vs Israel"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at 1968: Guernsey vs Lesotho"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 1968: Guernsey vs Palau"
+  },
+  {
+   "value": 33.9,
+   "what": "difference at 1968: Guernsey vs Thailand"
+  },
+  {
+   "value": 1.7,
+   "what": "difference at 1968: Israel vs Lesotho"
+  },
+  {
+   "value": 2.6,
+   "what": "difference at 1968: Israel vs Palau"
+  },
+  {
+   "value": 31.4,
+   "what": "difference at 1968: Israel vs Thailand"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 1968: Lesotho vs Palau"
+  },
+  {
+   "value": 33.1,
+   "what": "difference at 1968: Lesotho vs Thailand"
+  },
+  {
+   "value": 34.0,
+   "what": "difference at 1968: Palau vs Thailand"
+  },
+  {
+   "value": 2.8,
+   "what": "difference at 1970: Guernsey vs Israel"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 1970: Guernsey vs Lesotho"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 1970: Guernsey vs Palau"
+  },
+  {
+   "value": 35.9,
+   "what": "difference at 1970: Guernsey vs Thailand"
+  },
+  {
+   "value": 1.9,
+   "what": "difference at 1970: Israel vs Lesotho"
+  },
+  {
+   "value": 2.9,
+   "what": "difference at 1970: Israel vs Palau"
+  },
+  {
+   "value": 33.1,
+   "what": "difference at 1970: Israel vs Thailand"
+  },
+  {
+   "value": 1.0,
+   "what": "difference at 1970: Lesotho vs Palau"
+  },
+  {
+   "value": 35.0,
+   "what": "difference at 1970: Lesotho vs Thailand"
+  },
+  {
+   "value": 36.0,
+   "what": "difference at 1970: Palau vs Thailand"
+  },
+  {
+   "value": 3.0,
+   "what": "difference at 1972: Guernsey vs Israel"
+  },
+  {
+   "value": 1.0,
+   "what": "difference at 1972: Guernsey vs Lesotho"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 1972: Guernsey vs Palau"
+  },
+  {
+   "value": 37.8,
+   "what": "difference at 1972: Guernsey vs Thailand"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at 1972: Israel vs Lesotho"
+  },
+  {
+   "value": 3.1,
+   "what": "difference at 1972: Israel vs Palau"
+  },
+  {
+   "value": 34.8,
+   "what": "difference at 1972: Israel vs Thailand"
+  },
+  {
+   "value": 1.1,
+   "what": "difference at 1972: Lesotho vs Palau"
+  },
+  {
+   "value": 36.8,
+   "what": "difference at 1972: Lesotho vs Thailand"
+  },
+  {
+   "value": 37.9,
+   "what": "difference at 1972: Palau vs Thailand"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1960",
+   "1962",
+   "1964",
+   "1966",
+   "1968",
+   "1970",
+   "1972"
+  ],
+  "series": [
+   "Guernsey",
+   "Israel",
+   "Lesotho",
+   "Palau",
+   "Thailand"
+  ]
+ }
+}

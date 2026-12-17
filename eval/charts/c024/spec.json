@@ -1,0 +1,16 @@
+{
+  "type": "bar",
+  "complexity": "1",
+  "dataset": "co-emissions-per-capita",
+  "title": "CO2 emissions per person by country, 2018",
+  "x_label": "Country",
+  "y_label": "CO2 emissions per person (tonnes)",
+  "unit": "tonnes",
+  "decimals": 1,
+  "x_is_year": false,
+  "id": "c024",
+  "source": "Our World in Data, grapher/co-emissions-per-capita; Global Carbon Budget (2026); Population based on various sources (2024) - with major processing by Our World in Data",
+  "source_url": "https://ourworldindata.org/grapher/co-emissions-per-capita",
+  "license": "CC BY 4.0 (Our World in Data)",
+  "retrieved": "2026-12-16"
+}

@@ -1,0 +1,1872 @@
+{
+ "id": "c032",
+ "type": "stacked_bar",
+ "complexity": "5+",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from coal, gas, hydro, solar, wind and bioenergy, 2022",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Canada",
+   "series": "Coal",
+   "value": 4.0
+  },
+  {
+   "x": "Canada",
+   "series": "Gas",
+   "value": 13.6
+  },
+  {
+   "x": "Canada",
+   "series": "Hydro",
+   "value": 59.9
+  },
+  {
+   "x": "Canada",
+   "series": "Solar",
+   "value": 0.9
+  },
+  {
+   "x": "Canada",
+   "series": "Wind",
+   "value": 5.9
+  },
+  {
+   "x": "Canada",
+   "series": "Bioenergy",
+   "value": 1.4
+  },
+  {
+   "x": "Gibraltar",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Gibraltar",
+   "series": "Gas",
+   "value": 100.0
+  },
+  {
+   "x": "Gibraltar",
+   "series": "Hydro",
+   "value": 0.0
+  },
+  {
+   "x": "Gibraltar",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Gibraltar",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "Gibraltar",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Latvia",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Latvia",
+   "series": "Gas",
+   "value": 24.1
+  },
+  {
+   "x": "Latvia",
+   "series": "Hydro",
+   "value": 54.7
+  },
+  {
+   "x": "Latvia",
+   "series": "Solar",
+   "value": 1.6
+  },
+  {
+   "x": "Latvia",
+   "series": "Wind",
+   "value": 3.8
+  },
+  {
+   "x": "Latvia",
+   "series": "Bioenergy",
+   "value": 15.9
+  },
+  {
+   "x": "Moldova",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Moldova",
+   "series": "Gas",
+   "value": 86.9
+  },
+  {
+   "x": "Moldova",
+   "series": "Hydro",
+   "value": 5.4
+  },
+  {
+   "x": "Moldova",
+   "series": "Solar",
+   "value": 0.9
+  },
+  {
+   "x": "Moldova",
+   "series": "Wind",
+   "value": 2.6
+  },
+  {
+   "x": "Moldova",
+   "series": "Bioenergy",
+   "value": 0.6
+  },
+  {
+   "x": "Sudan",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Sudan",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Sudan",
+   "series": "Hydro",
+   "value": 70.3
+  },
+  {
+   "x": "Sudan",
+   "series": "Solar",
+   "value": 0.8
+  },
+  {
+   "x": "Sudan",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "Sudan",
+   "series": "Bioenergy",
+   "value": 0.7
+  },
+  {
+   "x": "Syria",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Syria",
+   "series": "Gas",
+   "value": 38.3
+  },
+  {
+   "x": "Syria",
+   "series": "Hydro",
+   "value": 3.7
+  },
+  {
+   "x": "Syria",
+   "series": "Solar",
+   "value": 0.5
+  },
+  {
+   "x": "Syria",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "Syria",
+   "series": "Bioenergy",
+   "value": 0.1
+  }
+ ],
+ "series": {
+  "Coal": {
+   "max": {
+    "at": "Canada",
+    "value": 4.0
+   },
+   "min": {
+    "at": "Gibraltar",
+    "value": 0.0
+   },
+   "mean": 0.6666666666666666
+  },
+  "Gas": {
+   "max": {
+    "at": "Gibraltar",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Sudan",
+    "value": 0.0
+   },
+   "mean": 43.81666666666666
+  },
+  "Hydro": {
+   "max": {
+    "at": "Sudan",
+    "value": 70.3
+   },
+   "min": {
+    "at": "Gibraltar",
+    "value": 0.0
+   },
+   "mean": 32.333333333333336
+  },
+  "Solar": {
+   "max": {
+    "at": "Latvia",
+    "value": 1.6
+   },
+   "min": {
+    "at": "Gibraltar",
+    "value": 0.0
+   },
+   "mean": 0.7833333333333333
+  },
+  "Wind": {
+   "max": {
+    "at": "Canada",
+    "value": 5.9
+   },
+   "min": {
+    "at": "Gibraltar",
+    "value": 0.0
+   },
+   "mean": 2.0500000000000003
+  },
+  "Bioenergy": {
+   "max": {
+    "at": "Latvia",
+    "value": 15.9
+   },
+   "min": {
+    "at": "Gibraltar",
+    "value": 0.0
+   },
+   "mean": 3.1166666666666667
+  }
+ },
+ "categories": {
+  "Canada": {
+   "max": {
+    "series": "Hydro",
+    "value": 59.9
+   },
+   "min": {
+    "series": "Solar",
+    "value": 0.9
+   },
+   "total": 85.7
+  },
+  "Gibraltar": {
+   "max": {
+    "series": "Gas",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Latvia": {
+   "max": {
+    "series": "Hydro",
+    "value": 54.7
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.10000000000001
+  },
+  "Moldova": {
+   "max": {
+    "series": "Gas",
+    "value": 86.9
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 96.4
+  },
+  "Sudan": {
+   "max": {
+    "series": "Hydro",
+    "value": 70.3
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 71.8
+  },
+  "Syria": {
+   "max": {
+    "series": "Gas",
+    "value": 38.3
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 42.599999999999994
+  }
+ },
+ "ranks": {
+  "Coal": [
+   "Canada",
+   "Gibraltar",
+   "Latvia",
+   "Moldova",
+   "Sudan",
+   "Syria"
+  ],
+  "Gas": [
+   "Gibraltar",
+   "Moldova",
+   "Syria",
+   "Latvia",
+   "Canada",
+   "Sudan"
+  ],
+  "Hydro": [
+   "Sudan",
+   "Canada",
+   "Latvia",
+   "Moldova",
+   "Syria",
+   "Gibraltar"
+  ],
+  "Solar": [
+   "Latvia",
+   "Canada",
+   "Moldova",
+   "Sudan",
+   "Syria",
+   "Gibraltar"
+  ],
+  "Wind": [
+   "Canada",
+   "Latvia",
+   "Moldova",
+   "Gibraltar",
+   "Sudan",
+   "Syria"
+  ],
+  "Bioenergy": [
+   "Latvia",
+   "Canada",
+   "Sudan",
+   "Moldova",
+   "Syria",
+   "Gibraltar"
+  ],
+  "_total": [
+   "Latvia",
+   "Gibraltar",
+   "Moldova",
+   "Canada",
+   "Sudan",
+   "Syria"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Gibraltar",
+   "series": "Gas",
+   "value": 100.0
+  },
+  "min": {
+   "x": "Gibraltar",
+   "series": "Coal",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 4.0,
+   "what": "value Coal at Canada"
+  },
+  {
+   "value": 13.6,
+   "what": "value Gas at Canada"
+  },
+  {
+   "value": 59.9,
+   "what": "value Hydro at Canada"
+  },
+  {
+   "value": 0.9,
+   "what": "value Solar at Canada"
+  },
+  {
+   "value": 5.9,
+   "what": "value Wind at Canada"
+  },
+  {
+   "value": 1.4,
+   "what": "value Bioenergy at Canada"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Gibraltar"
+  },
+  {
+   "value": 100.0,
+   "what": "value Gas at Gibraltar"
+  },
+  {
+   "value": 0.0,
+   "what": "value Hydro at Gibraltar"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at Gibraltar"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at Gibraltar"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Gibraltar"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Latvia"
+  },
+  {
+   "value": 24.1,
+   "what": "value Gas at Latvia"
+  },
+  {
+   "value": 54.7,
+   "what": "value Hydro at Latvia"
+  },
+  {
+   "value": 1.6,
+   "what": "value Solar at Latvia"
+  },
+  {
+   "value": 3.8,
+   "what": "value Wind at Latvia"
+  },
+  {
+   "value": 15.9,
+   "what": "value Bioenergy at Latvia"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Moldova"
+  },
+  {
+   "value": 86.9,
+   "what": "value Gas at Moldova"
+  },
+  {
+   "value": 5.4,
+   "what": "value Hydro at Moldova"
+  },
+  {
+   "value": 0.9,
+   "what": "value Solar at Moldova"
+  },
+  {
+   "value": 2.6,
+   "what": "value Wind at Moldova"
+  },
+  {
+   "value": 0.6,
+   "what": "value Bioenergy at Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at Sudan"
+  },
+  {
+   "value": 70.3,
+   "what": "value Hydro at Sudan"
+  },
+  {
+   "value": 0.8,
+   "what": "value Solar at Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at Sudan"
+  },
+  {
+   "value": 0.7,
+   "what": "value Bioenergy at Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Syria"
+  },
+  {
+   "value": 38.3,
+   "what": "value Gas at Syria"
+  },
+  {
+   "value": 3.7,
+   "what": "value Hydro at Syria"
+  },
+  {
+   "value": 0.5,
+   "what": "value Solar at Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at Syria"
+  },
+  {
+   "value": 0.1,
+   "what": "value Bioenergy at Syria"
+  },
+  {
+   "value": 0.666667,
+   "what": "mean Coal"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Coal: Canada vs Gibraltar"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Gibraltar / Canada"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Coal: Canada vs Latvia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Latvia / Canada"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Coal: Canada vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Moldova / Canada"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Coal: Canada vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Sudan / Canada"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Coal: Canada vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Syria / Canada"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Gibraltar vs Latvia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Gibraltar vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Gibraltar vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Gibraltar vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Latvia vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Latvia vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Latvia vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Moldova vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Moldova vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Sudan vs Syria"
+  },
+  {
+   "value": 43.816667,
+   "what": "mean Gas"
+  },
+  {
+   "value": 86.4,
+   "what": "difference Gas: Canada vs Gibraltar"
+  },
+  {
+   "value": 0.136,
+   "what": "ratio Gas: Canada / Gibraltar"
+  },
+  {
+   "value": 7.352941,
+   "what": "ratio Gas: Gibraltar / Canada"
+  },
+  {
+   "value": 10.5,
+   "what": "difference Gas: Canada vs Latvia"
+  },
+  {
+   "value": 0.564315,
+   "what": "ratio Gas: Canada / Latvia"
+  },
+  {
+   "value": 1.772059,
+   "what": "ratio Gas: Latvia / Canada"
+  },
+  {
+   "value": 73.3,
+   "what": "difference Gas: Canada vs Moldova"
+  },
+  {
+   "value": 0.156502,
+   "what": "ratio Gas: Canada / Moldova"
+  },
+  {
+   "value": 6.389706,
+   "what": "ratio Gas: Moldova / Canada"
+  },
+  {
+   "value": 13.6,
+   "what": "difference Gas: Canada vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Sudan / Canada"
+  },
+  {
+   "value": 24.7,
+   "what": "difference Gas: Canada vs Syria"
+  },
+  {
+   "value": 0.355091,
+   "what": "ratio Gas: Canada / Syria"
+  },
+  {
+   "value": 2.816176,
+   "what": "ratio Gas: Syria / Canada"
+  },
+  {
+   "value": 75.9,
+   "what": "difference Gas: Gibraltar vs Latvia"
+  },
+  {
+   "value": 4.149378,
+   "what": "ratio Gas: Gibraltar / Latvia"
+  },
+  {
+   "value": 0.241,
+   "what": "ratio Gas: Latvia / Gibraltar"
+  },
+  {
+   "value": 13.1,
+   "what": "difference Gas: Gibraltar vs Moldova"
+  },
+  {
+   "value": 1.150748,
+   "what": "ratio Gas: Gibraltar / Moldova"
+  },
+  {
+   "value": 0.869,
+   "what": "ratio Gas: Moldova / Gibraltar"
+  },
+  {
+   "value": 100.0,
+   "what": "difference Gas: Gibraltar vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Sudan / Gibraltar"
+  },
+  {
+   "value": 61.7,
+   "what": "difference Gas: Gibraltar vs Syria"
+  },
+  {
+   "value": 2.610966,
+   "what": "ratio Gas: Gibraltar / Syria"
+  },
+  {
+   "value": 0.383,
+   "what": "ratio Gas: Syria / Gibraltar"
+  },
+  {
+   "value": 62.8,
+   "what": "difference Gas: Latvia vs Moldova"
+  },
+  {
+   "value": 0.27733,
+   "what": "ratio Gas: Latvia / Moldova"
+  },
+  {
+   "value": 3.605809,
+   "what": "ratio Gas: Moldova / Latvia"
+  },
+  {
+   "value": 24.1,
+   "what": "difference Gas: Latvia vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Sudan / Latvia"
+  },
+  {
+   "value": 14.2,
+   "what": "difference Gas: Latvia vs Syria"
+  },
+  {
+   "value": 0.629243,
+   "what": "ratio Gas: Latvia / Syria"
+  },
+  {
+   "value": 1.589212,
+   "what": "ratio Gas: Syria / Latvia"
+  },
+  {
+   "value": 86.9,
+   "what": "difference Gas: Moldova vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Sudan / Moldova"
+  },
+  {
+   "value": 48.6,
+   "what": "difference Gas: Moldova vs Syria"
+  },
+  {
+   "value": 2.26893,
+   "what": "ratio Gas: Moldova / Syria"
+  },
+  {
+   "value": 0.440736,
+   "what": "ratio Gas: Syria / Moldova"
+  },
+  {
+   "value": 38.3,
+   "what": "difference Gas: Sudan vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Sudan / Syria"
+  },
+  {
+   "value": 32.333333,
+   "what": "mean Hydro"
+  },
+  {
+   "value": 59.9,
+   "what": "difference Hydro: Canada vs Gibraltar"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Gibraltar / Canada"
+  },
+  {
+   "value": 5.2,
+   "what": "difference Hydro: Canada vs Latvia"
+  },
+  {
+   "value": 1.095064,
+   "what": "ratio Hydro: Canada / Latvia"
+  },
+  {
+   "value": 0.913189,
+   "what": "ratio Hydro: Latvia / Canada"
+  },
+  {
+   "value": 54.5,
+   "what": "difference Hydro: Canada vs Moldova"
+  },
+  {
+   "value": 11.092593,
+   "what": "ratio Hydro: Canada / Moldova"
+  },
+  {
+   "value": 0.09015,
+   "what": "ratio Hydro: Moldova / Canada"
+  },
+  {
+   "value": 10.4,
+   "what": "difference Hydro: Canada vs Sudan"
+  },
+  {
+   "value": 0.852063,
+   "what": "ratio Hydro: Canada / Sudan"
+  },
+  {
+   "value": 1.173623,
+   "what": "ratio Hydro: Sudan / Canada"
+  },
+  {
+   "value": 56.2,
+   "what": "difference Hydro: Canada vs Syria"
+  },
+  {
+   "value": 16.189189,
+   "what": "ratio Hydro: Canada / Syria"
+  },
+  {
+   "value": 0.06177,
+   "what": "ratio Hydro: Syria / Canada"
+  },
+  {
+   "value": 54.7,
+   "what": "difference Hydro: Gibraltar vs Latvia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Gibraltar / Latvia"
+  },
+  {
+   "value": 5.4,
+   "what": "difference Hydro: Gibraltar vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Gibraltar / Moldova"
+  },
+  {
+   "value": 70.3,
+   "what": "difference Hydro: Gibraltar vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Gibraltar / Sudan"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Hydro: Gibraltar vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Gibraltar / Syria"
+  },
+  {
+   "value": 49.3,
+   "what": "difference Hydro: Latvia vs Moldova"
+  },
+  {
+   "value": 10.12963,
+   "what": "ratio Hydro: Latvia / Moldova"
+  },
+  {
+   "value": 0.09872,
+   "what": "ratio Hydro: Moldova / Latvia"
+  },
+  {
+   "value": 15.6,
+   "what": "difference Hydro: Latvia vs Sudan"
+  },
+  {
+   "value": 0.778094,
+   "what": "ratio Hydro: Latvia / Sudan"
+  },
+  {
+   "value": 1.285192,
+   "what": "ratio Hydro: Sudan / Latvia"
+  },
+  {
+   "value": 51.0,
+   "what": "difference Hydro: Latvia vs Syria"
+  },
+  {
+   "value": 14.783784,
+   "what": "ratio Hydro: Latvia / Syria"
+  },
+  {
+   "value": 0.067642,
+   "what": "ratio Hydro: Syria / Latvia"
+  },
+  {
+   "value": 64.9,
+   "what": "difference Hydro: Moldova vs Sudan"
+  },
+  {
+   "value": 0.076814,
+   "what": "ratio Hydro: Moldova / Sudan"
+  },
+  {
+   "value": 13.018519,
+   "what": "ratio Hydro: Sudan / Moldova"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Hydro: Moldova vs Syria"
+  },
+  {
+   "value": 1.459459,
+   "what": "ratio Hydro: Moldova / Syria"
+  },
+  {
+   "value": 0.685185,
+   "what": "ratio Hydro: Syria / Moldova"
+  },
+  {
+   "value": 66.6,
+   "what": "difference Hydro: Sudan vs Syria"
+  },
+  {
+   "value": 19.0,
+   "what": "ratio Hydro: Sudan / Syria"
+  },
+  {
+   "value": 0.052632,
+   "what": "ratio Hydro: Syria / Sudan"
+  },
+  {
+   "value": 0.783333,
+   "what": "mean Solar"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Solar: Canada vs Gibraltar"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Gibraltar / Canada"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Solar: Canada vs Latvia"
+  },
+  {
+   "value": 0.5625,
+   "what": "ratio Solar: Canada / Latvia"
+  },
+  {
+   "value": 1.777778,
+   "what": "ratio Solar: Latvia / Canada"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Solar: Canada vs Moldova"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Solar: Canada / Moldova"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Solar: Moldova / Canada"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Solar: Canada vs Sudan"
+  },
+  {
+   "value": 1.125,
+   "what": "ratio Solar: Canada / Sudan"
+  },
+  {
+   "value": 0.888889,
+   "what": "ratio Solar: Sudan / Canada"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Solar: Canada vs Syria"
+  },
+  {
+   "value": 1.8,
+   "what": "ratio Solar: Canada / Syria"
+  },
+  {
+   "value": 0.555556,
+   "what": "ratio Solar: Syria / Canada"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Solar: Gibraltar vs Latvia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Gibraltar / Latvia"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Solar: Gibraltar vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Gibraltar / Moldova"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Solar: Gibraltar vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Gibraltar / Sudan"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Solar: Gibraltar vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Gibraltar / Syria"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Solar: Latvia vs Moldova"
+  },
+  {
+   "value": 1.777778,
+   "what": "ratio Solar: Latvia / Moldova"
+  },
+  {
+   "value": 0.5625,
+   "what": "ratio Solar: Moldova / Latvia"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Solar: Latvia vs Sudan"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Solar: Latvia / Sudan"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Solar: Sudan / Latvia"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Solar: Latvia vs Syria"
+  },
+  {
+   "value": 3.2,
+   "what": "ratio Solar: Latvia / Syria"
+  },
+  {
+   "value": 0.3125,
+   "what": "ratio Solar: Syria / Latvia"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Solar: Moldova vs Sudan"
+  },
+  {
+   "value": 1.125,
+   "what": "ratio Solar: Moldova / Sudan"
+  },
+  {
+   "value": 0.888889,
+   "what": "ratio Solar: Sudan / Moldova"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Solar: Moldova vs Syria"
+  },
+  {
+   "value": 1.8,
+   "what": "ratio Solar: Moldova / Syria"
+  },
+  {
+   "value": 0.555556,
+   "what": "ratio Solar: Syria / Moldova"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Solar: Sudan vs Syria"
+  },
+  {
+   "value": 1.6,
+   "what": "ratio Solar: Sudan / Syria"
+  },
+  {
+   "value": 0.625,
+   "what": "ratio Solar: Syria / Sudan"
+  },
+  {
+   "value": 2.05,
+   "what": "mean Wind"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Wind: Canada vs Gibraltar"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Gibraltar / Canada"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Wind: Canada vs Latvia"
+  },
+  {
+   "value": 1.552632,
+   "what": "ratio Wind: Canada / Latvia"
+  },
+  {
+   "value": 0.644068,
+   "what": "ratio Wind: Latvia / Canada"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Wind: Canada vs Moldova"
+  },
+  {
+   "value": 2.269231,
+   "what": "ratio Wind: Canada / Moldova"
+  },
+  {
+   "value": 0.440678,
+   "what": "ratio Wind: Moldova / Canada"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Wind: Canada vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Sudan / Canada"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Wind: Canada vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Syria / Canada"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Wind: Gibraltar vs Latvia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Gibraltar / Latvia"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Wind: Gibraltar vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Gibraltar / Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Gibraltar vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Gibraltar vs Syria"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Wind: Latvia vs Moldova"
+  },
+  {
+   "value": 1.461538,
+   "what": "ratio Wind: Latvia / Moldova"
+  },
+  {
+   "value": 0.684211,
+   "what": "ratio Wind: Moldova / Latvia"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Wind: Latvia vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Sudan / Latvia"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Wind: Latvia vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Syria / Latvia"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Wind: Moldova vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Sudan / Moldova"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Wind: Moldova vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Syria / Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Sudan vs Syria"
+  },
+  {
+   "value": 3.116667,
+   "what": "mean Bioenergy"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Bioenergy: Canada vs Gibraltar"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Gibraltar / Canada"
+  },
+  {
+   "value": 14.5,
+   "what": "difference Bioenergy: Canada vs Latvia"
+  },
+  {
+   "value": 0.08805,
+   "what": "ratio Bioenergy: Canada / Latvia"
+  },
+  {
+   "value": 11.357143,
+   "what": "ratio Bioenergy: Latvia / Canada"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Bioenergy: Canada vs Moldova"
+  },
+  {
+   "value": 2.333333,
+   "what": "ratio Bioenergy: Canada / Moldova"
+  },
+  {
+   "value": 0.428571,
+   "what": "ratio Bioenergy: Moldova / Canada"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Bioenergy: Canada vs Sudan"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Bioenergy: Canada / Sudan"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Bioenergy: Sudan / Canada"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Bioenergy: Canada vs Syria"
+  },
+  {
+   "value": 14.0,
+   "what": "ratio Bioenergy: Canada / Syria"
+  },
+  {
+   "value": 0.071429,
+   "what": "ratio Bioenergy: Syria / Canada"
+  },
+  {
+   "value": 15.9,
+   "what": "difference Bioenergy: Gibraltar vs Latvia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Gibraltar / Latvia"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Bioenergy: Gibraltar vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Gibraltar / Moldova"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Bioenergy: Gibraltar vs Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Gibraltar / Sudan"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Bioenergy: Gibraltar vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Gibraltar / Syria"
+  },
+  {
+   "value": 15.3,
+   "what": "difference Bioenergy: Latvia vs Moldova"
+  },
+  {
+   "value": 26.5,
+   "what": "ratio Bioenergy: Latvia / Moldova"
+  },
+  {
+   "value": 0.037736,
+   "what": "ratio Bioenergy: Moldova / Latvia"
+  },
+  {
+   "value": 15.2,
+   "what": "difference Bioenergy: Latvia vs Sudan"
+  },
+  {
+   "value": 22.714286,
+   "what": "ratio Bioenergy: Latvia / Sudan"
+  },
+  {
+   "value": 0.044025,
+   "what": "ratio Bioenergy: Sudan / Latvia"
+  },
+  {
+   "value": 15.8,
+   "what": "difference Bioenergy: Latvia vs Syria"
+  },
+  {
+   "value": 159.0,
+   "what": "ratio Bioenergy: Latvia / Syria"
+  },
+  {
+   "value": 0.006289,
+   "what": "ratio Bioenergy: Syria / Latvia"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Bioenergy: Moldova vs Sudan"
+  },
+  {
+   "value": 0.857143,
+   "what": "ratio Bioenergy: Moldova / Sudan"
+  },
+  {
+   "value": 1.166667,
+   "what": "ratio Bioenergy: Sudan / Moldova"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Bioenergy: Moldova vs Syria"
+  },
+  {
+   "value": 6.0,
+   "what": "ratio Bioenergy: Moldova / Syria"
+  },
+  {
+   "value": 0.166667,
+   "what": "ratio Bioenergy: Syria / Moldova"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Bioenergy: Sudan vs Syria"
+  },
+  {
+   "value": 7.0,
+   "what": "ratio Bioenergy: Sudan / Syria"
+  },
+  {
+   "value": 0.142857,
+   "what": "ratio Bioenergy: Syria / Sudan"
+  },
+  {
+   "value": 85.7,
+   "what": "total at Canada"
+  },
+  {
+   "value": 9.6,
+   "what": "difference at Canada: Coal vs Gas"
+  },
+  {
+   "value": 55.9,
+   "what": "difference at Canada: Coal vs Hydro"
+  },
+  {
+   "value": 3.1,
+   "what": "difference at Canada: Coal vs Solar"
+  },
+  {
+   "value": 1.9,
+   "what": "difference at Canada: Coal vs Wind"
+  },
+  {
+   "value": 2.6,
+   "what": "difference at Canada: Coal vs Bioenergy"
+  },
+  {
+   "value": 46.3,
+   "what": "difference at Canada: Gas vs Hydro"
+  },
+  {
+   "value": 12.7,
+   "what": "difference at Canada: Gas vs Solar"
+  },
+  {
+   "value": 7.7,
+   "what": "difference at Canada: Gas vs Wind"
+  },
+  {
+   "value": 12.2,
+   "what": "difference at Canada: Gas vs Bioenergy"
+  },
+  {
+   "value": 59.0,
+   "what": "difference at Canada: Hydro vs Solar"
+  },
+  {
+   "value": 54.0,
+   "what": "difference at Canada: Hydro vs Wind"
+  },
+  {
+   "value": 58.5,
+   "what": "difference at Canada: Hydro vs Bioenergy"
+  },
+  {
+   "value": 5.0,
+   "what": "difference at Canada: Solar vs Wind"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at Canada: Solar vs Bioenergy"
+  },
+  {
+   "value": 4.5,
+   "what": "difference at Canada: Wind vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Gibraltar"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Gibraltar: Coal vs Gas"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Gibraltar: Coal vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Gibraltar: Coal vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Gibraltar: Coal vs Wind"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Gibraltar: Coal vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Gibraltar: Gas vs Hydro"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Gibraltar: Gas vs Solar"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Gibraltar: Gas vs Wind"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Gibraltar: Gas vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Gibraltar: Hydro vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Gibraltar: Hydro vs Wind"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Gibraltar: Hydro vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Gibraltar: Solar vs Wind"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Gibraltar: Solar vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Gibraltar: Wind vs Bioenergy"
+  },
+  {
+   "value": 100.1,
+   "what": "total at Latvia"
+  },
+  {
+   "value": 24.1,
+   "what": "difference at Latvia: Coal vs Gas"
+  },
+  {
+   "value": 54.7,
+   "what": "difference at Latvia: Coal vs Hydro"
+  },
+  {
+   "value": 1.6,
+   "what": "difference at Latvia: Coal vs Solar"
+  },
+  {
+   "value": 3.8,
+   "what": "difference at Latvia: Coal vs Wind"
+  },
+  {
+   "value": 15.9,
+   "what": "difference at Latvia: Coal vs Bioenergy"
+  },
+  {
+   "value": 30.6,
+   "what": "difference at Latvia: Gas vs Hydro"
+  },
+  {
+   "value": 22.5,
+   "what": "difference at Latvia: Gas vs Solar"
+  },
+  {
+   "value": 20.3,
+   "what": "difference at Latvia: Gas vs Wind"
+  },
+  {
+   "value": 8.2,
+   "what": "difference at Latvia: Gas vs Bioenergy"
+  },
+  {
+   "value": 53.1,
+   "what": "difference at Latvia: Hydro vs Solar"
+  },
+  {
+   "value": 50.9,
+   "what": "difference at Latvia: Hydro vs Wind"
+  },
+  {
+   "value": 38.8,
+   "what": "difference at Latvia: Hydro vs Bioenergy"
+  },
+  {
+   "value": 2.2,
+   "what": "difference at Latvia: Solar vs Wind"
+  },
+  {
+   "value": 14.3,
+   "what": "difference at Latvia: Solar vs Bioenergy"
+  },
+  {
+   "value": 12.1,
+   "what": "difference at Latvia: Wind vs Bioenergy"
+  },
+  {
+   "value": 96.4,
+   "what": "total at Moldova"
+  },
+  {
+   "value": 86.9,
+   "what": "difference at Moldova: Coal vs Gas"
+  },
+  {
+   "value": 5.4,
+   "what": "difference at Moldova: Coal vs Hydro"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at Moldova: Coal vs Solar"
+  },
+  {
+   "value": 2.6,
+   "what": "difference at Moldova: Coal vs Wind"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at Moldova: Coal vs Bioenergy"
+  },
+  {
+   "value": 81.5,
+   "what": "difference at Moldova: Gas vs Hydro"
+  },
+  {
+   "value": 86.0,
+   "what": "difference at Moldova: Gas vs Solar"
+  },
+  {
+   "value": 84.3,
+   "what": "difference at Moldova: Gas vs Wind"
+  },
+  {
+   "value": 86.3,
+   "what": "difference at Moldova: Gas vs Bioenergy"
+  },
+  {
+   "value": 4.5,
+   "what": "difference at Moldova: Hydro vs Solar"
+  },
+  {
+   "value": 2.8,
+   "what": "difference at Moldova: Hydro vs Wind"
+  },
+  {
+   "value": 4.8,
+   "what": "difference at Moldova: Hydro vs Bioenergy"
+  },
+  {
+   "value": 1.7,
+   "what": "difference at Moldova: Solar vs Wind"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at Moldova: Solar vs Bioenergy"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at Moldova: Wind vs Bioenergy"
+  },
+  {
+   "value": 71.8,
+   "what": "total at Sudan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Sudan: Coal vs Gas"
+  },
+  {
+   "value": 70.3,
+   "what": "difference at Sudan: Coal vs Hydro"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at Sudan: Coal vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Sudan: Coal vs Wind"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at Sudan: Coal vs Bioenergy"
+  },
+  {
+   "value": 70.3,
+   "what": "difference at Sudan: Gas vs Hydro"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at Sudan: Gas vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Sudan: Gas vs Wind"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at Sudan: Gas vs Bioenergy"
+  },
+  {
+   "value": 69.5,
+   "what": "difference at Sudan: Hydro vs Solar"
+  },
+  {
+   "value": 70.3,
+   "what": "difference at Sudan: Hydro vs Wind"
+  },
+  {
+   "value": 69.6,
+   "what": "difference at Sudan: Hydro vs Bioenergy"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at Sudan: Solar vs Wind"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Sudan: Solar vs Bioenergy"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at Sudan: Wind vs Bioenergy"
+  },
+  {
+   "value": 42.6,
+   "what": "total at Syria"
+  },
+  {
+   "value": 38.3,
+   "what": "difference at Syria: Coal vs Gas"
+  },
+  {
+   "value": 3.7,
+   "what": "difference at Syria: Coal vs Hydro"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at Syria: Coal vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Syria: Coal vs Wind"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Syria: Coal vs Bioenergy"
+  },
+  {
+   "value": 34.6,
+   "what": "difference at Syria: Gas vs Hydro"
+  },
+  {
+   "value": 37.8,
+   "what": "difference at Syria: Gas vs Solar"
+  },
+  {
+   "value": 38.3,
+   "what": "difference at Syria: Gas vs Wind"
+  },
+  {
+   "value": 38.2,
+   "what": "difference at Syria: Gas vs Bioenergy"
+  },
+  {
+   "value": 3.2,
+   "what": "difference at Syria: Hydro vs Solar"
+  },
+  {
+   "value": 3.7,
+   "what": "difference at Syria: Hydro vs Wind"
+  },
+  {
+   "value": 3.6,
+   "what": "difference at Syria: Hydro vs Bioenergy"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at Syria: Solar vs Wind"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at Syria: Solar vs Bioenergy"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Syria: Wind vs Bioenergy"
+  },
+  {
+   "value": 0.1,
+   "what": "difference in total: Latvia vs Gibraltar"
+  },
+  {
+   "value": 3.7,
+   "what": "difference in total: Latvia vs Moldova"
+  },
+  {
+   "value": 14.4,
+   "what": "difference in total: Latvia vs Canada"
+  },
+  {
+   "value": 28.3,
+   "what": "difference in total: Latvia vs Sudan"
+  },
+  {
+   "value": 57.5,
+   "what": "difference in total: Latvia vs Syria"
+  },
+  {
+   "value": 3.6,
+   "what": "difference in total: Gibraltar vs Moldova"
+  },
+  {
+   "value": 14.3,
+   "what": "difference in total: Gibraltar vs Canada"
+  },
+  {
+   "value": 28.2,
+   "what": "difference in total: Gibraltar vs Sudan"
+  },
+  {
+   "value": 57.4,
+   "what": "difference in total: Gibraltar vs Syria"
+  },
+  {
+   "value": 10.7,
+   "what": "difference in total: Moldova vs Canada"
+  },
+  {
+   "value": 24.6,
+   "what": "difference in total: Moldova vs Sudan"
+  },
+  {
+   "value": 53.8,
+   "what": "difference in total: Moldova vs Syria"
+  },
+  {
+   "value": 13.9,
+   "what": "difference in total: Canada vs Sudan"
+  },
+  {
+   "value": 43.1,
+   "what": "difference in total: Canada vs Syria"
+  },
+  {
+   "value": 29.2,
+   "what": "difference in total: Sudan vs Syria"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Canada",
+   "Gibraltar",
+   "Latvia",
+   "Moldova",
+   "Sudan",
+   "Syria"
+  ],
+  "series": [
+   "Coal",
+   "Gas",
+   "Hydro",
+   "Solar",
+   "Wind",
+   "Bioenergy"
+  ]
+ }
+}

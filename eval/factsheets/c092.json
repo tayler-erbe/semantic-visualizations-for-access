@@ -1,0 +1,1029 @@
+{
+ "id": "c092",
+ "type": "area",
+ "complexity": "1",
+ "unit": "births per woman",
+ "decimals": 2,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Children born per woman, Namibia, 2000-2008",
+ "x_label": "Year",
+ "y_label": "Children born per woman (births per woman)",
+ "values": [
+  {
+   "x": "2000",
+   "series": "Namibia",
+   "value": 3.99
+  },
+  {
+   "x": "2001",
+   "series": "Namibia",
+   "value": 3.83
+  },
+  {
+   "x": "2002",
+   "series": "Namibia",
+   "value": 3.69
+  },
+  {
+   "x": "2003",
+   "series": "Namibia",
+   "value": 3.58
+  },
+  {
+   "x": "2004",
+   "series": "Namibia",
+   "value": 3.54
+  },
+  {
+   "x": "2005",
+   "series": "Namibia",
+   "value": 3.57
+  },
+  {
+   "x": "2006",
+   "series": "Namibia",
+   "value": 3.6
+  },
+  {
+   "x": "2007",
+   "series": "Namibia",
+   "value": 3.61
+  },
+  {
+   "x": "2008",
+   "series": "Namibia",
+   "value": 3.62
+  }
+ ],
+ "series": {
+  "Namibia": {
+   "first": {
+    "at": "2000",
+    "value": 3.99
+   },
+   "last": {
+    "at": "2008",
+    "value": 3.62
+   },
+   "change": -0.3700000000000001,
+   "direction": "down",
+   "pct_change": -9.273182957393486,
+   "max": {
+    "at": "2000",
+    "value": 3.99
+   },
+   "min": {
+    "at": "2004",
+    "value": 3.54
+   },
+   "mean": 3.67,
+   "largest_step": {
+    "from": "2000",
+    "to": "2001",
+    "change": -0.16000000000000014
+   },
+   "steps": [
+    {
+     "from": "2000",
+     "to": "2001",
+     "change": -0.16000000000000014,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2002",
+     "change": -0.14000000000000012,
+     "direction": "down"
+    },
+    {
+     "from": "2002",
+     "to": "2003",
+     "change": -0.10999999999999988,
+     "direction": "down"
+    },
+    {
+     "from": "2003",
+     "to": "2004",
+     "change": -0.040000000000000036,
+     "direction": "down"
+    },
+    {
+     "from": "2004",
+     "to": "2005",
+     "change": 0.029999999999999805,
+     "direction": "up"
+    },
+    {
+     "from": "2005",
+     "to": "2006",
+     "change": 0.03000000000000025,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2007",
+     "change": 0.009999999999999787,
+     "direction": "up"
+    },
+    {
+     "from": "2007",
+     "to": "2008",
+     "change": 0.010000000000000231,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "2000": {
+   "max": {
+    "series": "Namibia",
+    "value": 3.99
+   },
+   "min": {
+    "series": "Namibia",
+    "value": 3.99
+   }
+  },
+  "2001": {
+   "max": {
+    "series": "Namibia",
+    "value": 3.83
+   },
+   "min": {
+    "series": "Namibia",
+    "value": 3.83
+   }
+  },
+  "2002": {
+   "max": {
+    "series": "Namibia",
+    "value": 3.69
+   },
+   "min": {
+    "series": "Namibia",
+    "value": 3.69
+   }
+  },
+  "2003": {
+   "max": {
+    "series": "Namibia",
+    "value": 3.58
+   },
+   "min": {
+    "series": "Namibia",
+    "value": 3.58
+   }
+  },
+  "2004": {
+   "max": {
+    "series": "Namibia",
+    "value": 3.54
+   },
+   "min": {
+    "series": "Namibia",
+    "value": 3.54
+   }
+  },
+  "2005": {
+   "max": {
+    "series": "Namibia",
+    "value": 3.57
+   },
+   "min": {
+    "series": "Namibia",
+    "value": 3.57
+   }
+  },
+  "2006": {
+   "max": {
+    "series": "Namibia",
+    "value": 3.6
+   },
+   "min": {
+    "series": "Namibia",
+    "value": 3.6
+   }
+  },
+  "2007": {
+   "max": {
+    "series": "Namibia",
+    "value": 3.61
+   },
+   "min": {
+    "series": "Namibia",
+    "value": 3.61
+   }
+  },
+  "2008": {
+   "max": {
+    "series": "Namibia",
+    "value": 3.62
+   },
+   "min": {
+    "series": "Namibia",
+    "value": 3.62
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2000",
+   "series": "Namibia",
+   "value": 3.99
+  },
+  "min": {
+   "x": "2004",
+   "series": "Namibia",
+   "value": 3.54
+  }
+ },
+ "numbers": [
+  {
+   "value": 3.99,
+   "what": "value Namibia at 2000"
+  },
+  {
+   "value": 3.83,
+   "what": "value Namibia at 2001"
+  },
+  {
+   "value": 3.69,
+   "what": "value Namibia at 2002"
+  },
+  {
+   "value": 3.58,
+   "what": "value Namibia at 2003"
+  },
+  {
+   "value": 3.54,
+   "what": "value Namibia at 2004"
+  },
+  {
+   "value": 3.57,
+   "what": "value Namibia at 2005"
+  },
+  {
+   "value": 3.6,
+   "what": "value Namibia at 2006"
+  },
+  {
+   "value": 3.61,
+   "what": "value Namibia at 2007"
+  },
+  {
+   "value": 3.62,
+   "what": "value Namibia at 2008"
+  },
+  {
+   "value": 0.37,
+   "what": "change Namibia 2000 to 2008"
+  },
+  {
+   "value": 3.67,
+   "what": "mean Namibia"
+  },
+  {
+   "value": 9.273183,
+   "what": "percent change Namibia"
+  },
+  {
+   "value": 0.16,
+   "what": "change Namibia 2000 to 2001"
+  },
+  {
+   "value": 4.010025,
+   "what": "percent change Namibia 2000 to 2001"
+  },
+  {
+   "value": 0.3,
+   "what": "change Namibia 2000 to 2002"
+  },
+  {
+   "value": 7.518797,
+   "what": "percent change Namibia 2000 to 2002"
+  },
+  {
+   "value": 0.41,
+   "what": "change Namibia 2000 to 2003"
+  },
+  {
+   "value": 10.275689,
+   "what": "percent change Namibia 2000 to 2003"
+  },
+  {
+   "value": 0.45,
+   "what": "change Namibia 2000 to 2004"
+  },
+  {
+   "value": 11.278195,
+   "what": "percent change Namibia 2000 to 2004"
+  },
+  {
+   "value": 0.42,
+   "what": "change Namibia 2000 to 2005"
+  },
+  {
+   "value": 10.526316,
+   "what": "percent change Namibia 2000 to 2005"
+  },
+  {
+   "value": 0.39,
+   "what": "change Namibia 2000 to 2006"
+  },
+  {
+   "value": 9.774436,
+   "what": "percent change Namibia 2000 to 2006"
+  },
+  {
+   "value": 0.38,
+   "what": "change Namibia 2000 to 2007"
+  },
+  {
+   "value": 9.52381,
+   "what": "percent change Namibia 2000 to 2007"
+  },
+  {
+   "value": 0.37,
+   "what": "change Namibia 2000 to 2008"
+  },
+  {
+   "value": 9.273183,
+   "what": "percent change Namibia 2000 to 2008"
+  },
+  {
+   "value": 0.14,
+   "what": "change Namibia 2001 to 2002"
+  },
+  {
+   "value": 3.655352,
+   "what": "percent change Namibia 2001 to 2002"
+  },
+  {
+   "value": 0.25,
+   "what": "change Namibia 2001 to 2003"
+  },
+  {
+   "value": 6.527415,
+   "what": "percent change Namibia 2001 to 2003"
+  },
+  {
+   "value": 0.29,
+   "what": "change Namibia 2001 to 2004"
+  },
+  {
+   "value": 7.571802,
+   "what": "percent change Namibia 2001 to 2004"
+  },
+  {
+   "value": 0.26,
+   "what": "change Namibia 2001 to 2005"
+  },
+  {
+   "value": 6.788512,
+   "what": "percent change Namibia 2001 to 2005"
+  },
+  {
+   "value": 0.23,
+   "what": "change Namibia 2001 to 2006"
+  },
+  {
+   "value": 6.005222,
+   "what": "percent change Namibia 2001 to 2006"
+  },
+  {
+   "value": 0.22,
+   "what": "change Namibia 2001 to 2007"
+  },
+  {
+   "value": 5.744125,
+   "what": "percent change Namibia 2001 to 2007"
+  },
+  {
+   "value": 0.21,
+   "what": "change Namibia 2001 to 2008"
+  },
+  {
+   "value": 5.483029,
+   "what": "percent change Namibia 2001 to 2008"
+  },
+  {
+   "value": 0.11,
+   "what": "change Namibia 2002 to 2003"
+  },
+  {
+   "value": 2.98103,
+   "what": "percent change Namibia 2002 to 2003"
+  },
+  {
+   "value": 0.15,
+   "what": "change Namibia 2002 to 2004"
+  },
+  {
+   "value": 4.065041,
+   "what": "percent change Namibia 2002 to 2004"
+  },
+  {
+   "value": 0.12,
+   "what": "change Namibia 2002 to 2005"
+  },
+  {
+   "value": 3.252033,
+   "what": "percent change Namibia 2002 to 2005"
+  },
+  {
+   "value": 0.09,
+   "what": "change Namibia 2002 to 2006"
+  },
+  {
+   "value": 2.439024,
+   "what": "percent change Namibia 2002 to 2006"
+  },
+  {
+   "value": 0.08,
+   "what": "change Namibia 2002 to 2007"
+  },
+  {
+   "value": 2.168022,
+   "what": "percent change Namibia 2002 to 2007"
+  },
+  {
+   "value": 0.07,
+   "what": "change Namibia 2002 to 2008"
+  },
+  {
+   "value": 1.897019,
+   "what": "percent change Namibia 2002 to 2008"
+  },
+  {
+   "value": 0.04,
+   "what": "change Namibia 2003 to 2004"
+  },
+  {
+   "value": 1.117318,
+   "what": "percent change Namibia 2003 to 2004"
+  },
+  {
+   "value": 0.01,
+   "what": "change Namibia 2003 to 2005"
+  },
+  {
+   "value": 0.27933,
+   "what": "percent change Namibia 2003 to 2005"
+  },
+  {
+   "value": 0.02,
+   "what": "change Namibia 2003 to 2006"
+  },
+  {
+   "value": 0.558659,
+   "what": "percent change Namibia 2003 to 2006"
+  },
+  {
+   "value": 0.03,
+   "what": "change Namibia 2003 to 2007"
+  },
+  {
+   "value": 0.837989,
+   "what": "percent change Namibia 2003 to 2007"
+  },
+  {
+   "value": 0.04,
+   "what": "change Namibia 2003 to 2008"
+  },
+  {
+   "value": 1.117318,
+   "what": "percent change Namibia 2003 to 2008"
+  },
+  {
+   "value": 0.03,
+   "what": "change Namibia 2004 to 2005"
+  },
+  {
+   "value": 0.847458,
+   "what": "percent change Namibia 2004 to 2005"
+  },
+  {
+   "value": 0.06,
+   "what": "change Namibia 2004 to 2006"
+  },
+  {
+   "value": 1.694915,
+   "what": "percent change Namibia 2004 to 2006"
+  },
+  {
+   "value": 0.07,
+   "what": "change Namibia 2004 to 2007"
+  },
+  {
+   "value": 1.977401,
+   "what": "percent change Namibia 2004 to 2007"
+  },
+  {
+   "value": 0.08,
+   "what": "change Namibia 2004 to 2008"
+  },
+  {
+   "value": 2.259887,
+   "what": "percent change Namibia 2004 to 2008"
+  },
+  {
+   "value": 0.03,
+   "what": "change Namibia 2005 to 2006"
+  },
+  {
+   "value": 0.840336,
+   "what": "percent change Namibia 2005 to 2006"
+  },
+  {
+   "value": 0.04,
+   "what": "change Namibia 2005 to 2007"
+  },
+  {
+   "value": 1.120448,
+   "what": "percent change Namibia 2005 to 2007"
+  },
+  {
+   "value": 0.05,
+   "what": "change Namibia 2005 to 2008"
+  },
+  {
+   "value": 1.40056,
+   "what": "percent change Namibia 2005 to 2008"
+  },
+  {
+   "value": 0.01,
+   "what": "change Namibia 2006 to 2007"
+  },
+  {
+   "value": 0.277778,
+   "what": "percent change Namibia 2006 to 2007"
+  },
+  {
+   "value": 0.02,
+   "what": "change Namibia 2006 to 2008"
+  },
+  {
+   "value": 0.555556,
+   "what": "percent change Namibia 2006 to 2008"
+  },
+  {
+   "value": 0.01,
+   "what": "change Namibia 2007 to 2008"
+  },
+  {
+   "value": 0.277008,
+   "what": "percent change Namibia 2007 to 2008"
+  },
+  {
+   "value": 0.16,
+   "what": "difference Namibia: 2000 vs 2001"
+  },
+  {
+   "value": 1.041775,
+   "what": "ratio Namibia: 2000 / 2001"
+  },
+  {
+   "value": 0.9599,
+   "what": "ratio Namibia: 2001 / 2000"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Namibia: 2000 vs 2002"
+  },
+  {
+   "value": 1.081301,
+   "what": "ratio Namibia: 2000 / 2002"
+  },
+  {
+   "value": 0.924812,
+   "what": "ratio Namibia: 2002 / 2000"
+  },
+  {
+   "value": 0.41,
+   "what": "difference Namibia: 2000 vs 2003"
+  },
+  {
+   "value": 1.114525,
+   "what": "ratio Namibia: 2000 / 2003"
+  },
+  {
+   "value": 0.897243,
+   "what": "ratio Namibia: 2003 / 2000"
+  },
+  {
+   "value": 0.45,
+   "what": "difference Namibia: 2000 vs 2004"
+  },
+  {
+   "value": 1.127119,
+   "what": "ratio Namibia: 2000 / 2004"
+  },
+  {
+   "value": 0.887218,
+   "what": "ratio Namibia: 2004 / 2000"
+  },
+  {
+   "value": 0.42,
+   "what": "difference Namibia: 2000 vs 2005"
+  },
+  {
+   "value": 1.117647,
+   "what": "ratio Namibia: 2000 / 2005"
+  },
+  {
+   "value": 0.894737,
+   "what": "ratio Namibia: 2005 / 2000"
+  },
+  {
+   "value": 0.39,
+   "what": "difference Namibia: 2000 vs 2006"
+  },
+  {
+   "value": 1.108333,
+   "what": "ratio Namibia: 2000 / 2006"
+  },
+  {
+   "value": 0.902256,
+   "what": "ratio Namibia: 2006 / 2000"
+  },
+  {
+   "value": 0.38,
+   "what": "difference Namibia: 2000 vs 2007"
+  },
+  {
+   "value": 1.105263,
+   "what": "ratio Namibia: 2000 / 2007"
+  },
+  {
+   "value": 0.904762,
+   "what": "ratio Namibia: 2007 / 2000"
+  },
+  {
+   "value": 0.37,
+   "what": "difference Namibia: 2000 vs 2008"
+  },
+  {
+   "value": 1.10221,
+   "what": "ratio Namibia: 2000 / 2008"
+  },
+  {
+   "value": 0.907268,
+   "what": "ratio Namibia: 2008 / 2000"
+  },
+  {
+   "value": 0.14,
+   "what": "difference Namibia: 2001 vs 2002"
+  },
+  {
+   "value": 1.03794,
+   "what": "ratio Namibia: 2001 / 2002"
+  },
+  {
+   "value": 0.963446,
+   "what": "ratio Namibia: 2002 / 2001"
+  },
+  {
+   "value": 0.25,
+   "what": "difference Namibia: 2001 vs 2003"
+  },
+  {
+   "value": 1.069832,
+   "what": "ratio Namibia: 2001 / 2003"
+  },
+  {
+   "value": 0.934726,
+   "what": "ratio Namibia: 2003 / 2001"
+  },
+  {
+   "value": 0.29,
+   "what": "difference Namibia: 2001 vs 2004"
+  },
+  {
+   "value": 1.081921,
+   "what": "ratio Namibia: 2001 / 2004"
+  },
+  {
+   "value": 0.924282,
+   "what": "ratio Namibia: 2004 / 2001"
+  },
+  {
+   "value": 0.26,
+   "what": "difference Namibia: 2001 vs 2005"
+  },
+  {
+   "value": 1.072829,
+   "what": "ratio Namibia: 2001 / 2005"
+  },
+  {
+   "value": 0.932115,
+   "what": "ratio Namibia: 2005 / 2001"
+  },
+  {
+   "value": 0.23,
+   "what": "difference Namibia: 2001 vs 2006"
+  },
+  {
+   "value": 1.063889,
+   "what": "ratio Namibia: 2001 / 2006"
+  },
+  {
+   "value": 0.939948,
+   "what": "ratio Namibia: 2006 / 2001"
+  },
+  {
+   "value": 0.22,
+   "what": "difference Namibia: 2001 vs 2007"
+  },
+  {
+   "value": 1.060942,
+   "what": "ratio Namibia: 2001 / 2007"
+  },
+  {
+   "value": 0.942559,
+   "what": "ratio Namibia: 2007 / 2001"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Namibia: 2001 vs 2008"
+  },
+  {
+   "value": 1.058011,
+   "what": "ratio Namibia: 2001 / 2008"
+  },
+  {
+   "value": 0.94517,
+   "what": "ratio Namibia: 2008 / 2001"
+  },
+  {
+   "value": 0.11,
+   "what": "difference Namibia: 2002 vs 2003"
+  },
+  {
+   "value": 1.030726,
+   "what": "ratio Namibia: 2002 / 2003"
+  },
+  {
+   "value": 0.97019,
+   "what": "ratio Namibia: 2003 / 2002"
+  },
+  {
+   "value": 0.15,
+   "what": "difference Namibia: 2002 vs 2004"
+  },
+  {
+   "value": 1.042373,
+   "what": "ratio Namibia: 2002 / 2004"
+  },
+  {
+   "value": 0.95935,
+   "what": "ratio Namibia: 2004 / 2002"
+  },
+  {
+   "value": 0.12,
+   "what": "difference Namibia: 2002 vs 2005"
+  },
+  {
+   "value": 1.033613,
+   "what": "ratio Namibia: 2002 / 2005"
+  },
+  {
+   "value": 0.96748,
+   "what": "ratio Namibia: 2005 / 2002"
+  },
+  {
+   "value": 0.09,
+   "what": "difference Namibia: 2002 vs 2006"
+  },
+  {
+   "value": 1.025,
+   "what": "ratio Namibia: 2002 / 2006"
+  },
+  {
+   "value": 0.97561,
+   "what": "ratio Namibia: 2006 / 2002"
+  },
+  {
+   "value": 0.08,
+   "what": "difference Namibia: 2002 vs 2007"
+  },
+  {
+   "value": 1.022161,
+   "what": "ratio Namibia: 2002 / 2007"
+  },
+  {
+   "value": 0.97832,
+   "what": "ratio Namibia: 2007 / 2002"
+  },
+  {
+   "value": 0.07,
+   "what": "difference Namibia: 2002 vs 2008"
+  },
+  {
+   "value": 1.019337,
+   "what": "ratio Namibia: 2002 / 2008"
+  },
+  {
+   "value": 0.98103,
+   "what": "ratio Namibia: 2008 / 2002"
+  },
+  {
+   "value": 0.04,
+   "what": "difference Namibia: 2003 vs 2004"
+  },
+  {
+   "value": 1.011299,
+   "what": "ratio Namibia: 2003 / 2004"
+  },
+  {
+   "value": 0.988827,
+   "what": "ratio Namibia: 2004 / 2003"
+  },
+  {
+   "value": 0.01,
+   "what": "difference Namibia: 2003 vs 2005"
+  },
+  {
+   "value": 1.002801,
+   "what": "ratio Namibia: 2003 / 2005"
+  },
+  {
+   "value": 0.997207,
+   "what": "ratio Namibia: 2005 / 2003"
+  },
+  {
+   "value": 0.02,
+   "what": "difference Namibia: 2003 vs 2006"
+  },
+  {
+   "value": 0.994444,
+   "what": "ratio Namibia: 2003 / 2006"
+  },
+  {
+   "value": 1.005587,
+   "what": "ratio Namibia: 2006 / 2003"
+  },
+  {
+   "value": 0.03,
+   "what": "difference Namibia: 2003 vs 2007"
+  },
+  {
+   "value": 0.99169,
+   "what": "ratio Namibia: 2003 / 2007"
+  },
+  {
+   "value": 1.00838,
+   "what": "ratio Namibia: 2007 / 2003"
+  },
+  {
+   "value": 0.04,
+   "what": "difference Namibia: 2003 vs 2008"
+  },
+  {
+   "value": 0.98895,
+   "what": "ratio Namibia: 2003 / 2008"
+  },
+  {
+   "value": 1.011173,
+   "what": "ratio Namibia: 2008 / 2003"
+  },
+  {
+   "value": 0.03,
+   "what": "difference Namibia: 2004 vs 2005"
+  },
+  {
+   "value": 0.991597,
+   "what": "ratio Namibia: 2004 / 2005"
+  },
+  {
+   "value": 1.008475,
+   "what": "ratio Namibia: 2005 / 2004"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Namibia: 2004 vs 2006"
+  },
+  {
+   "value": 0.983333,
+   "what": "ratio Namibia: 2004 / 2006"
+  },
+  {
+   "value": 1.016949,
+   "what": "ratio Namibia: 2006 / 2004"
+  },
+  {
+   "value": 0.07,
+   "what": "difference Namibia: 2004 vs 2007"
+  },
+  {
+   "value": 0.980609,
+   "what": "ratio Namibia: 2004 / 2007"
+  },
+  {
+   "value": 1.019774,
+   "what": "ratio Namibia: 2007 / 2004"
+  },
+  {
+   "value": 0.08,
+   "what": "difference Namibia: 2004 vs 2008"
+  },
+  {
+   "value": 0.977901,
+   "what": "ratio Namibia: 2004 / 2008"
+  },
+  {
+   "value": 1.022599,
+   "what": "ratio Namibia: 2008 / 2004"
+  },
+  {
+   "value": 0.03,
+   "what": "difference Namibia: 2005 vs 2006"
+  },
+  {
+   "value": 0.991667,
+   "what": "ratio Namibia: 2005 / 2006"
+  },
+  {
+   "value": 1.008403,
+   "what": "ratio Namibia: 2006 / 2005"
+  },
+  {
+   "value": 0.04,
+   "what": "difference Namibia: 2005 vs 2007"
+  },
+  {
+   "value": 0.98892,
+   "what": "ratio Namibia: 2005 / 2007"
+  },
+  {
+   "value": 1.011204,
+   "what": "ratio Namibia: 2007 / 2005"
+  },
+  {
+   "value": 0.05,
+   "what": "difference Namibia: 2005 vs 2008"
+  },
+  {
+   "value": 0.986188,
+   "what": "ratio Namibia: 2005 / 2008"
+  },
+  {
+   "value": 1.014006,
+   "what": "ratio Namibia: 2008 / 2005"
+  },
+  {
+   "value": 0.01,
+   "what": "difference Namibia: 2006 vs 2007"
+  },
+  {
+   "value": 0.99723,
+   "what": "ratio Namibia: 2006 / 2007"
+  },
+  {
+   "value": 1.002778,
+   "what": "ratio Namibia: 2007 / 2006"
+  },
+  {
+   "value": 0.02,
+   "what": "difference Namibia: 2006 vs 2008"
+  },
+  {
+   "value": 0.994475,
+   "what": "ratio Namibia: 2006 / 2008"
+  },
+  {
+   "value": 1.005556,
+   "what": "ratio Namibia: 2008 / 2006"
+  },
+  {
+   "value": 0.01,
+   "what": "difference Namibia: 2007 vs 2008"
+  },
+  {
+   "value": 0.997238,
+   "what": "ratio Namibia: 2007 / 2008"
+  },
+  {
+   "value": 1.00277,
+   "what": "ratio Namibia: 2008 / 2007"
+  }
+ ],
+ "entities": {
+  "x": [
+   "2000",
+   "2001",
+   "2002",
+   "2003",
+   "2004",
+   "2005",
+   "2006",
+   "2007",
+   "2008"
+  ],
+  "series": [
+   "Namibia"
+  ]
+ }
+}

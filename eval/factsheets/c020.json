@@ -1,0 +1,552 @@
+{
+ "id": "c020",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "million tonnes",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Annual CO2 emissions by country, 2001 to 2011",
+ "x_label": "Country",
+ "y_label": "Annual CO2 emissions (million tonnes)",
+ "values": [
+  {
+   "x": "Japan",
+   "series": "2001",
+   "value": 1244.5
+  },
+  {
+   "x": "Japan",
+   "series": "2006",
+   "value": 1261.7
+  },
+  {
+   "x": "Japan",
+   "series": "2011",
+   "value": 1259.5
+  },
+  {
+   "x": "Kenya",
+   "series": "2001",
+   "value": 9.3
+  },
+  {
+   "x": "Kenya",
+   "series": "2006",
+   "value": 9.6
+  },
+  {
+   "x": "Kenya",
+   "series": "2011",
+   "value": 12.7
+  },
+  {
+   "x": "Montserrat",
+   "series": "2001",
+   "value": 0.0
+  },
+  {
+   "x": "Montserrat",
+   "series": "2006",
+   "value": 0.0
+  },
+  {
+   "x": "Montserrat",
+   "series": "2011",
+   "value": 0.0
+  }
+ ],
+ "series": {
+  "Japan": {
+   "first": {
+    "at": "2001",
+    "value": 1244.5
+   },
+   "last": {
+    "at": "2011",
+    "value": 1259.5
+   },
+   "change": 15.0,
+   "direction": "up",
+   "pct_change": 1.2053033346725592,
+   "max": {
+    "at": "2006",
+    "value": 1261.7
+   },
+   "min": {
+    "at": "2001",
+    "value": 1244.5
+   },
+   "mean": 1255.2333333333333,
+   "largest_step": {
+    "from": "2001",
+    "to": "2006",
+    "change": 17.200000000000045
+   },
+   "steps": [
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 17.200000000000045,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": -2.2000000000000455,
+     "direction": "down"
+    }
+   ]
+  },
+  "Kenya": {
+   "first": {
+    "at": "2001",
+    "value": 9.3
+   },
+   "last": {
+    "at": "2011",
+    "value": 12.7
+   },
+   "change": 3.3999999999999986,
+   "direction": "up",
+   "pct_change": 36.55913978494622,
+   "max": {
+    "at": "2011",
+    "value": 12.7
+   },
+   "min": {
+    "at": "2001",
+    "value": 9.3
+   },
+   "mean": 10.533333333333333,
+   "largest_step": {
+    "from": "2006",
+    "to": "2011",
+    "change": 3.0999999999999996
+   },
+   "steps": [
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.29999999999999893,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 3.0999999999999996,
+     "direction": "up"
+    }
+   ]
+  },
+  "Montserrat": {
+   "first": {
+    "at": "2001",
+    "value": 0.0
+   },
+   "last": {
+    "at": "2011",
+    "value": 0.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": null,
+   "max": {
+    "at": "2001",
+    "value": 0.0
+   },
+   "min": {
+    "at": "2001",
+    "value": 0.0
+   },
+   "mean": 0.0,
+   "largest_step": {
+    "from": "2001",
+    "to": "2006",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "2001": {
+   "max": {
+    "at": "Japan",
+    "value": 1244.5
+   },
+   "min": {
+    "at": "Montserrat",
+    "value": 0.0
+   },
+   "mean": 417.93333333333334
+  },
+  "2006": {
+   "max": {
+    "at": "Japan",
+    "value": 1261.7
+   },
+   "min": {
+    "at": "Montserrat",
+    "value": 0.0
+   },
+   "mean": 423.76666666666665
+  },
+  "2011": {
+   "max": {
+    "at": "Japan",
+    "value": 1259.5
+   },
+   "min": {
+    "at": "Montserrat",
+    "value": 0.0
+   },
+   "mean": 424.06666666666666
+  }
+ },
+ "categories": {
+  "Japan": {
+   "max": {
+    "series": "2006",
+    "value": 1261.7
+   },
+   "min": {
+    "series": "2001",
+    "value": 1244.5
+   }
+  },
+  "Kenya": {
+   "max": {
+    "series": "2011",
+    "value": 12.7
+   },
+   "min": {
+    "series": "2001",
+    "value": 9.3
+   }
+  },
+  "Montserrat": {
+   "max": {
+    "series": "2001",
+    "value": 0.0
+   },
+   "min": {
+    "series": "2001",
+    "value": 0.0
+   }
+  }
+ },
+ "ranks": {
+  "2001": [
+   "Japan",
+   "Kenya",
+   "Montserrat"
+  ],
+  "2006": [
+   "Japan",
+   "Kenya",
+   "Montserrat"
+  ],
+  "2011": [
+   "Japan",
+   "Kenya",
+   "Montserrat"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Japan",
+   "series": "2006",
+   "value": 1261.7
+  },
+  "min": {
+   "x": "Montserrat",
+   "series": "2001",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 1244.5,
+   "what": "value 2001 at Japan"
+  },
+  {
+   "value": 1261.7,
+   "what": "value 2006 at Japan"
+  },
+  {
+   "value": 1259.5,
+   "what": "value 2011 at Japan"
+  },
+  {
+   "value": 9.3,
+   "what": "value 2001 at Kenya"
+  },
+  {
+   "value": 9.6,
+   "what": "value 2006 at Kenya"
+  },
+  {
+   "value": 12.7,
+   "what": "value 2011 at Kenya"
+  },
+  {
+   "value": 0.0,
+   "what": "value 2001 at Montserrat"
+  },
+  {
+   "value": 0.0,
+   "what": "value 2006 at Montserrat"
+  },
+  {
+   "value": 0.0,
+   "what": "value 2011 at Montserrat"
+  },
+  {
+   "value": 15.0,
+   "what": "change Japan 2001 to 2011"
+  },
+  {
+   "value": 1255.233333,
+   "what": "mean Japan"
+  },
+  {
+   "value": 1.205303,
+   "what": "percent change Japan"
+  },
+  {
+   "value": 17.2,
+   "what": "change Japan 2001 to 2006"
+  },
+  {
+   "value": 1.382081,
+   "what": "percent change Japan 2001 to 2006"
+  },
+  {
+   "value": 15.0,
+   "what": "change Japan 2001 to 2011"
+  },
+  {
+   "value": 1.205303,
+   "what": "percent change Japan 2001 to 2011"
+  },
+  {
+   "value": 2.2,
+   "what": "change Japan 2006 to 2011"
+  },
+  {
+   "value": 0.174368,
+   "what": "percent change Japan 2006 to 2011"
+  },
+  {
+   "value": 3.4,
+   "what": "change Kenya 2001 to 2011"
+  },
+  {
+   "value": 10.533333,
+   "what": "mean Kenya"
+  },
+  {
+   "value": 36.55914,
+   "what": "percent change Kenya"
+  },
+  {
+   "value": 0.3,
+   "what": "change Kenya 2001 to 2006"
+  },
+  {
+   "value": 3.225806,
+   "what": "percent change Kenya 2001 to 2006"
+  },
+  {
+   "value": 3.4,
+   "what": "change Kenya 2001 to 2011"
+  },
+  {
+   "value": 36.55914,
+   "what": "percent change Kenya 2001 to 2011"
+  },
+  {
+   "value": 3.1,
+   "what": "change Kenya 2006 to 2011"
+  },
+  {
+   "value": 32.291667,
+   "what": "percent change Kenya 2006 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 2001 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "mean Montserrat"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 2001 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 2001 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montserrat 2006 to 2011"
+  },
+  {
+   "value": 417.933333,
+   "what": "mean 2001"
+  },
+  {
+   "value": 1235.2,
+   "what": "difference 2001: Japan vs Kenya"
+  },
+  {
+   "value": 133.817204,
+   "what": "ratio 2001: Japan / Kenya"
+  },
+  {
+   "value": 0.007473,
+   "what": "ratio 2001: Kenya / Japan"
+  },
+  {
+   "value": 1244.5,
+   "what": "difference 2001: Japan vs Montserrat"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio 2001: Montserrat / Japan"
+  },
+  {
+   "value": 9.3,
+   "what": "difference 2001: Kenya vs Montserrat"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio 2001: Montserrat / Kenya"
+  },
+  {
+   "value": 423.766667,
+   "what": "mean 2006"
+  },
+  {
+   "value": 1252.1,
+   "what": "difference 2006: Japan vs Kenya"
+  },
+  {
+   "value": 131.427083,
+   "what": "ratio 2006: Japan / Kenya"
+  },
+  {
+   "value": 0.007609,
+   "what": "ratio 2006: Kenya / Japan"
+  },
+  {
+   "value": 1261.7,
+   "what": "difference 2006: Japan vs Montserrat"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio 2006: Montserrat / Japan"
+  },
+  {
+   "value": 9.6,
+   "what": "difference 2006: Kenya vs Montserrat"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio 2006: Montserrat / Kenya"
+  },
+  {
+   "value": 424.066667,
+   "what": "mean 2011"
+  },
+  {
+   "value": 1246.8,
+   "what": "difference 2011: Japan vs Kenya"
+  },
+  {
+   "value": 99.173228,
+   "what": "ratio 2011: Japan / Kenya"
+  },
+  {
+   "value": 0.010083,
+   "what": "ratio 2011: Kenya / Japan"
+  },
+  {
+   "value": 1259.5,
+   "what": "difference 2011: Japan vs Montserrat"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio 2011: Montserrat / Japan"
+  },
+  {
+   "value": 12.7,
+   "what": "difference 2011: Kenya vs Montserrat"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio 2011: Montserrat / Kenya"
+  },
+  {
+   "value": 17.2,
+   "what": "difference at Japan: 2001 vs 2006"
+  },
+  {
+   "value": 15.0,
+   "what": "difference at Japan: 2001 vs 2011"
+  },
+  {
+   "value": 2.2,
+   "what": "difference at Japan: 2006 vs 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at Kenya: 2001 vs 2006"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at Kenya: 2001 vs 2011"
+  },
+  {
+   "value": 3.1,
+   "what": "difference at Kenya: 2006 vs 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Montserrat: 2001 vs 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Montserrat: 2001 vs 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Montserrat: 2006 vs 2011"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Japan",
+   "Kenya",
+   "Montserrat"
+  ],
+  "series": [
+   "2001",
+   "2006",
+   "2011"
+  ]
+ }
+}

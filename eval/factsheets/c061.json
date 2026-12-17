@@ -1,0 +1,4195 @@
+{
+ "id": "c061",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "births per woman",
+ "decimals": 2,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Children born per woman, 3 countries, 1973-1993",
+ "x_label": "Year",
+ "y_label": "Children born per woman (births per woman)",
+ "values": [
+  {
+   "x": "1973",
+   "series": "Haiti",
+   "value": 5.81
+  },
+  {
+   "x": "1975",
+   "series": "Haiti",
+   "value": 5.75
+  },
+  {
+   "x": "1977",
+   "series": "Haiti",
+   "value": 5.67
+  },
+  {
+   "x": "1979",
+   "series": "Haiti",
+   "value": 5.59
+  },
+  {
+   "x": "1981",
+   "series": "Haiti",
+   "value": 5.53
+  },
+  {
+   "x": "1983",
+   "series": "Haiti",
+   "value": 5.51
+  },
+  {
+   "x": "1985",
+   "series": "Haiti",
+   "value": 5.5
+  },
+  {
+   "x": "1987",
+   "series": "Haiti",
+   "value": 5.47
+  },
+  {
+   "x": "1989",
+   "series": "Haiti",
+   "value": 5.44
+  },
+  {
+   "x": "1991",
+   "series": "Haiti",
+   "value": 5.32
+  },
+  {
+   "x": "1993",
+   "series": "Haiti",
+   "value": 5.1
+  },
+  {
+   "x": "1973",
+   "series": "Thailand",
+   "value": 4.84
+  },
+  {
+   "x": "1975",
+   "series": "Thailand",
+   "value": 4.36
+  },
+  {
+   "x": "1977",
+   "series": "Thailand",
+   "value": 3.87
+  },
+  {
+   "x": "1979",
+   "series": "Thailand",
+   "value": 3.45
+  },
+  {
+   "x": "1981",
+   "series": "Thailand",
+   "value": 3.13
+  },
+  {
+   "x": "1983",
+   "series": "Thailand",
+   "value": 2.75
+  },
+  {
+   "x": "1985",
+   "series": "Thailand",
+   "value": 2.45
+  },
+  {
+   "x": "1987",
+   "series": "Thailand",
+   "value": 2.25
+  },
+  {
+   "x": "1989",
+   "series": "Thailand",
+   "value": 2.14
+  },
+  {
+   "x": "1991",
+   "series": "Thailand",
+   "value": 2.04
+  },
+  {
+   "x": "1993",
+   "series": "Thailand",
+   "value": 1.97
+  },
+  {
+   "x": "1973",
+   "series": "Ukraine",
+   "value": 2.04
+  },
+  {
+   "x": "1975",
+   "series": "Ukraine",
+   "value": 2.05
+  },
+  {
+   "x": "1977",
+   "series": "Ukraine",
+   "value": 1.98
+  },
+  {
+   "x": "1979",
+   "series": "Ukraine",
+   "value": 1.96
+  },
+  {
+   "x": "1981",
+   "series": "Ukraine",
+   "value": 1.92
+  },
+  {
+   "x": "1983",
+   "series": "Ukraine",
+   "value": 2.1
+  },
+  {
+   "x": "1985",
+   "series": "Ukraine",
+   "value": 2.03
+  },
+  {
+   "x": "1987",
+   "series": "Ukraine",
+   "value": 2.07
+  },
+  {
+   "x": "1989",
+   "series": "Ukraine",
+   "value": 1.93
+  },
+  {
+   "x": "1991",
+   "series": "Ukraine",
+   "value": 1.77
+  },
+  {
+   "x": "1993",
+   "series": "Ukraine",
+   "value": 1.56
+  }
+ ],
+ "series": {
+  "Haiti": {
+   "first": {
+    "at": "1973",
+    "value": 5.81
+   },
+   "last": {
+    "at": "1993",
+    "value": 5.1
+   },
+   "change": -0.71,
+   "direction": "down",
+   "pct_change": -12.220309810671257,
+   "max": {
+    "at": "1973",
+    "value": 5.81
+   },
+   "min": {
+    "at": "1993",
+    "value": 5.1
+   },
+   "mean": 5.517272727272727,
+   "largest_step": {
+    "from": "1991",
+    "to": "1993",
+    "change": -0.22000000000000064
+   },
+   "steps": [
+    {
+     "from": "1973",
+     "to": "1975",
+     "change": -0.05999999999999961,
+     "direction": "down"
+    },
+    {
+     "from": "1975",
+     "to": "1977",
+     "change": -0.08000000000000007,
+     "direction": "down"
+    },
+    {
+     "from": "1977",
+     "to": "1979",
+     "change": -0.08000000000000007,
+     "direction": "down"
+    },
+    {
+     "from": "1979",
+     "to": "1981",
+     "change": -0.05999999999999961,
+     "direction": "down"
+    },
+    {
+     "from": "1981",
+     "to": "1983",
+     "change": -0.020000000000000462,
+     "direction": "down"
+    },
+    {
+     "from": "1983",
+     "to": "1985",
+     "change": -0.009999999999999787,
+     "direction": "down"
+    },
+    {
+     "from": "1985",
+     "to": "1987",
+     "change": -0.03000000000000025,
+     "direction": "down"
+    },
+    {
+     "from": "1987",
+     "to": "1989",
+     "change": -0.02999999999999936,
+     "direction": "down"
+    },
+    {
+     "from": "1989",
+     "to": "1991",
+     "change": -0.1200000000000001,
+     "direction": "down"
+    },
+    {
+     "from": "1991",
+     "to": "1993",
+     "change": -0.22000000000000064,
+     "direction": "down"
+    }
+   ]
+  },
+  "Thailand": {
+   "first": {
+    "at": "1973",
+    "value": 4.84
+   },
+   "last": {
+    "at": "1993",
+    "value": 1.97
+   },
+   "change": -2.87,
+   "direction": "down",
+   "pct_change": -59.29752066115703,
+   "max": {
+    "at": "1973",
+    "value": 4.84
+   },
+   "min": {
+    "at": "1993",
+    "value": 1.97
+   },
+   "mean": 3.022727272727273,
+   "largest_step": {
+    "from": "1975",
+    "to": "1977",
+    "change": -0.4900000000000002
+   },
+   "steps": [
+    {
+     "from": "1973",
+     "to": "1975",
+     "change": -0.47999999999999954,
+     "direction": "down"
+    },
+    {
+     "from": "1975",
+     "to": "1977",
+     "change": -0.4900000000000002,
+     "direction": "down"
+    },
+    {
+     "from": "1977",
+     "to": "1979",
+     "change": -0.41999999999999993,
+     "direction": "down"
+    },
+    {
+     "from": "1979",
+     "to": "1981",
+     "change": -0.3200000000000003,
+     "direction": "down"
+    },
+    {
+     "from": "1981",
+     "to": "1983",
+     "change": -0.3799999999999999,
+     "direction": "down"
+    },
+    {
+     "from": "1983",
+     "to": "1985",
+     "change": -0.2999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "1985",
+     "to": "1987",
+     "change": -0.20000000000000018,
+     "direction": "down"
+    },
+    {
+     "from": "1987",
+     "to": "1989",
+     "change": -0.10999999999999988,
+     "direction": "down"
+    },
+    {
+     "from": "1989",
+     "to": "1991",
+     "change": -0.10000000000000009,
+     "direction": "down"
+    },
+    {
+     "from": "1991",
+     "to": "1993",
+     "change": -0.07000000000000006,
+     "direction": "down"
+    }
+   ]
+  },
+  "Ukraine": {
+   "first": {
+    "at": "1973",
+    "value": 2.04
+   },
+   "last": {
+    "at": "1993",
+    "value": 1.56
+   },
+   "change": -0.48,
+   "direction": "down",
+   "pct_change": -23.52941176470588,
+   "max": {
+    "at": "1983",
+    "value": 2.1
+   },
+   "min": {
+    "at": "1993",
+    "value": 1.56
+   },
+   "mean": 1.9463636363636363,
+   "largest_step": {
+    "from": "1991",
+    "to": "1993",
+    "change": -0.20999999999999996
+   },
+   "steps": [
+    {
+     "from": "1973",
+     "to": "1975",
+     "change": 0.009999999999999787,
+     "direction": "up"
+    },
+    {
+     "from": "1975",
+     "to": "1977",
+     "change": -0.06999999999999984,
+     "direction": "down"
+    },
+    {
+     "from": "1977",
+     "to": "1979",
+     "change": -0.020000000000000018,
+     "direction": "down"
+    },
+    {
+     "from": "1979",
+     "to": "1981",
+     "change": -0.040000000000000036,
+     "direction": "down"
+    },
+    {
+     "from": "1981",
+     "to": "1983",
+     "change": 0.18000000000000016,
+     "direction": "up"
+    },
+    {
+     "from": "1983",
+     "to": "1985",
+     "change": -0.07000000000000028,
+     "direction": "down"
+    },
+    {
+     "from": "1985",
+     "to": "1987",
+     "change": 0.040000000000000036,
+     "direction": "up"
+    },
+    {
+     "from": "1987",
+     "to": "1989",
+     "change": -0.1399999999999999,
+     "direction": "down"
+    },
+    {
+     "from": "1989",
+     "to": "1991",
+     "change": -0.15999999999999992,
+     "direction": "down"
+    },
+    {
+     "from": "1991",
+     "to": "1993",
+     "change": -0.20999999999999996,
+     "direction": "down"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1973": {
+   "max": {
+    "series": "Haiti",
+    "value": 5.81
+   },
+   "min": {
+    "series": "Ukraine",
+    "value": 2.04
+   }
+  },
+  "1975": {
+   "max": {
+    "series": "Haiti",
+    "value": 5.75
+   },
+   "min": {
+    "series": "Ukraine",
+    "value": 2.05
+   }
+  },
+  "1977": {
+   "max": {
+    "series": "Haiti",
+    "value": 5.67
+   },
+   "min": {
+    "series": "Ukraine",
+    "value": 1.98
+   }
+  },
+  "1979": {
+   "max": {
+    "series": "Haiti",
+    "value": 5.59
+   },
+   "min": {
+    "series": "Ukraine",
+    "value": 1.96
+   }
+  },
+  "1981": {
+   "max": {
+    "series": "Haiti",
+    "value": 5.53
+   },
+   "min": {
+    "series": "Ukraine",
+    "value": 1.92
+   }
+  },
+  "1983": {
+   "max": {
+    "series": "Haiti",
+    "value": 5.51
+   },
+   "min": {
+    "series": "Ukraine",
+    "value": 2.1
+   }
+  },
+  "1985": {
+   "max": {
+    "series": "Haiti",
+    "value": 5.5
+   },
+   "min": {
+    "series": "Ukraine",
+    "value": 2.03
+   }
+  },
+  "1987": {
+   "max": {
+    "series": "Haiti",
+    "value": 5.47
+   },
+   "min": {
+    "series": "Ukraine",
+    "value": 2.07
+   }
+  },
+  "1989": {
+   "max": {
+    "series": "Haiti",
+    "value": 5.44
+   },
+   "min": {
+    "series": "Ukraine",
+    "value": 1.93
+   }
+  },
+  "1991": {
+   "max": {
+    "series": "Haiti",
+    "value": 5.32
+   },
+   "min": {
+    "series": "Ukraine",
+    "value": 1.77
+   }
+  },
+  "1993": {
+   "max": {
+    "series": "Haiti",
+    "value": 5.1
+   },
+   "min": {
+    "series": "Ukraine",
+    "value": 1.56
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1973",
+   "series": "Haiti",
+   "value": 5.81
+  },
+  "min": {
+   "x": "1993",
+   "series": "Ukraine",
+   "value": 1.56
+  }
+ },
+ "numbers": [
+  {
+   "value": 5.81,
+   "what": "value Haiti at 1973"
+  },
+  {
+   "value": 5.75,
+   "what": "value Haiti at 1975"
+  },
+  {
+   "value": 5.67,
+   "what": "value Haiti at 1977"
+  },
+  {
+   "value": 5.59,
+   "what": "value Haiti at 1979"
+  },
+  {
+   "value": 5.53,
+   "what": "value Haiti at 1981"
+  },
+  {
+   "value": 5.51,
+   "what": "value Haiti at 1983"
+  },
+  {
+   "value": 5.5,
+   "what": "value Haiti at 1985"
+  },
+  {
+   "value": 5.47,
+   "what": "value Haiti at 1987"
+  },
+  {
+   "value": 5.44,
+   "what": "value Haiti at 1989"
+  },
+  {
+   "value": 5.32,
+   "what": "value Haiti at 1991"
+  },
+  {
+   "value": 5.1,
+   "what": "value Haiti at 1993"
+  },
+  {
+   "value": 4.84,
+   "what": "value Thailand at 1973"
+  },
+  {
+   "value": 4.36,
+   "what": "value Thailand at 1975"
+  },
+  {
+   "value": 3.87,
+   "what": "value Thailand at 1977"
+  },
+  {
+   "value": 3.45,
+   "what": "value Thailand at 1979"
+  },
+  {
+   "value": 3.13,
+   "what": "value Thailand at 1981"
+  },
+  {
+   "value": 2.75,
+   "what": "value Thailand at 1983"
+  },
+  {
+   "value": 2.45,
+   "what": "value Thailand at 1985"
+  },
+  {
+   "value": 2.25,
+   "what": "value Thailand at 1987"
+  },
+  {
+   "value": 2.14,
+   "what": "value Thailand at 1989"
+  },
+  {
+   "value": 2.04,
+   "what": "value Thailand at 1991"
+  },
+  {
+   "value": 1.97,
+   "what": "value Thailand at 1993"
+  },
+  {
+   "value": 2.04,
+   "what": "value Ukraine at 1973"
+  },
+  {
+   "value": 2.05,
+   "what": "value Ukraine at 1975"
+  },
+  {
+   "value": 1.98,
+   "what": "value Ukraine at 1977"
+  },
+  {
+   "value": 1.96,
+   "what": "value Ukraine at 1979"
+  },
+  {
+   "value": 1.92,
+   "what": "value Ukraine at 1981"
+  },
+  {
+   "value": 2.1,
+   "what": "value Ukraine at 1983"
+  },
+  {
+   "value": 2.03,
+   "what": "value Ukraine at 1985"
+  },
+  {
+   "value": 2.07,
+   "what": "value Ukraine at 1987"
+  },
+  {
+   "value": 1.93,
+   "what": "value Ukraine at 1989"
+  },
+  {
+   "value": 1.77,
+   "what": "value Ukraine at 1991"
+  },
+  {
+   "value": 1.56,
+   "what": "value Ukraine at 1993"
+  },
+  {
+   "value": 0.71,
+   "what": "change Haiti 1973 to 1993"
+  },
+  {
+   "value": 5.517273,
+   "what": "mean Haiti"
+  },
+  {
+   "value": 12.22031,
+   "what": "percent change Haiti"
+  },
+  {
+   "value": 0.06,
+   "what": "change Haiti 1973 to 1975"
+  },
+  {
+   "value": 1.032702,
+   "what": "percent change Haiti 1973 to 1975"
+  },
+  {
+   "value": 0.14,
+   "what": "change Haiti 1973 to 1977"
+  },
+  {
+   "value": 2.409639,
+   "what": "percent change Haiti 1973 to 1977"
+  },
+  {
+   "value": 0.22,
+   "what": "change Haiti 1973 to 1979"
+  },
+  {
+   "value": 3.786575,
+   "what": "percent change Haiti 1973 to 1979"
+  },
+  {
+   "value": 0.28,
+   "what": "change Haiti 1973 to 1981"
+  },
+  {
+   "value": 4.819277,
+   "what": "percent change Haiti 1973 to 1981"
+  },
+  {
+   "value": 0.3,
+   "what": "change Haiti 1973 to 1983"
+  },
+  {
+   "value": 5.163511,
+   "what": "percent change Haiti 1973 to 1983"
+  },
+  {
+   "value": 0.31,
+   "what": "change Haiti 1973 to 1985"
+  },
+  {
+   "value": 5.335628,
+   "what": "percent change Haiti 1973 to 1985"
+  },
+  {
+   "value": 0.34,
+   "what": "change Haiti 1973 to 1987"
+  },
+  {
+   "value": 5.851979,
+   "what": "percent change Haiti 1973 to 1987"
+  },
+  {
+   "value": 0.37,
+   "what": "change Haiti 1973 to 1989"
+  },
+  {
+   "value": 6.36833,
+   "what": "percent change Haiti 1973 to 1989"
+  },
+  {
+   "value": 0.49,
+   "what": "change Haiti 1973 to 1991"
+  },
+  {
+   "value": 8.433735,
+   "what": "percent change Haiti 1973 to 1991"
+  },
+  {
+   "value": 0.71,
+   "what": "change Haiti 1973 to 1993"
+  },
+  {
+   "value": 12.22031,
+   "what": "percent change Haiti 1973 to 1993"
+  },
+  {
+   "value": 0.08,
+   "what": "change Haiti 1975 to 1977"
+  },
+  {
+   "value": 1.391304,
+   "what": "percent change Haiti 1975 to 1977"
+  },
+  {
+   "value": 0.16,
+   "what": "change Haiti 1975 to 1979"
+  },
+  {
+   "value": 2.782609,
+   "what": "percent change Haiti 1975 to 1979"
+  },
+  {
+   "value": 0.22,
+   "what": "change Haiti 1975 to 1981"
+  },
+  {
+   "value": 3.826087,
+   "what": "percent change Haiti 1975 to 1981"
+  },
+  {
+   "value": 0.24,
+   "what": "change Haiti 1975 to 1983"
+  },
+  {
+   "value": 4.173913,
+   "what": "percent change Haiti 1975 to 1983"
+  },
+  {
+   "value": 0.25,
+   "what": "change Haiti 1975 to 1985"
+  },
+  {
+   "value": 4.347826,
+   "what": "percent change Haiti 1975 to 1985"
+  },
+  {
+   "value": 0.28,
+   "what": "change Haiti 1975 to 1987"
+  },
+  {
+   "value": 4.869565,
+   "what": "percent change Haiti 1975 to 1987"
+  },
+  {
+   "value": 0.31,
+   "what": "change Haiti 1975 to 1989"
+  },
+  {
+   "value": 5.391304,
+   "what": "percent change Haiti 1975 to 1989"
+  },
+  {
+   "value": 0.43,
+   "what": "change Haiti 1975 to 1991"
+  },
+  {
+   "value": 7.478261,
+   "what": "percent change Haiti 1975 to 1991"
+  },
+  {
+   "value": 0.65,
+   "what": "change Haiti 1975 to 1993"
+  },
+  {
+   "value": 11.304348,
+   "what": "percent change Haiti 1975 to 1993"
+  },
+  {
+   "value": 0.08,
+   "what": "change Haiti 1977 to 1979"
+  },
+  {
+   "value": 1.410935,
+   "what": "percent change Haiti 1977 to 1979"
+  },
+  {
+   "value": 0.14,
+   "what": "change Haiti 1977 to 1981"
+  },
+  {
+   "value": 2.469136,
+   "what": "percent change Haiti 1977 to 1981"
+  },
+  {
+   "value": 0.16,
+   "what": "change Haiti 1977 to 1983"
+  },
+  {
+   "value": 2.821869,
+   "what": "percent change Haiti 1977 to 1983"
+  },
+  {
+   "value": 0.17,
+   "what": "change Haiti 1977 to 1985"
+  },
+  {
+   "value": 2.998236,
+   "what": "percent change Haiti 1977 to 1985"
+  },
+  {
+   "value": 0.2,
+   "what": "change Haiti 1977 to 1987"
+  },
+  {
+   "value": 3.527337,
+   "what": "percent change Haiti 1977 to 1987"
+  },
+  {
+   "value": 0.23,
+   "what": "change Haiti 1977 to 1989"
+  },
+  {
+   "value": 4.056437,
+   "what": "percent change Haiti 1977 to 1989"
+  },
+  {
+   "value": 0.35,
+   "what": "change Haiti 1977 to 1991"
+  },
+  {
+   "value": 6.17284,
+   "what": "percent change Haiti 1977 to 1991"
+  },
+  {
+   "value": 0.57,
+   "what": "change Haiti 1977 to 1993"
+  },
+  {
+   "value": 10.05291,
+   "what": "percent change Haiti 1977 to 1993"
+  },
+  {
+   "value": 0.06,
+   "what": "change Haiti 1979 to 1981"
+  },
+  {
+   "value": 1.073345,
+   "what": "percent change Haiti 1979 to 1981"
+  },
+  {
+   "value": 0.08,
+   "what": "change Haiti 1979 to 1983"
+  },
+  {
+   "value": 1.431127,
+   "what": "percent change Haiti 1979 to 1983"
+  },
+  {
+   "value": 0.09,
+   "what": "change Haiti 1979 to 1985"
+  },
+  {
+   "value": 1.610018,
+   "what": "percent change Haiti 1979 to 1985"
+  },
+  {
+   "value": 0.12,
+   "what": "change Haiti 1979 to 1987"
+  },
+  {
+   "value": 2.146691,
+   "what": "percent change Haiti 1979 to 1987"
+  },
+  {
+   "value": 0.15,
+   "what": "change Haiti 1979 to 1989"
+  },
+  {
+   "value": 2.683363,
+   "what": "percent change Haiti 1979 to 1989"
+  },
+  {
+   "value": 0.27,
+   "what": "change Haiti 1979 to 1991"
+  },
+  {
+   "value": 4.830054,
+   "what": "percent change Haiti 1979 to 1991"
+  },
+  {
+   "value": 0.49,
+   "what": "change Haiti 1979 to 1993"
+  },
+  {
+   "value": 8.765653,
+   "what": "percent change Haiti 1979 to 1993"
+  },
+  {
+   "value": 0.02,
+   "what": "change Haiti 1981 to 1983"
+  },
+  {
+   "value": 0.361664,
+   "what": "percent change Haiti 1981 to 1983"
+  },
+  {
+   "value": 0.03,
+   "what": "change Haiti 1981 to 1985"
+  },
+  {
+   "value": 0.542495,
+   "what": "percent change Haiti 1981 to 1985"
+  },
+  {
+   "value": 0.06,
+   "what": "change Haiti 1981 to 1987"
+  },
+  {
+   "value": 1.084991,
+   "what": "percent change Haiti 1981 to 1987"
+  },
+  {
+   "value": 0.09,
+   "what": "change Haiti 1981 to 1989"
+  },
+  {
+   "value": 1.627486,
+   "what": "percent change Haiti 1981 to 1989"
+  },
+  {
+   "value": 0.21,
+   "what": "change Haiti 1981 to 1991"
+  },
+  {
+   "value": 3.797468,
+   "what": "percent change Haiti 1981 to 1991"
+  },
+  {
+   "value": 0.43,
+   "what": "change Haiti 1981 to 1993"
+  },
+  {
+   "value": 7.775769,
+   "what": "percent change Haiti 1981 to 1993"
+  },
+  {
+   "value": 0.01,
+   "what": "change Haiti 1983 to 1985"
+  },
+  {
+   "value": 0.181488,
+   "what": "percent change Haiti 1983 to 1985"
+  },
+  {
+   "value": 0.04,
+   "what": "change Haiti 1983 to 1987"
+  },
+  {
+   "value": 0.725953,
+   "what": "percent change Haiti 1983 to 1987"
+  },
+  {
+   "value": 0.07,
+   "what": "change Haiti 1983 to 1989"
+  },
+  {
+   "value": 1.270417,
+   "what": "percent change Haiti 1983 to 1989"
+  },
+  {
+   "value": 0.19,
+   "what": "change Haiti 1983 to 1991"
+  },
+  {
+   "value": 3.448276,
+   "what": "percent change Haiti 1983 to 1991"
+  },
+  {
+   "value": 0.41,
+   "what": "change Haiti 1983 to 1993"
+  },
+  {
+   "value": 7.441016,
+   "what": "percent change Haiti 1983 to 1993"
+  },
+  {
+   "value": 0.03,
+   "what": "change Haiti 1985 to 1987"
+  },
+  {
+   "value": 0.545455,
+   "what": "percent change Haiti 1985 to 1987"
+  },
+  {
+   "value": 0.06,
+   "what": "change Haiti 1985 to 1989"
+  },
+  {
+   "value": 1.090909,
+   "what": "percent change Haiti 1985 to 1989"
+  },
+  {
+   "value": 0.18,
+   "what": "change Haiti 1985 to 1991"
+  },
+  {
+   "value": 3.272727,
+   "what": "percent change Haiti 1985 to 1991"
+  },
+  {
+   "value": 0.4,
+   "what": "change Haiti 1985 to 1993"
+  },
+  {
+   "value": 7.272727,
+   "what": "percent change Haiti 1985 to 1993"
+  },
+  {
+   "value": 0.03,
+   "what": "change Haiti 1987 to 1989"
+  },
+  {
+   "value": 0.548446,
+   "what": "percent change Haiti 1987 to 1989"
+  },
+  {
+   "value": 0.15,
+   "what": "change Haiti 1987 to 1991"
+  },
+  {
+   "value": 2.74223,
+   "what": "percent change Haiti 1987 to 1991"
+  },
+  {
+   "value": 0.37,
+   "what": "change Haiti 1987 to 1993"
+  },
+  {
+   "value": 6.764168,
+   "what": "percent change Haiti 1987 to 1993"
+  },
+  {
+   "value": 0.12,
+   "what": "change Haiti 1989 to 1991"
+  },
+  {
+   "value": 2.205882,
+   "what": "percent change Haiti 1989 to 1991"
+  },
+  {
+   "value": 0.34,
+   "what": "change Haiti 1989 to 1993"
+  },
+  {
+   "value": 6.25,
+   "what": "percent change Haiti 1989 to 1993"
+  },
+  {
+   "value": 0.22,
+   "what": "change Haiti 1991 to 1993"
+  },
+  {
+   "value": 4.135338,
+   "what": "percent change Haiti 1991 to 1993"
+  },
+  {
+   "value": 2.87,
+   "what": "change Thailand 1973 to 1993"
+  },
+  {
+   "value": 3.022727,
+   "what": "mean Thailand"
+  },
+  {
+   "value": 59.297521,
+   "what": "percent change Thailand"
+  },
+  {
+   "value": 0.48,
+   "what": "change Thailand 1973 to 1975"
+  },
+  {
+   "value": 9.917355,
+   "what": "percent change Thailand 1973 to 1975"
+  },
+  {
+   "value": 0.97,
+   "what": "change Thailand 1973 to 1977"
+  },
+  {
+   "value": 20.041322,
+   "what": "percent change Thailand 1973 to 1977"
+  },
+  {
+   "value": 1.39,
+   "what": "change Thailand 1973 to 1979"
+  },
+  {
+   "value": 28.719008,
+   "what": "percent change Thailand 1973 to 1979"
+  },
+  {
+   "value": 1.71,
+   "what": "change Thailand 1973 to 1981"
+  },
+  {
+   "value": 35.330579,
+   "what": "percent change Thailand 1973 to 1981"
+  },
+  {
+   "value": 2.09,
+   "what": "change Thailand 1973 to 1983"
+  },
+  {
+   "value": 43.181818,
+   "what": "percent change Thailand 1973 to 1983"
+  },
+  {
+   "value": 2.39,
+   "what": "change Thailand 1973 to 1985"
+  },
+  {
+   "value": 49.380165,
+   "what": "percent change Thailand 1973 to 1985"
+  },
+  {
+   "value": 2.59,
+   "what": "change Thailand 1973 to 1987"
+  },
+  {
+   "value": 53.512397,
+   "what": "percent change Thailand 1973 to 1987"
+  },
+  {
+   "value": 2.7,
+   "what": "change Thailand 1973 to 1989"
+  },
+  {
+   "value": 55.785124,
+   "what": "percent change Thailand 1973 to 1989"
+  },
+  {
+   "value": 2.8,
+   "what": "change Thailand 1973 to 1991"
+  },
+  {
+   "value": 57.85124,
+   "what": "percent change Thailand 1973 to 1991"
+  },
+  {
+   "value": 2.87,
+   "what": "change Thailand 1973 to 1993"
+  },
+  {
+   "value": 59.297521,
+   "what": "percent change Thailand 1973 to 1993"
+  },
+  {
+   "value": 0.49,
+   "what": "change Thailand 1975 to 1977"
+  },
+  {
+   "value": 11.238532,
+   "what": "percent change Thailand 1975 to 1977"
+  },
+  {
+   "value": 0.91,
+   "what": "change Thailand 1975 to 1979"
+  },
+  {
+   "value": 20.87156,
+   "what": "percent change Thailand 1975 to 1979"
+  },
+  {
+   "value": 1.23,
+   "what": "change Thailand 1975 to 1981"
+  },
+  {
+   "value": 28.211009,
+   "what": "percent change Thailand 1975 to 1981"
+  },
+  {
+   "value": 1.61,
+   "what": "change Thailand 1975 to 1983"
+  },
+  {
+   "value": 36.926606,
+   "what": "percent change Thailand 1975 to 1983"
+  },
+  {
+   "value": 1.91,
+   "what": "change Thailand 1975 to 1985"
+  },
+  {
+   "value": 43.807339,
+   "what": "percent change Thailand 1975 to 1985"
+  },
+  {
+   "value": 2.11,
+   "what": "change Thailand 1975 to 1987"
+  },
+  {
+   "value": 48.394495,
+   "what": "percent change Thailand 1975 to 1987"
+  },
+  {
+   "value": 2.22,
+   "what": "change Thailand 1975 to 1989"
+  },
+  {
+   "value": 50.917431,
+   "what": "percent change Thailand 1975 to 1989"
+  },
+  {
+   "value": 2.32,
+   "what": "change Thailand 1975 to 1991"
+  },
+  {
+   "value": 53.211009,
+   "what": "percent change Thailand 1975 to 1991"
+  },
+  {
+   "value": 2.39,
+   "what": "change Thailand 1975 to 1993"
+  },
+  {
+   "value": 54.816514,
+   "what": "percent change Thailand 1975 to 1993"
+  },
+  {
+   "value": 0.42,
+   "what": "change Thailand 1977 to 1979"
+  },
+  {
+   "value": 10.852713,
+   "what": "percent change Thailand 1977 to 1979"
+  },
+  {
+   "value": 0.74,
+   "what": "change Thailand 1977 to 1981"
+  },
+  {
+   "value": 19.121447,
+   "what": "percent change Thailand 1977 to 1981"
+  },
+  {
+   "value": 1.12,
+   "what": "change Thailand 1977 to 1983"
+  },
+  {
+   "value": 28.940568,
+   "what": "percent change Thailand 1977 to 1983"
+  },
+  {
+   "value": 1.42,
+   "what": "change Thailand 1977 to 1985"
+  },
+  {
+   "value": 36.692506,
+   "what": "percent change Thailand 1977 to 1985"
+  },
+  {
+   "value": 1.62,
+   "what": "change Thailand 1977 to 1987"
+  },
+  {
+   "value": 41.860465,
+   "what": "percent change Thailand 1977 to 1987"
+  },
+  {
+   "value": 1.73,
+   "what": "change Thailand 1977 to 1989"
+  },
+  {
+   "value": 44.702842,
+   "what": "percent change Thailand 1977 to 1989"
+  },
+  {
+   "value": 1.83,
+   "what": "change Thailand 1977 to 1991"
+  },
+  {
+   "value": 47.286822,
+   "what": "percent change Thailand 1977 to 1991"
+  },
+  {
+   "value": 1.9,
+   "what": "change Thailand 1977 to 1993"
+  },
+  {
+   "value": 49.095607,
+   "what": "percent change Thailand 1977 to 1993"
+  },
+  {
+   "value": 0.32,
+   "what": "change Thailand 1979 to 1981"
+  },
+  {
+   "value": 9.275362,
+   "what": "percent change Thailand 1979 to 1981"
+  },
+  {
+   "value": 0.7,
+   "what": "change Thailand 1979 to 1983"
+  },
+  {
+   "value": 20.289855,
+   "what": "percent change Thailand 1979 to 1983"
+  },
+  {
+   "value": 1.0,
+   "what": "change Thailand 1979 to 1985"
+  },
+  {
+   "value": 28.985507,
+   "what": "percent change Thailand 1979 to 1985"
+  },
+  {
+   "value": 1.2,
+   "what": "change Thailand 1979 to 1987"
+  },
+  {
+   "value": 34.782609,
+   "what": "percent change Thailand 1979 to 1987"
+  },
+  {
+   "value": 1.31,
+   "what": "change Thailand 1979 to 1989"
+  },
+  {
+   "value": 37.971014,
+   "what": "percent change Thailand 1979 to 1989"
+  },
+  {
+   "value": 1.41,
+   "what": "change Thailand 1979 to 1991"
+  },
+  {
+   "value": 40.869565,
+   "what": "percent change Thailand 1979 to 1991"
+  },
+  {
+   "value": 1.48,
+   "what": "change Thailand 1979 to 1993"
+  },
+  {
+   "value": 42.898551,
+   "what": "percent change Thailand 1979 to 1993"
+  },
+  {
+   "value": 0.38,
+   "what": "change Thailand 1981 to 1983"
+  },
+  {
+   "value": 12.140575,
+   "what": "percent change Thailand 1981 to 1983"
+  },
+  {
+   "value": 0.68,
+   "what": "change Thailand 1981 to 1985"
+  },
+  {
+   "value": 21.72524,
+   "what": "percent change Thailand 1981 to 1985"
+  },
+  {
+   "value": 0.88,
+   "what": "change Thailand 1981 to 1987"
+  },
+  {
+   "value": 28.115016,
+   "what": "percent change Thailand 1981 to 1987"
+  },
+  {
+   "value": 0.99,
+   "what": "change Thailand 1981 to 1989"
+  },
+  {
+   "value": 31.629393,
+   "what": "percent change Thailand 1981 to 1989"
+  },
+  {
+   "value": 1.09,
+   "what": "change Thailand 1981 to 1991"
+  },
+  {
+   "value": 34.824281,
+   "what": "percent change Thailand 1981 to 1991"
+  },
+  {
+   "value": 1.16,
+   "what": "change Thailand 1981 to 1993"
+  },
+  {
+   "value": 37.060703,
+   "what": "percent change Thailand 1981 to 1993"
+  },
+  {
+   "value": 0.3,
+   "what": "change Thailand 1983 to 1985"
+  },
+  {
+   "value": 10.909091,
+   "what": "percent change Thailand 1983 to 1985"
+  },
+  {
+   "value": 0.5,
+   "what": "change Thailand 1983 to 1987"
+  },
+  {
+   "value": 18.181818,
+   "what": "percent change Thailand 1983 to 1987"
+  },
+  {
+   "value": 0.61,
+   "what": "change Thailand 1983 to 1989"
+  },
+  {
+   "value": 22.181818,
+   "what": "percent change Thailand 1983 to 1989"
+  },
+  {
+   "value": 0.71,
+   "what": "change Thailand 1983 to 1991"
+  },
+  {
+   "value": 25.818182,
+   "what": "percent change Thailand 1983 to 1991"
+  },
+  {
+   "value": 0.78,
+   "what": "change Thailand 1983 to 1993"
+  },
+  {
+   "value": 28.363636,
+   "what": "percent change Thailand 1983 to 1993"
+  },
+  {
+   "value": 0.2,
+   "what": "change Thailand 1985 to 1987"
+  },
+  {
+   "value": 8.163265,
+   "what": "percent change Thailand 1985 to 1987"
+  },
+  {
+   "value": 0.31,
+   "what": "change Thailand 1985 to 1989"
+  },
+  {
+   "value": 12.653061,
+   "what": "percent change Thailand 1985 to 1989"
+  },
+  {
+   "value": 0.41,
+   "what": "change Thailand 1985 to 1991"
+  },
+  {
+   "value": 16.734694,
+   "what": "percent change Thailand 1985 to 1991"
+  },
+  {
+   "value": 0.48,
+   "what": "change Thailand 1985 to 1993"
+  },
+  {
+   "value": 19.591837,
+   "what": "percent change Thailand 1985 to 1993"
+  },
+  {
+   "value": 0.11,
+   "what": "change Thailand 1987 to 1989"
+  },
+  {
+   "value": 4.888889,
+   "what": "percent change Thailand 1987 to 1989"
+  },
+  {
+   "value": 0.21,
+   "what": "change Thailand 1987 to 1991"
+  },
+  {
+   "value": 9.333333,
+   "what": "percent change Thailand 1987 to 1991"
+  },
+  {
+   "value": 0.28,
+   "what": "change Thailand 1987 to 1993"
+  },
+  {
+   "value": 12.444444,
+   "what": "percent change Thailand 1987 to 1993"
+  },
+  {
+   "value": 0.1,
+   "what": "change Thailand 1989 to 1991"
+  },
+  {
+   "value": 4.672897,
+   "what": "percent change Thailand 1989 to 1991"
+  },
+  {
+   "value": 0.17,
+   "what": "change Thailand 1989 to 1993"
+  },
+  {
+   "value": 7.943925,
+   "what": "percent change Thailand 1989 to 1993"
+  },
+  {
+   "value": 0.07,
+   "what": "change Thailand 1991 to 1993"
+  },
+  {
+   "value": 3.431373,
+   "what": "percent change Thailand 1991 to 1993"
+  },
+  {
+   "value": 0.48,
+   "what": "change Ukraine 1973 to 1993"
+  },
+  {
+   "value": 1.946364,
+   "what": "mean Ukraine"
+  },
+  {
+   "value": 23.529412,
+   "what": "percent change Ukraine"
+  },
+  {
+   "value": 0.01,
+   "what": "change Ukraine 1973 to 1975"
+  },
+  {
+   "value": 0.490196,
+   "what": "percent change Ukraine 1973 to 1975"
+  },
+  {
+   "value": 0.06,
+   "what": "change Ukraine 1973 to 1977"
+  },
+  {
+   "value": 2.941176,
+   "what": "percent change Ukraine 1973 to 1977"
+  },
+  {
+   "value": 0.08,
+   "what": "change Ukraine 1973 to 1979"
+  },
+  {
+   "value": 3.921569,
+   "what": "percent change Ukraine 1973 to 1979"
+  },
+  {
+   "value": 0.12,
+   "what": "change Ukraine 1973 to 1981"
+  },
+  {
+   "value": 5.882353,
+   "what": "percent change Ukraine 1973 to 1981"
+  },
+  {
+   "value": 0.06,
+   "what": "change Ukraine 1973 to 1983"
+  },
+  {
+   "value": 2.941176,
+   "what": "percent change Ukraine 1973 to 1983"
+  },
+  {
+   "value": 0.01,
+   "what": "change Ukraine 1973 to 1985"
+  },
+  {
+   "value": 0.490196,
+   "what": "percent change Ukraine 1973 to 1985"
+  },
+  {
+   "value": 0.03,
+   "what": "change Ukraine 1973 to 1987"
+  },
+  {
+   "value": 1.470588,
+   "what": "percent change Ukraine 1973 to 1987"
+  },
+  {
+   "value": 0.11,
+   "what": "change Ukraine 1973 to 1989"
+  },
+  {
+   "value": 5.392157,
+   "what": "percent change Ukraine 1973 to 1989"
+  },
+  {
+   "value": 0.27,
+   "what": "change Ukraine 1973 to 1991"
+  },
+  {
+   "value": 13.235294,
+   "what": "percent change Ukraine 1973 to 1991"
+  },
+  {
+   "value": 0.48,
+   "what": "change Ukraine 1973 to 1993"
+  },
+  {
+   "value": 23.529412,
+   "what": "percent change Ukraine 1973 to 1993"
+  },
+  {
+   "value": 0.07,
+   "what": "change Ukraine 1975 to 1977"
+  },
+  {
+   "value": 3.414634,
+   "what": "percent change Ukraine 1975 to 1977"
+  },
+  {
+   "value": 0.09,
+   "what": "change Ukraine 1975 to 1979"
+  },
+  {
+   "value": 4.390244,
+   "what": "percent change Ukraine 1975 to 1979"
+  },
+  {
+   "value": 0.13,
+   "what": "change Ukraine 1975 to 1981"
+  },
+  {
+   "value": 6.341463,
+   "what": "percent change Ukraine 1975 to 1981"
+  },
+  {
+   "value": 0.05,
+   "what": "change Ukraine 1975 to 1983"
+  },
+  {
+   "value": 2.439024,
+   "what": "percent change Ukraine 1975 to 1983"
+  },
+  {
+   "value": 0.02,
+   "what": "change Ukraine 1975 to 1985"
+  },
+  {
+   "value": 0.97561,
+   "what": "percent change Ukraine 1975 to 1985"
+  },
+  {
+   "value": 0.02,
+   "what": "change Ukraine 1975 to 1987"
+  },
+  {
+   "value": 0.97561,
+   "what": "percent change Ukraine 1975 to 1987"
+  },
+  {
+   "value": 0.12,
+   "what": "change Ukraine 1975 to 1989"
+  },
+  {
+   "value": 5.853659,
+   "what": "percent change Ukraine 1975 to 1989"
+  },
+  {
+   "value": 0.28,
+   "what": "change Ukraine 1975 to 1991"
+  },
+  {
+   "value": 13.658537,
+   "what": "percent change Ukraine 1975 to 1991"
+  },
+  {
+   "value": 0.49,
+   "what": "change Ukraine 1975 to 1993"
+  },
+  {
+   "value": 23.902439,
+   "what": "percent change Ukraine 1975 to 1993"
+  },
+  {
+   "value": 0.02,
+   "what": "change Ukraine 1977 to 1979"
+  },
+  {
+   "value": 1.010101,
+   "what": "percent change Ukraine 1977 to 1979"
+  },
+  {
+   "value": 0.06,
+   "what": "change Ukraine 1977 to 1981"
+  },
+  {
+   "value": 3.030303,
+   "what": "percent change Ukraine 1977 to 1981"
+  },
+  {
+   "value": 0.12,
+   "what": "change Ukraine 1977 to 1983"
+  },
+  {
+   "value": 6.060606,
+   "what": "percent change Ukraine 1977 to 1983"
+  },
+  {
+   "value": 0.05,
+   "what": "change Ukraine 1977 to 1985"
+  },
+  {
+   "value": 2.525253,
+   "what": "percent change Ukraine 1977 to 1985"
+  },
+  {
+   "value": 0.09,
+   "what": "change Ukraine 1977 to 1987"
+  },
+  {
+   "value": 4.545455,
+   "what": "percent change Ukraine 1977 to 1987"
+  },
+  {
+   "value": 0.05,
+   "what": "change Ukraine 1977 to 1989"
+  },
+  {
+   "value": 2.525253,
+   "what": "percent change Ukraine 1977 to 1989"
+  },
+  {
+   "value": 0.21,
+   "what": "change Ukraine 1977 to 1991"
+  },
+  {
+   "value": 10.606061,
+   "what": "percent change Ukraine 1977 to 1991"
+  },
+  {
+   "value": 0.42,
+   "what": "change Ukraine 1977 to 1993"
+  },
+  {
+   "value": 21.212121,
+   "what": "percent change Ukraine 1977 to 1993"
+  },
+  {
+   "value": 0.04,
+   "what": "change Ukraine 1979 to 1981"
+  },
+  {
+   "value": 2.040816,
+   "what": "percent change Ukraine 1979 to 1981"
+  },
+  {
+   "value": 0.14,
+   "what": "change Ukraine 1979 to 1983"
+  },
+  {
+   "value": 7.142857,
+   "what": "percent change Ukraine 1979 to 1983"
+  },
+  {
+   "value": 0.07,
+   "what": "change Ukraine 1979 to 1985"
+  },
+  {
+   "value": 3.571429,
+   "what": "percent change Ukraine 1979 to 1985"
+  },
+  {
+   "value": 0.11,
+   "what": "change Ukraine 1979 to 1987"
+  },
+  {
+   "value": 5.612245,
+   "what": "percent change Ukraine 1979 to 1987"
+  },
+  {
+   "value": 0.03,
+   "what": "change Ukraine 1979 to 1989"
+  },
+  {
+   "value": 1.530612,
+   "what": "percent change Ukraine 1979 to 1989"
+  },
+  {
+   "value": 0.19,
+   "what": "change Ukraine 1979 to 1991"
+  },
+  {
+   "value": 9.693878,
+   "what": "percent change Ukraine 1979 to 1991"
+  },
+  {
+   "value": 0.4,
+   "what": "change Ukraine 1979 to 1993"
+  },
+  {
+   "value": 20.408163,
+   "what": "percent change Ukraine 1979 to 1993"
+  },
+  {
+   "value": 0.18,
+   "what": "change Ukraine 1981 to 1983"
+  },
+  {
+   "value": 9.375,
+   "what": "percent change Ukraine 1981 to 1983"
+  },
+  {
+   "value": 0.11,
+   "what": "change Ukraine 1981 to 1985"
+  },
+  {
+   "value": 5.729167,
+   "what": "percent change Ukraine 1981 to 1985"
+  },
+  {
+   "value": 0.15,
+   "what": "change Ukraine 1981 to 1987"
+  },
+  {
+   "value": 7.8125,
+   "what": "percent change Ukraine 1981 to 1987"
+  },
+  {
+   "value": 0.01,
+   "what": "change Ukraine 1981 to 1989"
+  },
+  {
+   "value": 0.520833,
+   "what": "percent change Ukraine 1981 to 1989"
+  },
+  {
+   "value": 0.15,
+   "what": "change Ukraine 1981 to 1991"
+  },
+  {
+   "value": 7.8125,
+   "what": "percent change Ukraine 1981 to 1991"
+  },
+  {
+   "value": 0.36,
+   "what": "change Ukraine 1981 to 1993"
+  },
+  {
+   "value": 18.75,
+   "what": "percent change Ukraine 1981 to 1993"
+  },
+  {
+   "value": 0.07,
+   "what": "change Ukraine 1983 to 1985"
+  },
+  {
+   "value": 3.333333,
+   "what": "percent change Ukraine 1983 to 1985"
+  },
+  {
+   "value": 0.03,
+   "what": "change Ukraine 1983 to 1987"
+  },
+  {
+   "value": 1.428571,
+   "what": "percent change Ukraine 1983 to 1987"
+  },
+  {
+   "value": 0.17,
+   "what": "change Ukraine 1983 to 1989"
+  },
+  {
+   "value": 8.095238,
+   "what": "percent change Ukraine 1983 to 1989"
+  },
+  {
+   "value": 0.33,
+   "what": "change Ukraine 1983 to 1991"
+  },
+  {
+   "value": 15.714286,
+   "what": "percent change Ukraine 1983 to 1991"
+  },
+  {
+   "value": 0.54,
+   "what": "change Ukraine 1983 to 1993"
+  },
+  {
+   "value": 25.714286,
+   "what": "percent change Ukraine 1983 to 1993"
+  },
+  {
+   "value": 0.04,
+   "what": "change Ukraine 1985 to 1987"
+  },
+  {
+   "value": 1.970443,
+   "what": "percent change Ukraine 1985 to 1987"
+  },
+  {
+   "value": 0.1,
+   "what": "change Ukraine 1985 to 1989"
+  },
+  {
+   "value": 4.926108,
+   "what": "percent change Ukraine 1985 to 1989"
+  },
+  {
+   "value": 0.26,
+   "what": "change Ukraine 1985 to 1991"
+  },
+  {
+   "value": 12.807882,
+   "what": "percent change Ukraine 1985 to 1991"
+  },
+  {
+   "value": 0.47,
+   "what": "change Ukraine 1985 to 1993"
+  },
+  {
+   "value": 23.152709,
+   "what": "percent change Ukraine 1985 to 1993"
+  },
+  {
+   "value": 0.14,
+   "what": "change Ukraine 1987 to 1989"
+  },
+  {
+   "value": 6.763285,
+   "what": "percent change Ukraine 1987 to 1989"
+  },
+  {
+   "value": 0.3,
+   "what": "change Ukraine 1987 to 1991"
+  },
+  {
+   "value": 14.492754,
+   "what": "percent change Ukraine 1987 to 1991"
+  },
+  {
+   "value": 0.51,
+   "what": "change Ukraine 1987 to 1993"
+  },
+  {
+   "value": 24.637681,
+   "what": "percent change Ukraine 1987 to 1993"
+  },
+  {
+   "value": 0.16,
+   "what": "change Ukraine 1989 to 1991"
+  },
+  {
+   "value": 8.290155,
+   "what": "percent change Ukraine 1989 to 1991"
+  },
+  {
+   "value": 0.37,
+   "what": "change Ukraine 1989 to 1993"
+  },
+  {
+   "value": 19.170984,
+   "what": "percent change Ukraine 1989 to 1993"
+  },
+  {
+   "value": 0.21,
+   "what": "change Ukraine 1991 to 1993"
+  },
+  {
+   "value": 11.864407,
+   "what": "percent change Ukraine 1991 to 1993"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Haiti: 1973 vs 1975"
+  },
+  {
+   "value": 1.010435,
+   "what": "ratio Haiti: 1973 / 1975"
+  },
+  {
+   "value": 0.989673,
+   "what": "ratio Haiti: 1975 / 1973"
+  },
+  {
+   "value": 0.14,
+   "what": "difference Haiti: 1973 vs 1977"
+  },
+  {
+   "value": 1.024691,
+   "what": "ratio Haiti: 1973 / 1977"
+  },
+  {
+   "value": 0.975904,
+   "what": "ratio Haiti: 1977 / 1973"
+  },
+  {
+   "value": 0.22,
+   "what": "difference Haiti: 1973 vs 1979"
+  },
+  {
+   "value": 1.039356,
+   "what": "ratio Haiti: 1973 / 1979"
+  },
+  {
+   "value": 0.962134,
+   "what": "ratio Haiti: 1979 / 1973"
+  },
+  {
+   "value": 0.28,
+   "what": "difference Haiti: 1973 vs 1981"
+  },
+  {
+   "value": 1.050633,
+   "what": "ratio Haiti: 1973 / 1981"
+  },
+  {
+   "value": 0.951807,
+   "what": "ratio Haiti: 1981 / 1973"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Haiti: 1973 vs 1983"
+  },
+  {
+   "value": 1.054446,
+   "what": "ratio Haiti: 1973 / 1983"
+  },
+  {
+   "value": 0.948365,
+   "what": "ratio Haiti: 1983 / 1973"
+  },
+  {
+   "value": 0.31,
+   "what": "difference Haiti: 1973 vs 1985"
+  },
+  {
+   "value": 1.056364,
+   "what": "ratio Haiti: 1973 / 1985"
+  },
+  {
+   "value": 0.946644,
+   "what": "ratio Haiti: 1985 / 1973"
+  },
+  {
+   "value": 0.34,
+   "what": "difference Haiti: 1973 vs 1987"
+  },
+  {
+   "value": 1.062157,
+   "what": "ratio Haiti: 1973 / 1987"
+  },
+  {
+   "value": 0.94148,
+   "what": "ratio Haiti: 1987 / 1973"
+  },
+  {
+   "value": 0.37,
+   "what": "difference Haiti: 1973 vs 1989"
+  },
+  {
+   "value": 1.068015,
+   "what": "ratio Haiti: 1973 / 1989"
+  },
+  {
+   "value": 0.936317,
+   "what": "ratio Haiti: 1989 / 1973"
+  },
+  {
+   "value": 0.49,
+   "what": "difference Haiti: 1973 vs 1991"
+  },
+  {
+   "value": 1.092105,
+   "what": "ratio Haiti: 1973 / 1991"
+  },
+  {
+   "value": 0.915663,
+   "what": "ratio Haiti: 1991 / 1973"
+  },
+  {
+   "value": 0.71,
+   "what": "difference Haiti: 1973 vs 1993"
+  },
+  {
+   "value": 1.139216,
+   "what": "ratio Haiti: 1973 / 1993"
+  },
+  {
+   "value": 0.877797,
+   "what": "ratio Haiti: 1993 / 1973"
+  },
+  {
+   "value": 0.08,
+   "what": "difference Haiti: 1975 vs 1977"
+  },
+  {
+   "value": 1.014109,
+   "what": "ratio Haiti: 1975 / 1977"
+  },
+  {
+   "value": 0.986087,
+   "what": "ratio Haiti: 1977 / 1975"
+  },
+  {
+   "value": 0.16,
+   "what": "difference Haiti: 1975 vs 1979"
+  },
+  {
+   "value": 1.028623,
+   "what": "ratio Haiti: 1975 / 1979"
+  },
+  {
+   "value": 0.972174,
+   "what": "ratio Haiti: 1979 / 1975"
+  },
+  {
+   "value": 0.22,
+   "what": "difference Haiti: 1975 vs 1981"
+  },
+  {
+   "value": 1.039783,
+   "what": "ratio Haiti: 1975 / 1981"
+  },
+  {
+   "value": 0.961739,
+   "what": "ratio Haiti: 1981 / 1975"
+  },
+  {
+   "value": 0.24,
+   "what": "difference Haiti: 1975 vs 1983"
+  },
+  {
+   "value": 1.043557,
+   "what": "ratio Haiti: 1975 / 1983"
+  },
+  {
+   "value": 0.958261,
+   "what": "ratio Haiti: 1983 / 1975"
+  },
+  {
+   "value": 0.25,
+   "what": "difference Haiti: 1975 vs 1985"
+  },
+  {
+   "value": 1.045455,
+   "what": "ratio Haiti: 1975 / 1985"
+  },
+  {
+   "value": 0.956522,
+   "what": "ratio Haiti: 1985 / 1975"
+  },
+  {
+   "value": 0.28,
+   "what": "difference Haiti: 1975 vs 1987"
+  },
+  {
+   "value": 1.051188,
+   "what": "ratio Haiti: 1975 / 1987"
+  },
+  {
+   "value": 0.951304,
+   "what": "ratio Haiti: 1987 / 1975"
+  },
+  {
+   "value": 0.31,
+   "what": "difference Haiti: 1975 vs 1989"
+  },
+  {
+   "value": 1.056985,
+   "what": "ratio Haiti: 1975 / 1989"
+  },
+  {
+   "value": 0.946087,
+   "what": "ratio Haiti: 1989 / 1975"
+  },
+  {
+   "value": 0.43,
+   "what": "difference Haiti: 1975 vs 1991"
+  },
+  {
+   "value": 1.080827,
+   "what": "ratio Haiti: 1975 / 1991"
+  },
+  {
+   "value": 0.925217,
+   "what": "ratio Haiti: 1991 / 1975"
+  },
+  {
+   "value": 0.65,
+   "what": "difference Haiti: 1975 vs 1993"
+  },
+  {
+   "value": 1.127451,
+   "what": "ratio Haiti: 1975 / 1993"
+  },
+  {
+   "value": 0.886957,
+   "what": "ratio Haiti: 1993 / 1975"
+  },
+  {
+   "value": 0.08,
+   "what": "difference Haiti: 1977 vs 1979"
+  },
+  {
+   "value": 1.014311,
+   "what": "ratio Haiti: 1977 / 1979"
+  },
+  {
+   "value": 0.985891,
+   "what": "ratio Haiti: 1979 / 1977"
+  },
+  {
+   "value": 0.14,
+   "what": "difference Haiti: 1977 vs 1981"
+  },
+  {
+   "value": 1.025316,
+   "what": "ratio Haiti: 1977 / 1981"
+  },
+  {
+   "value": 0.975309,
+   "what": "ratio Haiti: 1981 / 1977"
+  },
+  {
+   "value": 0.16,
+   "what": "difference Haiti: 1977 vs 1983"
+  },
+  {
+   "value": 1.029038,
+   "what": "ratio Haiti: 1977 / 1983"
+  },
+  {
+   "value": 0.971781,
+   "what": "ratio Haiti: 1983 / 1977"
+  },
+  {
+   "value": 0.17,
+   "what": "difference Haiti: 1977 vs 1985"
+  },
+  {
+   "value": 1.030909,
+   "what": "ratio Haiti: 1977 / 1985"
+  },
+  {
+   "value": 0.970018,
+   "what": "ratio Haiti: 1985 / 1977"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Haiti: 1977 vs 1987"
+  },
+  {
+   "value": 1.036563,
+   "what": "ratio Haiti: 1977 / 1987"
+  },
+  {
+   "value": 0.964727,
+   "what": "ratio Haiti: 1987 / 1977"
+  },
+  {
+   "value": 0.23,
+   "what": "difference Haiti: 1977 vs 1989"
+  },
+  {
+   "value": 1.042279,
+   "what": "ratio Haiti: 1977 / 1989"
+  },
+  {
+   "value": 0.959436,
+   "what": "ratio Haiti: 1989 / 1977"
+  },
+  {
+   "value": 0.35,
+   "what": "difference Haiti: 1977 vs 1991"
+  },
+  {
+   "value": 1.065789,
+   "what": "ratio Haiti: 1977 / 1991"
+  },
+  {
+   "value": 0.938272,
+   "what": "ratio Haiti: 1991 / 1977"
+  },
+  {
+   "value": 0.57,
+   "what": "difference Haiti: 1977 vs 1993"
+  },
+  {
+   "value": 1.111765,
+   "what": "ratio Haiti: 1977 / 1993"
+  },
+  {
+   "value": 0.899471,
+   "what": "ratio Haiti: 1993 / 1977"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Haiti: 1979 vs 1981"
+  },
+  {
+   "value": 1.01085,
+   "what": "ratio Haiti: 1979 / 1981"
+  },
+  {
+   "value": 0.989267,
+   "what": "ratio Haiti: 1981 / 1979"
+  },
+  {
+   "value": 0.08,
+   "what": "difference Haiti: 1979 vs 1983"
+  },
+  {
+   "value": 1.014519,
+   "what": "ratio Haiti: 1979 / 1983"
+  },
+  {
+   "value": 0.985689,
+   "what": "ratio Haiti: 1983 / 1979"
+  },
+  {
+   "value": 0.09,
+   "what": "difference Haiti: 1979 vs 1985"
+  },
+  {
+   "value": 1.016364,
+   "what": "ratio Haiti: 1979 / 1985"
+  },
+  {
+   "value": 0.9839,
+   "what": "ratio Haiti: 1985 / 1979"
+  },
+  {
+   "value": 0.12,
+   "what": "difference Haiti: 1979 vs 1987"
+  },
+  {
+   "value": 1.021938,
+   "what": "ratio Haiti: 1979 / 1987"
+  },
+  {
+   "value": 0.978533,
+   "what": "ratio Haiti: 1987 / 1979"
+  },
+  {
+   "value": 0.15,
+   "what": "difference Haiti: 1979 vs 1989"
+  },
+  {
+   "value": 1.027574,
+   "what": "ratio Haiti: 1979 / 1989"
+  },
+  {
+   "value": 0.973166,
+   "what": "ratio Haiti: 1989 / 1979"
+  },
+  {
+   "value": 0.27,
+   "what": "difference Haiti: 1979 vs 1991"
+  },
+  {
+   "value": 1.050752,
+   "what": "ratio Haiti: 1979 / 1991"
+  },
+  {
+   "value": 0.951699,
+   "what": "ratio Haiti: 1991 / 1979"
+  },
+  {
+   "value": 0.49,
+   "what": "difference Haiti: 1979 vs 1993"
+  },
+  {
+   "value": 1.096078,
+   "what": "ratio Haiti: 1979 / 1993"
+  },
+  {
+   "value": 0.912343,
+   "what": "ratio Haiti: 1993 / 1979"
+  },
+  {
+   "value": 0.02,
+   "what": "difference Haiti: 1981 vs 1983"
+  },
+  {
+   "value": 1.00363,
+   "what": "ratio Haiti: 1981 / 1983"
+  },
+  {
+   "value": 0.996383,
+   "what": "ratio Haiti: 1983 / 1981"
+  },
+  {
+   "value": 0.03,
+   "what": "difference Haiti: 1981 vs 1985"
+  },
+  {
+   "value": 1.005455,
+   "what": "ratio Haiti: 1981 / 1985"
+  },
+  {
+   "value": 0.994575,
+   "what": "ratio Haiti: 1985 / 1981"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Haiti: 1981 vs 1987"
+  },
+  {
+   "value": 1.010969,
+   "what": "ratio Haiti: 1981 / 1987"
+  },
+  {
+   "value": 0.98915,
+   "what": "ratio Haiti: 1987 / 1981"
+  },
+  {
+   "value": 0.09,
+   "what": "difference Haiti: 1981 vs 1989"
+  },
+  {
+   "value": 1.016544,
+   "what": "ratio Haiti: 1981 / 1989"
+  },
+  {
+   "value": 0.983725,
+   "what": "ratio Haiti: 1989 / 1981"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Haiti: 1981 vs 1991"
+  },
+  {
+   "value": 1.039474,
+   "what": "ratio Haiti: 1981 / 1991"
+  },
+  {
+   "value": 0.962025,
+   "what": "ratio Haiti: 1991 / 1981"
+  },
+  {
+   "value": 0.43,
+   "what": "difference Haiti: 1981 vs 1993"
+  },
+  {
+   "value": 1.084314,
+   "what": "ratio Haiti: 1981 / 1993"
+  },
+  {
+   "value": 0.922242,
+   "what": "ratio Haiti: 1993 / 1981"
+  },
+  {
+   "value": 0.01,
+   "what": "difference Haiti: 1983 vs 1985"
+  },
+  {
+   "value": 1.001818,
+   "what": "ratio Haiti: 1983 / 1985"
+  },
+  {
+   "value": 0.998185,
+   "what": "ratio Haiti: 1985 / 1983"
+  },
+  {
+   "value": 0.04,
+   "what": "difference Haiti: 1983 vs 1987"
+  },
+  {
+   "value": 1.007313,
+   "what": "ratio Haiti: 1983 / 1987"
+  },
+  {
+   "value": 0.99274,
+   "what": "ratio Haiti: 1987 / 1983"
+  },
+  {
+   "value": 0.07,
+   "what": "difference Haiti: 1983 vs 1989"
+  },
+  {
+   "value": 1.012868,
+   "what": "ratio Haiti: 1983 / 1989"
+  },
+  {
+   "value": 0.987296,
+   "what": "ratio Haiti: 1989 / 1983"
+  },
+  {
+   "value": 0.19,
+   "what": "difference Haiti: 1983 vs 1991"
+  },
+  {
+   "value": 1.035714,
+   "what": "ratio Haiti: 1983 / 1991"
+  },
+  {
+   "value": 0.965517,
+   "what": "ratio Haiti: 1991 / 1983"
+  },
+  {
+   "value": 0.41,
+   "what": "difference Haiti: 1983 vs 1993"
+  },
+  {
+   "value": 1.080392,
+   "what": "ratio Haiti: 1983 / 1993"
+  },
+  {
+   "value": 0.92559,
+   "what": "ratio Haiti: 1993 / 1983"
+  },
+  {
+   "value": 0.03,
+   "what": "difference Haiti: 1985 vs 1987"
+  },
+  {
+   "value": 1.005484,
+   "what": "ratio Haiti: 1985 / 1987"
+  },
+  {
+   "value": 0.994545,
+   "what": "ratio Haiti: 1987 / 1985"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Haiti: 1985 vs 1989"
+  },
+  {
+   "value": 1.011029,
+   "what": "ratio Haiti: 1985 / 1989"
+  },
+  {
+   "value": 0.989091,
+   "what": "ratio Haiti: 1989 / 1985"
+  },
+  {
+   "value": 0.18,
+   "what": "difference Haiti: 1985 vs 1991"
+  },
+  {
+   "value": 1.033835,
+   "what": "ratio Haiti: 1985 / 1991"
+  },
+  {
+   "value": 0.967273,
+   "what": "ratio Haiti: 1991 / 1985"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Haiti: 1985 vs 1993"
+  },
+  {
+   "value": 1.078431,
+   "what": "ratio Haiti: 1985 / 1993"
+  },
+  {
+   "value": 0.927273,
+   "what": "ratio Haiti: 1993 / 1985"
+  },
+  {
+   "value": 0.03,
+   "what": "difference Haiti: 1987 vs 1989"
+  },
+  {
+   "value": 1.005515,
+   "what": "ratio Haiti: 1987 / 1989"
+  },
+  {
+   "value": 0.994516,
+   "what": "ratio Haiti: 1989 / 1987"
+  },
+  {
+   "value": 0.15,
+   "what": "difference Haiti: 1987 vs 1991"
+  },
+  {
+   "value": 1.028195,
+   "what": "ratio Haiti: 1987 / 1991"
+  },
+  {
+   "value": 0.972578,
+   "what": "ratio Haiti: 1991 / 1987"
+  },
+  {
+   "value": 0.37,
+   "what": "difference Haiti: 1987 vs 1993"
+  },
+  {
+   "value": 1.072549,
+   "what": "ratio Haiti: 1987 / 1993"
+  },
+  {
+   "value": 0.932358,
+   "what": "ratio Haiti: 1993 / 1987"
+  },
+  {
+   "value": 0.12,
+   "what": "difference Haiti: 1989 vs 1991"
+  },
+  {
+   "value": 1.022556,
+   "what": "ratio Haiti: 1989 / 1991"
+  },
+  {
+   "value": 0.977941,
+   "what": "ratio Haiti: 1991 / 1989"
+  },
+  {
+   "value": 0.34,
+   "what": "difference Haiti: 1989 vs 1993"
+  },
+  {
+   "value": 1.066667,
+   "what": "ratio Haiti: 1989 / 1993"
+  },
+  {
+   "value": 0.9375,
+   "what": "ratio Haiti: 1993 / 1989"
+  },
+  {
+   "value": 0.22,
+   "what": "difference Haiti: 1991 vs 1993"
+  },
+  {
+   "value": 1.043137,
+   "what": "ratio Haiti: 1991 / 1993"
+  },
+  {
+   "value": 0.958647,
+   "what": "ratio Haiti: 1993 / 1991"
+  },
+  {
+   "value": 0.48,
+   "what": "difference Thailand: 1973 vs 1975"
+  },
+  {
+   "value": 1.110092,
+   "what": "ratio Thailand: 1973 / 1975"
+  },
+  {
+   "value": 0.900826,
+   "what": "ratio Thailand: 1975 / 1973"
+  },
+  {
+   "value": 0.97,
+   "what": "difference Thailand: 1973 vs 1977"
+  },
+  {
+   "value": 1.250646,
+   "what": "ratio Thailand: 1973 / 1977"
+  },
+  {
+   "value": 0.799587,
+   "what": "ratio Thailand: 1977 / 1973"
+  },
+  {
+   "value": 1.39,
+   "what": "difference Thailand: 1973 vs 1979"
+  },
+  {
+   "value": 1.402899,
+   "what": "ratio Thailand: 1973 / 1979"
+  },
+  {
+   "value": 0.71281,
+   "what": "ratio Thailand: 1979 / 1973"
+  },
+  {
+   "value": 1.71,
+   "what": "difference Thailand: 1973 vs 1981"
+  },
+  {
+   "value": 1.546326,
+   "what": "ratio Thailand: 1973 / 1981"
+  },
+  {
+   "value": 0.646694,
+   "what": "ratio Thailand: 1981 / 1973"
+  },
+  {
+   "value": 2.09,
+   "what": "difference Thailand: 1973 vs 1983"
+  },
+  {
+   "value": 1.76,
+   "what": "ratio Thailand: 1973 / 1983"
+  },
+  {
+   "value": 0.568182,
+   "what": "ratio Thailand: 1983 / 1973"
+  },
+  {
+   "value": 2.39,
+   "what": "difference Thailand: 1973 vs 1985"
+  },
+  {
+   "value": 1.97551,
+   "what": "ratio Thailand: 1973 / 1985"
+  },
+  {
+   "value": 0.506198,
+   "what": "ratio Thailand: 1985 / 1973"
+  },
+  {
+   "value": 2.59,
+   "what": "difference Thailand: 1973 vs 1987"
+  },
+  {
+   "value": 2.151111,
+   "what": "ratio Thailand: 1973 / 1987"
+  },
+  {
+   "value": 0.464876,
+   "what": "ratio Thailand: 1987 / 1973"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Thailand: 1973 vs 1989"
+  },
+  {
+   "value": 2.261682,
+   "what": "ratio Thailand: 1973 / 1989"
+  },
+  {
+   "value": 0.442149,
+   "what": "ratio Thailand: 1989 / 1973"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Thailand: 1973 vs 1991"
+  },
+  {
+   "value": 2.372549,
+   "what": "ratio Thailand: 1973 / 1991"
+  },
+  {
+   "value": 0.421488,
+   "what": "ratio Thailand: 1991 / 1973"
+  },
+  {
+   "value": 2.87,
+   "what": "difference Thailand: 1973 vs 1993"
+  },
+  {
+   "value": 2.456853,
+   "what": "ratio Thailand: 1973 / 1993"
+  },
+  {
+   "value": 0.407025,
+   "what": "ratio Thailand: 1993 / 1973"
+  },
+  {
+   "value": 0.49,
+   "what": "difference Thailand: 1975 vs 1977"
+  },
+  {
+   "value": 1.126615,
+   "what": "ratio Thailand: 1975 / 1977"
+  },
+  {
+   "value": 0.887615,
+   "what": "ratio Thailand: 1977 / 1975"
+  },
+  {
+   "value": 0.91,
+   "what": "difference Thailand: 1975 vs 1979"
+  },
+  {
+   "value": 1.263768,
+   "what": "ratio Thailand: 1975 / 1979"
+  },
+  {
+   "value": 0.791284,
+   "what": "ratio Thailand: 1979 / 1975"
+  },
+  {
+   "value": 1.23,
+   "what": "difference Thailand: 1975 vs 1981"
+  },
+  {
+   "value": 1.392971,
+   "what": "ratio Thailand: 1975 / 1981"
+  },
+  {
+   "value": 0.71789,
+   "what": "ratio Thailand: 1981 / 1975"
+  },
+  {
+   "value": 1.61,
+   "what": "difference Thailand: 1975 vs 1983"
+  },
+  {
+   "value": 1.585455,
+   "what": "ratio Thailand: 1975 / 1983"
+  },
+  {
+   "value": 0.630734,
+   "what": "ratio Thailand: 1983 / 1975"
+  },
+  {
+   "value": 1.91,
+   "what": "difference Thailand: 1975 vs 1985"
+  },
+  {
+   "value": 1.779592,
+   "what": "ratio Thailand: 1975 / 1985"
+  },
+  {
+   "value": 0.561927,
+   "what": "ratio Thailand: 1985 / 1975"
+  },
+  {
+   "value": 2.11,
+   "what": "difference Thailand: 1975 vs 1987"
+  },
+  {
+   "value": 1.937778,
+   "what": "ratio Thailand: 1975 / 1987"
+  },
+  {
+   "value": 0.516055,
+   "what": "ratio Thailand: 1987 / 1975"
+  },
+  {
+   "value": 2.22,
+   "what": "difference Thailand: 1975 vs 1989"
+  },
+  {
+   "value": 2.037383,
+   "what": "ratio Thailand: 1975 / 1989"
+  },
+  {
+   "value": 0.490826,
+   "what": "ratio Thailand: 1989 / 1975"
+  },
+  {
+   "value": 2.32,
+   "what": "difference Thailand: 1975 vs 1991"
+  },
+  {
+   "value": 2.137255,
+   "what": "ratio Thailand: 1975 / 1991"
+  },
+  {
+   "value": 0.46789,
+   "what": "ratio Thailand: 1991 / 1975"
+  },
+  {
+   "value": 2.39,
+   "what": "difference Thailand: 1975 vs 1993"
+  },
+  {
+   "value": 2.213198,
+   "what": "ratio Thailand: 1975 / 1993"
+  },
+  {
+   "value": 0.451835,
+   "what": "ratio Thailand: 1993 / 1975"
+  },
+  {
+   "value": 0.42,
+   "what": "difference Thailand: 1977 vs 1979"
+  },
+  {
+   "value": 1.121739,
+   "what": "ratio Thailand: 1977 / 1979"
+  },
+  {
+   "value": 0.891473,
+   "what": "ratio Thailand: 1979 / 1977"
+  },
+  {
+   "value": 0.74,
+   "what": "difference Thailand: 1977 vs 1981"
+  },
+  {
+   "value": 1.236422,
+   "what": "ratio Thailand: 1977 / 1981"
+  },
+  {
+   "value": 0.808786,
+   "what": "ratio Thailand: 1981 / 1977"
+  },
+  {
+   "value": 1.12,
+   "what": "difference Thailand: 1977 vs 1983"
+  },
+  {
+   "value": 1.407273,
+   "what": "ratio Thailand: 1977 / 1983"
+  },
+  {
+   "value": 0.710594,
+   "what": "ratio Thailand: 1983 / 1977"
+  },
+  {
+   "value": 1.42,
+   "what": "difference Thailand: 1977 vs 1985"
+  },
+  {
+   "value": 1.579592,
+   "what": "ratio Thailand: 1977 / 1985"
+  },
+  {
+   "value": 0.633075,
+   "what": "ratio Thailand: 1985 / 1977"
+  },
+  {
+   "value": 1.62,
+   "what": "difference Thailand: 1977 vs 1987"
+  },
+  {
+   "value": 1.72,
+   "what": "ratio Thailand: 1977 / 1987"
+  },
+  {
+   "value": 0.581395,
+   "what": "ratio Thailand: 1987 / 1977"
+  },
+  {
+   "value": 1.73,
+   "what": "difference Thailand: 1977 vs 1989"
+  },
+  {
+   "value": 1.808411,
+   "what": "ratio Thailand: 1977 / 1989"
+  },
+  {
+   "value": 0.552972,
+   "what": "ratio Thailand: 1989 / 1977"
+  },
+  {
+   "value": 1.83,
+   "what": "difference Thailand: 1977 vs 1991"
+  },
+  {
+   "value": 1.897059,
+   "what": "ratio Thailand: 1977 / 1991"
+  },
+  {
+   "value": 0.527132,
+   "what": "ratio Thailand: 1991 / 1977"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Thailand: 1977 vs 1993"
+  },
+  {
+   "value": 1.964467,
+   "what": "ratio Thailand: 1977 / 1993"
+  },
+  {
+   "value": 0.509044,
+   "what": "ratio Thailand: 1993 / 1977"
+  },
+  {
+   "value": 0.32,
+   "what": "difference Thailand: 1979 vs 1981"
+  },
+  {
+   "value": 1.102236,
+   "what": "ratio Thailand: 1979 / 1981"
+  },
+  {
+   "value": 0.907246,
+   "what": "ratio Thailand: 1981 / 1979"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Thailand: 1979 vs 1983"
+  },
+  {
+   "value": 1.254545,
+   "what": "ratio Thailand: 1979 / 1983"
+  },
+  {
+   "value": 0.797101,
+   "what": "ratio Thailand: 1983 / 1979"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Thailand: 1979 vs 1985"
+  },
+  {
+   "value": 1.408163,
+   "what": "ratio Thailand: 1979 / 1985"
+  },
+  {
+   "value": 0.710145,
+   "what": "ratio Thailand: 1985 / 1979"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Thailand: 1979 vs 1987"
+  },
+  {
+   "value": 1.533333,
+   "what": "ratio Thailand: 1979 / 1987"
+  },
+  {
+   "value": 0.652174,
+   "what": "ratio Thailand: 1987 / 1979"
+  },
+  {
+   "value": 1.31,
+   "what": "difference Thailand: 1979 vs 1989"
+  },
+  {
+   "value": 1.61215,
+   "what": "ratio Thailand: 1979 / 1989"
+  },
+  {
+   "value": 0.62029,
+   "what": "ratio Thailand: 1989 / 1979"
+  },
+  {
+   "value": 1.41,
+   "what": "difference Thailand: 1979 vs 1991"
+  },
+  {
+   "value": 1.691176,
+   "what": "ratio Thailand: 1979 / 1991"
+  },
+  {
+   "value": 0.591304,
+   "what": "ratio Thailand: 1991 / 1979"
+  },
+  {
+   "value": 1.48,
+   "what": "difference Thailand: 1979 vs 1993"
+  },
+  {
+   "value": 1.751269,
+   "what": "ratio Thailand: 1979 / 1993"
+  },
+  {
+   "value": 0.571014,
+   "what": "ratio Thailand: 1993 / 1979"
+  },
+  {
+   "value": 0.38,
+   "what": "difference Thailand: 1981 vs 1983"
+  },
+  {
+   "value": 1.138182,
+   "what": "ratio Thailand: 1981 / 1983"
+  },
+  {
+   "value": 0.878594,
+   "what": "ratio Thailand: 1983 / 1981"
+  },
+  {
+   "value": 0.68,
+   "what": "difference Thailand: 1981 vs 1985"
+  },
+  {
+   "value": 1.277551,
+   "what": "ratio Thailand: 1981 / 1985"
+  },
+  {
+   "value": 0.782748,
+   "what": "ratio Thailand: 1985 / 1981"
+  },
+  {
+   "value": 0.88,
+   "what": "difference Thailand: 1981 vs 1987"
+  },
+  {
+   "value": 1.391111,
+   "what": "ratio Thailand: 1981 / 1987"
+  },
+  {
+   "value": 0.71885,
+   "what": "ratio Thailand: 1987 / 1981"
+  },
+  {
+   "value": 0.99,
+   "what": "difference Thailand: 1981 vs 1989"
+  },
+  {
+   "value": 1.462617,
+   "what": "ratio Thailand: 1981 / 1989"
+  },
+  {
+   "value": 0.683706,
+   "what": "ratio Thailand: 1989 / 1981"
+  },
+  {
+   "value": 1.09,
+   "what": "difference Thailand: 1981 vs 1991"
+  },
+  {
+   "value": 1.534314,
+   "what": "ratio Thailand: 1981 / 1991"
+  },
+  {
+   "value": 0.651757,
+   "what": "ratio Thailand: 1991 / 1981"
+  },
+  {
+   "value": 1.16,
+   "what": "difference Thailand: 1981 vs 1993"
+  },
+  {
+   "value": 1.588832,
+   "what": "ratio Thailand: 1981 / 1993"
+  },
+  {
+   "value": 0.629393,
+   "what": "ratio Thailand: 1993 / 1981"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Thailand: 1983 vs 1985"
+  },
+  {
+   "value": 1.122449,
+   "what": "ratio Thailand: 1983 / 1985"
+  },
+  {
+   "value": 0.890909,
+   "what": "ratio Thailand: 1985 / 1983"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Thailand: 1983 vs 1987"
+  },
+  {
+   "value": 1.222222,
+   "what": "ratio Thailand: 1983 / 1987"
+  },
+  {
+   "value": 0.818182,
+   "what": "ratio Thailand: 1987 / 1983"
+  },
+  {
+   "value": 0.61,
+   "what": "difference Thailand: 1983 vs 1989"
+  },
+  {
+   "value": 1.285047,
+   "what": "ratio Thailand: 1983 / 1989"
+  },
+  {
+   "value": 0.778182,
+   "what": "ratio Thailand: 1989 / 1983"
+  },
+  {
+   "value": 0.71,
+   "what": "difference Thailand: 1983 vs 1991"
+  },
+  {
+   "value": 1.348039,
+   "what": "ratio Thailand: 1983 / 1991"
+  },
+  {
+   "value": 0.741818,
+   "what": "ratio Thailand: 1991 / 1983"
+  },
+  {
+   "value": 0.78,
+   "what": "difference Thailand: 1983 vs 1993"
+  },
+  {
+   "value": 1.395939,
+   "what": "ratio Thailand: 1983 / 1993"
+  },
+  {
+   "value": 0.716364,
+   "what": "ratio Thailand: 1993 / 1983"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Thailand: 1985 vs 1987"
+  },
+  {
+   "value": 1.088889,
+   "what": "ratio Thailand: 1985 / 1987"
+  },
+  {
+   "value": 0.918367,
+   "what": "ratio Thailand: 1987 / 1985"
+  },
+  {
+   "value": 0.31,
+   "what": "difference Thailand: 1985 vs 1989"
+  },
+  {
+   "value": 1.14486,
+   "what": "ratio Thailand: 1985 / 1989"
+  },
+  {
+   "value": 0.873469,
+   "what": "ratio Thailand: 1989 / 1985"
+  },
+  {
+   "value": 0.41,
+   "what": "difference Thailand: 1985 vs 1991"
+  },
+  {
+   "value": 1.20098,
+   "what": "ratio Thailand: 1985 / 1991"
+  },
+  {
+   "value": 0.832653,
+   "what": "ratio Thailand: 1991 / 1985"
+  },
+  {
+   "value": 0.48,
+   "what": "difference Thailand: 1985 vs 1993"
+  },
+  {
+   "value": 1.243655,
+   "what": "ratio Thailand: 1985 / 1993"
+  },
+  {
+   "value": 0.804082,
+   "what": "ratio Thailand: 1993 / 1985"
+  },
+  {
+   "value": 0.11,
+   "what": "difference Thailand: 1987 vs 1989"
+  },
+  {
+   "value": 1.051402,
+   "what": "ratio Thailand: 1987 / 1989"
+  },
+  {
+   "value": 0.951111,
+   "what": "ratio Thailand: 1989 / 1987"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Thailand: 1987 vs 1991"
+  },
+  {
+   "value": 1.102941,
+   "what": "ratio Thailand: 1987 / 1991"
+  },
+  {
+   "value": 0.906667,
+   "what": "ratio Thailand: 1991 / 1987"
+  },
+  {
+   "value": 0.28,
+   "what": "difference Thailand: 1987 vs 1993"
+  },
+  {
+   "value": 1.142132,
+   "what": "ratio Thailand: 1987 / 1993"
+  },
+  {
+   "value": 0.875556,
+   "what": "ratio Thailand: 1993 / 1987"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Thailand: 1989 vs 1991"
+  },
+  {
+   "value": 1.04902,
+   "what": "ratio Thailand: 1989 / 1991"
+  },
+  {
+   "value": 0.953271,
+   "what": "ratio Thailand: 1991 / 1989"
+  },
+  {
+   "value": 0.17,
+   "what": "difference Thailand: 1989 vs 1993"
+  },
+  {
+   "value": 1.086294,
+   "what": "ratio Thailand: 1989 / 1993"
+  },
+  {
+   "value": 0.920561,
+   "what": "ratio Thailand: 1993 / 1989"
+  },
+  {
+   "value": 0.07,
+   "what": "difference Thailand: 1991 vs 1993"
+  },
+  {
+   "value": 1.035533,
+   "what": "ratio Thailand: 1991 / 1993"
+  },
+  {
+   "value": 0.965686,
+   "what": "ratio Thailand: 1993 / 1991"
+  },
+  {
+   "value": 0.01,
+   "what": "difference Ukraine: 1973 vs 1975"
+  },
+  {
+   "value": 0.995122,
+   "what": "ratio Ukraine: 1973 / 1975"
+  },
+  {
+   "value": 1.004902,
+   "what": "ratio Ukraine: 1975 / 1973"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Ukraine: 1973 vs 1977"
+  },
+  {
+   "value": 1.030303,
+   "what": "ratio Ukraine: 1973 / 1977"
+  },
+  {
+   "value": 0.970588,
+   "what": "ratio Ukraine: 1977 / 1973"
+  },
+  {
+   "value": 0.08,
+   "what": "difference Ukraine: 1973 vs 1979"
+  },
+  {
+   "value": 1.040816,
+   "what": "ratio Ukraine: 1973 / 1979"
+  },
+  {
+   "value": 0.960784,
+   "what": "ratio Ukraine: 1979 / 1973"
+  },
+  {
+   "value": 0.12,
+   "what": "difference Ukraine: 1973 vs 1981"
+  },
+  {
+   "value": 1.0625,
+   "what": "ratio Ukraine: 1973 / 1981"
+  },
+  {
+   "value": 0.941176,
+   "what": "ratio Ukraine: 1981 / 1973"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Ukraine: 1973 vs 1983"
+  },
+  {
+   "value": 0.971429,
+   "what": "ratio Ukraine: 1973 / 1983"
+  },
+  {
+   "value": 1.029412,
+   "what": "ratio Ukraine: 1983 / 1973"
+  },
+  {
+   "value": 0.01,
+   "what": "difference Ukraine: 1973 vs 1985"
+  },
+  {
+   "value": 1.004926,
+   "what": "ratio Ukraine: 1973 / 1985"
+  },
+  {
+   "value": 0.995098,
+   "what": "ratio Ukraine: 1985 / 1973"
+  },
+  {
+   "value": 0.03,
+   "what": "difference Ukraine: 1973 vs 1987"
+  },
+  {
+   "value": 0.985507,
+   "what": "ratio Ukraine: 1973 / 1987"
+  },
+  {
+   "value": 1.014706,
+   "what": "ratio Ukraine: 1987 / 1973"
+  },
+  {
+   "value": 0.11,
+   "what": "difference Ukraine: 1973 vs 1989"
+  },
+  {
+   "value": 1.056995,
+   "what": "ratio Ukraine: 1973 / 1989"
+  },
+  {
+   "value": 0.946078,
+   "what": "ratio Ukraine: 1989 / 1973"
+  },
+  {
+   "value": 0.27,
+   "what": "difference Ukraine: 1973 vs 1991"
+  },
+  {
+   "value": 1.152542,
+   "what": "ratio Ukraine: 1973 / 1991"
+  },
+  {
+   "value": 0.867647,
+   "what": "ratio Ukraine: 1991 / 1973"
+  },
+  {
+   "value": 0.48,
+   "what": "difference Ukraine: 1973 vs 1993"
+  },
+  {
+   "value": 1.307692,
+   "what": "ratio Ukraine: 1973 / 1993"
+  },
+  {
+   "value": 0.764706,
+   "what": "ratio Ukraine: 1993 / 1973"
+  },
+  {
+   "value": 0.07,
+   "what": "difference Ukraine: 1975 vs 1977"
+  },
+  {
+   "value": 1.035354,
+   "what": "ratio Ukraine: 1975 / 1977"
+  },
+  {
+   "value": 0.965854,
+   "what": "ratio Ukraine: 1977 / 1975"
+  },
+  {
+   "value": 0.09,
+   "what": "difference Ukraine: 1975 vs 1979"
+  },
+  {
+   "value": 1.045918,
+   "what": "ratio Ukraine: 1975 / 1979"
+  },
+  {
+   "value": 0.956098,
+   "what": "ratio Ukraine: 1979 / 1975"
+  },
+  {
+   "value": 0.13,
+   "what": "difference Ukraine: 1975 vs 1981"
+  },
+  {
+   "value": 1.067708,
+   "what": "ratio Ukraine: 1975 / 1981"
+  },
+  {
+   "value": 0.936585,
+   "what": "ratio Ukraine: 1981 / 1975"
+  },
+  {
+   "value": 0.05,
+   "what": "difference Ukraine: 1975 vs 1983"
+  },
+  {
+   "value": 0.97619,
+   "what": "ratio Ukraine: 1975 / 1983"
+  },
+  {
+   "value": 1.02439,
+   "what": "ratio Ukraine: 1983 / 1975"
+  },
+  {
+   "value": 0.02,
+   "what": "difference Ukraine: 1975 vs 1985"
+  },
+  {
+   "value": 1.009852,
+   "what": "ratio Ukraine: 1975 / 1985"
+  },
+  {
+   "value": 0.990244,
+   "what": "ratio Ukraine: 1985 / 1975"
+  },
+  {
+   "value": 0.02,
+   "what": "difference Ukraine: 1975 vs 1987"
+  },
+  {
+   "value": 0.990338,
+   "what": "ratio Ukraine: 1975 / 1987"
+  },
+  {
+   "value": 1.009756,
+   "what": "ratio Ukraine: 1987 / 1975"
+  },
+  {
+   "value": 0.12,
+   "what": "difference Ukraine: 1975 vs 1989"
+  },
+  {
+   "value": 1.062176,
+   "what": "ratio Ukraine: 1975 / 1989"
+  },
+  {
+   "value": 0.941463,
+   "what": "ratio Ukraine: 1989 / 1975"
+  },
+  {
+   "value": 0.28,
+   "what": "difference Ukraine: 1975 vs 1991"
+  },
+  {
+   "value": 1.158192,
+   "what": "ratio Ukraine: 1975 / 1991"
+  },
+  {
+   "value": 0.863415,
+   "what": "ratio Ukraine: 1991 / 1975"
+  },
+  {
+   "value": 0.49,
+   "what": "difference Ukraine: 1975 vs 1993"
+  },
+  {
+   "value": 1.314103,
+   "what": "ratio Ukraine: 1975 / 1993"
+  },
+  {
+   "value": 0.760976,
+   "what": "ratio Ukraine: 1993 / 1975"
+  },
+  {
+   "value": 0.02,
+   "what": "difference Ukraine: 1977 vs 1979"
+  },
+  {
+   "value": 1.010204,
+   "what": "ratio Ukraine: 1977 / 1979"
+  },
+  {
+   "value": 0.989899,
+   "what": "ratio Ukraine: 1979 / 1977"
+  },
+  {
+   "value": 0.06,
+   "what": "difference Ukraine: 1977 vs 1981"
+  },
+  {
+   "value": 1.03125,
+   "what": "ratio Ukraine: 1977 / 1981"
+  },
+  {
+   "value": 0.969697,
+   "what": "ratio Ukraine: 1981 / 1977"
+  },
+  {
+   "value": 0.12,
+   "what": "difference Ukraine: 1977 vs 1983"
+  },
+  {
+   "value": 0.942857,
+   "what": "ratio Ukraine: 1977 / 1983"
+  },
+  {
+   "value": 1.060606,
+   "what": "ratio Ukraine: 1983 / 1977"
+  },
+  {
+   "value": 0.05,
+   "what": "difference Ukraine: 1977 vs 1985"
+  },
+  {
+   "value": 0.975369,
+   "what": "ratio Ukraine: 1977 / 1985"
+  },
+  {
+   "value": 1.025253,
+   "what": "ratio Ukraine: 1985 / 1977"
+  },
+  {
+   "value": 0.09,
+   "what": "difference Ukraine: 1977 vs 1987"
+  },
+  {
+   "value": 0.956522,
+   "what": "ratio Ukraine: 1977 / 1987"
+  },
+  {
+   "value": 1.045455,
+   "what": "ratio Ukraine: 1987 / 1977"
+  },
+  {
+   "value": 0.05,
+   "what": "difference Ukraine: 1977 vs 1989"
+  },
+  {
+   "value": 1.025907,
+   "what": "ratio Ukraine: 1977 / 1989"
+  },
+  {
+   "value": 0.974747,
+   "what": "ratio Ukraine: 1989 / 1977"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Ukraine: 1977 vs 1991"
+  },
+  {
+   "value": 1.118644,
+   "what": "ratio Ukraine: 1977 / 1991"
+  },
+  {
+   "value": 0.893939,
+   "what": "ratio Ukraine: 1991 / 1977"
+  },
+  {
+   "value": 0.42,
+   "what": "difference Ukraine: 1977 vs 1993"
+  },
+  {
+   "value": 1.269231,
+   "what": "ratio Ukraine: 1977 / 1993"
+  },
+  {
+   "value": 0.787879,
+   "what": "ratio Ukraine: 1993 / 1977"
+  },
+  {
+   "value": 0.04,
+   "what": "difference Ukraine: 1979 vs 1981"
+  },
+  {
+   "value": 1.020833,
+   "what": "ratio Ukraine: 1979 / 1981"
+  },
+  {
+   "value": 0.979592,
+   "what": "ratio Ukraine: 1981 / 1979"
+  },
+  {
+   "value": 0.14,
+   "what": "difference Ukraine: 1979 vs 1983"
+  },
+  {
+   "value": 0.933333,
+   "what": "ratio Ukraine: 1979 / 1983"
+  },
+  {
+   "value": 1.071429,
+   "what": "ratio Ukraine: 1983 / 1979"
+  },
+  {
+   "value": 0.07,
+   "what": "difference Ukraine: 1979 vs 1985"
+  },
+  {
+   "value": 0.965517,
+   "what": "ratio Ukraine: 1979 / 1985"
+  },
+  {
+   "value": 1.035714,
+   "what": "ratio Ukraine: 1985 / 1979"
+  },
+  {
+   "value": 0.11,
+   "what": "difference Ukraine: 1979 vs 1987"
+  },
+  {
+   "value": 0.94686,
+   "what": "ratio Ukraine: 1979 / 1987"
+  },
+  {
+   "value": 1.056122,
+   "what": "ratio Ukraine: 1987 / 1979"
+  },
+  {
+   "value": 0.03,
+   "what": "difference Ukraine: 1979 vs 1989"
+  },
+  {
+   "value": 1.015544,
+   "what": "ratio Ukraine: 1979 / 1989"
+  },
+  {
+   "value": 0.984694,
+   "what": "ratio Ukraine: 1989 / 1979"
+  },
+  {
+   "value": 0.19,
+   "what": "difference Ukraine: 1979 vs 1991"
+  },
+  {
+   "value": 1.107345,
+   "what": "ratio Ukraine: 1979 / 1991"
+  },
+  {
+   "value": 0.903061,
+   "what": "ratio Ukraine: 1991 / 1979"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Ukraine: 1979 vs 1993"
+  },
+  {
+   "value": 1.25641,
+   "what": "ratio Ukraine: 1979 / 1993"
+  },
+  {
+   "value": 0.795918,
+   "what": "ratio Ukraine: 1993 / 1979"
+  },
+  {
+   "value": 0.18,
+   "what": "difference Ukraine: 1981 vs 1983"
+  },
+  {
+   "value": 0.914286,
+   "what": "ratio Ukraine: 1981 / 1983"
+  },
+  {
+   "value": 1.09375,
+   "what": "ratio Ukraine: 1983 / 1981"
+  },
+  {
+   "value": 0.11,
+   "what": "difference Ukraine: 1981 vs 1985"
+  },
+  {
+   "value": 0.945813,
+   "what": "ratio Ukraine: 1981 / 1985"
+  },
+  {
+   "value": 1.057292,
+   "what": "ratio Ukraine: 1985 / 1981"
+  },
+  {
+   "value": 0.15,
+   "what": "difference Ukraine: 1981 vs 1987"
+  },
+  {
+   "value": 0.927536,
+   "what": "ratio Ukraine: 1981 / 1987"
+  },
+  {
+   "value": 1.078125,
+   "what": "ratio Ukraine: 1987 / 1981"
+  },
+  {
+   "value": 0.01,
+   "what": "difference Ukraine: 1981 vs 1989"
+  },
+  {
+   "value": 0.994819,
+   "what": "ratio Ukraine: 1981 / 1989"
+  },
+  {
+   "value": 1.005208,
+   "what": "ratio Ukraine: 1989 / 1981"
+  },
+  {
+   "value": 0.15,
+   "what": "difference Ukraine: 1981 vs 1991"
+  },
+  {
+   "value": 1.084746,
+   "what": "ratio Ukraine: 1981 / 1991"
+  },
+  {
+   "value": 0.921875,
+   "what": "ratio Ukraine: 1991 / 1981"
+  },
+  {
+   "value": 0.36,
+   "what": "difference Ukraine: 1981 vs 1993"
+  },
+  {
+   "value": 1.230769,
+   "what": "ratio Ukraine: 1981 / 1993"
+  },
+  {
+   "value": 0.8125,
+   "what": "ratio Ukraine: 1993 / 1981"
+  },
+  {
+   "value": 0.07,
+   "what": "difference Ukraine: 1983 vs 1985"
+  },
+  {
+   "value": 1.034483,
+   "what": "ratio Ukraine: 1983 / 1985"
+  },
+  {
+   "value": 0.966667,
+   "what": "ratio Ukraine: 1985 / 1983"
+  },
+  {
+   "value": 0.03,
+   "what": "difference Ukraine: 1983 vs 1987"
+  },
+  {
+   "value": 1.014493,
+   "what": "ratio Ukraine: 1983 / 1987"
+  },
+  {
+   "value": 0.985714,
+   "what": "ratio Ukraine: 1987 / 1983"
+  },
+  {
+   "value": 0.17,
+   "what": "difference Ukraine: 1983 vs 1989"
+  },
+  {
+   "value": 1.088083,
+   "what": "ratio Ukraine: 1983 / 1989"
+  },
+  {
+   "value": 0.919048,
+   "what": "ratio Ukraine: 1989 / 1983"
+  },
+  {
+   "value": 0.33,
+   "what": "difference Ukraine: 1983 vs 1991"
+  },
+  {
+   "value": 1.186441,
+   "what": "ratio Ukraine: 1983 / 1991"
+  },
+  {
+   "value": 0.842857,
+   "what": "ratio Ukraine: 1991 / 1983"
+  },
+  {
+   "value": 0.54,
+   "what": "difference Ukraine: 1983 vs 1993"
+  },
+  {
+   "value": 1.346154,
+   "what": "ratio Ukraine: 1983 / 1993"
+  },
+  {
+   "value": 0.742857,
+   "what": "ratio Ukraine: 1993 / 1983"
+  },
+  {
+   "value": 0.04,
+   "what": "difference Ukraine: 1985 vs 1987"
+  },
+  {
+   "value": 0.980676,
+   "what": "ratio Ukraine: 1985 / 1987"
+  },
+  {
+   "value": 1.019704,
+   "what": "ratio Ukraine: 1987 / 1985"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Ukraine: 1985 vs 1989"
+  },
+  {
+   "value": 1.051813,
+   "what": "ratio Ukraine: 1985 / 1989"
+  },
+  {
+   "value": 0.950739,
+   "what": "ratio Ukraine: 1989 / 1985"
+  },
+  {
+   "value": 0.26,
+   "what": "difference Ukraine: 1985 vs 1991"
+  },
+  {
+   "value": 1.146893,
+   "what": "ratio Ukraine: 1985 / 1991"
+  },
+  {
+   "value": 0.871921,
+   "what": "ratio Ukraine: 1991 / 1985"
+  },
+  {
+   "value": 0.47,
+   "what": "difference Ukraine: 1985 vs 1993"
+  },
+  {
+   "value": 1.301282,
+   "what": "ratio Ukraine: 1985 / 1993"
+  },
+  {
+   "value": 0.768473,
+   "what": "ratio Ukraine: 1993 / 1985"
+  },
+  {
+   "value": 0.14,
+   "what": "difference Ukraine: 1987 vs 1989"
+  },
+  {
+   "value": 1.072539,
+   "what": "ratio Ukraine: 1987 / 1989"
+  },
+  {
+   "value": 0.932367,
+   "what": "ratio Ukraine: 1989 / 1987"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Ukraine: 1987 vs 1991"
+  },
+  {
+   "value": 1.169492,
+   "what": "ratio Ukraine: 1987 / 1991"
+  },
+  {
+   "value": 0.855072,
+   "what": "ratio Ukraine: 1991 / 1987"
+  },
+  {
+   "value": 0.51,
+   "what": "difference Ukraine: 1987 vs 1993"
+  },
+  {
+   "value": 1.326923,
+   "what": "ratio Ukraine: 1987 / 1993"
+  },
+  {
+   "value": 0.753623,
+   "what": "ratio Ukraine: 1993 / 1987"
+  },
+  {
+   "value": 0.16,
+   "what": "difference Ukraine: 1989 vs 1991"
+  },
+  {
+   "value": 1.090395,
+   "what": "ratio Ukraine: 1989 / 1991"
+  },
+  {
+   "value": 0.917098,
+   "what": "ratio Ukraine: 1991 / 1989"
+  },
+  {
+   "value": 0.37,
+   "what": "difference Ukraine: 1989 vs 1993"
+  },
+  {
+   "value": 1.237179,
+   "what": "ratio Ukraine: 1989 / 1993"
+  },
+  {
+   "value": 0.80829,
+   "what": "ratio Ukraine: 1993 / 1989"
+  },
+  {
+   "value": 0.21,
+   "what": "difference Ukraine: 1991 vs 1993"
+  },
+  {
+   "value": 1.134615,
+   "what": "ratio Ukraine: 1991 / 1993"
+  },
+  {
+   "value": 0.881356,
+   "what": "ratio Ukraine: 1993 / 1991"
+  },
+  {
+   "value": 0.97,
+   "what": "difference at 1973: Haiti vs Thailand"
+  },
+  {
+   "value": 3.77,
+   "what": "difference at 1973: Haiti vs Ukraine"
+  },
+  {
+   "value": 2.8,
+   "what": "difference at 1973: Thailand vs Ukraine"
+  },
+  {
+   "value": 1.39,
+   "what": "difference at 1975: Haiti vs Thailand"
+  },
+  {
+   "value": 3.7,
+   "what": "difference at 1975: Haiti vs Ukraine"
+  },
+  {
+   "value": 2.31,
+   "what": "difference at 1975: Thailand vs Ukraine"
+  },
+  {
+   "value": 1.8,
+   "what": "difference at 1977: Haiti vs Thailand"
+  },
+  {
+   "value": 3.69,
+   "what": "difference at 1977: Haiti vs Ukraine"
+  },
+  {
+   "value": 1.89,
+   "what": "difference at 1977: Thailand vs Ukraine"
+  },
+  {
+   "value": 2.14,
+   "what": "difference at 1979: Haiti vs Thailand"
+  },
+  {
+   "value": 3.63,
+   "what": "difference at 1979: Haiti vs Ukraine"
+  },
+  {
+   "value": 1.49,
+   "what": "difference at 1979: Thailand vs Ukraine"
+  },
+  {
+   "value": 2.4,
+   "what": "difference at 1981: Haiti vs Thailand"
+  },
+  {
+   "value": 3.61,
+   "what": "difference at 1981: Haiti vs Ukraine"
+  },
+  {
+   "value": 1.21,
+   "what": "difference at 1981: Thailand vs Ukraine"
+  },
+  {
+   "value": 2.76,
+   "what": "difference at 1983: Haiti vs Thailand"
+  },
+  {
+   "value": 3.41,
+   "what": "difference at 1983: Haiti vs Ukraine"
+  },
+  {
+   "value": 0.65,
+   "what": "difference at 1983: Thailand vs Ukraine"
+  },
+  {
+   "value": 3.05,
+   "what": "difference at 1985: Haiti vs Thailand"
+  },
+  {
+   "value": 3.47,
+   "what": "difference at 1985: Haiti vs Ukraine"
+  },
+  {
+   "value": 0.42,
+   "what": "difference at 1985: Thailand vs Ukraine"
+  },
+  {
+   "value": 3.22,
+   "what": "difference at 1987: Haiti vs Thailand"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at 1987: Haiti vs Ukraine"
+  },
+  {
+   "value": 0.18,
+   "what": "difference at 1987: Thailand vs Ukraine"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 1989: Haiti vs Thailand"
+  },
+  {
+   "value": 3.51,
+   "what": "difference at 1989: Haiti vs Ukraine"
+  },
+  {
+   "value": 0.21,
+   "what": "difference at 1989: Thailand vs Ukraine"
+  },
+  {
+   "value": 3.28,
+   "what": "difference at 1991: Haiti vs Thailand"
+  },
+  {
+   "value": 3.55,
+   "what": "difference at 1991: Haiti vs Ukraine"
+  },
+  {
+   "value": 0.27,
+   "what": "difference at 1991: Thailand vs Ukraine"
+  },
+  {
+   "value": 3.13,
+   "what": "difference at 1993: Haiti vs Thailand"
+  },
+  {
+   "value": 3.54,
+   "what": "difference at 1993: Haiti vs Ukraine"
+  },
+  {
+   "value": 0.41,
+   "what": "difference at 1993: Thailand vs Ukraine"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1973",
+   "1975",
+   "1977",
+   "1979",
+   "1981",
+   "1983",
+   "1985",
+   "1987",
+   "1989",
+   "1991",
+   "1993"
+  ],
+  "series": [
+   "Haiti",
+   "Thailand",
+   "Ukraine"
+  ]
+ }
+}

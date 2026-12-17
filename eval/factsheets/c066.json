@@ -1,0 +1,3115 @@
+{
+ "id": "c066",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "tonnes",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "CO2 emissions per person, 4 countries, 1976-2011",
+ "x_label": "Year",
+ "y_label": "CO2 emissions per person (tonnes)",
+ "values": [
+  {
+   "x": "1976",
+   "series": "Eswatini",
+   "value": 0.6
+  },
+  {
+   "x": "1981",
+   "series": "Eswatini",
+   "value": 0.7
+  },
+  {
+   "x": "1986",
+   "series": "Eswatini",
+   "value": 0.6
+  },
+  {
+   "x": "1991",
+   "series": "Eswatini",
+   "value": 1.0
+  },
+  {
+   "x": "1996",
+   "series": "Eswatini",
+   "value": 0.8
+  },
+  {
+   "x": "2001",
+   "series": "Eswatini",
+   "value": 1.0
+  },
+  {
+   "x": "2006",
+   "series": "Eswatini",
+   "value": 0.9
+  },
+  {
+   "x": "2011",
+   "series": "Eswatini",
+   "value": 0.9
+  },
+  {
+   "x": "1976",
+   "series": "Greece",
+   "value": 4.6
+  },
+  {
+   "x": "1981",
+   "series": "Greece",
+   "value": 5.1
+  },
+  {
+   "x": "1986",
+   "series": "Greece",
+   "value": 5.7
+  },
+  {
+   "x": "1991",
+   "series": "Greece",
+   "value": 8.1
+  },
+  {
+   "x": "1996",
+   "series": "Greece",
+   "value": 8.4
+  },
+  {
+   "x": "2001",
+   "series": "Greece",
+   "value": 9.7
+  },
+  {
+   "x": "2006",
+   "series": "Greece",
+   "value": 10.2
+  },
+  {
+   "x": "2011",
+   "series": "Greece",
+   "value": 8.5
+  },
+  {
+   "x": "1976",
+   "series": "Niger",
+   "value": 0.1
+  },
+  {
+   "x": "1981",
+   "series": "Niger",
+   "value": 0.1
+  },
+  {
+   "x": "1986",
+   "series": "Niger",
+   "value": 0.1
+  },
+  {
+   "x": "1991",
+   "series": "Niger",
+   "value": 0.1
+  },
+  {
+   "x": "1996",
+   "series": "Niger",
+   "value": 0.1
+  },
+  {
+   "x": "2001",
+   "series": "Niger",
+   "value": 0.0
+  },
+  {
+   "x": "2006",
+   "series": "Niger",
+   "value": 0.0
+  },
+  {
+   "x": "2011",
+   "series": "Niger",
+   "value": 0.1
+  },
+  {
+   "x": "1976",
+   "series": "Tanzania",
+   "value": 0.2
+  },
+  {
+   "x": "1981",
+   "series": "Tanzania",
+   "value": 0.1
+  },
+  {
+   "x": "1986",
+   "series": "Tanzania",
+   "value": 0.1
+  },
+  {
+   "x": "1991",
+   "series": "Tanzania",
+   "value": 0.1
+  },
+  {
+   "x": "1996",
+   "series": "Tanzania",
+   "value": 0.1
+  },
+  {
+   "x": "2001",
+   "series": "Tanzania",
+   "value": 0.1
+  },
+  {
+   "x": "2006",
+   "series": "Tanzania",
+   "value": 0.1
+  },
+  {
+   "x": "2011",
+   "series": "Tanzania",
+   "value": 0.2
+  }
+ ],
+ "series": {
+  "Eswatini": {
+   "first": {
+    "at": "1976",
+    "value": 0.6
+   },
+   "last": {
+    "at": "2011",
+    "value": 0.9
+   },
+   "change": 0.30000000000000004,
+   "direction": "up",
+   "pct_change": 50.000000000000014,
+   "max": {
+    "at": "1991",
+    "value": 1.0
+   },
+   "min": {
+    "at": "1976",
+    "value": 0.6
+   },
+   "mean": 0.8125,
+   "largest_step": {
+    "from": "1986",
+    "to": "1991",
+    "change": 0.4
+   },
+   "steps": [
+    {
+     "from": "1976",
+     "to": "1981",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "1981",
+     "to": "1986",
+     "change": -0.09999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "1986",
+     "to": "1991",
+     "change": 0.4,
+     "direction": "up"
+    },
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": -0.19999999999999996,
+     "direction": "down"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 0.19999999999999996,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": -0.09999999999999998,
+     "direction": "down"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Greece": {
+   "first": {
+    "at": "1976",
+    "value": 4.6
+   },
+   "last": {
+    "at": "2011",
+    "value": 8.5
+   },
+   "change": 3.9000000000000004,
+   "direction": "up",
+   "pct_change": 84.78260869565219,
+   "max": {
+    "at": "2006",
+    "value": 10.2
+   },
+   "min": {
+    "at": "1976",
+    "value": 4.6
+   },
+   "mean": 7.5375,
+   "largest_step": {
+    "from": "1986",
+    "to": "1991",
+    "change": 2.3999999999999995
+   },
+   "steps": [
+    {
+     "from": "1976",
+     "to": "1981",
+     "change": 0.5,
+     "direction": "up"
+    },
+    {
+     "from": "1981",
+     "to": "1986",
+     "change": 0.6000000000000005,
+     "direction": "up"
+    },
+    {
+     "from": "1986",
+     "to": "1991",
+     "change": 2.3999999999999995,
+     "direction": "up"
+    },
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 0.3000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 1.299999999999999,
+     "direction": "up"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.5,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": -1.6999999999999993,
+     "direction": "down"
+    }
+   ]
+  },
+  "Niger": {
+   "first": {
+    "at": "1976",
+    "value": 0.1
+   },
+   "last": {
+    "at": "2011",
+    "value": 0.1
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "1976",
+    "value": 0.1
+   },
+   "min": {
+    "at": "2001",
+    "value": 0.0
+   },
+   "mean": 0.07500000000000001,
+   "largest_step": {
+    "from": "1996",
+    "to": "2001",
+    "change": -0.1
+   },
+   "steps": [
+    {
+     "from": "1976",
+     "to": "1981",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1981",
+     "to": "1986",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1986",
+     "to": "1991",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": -0.1,
+     "direction": "down"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 0.1,
+     "direction": "up"
+    }
+   ]
+  },
+  "Tanzania": {
+   "first": {
+    "at": "1976",
+    "value": 0.2
+   },
+   "last": {
+    "at": "2011",
+    "value": 0.2
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "1976",
+    "value": 0.2
+   },
+   "min": {
+    "at": "1981",
+    "value": 0.1
+   },
+   "mean": 0.125,
+   "largest_step": {
+    "from": "1976",
+    "to": "1981",
+    "change": -0.1
+   },
+   "steps": [
+    {
+     "from": "1976",
+     "to": "1981",
+     "change": -0.1,
+     "direction": "down"
+    },
+    {
+     "from": "1981",
+     "to": "1986",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1986",
+     "to": "1991",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1991",
+     "to": "1996",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1996",
+     "to": "2001",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2001",
+     "to": "2006",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2006",
+     "to": "2011",
+     "change": 0.1,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1976": {
+   "max": {
+    "series": "Greece",
+    "value": 4.6
+   },
+   "min": {
+    "series": "Niger",
+    "value": 0.1
+   }
+  },
+  "1981": {
+   "max": {
+    "series": "Greece",
+    "value": 5.1
+   },
+   "min": {
+    "series": "Niger",
+    "value": 0.1
+   }
+  },
+  "1986": {
+   "max": {
+    "series": "Greece",
+    "value": 5.7
+   },
+   "min": {
+    "series": "Niger",
+    "value": 0.1
+   }
+  },
+  "1991": {
+   "max": {
+    "series": "Greece",
+    "value": 8.1
+   },
+   "min": {
+    "series": "Niger",
+    "value": 0.1
+   }
+  },
+  "1996": {
+   "max": {
+    "series": "Greece",
+    "value": 8.4
+   },
+   "min": {
+    "series": "Niger",
+    "value": 0.1
+   }
+  },
+  "2001": {
+   "max": {
+    "series": "Greece",
+    "value": 9.7
+   },
+   "min": {
+    "series": "Niger",
+    "value": 0.0
+   }
+  },
+  "2006": {
+   "max": {
+    "series": "Greece",
+    "value": 10.2
+   },
+   "min": {
+    "series": "Niger",
+    "value": 0.0
+   }
+  },
+  "2011": {
+   "max": {
+    "series": "Greece",
+    "value": 8.5
+   },
+   "min": {
+    "series": "Niger",
+    "value": 0.1
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2006",
+   "series": "Greece",
+   "value": 10.2
+  },
+  "min": {
+   "x": "2001",
+   "series": "Niger",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.6,
+   "what": "value Eswatini at 1976"
+  },
+  {
+   "value": 0.7,
+   "what": "value Eswatini at 1981"
+  },
+  {
+   "value": 0.6,
+   "what": "value Eswatini at 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "value Eswatini at 1991"
+  },
+  {
+   "value": 0.8,
+   "what": "value Eswatini at 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "value Eswatini at 2001"
+  },
+  {
+   "value": 0.9,
+   "what": "value Eswatini at 2006"
+  },
+  {
+   "value": 0.9,
+   "what": "value Eswatini at 2011"
+  },
+  {
+   "value": 4.6,
+   "what": "value Greece at 1976"
+  },
+  {
+   "value": 5.1,
+   "what": "value Greece at 1981"
+  },
+  {
+   "value": 5.7,
+   "what": "value Greece at 1986"
+  },
+  {
+   "value": 8.1,
+   "what": "value Greece at 1991"
+  },
+  {
+   "value": 8.4,
+   "what": "value Greece at 1996"
+  },
+  {
+   "value": 9.7,
+   "what": "value Greece at 2001"
+  },
+  {
+   "value": 10.2,
+   "what": "value Greece at 2006"
+  },
+  {
+   "value": 8.5,
+   "what": "value Greece at 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "value Niger at 1976"
+  },
+  {
+   "value": 0.1,
+   "what": "value Niger at 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "value Niger at 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "value Niger at 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "value Niger at 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "value Niger at 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "value Niger at 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "value Niger at 2011"
+  },
+  {
+   "value": 0.2,
+   "what": "value Tanzania at 1976"
+  },
+  {
+   "value": 0.1,
+   "what": "value Tanzania at 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "value Tanzania at 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "value Tanzania at 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "value Tanzania at 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "value Tanzania at 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "value Tanzania at 2006"
+  },
+  {
+   "value": 0.2,
+   "what": "value Tanzania at 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "change Eswatini 1976 to 2011"
+  },
+  {
+   "value": 0.8125,
+   "what": "mean Eswatini"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Eswatini"
+  },
+  {
+   "value": 0.1,
+   "what": "change Eswatini 1976 to 1981"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Eswatini 1976 to 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "change Eswatini 1976 to 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Eswatini 1976 to 1986"
+  },
+  {
+   "value": 0.4,
+   "what": "change Eswatini 1976 to 1991"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change Eswatini 1976 to 1991"
+  },
+  {
+   "value": 0.2,
+   "what": "change Eswatini 1976 to 1996"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Eswatini 1976 to 1996"
+  },
+  {
+   "value": 0.4,
+   "what": "change Eswatini 1976 to 2001"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change Eswatini 1976 to 2001"
+  },
+  {
+   "value": 0.3,
+   "what": "change Eswatini 1976 to 2006"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Eswatini 1976 to 2006"
+  },
+  {
+   "value": 0.3,
+   "what": "change Eswatini 1976 to 2011"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Eswatini 1976 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Eswatini 1981 to 1986"
+  },
+  {
+   "value": 14.285714,
+   "what": "percent change Eswatini 1981 to 1986"
+  },
+  {
+   "value": 0.3,
+   "what": "change Eswatini 1981 to 1991"
+  },
+  {
+   "value": 42.857143,
+   "what": "percent change Eswatini 1981 to 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "change Eswatini 1981 to 1996"
+  },
+  {
+   "value": 14.285714,
+   "what": "percent change Eswatini 1981 to 1996"
+  },
+  {
+   "value": 0.3,
+   "what": "change Eswatini 1981 to 2001"
+  },
+  {
+   "value": 42.857143,
+   "what": "percent change Eswatini 1981 to 2001"
+  },
+  {
+   "value": 0.2,
+   "what": "change Eswatini 1981 to 2006"
+  },
+  {
+   "value": 28.571429,
+   "what": "percent change Eswatini 1981 to 2006"
+  },
+  {
+   "value": 0.2,
+   "what": "change Eswatini 1981 to 2011"
+  },
+  {
+   "value": 28.571429,
+   "what": "percent change Eswatini 1981 to 2011"
+  },
+  {
+   "value": 0.4,
+   "what": "change Eswatini 1986 to 1991"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change Eswatini 1986 to 1991"
+  },
+  {
+   "value": 0.2,
+   "what": "change Eswatini 1986 to 1996"
+  },
+  {
+   "value": 33.333333,
+   "what": "percent change Eswatini 1986 to 1996"
+  },
+  {
+   "value": 0.4,
+   "what": "change Eswatini 1986 to 2001"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change Eswatini 1986 to 2001"
+  },
+  {
+   "value": 0.3,
+   "what": "change Eswatini 1986 to 2006"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Eswatini 1986 to 2006"
+  },
+  {
+   "value": 0.3,
+   "what": "change Eswatini 1986 to 2011"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Eswatini 1986 to 2011"
+  },
+  {
+   "value": 0.2,
+   "what": "change Eswatini 1991 to 1996"
+  },
+  {
+   "value": 20.0,
+   "what": "percent change Eswatini 1991 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Eswatini 1991 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Eswatini 1991 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Eswatini 1991 to 2006"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Eswatini 1991 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Eswatini 1991 to 2011"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Eswatini 1991 to 2011"
+  },
+  {
+   "value": 0.2,
+   "what": "change Eswatini 1996 to 2001"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Eswatini 1996 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Eswatini 1996 to 2006"
+  },
+  {
+   "value": 12.5,
+   "what": "percent change Eswatini 1996 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Eswatini 1996 to 2011"
+  },
+  {
+   "value": 12.5,
+   "what": "percent change Eswatini 1996 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Eswatini 2001 to 2006"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Eswatini 2001 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Eswatini 2001 to 2011"
+  },
+  {
+   "value": 10.0,
+   "what": "percent change Eswatini 2001 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Eswatini 2006 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Eswatini 2006 to 2011"
+  },
+  {
+   "value": 3.9,
+   "what": "change Greece 1976 to 2011"
+  },
+  {
+   "value": 7.5375,
+   "what": "mean Greece"
+  },
+  {
+   "value": 84.782609,
+   "what": "percent change Greece"
+  },
+  {
+   "value": 0.5,
+   "what": "change Greece 1976 to 1981"
+  },
+  {
+   "value": 10.869565,
+   "what": "percent change Greece 1976 to 1981"
+  },
+  {
+   "value": 1.1,
+   "what": "change Greece 1976 to 1986"
+  },
+  {
+   "value": 23.913043,
+   "what": "percent change Greece 1976 to 1986"
+  },
+  {
+   "value": 3.5,
+   "what": "change Greece 1976 to 1991"
+  },
+  {
+   "value": 76.086957,
+   "what": "percent change Greece 1976 to 1991"
+  },
+  {
+   "value": 3.8,
+   "what": "change Greece 1976 to 1996"
+  },
+  {
+   "value": 82.608696,
+   "what": "percent change Greece 1976 to 1996"
+  },
+  {
+   "value": 5.1,
+   "what": "change Greece 1976 to 2001"
+  },
+  {
+   "value": 110.869565,
+   "what": "percent change Greece 1976 to 2001"
+  },
+  {
+   "value": 5.6,
+   "what": "change Greece 1976 to 2006"
+  },
+  {
+   "value": 121.73913,
+   "what": "percent change Greece 1976 to 2006"
+  },
+  {
+   "value": 3.9,
+   "what": "change Greece 1976 to 2011"
+  },
+  {
+   "value": 84.782609,
+   "what": "percent change Greece 1976 to 2011"
+  },
+  {
+   "value": 0.6,
+   "what": "change Greece 1981 to 1986"
+  },
+  {
+   "value": 11.764706,
+   "what": "percent change Greece 1981 to 1986"
+  },
+  {
+   "value": 3.0,
+   "what": "change Greece 1981 to 1991"
+  },
+  {
+   "value": 58.823529,
+   "what": "percent change Greece 1981 to 1991"
+  },
+  {
+   "value": 3.3,
+   "what": "change Greece 1981 to 1996"
+  },
+  {
+   "value": 64.705882,
+   "what": "percent change Greece 1981 to 1996"
+  },
+  {
+   "value": 4.6,
+   "what": "change Greece 1981 to 2001"
+  },
+  {
+   "value": 90.196078,
+   "what": "percent change Greece 1981 to 2001"
+  },
+  {
+   "value": 5.1,
+   "what": "change Greece 1981 to 2006"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Greece 1981 to 2006"
+  },
+  {
+   "value": 3.4,
+   "what": "change Greece 1981 to 2011"
+  },
+  {
+   "value": 66.666667,
+   "what": "percent change Greece 1981 to 2011"
+  },
+  {
+   "value": 2.4,
+   "what": "change Greece 1986 to 1991"
+  },
+  {
+   "value": 42.105263,
+   "what": "percent change Greece 1986 to 1991"
+  },
+  {
+   "value": 2.7,
+   "what": "change Greece 1986 to 1996"
+  },
+  {
+   "value": 47.368421,
+   "what": "percent change Greece 1986 to 1996"
+  },
+  {
+   "value": 4.0,
+   "what": "change Greece 1986 to 2001"
+  },
+  {
+   "value": 70.175439,
+   "what": "percent change Greece 1986 to 2001"
+  },
+  {
+   "value": 4.5,
+   "what": "change Greece 1986 to 2006"
+  },
+  {
+   "value": 78.947368,
+   "what": "percent change Greece 1986 to 2006"
+  },
+  {
+   "value": 2.8,
+   "what": "change Greece 1986 to 2011"
+  },
+  {
+   "value": 49.122807,
+   "what": "percent change Greece 1986 to 2011"
+  },
+  {
+   "value": 0.3,
+   "what": "change Greece 1991 to 1996"
+  },
+  {
+   "value": 3.703704,
+   "what": "percent change Greece 1991 to 1996"
+  },
+  {
+   "value": 1.6,
+   "what": "change Greece 1991 to 2001"
+  },
+  {
+   "value": 19.753086,
+   "what": "percent change Greece 1991 to 2001"
+  },
+  {
+   "value": 2.1,
+   "what": "change Greece 1991 to 2006"
+  },
+  {
+   "value": 25.925926,
+   "what": "percent change Greece 1991 to 2006"
+  },
+  {
+   "value": 0.4,
+   "what": "change Greece 1991 to 2011"
+  },
+  {
+   "value": 4.938272,
+   "what": "percent change Greece 1991 to 2011"
+  },
+  {
+   "value": 1.3,
+   "what": "change Greece 1996 to 2001"
+  },
+  {
+   "value": 15.47619,
+   "what": "percent change Greece 1996 to 2001"
+  },
+  {
+   "value": 1.8,
+   "what": "change Greece 1996 to 2006"
+  },
+  {
+   "value": 21.428571,
+   "what": "percent change Greece 1996 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Greece 1996 to 2011"
+  },
+  {
+   "value": 1.190476,
+   "what": "percent change Greece 1996 to 2011"
+  },
+  {
+   "value": 0.5,
+   "what": "change Greece 2001 to 2006"
+  },
+  {
+   "value": 5.154639,
+   "what": "percent change Greece 2001 to 2006"
+  },
+  {
+   "value": 1.2,
+   "what": "change Greece 2001 to 2011"
+  },
+  {
+   "value": 12.371134,
+   "what": "percent change Greece 2001 to 2011"
+  },
+  {
+   "value": 1.7,
+   "what": "change Greece 2006 to 2011"
+  },
+  {
+   "value": 16.666667,
+   "what": "percent change Greece 2006 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1976 to 2011"
+  },
+  {
+   "value": 0.075,
+   "what": "mean Niger"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1976 to 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1976 to 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1976 to 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1976 to 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1976 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1976 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1976 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1976 to 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "change Niger 1976 to 2001"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Niger 1976 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Niger 1976 to 2006"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Niger 1976 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1976 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1976 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1981 to 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1981 to 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1981 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1981 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1981 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1981 to 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "change Niger 1981 to 2001"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Niger 1981 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Niger 1981 to 2006"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Niger 1981 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1981 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1981 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1986 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1986 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1986 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1986 to 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "change Niger 1986 to 2001"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Niger 1986 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Niger 1986 to 2006"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Niger 1986 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1986 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1986 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1991 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1991 to 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "change Niger 1991 to 2001"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Niger 1991 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Niger 1991 to 2006"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Niger 1991 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1991 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1991 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Niger 1996 to 2001"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Niger 1996 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Niger 1996 to 2006"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Niger 1996 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 1996 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Niger 1996 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Niger 2001 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Niger 2001 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Niger 2006 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1976 to 2011"
+  },
+  {
+   "value": 0.125,
+   "what": "mean Tanzania"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania"
+  },
+  {
+   "value": 0.1,
+   "what": "change Tanzania 1976 to 1981"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Tanzania 1976 to 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "change Tanzania 1976 to 1986"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Tanzania 1976 to 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "change Tanzania 1976 to 1991"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Tanzania 1976 to 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "change Tanzania 1976 to 1996"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Tanzania 1976 to 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "change Tanzania 1976 to 2001"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Tanzania 1976 to 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "change Tanzania 1976 to 2006"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Tanzania 1976 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1976 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1976 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1981 to 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1981 to 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1981 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1981 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1981 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1981 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1981 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1981 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1981 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1981 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Tanzania 1981 to 2011"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Tanzania 1981 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1986 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1986 to 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1986 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1986 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1986 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1986 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1986 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1986 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Tanzania 1986 to 2011"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Tanzania 1986 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1991 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1991 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1991 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1991 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1991 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1991 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Tanzania 1991 to 2011"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Tanzania 1991 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1996 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1996 to 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 1996 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 1996 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Tanzania 1996 to 2011"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Tanzania 1996 to 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "change Tanzania 2001 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Tanzania 2001 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Tanzania 2001 to 2011"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Tanzania 2001 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "change Tanzania 2006 to 2011"
+  },
+  {
+   "value": 100.0,
+   "what": "percent change Tanzania 2006 to 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Eswatini: 1976 vs 1981"
+  },
+  {
+   "value": 0.857143,
+   "what": "ratio Eswatini: 1976 / 1981"
+  },
+  {
+   "value": 1.166667,
+   "what": "ratio Eswatini: 1981 / 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Eswatini: 1976 vs 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Eswatini: 1976 / 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Eswatini: 1986 / 1976"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Eswatini: 1976 vs 1991"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Eswatini: 1976 / 1991"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Eswatini: 1991 / 1976"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Eswatini: 1976 vs 1996"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Eswatini: 1976 / 1996"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Eswatini: 1996 / 1976"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Eswatini: 1976 vs 2001"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Eswatini: 1976 / 2001"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Eswatini: 2001 / 1976"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Eswatini: 1976 vs 2006"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Eswatini: 1976 / 2006"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Eswatini: 2006 / 1976"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Eswatini: 1976 vs 2011"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Eswatini: 1976 / 2011"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Eswatini: 2011 / 1976"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Eswatini: 1981 vs 1986"
+  },
+  {
+   "value": 1.166667,
+   "what": "ratio Eswatini: 1981 / 1986"
+  },
+  {
+   "value": 0.857143,
+   "what": "ratio Eswatini: 1986 / 1981"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Eswatini: 1981 vs 1991"
+  },
+  {
+   "value": 0.7,
+   "what": "ratio Eswatini: 1981 / 1991"
+  },
+  {
+   "value": 1.428571,
+   "what": "ratio Eswatini: 1991 / 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Eswatini: 1981 vs 1996"
+  },
+  {
+   "value": 0.875,
+   "what": "ratio Eswatini: 1981 / 1996"
+  },
+  {
+   "value": 1.142857,
+   "what": "ratio Eswatini: 1996 / 1981"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Eswatini: 1981 vs 2001"
+  },
+  {
+   "value": 0.7,
+   "what": "ratio Eswatini: 1981 / 2001"
+  },
+  {
+   "value": 1.428571,
+   "what": "ratio Eswatini: 2001 / 1981"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Eswatini: 1981 vs 2006"
+  },
+  {
+   "value": 0.777778,
+   "what": "ratio Eswatini: 1981 / 2006"
+  },
+  {
+   "value": 1.285714,
+   "what": "ratio Eswatini: 2006 / 1981"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Eswatini: 1981 vs 2011"
+  },
+  {
+   "value": 0.777778,
+   "what": "ratio Eswatini: 1981 / 2011"
+  },
+  {
+   "value": 1.285714,
+   "what": "ratio Eswatini: 2011 / 1981"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Eswatini: 1986 vs 1991"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Eswatini: 1986 / 1991"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Eswatini: 1991 / 1986"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Eswatini: 1986 vs 1996"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Eswatini: 1986 / 1996"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Eswatini: 1996 / 1986"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Eswatini: 1986 vs 2001"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Eswatini: 1986 / 2001"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Eswatini: 2001 / 1986"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Eswatini: 1986 vs 2006"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Eswatini: 1986 / 2006"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Eswatini: 2006 / 1986"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Eswatini: 1986 vs 2011"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Eswatini: 1986 / 2011"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Eswatini: 2011 / 1986"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Eswatini: 1991 vs 1996"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Eswatini: 1991 / 1996"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Eswatini: 1996 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Eswatini: 1991 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Eswatini: 1991 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Eswatini: 2001 / 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Eswatini: 1991 vs 2006"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Eswatini: 1991 / 2006"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Eswatini: 2006 / 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Eswatini: 1991 vs 2011"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Eswatini: 1991 / 2011"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Eswatini: 2011 / 1991"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Eswatini: 1996 vs 2001"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Eswatini: 1996 / 2001"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Eswatini: 2001 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Eswatini: 1996 vs 2006"
+  },
+  {
+   "value": 0.888889,
+   "what": "ratio Eswatini: 1996 / 2006"
+  },
+  {
+   "value": 1.125,
+   "what": "ratio Eswatini: 2006 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Eswatini: 1996 vs 2011"
+  },
+  {
+   "value": 0.888889,
+   "what": "ratio Eswatini: 1996 / 2011"
+  },
+  {
+   "value": 1.125,
+   "what": "ratio Eswatini: 2011 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Eswatini: 2001 vs 2006"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Eswatini: 2001 / 2006"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Eswatini: 2006 / 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Eswatini: 2001 vs 2011"
+  },
+  {
+   "value": 1.111111,
+   "what": "ratio Eswatini: 2001 / 2011"
+  },
+  {
+   "value": 0.9,
+   "what": "ratio Eswatini: 2011 / 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Eswatini: 2006 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Eswatini: 2006 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Eswatini: 2011 / 2006"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Greece: 1976 vs 1981"
+  },
+  {
+   "value": 0.901961,
+   "what": "ratio Greece: 1976 / 1981"
+  },
+  {
+   "value": 1.108696,
+   "what": "ratio Greece: 1981 / 1976"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Greece: 1976 vs 1986"
+  },
+  {
+   "value": 0.807018,
+   "what": "ratio Greece: 1976 / 1986"
+  },
+  {
+   "value": 1.23913,
+   "what": "ratio Greece: 1986 / 1976"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Greece: 1976 vs 1991"
+  },
+  {
+   "value": 0.567901,
+   "what": "ratio Greece: 1976 / 1991"
+  },
+  {
+   "value": 1.76087,
+   "what": "ratio Greece: 1991 / 1976"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Greece: 1976 vs 1996"
+  },
+  {
+   "value": 0.547619,
+   "what": "ratio Greece: 1976 / 1996"
+  },
+  {
+   "value": 1.826087,
+   "what": "ratio Greece: 1996 / 1976"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Greece: 1976 vs 2001"
+  },
+  {
+   "value": 0.474227,
+   "what": "ratio Greece: 1976 / 2001"
+  },
+  {
+   "value": 2.108696,
+   "what": "ratio Greece: 2001 / 1976"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Greece: 1976 vs 2006"
+  },
+  {
+   "value": 0.45098,
+   "what": "ratio Greece: 1976 / 2006"
+  },
+  {
+   "value": 2.217391,
+   "what": "ratio Greece: 2006 / 1976"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Greece: 1976 vs 2011"
+  },
+  {
+   "value": 0.541176,
+   "what": "ratio Greece: 1976 / 2011"
+  },
+  {
+   "value": 1.847826,
+   "what": "ratio Greece: 2011 / 1976"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Greece: 1981 vs 1986"
+  },
+  {
+   "value": 0.894737,
+   "what": "ratio Greece: 1981 / 1986"
+  },
+  {
+   "value": 1.117647,
+   "what": "ratio Greece: 1986 / 1981"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Greece: 1981 vs 1991"
+  },
+  {
+   "value": 0.62963,
+   "what": "ratio Greece: 1981 / 1991"
+  },
+  {
+   "value": 1.588235,
+   "what": "ratio Greece: 1991 / 1981"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Greece: 1981 vs 1996"
+  },
+  {
+   "value": 0.607143,
+   "what": "ratio Greece: 1981 / 1996"
+  },
+  {
+   "value": 1.647059,
+   "what": "ratio Greece: 1996 / 1981"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Greece: 1981 vs 2001"
+  },
+  {
+   "value": 0.525773,
+   "what": "ratio Greece: 1981 / 2001"
+  },
+  {
+   "value": 1.901961,
+   "what": "ratio Greece: 2001 / 1981"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Greece: 1981 vs 2006"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Greece: 1981 / 2006"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Greece: 2006 / 1981"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Greece: 1981 vs 2011"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Greece: 1981 / 2011"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Greece: 2011 / 1981"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Greece: 1986 vs 1991"
+  },
+  {
+   "value": 0.703704,
+   "what": "ratio Greece: 1986 / 1991"
+  },
+  {
+   "value": 1.421053,
+   "what": "ratio Greece: 1991 / 1986"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Greece: 1986 vs 1996"
+  },
+  {
+   "value": 0.678571,
+   "what": "ratio Greece: 1986 / 1996"
+  },
+  {
+   "value": 1.473684,
+   "what": "ratio Greece: 1996 / 1986"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Greece: 1986 vs 2001"
+  },
+  {
+   "value": 0.587629,
+   "what": "ratio Greece: 1986 / 2001"
+  },
+  {
+   "value": 1.701754,
+   "what": "ratio Greece: 2001 / 1986"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Greece: 1986 vs 2006"
+  },
+  {
+   "value": 0.558824,
+   "what": "ratio Greece: 1986 / 2006"
+  },
+  {
+   "value": 1.789474,
+   "what": "ratio Greece: 2006 / 1986"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Greece: 1986 vs 2011"
+  },
+  {
+   "value": 0.670588,
+   "what": "ratio Greece: 1986 / 2011"
+  },
+  {
+   "value": 1.491228,
+   "what": "ratio Greece: 2011 / 1986"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Greece: 1991 vs 1996"
+  },
+  {
+   "value": 0.964286,
+   "what": "ratio Greece: 1991 / 1996"
+  },
+  {
+   "value": 1.037037,
+   "what": "ratio Greece: 1996 / 1991"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Greece: 1991 vs 2001"
+  },
+  {
+   "value": 0.835052,
+   "what": "ratio Greece: 1991 / 2001"
+  },
+  {
+   "value": 1.197531,
+   "what": "ratio Greece: 2001 / 1991"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Greece: 1991 vs 2006"
+  },
+  {
+   "value": 0.794118,
+   "what": "ratio Greece: 1991 / 2006"
+  },
+  {
+   "value": 1.259259,
+   "what": "ratio Greece: 2006 / 1991"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Greece: 1991 vs 2011"
+  },
+  {
+   "value": 0.952941,
+   "what": "ratio Greece: 1991 / 2011"
+  },
+  {
+   "value": 1.049383,
+   "what": "ratio Greece: 2011 / 1991"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Greece: 1996 vs 2001"
+  },
+  {
+   "value": 0.865979,
+   "what": "ratio Greece: 1996 / 2001"
+  },
+  {
+   "value": 1.154762,
+   "what": "ratio Greece: 2001 / 1996"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Greece: 1996 vs 2006"
+  },
+  {
+   "value": 0.823529,
+   "what": "ratio Greece: 1996 / 2006"
+  },
+  {
+   "value": 1.214286,
+   "what": "ratio Greece: 2006 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Greece: 1996 vs 2011"
+  },
+  {
+   "value": 0.988235,
+   "what": "ratio Greece: 1996 / 2011"
+  },
+  {
+   "value": 1.011905,
+   "what": "ratio Greece: 2011 / 1996"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Greece: 2001 vs 2006"
+  },
+  {
+   "value": 0.95098,
+   "what": "ratio Greece: 2001 / 2006"
+  },
+  {
+   "value": 1.051546,
+   "what": "ratio Greece: 2006 / 2001"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Greece: 2001 vs 2011"
+  },
+  {
+   "value": 1.141176,
+   "what": "ratio Greece: 2001 / 2011"
+  },
+  {
+   "value": 0.876289,
+   "what": "ratio Greece: 2011 / 2001"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Greece: 2006 vs 2011"
+  },
+  {
+   "value": 1.2,
+   "what": "ratio Greece: 2006 / 2011"
+  },
+  {
+   "value": 0.833333,
+   "what": "ratio Greece: 2011 / 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1976 vs 1981"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1976 / 1981"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1981 / 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1976 vs 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1976 / 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1986 / 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1976 vs 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1976 / 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1991 / 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1976 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1976 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1996 / 1976"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Niger: 1976 vs 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Niger: 2001 / 1976"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Niger: 1976 vs 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Niger: 2006 / 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1976 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1976 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 2011 / 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1981 vs 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1981 / 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1986 / 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1981 vs 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1981 / 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1991 / 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1981 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1981 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1996 / 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Niger: 1981 vs 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Niger: 2001 / 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Niger: 1981 vs 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Niger: 2006 / 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1981 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1981 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 2011 / 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1986 vs 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1986 / 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1991 / 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1986 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1986 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1996 / 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Niger: 1986 vs 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Niger: 2001 / 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Niger: 1986 vs 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Niger: 2006 / 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1986 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1986 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 2011 / 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1991 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1991 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1996 / 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Niger: 1991 vs 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Niger: 2001 / 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Niger: 1991 vs 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Niger: 2006 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1991 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1991 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 2011 / 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Niger: 1996 vs 2001"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Niger: 2001 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Niger: 1996 vs 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Niger: 2006 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 1996 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 1996 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Niger: 2011 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Niger: 2001 vs 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Niger: 2001 vs 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Niger: 2001 / 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Niger: 2006 vs 2011"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Niger: 2006 / 2011"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Tanzania: 1976 vs 1981"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Tanzania: 1976 / 1981"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Tanzania: 1981 / 1976"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Tanzania: 1976 vs 1986"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Tanzania: 1976 / 1986"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Tanzania: 1986 / 1976"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Tanzania: 1976 vs 1991"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Tanzania: 1976 / 1991"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Tanzania: 1991 / 1976"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Tanzania: 1976 vs 1996"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Tanzania: 1976 / 1996"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Tanzania: 1996 / 1976"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Tanzania: 1976 vs 2001"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Tanzania: 1976 / 2001"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Tanzania: 2001 / 1976"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Tanzania: 1976 vs 2006"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Tanzania: 1976 / 2006"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Tanzania: 2006 / 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1976 vs 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1976 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 2011 / 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1981 vs 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1981 / 1986"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1986 / 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1981 vs 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1981 / 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1991 / 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1981 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1981 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1996 / 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1981 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1981 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 2001 / 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1981 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1981 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 2006 / 1981"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Tanzania: 1981 vs 2011"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Tanzania: 1981 / 2011"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Tanzania: 2011 / 1981"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1986 vs 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1986 / 1991"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1991 / 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1986 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1986 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1996 / 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1986 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1986 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 2001 / 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1986 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1986 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 2006 / 1986"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Tanzania: 1986 vs 2011"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Tanzania: 1986 / 2011"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Tanzania: 2011 / 1986"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1991 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1991 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1996 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1991 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1991 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 2001 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1991 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1991 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 2006 / 1991"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Tanzania: 1991 vs 2011"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Tanzania: 1991 / 2011"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Tanzania: 2011 / 1991"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1996 vs 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1996 / 2001"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 2001 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 1996 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 1996 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 2006 / 1996"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Tanzania: 1996 vs 2011"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Tanzania: 1996 / 2011"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Tanzania: 2011 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Tanzania: 2001 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 2001 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Tanzania: 2006 / 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Tanzania: 2001 vs 2011"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Tanzania: 2001 / 2011"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Tanzania: 2011 / 2001"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Tanzania: 2006 vs 2011"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Tanzania: 2006 / 2011"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Tanzania: 2011 / 2006"
+  },
+  {
+   "value": 4.0,
+   "what": "difference at 1976: Eswatini vs Greece"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 1976: Eswatini vs Niger"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at 1976: Eswatini vs Tanzania"
+  },
+  {
+   "value": 4.5,
+   "what": "difference at 1976: Greece vs Niger"
+  },
+  {
+   "value": 4.4,
+   "what": "difference at 1976: Greece vs Tanzania"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 1976: Niger vs Tanzania"
+  },
+  {
+   "value": 4.4,
+   "what": "difference at 1981: Eswatini vs Greece"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 1981: Eswatini vs Niger"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 1981: Eswatini vs Tanzania"
+  },
+  {
+   "value": 5.0,
+   "what": "difference at 1981: Greece vs Niger"
+  },
+  {
+   "value": 5.0,
+   "what": "difference at 1981: Greece vs Tanzania"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1981: Niger vs Tanzania"
+  },
+  {
+   "value": 5.1,
+   "what": "difference at 1986: Eswatini vs Greece"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 1986: Eswatini vs Niger"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 1986: Eswatini vs Tanzania"
+  },
+  {
+   "value": 5.6,
+   "what": "difference at 1986: Greece vs Niger"
+  },
+  {
+   "value": 5.6,
+   "what": "difference at 1986: Greece vs Tanzania"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1986: Niger vs Tanzania"
+  },
+  {
+   "value": 7.1,
+   "what": "difference at 1991: Eswatini vs Greece"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 1991: Eswatini vs Niger"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 1991: Eswatini vs Tanzania"
+  },
+  {
+   "value": 8.0,
+   "what": "difference at 1991: Greece vs Niger"
+  },
+  {
+   "value": 8.0,
+   "what": "difference at 1991: Greece vs Tanzania"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1991: Niger vs Tanzania"
+  },
+  {
+   "value": 7.6,
+   "what": "difference at 1996: Eswatini vs Greece"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 1996: Eswatini vs Niger"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 1996: Eswatini vs Tanzania"
+  },
+  {
+   "value": 8.3,
+   "what": "difference at 1996: Greece vs Niger"
+  },
+  {
+   "value": 8.3,
+   "what": "difference at 1996: Greece vs Tanzania"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1996: Niger vs Tanzania"
+  },
+  {
+   "value": 8.7,
+   "what": "difference at 2001: Eswatini vs Greece"
+  },
+  {
+   "value": 1.0,
+   "what": "difference at 2001: Eswatini vs Niger"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 2001: Eswatini vs Tanzania"
+  },
+  {
+   "value": 9.7,
+   "what": "difference at 2001: Greece vs Niger"
+  },
+  {
+   "value": 9.6,
+   "what": "difference at 2001: Greece vs Tanzania"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2001: Niger vs Tanzania"
+  },
+  {
+   "value": 9.3,
+   "what": "difference at 2006: Eswatini vs Greece"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 2006: Eswatini vs Niger"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at 2006: Eswatini vs Tanzania"
+  },
+  {
+   "value": 10.2,
+   "what": "difference at 2006: Greece vs Niger"
+  },
+  {
+   "value": 10.1,
+   "what": "difference at 2006: Greece vs Tanzania"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2006: Niger vs Tanzania"
+  },
+  {
+   "value": 7.6,
+   "what": "difference at 2011: Eswatini vs Greece"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at 2011: Eswatini vs Niger"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 2011: Eswatini vs Tanzania"
+  },
+  {
+   "value": 8.4,
+   "what": "difference at 2011: Greece vs Niger"
+  },
+  {
+   "value": 8.3,
+   "what": "difference at 2011: Greece vs Tanzania"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at 2011: Niger vs Tanzania"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1976",
+   "1981",
+   "1986",
+   "1991",
+   "1996",
+   "2001",
+   "2006",
+   "2011"
+  ],
+  "series": [
+   "Eswatini",
+   "Greece",
+   "Niger",
+   "Tanzania"
+  ]
+ }
+}

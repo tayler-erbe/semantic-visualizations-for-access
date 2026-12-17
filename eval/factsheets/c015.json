@@ -1,0 +1,1070 @@
+{
+ "id": "c015",
+ "type": "stacked_bar",
+ "complexity": "5+",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from coal, gas, hydro, wind, oil and bioenergy, 2023",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Albania",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Albania",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Albania",
+   "series": "Hydro",
+   "value": 96.7
+  },
+  {
+   "x": "Albania",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "Albania",
+   "series": "Oil",
+   "value": 0.0
+  },
+  {
+   "x": "Albania",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Austria",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Austria",
+   "series": "Gas",
+   "value": 10.6
+  },
+  {
+   "x": "Austria",
+   "series": "Hydro",
+   "value": 57.3
+  },
+  {
+   "x": "Austria",
+   "series": "Wind",
+   "value": 11.3
+  },
+  {
+   "x": "Austria",
+   "series": "Oil",
+   "value": 4.7
+  },
+  {
+   "x": "Austria",
+   "series": "Bioenergy",
+   "value": 6.4
+  },
+  {
+   "x": "Lithuania",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Lithuania",
+   "series": "Gas",
+   "value": 10.9
+  },
+  {
+   "x": "Lithuania",
+   "series": "Hydro",
+   "value": 8.5
+  },
+  {
+   "x": "Lithuania",
+   "series": "Wind",
+   "value": 47.9
+  },
+  {
+   "x": "Lithuania",
+   "series": "Oil",
+   "value": 5.3
+  },
+  {
+   "x": "Lithuania",
+   "series": "Bioenergy",
+   "value": 14.3
+  },
+  {
+   "x": "South Korea",
+   "series": "Coal",
+   "value": 32.6
+  },
+  {
+   "x": "South Korea",
+   "series": "Gas",
+   "value": 27.5
+  },
+  {
+   "x": "South Korea",
+   "series": "Hydro",
+   "value": 0.6
+  },
+  {
+   "x": "South Korea",
+   "series": "Wind",
+   "value": 0.5
+  },
+  {
+   "x": "South Korea",
+   "series": "Oil",
+   "value": 1.1
+  },
+  {
+   "x": "South Korea",
+   "series": "Bioenergy",
+   "value": 3.0
+  }
+ ],
+ "series": {
+  "Coal": {
+   "max": {
+    "at": "South Korea",
+    "value": 32.6
+   },
+   "min": {
+    "at": "Albania",
+    "value": 0.0
+   },
+   "mean": 8.15
+  },
+  "Gas": {
+   "max": {
+    "at": "South Korea",
+    "value": 27.5
+   },
+   "min": {
+    "at": "Albania",
+    "value": 0.0
+   },
+   "mean": 12.25
+  },
+  "Hydro": {
+   "max": {
+    "at": "Albania",
+    "value": 96.7
+   },
+   "min": {
+    "at": "South Korea",
+    "value": 0.6
+   },
+   "mean": 40.775
+  },
+  "Wind": {
+   "max": {
+    "at": "Lithuania",
+    "value": 47.9
+   },
+   "min": {
+    "at": "Albania",
+    "value": 0.0
+   },
+   "mean": 14.925
+  },
+  "Oil": {
+   "max": {
+    "at": "Lithuania",
+    "value": 5.3
+   },
+   "min": {
+    "at": "Albania",
+    "value": 0.0
+   },
+   "mean": 2.775
+  },
+  "Bioenergy": {
+   "max": {
+    "at": "Lithuania",
+    "value": 14.3
+   },
+   "min": {
+    "at": "Albania",
+    "value": 0.0
+   },
+   "mean": 5.925000000000001
+  }
+ },
+ "categories": {
+  "Albania": {
+   "max": {
+    "series": "Hydro",
+    "value": 96.7
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 96.7
+  },
+  "Austria": {
+   "max": {
+    "series": "Hydro",
+    "value": 57.3
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 90.3
+  },
+  "Lithuania": {
+   "max": {
+    "series": "Wind",
+    "value": 47.9
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 86.9
+  },
+  "South Korea": {
+   "max": {
+    "series": "Coal",
+    "value": 32.6
+   },
+   "min": {
+    "series": "Wind",
+    "value": 0.5
+   },
+   "total": 65.3
+  }
+ },
+ "ranks": {
+  "Coal": [
+   "South Korea",
+   "Albania",
+   "Austria",
+   "Lithuania"
+  ],
+  "Gas": [
+   "South Korea",
+   "Lithuania",
+   "Austria",
+   "Albania"
+  ],
+  "Hydro": [
+   "Albania",
+   "Austria",
+   "Lithuania",
+   "South Korea"
+  ],
+  "Wind": [
+   "Lithuania",
+   "Austria",
+   "South Korea",
+   "Albania"
+  ],
+  "Oil": [
+   "Lithuania",
+   "Austria",
+   "South Korea",
+   "Albania"
+  ],
+  "Bioenergy": [
+   "Lithuania",
+   "Austria",
+   "South Korea",
+   "Albania"
+  ],
+  "_total": [
+   "Albania",
+   "Austria",
+   "Lithuania",
+   "South Korea"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Albania",
+   "series": "Hydro",
+   "value": 96.7
+  },
+  "min": {
+   "x": "Albania",
+   "series": "Coal",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.0,
+   "what": "value Coal at Albania"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at Albania"
+  },
+  {
+   "value": 96.7,
+   "what": "value Hydro at Albania"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at Albania"
+  },
+  {
+   "value": 0.0,
+   "what": "value Oil at Albania"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Albania"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Austria"
+  },
+  {
+   "value": 10.6,
+   "what": "value Gas at Austria"
+  },
+  {
+   "value": 57.3,
+   "what": "value Hydro at Austria"
+  },
+  {
+   "value": 11.3,
+   "what": "value Wind at Austria"
+  },
+  {
+   "value": 4.7,
+   "what": "value Oil at Austria"
+  },
+  {
+   "value": 6.4,
+   "what": "value Bioenergy at Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Lithuania"
+  },
+  {
+   "value": 10.9,
+   "what": "value Gas at Lithuania"
+  },
+  {
+   "value": 8.5,
+   "what": "value Hydro at Lithuania"
+  },
+  {
+   "value": 47.9,
+   "what": "value Wind at Lithuania"
+  },
+  {
+   "value": 5.3,
+   "what": "value Oil at Lithuania"
+  },
+  {
+   "value": 14.3,
+   "what": "value Bioenergy at Lithuania"
+  },
+  {
+   "value": 32.6,
+   "what": "value Coal at South Korea"
+  },
+  {
+   "value": 27.5,
+   "what": "value Gas at South Korea"
+  },
+  {
+   "value": 0.6,
+   "what": "value Hydro at South Korea"
+  },
+  {
+   "value": 0.5,
+   "what": "value Wind at South Korea"
+  },
+  {
+   "value": 1.1,
+   "what": "value Oil at South Korea"
+  },
+  {
+   "value": 3.0,
+   "what": "value Bioenergy at South Korea"
+  },
+  {
+   "value": 8.15,
+   "what": "mean Coal"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Albania vs Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Albania vs Lithuania"
+  },
+  {
+   "value": 32.6,
+   "what": "difference Coal: Albania vs South Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Albania / South Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Austria vs Lithuania"
+  },
+  {
+   "value": 32.6,
+   "what": "difference Coal: Austria vs South Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Austria / South Korea"
+  },
+  {
+   "value": 32.6,
+   "what": "difference Coal: Lithuania vs South Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Lithuania / South Korea"
+  },
+  {
+   "value": 12.25,
+   "what": "mean Gas"
+  },
+  {
+   "value": 10.6,
+   "what": "difference Gas: Albania vs Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Albania / Austria"
+  },
+  {
+   "value": 10.9,
+   "what": "difference Gas: Albania vs Lithuania"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Albania / Lithuania"
+  },
+  {
+   "value": 27.5,
+   "what": "difference Gas: Albania vs South Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Albania / South Korea"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Gas: Austria vs Lithuania"
+  },
+  {
+   "value": 0.972477,
+   "what": "ratio Gas: Austria / Lithuania"
+  },
+  {
+   "value": 1.028302,
+   "what": "ratio Gas: Lithuania / Austria"
+  },
+  {
+   "value": 16.9,
+   "what": "difference Gas: Austria vs South Korea"
+  },
+  {
+   "value": 0.385455,
+   "what": "ratio Gas: Austria / South Korea"
+  },
+  {
+   "value": 2.59434,
+   "what": "ratio Gas: South Korea / Austria"
+  },
+  {
+   "value": 16.6,
+   "what": "difference Gas: Lithuania vs South Korea"
+  },
+  {
+   "value": 0.396364,
+   "what": "ratio Gas: Lithuania / South Korea"
+  },
+  {
+   "value": 2.522936,
+   "what": "ratio Gas: South Korea / Lithuania"
+  },
+  {
+   "value": 40.775,
+   "what": "mean Hydro"
+  },
+  {
+   "value": 39.4,
+   "what": "difference Hydro: Albania vs Austria"
+  },
+  {
+   "value": 1.687609,
+   "what": "ratio Hydro: Albania / Austria"
+  },
+  {
+   "value": 0.592554,
+   "what": "ratio Hydro: Austria / Albania"
+  },
+  {
+   "value": 88.2,
+   "what": "difference Hydro: Albania vs Lithuania"
+  },
+  {
+   "value": 11.376471,
+   "what": "ratio Hydro: Albania / Lithuania"
+  },
+  {
+   "value": 0.087901,
+   "what": "ratio Hydro: Lithuania / Albania"
+  },
+  {
+   "value": 96.1,
+   "what": "difference Hydro: Albania vs South Korea"
+  },
+  {
+   "value": 161.166667,
+   "what": "ratio Hydro: Albania / South Korea"
+  },
+  {
+   "value": 0.006205,
+   "what": "ratio Hydro: South Korea / Albania"
+  },
+  {
+   "value": 48.8,
+   "what": "difference Hydro: Austria vs Lithuania"
+  },
+  {
+   "value": 6.741176,
+   "what": "ratio Hydro: Austria / Lithuania"
+  },
+  {
+   "value": 0.148342,
+   "what": "ratio Hydro: Lithuania / Austria"
+  },
+  {
+   "value": 56.7,
+   "what": "difference Hydro: Austria vs South Korea"
+  },
+  {
+   "value": 95.5,
+   "what": "ratio Hydro: Austria / South Korea"
+  },
+  {
+   "value": 0.010471,
+   "what": "ratio Hydro: South Korea / Austria"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Hydro: Lithuania vs South Korea"
+  },
+  {
+   "value": 14.166667,
+   "what": "ratio Hydro: Lithuania / South Korea"
+  },
+  {
+   "value": 0.070588,
+   "what": "ratio Hydro: South Korea / Lithuania"
+  },
+  {
+   "value": 14.925,
+   "what": "mean Wind"
+  },
+  {
+   "value": 11.3,
+   "what": "difference Wind: Albania vs Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Albania / Austria"
+  },
+  {
+   "value": 47.9,
+   "what": "difference Wind: Albania vs Lithuania"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Albania / Lithuania"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Wind: Albania vs South Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Albania / South Korea"
+  },
+  {
+   "value": 36.6,
+   "what": "difference Wind: Austria vs Lithuania"
+  },
+  {
+   "value": 0.235908,
+   "what": "ratio Wind: Austria / Lithuania"
+  },
+  {
+   "value": 4.238938,
+   "what": "ratio Wind: Lithuania / Austria"
+  },
+  {
+   "value": 10.8,
+   "what": "difference Wind: Austria vs South Korea"
+  },
+  {
+   "value": 22.6,
+   "what": "ratio Wind: Austria / South Korea"
+  },
+  {
+   "value": 0.044248,
+   "what": "ratio Wind: South Korea / Austria"
+  },
+  {
+   "value": 47.4,
+   "what": "difference Wind: Lithuania vs South Korea"
+  },
+  {
+   "value": 95.8,
+   "what": "ratio Wind: Lithuania / South Korea"
+  },
+  {
+   "value": 0.010438,
+   "what": "ratio Wind: South Korea / Lithuania"
+  },
+  {
+   "value": 2.775,
+   "what": "mean Oil"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Oil: Albania vs Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Albania / Austria"
+  },
+  {
+   "value": 5.3,
+   "what": "difference Oil: Albania vs Lithuania"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Albania / Lithuania"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Oil: Albania vs South Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Albania / South Korea"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Oil: Austria vs Lithuania"
+  },
+  {
+   "value": 0.886792,
+   "what": "ratio Oil: Austria / Lithuania"
+  },
+  {
+   "value": 1.12766,
+   "what": "ratio Oil: Lithuania / Austria"
+  },
+  {
+   "value": 3.6,
+   "what": "difference Oil: Austria vs South Korea"
+  },
+  {
+   "value": 4.272727,
+   "what": "ratio Oil: Austria / South Korea"
+  },
+  {
+   "value": 0.234043,
+   "what": "ratio Oil: South Korea / Austria"
+  },
+  {
+   "value": 4.2,
+   "what": "difference Oil: Lithuania vs South Korea"
+  },
+  {
+   "value": 4.818182,
+   "what": "ratio Oil: Lithuania / South Korea"
+  },
+  {
+   "value": 0.207547,
+   "what": "ratio Oil: South Korea / Lithuania"
+  },
+  {
+   "value": 5.925,
+   "what": "mean Bioenergy"
+  },
+  {
+   "value": 6.4,
+   "what": "difference Bioenergy: Albania vs Austria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Albania / Austria"
+  },
+  {
+   "value": 14.3,
+   "what": "difference Bioenergy: Albania vs Lithuania"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Albania / Lithuania"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Bioenergy: Albania vs South Korea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Albania / South Korea"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Bioenergy: Austria vs Lithuania"
+  },
+  {
+   "value": 0.447552,
+   "what": "ratio Bioenergy: Austria / Lithuania"
+  },
+  {
+   "value": 2.234375,
+   "what": "ratio Bioenergy: Lithuania / Austria"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Bioenergy: Austria vs South Korea"
+  },
+  {
+   "value": 2.133333,
+   "what": "ratio Bioenergy: Austria / South Korea"
+  },
+  {
+   "value": 0.46875,
+   "what": "ratio Bioenergy: South Korea / Austria"
+  },
+  {
+   "value": 11.3,
+   "what": "difference Bioenergy: Lithuania vs South Korea"
+  },
+  {
+   "value": 4.766667,
+   "what": "ratio Bioenergy: Lithuania / South Korea"
+  },
+  {
+   "value": 0.20979,
+   "what": "ratio Bioenergy: South Korea / Lithuania"
+  },
+  {
+   "value": 96.7,
+   "what": "total at Albania"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Albania: Coal vs Gas"
+  },
+  {
+   "value": 96.7,
+   "what": "difference at Albania: Coal vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Albania: Coal vs Wind"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Albania: Coal vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Albania: Coal vs Bioenergy"
+  },
+  {
+   "value": 96.7,
+   "what": "difference at Albania: Gas vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Albania: Gas vs Wind"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Albania: Gas vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Albania: Gas vs Bioenergy"
+  },
+  {
+   "value": 96.7,
+   "what": "difference at Albania: Hydro vs Wind"
+  },
+  {
+   "value": 96.7,
+   "what": "difference at Albania: Hydro vs Oil"
+  },
+  {
+   "value": 96.7,
+   "what": "difference at Albania: Hydro vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Albania: Wind vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Albania: Wind vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Albania: Oil vs Bioenergy"
+  },
+  {
+   "value": 90.3,
+   "what": "total at Austria"
+  },
+  {
+   "value": 10.6,
+   "what": "difference at Austria: Coal vs Gas"
+  },
+  {
+   "value": 57.3,
+   "what": "difference at Austria: Coal vs Hydro"
+  },
+  {
+   "value": 11.3,
+   "what": "difference at Austria: Coal vs Wind"
+  },
+  {
+   "value": 4.7,
+   "what": "difference at Austria: Coal vs Oil"
+  },
+  {
+   "value": 6.4,
+   "what": "difference at Austria: Coal vs Bioenergy"
+  },
+  {
+   "value": 46.7,
+   "what": "difference at Austria: Gas vs Hydro"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at Austria: Gas vs Wind"
+  },
+  {
+   "value": 5.9,
+   "what": "difference at Austria: Gas vs Oil"
+  },
+  {
+   "value": 4.2,
+   "what": "difference at Austria: Gas vs Bioenergy"
+  },
+  {
+   "value": 46.0,
+   "what": "difference at Austria: Hydro vs Wind"
+  },
+  {
+   "value": 52.6,
+   "what": "difference at Austria: Hydro vs Oil"
+  },
+  {
+   "value": 50.9,
+   "what": "difference at Austria: Hydro vs Bioenergy"
+  },
+  {
+   "value": 6.6,
+   "what": "difference at Austria: Wind vs Oil"
+  },
+  {
+   "value": 4.9,
+   "what": "difference at Austria: Wind vs Bioenergy"
+  },
+  {
+   "value": 1.7,
+   "what": "difference at Austria: Oil vs Bioenergy"
+  },
+  {
+   "value": 86.9,
+   "what": "total at Lithuania"
+  },
+  {
+   "value": 10.9,
+   "what": "difference at Lithuania: Coal vs Gas"
+  },
+  {
+   "value": 8.5,
+   "what": "difference at Lithuania: Coal vs Hydro"
+  },
+  {
+   "value": 47.9,
+   "what": "difference at Lithuania: Coal vs Wind"
+  },
+  {
+   "value": 5.3,
+   "what": "difference at Lithuania: Coal vs Oil"
+  },
+  {
+   "value": 14.3,
+   "what": "difference at Lithuania: Coal vs Bioenergy"
+  },
+  {
+   "value": 2.4,
+   "what": "difference at Lithuania: Gas vs Hydro"
+  },
+  {
+   "value": 37.0,
+   "what": "difference at Lithuania: Gas vs Wind"
+  },
+  {
+   "value": 5.6,
+   "what": "difference at Lithuania: Gas vs Oil"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at Lithuania: Gas vs Bioenergy"
+  },
+  {
+   "value": 39.4,
+   "what": "difference at Lithuania: Hydro vs Wind"
+  },
+  {
+   "value": 3.2,
+   "what": "difference at Lithuania: Hydro vs Oil"
+  },
+  {
+   "value": 5.8,
+   "what": "difference at Lithuania: Hydro vs Bioenergy"
+  },
+  {
+   "value": 42.6,
+   "what": "difference at Lithuania: Wind vs Oil"
+  },
+  {
+   "value": 33.6,
+   "what": "difference at Lithuania: Wind vs Bioenergy"
+  },
+  {
+   "value": 9.0,
+   "what": "difference at Lithuania: Oil vs Bioenergy"
+  },
+  {
+   "value": 65.3,
+   "what": "total at South Korea"
+  },
+  {
+   "value": 5.1,
+   "what": "difference at South Korea: Coal vs Gas"
+  },
+  {
+   "value": 32.0,
+   "what": "difference at South Korea: Coal vs Hydro"
+  },
+  {
+   "value": 32.1,
+   "what": "difference at South Korea: Coal vs Wind"
+  },
+  {
+   "value": 31.5,
+   "what": "difference at South Korea: Coal vs Oil"
+  },
+  {
+   "value": 29.6,
+   "what": "difference at South Korea: Coal vs Bioenergy"
+  },
+  {
+   "value": 26.9,
+   "what": "difference at South Korea: Gas vs Hydro"
+  },
+  {
+   "value": 27.0,
+   "what": "difference at South Korea: Gas vs Wind"
+  },
+  {
+   "value": 26.4,
+   "what": "difference at South Korea: Gas vs Oil"
+  },
+  {
+   "value": 24.5,
+   "what": "difference at South Korea: Gas vs Bioenergy"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at South Korea: Hydro vs Wind"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at South Korea: Hydro vs Oil"
+  },
+  {
+   "value": 2.4,
+   "what": "difference at South Korea: Hydro vs Bioenergy"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at South Korea: Wind vs Oil"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at South Korea: Wind vs Bioenergy"
+  },
+  {
+   "value": 1.9,
+   "what": "difference at South Korea: Oil vs Bioenergy"
+  },
+  {
+   "value": 6.4,
+   "what": "difference in total: Albania vs Austria"
+  },
+  {
+   "value": 9.8,
+   "what": "difference in total: Albania vs Lithuania"
+  },
+  {
+   "value": 31.4,
+   "what": "difference in total: Albania vs South Korea"
+  },
+  {
+   "value": 3.4,
+   "what": "difference in total: Austria vs Lithuania"
+  },
+  {
+   "value": 25.0,
+   "what": "difference in total: Austria vs South Korea"
+  },
+  {
+   "value": 21.6,
+   "what": "difference in total: Lithuania vs South Korea"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Albania",
+   "Austria",
+   "Lithuania",
+   "South Korea"
+  ],
+  "series": [
+   "Coal",
+   "Gas",
+   "Hydro",
+   "Wind",
+   "Oil",
+   "Bioenergy"
+  ]
+ }
+}

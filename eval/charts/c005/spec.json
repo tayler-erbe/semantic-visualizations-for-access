@@ -1,0 +1,16 @@
+{
+  "type": "line",
+  "complexity": "2-4",
+  "dataset": "child-mortality",
+  "title": "Child mortality, 4 countries, 1999-2011",
+  "x_label": "Year",
+  "y_label": "Child mortality (deaths per 100 births)",
+  "unit": "deaths per 100 births",
+  "decimals": 1,
+  "x_is_year": true,
+  "id": "c005",
+  "source": "Our World in Data, grapher/child-mortality; Gapminder (2015); UN Inter-agency Group for Child Mortality Estimation (2025) - processed by Our World in Data",
+  "source_url": "https://ourworldindata.org/grapher/child-mortality",
+  "license": "CC BY 4.0 (Our World in Data)",
+  "retrieved": "2026-12-16"
+}

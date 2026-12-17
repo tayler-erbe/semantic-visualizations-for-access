@@ -1,0 +1,1414 @@
+{
+ "id": "c036",
+ "type": "stacked_bar",
+ "complexity": "5+",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from coal, gas, hydro, oil and bioenergy, 2010",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Bahamas",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Bahamas",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Bahamas",
+   "series": "Hydro",
+   "value": 0.0
+  },
+  {
+   "x": "Bahamas",
+   "series": "Oil",
+   "value": 100.0
+  },
+  {
+   "x": "Bahamas",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Chad",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Chad",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Chad",
+   "series": "Hydro",
+   "value": 0.0
+  },
+  {
+   "x": "Chad",
+   "series": "Oil",
+   "value": 100.0
+  },
+  {
+   "x": "Chad",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Cote d'Ivoire",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Cote d'Ivoire",
+   "series": "Gas",
+   "value": 70.4
+  },
+  {
+   "x": "Cote d'Ivoire",
+   "series": "Hydro",
+   "value": 26.9
+  },
+  {
+   "x": "Cote d'Ivoire",
+   "series": "Oil",
+   "value": 1.5
+  },
+  {
+   "x": "Cote d'Ivoire",
+   "series": "Bioenergy",
+   "value": 1.2
+  },
+  {
+   "x": "Egypt",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Egypt",
+   "series": "Gas",
+   "value": 76.2
+  },
+  {
+   "x": "Egypt",
+   "series": "Hydro",
+   "value": 9.0
+  },
+  {
+   "x": "Egypt",
+   "series": "Oil",
+   "value": 13.8
+  },
+  {
+   "x": "Egypt",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Liberia",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Liberia",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Liberia",
+   "series": "Hydro",
+   "value": 0.0
+  },
+  {
+   "x": "Liberia",
+   "series": "Oil",
+   "value": 100.0
+  },
+  {
+   "x": "Liberia",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Uzbekistan",
+   "series": "Coal",
+   "value": 4.1
+  },
+  {
+   "x": "Uzbekistan",
+   "series": "Gas",
+   "value": 78.7
+  },
+  {
+   "x": "Uzbekistan",
+   "series": "Hydro",
+   "value": 15.8
+  },
+  {
+   "x": "Uzbekistan",
+   "series": "Oil",
+   "value": 1.5
+  },
+  {
+   "x": "Uzbekistan",
+   "series": "Bioenergy",
+   "value": 0.0
+  }
+ ],
+ "series": {
+  "Coal": {
+   "max": {
+    "at": "Uzbekistan",
+    "value": 4.1
+   },
+   "min": {
+    "at": "Bahamas",
+    "value": 0.0
+   },
+   "mean": 0.6833333333333332
+  },
+  "Gas": {
+   "max": {
+    "at": "Uzbekistan",
+    "value": 78.7
+   },
+   "min": {
+    "at": "Bahamas",
+    "value": 0.0
+   },
+   "mean": 37.550000000000004
+  },
+  "Hydro": {
+   "max": {
+    "at": "Cote d'Ivoire",
+    "value": 26.9
+   },
+   "min": {
+    "at": "Bahamas",
+    "value": 0.0
+   },
+   "mean": 8.616666666666667
+  },
+  "Oil": {
+   "max": {
+    "at": "Bahamas",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Cote d'Ivoire",
+    "value": 1.5
+   },
+   "mean": 52.800000000000004
+  },
+  "Bioenergy": {
+   "max": {
+    "at": "Cote d'Ivoire",
+    "value": 1.2
+   },
+   "min": {
+    "at": "Bahamas",
+    "value": 0.0
+   },
+   "mean": 0.19999999999999998
+  }
+ },
+ "categories": {
+  "Bahamas": {
+   "max": {
+    "series": "Oil",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Chad": {
+   "max": {
+    "series": "Oil",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Cote d'Ivoire": {
+   "max": {
+    "series": "Gas",
+    "value": 70.4
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Egypt": {
+   "max": {
+    "series": "Gas",
+    "value": 76.2
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 99.0
+  },
+  "Liberia": {
+   "max": {
+    "series": "Oil",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Uzbekistan": {
+   "max": {
+    "series": "Gas",
+    "value": 78.7
+   },
+   "min": {
+    "series": "Bioenergy",
+    "value": 0.0
+   },
+   "total": 100.10000000000001
+  }
+ },
+ "ranks": {
+  "Coal": [
+   "Uzbekistan",
+   "Bahamas",
+   "Chad",
+   "Cote d'Ivoire",
+   "Egypt",
+   "Liberia"
+  ],
+  "Gas": [
+   "Uzbekistan",
+   "Egypt",
+   "Cote d'Ivoire",
+   "Bahamas",
+   "Chad",
+   "Liberia"
+  ],
+  "Hydro": [
+   "Cote d'Ivoire",
+   "Uzbekistan",
+   "Egypt",
+   "Bahamas",
+   "Chad",
+   "Liberia"
+  ],
+  "Oil": [
+   "Bahamas",
+   "Chad",
+   "Liberia",
+   "Egypt",
+   "Cote d'Ivoire",
+   "Uzbekistan"
+  ],
+  "Bioenergy": [
+   "Cote d'Ivoire",
+   "Bahamas",
+   "Chad",
+   "Egypt",
+   "Liberia",
+   "Uzbekistan"
+  ],
+  "_total": [
+   "Uzbekistan",
+   "Bahamas",
+   "Chad",
+   "Cote d'Ivoire",
+   "Liberia",
+   "Egypt"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Liberia",
+   "series": "Oil",
+   "value": 100.0
+  },
+  "min": {
+   "x": "Bahamas",
+   "series": "Coal",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.0,
+   "what": "value Coal at Bahamas"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at Bahamas"
+  },
+  {
+   "value": 0.0,
+   "what": "value Hydro at Bahamas"
+  },
+  {
+   "value": 100.0,
+   "what": "value Oil at Bahamas"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Bahamas"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Chad"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at Chad"
+  },
+  {
+   "value": 0.0,
+   "what": "value Hydro at Chad"
+  },
+  {
+   "value": 100.0,
+   "what": "value Oil at Chad"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Chad"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Cote d'Ivoire"
+  },
+  {
+   "value": 70.4,
+   "what": "value Gas at Cote d'Ivoire"
+  },
+  {
+   "value": 26.9,
+   "what": "value Hydro at Cote d'Ivoire"
+  },
+  {
+   "value": 1.5,
+   "what": "value Oil at Cote d'Ivoire"
+  },
+  {
+   "value": 1.2,
+   "what": "value Bioenergy at Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Egypt"
+  },
+  {
+   "value": 76.2,
+   "what": "value Gas at Egypt"
+  },
+  {
+   "value": 9.0,
+   "what": "value Hydro at Egypt"
+  },
+  {
+   "value": 13.8,
+   "what": "value Oil at Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Liberia"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at Liberia"
+  },
+  {
+   "value": 0.0,
+   "what": "value Hydro at Liberia"
+  },
+  {
+   "value": 100.0,
+   "what": "value Oil at Liberia"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Liberia"
+  },
+  {
+   "value": 4.1,
+   "what": "value Coal at Uzbekistan"
+  },
+  {
+   "value": 78.7,
+   "what": "value Gas at Uzbekistan"
+  },
+  {
+   "value": 15.8,
+   "what": "value Hydro at Uzbekistan"
+  },
+  {
+   "value": 1.5,
+   "what": "value Oil at Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Uzbekistan"
+  },
+  {
+   "value": 0.683333,
+   "what": "mean Coal"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Bahamas vs Chad"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Bahamas vs Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Bahamas vs Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Bahamas vs Liberia"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Coal: Bahamas vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Bahamas / Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Chad vs Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Chad vs Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Chad vs Liberia"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Coal: Chad vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Chad / Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Cote d'Ivoire vs Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Cote d'Ivoire vs Liberia"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Coal: Cote d'Ivoire vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Cote d'Ivoire / Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Egypt vs Liberia"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Coal: Egypt vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Egypt / Uzbekistan"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Coal: Liberia vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Liberia / Uzbekistan"
+  },
+  {
+   "value": 37.55,
+   "what": "mean Gas"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Bahamas vs Chad"
+  },
+  {
+   "value": 70.4,
+   "what": "difference Gas: Bahamas vs Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Bahamas / Cote d'Ivoire"
+  },
+  {
+   "value": 76.2,
+   "what": "difference Gas: Bahamas vs Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Bahamas / Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Bahamas vs Liberia"
+  },
+  {
+   "value": 78.7,
+   "what": "difference Gas: Bahamas vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Bahamas / Uzbekistan"
+  },
+  {
+   "value": 70.4,
+   "what": "difference Gas: Chad vs Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Chad / Cote d'Ivoire"
+  },
+  {
+   "value": 76.2,
+   "what": "difference Gas: Chad vs Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Chad / Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Chad vs Liberia"
+  },
+  {
+   "value": 78.7,
+   "what": "difference Gas: Chad vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Chad / Uzbekistan"
+  },
+  {
+   "value": 5.8,
+   "what": "difference Gas: Cote d'Ivoire vs Egypt"
+  },
+  {
+   "value": 0.923885,
+   "what": "ratio Gas: Cote d'Ivoire / Egypt"
+  },
+  {
+   "value": 1.082386,
+   "what": "ratio Gas: Egypt / Cote d'Ivoire"
+  },
+  {
+   "value": 70.4,
+   "what": "difference Gas: Cote d'Ivoire vs Liberia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Liberia / Cote d'Ivoire"
+  },
+  {
+   "value": 8.3,
+   "what": "difference Gas: Cote d'Ivoire vs Uzbekistan"
+  },
+  {
+   "value": 0.894536,
+   "what": "ratio Gas: Cote d'Ivoire / Uzbekistan"
+  },
+  {
+   "value": 1.117898,
+   "what": "ratio Gas: Uzbekistan / Cote d'Ivoire"
+  },
+  {
+   "value": 76.2,
+   "what": "difference Gas: Egypt vs Liberia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Liberia / Egypt"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Gas: Egypt vs Uzbekistan"
+  },
+  {
+   "value": 0.968234,
+   "what": "ratio Gas: Egypt / Uzbekistan"
+  },
+  {
+   "value": 1.032808,
+   "what": "ratio Gas: Uzbekistan / Egypt"
+  },
+  {
+   "value": 78.7,
+   "what": "difference Gas: Liberia vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Liberia / Uzbekistan"
+  },
+  {
+   "value": 8.616667,
+   "what": "mean Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Hydro: Bahamas vs Chad"
+  },
+  {
+   "value": 26.9,
+   "what": "difference Hydro: Bahamas vs Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Bahamas / Cote d'Ivoire"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Hydro: Bahamas vs Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Bahamas / Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Hydro: Bahamas vs Liberia"
+  },
+  {
+   "value": 15.8,
+   "what": "difference Hydro: Bahamas vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Bahamas / Uzbekistan"
+  },
+  {
+   "value": 26.9,
+   "what": "difference Hydro: Chad vs Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Chad / Cote d'Ivoire"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Hydro: Chad vs Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Chad / Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Hydro: Chad vs Liberia"
+  },
+  {
+   "value": 15.8,
+   "what": "difference Hydro: Chad vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Chad / Uzbekistan"
+  },
+  {
+   "value": 17.9,
+   "what": "difference Hydro: Cote d'Ivoire vs Egypt"
+  },
+  {
+   "value": 2.988889,
+   "what": "ratio Hydro: Cote d'Ivoire / Egypt"
+  },
+  {
+   "value": 0.334572,
+   "what": "ratio Hydro: Egypt / Cote d'Ivoire"
+  },
+  {
+   "value": 26.9,
+   "what": "difference Hydro: Cote d'Ivoire vs Liberia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Liberia / Cote d'Ivoire"
+  },
+  {
+   "value": 11.1,
+   "what": "difference Hydro: Cote d'Ivoire vs Uzbekistan"
+  },
+  {
+   "value": 1.702532,
+   "what": "ratio Hydro: Cote d'Ivoire / Uzbekistan"
+  },
+  {
+   "value": 0.587361,
+   "what": "ratio Hydro: Uzbekistan / Cote d'Ivoire"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Hydro: Egypt vs Liberia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Liberia / Egypt"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Hydro: Egypt vs Uzbekistan"
+  },
+  {
+   "value": 0.56962,
+   "what": "ratio Hydro: Egypt / Uzbekistan"
+  },
+  {
+   "value": 1.755556,
+   "what": "ratio Hydro: Uzbekistan / Egypt"
+  },
+  {
+   "value": 15.8,
+   "what": "difference Hydro: Liberia vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Liberia / Uzbekistan"
+  },
+  {
+   "value": 52.8,
+   "what": "mean Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Oil: Bahamas vs Chad"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Oil: Bahamas / Chad"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Oil: Chad / Bahamas"
+  },
+  {
+   "value": 98.5,
+   "what": "difference Oil: Bahamas vs Cote d'Ivoire"
+  },
+  {
+   "value": 66.666667,
+   "what": "ratio Oil: Bahamas / Cote d'Ivoire"
+  },
+  {
+   "value": 0.015,
+   "what": "ratio Oil: Cote d'Ivoire / Bahamas"
+  },
+  {
+   "value": 86.2,
+   "what": "difference Oil: Bahamas vs Egypt"
+  },
+  {
+   "value": 7.246377,
+   "what": "ratio Oil: Bahamas / Egypt"
+  },
+  {
+   "value": 0.138,
+   "what": "ratio Oil: Egypt / Bahamas"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Oil: Bahamas vs Liberia"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Oil: Bahamas / Liberia"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Oil: Liberia / Bahamas"
+  },
+  {
+   "value": 98.5,
+   "what": "difference Oil: Bahamas vs Uzbekistan"
+  },
+  {
+   "value": 66.666667,
+   "what": "ratio Oil: Bahamas / Uzbekistan"
+  },
+  {
+   "value": 0.015,
+   "what": "ratio Oil: Uzbekistan / Bahamas"
+  },
+  {
+   "value": 98.5,
+   "what": "difference Oil: Chad vs Cote d'Ivoire"
+  },
+  {
+   "value": 66.666667,
+   "what": "ratio Oil: Chad / Cote d'Ivoire"
+  },
+  {
+   "value": 0.015,
+   "what": "ratio Oil: Cote d'Ivoire / Chad"
+  },
+  {
+   "value": 86.2,
+   "what": "difference Oil: Chad vs Egypt"
+  },
+  {
+   "value": 7.246377,
+   "what": "ratio Oil: Chad / Egypt"
+  },
+  {
+   "value": 0.138,
+   "what": "ratio Oil: Egypt / Chad"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Oil: Chad vs Liberia"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Oil: Chad / Liberia"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Oil: Liberia / Chad"
+  },
+  {
+   "value": 98.5,
+   "what": "difference Oil: Chad vs Uzbekistan"
+  },
+  {
+   "value": 66.666667,
+   "what": "ratio Oil: Chad / Uzbekistan"
+  },
+  {
+   "value": 0.015,
+   "what": "ratio Oil: Uzbekistan / Chad"
+  },
+  {
+   "value": 12.3,
+   "what": "difference Oil: Cote d'Ivoire vs Egypt"
+  },
+  {
+   "value": 0.108696,
+   "what": "ratio Oil: Cote d'Ivoire / Egypt"
+  },
+  {
+   "value": 9.2,
+   "what": "ratio Oil: Egypt / Cote d'Ivoire"
+  },
+  {
+   "value": 98.5,
+   "what": "difference Oil: Cote d'Ivoire vs Liberia"
+  },
+  {
+   "value": 0.015,
+   "what": "ratio Oil: Cote d'Ivoire / Liberia"
+  },
+  {
+   "value": 66.666667,
+   "what": "ratio Oil: Liberia / Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Oil: Cote d'Ivoire vs Uzbekistan"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Oil: Cote d'Ivoire / Uzbekistan"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Oil: Uzbekistan / Cote d'Ivoire"
+  },
+  {
+   "value": 86.2,
+   "what": "difference Oil: Egypt vs Liberia"
+  },
+  {
+   "value": 0.138,
+   "what": "ratio Oil: Egypt / Liberia"
+  },
+  {
+   "value": 7.246377,
+   "what": "ratio Oil: Liberia / Egypt"
+  },
+  {
+   "value": 12.3,
+   "what": "difference Oil: Egypt vs Uzbekistan"
+  },
+  {
+   "value": 9.2,
+   "what": "ratio Oil: Egypt / Uzbekistan"
+  },
+  {
+   "value": 0.108696,
+   "what": "ratio Oil: Uzbekistan / Egypt"
+  },
+  {
+   "value": 98.5,
+   "what": "difference Oil: Liberia vs Uzbekistan"
+  },
+  {
+   "value": 66.666667,
+   "what": "ratio Oil: Liberia / Uzbekistan"
+  },
+  {
+   "value": 0.015,
+   "what": "ratio Oil: Uzbekistan / Liberia"
+  },
+  {
+   "value": 0.2,
+   "what": "mean Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Bahamas vs Chad"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Bioenergy: Bahamas vs Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Bahamas / Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Bahamas vs Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Bahamas vs Liberia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Bahamas vs Uzbekistan"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Bioenergy: Chad vs Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Chad / Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Chad vs Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Chad vs Liberia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Chad vs Uzbekistan"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Bioenergy: Cote d'Ivoire vs Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Egypt / Cote d'Ivoire"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Bioenergy: Cote d'Ivoire vs Liberia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Liberia / Cote d'Ivoire"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Bioenergy: Cote d'Ivoire vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Uzbekistan / Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Egypt vs Liberia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Egypt vs Uzbekistan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Liberia vs Uzbekistan"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Bahamas"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Bahamas: Coal vs Gas"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Bahamas: Coal vs Hydro"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Bahamas: Coal vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Bahamas: Coal vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Bahamas: Gas vs Hydro"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Bahamas: Gas vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Bahamas: Gas vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Bahamas: Hydro vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Bahamas: Hydro vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Bahamas: Oil vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Chad"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Chad: Coal vs Gas"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Chad: Coal vs Hydro"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Chad: Coal vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Chad: Coal vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Chad: Gas vs Hydro"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Chad: Gas vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Chad: Gas vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Chad: Hydro vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Chad: Hydro vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Chad: Oil vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Cote d'Ivoire"
+  },
+  {
+   "value": 70.4,
+   "what": "difference at Cote d'Ivoire: Coal vs Gas"
+  },
+  {
+   "value": 26.9,
+   "what": "difference at Cote d'Ivoire: Coal vs Hydro"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at Cote d'Ivoire: Coal vs Oil"
+  },
+  {
+   "value": 1.2,
+   "what": "difference at Cote d'Ivoire: Coal vs Bioenergy"
+  },
+  {
+   "value": 43.5,
+   "what": "difference at Cote d'Ivoire: Gas vs Hydro"
+  },
+  {
+   "value": 68.9,
+   "what": "difference at Cote d'Ivoire: Gas vs Oil"
+  },
+  {
+   "value": 69.2,
+   "what": "difference at Cote d'Ivoire: Gas vs Bioenergy"
+  },
+  {
+   "value": 25.4,
+   "what": "difference at Cote d'Ivoire: Hydro vs Oil"
+  },
+  {
+   "value": 25.7,
+   "what": "difference at Cote d'Ivoire: Hydro vs Bioenergy"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at Cote d'Ivoire: Oil vs Bioenergy"
+  },
+  {
+   "value": 99.0,
+   "what": "total at Egypt"
+  },
+  {
+   "value": 76.2,
+   "what": "difference at Egypt: Coal vs Gas"
+  },
+  {
+   "value": 9.0,
+   "what": "difference at Egypt: Coal vs Hydro"
+  },
+  {
+   "value": 13.8,
+   "what": "difference at Egypt: Coal vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Egypt: Coal vs Bioenergy"
+  },
+  {
+   "value": 67.2,
+   "what": "difference at Egypt: Gas vs Hydro"
+  },
+  {
+   "value": 62.4,
+   "what": "difference at Egypt: Gas vs Oil"
+  },
+  {
+   "value": 76.2,
+   "what": "difference at Egypt: Gas vs Bioenergy"
+  },
+  {
+   "value": 4.8,
+   "what": "difference at Egypt: Hydro vs Oil"
+  },
+  {
+   "value": 9.0,
+   "what": "difference at Egypt: Hydro vs Bioenergy"
+  },
+  {
+   "value": 13.8,
+   "what": "difference at Egypt: Oil vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Liberia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Liberia: Coal vs Gas"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Liberia: Coal vs Hydro"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Liberia: Coal vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Liberia: Coal vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Liberia: Gas vs Hydro"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Liberia: Gas vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Liberia: Gas vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Liberia: Hydro vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Liberia: Hydro vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Liberia: Oil vs Bioenergy"
+  },
+  {
+   "value": 100.1,
+   "what": "total at Uzbekistan"
+  },
+  {
+   "value": 74.6,
+   "what": "difference at Uzbekistan: Coal vs Gas"
+  },
+  {
+   "value": 11.7,
+   "what": "difference at Uzbekistan: Coal vs Hydro"
+  },
+  {
+   "value": 2.6,
+   "what": "difference at Uzbekistan: Coal vs Oil"
+  },
+  {
+   "value": 4.1,
+   "what": "difference at Uzbekistan: Coal vs Bioenergy"
+  },
+  {
+   "value": 62.9,
+   "what": "difference at Uzbekistan: Gas vs Hydro"
+  },
+  {
+   "value": 77.2,
+   "what": "difference at Uzbekistan: Gas vs Oil"
+  },
+  {
+   "value": 78.7,
+   "what": "difference at Uzbekistan: Gas vs Bioenergy"
+  },
+  {
+   "value": 14.3,
+   "what": "difference at Uzbekistan: Hydro vs Oil"
+  },
+  {
+   "value": 15.8,
+   "what": "difference at Uzbekistan: Hydro vs Bioenergy"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at Uzbekistan: Oil vs Bioenergy"
+  },
+  {
+   "value": 0.1,
+   "what": "difference in total: Uzbekistan vs Bahamas"
+  },
+  {
+   "value": 0.1,
+   "what": "difference in total: Uzbekistan vs Chad"
+  },
+  {
+   "value": 0.1,
+   "what": "difference in total: Uzbekistan vs Cote d'Ivoire"
+  },
+  {
+   "value": 0.1,
+   "what": "difference in total: Uzbekistan vs Liberia"
+  },
+  {
+   "value": 1.1,
+   "what": "difference in total: Uzbekistan vs Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Bahamas vs Chad"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Bahamas vs Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Bahamas vs Liberia"
+  },
+  {
+   "value": 1.0,
+   "what": "difference in total: Bahamas vs Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Chad vs Cote d'Ivoire"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Chad vs Liberia"
+  },
+  {
+   "value": 1.0,
+   "what": "difference in total: Chad vs Egypt"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Cote d'Ivoire vs Liberia"
+  },
+  {
+   "value": 1.0,
+   "what": "difference in total: Cote d'Ivoire vs Egypt"
+  },
+  {
+   "value": 1.0,
+   "what": "difference in total: Liberia vs Egypt"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Bahamas",
+   "Chad",
+   "Cote d'Ivoire",
+   "Egypt",
+   "Liberia",
+   "Uzbekistan"
+  ],
+  "series": [
+   "Coal",
+   "Gas",
+   "Hydro",
+   "Oil",
+   "Bioenergy"
+  ]
+ }
+}

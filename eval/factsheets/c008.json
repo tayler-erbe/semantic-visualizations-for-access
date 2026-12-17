@@ -1,0 +1,808 @@
+{
+ "id": "c008",
+ "type": "horizontal_bar",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of people with electricity by country, 2008",
+ "x_label": "Country",
+ "y_label": "Share of people with electricity (%)",
+ "values": [
+  {
+   "x": "Bolivia",
+   "series": "Share of people with electricity",
+   "value": 84.7
+  },
+  {
+   "x": "Cote d'Ivoire",
+   "series": "Share of people with electricity",
+   "value": 60.3
+  },
+  {
+   "x": "Gambia",
+   "series": "Share of people with electricity",
+   "value": 41.5
+  },
+  {
+   "x": "Kenya",
+   "series": "Share of people with electricity",
+   "value": 30.3
+  },
+  {
+   "x": "Lithuania",
+   "series": "Share of people with electricity",
+   "value": 99.4
+  },
+  {
+   "x": "Maldives",
+   "series": "Share of people with electricity",
+   "value": 93.6
+  },
+  {
+   "x": "Rwanda",
+   "series": "Share of people with electricity",
+   "value": 6.0
+  },
+  {
+   "x": "Saint Kitts and Nevis",
+   "series": "Share of people with electricity",
+   "value": 97.3
+  },
+  {
+   "x": "Solomon Islands",
+   "series": "Share of people with electricity",
+   "value": 28.1
+  },
+  {
+   "x": "United States",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  }
+ ],
+ "series": {
+  "Share of people with electricity": {
+   "max": {
+    "at": "United States",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Rwanda",
+    "value": 6.0
+   },
+   "mean": 64.12
+  }
+ },
+ "categories": {
+  "Bolivia": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 84.7
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 84.7
+   }
+  },
+  "Cote d'Ivoire": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 60.3
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 60.3
+   }
+  },
+  "Gambia": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 41.5
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 41.5
+   }
+  },
+  "Kenya": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 30.3
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 30.3
+   }
+  },
+  "Lithuania": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 99.4
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 99.4
+   }
+  },
+  "Maldives": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 93.6
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 93.6
+   }
+  },
+  "Rwanda": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 6.0
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 6.0
+   }
+  },
+  "Saint Kitts and Nevis": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 97.3
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 97.3
+   }
+  },
+  "Solomon Islands": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 28.1
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 28.1
+   }
+  },
+  "United States": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   }
+  }
+ },
+ "ranks": {
+  "Share of people with electricity": [
+   "United States",
+   "Lithuania",
+   "Saint Kitts and Nevis",
+   "Maldives",
+   "Bolivia",
+   "Cote d'Ivoire",
+   "Gambia",
+   "Kenya",
+   "Solomon Islands",
+   "Rwanda"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "United States",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  },
+  "min": {
+   "x": "Rwanda",
+   "series": "Share of people with electricity",
+   "value": 6.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 84.7,
+   "what": "value Share of people with electricity at Bolivia"
+  },
+  {
+   "value": 60.3,
+   "what": "value Share of people with electricity at Cote d'Ivoire"
+  },
+  {
+   "value": 41.5,
+   "what": "value Share of people with electricity at Gambia"
+  },
+  {
+   "value": 30.3,
+   "what": "value Share of people with electricity at Kenya"
+  },
+  {
+   "value": 99.4,
+   "what": "value Share of people with electricity at Lithuania"
+  },
+  {
+   "value": 93.6,
+   "what": "value Share of people with electricity at Maldives"
+  },
+  {
+   "value": 6.0,
+   "what": "value Share of people with electricity at Rwanda"
+  },
+  {
+   "value": 97.3,
+   "what": "value Share of people with electricity at Saint Kitts and Nevis"
+  },
+  {
+   "value": 28.1,
+   "what": "value Share of people with electricity at Solomon Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "value Share of people with electricity at United States"
+  },
+  {
+   "value": 64.12,
+   "what": "mean Share of people with electricity"
+  },
+  {
+   "value": 24.4,
+   "what": "difference Share of people with electricity: Bolivia vs Cote d'Ivoire"
+  },
+  {
+   "value": 1.404643,
+   "what": "ratio Share of people with electricity: Bolivia / Cote d'Ivoire"
+  },
+  {
+   "value": 0.711924,
+   "what": "ratio Share of people with electricity: Cote d'Ivoire / Bolivia"
+  },
+  {
+   "value": 43.2,
+   "what": "difference Share of people with electricity: Bolivia vs Gambia"
+  },
+  {
+   "value": 2.040964,
+   "what": "ratio Share of people with electricity: Bolivia / Gambia"
+  },
+  {
+   "value": 0.489965,
+   "what": "ratio Share of people with electricity: Gambia / Bolivia"
+  },
+  {
+   "value": 54.4,
+   "what": "difference Share of people with electricity: Bolivia vs Kenya"
+  },
+  {
+   "value": 2.79538,
+   "what": "ratio Share of people with electricity: Bolivia / Kenya"
+  },
+  {
+   "value": 0.357733,
+   "what": "ratio Share of people with electricity: Kenya / Bolivia"
+  },
+  {
+   "value": 14.7,
+   "what": "difference Share of people with electricity: Bolivia vs Lithuania"
+  },
+  {
+   "value": 0.852113,
+   "what": "ratio Share of people with electricity: Bolivia / Lithuania"
+  },
+  {
+   "value": 1.173554,
+   "what": "ratio Share of people with electricity: Lithuania / Bolivia"
+  },
+  {
+   "value": 8.9,
+   "what": "difference Share of people with electricity: Bolivia vs Maldives"
+  },
+  {
+   "value": 0.904915,
+   "what": "ratio Share of people with electricity: Bolivia / Maldives"
+  },
+  {
+   "value": 1.105077,
+   "what": "ratio Share of people with electricity: Maldives / Bolivia"
+  },
+  {
+   "value": 78.7,
+   "what": "difference Share of people with electricity: Bolivia vs Rwanda"
+  },
+  {
+   "value": 14.116667,
+   "what": "ratio Share of people with electricity: Bolivia / Rwanda"
+  },
+  {
+   "value": 0.070838,
+   "what": "ratio Share of people with electricity: Rwanda / Bolivia"
+  },
+  {
+   "value": 12.6,
+   "what": "difference Share of people with electricity: Bolivia vs Saint Kitts and Nevis"
+  },
+  {
+   "value": 0.870504,
+   "what": "ratio Share of people with electricity: Bolivia / Saint Kitts and Nevis"
+  },
+  {
+   "value": 1.14876,
+   "what": "ratio Share of people with electricity: Saint Kitts and Nevis / Bolivia"
+  },
+  {
+   "value": 56.6,
+   "what": "difference Share of people with electricity: Bolivia vs Solomon Islands"
+  },
+  {
+   "value": 3.014235,
+   "what": "ratio Share of people with electricity: Bolivia / Solomon Islands"
+  },
+  {
+   "value": 0.331759,
+   "what": "ratio Share of people with electricity: Solomon Islands / Bolivia"
+  },
+  {
+   "value": 15.3,
+   "what": "difference Share of people with electricity: Bolivia vs United States"
+  },
+  {
+   "value": 0.847,
+   "what": "ratio Share of people with electricity: Bolivia / United States"
+  },
+  {
+   "value": 1.180638,
+   "what": "ratio Share of people with electricity: United States / Bolivia"
+  },
+  {
+   "value": 18.8,
+   "what": "difference Share of people with electricity: Cote d'Ivoire vs Gambia"
+  },
+  {
+   "value": 1.453012,
+   "what": "ratio Share of people with electricity: Cote d'Ivoire / Gambia"
+  },
+  {
+   "value": 0.688226,
+   "what": "ratio Share of people with electricity: Gambia / Cote d'Ivoire"
+  },
+  {
+   "value": 30.0,
+   "what": "difference Share of people with electricity: Cote d'Ivoire vs Kenya"
+  },
+  {
+   "value": 1.990099,
+   "what": "ratio Share of people with electricity: Cote d'Ivoire / Kenya"
+  },
+  {
+   "value": 0.502488,
+   "what": "ratio Share of people with electricity: Kenya / Cote d'Ivoire"
+  },
+  {
+   "value": 39.1,
+   "what": "difference Share of people with electricity: Cote d'Ivoire vs Lithuania"
+  },
+  {
+   "value": 0.60664,
+   "what": "ratio Share of people with electricity: Cote d'Ivoire / Lithuania"
+  },
+  {
+   "value": 1.648425,
+   "what": "ratio Share of people with electricity: Lithuania / Cote d'Ivoire"
+  },
+  {
+   "value": 33.3,
+   "what": "difference Share of people with electricity: Cote d'Ivoire vs Maldives"
+  },
+  {
+   "value": 0.644231,
+   "what": "ratio Share of people with electricity: Cote d'Ivoire / Maldives"
+  },
+  {
+   "value": 1.552239,
+   "what": "ratio Share of people with electricity: Maldives / Cote d'Ivoire"
+  },
+  {
+   "value": 54.3,
+   "what": "difference Share of people with electricity: Cote d'Ivoire vs Rwanda"
+  },
+  {
+   "value": 10.05,
+   "what": "ratio Share of people with electricity: Cote d'Ivoire / Rwanda"
+  },
+  {
+   "value": 0.099502,
+   "what": "ratio Share of people with electricity: Rwanda / Cote d'Ivoire"
+  },
+  {
+   "value": 37.0,
+   "what": "difference Share of people with electricity: Cote d'Ivoire vs Saint Kitts and Nevis"
+  },
+  {
+   "value": 0.619733,
+   "what": "ratio Share of people with electricity: Cote d'Ivoire / Saint Kitts and Nevis"
+  },
+  {
+   "value": 1.613599,
+   "what": "ratio Share of people with electricity: Saint Kitts and Nevis / Cote d'Ivoire"
+  },
+  {
+   "value": 32.2,
+   "what": "difference Share of people with electricity: Cote d'Ivoire vs Solomon Islands"
+  },
+  {
+   "value": 2.145907,
+   "what": "ratio Share of people with electricity: Cote d'Ivoire / Solomon Islands"
+  },
+  {
+   "value": 0.466003,
+   "what": "ratio Share of people with electricity: Solomon Islands / Cote d'Ivoire"
+  },
+  {
+   "value": 39.7,
+   "what": "difference Share of people with electricity: Cote d'Ivoire vs United States"
+  },
+  {
+   "value": 0.603,
+   "what": "ratio Share of people with electricity: Cote d'Ivoire / United States"
+  },
+  {
+   "value": 1.658375,
+   "what": "ratio Share of people with electricity: United States / Cote d'Ivoire"
+  },
+  {
+   "value": 11.2,
+   "what": "difference Share of people with electricity: Gambia vs Kenya"
+  },
+  {
+   "value": 1.369637,
+   "what": "ratio Share of people with electricity: Gambia / Kenya"
+  },
+  {
+   "value": 0.73012,
+   "what": "ratio Share of people with electricity: Kenya / Gambia"
+  },
+  {
+   "value": 57.9,
+   "what": "difference Share of people with electricity: Gambia vs Lithuania"
+  },
+  {
+   "value": 0.417505,
+   "what": "ratio Share of people with electricity: Gambia / Lithuania"
+  },
+  {
+   "value": 2.395181,
+   "what": "ratio Share of people with electricity: Lithuania / Gambia"
+  },
+  {
+   "value": 52.1,
+   "what": "difference Share of people with electricity: Gambia vs Maldives"
+  },
+  {
+   "value": 0.443376,
+   "what": "ratio Share of people with electricity: Gambia / Maldives"
+  },
+  {
+   "value": 2.255422,
+   "what": "ratio Share of people with electricity: Maldives / Gambia"
+  },
+  {
+   "value": 35.5,
+   "what": "difference Share of people with electricity: Gambia vs Rwanda"
+  },
+  {
+   "value": 6.916667,
+   "what": "ratio Share of people with electricity: Gambia / Rwanda"
+  },
+  {
+   "value": 0.144578,
+   "what": "ratio Share of people with electricity: Rwanda / Gambia"
+  },
+  {
+   "value": 55.8,
+   "what": "difference Share of people with electricity: Gambia vs Saint Kitts and Nevis"
+  },
+  {
+   "value": 0.426516,
+   "what": "ratio Share of people with electricity: Gambia / Saint Kitts and Nevis"
+  },
+  {
+   "value": 2.344578,
+   "what": "ratio Share of people with electricity: Saint Kitts and Nevis / Gambia"
+  },
+  {
+   "value": 13.4,
+   "what": "difference Share of people with electricity: Gambia vs Solomon Islands"
+  },
+  {
+   "value": 1.476868,
+   "what": "ratio Share of people with electricity: Gambia / Solomon Islands"
+  },
+  {
+   "value": 0.677108,
+   "what": "ratio Share of people with electricity: Solomon Islands / Gambia"
+  },
+  {
+   "value": 58.5,
+   "what": "difference Share of people with electricity: Gambia vs United States"
+  },
+  {
+   "value": 0.415,
+   "what": "ratio Share of people with electricity: Gambia / United States"
+  },
+  {
+   "value": 2.409639,
+   "what": "ratio Share of people with electricity: United States / Gambia"
+  },
+  {
+   "value": 69.1,
+   "what": "difference Share of people with electricity: Kenya vs Lithuania"
+  },
+  {
+   "value": 0.304829,
+   "what": "ratio Share of people with electricity: Kenya / Lithuania"
+  },
+  {
+   "value": 3.280528,
+   "what": "ratio Share of people with electricity: Lithuania / Kenya"
+  },
+  {
+   "value": 63.3,
+   "what": "difference Share of people with electricity: Kenya vs Maldives"
+  },
+  {
+   "value": 0.323718,
+   "what": "ratio Share of people with electricity: Kenya / Maldives"
+  },
+  {
+   "value": 3.089109,
+   "what": "ratio Share of people with electricity: Maldives / Kenya"
+  },
+  {
+   "value": 24.3,
+   "what": "difference Share of people with electricity: Kenya vs Rwanda"
+  },
+  {
+   "value": 5.05,
+   "what": "ratio Share of people with electricity: Kenya / Rwanda"
+  },
+  {
+   "value": 0.19802,
+   "what": "ratio Share of people with electricity: Rwanda / Kenya"
+  },
+  {
+   "value": 67.0,
+   "what": "difference Share of people with electricity: Kenya vs Saint Kitts and Nevis"
+  },
+  {
+   "value": 0.311408,
+   "what": "ratio Share of people with electricity: Kenya / Saint Kitts and Nevis"
+  },
+  {
+   "value": 3.211221,
+   "what": "ratio Share of people with electricity: Saint Kitts and Nevis / Kenya"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Share of people with electricity: Kenya vs Solomon Islands"
+  },
+  {
+   "value": 1.078292,
+   "what": "ratio Share of people with electricity: Kenya / Solomon Islands"
+  },
+  {
+   "value": 0.927393,
+   "what": "ratio Share of people with electricity: Solomon Islands / Kenya"
+  },
+  {
+   "value": 69.7,
+   "what": "difference Share of people with electricity: Kenya vs United States"
+  },
+  {
+   "value": 0.303,
+   "what": "ratio Share of people with electricity: Kenya / United States"
+  },
+  {
+   "value": 3.30033,
+   "what": "ratio Share of people with electricity: United States / Kenya"
+  },
+  {
+   "value": 5.8,
+   "what": "difference Share of people with electricity: Lithuania vs Maldives"
+  },
+  {
+   "value": 1.061966,
+   "what": "ratio Share of people with electricity: Lithuania / Maldives"
+  },
+  {
+   "value": 0.94165,
+   "what": "ratio Share of people with electricity: Maldives / Lithuania"
+  },
+  {
+   "value": 93.4,
+   "what": "difference Share of people with electricity: Lithuania vs Rwanda"
+  },
+  {
+   "value": 16.566667,
+   "what": "ratio Share of people with electricity: Lithuania / Rwanda"
+  },
+  {
+   "value": 0.060362,
+   "what": "ratio Share of people with electricity: Rwanda / Lithuania"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Share of people with electricity: Lithuania vs Saint Kitts and Nevis"
+  },
+  {
+   "value": 1.021583,
+   "what": "ratio Share of people with electricity: Lithuania / Saint Kitts and Nevis"
+  },
+  {
+   "value": 0.978873,
+   "what": "ratio Share of people with electricity: Saint Kitts and Nevis / Lithuania"
+  },
+  {
+   "value": 71.3,
+   "what": "difference Share of people with electricity: Lithuania vs Solomon Islands"
+  },
+  {
+   "value": 3.537367,
+   "what": "ratio Share of people with electricity: Lithuania / Solomon Islands"
+  },
+  {
+   "value": 0.282696,
+   "what": "ratio Share of people with electricity: Solomon Islands / Lithuania"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Share of people with electricity: Lithuania vs United States"
+  },
+  {
+   "value": 0.994,
+   "what": "ratio Share of people with electricity: Lithuania / United States"
+  },
+  {
+   "value": 1.006036,
+   "what": "ratio Share of people with electricity: United States / Lithuania"
+  },
+  {
+   "value": 87.6,
+   "what": "difference Share of people with electricity: Maldives vs Rwanda"
+  },
+  {
+   "value": 15.6,
+   "what": "ratio Share of people with electricity: Maldives / Rwanda"
+  },
+  {
+   "value": 0.064103,
+   "what": "ratio Share of people with electricity: Rwanda / Maldives"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Share of people with electricity: Maldives vs Saint Kitts and Nevis"
+  },
+  {
+   "value": 0.961973,
+   "what": "ratio Share of people with electricity: Maldives / Saint Kitts and Nevis"
+  },
+  {
+   "value": 1.03953,
+   "what": "ratio Share of people with electricity: Saint Kitts and Nevis / Maldives"
+  },
+  {
+   "value": 65.5,
+   "what": "difference Share of people with electricity: Maldives vs Solomon Islands"
+  },
+  {
+   "value": 3.330961,
+   "what": "ratio Share of people with electricity: Maldives / Solomon Islands"
+  },
+  {
+   "value": 0.300214,
+   "what": "ratio Share of people with electricity: Solomon Islands / Maldives"
+  },
+  {
+   "value": 6.4,
+   "what": "difference Share of people with electricity: Maldives vs United States"
+  },
+  {
+   "value": 0.936,
+   "what": "ratio Share of people with electricity: Maldives / United States"
+  },
+  {
+   "value": 1.068376,
+   "what": "ratio Share of people with electricity: United States / Maldives"
+  },
+  {
+   "value": 91.3,
+   "what": "difference Share of people with electricity: Rwanda vs Saint Kitts and Nevis"
+  },
+  {
+   "value": 0.061665,
+   "what": "ratio Share of people with electricity: Rwanda / Saint Kitts and Nevis"
+  },
+  {
+   "value": 16.216667,
+   "what": "ratio Share of people with electricity: Saint Kitts and Nevis / Rwanda"
+  },
+  {
+   "value": 22.1,
+   "what": "difference Share of people with electricity: Rwanda vs Solomon Islands"
+  },
+  {
+   "value": 0.213523,
+   "what": "ratio Share of people with electricity: Rwanda / Solomon Islands"
+  },
+  {
+   "value": 4.683333,
+   "what": "ratio Share of people with electricity: Solomon Islands / Rwanda"
+  },
+  {
+   "value": 94.0,
+   "what": "difference Share of people with electricity: Rwanda vs United States"
+  },
+  {
+   "value": 0.06,
+   "what": "ratio Share of people with electricity: Rwanda / United States"
+  },
+  {
+   "value": 16.666667,
+   "what": "ratio Share of people with electricity: United States / Rwanda"
+  },
+  {
+   "value": 69.2,
+   "what": "difference Share of people with electricity: Saint Kitts and Nevis vs Solomon Islands"
+  },
+  {
+   "value": 3.462633,
+   "what": "ratio Share of people with electricity: Saint Kitts and Nevis / Solomon Islands"
+  },
+  {
+   "value": 0.288798,
+   "what": "ratio Share of people with electricity: Solomon Islands / Saint Kitts and Nevis"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Share of people with electricity: Saint Kitts and Nevis vs United States"
+  },
+  {
+   "value": 0.973,
+   "what": "ratio Share of people with electricity: Saint Kitts and Nevis / United States"
+  },
+  {
+   "value": 1.027749,
+   "what": "ratio Share of people with electricity: United States / Saint Kitts and Nevis"
+  },
+  {
+   "value": 71.9,
+   "what": "difference Share of people with electricity: Solomon Islands vs United States"
+  },
+  {
+   "value": 0.281,
+   "what": "ratio Share of people with electricity: Solomon Islands / United States"
+  },
+  {
+   "value": 3.558719,
+   "what": "ratio Share of people with electricity: United States / Solomon Islands"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Bolivia",
+   "Cote d'Ivoire",
+   "Gambia",
+   "Kenya",
+   "Lithuania",
+   "Maldives",
+   "Rwanda",
+   "Saint Kitts and Nevis",
+   "Solomon Islands",
+   "United States"
+  ],
+  "series": [
+   "Share of people with electricity"
+  ]
+ }
+}

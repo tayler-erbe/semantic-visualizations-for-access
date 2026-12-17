@@ -1,0 +1,562 @@
+{
+ "id": "c042",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of people with electricity by country, 1998",
+ "x_label": "Country",
+ "y_label": "Share of people with electricity (%)",
+ "values": [
+  {
+   "x": "Botswana",
+   "series": "Share of people with electricity",
+   "value": 22.8
+  },
+  {
+   "x": "Burkina Faso",
+   "series": "Share of people with electricity",
+   "value": 8.1
+  },
+  {
+   "x": "Gambia",
+   "series": "Share of people with electricity",
+   "value": 24.9
+  },
+  {
+   "x": "Netherlands",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  },
+  {
+   "x": "Niger",
+   "series": "Share of people with electricity",
+   "value": 6.7
+  },
+  {
+   "x": "Nigeria",
+   "series": "Share of people with electricity",
+   "value": 41.3
+  },
+  {
+   "x": "Uganda",
+   "series": "Share of people with electricity",
+   "value": 5.1
+  },
+  {
+   "x": "United Kingdom",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  }
+ ],
+ "series": {
+  "Share of people with electricity": {
+   "max": {
+    "at": "Netherlands",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Uganda",
+    "value": 5.1
+   },
+   "mean": 38.6125
+  }
+ },
+ "categories": {
+  "Botswana": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 22.8
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 22.8
+   }
+  },
+  "Burkina Faso": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 8.1
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 8.1
+   }
+  },
+  "Gambia": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 24.9
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 24.9
+   }
+  },
+  "Netherlands": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   }
+  },
+  "Niger": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 6.7
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 6.7
+   }
+  },
+  "Nigeria": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 41.3
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 41.3
+   }
+  },
+  "Uganda": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 5.1
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 5.1
+   }
+  },
+  "United Kingdom": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   }
+  }
+ },
+ "ranks": {
+  "Share of people with electricity": [
+   "Netherlands",
+   "United Kingdom",
+   "Nigeria",
+   "Gambia",
+   "Botswana",
+   "Burkina Faso",
+   "Niger",
+   "Uganda"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "United Kingdom",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  },
+  "min": {
+   "x": "Uganda",
+   "series": "Share of people with electricity",
+   "value": 5.1
+  }
+ },
+ "numbers": [
+  {
+   "value": 22.8,
+   "what": "value Share of people with electricity at Botswana"
+  },
+  {
+   "value": 8.1,
+   "what": "value Share of people with electricity at Burkina Faso"
+  },
+  {
+   "value": 24.9,
+   "what": "value Share of people with electricity at Gambia"
+  },
+  {
+   "value": 100.0,
+   "what": "value Share of people with electricity at Netherlands"
+  },
+  {
+   "value": 6.7,
+   "what": "value Share of people with electricity at Niger"
+  },
+  {
+   "value": 41.3,
+   "what": "value Share of people with electricity at Nigeria"
+  },
+  {
+   "value": 5.1,
+   "what": "value Share of people with electricity at Uganda"
+  },
+  {
+   "value": 100.0,
+   "what": "value Share of people with electricity at United Kingdom"
+  },
+  {
+   "value": 38.6125,
+   "what": "mean Share of people with electricity"
+  },
+  {
+   "value": 14.7,
+   "what": "difference Share of people with electricity: Botswana vs Burkina Faso"
+  },
+  {
+   "value": 2.814815,
+   "what": "ratio Share of people with electricity: Botswana / Burkina Faso"
+  },
+  {
+   "value": 0.355263,
+   "what": "ratio Share of people with electricity: Burkina Faso / Botswana"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Share of people with electricity: Botswana vs Gambia"
+  },
+  {
+   "value": 0.915663,
+   "what": "ratio Share of people with electricity: Botswana / Gambia"
+  },
+  {
+   "value": 1.092105,
+   "what": "ratio Share of people with electricity: Gambia / Botswana"
+  },
+  {
+   "value": 77.2,
+   "what": "difference Share of people with electricity: Botswana vs Netherlands"
+  },
+  {
+   "value": 0.228,
+   "what": "ratio Share of people with electricity: Botswana / Netherlands"
+  },
+  {
+   "value": 4.385965,
+   "what": "ratio Share of people with electricity: Netherlands / Botswana"
+  },
+  {
+   "value": 16.1,
+   "what": "difference Share of people with electricity: Botswana vs Niger"
+  },
+  {
+   "value": 3.402985,
+   "what": "ratio Share of people with electricity: Botswana / Niger"
+  },
+  {
+   "value": 0.29386,
+   "what": "ratio Share of people with electricity: Niger / Botswana"
+  },
+  {
+   "value": 18.5,
+   "what": "difference Share of people with electricity: Botswana vs Nigeria"
+  },
+  {
+   "value": 0.552058,
+   "what": "ratio Share of people with electricity: Botswana / Nigeria"
+  },
+  {
+   "value": 1.811404,
+   "what": "ratio Share of people with electricity: Nigeria / Botswana"
+  },
+  {
+   "value": 17.7,
+   "what": "difference Share of people with electricity: Botswana vs Uganda"
+  },
+  {
+   "value": 4.470588,
+   "what": "ratio Share of people with electricity: Botswana / Uganda"
+  },
+  {
+   "value": 0.223684,
+   "what": "ratio Share of people with electricity: Uganda / Botswana"
+  },
+  {
+   "value": 77.2,
+   "what": "difference Share of people with electricity: Botswana vs United Kingdom"
+  },
+  {
+   "value": 0.228,
+   "what": "ratio Share of people with electricity: Botswana / United Kingdom"
+  },
+  {
+   "value": 4.385965,
+   "what": "ratio Share of people with electricity: United Kingdom / Botswana"
+  },
+  {
+   "value": 16.8,
+   "what": "difference Share of people with electricity: Burkina Faso vs Gambia"
+  },
+  {
+   "value": 0.325301,
+   "what": "ratio Share of people with electricity: Burkina Faso / Gambia"
+  },
+  {
+   "value": 3.074074,
+   "what": "ratio Share of people with electricity: Gambia / Burkina Faso"
+  },
+  {
+   "value": 91.9,
+   "what": "difference Share of people with electricity: Burkina Faso vs Netherlands"
+  },
+  {
+   "value": 0.081,
+   "what": "ratio Share of people with electricity: Burkina Faso / Netherlands"
+  },
+  {
+   "value": 12.345679,
+   "what": "ratio Share of people with electricity: Netherlands / Burkina Faso"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Share of people with electricity: Burkina Faso vs Niger"
+  },
+  {
+   "value": 1.208955,
+   "what": "ratio Share of people with electricity: Burkina Faso / Niger"
+  },
+  {
+   "value": 0.82716,
+   "what": "ratio Share of people with electricity: Niger / Burkina Faso"
+  },
+  {
+   "value": 33.2,
+   "what": "difference Share of people with electricity: Burkina Faso vs Nigeria"
+  },
+  {
+   "value": 0.196126,
+   "what": "ratio Share of people with electricity: Burkina Faso / Nigeria"
+  },
+  {
+   "value": 5.098765,
+   "what": "ratio Share of people with electricity: Nigeria / Burkina Faso"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Share of people with electricity: Burkina Faso vs Uganda"
+  },
+  {
+   "value": 1.588235,
+   "what": "ratio Share of people with electricity: Burkina Faso / Uganda"
+  },
+  {
+   "value": 0.62963,
+   "what": "ratio Share of people with electricity: Uganda / Burkina Faso"
+  },
+  {
+   "value": 91.9,
+   "what": "difference Share of people with electricity: Burkina Faso vs United Kingdom"
+  },
+  {
+   "value": 0.081,
+   "what": "ratio Share of people with electricity: Burkina Faso / United Kingdom"
+  },
+  {
+   "value": 12.345679,
+   "what": "ratio Share of people with electricity: United Kingdom / Burkina Faso"
+  },
+  {
+   "value": 75.1,
+   "what": "difference Share of people with electricity: Gambia vs Netherlands"
+  },
+  {
+   "value": 0.249,
+   "what": "ratio Share of people with electricity: Gambia / Netherlands"
+  },
+  {
+   "value": 4.016064,
+   "what": "ratio Share of people with electricity: Netherlands / Gambia"
+  },
+  {
+   "value": 18.2,
+   "what": "difference Share of people with electricity: Gambia vs Niger"
+  },
+  {
+   "value": 3.716418,
+   "what": "ratio Share of people with electricity: Gambia / Niger"
+  },
+  {
+   "value": 0.269076,
+   "what": "ratio Share of people with electricity: Niger / Gambia"
+  },
+  {
+   "value": 16.4,
+   "what": "difference Share of people with electricity: Gambia vs Nigeria"
+  },
+  {
+   "value": 0.602906,
+   "what": "ratio Share of people with electricity: Gambia / Nigeria"
+  },
+  {
+   "value": 1.658635,
+   "what": "ratio Share of people with electricity: Nigeria / Gambia"
+  },
+  {
+   "value": 19.8,
+   "what": "difference Share of people with electricity: Gambia vs Uganda"
+  },
+  {
+   "value": 4.882353,
+   "what": "ratio Share of people with electricity: Gambia / Uganda"
+  },
+  {
+   "value": 0.204819,
+   "what": "ratio Share of people with electricity: Uganda / Gambia"
+  },
+  {
+   "value": 75.1,
+   "what": "difference Share of people with electricity: Gambia vs United Kingdom"
+  },
+  {
+   "value": 0.249,
+   "what": "ratio Share of people with electricity: Gambia / United Kingdom"
+  },
+  {
+   "value": 4.016064,
+   "what": "ratio Share of people with electricity: United Kingdom / Gambia"
+  },
+  {
+   "value": 93.3,
+   "what": "difference Share of people with electricity: Netherlands vs Niger"
+  },
+  {
+   "value": 14.925373,
+   "what": "ratio Share of people with electricity: Netherlands / Niger"
+  },
+  {
+   "value": 0.067,
+   "what": "ratio Share of people with electricity: Niger / Netherlands"
+  },
+  {
+   "value": 58.7,
+   "what": "difference Share of people with electricity: Netherlands vs Nigeria"
+  },
+  {
+   "value": 2.421308,
+   "what": "ratio Share of people with electricity: Netherlands / Nigeria"
+  },
+  {
+   "value": 0.413,
+   "what": "ratio Share of people with electricity: Nigeria / Netherlands"
+  },
+  {
+   "value": 94.9,
+   "what": "difference Share of people with electricity: Netherlands vs Uganda"
+  },
+  {
+   "value": 19.607843,
+   "what": "ratio Share of people with electricity: Netherlands / Uganda"
+  },
+  {
+   "value": 0.051,
+   "what": "ratio Share of people with electricity: Uganda / Netherlands"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people with electricity: Netherlands vs United Kingdom"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Netherlands / United Kingdom"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: United Kingdom / Netherlands"
+  },
+  {
+   "value": 34.6,
+   "what": "difference Share of people with electricity: Niger vs Nigeria"
+  },
+  {
+   "value": 0.162228,
+   "what": "ratio Share of people with electricity: Niger / Nigeria"
+  },
+  {
+   "value": 6.164179,
+   "what": "ratio Share of people with electricity: Nigeria / Niger"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Share of people with electricity: Niger vs Uganda"
+  },
+  {
+   "value": 1.313725,
+   "what": "ratio Share of people with electricity: Niger / Uganda"
+  },
+  {
+   "value": 0.761194,
+   "what": "ratio Share of people with electricity: Uganda / Niger"
+  },
+  {
+   "value": 93.3,
+   "what": "difference Share of people with electricity: Niger vs United Kingdom"
+  },
+  {
+   "value": 0.067,
+   "what": "ratio Share of people with electricity: Niger / United Kingdom"
+  },
+  {
+   "value": 14.925373,
+   "what": "ratio Share of people with electricity: United Kingdom / Niger"
+  },
+  {
+   "value": 36.2,
+   "what": "difference Share of people with electricity: Nigeria vs Uganda"
+  },
+  {
+   "value": 8.098039,
+   "what": "ratio Share of people with electricity: Nigeria / Uganda"
+  },
+  {
+   "value": 0.123487,
+   "what": "ratio Share of people with electricity: Uganda / Nigeria"
+  },
+  {
+   "value": 58.7,
+   "what": "difference Share of people with electricity: Nigeria vs United Kingdom"
+  },
+  {
+   "value": 0.413,
+   "what": "ratio Share of people with electricity: Nigeria / United Kingdom"
+  },
+  {
+   "value": 2.421308,
+   "what": "ratio Share of people with electricity: United Kingdom / Nigeria"
+  },
+  {
+   "value": 94.9,
+   "what": "difference Share of people with electricity: Uganda vs United Kingdom"
+  },
+  {
+   "value": 0.051,
+   "what": "ratio Share of people with electricity: Uganda / United Kingdom"
+  },
+  {
+   "value": 19.607843,
+   "what": "ratio Share of people with electricity: United Kingdom / Uganda"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Botswana",
+   "Burkina Faso",
+   "Gambia",
+   "Netherlands",
+   "Niger",
+   "Nigeria",
+   "Uganda",
+   "United Kingdom"
+  ],
+  "series": [
+   "Share of people with electricity"
+  ]
+ }
+}

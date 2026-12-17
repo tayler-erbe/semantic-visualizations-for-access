@@ -1,0 +1,1099 @@
+{
+ "id": "c014",
+ "type": "stacked_bar",
+ "complexity": "5+",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from coal, gas, solar, oil and bioenergy, 2020",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Comoros",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Comoros",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Comoros",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Comoros",
+   "series": "Oil",
+   "value": 100.0
+  },
+  {
+   "x": "Comoros",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Dominican Republic",
+   "series": "Coal",
+   "value": 30.6
+  },
+  {
+   "x": "Dominican Republic",
+   "series": "Gas",
+   "value": 32.1
+  },
+  {
+   "x": "Dominican Republic",
+   "series": "Solar",
+   "value": 3.1
+  },
+  {
+   "x": "Dominican Republic",
+   "series": "Oil",
+   "value": 21.1
+  },
+  {
+   "x": "Dominican Republic",
+   "series": "Bioenergy",
+   "value": 1.0
+  },
+  {
+   "x": "Guam",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Guam",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Guam",
+   "series": "Solar",
+   "value": 4.7
+  },
+  {
+   "x": "Guam",
+   "series": "Oil",
+   "value": 95.3
+  },
+  {
+   "x": "Guam",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Jordan",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Jordan",
+   "series": "Gas",
+   "value": 77.1
+  },
+  {
+   "x": "Jordan",
+   "series": "Solar",
+   "value": 12.2
+  },
+  {
+   "x": "Jordan",
+   "series": "Oil",
+   "value": 4.0
+  },
+  {
+   "x": "Jordan",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Montenegro",
+   "series": "Coal",
+   "value": 47.8
+  },
+  {
+   "x": "Montenegro",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Montenegro",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Montenegro",
+   "series": "Oil",
+   "value": 0.0
+  },
+  {
+   "x": "Montenegro",
+   "series": "Bioenergy",
+   "value": 0.0
+  }
+ ],
+ "series": {
+  "Coal": {
+   "max": {
+    "at": "Montenegro",
+    "value": 47.8
+   },
+   "min": {
+    "at": "Comoros",
+    "value": 0.0
+   },
+   "mean": 15.680000000000001
+  },
+  "Gas": {
+   "max": {
+    "at": "Jordan",
+    "value": 77.1
+   },
+   "min": {
+    "at": "Comoros",
+    "value": 0.0
+   },
+   "mean": 21.839999999999996
+  },
+  "Solar": {
+   "max": {
+    "at": "Jordan",
+    "value": 12.2
+   },
+   "min": {
+    "at": "Comoros",
+    "value": 0.0
+   },
+   "mean": 4.0
+  },
+  "Oil": {
+   "max": {
+    "at": "Comoros",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Montenegro",
+    "value": 0.0
+   },
+   "mean": 44.08
+  },
+  "Bioenergy": {
+   "max": {
+    "at": "Dominican Republic",
+    "value": 1.0
+   },
+   "min": {
+    "at": "Comoros",
+    "value": 0.0
+   },
+   "mean": 0.2
+  }
+ },
+ "categories": {
+  "Comoros": {
+   "max": {
+    "series": "Oil",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Dominican Republic": {
+   "max": {
+    "series": "Gas",
+    "value": 32.1
+   },
+   "min": {
+    "series": "Bioenergy",
+    "value": 1.0
+   },
+   "total": 87.9
+  },
+  "Guam": {
+   "max": {
+    "series": "Oil",
+    "value": 95.3
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Jordan": {
+   "max": {
+    "series": "Gas",
+    "value": 77.1
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 93.3
+  },
+  "Montenegro": {
+   "max": {
+    "series": "Coal",
+    "value": 47.8
+   },
+   "min": {
+    "series": "Gas",
+    "value": 0.0
+   },
+   "total": 47.8
+  }
+ },
+ "ranks": {
+  "Coal": [
+   "Montenegro",
+   "Dominican Republic",
+   "Comoros",
+   "Guam",
+   "Jordan"
+  ],
+  "Gas": [
+   "Jordan",
+   "Dominican Republic",
+   "Comoros",
+   "Guam",
+   "Montenegro"
+  ],
+  "Solar": [
+   "Jordan",
+   "Guam",
+   "Dominican Republic",
+   "Comoros",
+   "Montenegro"
+  ],
+  "Oil": [
+   "Comoros",
+   "Guam",
+   "Dominican Republic",
+   "Jordan",
+   "Montenegro"
+  ],
+  "Bioenergy": [
+   "Dominican Republic",
+   "Comoros",
+   "Guam",
+   "Jordan",
+   "Montenegro"
+  ],
+  "_total": [
+   "Comoros",
+   "Guam",
+   "Jordan",
+   "Dominican Republic",
+   "Montenegro"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Comoros",
+   "series": "Oil",
+   "value": 100.0
+  },
+  "min": {
+   "x": "Comoros",
+   "series": "Coal",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.0,
+   "what": "value Coal at Comoros"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at Comoros"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at Comoros"
+  },
+  {
+   "value": 100.0,
+   "what": "value Oil at Comoros"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Comoros"
+  },
+  {
+   "value": 30.6,
+   "what": "value Coal at Dominican Republic"
+  },
+  {
+   "value": 32.1,
+   "what": "value Gas at Dominican Republic"
+  },
+  {
+   "value": 3.1,
+   "what": "value Solar at Dominican Republic"
+  },
+  {
+   "value": 21.1,
+   "what": "value Oil at Dominican Republic"
+  },
+  {
+   "value": 1.0,
+   "what": "value Bioenergy at Dominican Republic"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Guam"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at Guam"
+  },
+  {
+   "value": 4.7,
+   "what": "value Solar at Guam"
+  },
+  {
+   "value": 95.3,
+   "what": "value Oil at Guam"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Guam"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Jordan"
+  },
+  {
+   "value": 77.1,
+   "what": "value Gas at Jordan"
+  },
+  {
+   "value": 12.2,
+   "what": "value Solar at Jordan"
+  },
+  {
+   "value": 4.0,
+   "what": "value Oil at Jordan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Jordan"
+  },
+  {
+   "value": 47.8,
+   "what": "value Coal at Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "value Oil at Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Montenegro"
+  },
+  {
+   "value": 15.68,
+   "what": "mean Coal"
+  },
+  {
+   "value": 30.6,
+   "what": "difference Coal: Comoros vs Dominican Republic"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Comoros / Dominican Republic"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Comoros vs Guam"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Comoros vs Jordan"
+  },
+  {
+   "value": 47.8,
+   "what": "difference Coal: Comoros vs Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Comoros / Montenegro"
+  },
+  {
+   "value": 30.6,
+   "what": "difference Coal: Dominican Republic vs Guam"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Guam / Dominican Republic"
+  },
+  {
+   "value": 30.6,
+   "what": "difference Coal: Dominican Republic vs Jordan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Jordan / Dominican Republic"
+  },
+  {
+   "value": 17.2,
+   "what": "difference Coal: Dominican Republic vs Montenegro"
+  },
+  {
+   "value": 0.640167,
+   "what": "ratio Coal: Dominican Republic / Montenegro"
+  },
+  {
+   "value": 1.562092,
+   "what": "ratio Coal: Montenegro / Dominican Republic"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Guam vs Jordan"
+  },
+  {
+   "value": 47.8,
+   "what": "difference Coal: Guam vs Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Guam / Montenegro"
+  },
+  {
+   "value": 47.8,
+   "what": "difference Coal: Jordan vs Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Jordan / Montenegro"
+  },
+  {
+   "value": 21.84,
+   "what": "mean Gas"
+  },
+  {
+   "value": 32.1,
+   "what": "difference Gas: Comoros vs Dominican Republic"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Comoros / Dominican Republic"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Comoros vs Guam"
+  },
+  {
+   "value": 77.1,
+   "what": "difference Gas: Comoros vs Jordan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Comoros / Jordan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Comoros vs Montenegro"
+  },
+  {
+   "value": 32.1,
+   "what": "difference Gas: Dominican Republic vs Guam"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Guam / Dominican Republic"
+  },
+  {
+   "value": 45.0,
+   "what": "difference Gas: Dominican Republic vs Jordan"
+  },
+  {
+   "value": 0.416342,
+   "what": "ratio Gas: Dominican Republic / Jordan"
+  },
+  {
+   "value": 2.401869,
+   "what": "ratio Gas: Jordan / Dominican Republic"
+  },
+  {
+   "value": 32.1,
+   "what": "difference Gas: Dominican Republic vs Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Montenegro / Dominican Republic"
+  },
+  {
+   "value": 77.1,
+   "what": "difference Gas: Guam vs Jordan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Guam / Jordan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Gas: Guam vs Montenegro"
+  },
+  {
+   "value": 77.1,
+   "what": "difference Gas: Jordan vs Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Montenegro / Jordan"
+  },
+  {
+   "value": 4.0,
+   "what": "mean Solar"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Solar: Comoros vs Dominican Republic"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Comoros / Dominican Republic"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Solar: Comoros vs Guam"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Comoros / Guam"
+  },
+  {
+   "value": 12.2,
+   "what": "difference Solar: Comoros vs Jordan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Comoros / Jordan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Solar: Comoros vs Montenegro"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Solar: Dominican Republic vs Guam"
+  },
+  {
+   "value": 0.659574,
+   "what": "ratio Solar: Dominican Republic / Guam"
+  },
+  {
+   "value": 1.516129,
+   "what": "ratio Solar: Guam / Dominican Republic"
+  },
+  {
+   "value": 9.1,
+   "what": "difference Solar: Dominican Republic vs Jordan"
+  },
+  {
+   "value": 0.254098,
+   "what": "ratio Solar: Dominican Republic / Jordan"
+  },
+  {
+   "value": 3.935484,
+   "what": "ratio Solar: Jordan / Dominican Republic"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Solar: Dominican Republic vs Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Montenegro / Dominican Republic"
+  },
+  {
+   "value": 7.5,
+   "what": "difference Solar: Guam vs Jordan"
+  },
+  {
+   "value": 0.385246,
+   "what": "ratio Solar: Guam / Jordan"
+  },
+  {
+   "value": 2.595745,
+   "what": "ratio Solar: Jordan / Guam"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Solar: Guam vs Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Montenegro / Guam"
+  },
+  {
+   "value": 12.2,
+   "what": "difference Solar: Jordan vs Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Montenegro / Jordan"
+  },
+  {
+   "value": 44.08,
+   "what": "mean Oil"
+  },
+  {
+   "value": 78.9,
+   "what": "difference Oil: Comoros vs Dominican Republic"
+  },
+  {
+   "value": 4.739336,
+   "what": "ratio Oil: Comoros / Dominican Republic"
+  },
+  {
+   "value": 0.211,
+   "what": "ratio Oil: Dominican Republic / Comoros"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Oil: Comoros vs Guam"
+  },
+  {
+   "value": 1.049318,
+   "what": "ratio Oil: Comoros / Guam"
+  },
+  {
+   "value": 0.953,
+   "what": "ratio Oil: Guam / Comoros"
+  },
+  {
+   "value": 96.0,
+   "what": "difference Oil: Comoros vs Jordan"
+  },
+  {
+   "value": 25.0,
+   "what": "ratio Oil: Comoros / Jordan"
+  },
+  {
+   "value": 0.04,
+   "what": "ratio Oil: Jordan / Comoros"
+  },
+  {
+   "value": 100.0,
+   "what": "difference Oil: Comoros vs Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Montenegro / Comoros"
+  },
+  {
+   "value": 74.2,
+   "what": "difference Oil: Dominican Republic vs Guam"
+  },
+  {
+   "value": 0.221406,
+   "what": "ratio Oil: Dominican Republic / Guam"
+  },
+  {
+   "value": 4.516588,
+   "what": "ratio Oil: Guam / Dominican Republic"
+  },
+  {
+   "value": 17.1,
+   "what": "difference Oil: Dominican Republic vs Jordan"
+  },
+  {
+   "value": 5.275,
+   "what": "ratio Oil: Dominican Republic / Jordan"
+  },
+  {
+   "value": 0.189573,
+   "what": "ratio Oil: Jordan / Dominican Republic"
+  },
+  {
+   "value": 21.1,
+   "what": "difference Oil: Dominican Republic vs Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Montenegro / Dominican Republic"
+  },
+  {
+   "value": 91.3,
+   "what": "difference Oil: Guam vs Jordan"
+  },
+  {
+   "value": 23.825,
+   "what": "ratio Oil: Guam / Jordan"
+  },
+  {
+   "value": 0.041973,
+   "what": "ratio Oil: Jordan / Guam"
+  },
+  {
+   "value": 95.3,
+   "what": "difference Oil: Guam vs Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Montenegro / Guam"
+  },
+  {
+   "value": 4.0,
+   "what": "difference Oil: Jordan vs Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Montenegro / Jordan"
+  },
+  {
+   "value": 0.2,
+   "what": "mean Bioenergy"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Bioenergy: Comoros vs Dominican Republic"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Comoros / Dominican Republic"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Comoros vs Guam"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Comoros vs Jordan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Comoros vs Montenegro"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Bioenergy: Dominican Republic vs Guam"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Guam / Dominican Republic"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Bioenergy: Dominican Republic vs Jordan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Jordan / Dominican Republic"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Bioenergy: Dominican Republic vs Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Montenegro / Dominican Republic"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Guam vs Jordan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Guam vs Montenegro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Jordan vs Montenegro"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Comoros"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Comoros: Coal vs Gas"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Comoros: Coal vs Solar"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Comoros: Coal vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Comoros: Coal vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Comoros: Gas vs Solar"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Comoros: Gas vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Comoros: Gas vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Comoros: Solar vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Comoros: Solar vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Comoros: Oil vs Bioenergy"
+  },
+  {
+   "value": 87.9,
+   "what": "total at Dominican Republic"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at Dominican Republic: Coal vs Gas"
+  },
+  {
+   "value": 27.5,
+   "what": "difference at Dominican Republic: Coal vs Solar"
+  },
+  {
+   "value": 9.5,
+   "what": "difference at Dominican Republic: Coal vs Oil"
+  },
+  {
+   "value": 29.6,
+   "what": "difference at Dominican Republic: Coal vs Bioenergy"
+  },
+  {
+   "value": 29.0,
+   "what": "difference at Dominican Republic: Gas vs Solar"
+  },
+  {
+   "value": 11.0,
+   "what": "difference at Dominican Republic: Gas vs Oil"
+  },
+  {
+   "value": 31.1,
+   "what": "difference at Dominican Republic: Gas vs Bioenergy"
+  },
+  {
+   "value": 18.0,
+   "what": "difference at Dominican Republic: Solar vs Oil"
+  },
+  {
+   "value": 2.1,
+   "what": "difference at Dominican Republic: Solar vs Bioenergy"
+  },
+  {
+   "value": 20.1,
+   "what": "difference at Dominican Republic: Oil vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Guam"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Guam: Coal vs Gas"
+  },
+  {
+   "value": 4.7,
+   "what": "difference at Guam: Coal vs Solar"
+  },
+  {
+   "value": 95.3,
+   "what": "difference at Guam: Coal vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Guam: Coal vs Bioenergy"
+  },
+  {
+   "value": 4.7,
+   "what": "difference at Guam: Gas vs Solar"
+  },
+  {
+   "value": 95.3,
+   "what": "difference at Guam: Gas vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Guam: Gas vs Bioenergy"
+  },
+  {
+   "value": 90.6,
+   "what": "difference at Guam: Solar vs Oil"
+  },
+  {
+   "value": 4.7,
+   "what": "difference at Guam: Solar vs Bioenergy"
+  },
+  {
+   "value": 95.3,
+   "what": "difference at Guam: Oil vs Bioenergy"
+  },
+  {
+   "value": 93.3,
+   "what": "total at Jordan"
+  },
+  {
+   "value": 77.1,
+   "what": "difference at Jordan: Coal vs Gas"
+  },
+  {
+   "value": 12.2,
+   "what": "difference at Jordan: Coal vs Solar"
+  },
+  {
+   "value": 4.0,
+   "what": "difference at Jordan: Coal vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Jordan: Coal vs Bioenergy"
+  },
+  {
+   "value": 64.9,
+   "what": "difference at Jordan: Gas vs Solar"
+  },
+  {
+   "value": 73.1,
+   "what": "difference at Jordan: Gas vs Oil"
+  },
+  {
+   "value": 77.1,
+   "what": "difference at Jordan: Gas vs Bioenergy"
+  },
+  {
+   "value": 8.2,
+   "what": "difference at Jordan: Solar vs Oil"
+  },
+  {
+   "value": 12.2,
+   "what": "difference at Jordan: Solar vs Bioenergy"
+  },
+  {
+   "value": 4.0,
+   "what": "difference at Jordan: Oil vs Bioenergy"
+  },
+  {
+   "value": 47.8,
+   "what": "total at Montenegro"
+  },
+  {
+   "value": 47.8,
+   "what": "difference at Montenegro: Coal vs Gas"
+  },
+  {
+   "value": 47.8,
+   "what": "difference at Montenegro: Coal vs Solar"
+  },
+  {
+   "value": 47.8,
+   "what": "difference at Montenegro: Coal vs Oil"
+  },
+  {
+   "value": 47.8,
+   "what": "difference at Montenegro: Coal vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Montenegro: Gas vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Montenegro: Gas vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Montenegro: Gas vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Montenegro: Solar vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Montenegro: Solar vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Montenegro: Oil vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Comoros vs Guam"
+  },
+  {
+   "value": 6.7,
+   "what": "difference in total: Comoros vs Jordan"
+  },
+  {
+   "value": 12.1,
+   "what": "difference in total: Comoros vs Dominican Republic"
+  },
+  {
+   "value": 52.2,
+   "what": "difference in total: Comoros vs Montenegro"
+  },
+  {
+   "value": 6.7,
+   "what": "difference in total: Guam vs Jordan"
+  },
+  {
+   "value": 12.1,
+   "what": "difference in total: Guam vs Dominican Republic"
+  },
+  {
+   "value": 52.2,
+   "what": "difference in total: Guam vs Montenegro"
+  },
+  {
+   "value": 5.4,
+   "what": "difference in total: Jordan vs Dominican Republic"
+  },
+  {
+   "value": 45.5,
+   "what": "difference in total: Jordan vs Montenegro"
+  },
+  {
+   "value": 40.1,
+   "what": "difference in total: Dominican Republic vs Montenegro"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Comoros",
+   "Dominican Republic",
+   "Guam",
+   "Jordan",
+   "Montenegro"
+  ],
+  "series": [
+   "Coal",
+   "Gas",
+   "Solar",
+   "Oil",
+   "Bioenergy"
+  ]
+ }
+}

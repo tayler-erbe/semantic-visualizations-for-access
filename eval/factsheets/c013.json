@@ -1,0 +1,324 @@
+{
+ "id": "c013",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "million people",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Population by country, 2009",
+ "x_label": "Country",
+ "y_label": "Population (million people)",
+ "values": [
+  {
+   "x": "Colombia",
+   "series": "Population",
+   "value": 44.3
+  },
+  {
+   "x": "Costa Rica",
+   "series": "Population",
+   "value": 4.5
+  },
+  {
+   "x": "Gibraltar",
+   "series": "Population",
+   "value": 0.0
+  },
+  {
+   "x": "Kiribati",
+   "series": "Population",
+   "value": 0.1
+  },
+  {
+   "x": "Saint Pierre and Miquelon",
+   "series": "Population",
+   "value": 0.0
+  },
+  {
+   "x": "Sierra Leone",
+   "series": "Population",
+   "value": 6.1
+  }
+ ],
+ "series": {
+  "Population": {
+   "max": {
+    "at": "Colombia",
+    "value": 44.3
+   },
+   "min": {
+    "at": "Gibraltar",
+    "value": 0.0
+   },
+   "mean": 9.166666666666666
+  }
+ },
+ "categories": {
+  "Colombia": {
+   "max": {
+    "series": "Population",
+    "value": 44.3
+   },
+   "min": {
+    "series": "Population",
+    "value": 44.3
+   }
+  },
+  "Costa Rica": {
+   "max": {
+    "series": "Population",
+    "value": 4.5
+   },
+   "min": {
+    "series": "Population",
+    "value": 4.5
+   }
+  },
+  "Gibraltar": {
+   "max": {
+    "series": "Population",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Population",
+    "value": 0.0
+   }
+  },
+  "Kiribati": {
+   "max": {
+    "series": "Population",
+    "value": 0.1
+   },
+   "min": {
+    "series": "Population",
+    "value": 0.1
+   }
+  },
+  "Saint Pierre and Miquelon": {
+   "max": {
+    "series": "Population",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Population",
+    "value": 0.0
+   }
+  },
+  "Sierra Leone": {
+   "max": {
+    "series": "Population",
+    "value": 6.1
+   },
+   "min": {
+    "series": "Population",
+    "value": 6.1
+   }
+  }
+ },
+ "ranks": {
+  "Population": [
+   "Colombia",
+   "Sierra Leone",
+   "Costa Rica",
+   "Kiribati",
+   "Gibraltar",
+   "Saint Pierre and Miquelon"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Colombia",
+   "series": "Population",
+   "value": 44.3
+  },
+  "min": {
+   "x": "Gibraltar",
+   "series": "Population",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 44.3,
+   "what": "value Population at Colombia"
+  },
+  {
+   "value": 4.5,
+   "what": "value Population at Costa Rica"
+  },
+  {
+   "value": 0.0,
+   "what": "value Population at Gibraltar"
+  },
+  {
+   "value": 0.1,
+   "what": "value Population at Kiribati"
+  },
+  {
+   "value": 0.0,
+   "what": "value Population at Saint Pierre and Miquelon"
+  },
+  {
+   "value": 6.1,
+   "what": "value Population at Sierra Leone"
+  },
+  {
+   "value": 9.166667,
+   "what": "mean Population"
+  },
+  {
+   "value": 39.8,
+   "what": "difference Population: Colombia vs Costa Rica"
+  },
+  {
+   "value": 9.844444,
+   "what": "ratio Population: Colombia / Costa Rica"
+  },
+  {
+   "value": 0.10158,
+   "what": "ratio Population: Costa Rica / Colombia"
+  },
+  {
+   "value": 44.3,
+   "what": "difference Population: Colombia vs Gibraltar"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: Gibraltar / Colombia"
+  },
+  {
+   "value": 44.2,
+   "what": "difference Population: Colombia vs Kiribati"
+  },
+  {
+   "value": 443.0,
+   "what": "ratio Population: Colombia / Kiribati"
+  },
+  {
+   "value": 0.002257,
+   "what": "ratio Population: Kiribati / Colombia"
+  },
+  {
+   "value": 44.3,
+   "what": "difference Population: Colombia vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: Saint Pierre and Miquelon / Colombia"
+  },
+  {
+   "value": 38.2,
+   "what": "difference Population: Colombia vs Sierra Leone"
+  },
+  {
+   "value": 7.262295,
+   "what": "ratio Population: Colombia / Sierra Leone"
+  },
+  {
+   "value": 0.137698,
+   "what": "ratio Population: Sierra Leone / Colombia"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Population: Costa Rica vs Gibraltar"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: Gibraltar / Costa Rica"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Population: Costa Rica vs Kiribati"
+  },
+  {
+   "value": 45.0,
+   "what": "ratio Population: Costa Rica / Kiribati"
+  },
+  {
+   "value": 0.022222,
+   "what": "ratio Population: Kiribati / Costa Rica"
+  },
+  {
+   "value": 4.5,
+   "what": "difference Population: Costa Rica vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: Saint Pierre and Miquelon / Costa Rica"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Population: Costa Rica vs Sierra Leone"
+  },
+  {
+   "value": 0.737705,
+   "what": "ratio Population: Costa Rica / Sierra Leone"
+  },
+  {
+   "value": 1.355556,
+   "what": "ratio Population: Sierra Leone / Costa Rica"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Population: Gibraltar vs Kiribati"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: Gibraltar / Kiribati"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Population: Gibraltar vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 6.1,
+   "what": "difference Population: Gibraltar vs Sierra Leone"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: Gibraltar / Sierra Leone"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Population: Kiribati vs Saint Pierre and Miquelon"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: Saint Pierre and Miquelon / Kiribati"
+  },
+  {
+   "value": 6.0,
+   "what": "difference Population: Kiribati vs Sierra Leone"
+  },
+  {
+   "value": 0.016393,
+   "what": "ratio Population: Kiribati / Sierra Leone"
+  },
+  {
+   "value": 61.0,
+   "what": "ratio Population: Sierra Leone / Kiribati"
+  },
+  {
+   "value": 6.1,
+   "what": "difference Population: Saint Pierre and Miquelon vs Sierra Leone"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Population: Saint Pierre and Miquelon / Sierra Leone"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Colombia",
+   "Costa Rica",
+   "Gibraltar",
+   "Kiribati",
+   "Saint Pierre and Miquelon",
+   "Sierra Leone"
+  ],
+  "series": [
+   "Population"
+  ]
+ }
+}

@@ -1,0 +1,1266 @@
+{
+ "id": "c006",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "years",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Life expectancy at birth, 2 countries, 1971-1977",
+ "x_label": "Year",
+ "y_label": "Life expectancy at birth (years)",
+ "values": [
+  {
+   "x": "1971",
+   "series": "Hungary",
+   "value": 69.1
+  },
+  {
+   "x": "1972",
+   "series": "Hungary",
+   "value": 69.7
+  },
+  {
+   "x": "1973",
+   "series": "Hungary",
+   "value": 69.6
+  },
+  {
+   "x": "1974",
+   "series": "Hungary",
+   "value": 69.3
+  },
+  {
+   "x": "1975",
+   "series": "Hungary",
+   "value": 69.4
+  },
+  {
+   "x": "1976",
+   "series": "Hungary",
+   "value": 69.7
+  },
+  {
+   "x": "1977",
+   "series": "Hungary",
+   "value": 69.9
+  },
+  {
+   "x": "1971",
+   "series": "Montenegro",
+   "value": 70.8
+  },
+  {
+   "x": "1972",
+   "series": "Montenegro",
+   "value": 71.2
+  },
+  {
+   "x": "1973",
+   "series": "Montenegro",
+   "value": 71.6
+  },
+  {
+   "x": "1974",
+   "series": "Montenegro",
+   "value": 71.6
+  },
+  {
+   "x": "1975",
+   "series": "Montenegro",
+   "value": 71.9
+  },
+  {
+   "x": "1976",
+   "series": "Montenegro",
+   "value": 72.1
+  },
+  {
+   "x": "1977",
+   "series": "Montenegro",
+   "value": 71.8
+  }
+ ],
+ "series": {
+  "Hungary": {
+   "first": {
+    "at": "1971",
+    "value": 69.1
+   },
+   "last": {
+    "at": "1977",
+    "value": 69.9
+   },
+   "change": 0.8000000000000114,
+   "direction": "up",
+   "pct_change": 1.1577424023155014,
+   "max": {
+    "at": "1977",
+    "value": 69.9
+   },
+   "min": {
+    "at": "1971",
+    "value": 69.1
+   },
+   "mean": 69.52857142857142,
+   "largest_step": {
+    "from": "1971",
+    "to": "1972",
+    "change": 0.6000000000000085
+   },
+   "steps": [
+    {
+     "from": "1971",
+     "to": "1972",
+     "change": 0.6000000000000085,
+     "direction": "up"
+    },
+    {
+     "from": "1972",
+     "to": "1973",
+     "change": -0.10000000000000853,
+     "direction": "down"
+    },
+    {
+     "from": "1973",
+     "to": "1974",
+     "change": -0.29999999999999716,
+     "direction": "down"
+    },
+    {
+     "from": "1974",
+     "to": "1975",
+     "change": 0.10000000000000853,
+     "direction": "up"
+    },
+    {
+     "from": "1975",
+     "to": "1976",
+     "change": 0.29999999999999716,
+     "direction": "up"
+    },
+    {
+     "from": "1976",
+     "to": "1977",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    }
+   ]
+  },
+  "Montenegro": {
+   "first": {
+    "at": "1971",
+    "value": 70.8
+   },
+   "last": {
+    "at": "1977",
+    "value": 71.8
+   },
+   "change": 1.0,
+   "direction": "up",
+   "pct_change": 1.4124293785310735,
+   "max": {
+    "at": "1976",
+    "value": 72.1
+   },
+   "min": {
+    "at": "1971",
+    "value": 70.8
+   },
+   "mean": 71.57142857142857,
+   "largest_step": {
+    "from": "1971",
+    "to": "1972",
+    "change": 0.4000000000000057
+   },
+   "steps": [
+    {
+     "from": "1971",
+     "to": "1972",
+     "change": 0.4000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "1972",
+     "to": "1973",
+     "change": 0.3999999999999915,
+     "direction": "up"
+    },
+    {
+     "from": "1973",
+     "to": "1974",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1974",
+     "to": "1975",
+     "change": 0.30000000000001137,
+     "direction": "up"
+    },
+    {
+     "from": "1975",
+     "to": "1976",
+     "change": 0.19999999999998863,
+     "direction": "up"
+    },
+    {
+     "from": "1976",
+     "to": "1977",
+     "change": -0.29999999999999716,
+     "direction": "down"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1971": {
+   "max": {
+    "series": "Montenegro",
+    "value": 70.8
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 69.1
+   }
+  },
+  "1972": {
+   "max": {
+    "series": "Montenegro",
+    "value": 71.2
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 69.7
+   }
+  },
+  "1973": {
+   "max": {
+    "series": "Montenegro",
+    "value": 71.6
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 69.6
+   }
+  },
+  "1974": {
+   "max": {
+    "series": "Montenegro",
+    "value": 71.6
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 69.3
+   }
+  },
+  "1975": {
+   "max": {
+    "series": "Montenegro",
+    "value": 71.9
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 69.4
+   }
+  },
+  "1976": {
+   "max": {
+    "series": "Montenegro",
+    "value": 72.1
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 69.7
+   }
+  },
+  "1977": {
+   "max": {
+    "series": "Montenegro",
+    "value": 71.8
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 69.9
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1976",
+   "series": "Montenegro",
+   "value": 72.1
+  },
+  "min": {
+   "x": "1971",
+   "series": "Hungary",
+   "value": 69.1
+  }
+ },
+ "numbers": [
+  {
+   "value": 69.1,
+   "what": "value Hungary at 1971"
+  },
+  {
+   "value": 69.7,
+   "what": "value Hungary at 1972"
+  },
+  {
+   "value": 69.6,
+   "what": "value Hungary at 1973"
+  },
+  {
+   "value": 69.3,
+   "what": "value Hungary at 1974"
+  },
+  {
+   "value": 69.4,
+   "what": "value Hungary at 1975"
+  },
+  {
+   "value": 69.7,
+   "what": "value Hungary at 1976"
+  },
+  {
+   "value": 69.9,
+   "what": "value Hungary at 1977"
+  },
+  {
+   "value": 70.8,
+   "what": "value Montenegro at 1971"
+  },
+  {
+   "value": 71.2,
+   "what": "value Montenegro at 1972"
+  },
+  {
+   "value": 71.6,
+   "what": "value Montenegro at 1973"
+  },
+  {
+   "value": 71.6,
+   "what": "value Montenegro at 1974"
+  },
+  {
+   "value": 71.9,
+   "what": "value Montenegro at 1975"
+  },
+  {
+   "value": 72.1,
+   "what": "value Montenegro at 1976"
+  },
+  {
+   "value": 71.8,
+   "what": "value Montenegro at 1977"
+  },
+  {
+   "value": 0.8,
+   "what": "change Hungary 1971 to 1977"
+  },
+  {
+   "value": 69.528571,
+   "what": "mean Hungary"
+  },
+  {
+   "value": 1.157742,
+   "what": "percent change Hungary"
+  },
+  {
+   "value": 0.6,
+   "what": "change Hungary 1971 to 1972"
+  },
+  {
+   "value": 0.868307,
+   "what": "percent change Hungary 1971 to 1972"
+  },
+  {
+   "value": 0.5,
+   "what": "change Hungary 1971 to 1973"
+  },
+  {
+   "value": 0.723589,
+   "what": "percent change Hungary 1971 to 1973"
+  },
+  {
+   "value": 0.2,
+   "what": "change Hungary 1971 to 1974"
+  },
+  {
+   "value": 0.289436,
+   "what": "percent change Hungary 1971 to 1974"
+  },
+  {
+   "value": 0.3,
+   "what": "change Hungary 1971 to 1975"
+  },
+  {
+   "value": 0.434153,
+   "what": "percent change Hungary 1971 to 1975"
+  },
+  {
+   "value": 0.6,
+   "what": "change Hungary 1971 to 1976"
+  },
+  {
+   "value": 0.868307,
+   "what": "percent change Hungary 1971 to 1976"
+  },
+  {
+   "value": 0.8,
+   "what": "change Hungary 1971 to 1977"
+  },
+  {
+   "value": 1.157742,
+   "what": "percent change Hungary 1971 to 1977"
+  },
+  {
+   "value": 0.1,
+   "what": "change Hungary 1972 to 1973"
+  },
+  {
+   "value": 0.143472,
+   "what": "percent change Hungary 1972 to 1973"
+  },
+  {
+   "value": 0.4,
+   "what": "change Hungary 1972 to 1974"
+  },
+  {
+   "value": 0.573888,
+   "what": "percent change Hungary 1972 to 1974"
+  },
+  {
+   "value": 0.3,
+   "what": "change Hungary 1972 to 1975"
+  },
+  {
+   "value": 0.430416,
+   "what": "percent change Hungary 1972 to 1975"
+  },
+  {
+   "value": 0.0,
+   "what": "change Hungary 1972 to 1976"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Hungary 1972 to 1976"
+  },
+  {
+   "value": 0.2,
+   "what": "change Hungary 1972 to 1977"
+  },
+  {
+   "value": 0.286944,
+   "what": "percent change Hungary 1972 to 1977"
+  },
+  {
+   "value": 0.3,
+   "what": "change Hungary 1973 to 1974"
+  },
+  {
+   "value": 0.431034,
+   "what": "percent change Hungary 1973 to 1974"
+  },
+  {
+   "value": 0.2,
+   "what": "change Hungary 1973 to 1975"
+  },
+  {
+   "value": 0.287356,
+   "what": "percent change Hungary 1973 to 1975"
+  },
+  {
+   "value": 0.1,
+   "what": "change Hungary 1973 to 1976"
+  },
+  {
+   "value": 0.143678,
+   "what": "percent change Hungary 1973 to 1976"
+  },
+  {
+   "value": 0.3,
+   "what": "change Hungary 1973 to 1977"
+  },
+  {
+   "value": 0.431034,
+   "what": "percent change Hungary 1973 to 1977"
+  },
+  {
+   "value": 0.1,
+   "what": "change Hungary 1974 to 1975"
+  },
+  {
+   "value": 0.1443,
+   "what": "percent change Hungary 1974 to 1975"
+  },
+  {
+   "value": 0.4,
+   "what": "change Hungary 1974 to 1976"
+  },
+  {
+   "value": 0.577201,
+   "what": "percent change Hungary 1974 to 1976"
+  },
+  {
+   "value": 0.6,
+   "what": "change Hungary 1974 to 1977"
+  },
+  {
+   "value": 0.865801,
+   "what": "percent change Hungary 1974 to 1977"
+  },
+  {
+   "value": 0.3,
+   "what": "change Hungary 1975 to 1976"
+  },
+  {
+   "value": 0.432277,
+   "what": "percent change Hungary 1975 to 1976"
+  },
+  {
+   "value": 0.5,
+   "what": "change Hungary 1975 to 1977"
+  },
+  {
+   "value": 0.720461,
+   "what": "percent change Hungary 1975 to 1977"
+  },
+  {
+   "value": 0.2,
+   "what": "change Hungary 1976 to 1977"
+  },
+  {
+   "value": 0.286944,
+   "what": "percent change Hungary 1976 to 1977"
+  },
+  {
+   "value": 1.0,
+   "what": "change Montenegro 1971 to 1977"
+  },
+  {
+   "value": 71.571429,
+   "what": "mean Montenegro"
+  },
+  {
+   "value": 1.412429,
+   "what": "percent change Montenegro"
+  },
+  {
+   "value": 0.4,
+   "what": "change Montenegro 1971 to 1972"
+  },
+  {
+   "value": 0.564972,
+   "what": "percent change Montenegro 1971 to 1972"
+  },
+  {
+   "value": 0.8,
+   "what": "change Montenegro 1971 to 1973"
+  },
+  {
+   "value": 1.129944,
+   "what": "percent change Montenegro 1971 to 1973"
+  },
+  {
+   "value": 0.8,
+   "what": "change Montenegro 1971 to 1974"
+  },
+  {
+   "value": 1.129944,
+   "what": "percent change Montenegro 1971 to 1974"
+  },
+  {
+   "value": 1.1,
+   "what": "change Montenegro 1971 to 1975"
+  },
+  {
+   "value": 1.553672,
+   "what": "percent change Montenegro 1971 to 1975"
+  },
+  {
+   "value": 1.3,
+   "what": "change Montenegro 1971 to 1976"
+  },
+  {
+   "value": 1.836158,
+   "what": "percent change Montenegro 1971 to 1976"
+  },
+  {
+   "value": 1.0,
+   "what": "change Montenegro 1971 to 1977"
+  },
+  {
+   "value": 1.412429,
+   "what": "percent change Montenegro 1971 to 1977"
+  },
+  {
+   "value": 0.4,
+   "what": "change Montenegro 1972 to 1973"
+  },
+  {
+   "value": 0.561798,
+   "what": "percent change Montenegro 1972 to 1973"
+  },
+  {
+   "value": 0.4,
+   "what": "change Montenegro 1972 to 1974"
+  },
+  {
+   "value": 0.561798,
+   "what": "percent change Montenegro 1972 to 1974"
+  },
+  {
+   "value": 0.7,
+   "what": "change Montenegro 1972 to 1975"
+  },
+  {
+   "value": 0.983146,
+   "what": "percent change Montenegro 1972 to 1975"
+  },
+  {
+   "value": 0.9,
+   "what": "change Montenegro 1972 to 1976"
+  },
+  {
+   "value": 1.264045,
+   "what": "percent change Montenegro 1972 to 1976"
+  },
+  {
+   "value": 0.6,
+   "what": "change Montenegro 1972 to 1977"
+  },
+  {
+   "value": 0.842697,
+   "what": "percent change Montenegro 1972 to 1977"
+  },
+  {
+   "value": 0.0,
+   "what": "change Montenegro 1973 to 1974"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Montenegro 1973 to 1974"
+  },
+  {
+   "value": 0.3,
+   "what": "change Montenegro 1973 to 1975"
+  },
+  {
+   "value": 0.418994,
+   "what": "percent change Montenegro 1973 to 1975"
+  },
+  {
+   "value": 0.5,
+   "what": "change Montenegro 1973 to 1976"
+  },
+  {
+   "value": 0.698324,
+   "what": "percent change Montenegro 1973 to 1976"
+  },
+  {
+   "value": 0.2,
+   "what": "change Montenegro 1973 to 1977"
+  },
+  {
+   "value": 0.27933,
+   "what": "percent change Montenegro 1973 to 1977"
+  },
+  {
+   "value": 0.3,
+   "what": "change Montenegro 1974 to 1975"
+  },
+  {
+   "value": 0.418994,
+   "what": "percent change Montenegro 1974 to 1975"
+  },
+  {
+   "value": 0.5,
+   "what": "change Montenegro 1974 to 1976"
+  },
+  {
+   "value": 0.698324,
+   "what": "percent change Montenegro 1974 to 1976"
+  },
+  {
+   "value": 0.2,
+   "what": "change Montenegro 1974 to 1977"
+  },
+  {
+   "value": 0.27933,
+   "what": "percent change Montenegro 1974 to 1977"
+  },
+  {
+   "value": 0.2,
+   "what": "change Montenegro 1975 to 1976"
+  },
+  {
+   "value": 0.278164,
+   "what": "percent change Montenegro 1975 to 1976"
+  },
+  {
+   "value": 0.1,
+   "what": "change Montenegro 1975 to 1977"
+  },
+  {
+   "value": 0.139082,
+   "what": "percent change Montenegro 1975 to 1977"
+  },
+  {
+   "value": 0.3,
+   "what": "change Montenegro 1976 to 1977"
+  },
+  {
+   "value": 0.416089,
+   "what": "percent change Montenegro 1976 to 1977"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Hungary: 1971 vs 1972"
+  },
+  {
+   "value": 0.991392,
+   "what": "ratio Hungary: 1971 / 1972"
+  },
+  {
+   "value": 1.008683,
+   "what": "ratio Hungary: 1972 / 1971"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Hungary: 1971 vs 1973"
+  },
+  {
+   "value": 0.992816,
+   "what": "ratio Hungary: 1971 / 1973"
+  },
+  {
+   "value": 1.007236,
+   "what": "ratio Hungary: 1973 / 1971"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Hungary: 1971 vs 1974"
+  },
+  {
+   "value": 0.997114,
+   "what": "ratio Hungary: 1971 / 1974"
+  },
+  {
+   "value": 1.002894,
+   "what": "ratio Hungary: 1974 / 1971"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Hungary: 1971 vs 1975"
+  },
+  {
+   "value": 0.995677,
+   "what": "ratio Hungary: 1971 / 1975"
+  },
+  {
+   "value": 1.004342,
+   "what": "ratio Hungary: 1975 / 1971"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Hungary: 1971 vs 1976"
+  },
+  {
+   "value": 0.991392,
+   "what": "ratio Hungary: 1971 / 1976"
+  },
+  {
+   "value": 1.008683,
+   "what": "ratio Hungary: 1976 / 1971"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Hungary: 1971 vs 1977"
+  },
+  {
+   "value": 0.988555,
+   "what": "ratio Hungary: 1971 / 1977"
+  },
+  {
+   "value": 1.011577,
+   "what": "ratio Hungary: 1977 / 1971"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Hungary: 1972 vs 1973"
+  },
+  {
+   "value": 1.001437,
+   "what": "ratio Hungary: 1972 / 1973"
+  },
+  {
+   "value": 0.998565,
+   "what": "ratio Hungary: 1973 / 1972"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Hungary: 1972 vs 1974"
+  },
+  {
+   "value": 1.005772,
+   "what": "ratio Hungary: 1972 / 1974"
+  },
+  {
+   "value": 0.994261,
+   "what": "ratio Hungary: 1974 / 1972"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Hungary: 1972 vs 1975"
+  },
+  {
+   "value": 1.004323,
+   "what": "ratio Hungary: 1972 / 1975"
+  },
+  {
+   "value": 0.995696,
+   "what": "ratio Hungary: 1975 / 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Hungary: 1972 vs 1976"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Hungary: 1972 / 1976"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Hungary: 1976 / 1972"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Hungary: 1972 vs 1977"
+  },
+  {
+   "value": 0.997139,
+   "what": "ratio Hungary: 1972 / 1977"
+  },
+  {
+   "value": 1.002869,
+   "what": "ratio Hungary: 1977 / 1972"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Hungary: 1973 vs 1974"
+  },
+  {
+   "value": 1.004329,
+   "what": "ratio Hungary: 1973 / 1974"
+  },
+  {
+   "value": 0.99569,
+   "what": "ratio Hungary: 1974 / 1973"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Hungary: 1973 vs 1975"
+  },
+  {
+   "value": 1.002882,
+   "what": "ratio Hungary: 1973 / 1975"
+  },
+  {
+   "value": 0.997126,
+   "what": "ratio Hungary: 1975 / 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Hungary: 1973 vs 1976"
+  },
+  {
+   "value": 0.998565,
+   "what": "ratio Hungary: 1973 / 1976"
+  },
+  {
+   "value": 1.001437,
+   "what": "ratio Hungary: 1976 / 1973"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Hungary: 1973 vs 1977"
+  },
+  {
+   "value": 0.995708,
+   "what": "ratio Hungary: 1973 / 1977"
+  },
+  {
+   "value": 1.00431,
+   "what": "ratio Hungary: 1977 / 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Hungary: 1974 vs 1975"
+  },
+  {
+   "value": 0.998559,
+   "what": "ratio Hungary: 1974 / 1975"
+  },
+  {
+   "value": 1.001443,
+   "what": "ratio Hungary: 1975 / 1974"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Hungary: 1974 vs 1976"
+  },
+  {
+   "value": 0.994261,
+   "what": "ratio Hungary: 1974 / 1976"
+  },
+  {
+   "value": 1.005772,
+   "what": "ratio Hungary: 1976 / 1974"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Hungary: 1974 vs 1977"
+  },
+  {
+   "value": 0.991416,
+   "what": "ratio Hungary: 1974 / 1977"
+  },
+  {
+   "value": 1.008658,
+   "what": "ratio Hungary: 1977 / 1974"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Hungary: 1975 vs 1976"
+  },
+  {
+   "value": 0.995696,
+   "what": "ratio Hungary: 1975 / 1976"
+  },
+  {
+   "value": 1.004323,
+   "what": "ratio Hungary: 1976 / 1975"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Hungary: 1975 vs 1977"
+  },
+  {
+   "value": 0.992847,
+   "what": "ratio Hungary: 1975 / 1977"
+  },
+  {
+   "value": 1.007205,
+   "what": "ratio Hungary: 1977 / 1975"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Hungary: 1976 vs 1977"
+  },
+  {
+   "value": 0.997139,
+   "what": "ratio Hungary: 1976 / 1977"
+  },
+  {
+   "value": 1.002869,
+   "what": "ratio Hungary: 1977 / 1976"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Montenegro: 1971 vs 1972"
+  },
+  {
+   "value": 0.994382,
+   "what": "ratio Montenegro: 1971 / 1972"
+  },
+  {
+   "value": 1.00565,
+   "what": "ratio Montenegro: 1972 / 1971"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Montenegro: 1971 vs 1973"
+  },
+  {
+   "value": 0.988827,
+   "what": "ratio Montenegro: 1971 / 1973"
+  },
+  {
+   "value": 1.011299,
+   "what": "ratio Montenegro: 1973 / 1971"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Montenegro: 1971 vs 1974"
+  },
+  {
+   "value": 0.988827,
+   "what": "ratio Montenegro: 1971 / 1974"
+  },
+  {
+   "value": 1.011299,
+   "what": "ratio Montenegro: 1974 / 1971"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Montenegro: 1971 vs 1975"
+  },
+  {
+   "value": 0.984701,
+   "what": "ratio Montenegro: 1971 / 1975"
+  },
+  {
+   "value": 1.015537,
+   "what": "ratio Montenegro: 1975 / 1971"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Montenegro: 1971 vs 1976"
+  },
+  {
+   "value": 0.981969,
+   "what": "ratio Montenegro: 1971 / 1976"
+  },
+  {
+   "value": 1.018362,
+   "what": "ratio Montenegro: 1976 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Montenegro: 1971 vs 1977"
+  },
+  {
+   "value": 0.986072,
+   "what": "ratio Montenegro: 1971 / 1977"
+  },
+  {
+   "value": 1.014124,
+   "what": "ratio Montenegro: 1977 / 1971"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Montenegro: 1972 vs 1973"
+  },
+  {
+   "value": 0.994413,
+   "what": "ratio Montenegro: 1972 / 1973"
+  },
+  {
+   "value": 1.005618,
+   "what": "ratio Montenegro: 1973 / 1972"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Montenegro: 1972 vs 1974"
+  },
+  {
+   "value": 0.994413,
+   "what": "ratio Montenegro: 1972 / 1974"
+  },
+  {
+   "value": 1.005618,
+   "what": "ratio Montenegro: 1974 / 1972"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Montenegro: 1972 vs 1975"
+  },
+  {
+   "value": 0.990264,
+   "what": "ratio Montenegro: 1972 / 1975"
+  },
+  {
+   "value": 1.009831,
+   "what": "ratio Montenegro: 1975 / 1972"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Montenegro: 1972 vs 1976"
+  },
+  {
+   "value": 0.987517,
+   "what": "ratio Montenegro: 1972 / 1976"
+  },
+  {
+   "value": 1.01264,
+   "what": "ratio Montenegro: 1976 / 1972"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Montenegro: 1972 vs 1977"
+  },
+  {
+   "value": 0.991643,
+   "what": "ratio Montenegro: 1972 / 1977"
+  },
+  {
+   "value": 1.008427,
+   "what": "ratio Montenegro: 1977 / 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Montenegro: 1973 vs 1974"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Montenegro: 1973 / 1974"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Montenegro: 1974 / 1973"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Montenegro: 1973 vs 1975"
+  },
+  {
+   "value": 0.995828,
+   "what": "ratio Montenegro: 1973 / 1975"
+  },
+  {
+   "value": 1.00419,
+   "what": "ratio Montenegro: 1975 / 1973"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Montenegro: 1973 vs 1976"
+  },
+  {
+   "value": 0.993065,
+   "what": "ratio Montenegro: 1973 / 1976"
+  },
+  {
+   "value": 1.006983,
+   "what": "ratio Montenegro: 1976 / 1973"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Montenegro: 1973 vs 1977"
+  },
+  {
+   "value": 0.997214,
+   "what": "ratio Montenegro: 1973 / 1977"
+  },
+  {
+   "value": 1.002793,
+   "what": "ratio Montenegro: 1977 / 1973"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Montenegro: 1974 vs 1975"
+  },
+  {
+   "value": 0.995828,
+   "what": "ratio Montenegro: 1974 / 1975"
+  },
+  {
+   "value": 1.00419,
+   "what": "ratio Montenegro: 1975 / 1974"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Montenegro: 1974 vs 1976"
+  },
+  {
+   "value": 0.993065,
+   "what": "ratio Montenegro: 1974 / 1976"
+  },
+  {
+   "value": 1.006983,
+   "what": "ratio Montenegro: 1976 / 1974"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Montenegro: 1974 vs 1977"
+  },
+  {
+   "value": 0.997214,
+   "what": "ratio Montenegro: 1974 / 1977"
+  },
+  {
+   "value": 1.002793,
+   "what": "ratio Montenegro: 1977 / 1974"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Montenegro: 1975 vs 1976"
+  },
+  {
+   "value": 0.997226,
+   "what": "ratio Montenegro: 1975 / 1976"
+  },
+  {
+   "value": 1.002782,
+   "what": "ratio Montenegro: 1976 / 1975"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Montenegro: 1975 vs 1977"
+  },
+  {
+   "value": 1.001393,
+   "what": "ratio Montenegro: 1975 / 1977"
+  },
+  {
+   "value": 0.998609,
+   "what": "ratio Montenegro: 1977 / 1975"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Montenegro: 1976 vs 1977"
+  },
+  {
+   "value": 1.004178,
+   "what": "ratio Montenegro: 1976 / 1977"
+  },
+  {
+   "value": 0.995839,
+   "what": "ratio Montenegro: 1977 / 1976"
+  },
+  {
+   "value": 1.7,
+   "what": "difference at 1971: Hungary vs Montenegro"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at 1972: Hungary vs Montenegro"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at 1973: Hungary vs Montenegro"
+  },
+  {
+   "value": 2.3,
+   "what": "difference at 1974: Hungary vs Montenegro"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at 1975: Hungary vs Montenegro"
+  },
+  {
+   "value": 2.4,
+   "what": "difference at 1976: Hungary vs Montenegro"
+  },
+  {
+   "value": 1.9,
+   "what": "difference at 1977: Hungary vs Montenegro"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1971",
+   "1972",
+   "1973",
+   "1974",
+   "1975",
+   "1976",
+   "1977"
+  ],
+  "series": [
+   "Hungary",
+   "Montenegro"
+  ]
+ }
+}

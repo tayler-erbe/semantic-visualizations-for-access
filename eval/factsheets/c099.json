@@ -1,0 +1,679 @@
+{
+ "id": "c099",
+ "type": "stacked_bar",
+ "complexity": "2-4",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from nuclear, oil and bioenergy, 2023",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Czechia",
+   "series": "Nuclear",
+   "value": 40.1
+  },
+  {
+   "x": "Czechia",
+   "series": "Oil",
+   "value": 0.8
+  },
+  {
+   "x": "Czechia",
+   "series": "Bioenergy",
+   "value": 6.8
+  },
+  {
+   "x": "Kyrgyzstan",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "Kyrgyzstan",
+   "series": "Oil",
+   "value": 0.4
+  },
+  {
+   "x": "Kyrgyzstan",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Seychelles",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "Seychelles",
+   "series": "Oil",
+   "value": 85.5
+  },
+  {
+   "x": "Seychelles",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Slovenia",
+   "series": "Nuclear",
+   "value": 36.0
+  },
+  {
+   "x": "Slovenia",
+   "series": "Oil",
+   "value": 0.1
+  },
+  {
+   "x": "Slovenia",
+   "series": "Bioenergy",
+   "value": 1.9
+  },
+  {
+   "x": "Turkmenistan",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "Turkmenistan",
+   "series": "Oil",
+   "value": 0.0
+  },
+  {
+   "x": "Turkmenistan",
+   "series": "Bioenergy",
+   "value": 0.0
+  }
+ ],
+ "series": {
+  "Nuclear": {
+   "max": {
+    "at": "Czechia",
+    "value": 40.1
+   },
+   "min": {
+    "at": "Kyrgyzstan",
+    "value": 0.0
+   },
+   "mean": 15.219999999999999
+  },
+  "Oil": {
+   "max": {
+    "at": "Seychelles",
+    "value": 85.5
+   },
+   "min": {
+    "at": "Turkmenistan",
+    "value": 0.0
+   },
+   "mean": 17.36
+  },
+  "Bioenergy": {
+   "max": {
+    "at": "Czechia",
+    "value": 6.8
+   },
+   "min": {
+    "at": "Kyrgyzstan",
+    "value": 0.0
+   },
+   "mean": 1.7399999999999998
+  }
+ },
+ "categories": {
+  "Czechia": {
+   "max": {
+    "series": "Nuclear",
+    "value": 40.1
+   },
+   "min": {
+    "series": "Oil",
+    "value": 0.8
+   },
+   "total": 47.7
+  },
+  "Kyrgyzstan": {
+   "max": {
+    "series": "Oil",
+    "value": 0.4
+   },
+   "min": {
+    "series": "Nuclear",
+    "value": 0.0
+   },
+   "total": 0.4
+  },
+  "Seychelles": {
+   "max": {
+    "series": "Oil",
+    "value": 85.5
+   },
+   "min": {
+    "series": "Nuclear",
+    "value": 0.0
+   },
+   "total": 85.5
+  },
+  "Slovenia": {
+   "max": {
+    "series": "Nuclear",
+    "value": 36.0
+   },
+   "min": {
+    "series": "Oil",
+    "value": 0.1
+   },
+   "total": 38.0
+  },
+  "Turkmenistan": {
+   "max": {
+    "series": "Nuclear",
+    "value": 0.0
+   },
+   "min": {
+    "series": "Nuclear",
+    "value": 0.0
+   },
+   "total": 0.0
+  }
+ },
+ "ranks": {
+  "Nuclear": [
+   "Czechia",
+   "Slovenia",
+   "Kyrgyzstan",
+   "Seychelles",
+   "Turkmenistan"
+  ],
+  "Oil": [
+   "Seychelles",
+   "Czechia",
+   "Kyrgyzstan",
+   "Slovenia",
+   "Turkmenistan"
+  ],
+  "Bioenergy": [
+   "Czechia",
+   "Slovenia",
+   "Kyrgyzstan",
+   "Seychelles",
+   "Turkmenistan"
+  ],
+  "_total": [
+   "Seychelles",
+   "Czechia",
+   "Slovenia",
+   "Kyrgyzstan",
+   "Turkmenistan"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Seychelles",
+   "series": "Oil",
+   "value": 85.5
+  },
+  "min": {
+   "x": "Kyrgyzstan",
+   "series": "Nuclear",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 40.1,
+   "what": "value Nuclear at Czechia"
+  },
+  {
+   "value": 0.8,
+   "what": "value Oil at Czechia"
+  },
+  {
+   "value": 6.8,
+   "what": "value Bioenergy at Czechia"
+  },
+  {
+   "value": 0.0,
+   "what": "value Nuclear at Kyrgyzstan"
+  },
+  {
+   "value": 0.4,
+   "what": "value Oil at Kyrgyzstan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Kyrgyzstan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Nuclear at Seychelles"
+  },
+  {
+   "value": 85.5,
+   "what": "value Oil at Seychelles"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Seychelles"
+  },
+  {
+   "value": 36.0,
+   "what": "value Nuclear at Slovenia"
+  },
+  {
+   "value": 0.1,
+   "what": "value Oil at Slovenia"
+  },
+  {
+   "value": 1.9,
+   "what": "value Bioenergy at Slovenia"
+  },
+  {
+   "value": 0.0,
+   "what": "value Nuclear at Turkmenistan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Oil at Turkmenistan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Turkmenistan"
+  },
+  {
+   "value": 15.22,
+   "what": "mean Nuclear"
+  },
+  {
+   "value": 40.1,
+   "what": "difference Nuclear: Czechia vs Kyrgyzstan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Nuclear: Kyrgyzstan / Czechia"
+  },
+  {
+   "value": 40.1,
+   "what": "difference Nuclear: Czechia vs Seychelles"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Nuclear: Seychelles / Czechia"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Nuclear: Czechia vs Slovenia"
+  },
+  {
+   "value": 1.113889,
+   "what": "ratio Nuclear: Czechia / Slovenia"
+  },
+  {
+   "value": 0.897756,
+   "what": "ratio Nuclear: Slovenia / Czechia"
+  },
+  {
+   "value": 40.1,
+   "what": "difference Nuclear: Czechia vs Turkmenistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Nuclear: Turkmenistan / Czechia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Kyrgyzstan vs Seychelles"
+  },
+  {
+   "value": 36.0,
+   "what": "difference Nuclear: Kyrgyzstan vs Slovenia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Nuclear: Kyrgyzstan / Slovenia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Kyrgyzstan vs Turkmenistan"
+  },
+  {
+   "value": 36.0,
+   "what": "difference Nuclear: Seychelles vs Slovenia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Nuclear: Seychelles / Slovenia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Seychelles vs Turkmenistan"
+  },
+  {
+   "value": 36.0,
+   "what": "difference Nuclear: Slovenia vs Turkmenistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Nuclear: Turkmenistan / Slovenia"
+  },
+  {
+   "value": 17.36,
+   "what": "mean Oil"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Oil: Czechia vs Kyrgyzstan"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Oil: Czechia / Kyrgyzstan"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Oil: Kyrgyzstan / Czechia"
+  },
+  {
+   "value": 84.7,
+   "what": "difference Oil: Czechia vs Seychelles"
+  },
+  {
+   "value": 0.009357,
+   "what": "ratio Oil: Czechia / Seychelles"
+  },
+  {
+   "value": 106.875,
+   "what": "ratio Oil: Seychelles / Czechia"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Oil: Czechia vs Slovenia"
+  },
+  {
+   "value": 8.0,
+   "what": "ratio Oil: Czechia / Slovenia"
+  },
+  {
+   "value": 0.125,
+   "what": "ratio Oil: Slovenia / Czechia"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Oil: Czechia vs Turkmenistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Turkmenistan / Czechia"
+  },
+  {
+   "value": 85.1,
+   "what": "difference Oil: Kyrgyzstan vs Seychelles"
+  },
+  {
+   "value": 0.004678,
+   "what": "ratio Oil: Kyrgyzstan / Seychelles"
+  },
+  {
+   "value": 213.75,
+   "what": "ratio Oil: Seychelles / Kyrgyzstan"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Oil: Kyrgyzstan vs Slovenia"
+  },
+  {
+   "value": 4.0,
+   "what": "ratio Oil: Kyrgyzstan / Slovenia"
+  },
+  {
+   "value": 0.25,
+   "what": "ratio Oil: Slovenia / Kyrgyzstan"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Oil: Kyrgyzstan vs Turkmenistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Turkmenistan / Kyrgyzstan"
+  },
+  {
+   "value": 85.4,
+   "what": "difference Oil: Seychelles vs Slovenia"
+  },
+  {
+   "value": 855.0,
+   "what": "ratio Oil: Seychelles / Slovenia"
+  },
+  {
+   "value": 0.00117,
+   "what": "ratio Oil: Slovenia / Seychelles"
+  },
+  {
+   "value": 85.5,
+   "what": "difference Oil: Seychelles vs Turkmenistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Turkmenistan / Seychelles"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Oil: Slovenia vs Turkmenistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Oil: Turkmenistan / Slovenia"
+  },
+  {
+   "value": 1.74,
+   "what": "mean Bioenergy"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Bioenergy: Czechia vs Kyrgyzstan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Kyrgyzstan / Czechia"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Bioenergy: Czechia vs Seychelles"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Seychelles / Czechia"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Bioenergy: Czechia vs Slovenia"
+  },
+  {
+   "value": 3.578947,
+   "what": "ratio Bioenergy: Czechia / Slovenia"
+  },
+  {
+   "value": 0.279412,
+   "what": "ratio Bioenergy: Slovenia / Czechia"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Bioenergy: Czechia vs Turkmenistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Turkmenistan / Czechia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Kyrgyzstan vs Seychelles"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Bioenergy: Kyrgyzstan vs Slovenia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Kyrgyzstan / Slovenia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Kyrgyzstan vs Turkmenistan"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Bioenergy: Seychelles vs Slovenia"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Seychelles / Slovenia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Seychelles vs Turkmenistan"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Bioenergy: Slovenia vs Turkmenistan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Turkmenistan / Slovenia"
+  },
+  {
+   "value": 47.7,
+   "what": "total at Czechia"
+  },
+  {
+   "value": 39.3,
+   "what": "difference at Czechia: Nuclear vs Oil"
+  },
+  {
+   "value": 33.3,
+   "what": "difference at Czechia: Nuclear vs Bioenergy"
+  },
+  {
+   "value": 6.0,
+   "what": "difference at Czechia: Oil vs Bioenergy"
+  },
+  {
+   "value": 0.4,
+   "what": "total at Kyrgyzstan"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at Kyrgyzstan: Nuclear vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Kyrgyzstan: Nuclear vs Bioenergy"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at Kyrgyzstan: Oil vs Bioenergy"
+  },
+  {
+   "value": 85.5,
+   "what": "total at Seychelles"
+  },
+  {
+   "value": 85.5,
+   "what": "difference at Seychelles: Nuclear vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Seychelles: Nuclear vs Bioenergy"
+  },
+  {
+   "value": 85.5,
+   "what": "difference at Seychelles: Oil vs Bioenergy"
+  },
+  {
+   "value": 38.0,
+   "what": "total at Slovenia"
+  },
+  {
+   "value": 35.9,
+   "what": "difference at Slovenia: Nuclear vs Oil"
+  },
+  {
+   "value": 34.1,
+   "what": "difference at Slovenia: Nuclear vs Bioenergy"
+  },
+  {
+   "value": 1.8,
+   "what": "difference at Slovenia: Oil vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "total at Turkmenistan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Turkmenistan: Nuclear vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Turkmenistan: Nuclear vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Turkmenistan: Oil vs Bioenergy"
+  },
+  {
+   "value": 37.8,
+   "what": "difference in total: Seychelles vs Czechia"
+  },
+  {
+   "value": 47.5,
+   "what": "difference in total: Seychelles vs Slovenia"
+  },
+  {
+   "value": 85.1,
+   "what": "difference in total: Seychelles vs Kyrgyzstan"
+  },
+  {
+   "value": 85.5,
+   "what": "difference in total: Seychelles vs Turkmenistan"
+  },
+  {
+   "value": 9.7,
+   "what": "difference in total: Czechia vs Slovenia"
+  },
+  {
+   "value": 47.3,
+   "what": "difference in total: Czechia vs Kyrgyzstan"
+  },
+  {
+   "value": 47.7,
+   "what": "difference in total: Czechia vs Turkmenistan"
+  },
+  {
+   "value": 37.6,
+   "what": "difference in total: Slovenia vs Kyrgyzstan"
+  },
+  {
+   "value": 38.0,
+   "what": "difference in total: Slovenia vs Turkmenistan"
+  },
+  {
+   "value": 0.4,
+   "what": "difference in total: Kyrgyzstan vs Turkmenistan"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Czechia",
+   "Kyrgyzstan",
+   "Seychelles",
+   "Slovenia",
+   "Turkmenistan"
+  ],
+  "series": [
+   "Nuclear",
+   "Oil",
+   "Bioenergy"
+  ]
+ }
+}

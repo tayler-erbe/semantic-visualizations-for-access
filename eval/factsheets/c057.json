@@ -1,0 +1,879 @@
+{
+ "id": "c057",
+ "type": "stacked_bar",
+ "complexity": "2-4",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from coal, hydro, nuclear and oil, 2017",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "American Samoa",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "American Samoa",
+   "series": "Hydro",
+   "value": 0.0
+  },
+  {
+   "x": "American Samoa",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "American Samoa",
+   "series": "Oil",
+   "value": 100.0
+  },
+  {
+   "x": "Botswana",
+   "series": "Coal",
+   "value": 99.7
+  },
+  {
+   "x": "Botswana",
+   "series": "Hydro",
+   "value": 0.0
+  },
+  {
+   "x": "Botswana",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "Botswana",
+   "series": "Oil",
+   "value": 0.3
+  },
+  {
+   "x": "Dominica",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Dominica",
+   "series": "Hydro",
+   "value": 23.1
+  },
+  {
+   "x": "Dominica",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "Dominica",
+   "series": "Oil",
+   "value": 76.9
+  },
+  {
+   "x": "Greece",
+   "series": "Coal",
+   "value": 34.2
+  },
+  {
+   "x": "Greece",
+   "series": "Hydro",
+   "value": 7.2
+  },
+  {
+   "x": "Greece",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "Greece",
+   "series": "Oil",
+   "value": 9.3
+  },
+  {
+   "x": "Honduras",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Honduras",
+   "series": "Hydro",
+   "value": 31.7
+  },
+  {
+   "x": "Honduras",
+   "series": "Nuclear",
+   "value": 0.0
+  },
+  {
+   "x": "Honduras",
+   "series": "Oil",
+   "value": 42.6
+  }
+ ],
+ "series": {
+  "Coal": {
+   "max": {
+    "at": "Botswana",
+    "value": 99.7
+   },
+   "min": {
+    "at": "American Samoa",
+    "value": 0.0
+   },
+   "mean": 26.78
+  },
+  "Hydro": {
+   "max": {
+    "at": "Honduras",
+    "value": 31.7
+   },
+   "min": {
+    "at": "American Samoa",
+    "value": 0.0
+   },
+   "mean": 12.4
+  },
+  "Nuclear": {
+   "max": {
+    "at": "American Samoa",
+    "value": 0.0
+   },
+   "min": {
+    "at": "American Samoa",
+    "value": 0.0
+   },
+   "mean": 0.0
+  },
+  "Oil": {
+   "max": {
+    "at": "American Samoa",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Botswana",
+    "value": 0.3
+   },
+   "mean": 45.82
+  }
+ },
+ "categories": {
+  "American Samoa": {
+   "max": {
+    "series": "Oil",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Botswana": {
+   "max": {
+    "series": "Coal",
+    "value": 99.7
+   },
+   "min": {
+    "series": "Hydro",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Dominica": {
+   "max": {
+    "series": "Oil",
+    "value": 76.9
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Greece": {
+   "max": {
+    "series": "Coal",
+    "value": 34.2
+   },
+   "min": {
+    "series": "Nuclear",
+    "value": 0.0
+   },
+   "total": 50.7
+  },
+  "Honduras": {
+   "max": {
+    "series": "Oil",
+    "value": 42.6
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 74.3
+  }
+ },
+ "ranks": {
+  "Coal": [
+   "Botswana",
+   "Greece",
+   "American Samoa",
+   "Dominica",
+   "Honduras"
+  ],
+  "Hydro": [
+   "Honduras",
+   "Dominica",
+   "Greece",
+   "American Samoa",
+   "Botswana"
+  ],
+  "Nuclear": [
+   "American Samoa",
+   "Botswana",
+   "Dominica",
+   "Greece",
+   "Honduras"
+  ],
+  "Oil": [
+   "American Samoa",
+   "Dominica",
+   "Honduras",
+   "Greece",
+   "Botswana"
+  ],
+  "_total": [
+   "American Samoa",
+   "Botswana",
+   "Dominica",
+   "Honduras",
+   "Greece"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "American Samoa",
+   "series": "Oil",
+   "value": 100.0
+  },
+  "min": {
+   "x": "American Samoa",
+   "series": "Coal",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.0,
+   "what": "value Coal at American Samoa"
+  },
+  {
+   "value": 0.0,
+   "what": "value Hydro at American Samoa"
+  },
+  {
+   "value": 0.0,
+   "what": "value Nuclear at American Samoa"
+  },
+  {
+   "value": 100.0,
+   "what": "value Oil at American Samoa"
+  },
+  {
+   "value": 99.7,
+   "what": "value Coal at Botswana"
+  },
+  {
+   "value": 0.0,
+   "what": "value Hydro at Botswana"
+  },
+  {
+   "value": 0.0,
+   "what": "value Nuclear at Botswana"
+  },
+  {
+   "value": 0.3,
+   "what": "value Oil at Botswana"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Dominica"
+  },
+  {
+   "value": 23.1,
+   "what": "value Hydro at Dominica"
+  },
+  {
+   "value": 0.0,
+   "what": "value Nuclear at Dominica"
+  },
+  {
+   "value": 76.9,
+   "what": "value Oil at Dominica"
+  },
+  {
+   "value": 34.2,
+   "what": "value Coal at Greece"
+  },
+  {
+   "value": 7.2,
+   "what": "value Hydro at Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "value Nuclear at Greece"
+  },
+  {
+   "value": 9.3,
+   "what": "value Oil at Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Honduras"
+  },
+  {
+   "value": 31.7,
+   "what": "value Hydro at Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "value Nuclear at Honduras"
+  },
+  {
+   "value": 42.6,
+   "what": "value Oil at Honduras"
+  },
+  {
+   "value": 26.78,
+   "what": "mean Coal"
+  },
+  {
+   "value": 99.7,
+   "what": "difference Coal: American Samoa vs Botswana"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: American Samoa / Botswana"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: American Samoa vs Dominica"
+  },
+  {
+   "value": 34.2,
+   "what": "difference Coal: American Samoa vs Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: American Samoa / Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: American Samoa vs Honduras"
+  },
+  {
+   "value": 99.7,
+   "what": "difference Coal: Botswana vs Dominica"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Dominica / Botswana"
+  },
+  {
+   "value": 65.5,
+   "what": "difference Coal: Botswana vs Greece"
+  },
+  {
+   "value": 2.915205,
+   "what": "ratio Coal: Botswana / Greece"
+  },
+  {
+   "value": 0.343029,
+   "what": "ratio Coal: Greece / Botswana"
+  },
+  {
+   "value": 99.7,
+   "what": "difference Coal: Botswana vs Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Honduras / Botswana"
+  },
+  {
+   "value": 34.2,
+   "what": "difference Coal: Dominica vs Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Dominica / Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Dominica vs Honduras"
+  },
+  {
+   "value": 34.2,
+   "what": "difference Coal: Greece vs Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Honduras / Greece"
+  },
+  {
+   "value": 12.4,
+   "what": "mean Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Hydro: American Samoa vs Botswana"
+  },
+  {
+   "value": 23.1,
+   "what": "difference Hydro: American Samoa vs Dominica"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: American Samoa / Dominica"
+  },
+  {
+   "value": 7.2,
+   "what": "difference Hydro: American Samoa vs Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: American Samoa / Greece"
+  },
+  {
+   "value": 31.7,
+   "what": "difference Hydro: American Samoa vs Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: American Samoa / Honduras"
+  },
+  {
+   "value": 23.1,
+   "what": "difference Hydro: Botswana vs Dominica"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Botswana / Dominica"
+  },
+  {
+   "value": 7.2,
+   "what": "difference Hydro: Botswana vs Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Botswana / Greece"
+  },
+  {
+   "value": 31.7,
+   "what": "difference Hydro: Botswana vs Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Botswana / Honduras"
+  },
+  {
+   "value": 15.9,
+   "what": "difference Hydro: Dominica vs Greece"
+  },
+  {
+   "value": 3.208333,
+   "what": "ratio Hydro: Dominica / Greece"
+  },
+  {
+   "value": 0.311688,
+   "what": "ratio Hydro: Greece / Dominica"
+  },
+  {
+   "value": 8.6,
+   "what": "difference Hydro: Dominica vs Honduras"
+  },
+  {
+   "value": 0.728707,
+   "what": "ratio Hydro: Dominica / Honduras"
+  },
+  {
+   "value": 1.372294,
+   "what": "ratio Hydro: Honduras / Dominica"
+  },
+  {
+   "value": 24.5,
+   "what": "difference Hydro: Greece vs Honduras"
+  },
+  {
+   "value": 0.227129,
+   "what": "ratio Hydro: Greece / Honduras"
+  },
+  {
+   "value": 4.402778,
+   "what": "ratio Hydro: Honduras / Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "mean Nuclear"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: American Samoa vs Botswana"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: American Samoa vs Dominica"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: American Samoa vs Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: American Samoa vs Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Botswana vs Dominica"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Botswana vs Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Botswana vs Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Dominica vs Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Dominica vs Honduras"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Nuclear: Greece vs Honduras"
+  },
+  {
+   "value": 45.82,
+   "what": "mean Oil"
+  },
+  {
+   "value": 99.7,
+   "what": "difference Oil: American Samoa vs Botswana"
+  },
+  {
+   "value": 333.333333,
+   "what": "ratio Oil: American Samoa / Botswana"
+  },
+  {
+   "value": 0.003,
+   "what": "ratio Oil: Botswana / American Samoa"
+  },
+  {
+   "value": 23.1,
+   "what": "difference Oil: American Samoa vs Dominica"
+  },
+  {
+   "value": 1.30039,
+   "what": "ratio Oil: American Samoa / Dominica"
+  },
+  {
+   "value": 0.769,
+   "what": "ratio Oil: Dominica / American Samoa"
+  },
+  {
+   "value": 90.7,
+   "what": "difference Oil: American Samoa vs Greece"
+  },
+  {
+   "value": 10.752688,
+   "what": "ratio Oil: American Samoa / Greece"
+  },
+  {
+   "value": 0.093,
+   "what": "ratio Oil: Greece / American Samoa"
+  },
+  {
+   "value": 57.4,
+   "what": "difference Oil: American Samoa vs Honduras"
+  },
+  {
+   "value": 2.347418,
+   "what": "ratio Oil: American Samoa / Honduras"
+  },
+  {
+   "value": 0.426,
+   "what": "ratio Oil: Honduras / American Samoa"
+  },
+  {
+   "value": 76.6,
+   "what": "difference Oil: Botswana vs Dominica"
+  },
+  {
+   "value": 0.003901,
+   "what": "ratio Oil: Botswana / Dominica"
+  },
+  {
+   "value": 256.333333,
+   "what": "ratio Oil: Dominica / Botswana"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Oil: Botswana vs Greece"
+  },
+  {
+   "value": 0.032258,
+   "what": "ratio Oil: Botswana / Greece"
+  },
+  {
+   "value": 31.0,
+   "what": "ratio Oil: Greece / Botswana"
+  },
+  {
+   "value": 42.3,
+   "what": "difference Oil: Botswana vs Honduras"
+  },
+  {
+   "value": 0.007042,
+   "what": "ratio Oil: Botswana / Honduras"
+  },
+  {
+   "value": 142.0,
+   "what": "ratio Oil: Honduras / Botswana"
+  },
+  {
+   "value": 67.6,
+   "what": "difference Oil: Dominica vs Greece"
+  },
+  {
+   "value": 8.268817,
+   "what": "ratio Oil: Dominica / Greece"
+  },
+  {
+   "value": 0.120936,
+   "what": "ratio Oil: Greece / Dominica"
+  },
+  {
+   "value": 34.3,
+   "what": "difference Oil: Dominica vs Honduras"
+  },
+  {
+   "value": 1.805164,
+   "what": "ratio Oil: Dominica / Honduras"
+  },
+  {
+   "value": 0.553966,
+   "what": "ratio Oil: Honduras / Dominica"
+  },
+  {
+   "value": 33.3,
+   "what": "difference Oil: Greece vs Honduras"
+  },
+  {
+   "value": 0.21831,
+   "what": "ratio Oil: Greece / Honduras"
+  },
+  {
+   "value": 4.580645,
+   "what": "ratio Oil: Honduras / Greece"
+  },
+  {
+   "value": 100.0,
+   "what": "total at American Samoa"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at American Samoa: Coal vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at American Samoa: Coal vs Nuclear"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at American Samoa: Coal vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at American Samoa: Hydro vs Nuclear"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at American Samoa: Hydro vs Oil"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at American Samoa: Nuclear vs Oil"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Botswana"
+  },
+  {
+   "value": 99.7,
+   "what": "difference at Botswana: Coal vs Hydro"
+  },
+  {
+   "value": 99.7,
+   "what": "difference at Botswana: Coal vs Nuclear"
+  },
+  {
+   "value": 99.4,
+   "what": "difference at Botswana: Coal vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Botswana: Hydro vs Nuclear"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at Botswana: Hydro vs Oil"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at Botswana: Nuclear vs Oil"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Dominica"
+  },
+  {
+   "value": 23.1,
+   "what": "difference at Dominica: Coal vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Dominica: Coal vs Nuclear"
+  },
+  {
+   "value": 76.9,
+   "what": "difference at Dominica: Coal vs Oil"
+  },
+  {
+   "value": 23.1,
+   "what": "difference at Dominica: Hydro vs Nuclear"
+  },
+  {
+   "value": 53.8,
+   "what": "difference at Dominica: Hydro vs Oil"
+  },
+  {
+   "value": 76.9,
+   "what": "difference at Dominica: Nuclear vs Oil"
+  },
+  {
+   "value": 50.7,
+   "what": "total at Greece"
+  },
+  {
+   "value": 27.0,
+   "what": "difference at Greece: Coal vs Hydro"
+  },
+  {
+   "value": 34.2,
+   "what": "difference at Greece: Coal vs Nuclear"
+  },
+  {
+   "value": 24.9,
+   "what": "difference at Greece: Coal vs Oil"
+  },
+  {
+   "value": 7.2,
+   "what": "difference at Greece: Hydro vs Nuclear"
+  },
+  {
+   "value": 2.1,
+   "what": "difference at Greece: Hydro vs Oil"
+  },
+  {
+   "value": 9.3,
+   "what": "difference at Greece: Nuclear vs Oil"
+  },
+  {
+   "value": 74.3,
+   "what": "total at Honduras"
+  },
+  {
+   "value": 31.7,
+   "what": "difference at Honduras: Coal vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Honduras: Coal vs Nuclear"
+  },
+  {
+   "value": 42.6,
+   "what": "difference at Honduras: Coal vs Oil"
+  },
+  {
+   "value": 31.7,
+   "what": "difference at Honduras: Hydro vs Nuclear"
+  },
+  {
+   "value": 10.9,
+   "what": "difference at Honduras: Hydro vs Oil"
+  },
+  {
+   "value": 42.6,
+   "what": "difference at Honduras: Nuclear vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: American Samoa vs Botswana"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: American Samoa vs Dominica"
+  },
+  {
+   "value": 25.7,
+   "what": "difference in total: American Samoa vs Honduras"
+  },
+  {
+   "value": 49.3,
+   "what": "difference in total: American Samoa vs Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Botswana vs Dominica"
+  },
+  {
+   "value": 25.7,
+   "what": "difference in total: Botswana vs Honduras"
+  },
+  {
+   "value": 49.3,
+   "what": "difference in total: Botswana vs Greece"
+  },
+  {
+   "value": 25.7,
+   "what": "difference in total: Dominica vs Honduras"
+  },
+  {
+   "value": 49.3,
+   "what": "difference in total: Dominica vs Greece"
+  },
+  {
+   "value": 23.6,
+   "what": "difference in total: Honduras vs Greece"
+  }
+ ],
+ "entities": {
+  "x": [
+   "American Samoa",
+   "Botswana",
+   "Dominica",
+   "Greece",
+   "Honduras"
+  ],
+  "series": [
+   "Coal",
+   "Hydro",
+   "Nuclear",
+   "Oil"
+  ]
+ }
+}

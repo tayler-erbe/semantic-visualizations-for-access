@@ -1,0 +1,592 @@
+{
+ "id": "c031",
+ "type": "grouped_bar",
+ "complexity": "2-4",
+ "unit": "million tonnes",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": "series",
+ "title": "Annual CO2 emissions by country, 1990 to 2010",
+ "x_label": "Country",
+ "y_label": "Annual CO2 emissions (million tonnes)",
+ "values": [
+  {
+   "x": "Chad",
+   "series": "1990",
+   "value": 0.4
+  },
+  {
+   "x": "Chad",
+   "series": "2000",
+   "value": 0.5
+  },
+  {
+   "x": "Chad",
+   "series": "2010",
+   "value": 1.2
+  },
+  {
+   "x": "Greece",
+   "series": "1990",
+   "value": 83.4
+  },
+  {
+   "x": "Greece",
+   "series": "2000",
+   "value": 103.0
+  },
+  {
+   "x": "Greece",
+   "series": "2010",
+   "value": 97.4
+  },
+  {
+   "x": "Sudan",
+   "series": "1990",
+   "value": 4.8
+  },
+  {
+   "x": "Sudan",
+   "series": "2000",
+   "value": 5.5
+  },
+  {
+   "x": "Sudan",
+   "series": "2010",
+   "value": 15.3
+  }
+ ],
+ "series": {
+  "Chad": {
+   "first": {
+    "at": "1990",
+    "value": 0.4
+   },
+   "last": {
+    "at": "2010",
+    "value": 1.2
+   },
+   "change": 0.7999999999999999,
+   "direction": "up",
+   "pct_change": 199.99999999999997,
+   "max": {
+    "at": "2010",
+    "value": 1.2
+   },
+   "min": {
+    "at": "1990",
+    "value": 0.4
+   },
+   "mean": 0.7000000000000001,
+   "largest_step": {
+    "from": "2000",
+    "to": "2010",
+    "change": 0.7
+   },
+   "steps": [
+    {
+     "from": "1990",
+     "to": "2000",
+     "change": 0.09999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "2000",
+     "to": "2010",
+     "change": 0.7,
+     "direction": "up"
+    }
+   ]
+  },
+  "Greece": {
+   "first": {
+    "at": "1990",
+    "value": 83.4
+   },
+   "last": {
+    "at": "2010",
+    "value": 97.4
+   },
+   "change": 14.0,
+   "direction": "up",
+   "pct_change": 16.786570743405274,
+   "max": {
+    "at": "2000",
+    "value": 103.0
+   },
+   "min": {
+    "at": "1990",
+    "value": 83.4
+   },
+   "mean": 94.60000000000001,
+   "largest_step": {
+    "from": "1990",
+    "to": "2000",
+    "change": 19.599999999999994
+   },
+   "steps": [
+    {
+     "from": "1990",
+     "to": "2000",
+     "change": 19.599999999999994,
+     "direction": "up"
+    },
+    {
+     "from": "2000",
+     "to": "2010",
+     "change": -5.599999999999994,
+     "direction": "down"
+    }
+   ]
+  },
+  "Sudan": {
+   "first": {
+    "at": "1990",
+    "value": 4.8
+   },
+   "last": {
+    "at": "2010",
+    "value": 15.3
+   },
+   "change": 10.5,
+   "direction": "up",
+   "pct_change": 218.75,
+   "max": {
+    "at": "2010",
+    "value": 15.3
+   },
+   "min": {
+    "at": "1990",
+    "value": 4.8
+   },
+   "mean": 8.533333333333333,
+   "largest_step": {
+    "from": "2000",
+    "to": "2010",
+    "change": 9.8
+   },
+   "steps": [
+    {
+     "from": "1990",
+     "to": "2000",
+     "change": 0.7000000000000002,
+     "direction": "up"
+    },
+    {
+     "from": "2000",
+     "to": "2010",
+     "change": 9.8,
+     "direction": "up"
+    }
+   ]
+  },
+  "1990": {
+   "max": {
+    "at": "Greece",
+    "value": 83.4
+   },
+   "min": {
+    "at": "Chad",
+    "value": 0.4
+   },
+   "mean": 29.533333333333335
+  },
+  "2000": {
+   "max": {
+    "at": "Greece",
+    "value": 103.0
+   },
+   "min": {
+    "at": "Chad",
+    "value": 0.5
+   },
+   "mean": 36.333333333333336
+  },
+  "2010": {
+   "max": {
+    "at": "Greece",
+    "value": 97.4
+   },
+   "min": {
+    "at": "Chad",
+    "value": 1.2
+   },
+   "mean": 37.96666666666667
+  }
+ },
+ "categories": {
+  "Chad": {
+   "max": {
+    "series": "2010",
+    "value": 1.2
+   },
+   "min": {
+    "series": "1990",
+    "value": 0.4
+   }
+  },
+  "Greece": {
+   "max": {
+    "series": "2000",
+    "value": 103.0
+   },
+   "min": {
+    "series": "1990",
+    "value": 83.4
+   }
+  },
+  "Sudan": {
+   "max": {
+    "series": "2010",
+    "value": 15.3
+   },
+   "min": {
+    "series": "1990",
+    "value": 4.8
+   }
+  }
+ },
+ "ranks": {
+  "1990": [
+   "Greece",
+   "Sudan",
+   "Chad"
+  ],
+  "2000": [
+   "Greece",
+   "Sudan",
+   "Chad"
+  ],
+  "2010": [
+   "Greece",
+   "Sudan",
+   "Chad"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Greece",
+   "series": "2000",
+   "value": 103.0
+  },
+  "min": {
+   "x": "Chad",
+   "series": "1990",
+   "value": 0.4
+  }
+ },
+ "numbers": [
+  {
+   "value": 0.4,
+   "what": "value 1990 at Chad"
+  },
+  {
+   "value": 0.5,
+   "what": "value 2000 at Chad"
+  },
+  {
+   "value": 1.2,
+   "what": "value 2010 at Chad"
+  },
+  {
+   "value": 83.4,
+   "what": "value 1990 at Greece"
+  },
+  {
+   "value": 103.0,
+   "what": "value 2000 at Greece"
+  },
+  {
+   "value": 97.4,
+   "what": "value 2010 at Greece"
+  },
+  {
+   "value": 4.8,
+   "what": "value 1990 at Sudan"
+  },
+  {
+   "value": 5.5,
+   "what": "value 2000 at Sudan"
+  },
+  {
+   "value": 15.3,
+   "what": "value 2010 at Sudan"
+  },
+  {
+   "value": 0.8,
+   "what": "change Chad 1990 to 2010"
+  },
+  {
+   "value": 0.7,
+   "what": "mean Chad"
+  },
+  {
+   "value": 200.0,
+   "what": "percent change Chad"
+  },
+  {
+   "value": 0.1,
+   "what": "change Chad 1990 to 2000"
+  },
+  {
+   "value": 25.0,
+   "what": "percent change Chad 1990 to 2000"
+  },
+  {
+   "value": 0.8,
+   "what": "change Chad 1990 to 2010"
+  },
+  {
+   "value": 200.0,
+   "what": "percent change Chad 1990 to 2010"
+  },
+  {
+   "value": 0.7,
+   "what": "change Chad 2000 to 2010"
+  },
+  {
+   "value": 140.0,
+   "what": "percent change Chad 2000 to 2010"
+  },
+  {
+   "value": 14.0,
+   "what": "change Greece 1990 to 2010"
+  },
+  {
+   "value": 94.6,
+   "what": "mean Greece"
+  },
+  {
+   "value": 16.786571,
+   "what": "percent change Greece"
+  },
+  {
+   "value": 19.6,
+   "what": "change Greece 1990 to 2000"
+  },
+  {
+   "value": 23.501199,
+   "what": "percent change Greece 1990 to 2000"
+  },
+  {
+   "value": 14.0,
+   "what": "change Greece 1990 to 2010"
+  },
+  {
+   "value": 16.786571,
+   "what": "percent change Greece 1990 to 2010"
+  },
+  {
+   "value": 5.6,
+   "what": "change Greece 2000 to 2010"
+  },
+  {
+   "value": 5.436893,
+   "what": "percent change Greece 2000 to 2010"
+  },
+  {
+   "value": 10.5,
+   "what": "change Sudan 1990 to 2010"
+  },
+  {
+   "value": 8.533333,
+   "what": "mean Sudan"
+  },
+  {
+   "value": 218.75,
+   "what": "percent change Sudan"
+  },
+  {
+   "value": 0.7,
+   "what": "change Sudan 1990 to 2000"
+  },
+  {
+   "value": 14.583333,
+   "what": "percent change Sudan 1990 to 2000"
+  },
+  {
+   "value": 10.5,
+   "what": "change Sudan 1990 to 2010"
+  },
+  {
+   "value": 218.75,
+   "what": "percent change Sudan 1990 to 2010"
+  },
+  {
+   "value": 9.8,
+   "what": "change Sudan 2000 to 2010"
+  },
+  {
+   "value": 178.181818,
+   "what": "percent change Sudan 2000 to 2010"
+  },
+  {
+   "value": 29.533333,
+   "what": "mean 1990"
+  },
+  {
+   "value": 83.0,
+   "what": "difference 1990: Chad vs Greece"
+  },
+  {
+   "value": 0.004796,
+   "what": "ratio 1990: Chad / Greece"
+  },
+  {
+   "value": 208.5,
+   "what": "ratio 1990: Greece / Chad"
+  },
+  {
+   "value": 4.4,
+   "what": "difference 1990: Chad vs Sudan"
+  },
+  {
+   "value": 0.083333,
+   "what": "ratio 1990: Chad / Sudan"
+  },
+  {
+   "value": 12.0,
+   "what": "ratio 1990: Sudan / Chad"
+  },
+  {
+   "value": 78.6,
+   "what": "difference 1990: Greece vs Sudan"
+  },
+  {
+   "value": 17.375,
+   "what": "ratio 1990: Greece / Sudan"
+  },
+  {
+   "value": 0.057554,
+   "what": "ratio 1990: Sudan / Greece"
+  },
+  {
+   "value": 36.333333,
+   "what": "mean 2000"
+  },
+  {
+   "value": 102.5,
+   "what": "difference 2000: Chad vs Greece"
+  },
+  {
+   "value": 0.004854,
+   "what": "ratio 2000: Chad / Greece"
+  },
+  {
+   "value": 206.0,
+   "what": "ratio 2000: Greece / Chad"
+  },
+  {
+   "value": 5.0,
+   "what": "difference 2000: Chad vs Sudan"
+  },
+  {
+   "value": 0.090909,
+   "what": "ratio 2000: Chad / Sudan"
+  },
+  {
+   "value": 11.0,
+   "what": "ratio 2000: Sudan / Chad"
+  },
+  {
+   "value": 97.5,
+   "what": "difference 2000: Greece vs Sudan"
+  },
+  {
+   "value": 18.727273,
+   "what": "ratio 2000: Greece / Sudan"
+  },
+  {
+   "value": 0.053398,
+   "what": "ratio 2000: Sudan / Greece"
+  },
+  {
+   "value": 37.966667,
+   "what": "mean 2010"
+  },
+  {
+   "value": 96.2,
+   "what": "difference 2010: Chad vs Greece"
+  },
+  {
+   "value": 0.01232,
+   "what": "ratio 2010: Chad / Greece"
+  },
+  {
+   "value": 81.166667,
+   "what": "ratio 2010: Greece / Chad"
+  },
+  {
+   "value": 14.1,
+   "what": "difference 2010: Chad vs Sudan"
+  },
+  {
+   "value": 0.078431,
+   "what": "ratio 2010: Chad / Sudan"
+  },
+  {
+   "value": 12.75,
+   "what": "ratio 2010: Sudan / Chad"
+  },
+  {
+   "value": 82.1,
+   "what": "difference 2010: Greece vs Sudan"
+  },
+  {
+   "value": 6.366013,
+   "what": "ratio 2010: Greece / Sudan"
+  },
+  {
+   "value": 0.157084,
+   "what": "ratio 2010: Sudan / Greece"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Chad: 1990 vs 2000"
+  },
+  {
+   "value": 0.8,
+   "what": "difference at Chad: 1990 vs 2010"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at Chad: 2000 vs 2010"
+  },
+  {
+   "value": 19.6,
+   "what": "difference at Greece: 1990 vs 2000"
+  },
+  {
+   "value": 14.0,
+   "what": "difference at Greece: 1990 vs 2010"
+  },
+  {
+   "value": 5.6,
+   "what": "difference at Greece: 2000 vs 2010"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at Sudan: 1990 vs 2000"
+  },
+  {
+   "value": 10.5,
+   "what": "difference at Sudan: 1990 vs 2010"
+  },
+  {
+   "value": 9.8,
+   "what": "difference at Sudan: 2000 vs 2010"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Chad",
+   "Greece",
+   "Sudan"
+  ],
+  "series": [
+   "1990",
+   "2000",
+   "2010"
+  ]
+ }
+}

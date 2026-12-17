@@ -1,0 +1,1461 @@
+{
+ "id": "c108",
+ "type": "line",
+ "complexity": "1",
+ "unit": "international $",
+ "decimals": 0,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "GDP per person, Dominican Republic, 2000-2020",
+ "x_label": "Year",
+ "y_label": "GDP per person (international $)",
+ "values": [
+  {
+   "x": "2000",
+   "series": "Dominican Republic",
+   "value": 10896.0
+  },
+  {
+   "x": "2002",
+   "series": "Dominican Republic",
+   "value": 11313.0
+  },
+  {
+   "x": "2004",
+   "series": "Dominican Republic",
+   "value": 11131.0
+  },
+  {
+   "x": "2006",
+   "series": "Dominican Republic",
+   "value": 12962.0
+  },
+  {
+   "x": "2008",
+   "series": "Dominican Republic",
+   "value": 14030.0
+  },
+  {
+   "x": "2010",
+   "series": "Dominican Republic",
+   "value": 14975.0
+  },
+  {
+   "x": "2012",
+   "series": "Dominican Republic",
+   "value": 15487.0
+  },
+  {
+   "x": "2014",
+   "series": "Dominican Republic",
+   "value": 16994.0
+  },
+  {
+   "x": "2016",
+   "series": "Dominican Republic",
+   "value": 18969.0
+  },
+  {
+   "x": "2018",
+   "series": "Dominican Republic",
+   "value": 20663.0
+  },
+  {
+   "x": "2020",
+   "series": "Dominican Republic",
+   "value": 19545.0
+  }
+ ],
+ "series": {
+  "Dominican Republic": {
+   "first": {
+    "at": "2000",
+    "value": 10896.0
+   },
+   "last": {
+    "at": "2020",
+    "value": 19545.0
+   },
+   "change": 8649.0,
+   "direction": "up",
+   "pct_change": 79.37775330396477,
+   "max": {
+    "at": "2018",
+    "value": 20663.0
+   },
+   "min": {
+    "at": "2000",
+    "value": 10896.0
+   },
+   "mean": 15178.636363636364,
+   "largest_step": {
+    "from": "2014",
+    "to": "2016",
+    "change": 1975.0
+   },
+   "steps": [
+    {
+     "from": "2000",
+     "to": "2002",
+     "change": 417.0,
+     "direction": "up"
+    },
+    {
+     "from": "2002",
+     "to": "2004",
+     "change": -182.0,
+     "direction": "down"
+    },
+    {
+     "from": "2004",
+     "to": "2006",
+     "change": 1831.0,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2008",
+     "change": 1068.0,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2010",
+     "change": 945.0,
+     "direction": "up"
+    },
+    {
+     "from": "2010",
+     "to": "2012",
+     "change": 512.0,
+     "direction": "up"
+    },
+    {
+     "from": "2012",
+     "to": "2014",
+     "change": 1507.0,
+     "direction": "up"
+    },
+    {
+     "from": "2014",
+     "to": "2016",
+     "change": 1975.0,
+     "direction": "up"
+    },
+    {
+     "from": "2016",
+     "to": "2018",
+     "change": 1694.0,
+     "direction": "up"
+    },
+    {
+     "from": "2018",
+     "to": "2020",
+     "change": -1118.0,
+     "direction": "down"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "2000": {
+   "max": {
+    "series": "Dominican Republic",
+    "value": 10896.0
+   },
+   "min": {
+    "series": "Dominican Republic",
+    "value": 10896.0
+   }
+  },
+  "2002": {
+   "max": {
+    "series": "Dominican Republic",
+    "value": 11313.0
+   },
+   "min": {
+    "series": "Dominican Republic",
+    "value": 11313.0
+   }
+  },
+  "2004": {
+   "max": {
+    "series": "Dominican Republic",
+    "value": 11131.0
+   },
+   "min": {
+    "series": "Dominican Republic",
+    "value": 11131.0
+   }
+  },
+  "2006": {
+   "max": {
+    "series": "Dominican Republic",
+    "value": 12962.0
+   },
+   "min": {
+    "series": "Dominican Republic",
+    "value": 12962.0
+   }
+  },
+  "2008": {
+   "max": {
+    "series": "Dominican Republic",
+    "value": 14030.0
+   },
+   "min": {
+    "series": "Dominican Republic",
+    "value": 14030.0
+   }
+  },
+  "2010": {
+   "max": {
+    "series": "Dominican Republic",
+    "value": 14975.0
+   },
+   "min": {
+    "series": "Dominican Republic",
+    "value": 14975.0
+   }
+  },
+  "2012": {
+   "max": {
+    "series": "Dominican Republic",
+    "value": 15487.0
+   },
+   "min": {
+    "series": "Dominican Republic",
+    "value": 15487.0
+   }
+  },
+  "2014": {
+   "max": {
+    "series": "Dominican Republic",
+    "value": 16994.0
+   },
+   "min": {
+    "series": "Dominican Republic",
+    "value": 16994.0
+   }
+  },
+  "2016": {
+   "max": {
+    "series": "Dominican Republic",
+    "value": 18969.0
+   },
+   "min": {
+    "series": "Dominican Republic",
+    "value": 18969.0
+   }
+  },
+  "2018": {
+   "max": {
+    "series": "Dominican Republic",
+    "value": 20663.0
+   },
+   "min": {
+    "series": "Dominican Republic",
+    "value": 20663.0
+   }
+  },
+  "2020": {
+   "max": {
+    "series": "Dominican Republic",
+    "value": 19545.0
+   },
+   "min": {
+    "series": "Dominican Republic",
+    "value": 19545.0
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2018",
+   "series": "Dominican Republic",
+   "value": 20663.0
+  },
+  "min": {
+   "x": "2000",
+   "series": "Dominican Republic",
+   "value": 10896.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 10896.0,
+   "what": "value Dominican Republic at 2000"
+  },
+  {
+   "value": 11313.0,
+   "what": "value Dominican Republic at 2002"
+  },
+  {
+   "value": 11131.0,
+   "what": "value Dominican Republic at 2004"
+  },
+  {
+   "value": 12962.0,
+   "what": "value Dominican Republic at 2006"
+  },
+  {
+   "value": 14030.0,
+   "what": "value Dominican Republic at 2008"
+  },
+  {
+   "value": 14975.0,
+   "what": "value Dominican Republic at 2010"
+  },
+  {
+   "value": 15487.0,
+   "what": "value Dominican Republic at 2012"
+  },
+  {
+   "value": 16994.0,
+   "what": "value Dominican Republic at 2014"
+  },
+  {
+   "value": 18969.0,
+   "what": "value Dominican Republic at 2016"
+  },
+  {
+   "value": 20663.0,
+   "what": "value Dominican Republic at 2018"
+  },
+  {
+   "value": 19545.0,
+   "what": "value Dominican Republic at 2020"
+  },
+  {
+   "value": 8649.0,
+   "what": "change Dominican Republic 2000 to 2020"
+  },
+  {
+   "value": 15178.636364,
+   "what": "mean Dominican Republic"
+  },
+  {
+   "value": 79.377753,
+   "what": "percent change Dominican Republic"
+  },
+  {
+   "value": 417.0,
+   "what": "change Dominican Republic 2000 to 2002"
+  },
+  {
+   "value": 3.827093,
+   "what": "percent change Dominican Republic 2000 to 2002"
+  },
+  {
+   "value": 235.0,
+   "what": "change Dominican Republic 2000 to 2004"
+  },
+  {
+   "value": 2.156755,
+   "what": "percent change Dominican Republic 2000 to 2004"
+  },
+  {
+   "value": 2066.0,
+   "what": "change Dominican Republic 2000 to 2006"
+  },
+  {
+   "value": 18.961087,
+   "what": "percent change Dominican Republic 2000 to 2006"
+  },
+  {
+   "value": 3134.0,
+   "what": "change Dominican Republic 2000 to 2008"
+  },
+  {
+   "value": 28.762849,
+   "what": "percent change Dominican Republic 2000 to 2008"
+  },
+  {
+   "value": 4079.0,
+   "what": "change Dominican Republic 2000 to 2010"
+  },
+  {
+   "value": 37.435756,
+   "what": "percent change Dominican Republic 2000 to 2010"
+  },
+  {
+   "value": 4591.0,
+   "what": "change Dominican Republic 2000 to 2012"
+  },
+  {
+   "value": 42.134728,
+   "what": "percent change Dominican Republic 2000 to 2012"
+  },
+  {
+   "value": 6098.0,
+   "what": "change Dominican Republic 2000 to 2014"
+  },
+  {
+   "value": 55.965492,
+   "what": "percent change Dominican Republic 2000 to 2014"
+  },
+  {
+   "value": 8073.0,
+   "what": "change Dominican Republic 2000 to 2016"
+  },
+  {
+   "value": 74.09141,
+   "what": "percent change Dominican Republic 2000 to 2016"
+  },
+  {
+   "value": 9767.0,
+   "what": "change Dominican Republic 2000 to 2018"
+  },
+  {
+   "value": 89.638399,
+   "what": "percent change Dominican Republic 2000 to 2018"
+  },
+  {
+   "value": 8649.0,
+   "what": "change Dominican Republic 2000 to 2020"
+  },
+  {
+   "value": 79.377753,
+   "what": "percent change Dominican Republic 2000 to 2020"
+  },
+  {
+   "value": 182.0,
+   "what": "change Dominican Republic 2002 to 2004"
+  },
+  {
+   "value": 1.608769,
+   "what": "percent change Dominican Republic 2002 to 2004"
+  },
+  {
+   "value": 1649.0,
+   "what": "change Dominican Republic 2002 to 2006"
+  },
+  {
+   "value": 14.576151,
+   "what": "percent change Dominican Republic 2002 to 2006"
+  },
+  {
+   "value": 2717.0,
+   "what": "change Dominican Republic 2002 to 2008"
+  },
+  {
+   "value": 24.016618,
+   "what": "percent change Dominican Republic 2002 to 2008"
+  },
+  {
+   "value": 3662.0,
+   "what": "change Dominican Republic 2002 to 2010"
+  },
+  {
+   "value": 32.36984,
+   "what": "percent change Dominican Republic 2002 to 2010"
+  },
+  {
+   "value": 4174.0,
+   "what": "change Dominican Republic 2002 to 2012"
+  },
+  {
+   "value": 36.895607,
+   "what": "percent change Dominican Republic 2002 to 2012"
+  },
+  {
+   "value": 5681.0,
+   "what": "change Dominican Republic 2002 to 2014"
+  },
+  {
+   "value": 50.216565,
+   "what": "percent change Dominican Republic 2002 to 2014"
+  },
+  {
+   "value": 7656.0,
+   "what": "change Dominican Republic 2002 to 2016"
+  },
+  {
+   "value": 67.674357,
+   "what": "percent change Dominican Republic 2002 to 2016"
+  },
+  {
+   "value": 9350.0,
+   "what": "change Dominican Republic 2002 to 2018"
+  },
+  {
+   "value": 82.648281,
+   "what": "percent change Dominican Republic 2002 to 2018"
+  },
+  {
+   "value": 8232.0,
+   "what": "change Dominican Republic 2002 to 2020"
+  },
+  {
+   "value": 72.765845,
+   "what": "percent change Dominican Republic 2002 to 2020"
+  },
+  {
+   "value": 1831.0,
+   "what": "change Dominican Republic 2004 to 2006"
+  },
+  {
+   "value": 16.449555,
+   "what": "percent change Dominican Republic 2004 to 2006"
+  },
+  {
+   "value": 2899.0,
+   "what": "change Dominican Republic 2004 to 2008"
+  },
+  {
+   "value": 26.044381,
+   "what": "percent change Dominican Republic 2004 to 2008"
+  },
+  {
+   "value": 3844.0,
+   "what": "change Dominican Republic 2004 to 2010"
+  },
+  {
+   "value": 34.534184,
+   "what": "percent change Dominican Republic 2004 to 2010"
+  },
+  {
+   "value": 4356.0,
+   "what": "change Dominican Republic 2004 to 2012"
+  },
+  {
+   "value": 39.13395,
+   "what": "percent change Dominican Republic 2004 to 2012"
+  },
+  {
+   "value": 5863.0,
+   "what": "change Dominican Republic 2004 to 2014"
+  },
+  {
+   "value": 52.672716,
+   "what": "percent change Dominican Republic 2004 to 2014"
+  },
+  {
+   "value": 7838.0,
+   "what": "change Dominican Republic 2004 to 2016"
+  },
+  {
+   "value": 70.415955,
+   "what": "percent change Dominican Republic 2004 to 2016"
+  },
+  {
+   "value": 9532.0,
+   "what": "change Dominican Republic 2004 to 2018"
+  },
+  {
+   "value": 85.634714,
+   "what": "percent change Dominican Republic 2004 to 2018"
+  },
+  {
+   "value": 8414.0,
+   "what": "change Dominican Republic 2004 to 2020"
+  },
+  {
+   "value": 75.590693,
+   "what": "percent change Dominican Republic 2004 to 2020"
+  },
+  {
+   "value": 1068.0,
+   "what": "change Dominican Republic 2006 to 2008"
+  },
+  {
+   "value": 8.239469,
+   "what": "percent change Dominican Republic 2006 to 2008"
+  },
+  {
+   "value": 2013.0,
+   "what": "change Dominican Republic 2006 to 2010"
+  },
+  {
+   "value": 15.530011,
+   "what": "percent change Dominican Republic 2006 to 2010"
+  },
+  {
+   "value": 2525.0,
+   "what": "change Dominican Republic 2006 to 2012"
+  },
+  {
+   "value": 19.480019,
+   "what": "percent change Dominican Republic 2006 to 2012"
+  },
+  {
+   "value": 4032.0,
+   "what": "change Dominican Republic 2006 to 2014"
+  },
+  {
+   "value": 31.106311,
+   "what": "percent change Dominican Republic 2006 to 2014"
+  },
+  {
+   "value": 6007.0,
+   "what": "change Dominican Republic 2006 to 2016"
+  },
+  {
+   "value": 46.343157,
+   "what": "percent change Dominican Republic 2006 to 2016"
+  },
+  {
+   "value": 7701.0,
+   "what": "change Dominican Republic 2006 to 2018"
+  },
+  {
+   "value": 59.412128,
+   "what": "percent change Dominican Republic 2006 to 2018"
+  },
+  {
+   "value": 6583.0,
+   "what": "change Dominican Republic 2006 to 2020"
+  },
+  {
+   "value": 50.786916,
+   "what": "percent change Dominican Republic 2006 to 2020"
+  },
+  {
+   "value": 945.0,
+   "what": "change Dominican Republic 2008 to 2010"
+  },
+  {
+   "value": 6.735567,
+   "what": "percent change Dominican Republic 2008 to 2010"
+  },
+  {
+   "value": 1457.0,
+   "what": "change Dominican Republic 2008 to 2012"
+  },
+  {
+   "value": 10.38489,
+   "what": "percent change Dominican Republic 2008 to 2012"
+  },
+  {
+   "value": 2964.0,
+   "what": "change Dominican Republic 2008 to 2014"
+  },
+  {
+   "value": 21.126158,
+   "what": "percent change Dominican Republic 2008 to 2014"
+  },
+  {
+   "value": 4939.0,
+   "what": "change Dominican Republic 2008 to 2016"
+  },
+  {
+   "value": 35.203136,
+   "what": "percent change Dominican Republic 2008 to 2016"
+  },
+  {
+   "value": 6633.0,
+   "what": "change Dominican Republic 2008 to 2018"
+  },
+  {
+   "value": 47.277263,
+   "what": "percent change Dominican Republic 2008 to 2018"
+  },
+  {
+   "value": 5515.0,
+   "what": "change Dominican Republic 2008 to 2020"
+  },
+  {
+   "value": 39.308624,
+   "what": "percent change Dominican Republic 2008 to 2020"
+  },
+  {
+   "value": 512.0,
+   "what": "change Dominican Republic 2010 to 2012"
+  },
+  {
+   "value": 3.419032,
+   "what": "percent change Dominican Republic 2010 to 2012"
+  },
+  {
+   "value": 2019.0,
+   "what": "change Dominican Republic 2010 to 2014"
+  },
+  {
+   "value": 13.482471,
+   "what": "percent change Dominican Republic 2010 to 2014"
+  },
+  {
+   "value": 3994.0,
+   "what": "change Dominican Republic 2010 to 2016"
+  },
+  {
+   "value": 26.671119,
+   "what": "percent change Dominican Republic 2010 to 2016"
+  },
+  {
+   "value": 5688.0,
+   "what": "change Dominican Republic 2010 to 2018"
+  },
+  {
+   "value": 37.983306,
+   "what": "percent change Dominican Republic 2010 to 2018"
+  },
+  {
+   "value": 4570.0,
+   "what": "change Dominican Republic 2010 to 2020"
+  },
+  {
+   "value": 30.517529,
+   "what": "percent change Dominican Republic 2010 to 2020"
+  },
+  {
+   "value": 1507.0,
+   "what": "change Dominican Republic 2012 to 2014"
+  },
+  {
+   "value": 9.730742,
+   "what": "percent change Dominican Republic 2012 to 2014"
+  },
+  {
+   "value": 3482.0,
+   "what": "change Dominican Republic 2012 to 2016"
+  },
+  {
+   "value": 22.483373,
+   "what": "percent change Dominican Republic 2012 to 2016"
+  },
+  {
+   "value": 5176.0,
+   "what": "change Dominican Republic 2012 to 2018"
+  },
+  {
+   "value": 33.421579,
+   "what": "percent change Dominican Republic 2012 to 2018"
+  },
+  {
+   "value": 4058.0,
+   "what": "change Dominican Republic 2012 to 2020"
+  },
+  {
+   "value": 26.202622,
+   "what": "percent change Dominican Republic 2012 to 2020"
+  },
+  {
+   "value": 1975.0,
+   "what": "change Dominican Republic 2014 to 2016"
+  },
+  {
+   "value": 11.621749,
+   "what": "percent change Dominican Republic 2014 to 2016"
+  },
+  {
+   "value": 3669.0,
+   "what": "change Dominican Republic 2014 to 2018"
+  },
+  {
+   "value": 21.589973,
+   "what": "percent change Dominican Republic 2014 to 2018"
+  },
+  {
+   "value": 2551.0,
+   "what": "change Dominican Republic 2014 to 2020"
+  },
+  {
+   "value": 15.01118,
+   "what": "percent change Dominican Republic 2014 to 2020"
+  },
+  {
+   "value": 1694.0,
+   "what": "change Dominican Republic 2016 to 2018"
+  },
+  {
+   "value": 8.93036,
+   "what": "percent change Dominican Republic 2016 to 2018"
+  },
+  {
+   "value": 576.0,
+   "what": "change Dominican Republic 2016 to 2020"
+  },
+  {
+   "value": 3.036533,
+   "what": "percent change Dominican Republic 2016 to 2020"
+  },
+  {
+   "value": 1118.0,
+   "what": "change Dominican Republic 2018 to 2020"
+  },
+  {
+   "value": 5.410637,
+   "what": "percent change Dominican Republic 2018 to 2020"
+  },
+  {
+   "value": 417.0,
+   "what": "difference Dominican Republic: 2000 vs 2002"
+  },
+  {
+   "value": 0.96314,
+   "what": "ratio Dominican Republic: 2000 / 2002"
+  },
+  {
+   "value": 1.038271,
+   "what": "ratio Dominican Republic: 2002 / 2000"
+  },
+  {
+   "value": 235.0,
+   "what": "difference Dominican Republic: 2000 vs 2004"
+  },
+  {
+   "value": 0.978888,
+   "what": "ratio Dominican Republic: 2000 / 2004"
+  },
+  {
+   "value": 1.021568,
+   "what": "ratio Dominican Republic: 2004 / 2000"
+  },
+  {
+   "value": 2066.0,
+   "what": "difference Dominican Republic: 2000 vs 2006"
+  },
+  {
+   "value": 0.840611,
+   "what": "ratio Dominican Republic: 2000 / 2006"
+  },
+  {
+   "value": 1.189611,
+   "what": "ratio Dominican Republic: 2006 / 2000"
+  },
+  {
+   "value": 3134.0,
+   "what": "difference Dominican Republic: 2000 vs 2008"
+  },
+  {
+   "value": 0.776622,
+   "what": "ratio Dominican Republic: 2000 / 2008"
+  },
+  {
+   "value": 1.287628,
+   "what": "ratio Dominican Republic: 2008 / 2000"
+  },
+  {
+   "value": 4079.0,
+   "what": "difference Dominican Republic: 2000 vs 2010"
+  },
+  {
+   "value": 0.727613,
+   "what": "ratio Dominican Republic: 2000 / 2010"
+  },
+  {
+   "value": 1.374358,
+   "what": "ratio Dominican Republic: 2010 / 2000"
+  },
+  {
+   "value": 4591.0,
+   "what": "difference Dominican Republic: 2000 vs 2012"
+  },
+  {
+   "value": 0.703558,
+   "what": "ratio Dominican Republic: 2000 / 2012"
+  },
+  {
+   "value": 1.421347,
+   "what": "ratio Dominican Republic: 2012 / 2000"
+  },
+  {
+   "value": 6098.0,
+   "what": "difference Dominican Republic: 2000 vs 2014"
+  },
+  {
+   "value": 0.641167,
+   "what": "ratio Dominican Republic: 2000 / 2014"
+  },
+  {
+   "value": 1.559655,
+   "what": "ratio Dominican Republic: 2014 / 2000"
+  },
+  {
+   "value": 8073.0,
+   "what": "difference Dominican Republic: 2000 vs 2016"
+  },
+  {
+   "value": 0.574411,
+   "what": "ratio Dominican Republic: 2000 / 2016"
+  },
+  {
+   "value": 1.740914,
+   "what": "ratio Dominican Republic: 2016 / 2000"
+  },
+  {
+   "value": 9767.0,
+   "what": "difference Dominican Republic: 2000 vs 2018"
+  },
+  {
+   "value": 0.527319,
+   "what": "ratio Dominican Republic: 2000 / 2018"
+  },
+  {
+   "value": 1.896384,
+   "what": "ratio Dominican Republic: 2018 / 2000"
+  },
+  {
+   "value": 8649.0,
+   "what": "difference Dominican Republic: 2000 vs 2020"
+  },
+  {
+   "value": 0.557483,
+   "what": "ratio Dominican Republic: 2000 / 2020"
+  },
+  {
+   "value": 1.793778,
+   "what": "ratio Dominican Republic: 2020 / 2000"
+  },
+  {
+   "value": 182.0,
+   "what": "difference Dominican Republic: 2002 vs 2004"
+  },
+  {
+   "value": 1.016351,
+   "what": "ratio Dominican Republic: 2002 / 2004"
+  },
+  {
+   "value": 0.983912,
+   "what": "ratio Dominican Republic: 2004 / 2002"
+  },
+  {
+   "value": 1649.0,
+   "what": "difference Dominican Republic: 2002 vs 2006"
+  },
+  {
+   "value": 0.872782,
+   "what": "ratio Dominican Republic: 2002 / 2006"
+  },
+  {
+   "value": 1.145762,
+   "what": "ratio Dominican Republic: 2006 / 2002"
+  },
+  {
+   "value": 2717.0,
+   "what": "difference Dominican Republic: 2002 vs 2008"
+  },
+  {
+   "value": 0.806344,
+   "what": "ratio Dominican Republic: 2002 / 2008"
+  },
+  {
+   "value": 1.240166,
+   "what": "ratio Dominican Republic: 2008 / 2002"
+  },
+  {
+   "value": 3662.0,
+   "what": "difference Dominican Republic: 2002 vs 2010"
+  },
+  {
+   "value": 0.755459,
+   "what": "ratio Dominican Republic: 2002 / 2010"
+  },
+  {
+   "value": 1.323698,
+   "what": "ratio Dominican Republic: 2010 / 2002"
+  },
+  {
+   "value": 4174.0,
+   "what": "difference Dominican Republic: 2002 vs 2012"
+  },
+  {
+   "value": 0.730484,
+   "what": "ratio Dominican Republic: 2002 / 2012"
+  },
+  {
+   "value": 1.368956,
+   "what": "ratio Dominican Republic: 2012 / 2002"
+  },
+  {
+   "value": 5681.0,
+   "what": "difference Dominican Republic: 2002 vs 2014"
+  },
+  {
+   "value": 0.665706,
+   "what": "ratio Dominican Republic: 2002 / 2014"
+  },
+  {
+   "value": 1.502166,
+   "what": "ratio Dominican Republic: 2014 / 2002"
+  },
+  {
+   "value": 7656.0,
+   "what": "difference Dominican Republic: 2002 vs 2016"
+  },
+  {
+   "value": 0.596394,
+   "what": "ratio Dominican Republic: 2002 / 2016"
+  },
+  {
+   "value": 1.676744,
+   "what": "ratio Dominican Republic: 2016 / 2002"
+  },
+  {
+   "value": 9350.0,
+   "what": "difference Dominican Republic: 2002 vs 2018"
+  },
+  {
+   "value": 0.5475,
+   "what": "ratio Dominican Republic: 2002 / 2018"
+  },
+  {
+   "value": 1.826483,
+   "what": "ratio Dominican Republic: 2018 / 2002"
+  },
+  {
+   "value": 8232.0,
+   "what": "difference Dominican Republic: 2002 vs 2020"
+  },
+  {
+   "value": 0.578818,
+   "what": "ratio Dominican Republic: 2002 / 2020"
+  },
+  {
+   "value": 1.727658,
+   "what": "ratio Dominican Republic: 2020 / 2002"
+  },
+  {
+   "value": 1831.0,
+   "what": "difference Dominican Republic: 2004 vs 2006"
+  },
+  {
+   "value": 0.858741,
+   "what": "ratio Dominican Republic: 2004 / 2006"
+  },
+  {
+   "value": 1.164496,
+   "what": "ratio Dominican Republic: 2006 / 2004"
+  },
+  {
+   "value": 2899.0,
+   "what": "difference Dominican Republic: 2004 vs 2008"
+  },
+  {
+   "value": 0.793371,
+   "what": "ratio Dominican Republic: 2004 / 2008"
+  },
+  {
+   "value": 1.260444,
+   "what": "ratio Dominican Republic: 2008 / 2004"
+  },
+  {
+   "value": 3844.0,
+   "what": "difference Dominican Republic: 2004 vs 2010"
+  },
+  {
+   "value": 0.743306,
+   "what": "ratio Dominican Republic: 2004 / 2010"
+  },
+  {
+   "value": 1.345342,
+   "what": "ratio Dominican Republic: 2010 / 2004"
+  },
+  {
+   "value": 4356.0,
+   "what": "difference Dominican Republic: 2004 vs 2012"
+  },
+  {
+   "value": 0.718732,
+   "what": "ratio Dominican Republic: 2004 / 2012"
+  },
+  {
+   "value": 1.39134,
+   "what": "ratio Dominican Republic: 2012 / 2004"
+  },
+  {
+   "value": 5863.0,
+   "what": "difference Dominican Republic: 2004 vs 2014"
+  },
+  {
+   "value": 0.654996,
+   "what": "ratio Dominican Republic: 2004 / 2014"
+  },
+  {
+   "value": 1.526727,
+   "what": "ratio Dominican Republic: 2014 / 2004"
+  },
+  {
+   "value": 7838.0,
+   "what": "difference Dominican Republic: 2004 vs 2016"
+  },
+  {
+   "value": 0.5868,
+   "what": "ratio Dominican Republic: 2004 / 2016"
+  },
+  {
+   "value": 1.70416,
+   "what": "ratio Dominican Republic: 2016 / 2004"
+  },
+  {
+   "value": 9532.0,
+   "what": "difference Dominican Republic: 2004 vs 2018"
+  },
+  {
+   "value": 0.538692,
+   "what": "ratio Dominican Republic: 2004 / 2018"
+  },
+  {
+   "value": 1.856347,
+   "what": "ratio Dominican Republic: 2018 / 2004"
+  },
+  {
+   "value": 8414.0,
+   "what": "difference Dominican Republic: 2004 vs 2020"
+  },
+  {
+   "value": 0.569506,
+   "what": "ratio Dominican Republic: 2004 / 2020"
+  },
+  {
+   "value": 1.755907,
+   "what": "ratio Dominican Republic: 2020 / 2004"
+  },
+  {
+   "value": 1068.0,
+   "what": "difference Dominican Republic: 2006 vs 2008"
+  },
+  {
+   "value": 0.923877,
+   "what": "ratio Dominican Republic: 2006 / 2008"
+  },
+  {
+   "value": 1.082395,
+   "what": "ratio Dominican Republic: 2008 / 2006"
+  },
+  {
+   "value": 2013.0,
+   "what": "difference Dominican Republic: 2006 vs 2010"
+  },
+  {
+   "value": 0.865576,
+   "what": "ratio Dominican Republic: 2006 / 2010"
+  },
+  {
+   "value": 1.1553,
+   "what": "ratio Dominican Republic: 2010 / 2006"
+  },
+  {
+   "value": 2525.0,
+   "what": "difference Dominican Republic: 2006 vs 2012"
+  },
+  {
+   "value": 0.83696,
+   "what": "ratio Dominican Republic: 2006 / 2012"
+  },
+  {
+   "value": 1.1948,
+   "what": "ratio Dominican Republic: 2012 / 2006"
+  },
+  {
+   "value": 4032.0,
+   "what": "difference Dominican Republic: 2006 vs 2014"
+  },
+  {
+   "value": 0.76274,
+   "what": "ratio Dominican Republic: 2006 / 2014"
+  },
+  {
+   "value": 1.311063,
+   "what": "ratio Dominican Republic: 2014 / 2006"
+  },
+  {
+   "value": 6007.0,
+   "what": "difference Dominican Republic: 2006 vs 2016"
+  },
+  {
+   "value": 0.683325,
+   "what": "ratio Dominican Republic: 2006 / 2016"
+  },
+  {
+   "value": 1.463432,
+   "what": "ratio Dominican Republic: 2016 / 2006"
+  },
+  {
+   "value": 7701.0,
+   "what": "difference Dominican Republic: 2006 vs 2018"
+  },
+  {
+   "value": 0.627305,
+   "what": "ratio Dominican Republic: 2006 / 2018"
+  },
+  {
+   "value": 1.594121,
+   "what": "ratio Dominican Republic: 2018 / 2006"
+  },
+  {
+   "value": 6583.0,
+   "what": "difference Dominican Republic: 2006 vs 2020"
+  },
+  {
+   "value": 0.663188,
+   "what": "ratio Dominican Republic: 2006 / 2020"
+  },
+  {
+   "value": 1.507869,
+   "what": "ratio Dominican Republic: 2020 / 2006"
+  },
+  {
+   "value": 945.0,
+   "what": "difference Dominican Republic: 2008 vs 2010"
+  },
+  {
+   "value": 0.936895,
+   "what": "ratio Dominican Republic: 2008 / 2010"
+  },
+  {
+   "value": 1.067356,
+   "what": "ratio Dominican Republic: 2010 / 2008"
+  },
+  {
+   "value": 1457.0,
+   "what": "difference Dominican Republic: 2008 vs 2012"
+  },
+  {
+   "value": 0.905921,
+   "what": "ratio Dominican Republic: 2008 / 2012"
+  },
+  {
+   "value": 1.103849,
+   "what": "ratio Dominican Republic: 2012 / 2008"
+  },
+  {
+   "value": 2964.0,
+   "what": "difference Dominican Republic: 2008 vs 2014"
+  },
+  {
+   "value": 0.825586,
+   "what": "ratio Dominican Republic: 2008 / 2014"
+  },
+  {
+   "value": 1.211262,
+   "what": "ratio Dominican Republic: 2014 / 2008"
+  },
+  {
+   "value": 4939.0,
+   "what": "difference Dominican Republic: 2008 vs 2016"
+  },
+  {
+   "value": 0.739628,
+   "what": "ratio Dominican Republic: 2008 / 2016"
+  },
+  {
+   "value": 1.352031,
+   "what": "ratio Dominican Republic: 2016 / 2008"
+  },
+  {
+   "value": 6633.0,
+   "what": "difference Dominican Republic: 2008 vs 2018"
+  },
+  {
+   "value": 0.678991,
+   "what": "ratio Dominican Republic: 2008 / 2018"
+  },
+  {
+   "value": 1.472773,
+   "what": "ratio Dominican Republic: 2018 / 2008"
+  },
+  {
+   "value": 5515.0,
+   "what": "difference Dominican Republic: 2008 vs 2020"
+  },
+  {
+   "value": 0.717831,
+   "what": "ratio Dominican Republic: 2008 / 2020"
+  },
+  {
+   "value": 1.393086,
+   "what": "ratio Dominican Republic: 2020 / 2008"
+  },
+  {
+   "value": 512.0,
+   "what": "difference Dominican Republic: 2010 vs 2012"
+  },
+  {
+   "value": 0.96694,
+   "what": "ratio Dominican Republic: 2010 / 2012"
+  },
+  {
+   "value": 1.03419,
+   "what": "ratio Dominican Republic: 2012 / 2010"
+  },
+  {
+   "value": 2019.0,
+   "what": "difference Dominican Republic: 2010 vs 2014"
+  },
+  {
+   "value": 0.881193,
+   "what": "ratio Dominican Republic: 2010 / 2014"
+  },
+  {
+   "value": 1.134825,
+   "what": "ratio Dominican Republic: 2014 / 2010"
+  },
+  {
+   "value": 3994.0,
+   "what": "difference Dominican Republic: 2010 vs 2016"
+  },
+  {
+   "value": 0.789446,
+   "what": "ratio Dominican Republic: 2010 / 2016"
+  },
+  {
+   "value": 1.266711,
+   "what": "ratio Dominican Republic: 2016 / 2010"
+  },
+  {
+   "value": 5688.0,
+   "what": "difference Dominican Republic: 2010 vs 2018"
+  },
+  {
+   "value": 0.724725,
+   "what": "ratio Dominican Republic: 2010 / 2018"
+  },
+  {
+   "value": 1.379833,
+   "what": "ratio Dominican Republic: 2018 / 2010"
+  },
+  {
+   "value": 4570.0,
+   "what": "difference Dominican Republic: 2010 vs 2020"
+  },
+  {
+   "value": 0.766181,
+   "what": "ratio Dominican Republic: 2010 / 2020"
+  },
+  {
+   "value": 1.305175,
+   "what": "ratio Dominican Republic: 2020 / 2010"
+  },
+  {
+   "value": 1507.0,
+   "what": "difference Dominican Republic: 2012 vs 2014"
+  },
+  {
+   "value": 0.911322,
+   "what": "ratio Dominican Republic: 2012 / 2014"
+  },
+  {
+   "value": 1.097307,
+   "what": "ratio Dominican Republic: 2014 / 2012"
+  },
+  {
+   "value": 3482.0,
+   "what": "difference Dominican Republic: 2012 vs 2016"
+  },
+  {
+   "value": 0.816437,
+   "what": "ratio Dominican Republic: 2012 / 2016"
+  },
+  {
+   "value": 1.224834,
+   "what": "ratio Dominican Republic: 2016 / 2012"
+  },
+  {
+   "value": 5176.0,
+   "what": "difference Dominican Republic: 2012 vs 2018"
+  },
+  {
+   "value": 0.749504,
+   "what": "ratio Dominican Republic: 2012 / 2018"
+  },
+  {
+   "value": 1.334216,
+   "what": "ratio Dominican Republic: 2018 / 2012"
+  },
+  {
+   "value": 4058.0,
+   "what": "difference Dominican Republic: 2012 vs 2020"
+  },
+  {
+   "value": 0.792377,
+   "what": "ratio Dominican Republic: 2012 / 2020"
+  },
+  {
+   "value": 1.262026,
+   "what": "ratio Dominican Republic: 2020 / 2012"
+  },
+  {
+   "value": 1975.0,
+   "what": "difference Dominican Republic: 2014 vs 2016"
+  },
+  {
+   "value": 0.895883,
+   "what": "ratio Dominican Republic: 2014 / 2016"
+  },
+  {
+   "value": 1.116217,
+   "what": "ratio Dominican Republic: 2016 / 2014"
+  },
+  {
+   "value": 3669.0,
+   "what": "difference Dominican Republic: 2014 vs 2018"
+  },
+  {
+   "value": 0.822436,
+   "what": "ratio Dominican Republic: 2014 / 2018"
+  },
+  {
+   "value": 1.2159,
+   "what": "ratio Dominican Republic: 2018 / 2014"
+  },
+  {
+   "value": 2551.0,
+   "what": "difference Dominican Republic: 2014 vs 2020"
+  },
+  {
+   "value": 0.869481,
+   "what": "ratio Dominican Republic: 2014 / 2020"
+  },
+  {
+   "value": 1.150112,
+   "what": "ratio Dominican Republic: 2020 / 2014"
+  },
+  {
+   "value": 1694.0,
+   "what": "difference Dominican Republic: 2016 vs 2018"
+  },
+  {
+   "value": 0.918018,
+   "what": "ratio Dominican Republic: 2016 / 2018"
+  },
+  {
+   "value": 1.089304,
+   "what": "ratio Dominican Republic: 2018 / 2016"
+  },
+  {
+   "value": 576.0,
+   "what": "difference Dominican Republic: 2016 vs 2020"
+  },
+  {
+   "value": 0.97053,
+   "what": "ratio Dominican Republic: 2016 / 2020"
+  },
+  {
+   "value": 1.030365,
+   "what": "ratio Dominican Republic: 2020 / 2016"
+  },
+  {
+   "value": 1118.0,
+   "what": "difference Dominican Republic: 2018 vs 2020"
+  },
+  {
+   "value": 1.057201,
+   "what": "ratio Dominican Republic: 2018 / 2020"
+  },
+  {
+   "value": 0.945894,
+   "what": "ratio Dominican Republic: 2020 / 2018"
+  }
+ ],
+ "entities": {
+  "x": [
+   "2000",
+   "2002",
+   "2004",
+   "2006",
+   "2008",
+   "2010",
+   "2012",
+   "2014",
+   "2016",
+   "2018",
+   "2020"
+  ],
+  "series": [
+   "Dominican Republic"
+  ]
+ }
+}

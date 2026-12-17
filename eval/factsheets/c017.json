@@ -1,0 +1,3918 @@
+{
+ "id": "c017",
+ "type": "line",
+ "complexity": "2-4",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Share of people living in cities, 4 countries, 1972-2012",
+ "x_label": "Year",
+ "y_label": "Share of people living in cities (%)",
+ "values": [
+  {
+   "x": "1972",
+   "series": "New Zealand",
+   "value": 81.9
+  },
+  {
+   "x": "1977",
+   "series": "New Zealand",
+   "value": 83.1
+  },
+  {
+   "x": "1982",
+   "series": "New Zealand",
+   "value": 83.6
+  },
+  {
+   "x": "1987",
+   "series": "New Zealand",
+   "value": 84.1
+  },
+  {
+   "x": "1992",
+   "series": "New Zealand",
+   "value": 85.1
+  },
+  {
+   "x": "1997",
+   "series": "New Zealand",
+   "value": 85.5
+  },
+  {
+   "x": "2002",
+   "series": "New Zealand",
+   "value": 85.8
+  },
+  {
+   "x": "2007",
+   "series": "New Zealand",
+   "value": 85.9
+  },
+  {
+   "x": "2012",
+   "series": "New Zealand",
+   "value": 85.8
+  },
+  {
+   "x": "1972",
+   "series": "Niue",
+   "value": 22.6
+  },
+  {
+   "x": "1977",
+   "series": "Niue",
+   "value": 26.4
+  },
+  {
+   "x": "1982",
+   "series": "Niue",
+   "value": 30.3
+  },
+  {
+   "x": "1987",
+   "series": "Niue",
+   "value": 32.0
+  },
+  {
+   "x": "1992",
+   "series": "Niue",
+   "value": 30.7
+  },
+  {
+   "x": "1997",
+   "series": "Niue",
+   "value": 35.1
+  },
+  {
+   "x": "2002",
+   "series": "Niue",
+   "value": 34.4
+  },
+  {
+   "x": "2007",
+   "series": "Niue",
+   "value": 36.3
+  },
+  {
+   "x": "2012",
+   "series": "Niue",
+   "value": 39.3
+  },
+  {
+   "x": "1972",
+   "series": "Saint Barthelemy",
+   "value": 100.0
+  },
+  {
+   "x": "1977",
+   "series": "Saint Barthelemy",
+   "value": 100.0
+  },
+  {
+   "x": "1982",
+   "series": "Saint Barthelemy",
+   "value": 100.0
+  },
+  {
+   "x": "1987",
+   "series": "Saint Barthelemy",
+   "value": 100.0
+  },
+  {
+   "x": "1992",
+   "series": "Saint Barthelemy",
+   "value": 100.0
+  },
+  {
+   "x": "1997",
+   "series": "Saint Barthelemy",
+   "value": 100.0
+  },
+  {
+   "x": "2002",
+   "series": "Saint Barthelemy",
+   "value": 100.0
+  },
+  {
+   "x": "2007",
+   "series": "Saint Barthelemy",
+   "value": 100.0
+  },
+  {
+   "x": "2012",
+   "series": "Saint Barthelemy",
+   "value": 100.0
+  },
+  {
+   "x": "1972",
+   "series": "Saint Vincent and the Grenadines",
+   "value": 43.2
+  },
+  {
+   "x": "1977",
+   "series": "Saint Vincent and the Grenadines",
+   "value": 43.4
+  },
+  {
+   "x": "1982",
+   "series": "Saint Vincent and the Grenadines",
+   "value": 43.6
+  },
+  {
+   "x": "1987",
+   "series": "Saint Vincent and the Grenadines",
+   "value": 43.7
+  },
+  {
+   "x": "1992",
+   "series": "Saint Vincent and the Grenadines",
+   "value": 44.0
+  },
+  {
+   "x": "1997",
+   "series": "Saint Vincent and the Grenadines",
+   "value": 44.5
+  },
+  {
+   "x": "2002",
+   "series": "Saint Vincent and the Grenadines",
+   "value": 45.1
+  },
+  {
+   "x": "2007",
+   "series": "Saint Vincent and the Grenadines",
+   "value": 45.7
+  },
+  {
+   "x": "2012",
+   "series": "Saint Vincent and the Grenadines",
+   "value": 46.3
+  }
+ ],
+ "series": {
+  "New Zealand": {
+   "first": {
+    "at": "1972",
+    "value": 81.9
+   },
+   "last": {
+    "at": "2012",
+    "value": 85.8
+   },
+   "change": 3.8999999999999915,
+   "direction": "up",
+   "pct_change": 4.761904761904751,
+   "max": {
+    "at": "2007",
+    "value": 85.9
+   },
+   "min": {
+    "at": "1972",
+    "value": 81.9
+   },
+   "mean": 84.53333333333333,
+   "largest_step": {
+    "from": "1972",
+    "to": "1977",
+    "change": 1.1999999999999886
+   },
+   "steps": [
+    {
+     "from": "1972",
+     "to": "1977",
+     "change": 1.1999999999999886,
+     "direction": "up"
+    },
+    {
+     "from": "1977",
+     "to": "1982",
+     "change": 0.5,
+     "direction": "up"
+    },
+    {
+     "from": "1982",
+     "to": "1987",
+     "change": 0.5,
+     "direction": "up"
+    },
+    {
+     "from": "1987",
+     "to": "1992",
+     "change": 1.0,
+     "direction": "up"
+    },
+    {
+     "from": "1992",
+     "to": "1997",
+     "change": 0.4000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "2002",
+     "change": 0.29999999999999716,
+     "direction": "up"
+    },
+    {
+     "from": "2002",
+     "to": "2007",
+     "change": 0.10000000000000853,
+     "direction": "up"
+    },
+    {
+     "from": "2007",
+     "to": "2012",
+     "change": -0.10000000000000853,
+     "direction": "down"
+    }
+   ]
+  },
+  "Niue": {
+   "first": {
+    "at": "1972",
+    "value": 22.6
+   },
+   "last": {
+    "at": "2012",
+    "value": 39.3
+   },
+   "change": 16.699999999999996,
+   "direction": "up",
+   "pct_change": 73.89380530973449,
+   "max": {
+    "at": "2012",
+    "value": 39.3
+   },
+   "min": {
+    "at": "1972",
+    "value": 22.6
+   },
+   "mean": 31.900000000000002,
+   "largest_step": {
+    "from": "1992",
+    "to": "1997",
+    "change": 4.400000000000002
+   },
+   "steps": [
+    {
+     "from": "1972",
+     "to": "1977",
+     "change": 3.799999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "1977",
+     "to": "1982",
+     "change": 3.900000000000002,
+     "direction": "up"
+    },
+    {
+     "from": "1982",
+     "to": "1987",
+     "change": 1.6999999999999993,
+     "direction": "up"
+    },
+    {
+     "from": "1987",
+     "to": "1992",
+     "change": -1.3000000000000007,
+     "direction": "down"
+    },
+    {
+     "from": "1992",
+     "to": "1997",
+     "change": 4.400000000000002,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "2002",
+     "change": -0.7000000000000028,
+     "direction": "down"
+    },
+    {
+     "from": "2002",
+     "to": "2007",
+     "change": 1.8999999999999986,
+     "direction": "up"
+    },
+    {
+     "from": "2007",
+     "to": "2012",
+     "change": 3.0,
+     "direction": "up"
+    }
+   ]
+  },
+  "Saint Barthelemy": {
+   "first": {
+    "at": "1972",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2012",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "1972",
+    "value": 100.0
+   },
+   "min": {
+    "at": "1972",
+    "value": 100.0
+   },
+   "mean": 100.0,
+   "largest_step": {
+    "from": "1972",
+    "to": "1977",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "1972",
+     "to": "1977",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1977",
+     "to": "1982",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1982",
+     "to": "1987",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1987",
+     "to": "1992",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1992",
+     "to": "1997",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1997",
+     "to": "2002",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2002",
+     "to": "2007",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2007",
+     "to": "2012",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Saint Vincent and the Grenadines": {
+   "first": {
+    "at": "1972",
+    "value": 43.2
+   },
+   "last": {
+    "at": "2012",
+    "value": 46.3
+   },
+   "change": 3.0999999999999943,
+   "direction": "up",
+   "pct_change": 7.175925925925912,
+   "max": {
+    "at": "2012",
+    "value": 46.3
+   },
+   "min": {
+    "at": "1972",
+    "value": 43.2
+   },
+   "mean": 44.388888888888886,
+   "largest_step": {
+    "from": "1997",
+    "to": "2002",
+    "change": 0.6000000000000014
+   },
+   "steps": [
+    {
+     "from": "1972",
+     "to": "1977",
+     "change": 0.19999999999999574,
+     "direction": "up"
+    },
+    {
+     "from": "1977",
+     "to": "1982",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    },
+    {
+     "from": "1982",
+     "to": "1987",
+     "change": 0.10000000000000142,
+     "direction": "up"
+    },
+    {
+     "from": "1987",
+     "to": "1992",
+     "change": 0.29999999999999716,
+     "direction": "up"
+    },
+    {
+     "from": "1992",
+     "to": "1997",
+     "change": 0.5,
+     "direction": "up"
+    },
+    {
+     "from": "1997",
+     "to": "2002",
+     "change": 0.6000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "2002",
+     "to": "2007",
+     "change": 0.6000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "2007",
+     "to": "2012",
+     "change": 0.5999999999999943,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1972": {
+   "max": {
+    "series": "Saint Barthelemy",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Niue",
+    "value": 22.6
+   }
+  },
+  "1977": {
+   "max": {
+    "series": "Saint Barthelemy",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Niue",
+    "value": 26.4
+   }
+  },
+  "1982": {
+   "max": {
+    "series": "Saint Barthelemy",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Niue",
+    "value": 30.3
+   }
+  },
+  "1987": {
+   "max": {
+    "series": "Saint Barthelemy",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Niue",
+    "value": 32.0
+   }
+  },
+  "1992": {
+   "max": {
+    "series": "Saint Barthelemy",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Niue",
+    "value": 30.7
+   }
+  },
+  "1997": {
+   "max": {
+    "series": "Saint Barthelemy",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Niue",
+    "value": 35.1
+   }
+  },
+  "2002": {
+   "max": {
+    "series": "Saint Barthelemy",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Niue",
+    "value": 34.4
+   }
+  },
+  "2007": {
+   "max": {
+    "series": "Saint Barthelemy",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Niue",
+    "value": 36.3
+   }
+  },
+  "2012": {
+   "max": {
+    "series": "Saint Barthelemy",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Niue",
+    "value": 39.3
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2012",
+   "series": "Saint Barthelemy",
+   "value": 100.0
+  },
+  "min": {
+   "x": "1972",
+   "series": "Niue",
+   "value": 22.6
+  }
+ },
+ "numbers": [
+  {
+   "value": 81.9,
+   "what": "value New Zealand at 1972"
+  },
+  {
+   "value": 83.1,
+   "what": "value New Zealand at 1977"
+  },
+  {
+   "value": 83.6,
+   "what": "value New Zealand at 1982"
+  },
+  {
+   "value": 84.1,
+   "what": "value New Zealand at 1987"
+  },
+  {
+   "value": 85.1,
+   "what": "value New Zealand at 1992"
+  },
+  {
+   "value": 85.5,
+   "what": "value New Zealand at 1997"
+  },
+  {
+   "value": 85.8,
+   "what": "value New Zealand at 2002"
+  },
+  {
+   "value": 85.9,
+   "what": "value New Zealand at 2007"
+  },
+  {
+   "value": 85.8,
+   "what": "value New Zealand at 2012"
+  },
+  {
+   "value": 22.6,
+   "what": "value Niue at 1972"
+  },
+  {
+   "value": 26.4,
+   "what": "value Niue at 1977"
+  },
+  {
+   "value": 30.3,
+   "what": "value Niue at 1982"
+  },
+  {
+   "value": 32.0,
+   "what": "value Niue at 1987"
+  },
+  {
+   "value": 30.7,
+   "what": "value Niue at 1992"
+  },
+  {
+   "value": 35.1,
+   "what": "value Niue at 1997"
+  },
+  {
+   "value": 34.4,
+   "what": "value Niue at 2002"
+  },
+  {
+   "value": 36.3,
+   "what": "value Niue at 2007"
+  },
+  {
+   "value": 39.3,
+   "what": "value Niue at 2012"
+  },
+  {
+   "value": 100.0,
+   "what": "value Saint Barthelemy at 1972"
+  },
+  {
+   "value": 100.0,
+   "what": "value Saint Barthelemy at 1977"
+  },
+  {
+   "value": 100.0,
+   "what": "value Saint Barthelemy at 1982"
+  },
+  {
+   "value": 100.0,
+   "what": "value Saint Barthelemy at 1987"
+  },
+  {
+   "value": 100.0,
+   "what": "value Saint Barthelemy at 1992"
+  },
+  {
+   "value": 100.0,
+   "what": "value Saint Barthelemy at 1997"
+  },
+  {
+   "value": 100.0,
+   "what": "value Saint Barthelemy at 2002"
+  },
+  {
+   "value": 100.0,
+   "what": "value Saint Barthelemy at 2007"
+  },
+  {
+   "value": 100.0,
+   "what": "value Saint Barthelemy at 2012"
+  },
+  {
+   "value": 43.2,
+   "what": "value Saint Vincent and the Grenadines at 1972"
+  },
+  {
+   "value": 43.4,
+   "what": "value Saint Vincent and the Grenadines at 1977"
+  },
+  {
+   "value": 43.6,
+   "what": "value Saint Vincent and the Grenadines at 1982"
+  },
+  {
+   "value": 43.7,
+   "what": "value Saint Vincent and the Grenadines at 1987"
+  },
+  {
+   "value": 44.0,
+   "what": "value Saint Vincent and the Grenadines at 1992"
+  },
+  {
+   "value": 44.5,
+   "what": "value Saint Vincent and the Grenadines at 1997"
+  },
+  {
+   "value": 45.1,
+   "what": "value Saint Vincent and the Grenadines at 2002"
+  },
+  {
+   "value": 45.7,
+   "what": "value Saint Vincent and the Grenadines at 2007"
+  },
+  {
+   "value": 46.3,
+   "what": "value Saint Vincent and the Grenadines at 2012"
+  },
+  {
+   "value": 3.9,
+   "what": "change New Zealand 1972 to 2012"
+  },
+  {
+   "value": 84.533333,
+   "what": "mean New Zealand"
+  },
+  {
+   "value": 4.761905,
+   "what": "percent change New Zealand"
+  },
+  {
+   "value": 1.2,
+   "what": "change New Zealand 1972 to 1977"
+  },
+  {
+   "value": 1.465201,
+   "what": "percent change New Zealand 1972 to 1977"
+  },
+  {
+   "value": 1.7,
+   "what": "change New Zealand 1972 to 1982"
+  },
+  {
+   "value": 2.075702,
+   "what": "percent change New Zealand 1972 to 1982"
+  },
+  {
+   "value": 2.2,
+   "what": "change New Zealand 1972 to 1987"
+  },
+  {
+   "value": 2.686203,
+   "what": "percent change New Zealand 1972 to 1987"
+  },
+  {
+   "value": 3.2,
+   "what": "change New Zealand 1972 to 1992"
+  },
+  {
+   "value": 3.907204,
+   "what": "percent change New Zealand 1972 to 1992"
+  },
+  {
+   "value": 3.6,
+   "what": "change New Zealand 1972 to 1997"
+  },
+  {
+   "value": 4.395604,
+   "what": "percent change New Zealand 1972 to 1997"
+  },
+  {
+   "value": 3.9,
+   "what": "change New Zealand 1972 to 2002"
+  },
+  {
+   "value": 4.761905,
+   "what": "percent change New Zealand 1972 to 2002"
+  },
+  {
+   "value": 4.0,
+   "what": "change New Zealand 1972 to 2007"
+  },
+  {
+   "value": 4.884005,
+   "what": "percent change New Zealand 1972 to 2007"
+  },
+  {
+   "value": 3.9,
+   "what": "change New Zealand 1972 to 2012"
+  },
+  {
+   "value": 4.761905,
+   "what": "percent change New Zealand 1972 to 2012"
+  },
+  {
+   "value": 0.5,
+   "what": "change New Zealand 1977 to 1982"
+  },
+  {
+   "value": 0.601685,
+   "what": "percent change New Zealand 1977 to 1982"
+  },
+  {
+   "value": 1.0,
+   "what": "change New Zealand 1977 to 1987"
+  },
+  {
+   "value": 1.203369,
+   "what": "percent change New Zealand 1977 to 1987"
+  },
+  {
+   "value": 2.0,
+   "what": "change New Zealand 1977 to 1992"
+  },
+  {
+   "value": 2.406739,
+   "what": "percent change New Zealand 1977 to 1992"
+  },
+  {
+   "value": 2.4,
+   "what": "change New Zealand 1977 to 1997"
+  },
+  {
+   "value": 2.888087,
+   "what": "percent change New Zealand 1977 to 1997"
+  },
+  {
+   "value": 2.7,
+   "what": "change New Zealand 1977 to 2002"
+  },
+  {
+   "value": 3.249097,
+   "what": "percent change New Zealand 1977 to 2002"
+  },
+  {
+   "value": 2.8,
+   "what": "change New Zealand 1977 to 2007"
+  },
+  {
+   "value": 3.369434,
+   "what": "percent change New Zealand 1977 to 2007"
+  },
+  {
+   "value": 2.7,
+   "what": "change New Zealand 1977 to 2012"
+  },
+  {
+   "value": 3.249097,
+   "what": "percent change New Zealand 1977 to 2012"
+  },
+  {
+   "value": 0.5,
+   "what": "change New Zealand 1982 to 1987"
+  },
+  {
+   "value": 0.598086,
+   "what": "percent change New Zealand 1982 to 1987"
+  },
+  {
+   "value": 1.5,
+   "what": "change New Zealand 1982 to 1992"
+  },
+  {
+   "value": 1.794258,
+   "what": "percent change New Zealand 1982 to 1992"
+  },
+  {
+   "value": 1.9,
+   "what": "change New Zealand 1982 to 1997"
+  },
+  {
+   "value": 2.272727,
+   "what": "percent change New Zealand 1982 to 1997"
+  },
+  {
+   "value": 2.2,
+   "what": "change New Zealand 1982 to 2002"
+  },
+  {
+   "value": 2.631579,
+   "what": "percent change New Zealand 1982 to 2002"
+  },
+  {
+   "value": 2.3,
+   "what": "change New Zealand 1982 to 2007"
+  },
+  {
+   "value": 2.751196,
+   "what": "percent change New Zealand 1982 to 2007"
+  },
+  {
+   "value": 2.2,
+   "what": "change New Zealand 1982 to 2012"
+  },
+  {
+   "value": 2.631579,
+   "what": "percent change New Zealand 1982 to 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "change New Zealand 1987 to 1992"
+  },
+  {
+   "value": 1.189061,
+   "what": "percent change New Zealand 1987 to 1992"
+  },
+  {
+   "value": 1.4,
+   "what": "change New Zealand 1987 to 1997"
+  },
+  {
+   "value": 1.664685,
+   "what": "percent change New Zealand 1987 to 1997"
+  },
+  {
+   "value": 1.7,
+   "what": "change New Zealand 1987 to 2002"
+  },
+  {
+   "value": 2.021403,
+   "what": "percent change New Zealand 1987 to 2002"
+  },
+  {
+   "value": 1.8,
+   "what": "change New Zealand 1987 to 2007"
+  },
+  {
+   "value": 2.140309,
+   "what": "percent change New Zealand 1987 to 2007"
+  },
+  {
+   "value": 1.7,
+   "what": "change New Zealand 1987 to 2012"
+  },
+  {
+   "value": 2.021403,
+   "what": "percent change New Zealand 1987 to 2012"
+  },
+  {
+   "value": 0.4,
+   "what": "change New Zealand 1992 to 1997"
+  },
+  {
+   "value": 0.470035,
+   "what": "percent change New Zealand 1992 to 1997"
+  },
+  {
+   "value": 0.7,
+   "what": "change New Zealand 1992 to 2002"
+  },
+  {
+   "value": 0.822562,
+   "what": "percent change New Zealand 1992 to 2002"
+  },
+  {
+   "value": 0.8,
+   "what": "change New Zealand 1992 to 2007"
+  },
+  {
+   "value": 0.940071,
+   "what": "percent change New Zealand 1992 to 2007"
+  },
+  {
+   "value": 0.7,
+   "what": "change New Zealand 1992 to 2012"
+  },
+  {
+   "value": 0.822562,
+   "what": "percent change New Zealand 1992 to 2012"
+  },
+  {
+   "value": 0.3,
+   "what": "change New Zealand 1997 to 2002"
+  },
+  {
+   "value": 0.350877,
+   "what": "percent change New Zealand 1997 to 2002"
+  },
+  {
+   "value": 0.4,
+   "what": "change New Zealand 1997 to 2007"
+  },
+  {
+   "value": 0.467836,
+   "what": "percent change New Zealand 1997 to 2007"
+  },
+  {
+   "value": 0.3,
+   "what": "change New Zealand 1997 to 2012"
+  },
+  {
+   "value": 0.350877,
+   "what": "percent change New Zealand 1997 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change New Zealand 2002 to 2007"
+  },
+  {
+   "value": 0.11655,
+   "what": "percent change New Zealand 2002 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "change New Zealand 2002 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change New Zealand 2002 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change New Zealand 2007 to 2012"
+  },
+  {
+   "value": 0.116414,
+   "what": "percent change New Zealand 2007 to 2012"
+  },
+  {
+   "value": 16.7,
+   "what": "change Niue 1972 to 2012"
+  },
+  {
+   "value": 31.9,
+   "what": "mean Niue"
+  },
+  {
+   "value": 73.893805,
+   "what": "percent change Niue"
+  },
+  {
+   "value": 3.8,
+   "what": "change Niue 1972 to 1977"
+  },
+  {
+   "value": 16.814159,
+   "what": "percent change Niue 1972 to 1977"
+  },
+  {
+   "value": 7.7,
+   "what": "change Niue 1972 to 1982"
+  },
+  {
+   "value": 34.070796,
+   "what": "percent change Niue 1972 to 1982"
+  },
+  {
+   "value": 9.4,
+   "what": "change Niue 1972 to 1987"
+  },
+  {
+   "value": 41.59292,
+   "what": "percent change Niue 1972 to 1987"
+  },
+  {
+   "value": 8.1,
+   "what": "change Niue 1972 to 1992"
+  },
+  {
+   "value": 35.840708,
+   "what": "percent change Niue 1972 to 1992"
+  },
+  {
+   "value": 12.5,
+   "what": "change Niue 1972 to 1997"
+  },
+  {
+   "value": 55.309735,
+   "what": "percent change Niue 1972 to 1997"
+  },
+  {
+   "value": 11.8,
+   "what": "change Niue 1972 to 2002"
+  },
+  {
+   "value": 52.212389,
+   "what": "percent change Niue 1972 to 2002"
+  },
+  {
+   "value": 13.7,
+   "what": "change Niue 1972 to 2007"
+  },
+  {
+   "value": 60.619469,
+   "what": "percent change Niue 1972 to 2007"
+  },
+  {
+   "value": 16.7,
+   "what": "change Niue 1972 to 2012"
+  },
+  {
+   "value": 73.893805,
+   "what": "percent change Niue 1972 to 2012"
+  },
+  {
+   "value": 3.9,
+   "what": "change Niue 1977 to 1982"
+  },
+  {
+   "value": 14.772727,
+   "what": "percent change Niue 1977 to 1982"
+  },
+  {
+   "value": 5.6,
+   "what": "change Niue 1977 to 1987"
+  },
+  {
+   "value": 21.212121,
+   "what": "percent change Niue 1977 to 1987"
+  },
+  {
+   "value": 4.3,
+   "what": "change Niue 1977 to 1992"
+  },
+  {
+   "value": 16.287879,
+   "what": "percent change Niue 1977 to 1992"
+  },
+  {
+   "value": 8.7,
+   "what": "change Niue 1977 to 1997"
+  },
+  {
+   "value": 32.954545,
+   "what": "percent change Niue 1977 to 1997"
+  },
+  {
+   "value": 8.0,
+   "what": "change Niue 1977 to 2002"
+  },
+  {
+   "value": 30.30303,
+   "what": "percent change Niue 1977 to 2002"
+  },
+  {
+   "value": 9.9,
+   "what": "change Niue 1977 to 2007"
+  },
+  {
+   "value": 37.5,
+   "what": "percent change Niue 1977 to 2007"
+  },
+  {
+   "value": 12.9,
+   "what": "change Niue 1977 to 2012"
+  },
+  {
+   "value": 48.863636,
+   "what": "percent change Niue 1977 to 2012"
+  },
+  {
+   "value": 1.7,
+   "what": "change Niue 1982 to 1987"
+  },
+  {
+   "value": 5.610561,
+   "what": "percent change Niue 1982 to 1987"
+  },
+  {
+   "value": 0.4,
+   "what": "change Niue 1982 to 1992"
+  },
+  {
+   "value": 1.320132,
+   "what": "percent change Niue 1982 to 1992"
+  },
+  {
+   "value": 4.8,
+   "what": "change Niue 1982 to 1997"
+  },
+  {
+   "value": 15.841584,
+   "what": "percent change Niue 1982 to 1997"
+  },
+  {
+   "value": 4.1,
+   "what": "change Niue 1982 to 2002"
+  },
+  {
+   "value": 13.531353,
+   "what": "percent change Niue 1982 to 2002"
+  },
+  {
+   "value": 6.0,
+   "what": "change Niue 1982 to 2007"
+  },
+  {
+   "value": 19.80198,
+   "what": "percent change Niue 1982 to 2007"
+  },
+  {
+   "value": 9.0,
+   "what": "change Niue 1982 to 2012"
+  },
+  {
+   "value": 29.70297,
+   "what": "percent change Niue 1982 to 2012"
+  },
+  {
+   "value": 1.3,
+   "what": "change Niue 1987 to 1992"
+  },
+  {
+   "value": 4.0625,
+   "what": "percent change Niue 1987 to 1992"
+  },
+  {
+   "value": 3.1,
+   "what": "change Niue 1987 to 1997"
+  },
+  {
+   "value": 9.6875,
+   "what": "percent change Niue 1987 to 1997"
+  },
+  {
+   "value": 2.4,
+   "what": "change Niue 1987 to 2002"
+  },
+  {
+   "value": 7.5,
+   "what": "percent change Niue 1987 to 2002"
+  },
+  {
+   "value": 4.3,
+   "what": "change Niue 1987 to 2007"
+  },
+  {
+   "value": 13.4375,
+   "what": "percent change Niue 1987 to 2007"
+  },
+  {
+   "value": 7.3,
+   "what": "change Niue 1987 to 2012"
+  },
+  {
+   "value": 22.8125,
+   "what": "percent change Niue 1987 to 2012"
+  },
+  {
+   "value": 4.4,
+   "what": "change Niue 1992 to 1997"
+  },
+  {
+   "value": 14.332248,
+   "what": "percent change Niue 1992 to 1997"
+  },
+  {
+   "value": 3.7,
+   "what": "change Niue 1992 to 2002"
+  },
+  {
+   "value": 12.052117,
+   "what": "percent change Niue 1992 to 2002"
+  },
+  {
+   "value": 5.6,
+   "what": "change Niue 1992 to 2007"
+  },
+  {
+   "value": 18.241042,
+   "what": "percent change Niue 1992 to 2007"
+  },
+  {
+   "value": 8.6,
+   "what": "change Niue 1992 to 2012"
+  },
+  {
+   "value": 28.013029,
+   "what": "percent change Niue 1992 to 2012"
+  },
+  {
+   "value": 0.7,
+   "what": "change Niue 1997 to 2002"
+  },
+  {
+   "value": 1.994302,
+   "what": "percent change Niue 1997 to 2002"
+  },
+  {
+   "value": 1.2,
+   "what": "change Niue 1997 to 2007"
+  },
+  {
+   "value": 3.418803,
+   "what": "percent change Niue 1997 to 2007"
+  },
+  {
+   "value": 4.2,
+   "what": "change Niue 1997 to 2012"
+  },
+  {
+   "value": 11.965812,
+   "what": "percent change Niue 1997 to 2012"
+  },
+  {
+   "value": 1.9,
+   "what": "change Niue 2002 to 2007"
+  },
+  {
+   "value": 5.523256,
+   "what": "percent change Niue 2002 to 2007"
+  },
+  {
+   "value": 4.9,
+   "what": "change Niue 2002 to 2012"
+  },
+  {
+   "value": 14.244186,
+   "what": "percent change Niue 2002 to 2012"
+  },
+  {
+   "value": 3.0,
+   "what": "change Niue 2007 to 2012"
+  },
+  {
+   "value": 8.264463,
+   "what": "percent change Niue 2007 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1972 to 2012"
+  },
+  {
+   "value": 100.0,
+   "what": "mean Saint Barthelemy"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1972 to 1977"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1972 to 1977"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1972 to 1982"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1972 to 1982"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1972 to 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1972 to 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1972 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1972 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1972 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1972 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1972 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1972 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1972 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1972 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1972 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1972 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1977 to 1982"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1977 to 1982"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1977 to 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1977 to 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1977 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1977 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1977 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1977 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1977 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1977 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1977 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1977 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1977 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1977 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1982 to 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1982 to 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1982 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1982 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1982 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1982 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1982 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1982 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1982 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1982 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1982 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1982 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1987 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1987 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1987 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1987 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1987 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1987 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1987 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1987 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1987 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1987 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1992 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1992 to 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1992 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1992 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1992 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1992 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1992 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1992 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1997 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1997 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1997 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1997 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 1997 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 1997 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 2002 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 2002 to 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 2002 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 2002 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Saint Barthelemy 2007 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Saint Barthelemy 2007 to 2012"
+  },
+  {
+   "value": 3.1,
+   "what": "change Saint Vincent and the Grenadines 1972 to 2012"
+  },
+  {
+   "value": 44.388889,
+   "what": "mean Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 7.175926,
+   "what": "percent change Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 0.2,
+   "what": "change Saint Vincent and the Grenadines 1972 to 1977"
+  },
+  {
+   "value": 0.462963,
+   "what": "percent change Saint Vincent and the Grenadines 1972 to 1977"
+  },
+  {
+   "value": 0.4,
+   "what": "change Saint Vincent and the Grenadines 1972 to 1982"
+  },
+  {
+   "value": 0.925926,
+   "what": "percent change Saint Vincent and the Grenadines 1972 to 1982"
+  },
+  {
+   "value": 0.5,
+   "what": "change Saint Vincent and the Grenadines 1972 to 1987"
+  },
+  {
+   "value": 1.157407,
+   "what": "percent change Saint Vincent and the Grenadines 1972 to 1987"
+  },
+  {
+   "value": 0.8,
+   "what": "change Saint Vincent and the Grenadines 1972 to 1992"
+  },
+  {
+   "value": 1.851852,
+   "what": "percent change Saint Vincent and the Grenadines 1972 to 1992"
+  },
+  {
+   "value": 1.3,
+   "what": "change Saint Vincent and the Grenadines 1972 to 1997"
+  },
+  {
+   "value": 3.009259,
+   "what": "percent change Saint Vincent and the Grenadines 1972 to 1997"
+  },
+  {
+   "value": 1.9,
+   "what": "change Saint Vincent and the Grenadines 1972 to 2002"
+  },
+  {
+   "value": 4.398148,
+   "what": "percent change Saint Vincent and the Grenadines 1972 to 2002"
+  },
+  {
+   "value": 2.5,
+   "what": "change Saint Vincent and the Grenadines 1972 to 2007"
+  },
+  {
+   "value": 5.787037,
+   "what": "percent change Saint Vincent and the Grenadines 1972 to 2007"
+  },
+  {
+   "value": 3.1,
+   "what": "change Saint Vincent and the Grenadines 1972 to 2012"
+  },
+  {
+   "value": 7.175926,
+   "what": "percent change Saint Vincent and the Grenadines 1972 to 2012"
+  },
+  {
+   "value": 0.2,
+   "what": "change Saint Vincent and the Grenadines 1977 to 1982"
+  },
+  {
+   "value": 0.460829,
+   "what": "percent change Saint Vincent and the Grenadines 1977 to 1982"
+  },
+  {
+   "value": 0.3,
+   "what": "change Saint Vincent and the Grenadines 1977 to 1987"
+  },
+  {
+   "value": 0.691244,
+   "what": "percent change Saint Vincent and the Grenadines 1977 to 1987"
+  },
+  {
+   "value": 0.6,
+   "what": "change Saint Vincent and the Grenadines 1977 to 1992"
+  },
+  {
+   "value": 1.382488,
+   "what": "percent change Saint Vincent and the Grenadines 1977 to 1992"
+  },
+  {
+   "value": 1.1,
+   "what": "change Saint Vincent and the Grenadines 1977 to 1997"
+  },
+  {
+   "value": 2.534562,
+   "what": "percent change Saint Vincent and the Grenadines 1977 to 1997"
+  },
+  {
+   "value": 1.7,
+   "what": "change Saint Vincent and the Grenadines 1977 to 2002"
+  },
+  {
+   "value": 3.917051,
+   "what": "percent change Saint Vincent and the Grenadines 1977 to 2002"
+  },
+  {
+   "value": 2.3,
+   "what": "change Saint Vincent and the Grenadines 1977 to 2007"
+  },
+  {
+   "value": 5.299539,
+   "what": "percent change Saint Vincent and the Grenadines 1977 to 2007"
+  },
+  {
+   "value": 2.9,
+   "what": "change Saint Vincent and the Grenadines 1977 to 2012"
+  },
+  {
+   "value": 6.682028,
+   "what": "percent change Saint Vincent and the Grenadines 1977 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change Saint Vincent and the Grenadines 1982 to 1987"
+  },
+  {
+   "value": 0.229358,
+   "what": "percent change Saint Vincent and the Grenadines 1982 to 1987"
+  },
+  {
+   "value": 0.4,
+   "what": "change Saint Vincent and the Grenadines 1982 to 1992"
+  },
+  {
+   "value": 0.917431,
+   "what": "percent change Saint Vincent and the Grenadines 1982 to 1992"
+  },
+  {
+   "value": 0.9,
+   "what": "change Saint Vincent and the Grenadines 1982 to 1997"
+  },
+  {
+   "value": 2.06422,
+   "what": "percent change Saint Vincent and the Grenadines 1982 to 1997"
+  },
+  {
+   "value": 1.5,
+   "what": "change Saint Vincent and the Grenadines 1982 to 2002"
+  },
+  {
+   "value": 3.440367,
+   "what": "percent change Saint Vincent and the Grenadines 1982 to 2002"
+  },
+  {
+   "value": 2.1,
+   "what": "change Saint Vincent and the Grenadines 1982 to 2007"
+  },
+  {
+   "value": 4.816514,
+   "what": "percent change Saint Vincent and the Grenadines 1982 to 2007"
+  },
+  {
+   "value": 2.7,
+   "what": "change Saint Vincent and the Grenadines 1982 to 2012"
+  },
+  {
+   "value": 6.192661,
+   "what": "percent change Saint Vincent and the Grenadines 1982 to 2012"
+  },
+  {
+   "value": 0.3,
+   "what": "change Saint Vincent and the Grenadines 1987 to 1992"
+  },
+  {
+   "value": 0.686499,
+   "what": "percent change Saint Vincent and the Grenadines 1987 to 1992"
+  },
+  {
+   "value": 0.8,
+   "what": "change Saint Vincent and the Grenadines 1987 to 1997"
+  },
+  {
+   "value": 1.830664,
+   "what": "percent change Saint Vincent and the Grenadines 1987 to 1997"
+  },
+  {
+   "value": 1.4,
+   "what": "change Saint Vincent and the Grenadines 1987 to 2002"
+  },
+  {
+   "value": 3.203661,
+   "what": "percent change Saint Vincent and the Grenadines 1987 to 2002"
+  },
+  {
+   "value": 2.0,
+   "what": "change Saint Vincent and the Grenadines 1987 to 2007"
+  },
+  {
+   "value": 4.576659,
+   "what": "percent change Saint Vincent and the Grenadines 1987 to 2007"
+  },
+  {
+   "value": 2.6,
+   "what": "change Saint Vincent and the Grenadines 1987 to 2012"
+  },
+  {
+   "value": 5.949657,
+   "what": "percent change Saint Vincent and the Grenadines 1987 to 2012"
+  },
+  {
+   "value": 0.5,
+   "what": "change Saint Vincent and the Grenadines 1992 to 1997"
+  },
+  {
+   "value": 1.136364,
+   "what": "percent change Saint Vincent and the Grenadines 1992 to 1997"
+  },
+  {
+   "value": 1.1,
+   "what": "change Saint Vincent and the Grenadines 1992 to 2002"
+  },
+  {
+   "value": 2.5,
+   "what": "percent change Saint Vincent and the Grenadines 1992 to 2002"
+  },
+  {
+   "value": 1.7,
+   "what": "change Saint Vincent and the Grenadines 1992 to 2007"
+  },
+  {
+   "value": 3.863636,
+   "what": "percent change Saint Vincent and the Grenadines 1992 to 2007"
+  },
+  {
+   "value": 2.3,
+   "what": "change Saint Vincent and the Grenadines 1992 to 2012"
+  },
+  {
+   "value": 5.227273,
+   "what": "percent change Saint Vincent and the Grenadines 1992 to 2012"
+  },
+  {
+   "value": 0.6,
+   "what": "change Saint Vincent and the Grenadines 1997 to 2002"
+  },
+  {
+   "value": 1.348315,
+   "what": "percent change Saint Vincent and the Grenadines 1997 to 2002"
+  },
+  {
+   "value": 1.2,
+   "what": "change Saint Vincent and the Grenadines 1997 to 2007"
+  },
+  {
+   "value": 2.696629,
+   "what": "percent change Saint Vincent and the Grenadines 1997 to 2007"
+  },
+  {
+   "value": 1.8,
+   "what": "change Saint Vincent and the Grenadines 1997 to 2012"
+  },
+  {
+   "value": 4.044944,
+   "what": "percent change Saint Vincent and the Grenadines 1997 to 2012"
+  },
+  {
+   "value": 0.6,
+   "what": "change Saint Vincent and the Grenadines 2002 to 2007"
+  },
+  {
+   "value": 1.330377,
+   "what": "percent change Saint Vincent and the Grenadines 2002 to 2007"
+  },
+  {
+   "value": 1.2,
+   "what": "change Saint Vincent and the Grenadines 2002 to 2012"
+  },
+  {
+   "value": 2.660754,
+   "what": "percent change Saint Vincent and the Grenadines 2002 to 2012"
+  },
+  {
+   "value": 0.6,
+   "what": "change Saint Vincent and the Grenadines 2007 to 2012"
+  },
+  {
+   "value": 1.31291,
+   "what": "percent change Saint Vincent and the Grenadines 2007 to 2012"
+  },
+  {
+   "value": 1.2,
+   "what": "difference New Zealand: 1972 vs 1977"
+  },
+  {
+   "value": 0.98556,
+   "what": "ratio New Zealand: 1972 / 1977"
+  },
+  {
+   "value": 1.014652,
+   "what": "ratio New Zealand: 1977 / 1972"
+  },
+  {
+   "value": 1.7,
+   "what": "difference New Zealand: 1972 vs 1982"
+  },
+  {
+   "value": 0.979665,
+   "what": "ratio New Zealand: 1972 / 1982"
+  },
+  {
+   "value": 1.020757,
+   "what": "ratio New Zealand: 1982 / 1972"
+  },
+  {
+   "value": 2.2,
+   "what": "difference New Zealand: 1972 vs 1987"
+  },
+  {
+   "value": 0.973841,
+   "what": "ratio New Zealand: 1972 / 1987"
+  },
+  {
+   "value": 1.026862,
+   "what": "ratio New Zealand: 1987 / 1972"
+  },
+  {
+   "value": 3.2,
+   "what": "difference New Zealand: 1972 vs 1992"
+  },
+  {
+   "value": 0.962397,
+   "what": "ratio New Zealand: 1972 / 1992"
+  },
+  {
+   "value": 1.039072,
+   "what": "ratio New Zealand: 1992 / 1972"
+  },
+  {
+   "value": 3.6,
+   "what": "difference New Zealand: 1972 vs 1997"
+  },
+  {
+   "value": 0.957895,
+   "what": "ratio New Zealand: 1972 / 1997"
+  },
+  {
+   "value": 1.043956,
+   "what": "ratio New Zealand: 1997 / 1972"
+  },
+  {
+   "value": 3.9,
+   "what": "difference New Zealand: 1972 vs 2002"
+  },
+  {
+   "value": 0.954545,
+   "what": "ratio New Zealand: 1972 / 2002"
+  },
+  {
+   "value": 1.047619,
+   "what": "ratio New Zealand: 2002 / 1972"
+  },
+  {
+   "value": 4.0,
+   "what": "difference New Zealand: 1972 vs 2007"
+  },
+  {
+   "value": 0.953434,
+   "what": "ratio New Zealand: 1972 / 2007"
+  },
+  {
+   "value": 1.04884,
+   "what": "ratio New Zealand: 2007 / 1972"
+  },
+  {
+   "value": 3.9,
+   "what": "difference New Zealand: 1972 vs 2012"
+  },
+  {
+   "value": 0.954545,
+   "what": "ratio New Zealand: 1972 / 2012"
+  },
+  {
+   "value": 1.047619,
+   "what": "ratio New Zealand: 2012 / 1972"
+  },
+  {
+   "value": 0.5,
+   "what": "difference New Zealand: 1977 vs 1982"
+  },
+  {
+   "value": 0.994019,
+   "what": "ratio New Zealand: 1977 / 1982"
+  },
+  {
+   "value": 1.006017,
+   "what": "ratio New Zealand: 1982 / 1977"
+  },
+  {
+   "value": 1.0,
+   "what": "difference New Zealand: 1977 vs 1987"
+  },
+  {
+   "value": 0.988109,
+   "what": "ratio New Zealand: 1977 / 1987"
+  },
+  {
+   "value": 1.012034,
+   "what": "ratio New Zealand: 1987 / 1977"
+  },
+  {
+   "value": 2.0,
+   "what": "difference New Zealand: 1977 vs 1992"
+  },
+  {
+   "value": 0.976498,
+   "what": "ratio New Zealand: 1977 / 1992"
+  },
+  {
+   "value": 1.024067,
+   "what": "ratio New Zealand: 1992 / 1977"
+  },
+  {
+   "value": 2.4,
+   "what": "difference New Zealand: 1977 vs 1997"
+  },
+  {
+   "value": 0.97193,
+   "what": "ratio New Zealand: 1977 / 1997"
+  },
+  {
+   "value": 1.028881,
+   "what": "ratio New Zealand: 1997 / 1977"
+  },
+  {
+   "value": 2.7,
+   "what": "difference New Zealand: 1977 vs 2002"
+  },
+  {
+   "value": 0.968531,
+   "what": "ratio New Zealand: 1977 / 2002"
+  },
+  {
+   "value": 1.032491,
+   "what": "ratio New Zealand: 2002 / 1977"
+  },
+  {
+   "value": 2.8,
+   "what": "difference New Zealand: 1977 vs 2007"
+  },
+  {
+   "value": 0.967404,
+   "what": "ratio New Zealand: 1977 / 2007"
+  },
+  {
+   "value": 1.033694,
+   "what": "ratio New Zealand: 2007 / 1977"
+  },
+  {
+   "value": 2.7,
+   "what": "difference New Zealand: 1977 vs 2012"
+  },
+  {
+   "value": 0.968531,
+   "what": "ratio New Zealand: 1977 / 2012"
+  },
+  {
+   "value": 1.032491,
+   "what": "ratio New Zealand: 2012 / 1977"
+  },
+  {
+   "value": 0.5,
+   "what": "difference New Zealand: 1982 vs 1987"
+  },
+  {
+   "value": 0.994055,
+   "what": "ratio New Zealand: 1982 / 1987"
+  },
+  {
+   "value": 1.005981,
+   "what": "ratio New Zealand: 1987 / 1982"
+  },
+  {
+   "value": 1.5,
+   "what": "difference New Zealand: 1982 vs 1992"
+  },
+  {
+   "value": 0.982374,
+   "what": "ratio New Zealand: 1982 / 1992"
+  },
+  {
+   "value": 1.017943,
+   "what": "ratio New Zealand: 1992 / 1982"
+  },
+  {
+   "value": 1.9,
+   "what": "difference New Zealand: 1982 vs 1997"
+  },
+  {
+   "value": 0.977778,
+   "what": "ratio New Zealand: 1982 / 1997"
+  },
+  {
+   "value": 1.022727,
+   "what": "ratio New Zealand: 1997 / 1982"
+  },
+  {
+   "value": 2.2,
+   "what": "difference New Zealand: 1982 vs 2002"
+  },
+  {
+   "value": 0.974359,
+   "what": "ratio New Zealand: 1982 / 2002"
+  },
+  {
+   "value": 1.026316,
+   "what": "ratio New Zealand: 2002 / 1982"
+  },
+  {
+   "value": 2.3,
+   "what": "difference New Zealand: 1982 vs 2007"
+  },
+  {
+   "value": 0.973225,
+   "what": "ratio New Zealand: 1982 / 2007"
+  },
+  {
+   "value": 1.027512,
+   "what": "ratio New Zealand: 2007 / 1982"
+  },
+  {
+   "value": 2.2,
+   "what": "difference New Zealand: 1982 vs 2012"
+  },
+  {
+   "value": 0.974359,
+   "what": "ratio New Zealand: 1982 / 2012"
+  },
+  {
+   "value": 1.026316,
+   "what": "ratio New Zealand: 2012 / 1982"
+  },
+  {
+   "value": 1.0,
+   "what": "difference New Zealand: 1987 vs 1992"
+  },
+  {
+   "value": 0.988249,
+   "what": "ratio New Zealand: 1987 / 1992"
+  },
+  {
+   "value": 1.011891,
+   "what": "ratio New Zealand: 1992 / 1987"
+  },
+  {
+   "value": 1.4,
+   "what": "difference New Zealand: 1987 vs 1997"
+  },
+  {
+   "value": 0.983626,
+   "what": "ratio New Zealand: 1987 / 1997"
+  },
+  {
+   "value": 1.016647,
+   "what": "ratio New Zealand: 1997 / 1987"
+  },
+  {
+   "value": 1.7,
+   "what": "difference New Zealand: 1987 vs 2002"
+  },
+  {
+   "value": 0.980186,
+   "what": "ratio New Zealand: 1987 / 2002"
+  },
+  {
+   "value": 1.020214,
+   "what": "ratio New Zealand: 2002 / 1987"
+  },
+  {
+   "value": 1.8,
+   "what": "difference New Zealand: 1987 vs 2007"
+  },
+  {
+   "value": 0.979045,
+   "what": "ratio New Zealand: 1987 / 2007"
+  },
+  {
+   "value": 1.021403,
+   "what": "ratio New Zealand: 2007 / 1987"
+  },
+  {
+   "value": 1.7,
+   "what": "difference New Zealand: 1987 vs 2012"
+  },
+  {
+   "value": 0.980186,
+   "what": "ratio New Zealand: 1987 / 2012"
+  },
+  {
+   "value": 1.020214,
+   "what": "ratio New Zealand: 2012 / 1987"
+  },
+  {
+   "value": 0.4,
+   "what": "difference New Zealand: 1992 vs 1997"
+  },
+  {
+   "value": 0.995322,
+   "what": "ratio New Zealand: 1992 / 1997"
+  },
+  {
+   "value": 1.0047,
+   "what": "ratio New Zealand: 1997 / 1992"
+  },
+  {
+   "value": 0.7,
+   "what": "difference New Zealand: 1992 vs 2002"
+  },
+  {
+   "value": 0.991841,
+   "what": "ratio New Zealand: 1992 / 2002"
+  },
+  {
+   "value": 1.008226,
+   "what": "ratio New Zealand: 2002 / 1992"
+  },
+  {
+   "value": 0.8,
+   "what": "difference New Zealand: 1992 vs 2007"
+  },
+  {
+   "value": 0.990687,
+   "what": "ratio New Zealand: 1992 / 2007"
+  },
+  {
+   "value": 1.009401,
+   "what": "ratio New Zealand: 2007 / 1992"
+  },
+  {
+   "value": 0.7,
+   "what": "difference New Zealand: 1992 vs 2012"
+  },
+  {
+   "value": 0.991841,
+   "what": "ratio New Zealand: 1992 / 2012"
+  },
+  {
+   "value": 1.008226,
+   "what": "ratio New Zealand: 2012 / 1992"
+  },
+  {
+   "value": 0.3,
+   "what": "difference New Zealand: 1997 vs 2002"
+  },
+  {
+   "value": 0.996503,
+   "what": "ratio New Zealand: 1997 / 2002"
+  },
+  {
+   "value": 1.003509,
+   "what": "ratio New Zealand: 2002 / 1997"
+  },
+  {
+   "value": 0.4,
+   "what": "difference New Zealand: 1997 vs 2007"
+  },
+  {
+   "value": 0.995343,
+   "what": "ratio New Zealand: 1997 / 2007"
+  },
+  {
+   "value": 1.004678,
+   "what": "ratio New Zealand: 2007 / 1997"
+  },
+  {
+   "value": 0.3,
+   "what": "difference New Zealand: 1997 vs 2012"
+  },
+  {
+   "value": 0.996503,
+   "what": "ratio New Zealand: 1997 / 2012"
+  },
+  {
+   "value": 1.003509,
+   "what": "ratio New Zealand: 2012 / 1997"
+  },
+  {
+   "value": 0.1,
+   "what": "difference New Zealand: 2002 vs 2007"
+  },
+  {
+   "value": 0.998836,
+   "what": "ratio New Zealand: 2002 / 2007"
+  },
+  {
+   "value": 1.001166,
+   "what": "ratio New Zealand: 2007 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference New Zealand: 2002 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio New Zealand: 2002 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio New Zealand: 2012 / 2002"
+  },
+  {
+   "value": 0.1,
+   "what": "difference New Zealand: 2007 vs 2012"
+  },
+  {
+   "value": 1.001166,
+   "what": "ratio New Zealand: 2007 / 2012"
+  },
+  {
+   "value": 0.998836,
+   "what": "ratio New Zealand: 2012 / 2007"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Niue: 1972 vs 1977"
+  },
+  {
+   "value": 0.856061,
+   "what": "ratio Niue: 1972 / 1977"
+  },
+  {
+   "value": 1.168142,
+   "what": "ratio Niue: 1977 / 1972"
+  },
+  {
+   "value": 7.7,
+   "what": "difference Niue: 1972 vs 1982"
+  },
+  {
+   "value": 0.745875,
+   "what": "ratio Niue: 1972 / 1982"
+  },
+  {
+   "value": 1.340708,
+   "what": "ratio Niue: 1982 / 1972"
+  },
+  {
+   "value": 9.4,
+   "what": "difference Niue: 1972 vs 1987"
+  },
+  {
+   "value": 0.70625,
+   "what": "ratio Niue: 1972 / 1987"
+  },
+  {
+   "value": 1.415929,
+   "what": "ratio Niue: 1987 / 1972"
+  },
+  {
+   "value": 8.1,
+   "what": "difference Niue: 1972 vs 1992"
+  },
+  {
+   "value": 0.736156,
+   "what": "ratio Niue: 1972 / 1992"
+  },
+  {
+   "value": 1.358407,
+   "what": "ratio Niue: 1992 / 1972"
+  },
+  {
+   "value": 12.5,
+   "what": "difference Niue: 1972 vs 1997"
+  },
+  {
+   "value": 0.643875,
+   "what": "ratio Niue: 1972 / 1997"
+  },
+  {
+   "value": 1.553097,
+   "what": "ratio Niue: 1997 / 1972"
+  },
+  {
+   "value": 11.8,
+   "what": "difference Niue: 1972 vs 2002"
+  },
+  {
+   "value": 0.656977,
+   "what": "ratio Niue: 1972 / 2002"
+  },
+  {
+   "value": 1.522124,
+   "what": "ratio Niue: 2002 / 1972"
+  },
+  {
+   "value": 13.7,
+   "what": "difference Niue: 1972 vs 2007"
+  },
+  {
+   "value": 0.62259,
+   "what": "ratio Niue: 1972 / 2007"
+  },
+  {
+   "value": 1.606195,
+   "what": "ratio Niue: 2007 / 1972"
+  },
+  {
+   "value": 16.7,
+   "what": "difference Niue: 1972 vs 2012"
+  },
+  {
+   "value": 0.575064,
+   "what": "ratio Niue: 1972 / 2012"
+  },
+  {
+   "value": 1.738938,
+   "what": "ratio Niue: 2012 / 1972"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Niue: 1977 vs 1982"
+  },
+  {
+   "value": 0.871287,
+   "what": "ratio Niue: 1977 / 1982"
+  },
+  {
+   "value": 1.147727,
+   "what": "ratio Niue: 1982 / 1977"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Niue: 1977 vs 1987"
+  },
+  {
+   "value": 0.825,
+   "what": "ratio Niue: 1977 / 1987"
+  },
+  {
+   "value": 1.212121,
+   "what": "ratio Niue: 1987 / 1977"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Niue: 1977 vs 1992"
+  },
+  {
+   "value": 0.859935,
+   "what": "ratio Niue: 1977 / 1992"
+  },
+  {
+   "value": 1.162879,
+   "what": "ratio Niue: 1992 / 1977"
+  },
+  {
+   "value": 8.7,
+   "what": "difference Niue: 1977 vs 1997"
+  },
+  {
+   "value": 0.752137,
+   "what": "ratio Niue: 1977 / 1997"
+  },
+  {
+   "value": 1.329545,
+   "what": "ratio Niue: 1997 / 1977"
+  },
+  {
+   "value": 8.0,
+   "what": "difference Niue: 1977 vs 2002"
+  },
+  {
+   "value": 0.767442,
+   "what": "ratio Niue: 1977 / 2002"
+  },
+  {
+   "value": 1.30303,
+   "what": "ratio Niue: 2002 / 1977"
+  },
+  {
+   "value": 9.9,
+   "what": "difference Niue: 1977 vs 2007"
+  },
+  {
+   "value": 0.727273,
+   "what": "ratio Niue: 1977 / 2007"
+  },
+  {
+   "value": 1.375,
+   "what": "ratio Niue: 2007 / 1977"
+  },
+  {
+   "value": 12.9,
+   "what": "difference Niue: 1977 vs 2012"
+  },
+  {
+   "value": 0.671756,
+   "what": "ratio Niue: 1977 / 2012"
+  },
+  {
+   "value": 1.488636,
+   "what": "ratio Niue: 2012 / 1977"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Niue: 1982 vs 1987"
+  },
+  {
+   "value": 0.946875,
+   "what": "ratio Niue: 1982 / 1987"
+  },
+  {
+   "value": 1.056106,
+   "what": "ratio Niue: 1987 / 1982"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Niue: 1982 vs 1992"
+  },
+  {
+   "value": 0.986971,
+   "what": "ratio Niue: 1982 / 1992"
+  },
+  {
+   "value": 1.013201,
+   "what": "ratio Niue: 1992 / 1982"
+  },
+  {
+   "value": 4.8,
+   "what": "difference Niue: 1982 vs 1997"
+  },
+  {
+   "value": 0.863248,
+   "what": "ratio Niue: 1982 / 1997"
+  },
+  {
+   "value": 1.158416,
+   "what": "ratio Niue: 1997 / 1982"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Niue: 1982 vs 2002"
+  },
+  {
+   "value": 0.880814,
+   "what": "ratio Niue: 1982 / 2002"
+  },
+  {
+   "value": 1.135314,
+   "what": "ratio Niue: 2002 / 1982"
+  },
+  {
+   "value": 6.0,
+   "what": "difference Niue: 1982 vs 2007"
+  },
+  {
+   "value": 0.834711,
+   "what": "ratio Niue: 1982 / 2007"
+  },
+  {
+   "value": 1.19802,
+   "what": "ratio Niue: 2007 / 1982"
+  },
+  {
+   "value": 9.0,
+   "what": "difference Niue: 1982 vs 2012"
+  },
+  {
+   "value": 0.770992,
+   "what": "ratio Niue: 1982 / 2012"
+  },
+  {
+   "value": 1.29703,
+   "what": "ratio Niue: 2012 / 1982"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Niue: 1987 vs 1992"
+  },
+  {
+   "value": 1.042345,
+   "what": "ratio Niue: 1987 / 1992"
+  },
+  {
+   "value": 0.959375,
+   "what": "ratio Niue: 1992 / 1987"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Niue: 1987 vs 1997"
+  },
+  {
+   "value": 0.911681,
+   "what": "ratio Niue: 1987 / 1997"
+  },
+  {
+   "value": 1.096875,
+   "what": "ratio Niue: 1997 / 1987"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Niue: 1987 vs 2002"
+  },
+  {
+   "value": 0.930233,
+   "what": "ratio Niue: 1987 / 2002"
+  },
+  {
+   "value": 1.075,
+   "what": "ratio Niue: 2002 / 1987"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Niue: 1987 vs 2007"
+  },
+  {
+   "value": 0.881543,
+   "what": "ratio Niue: 1987 / 2007"
+  },
+  {
+   "value": 1.134375,
+   "what": "ratio Niue: 2007 / 1987"
+  },
+  {
+   "value": 7.3,
+   "what": "difference Niue: 1987 vs 2012"
+  },
+  {
+   "value": 0.814249,
+   "what": "ratio Niue: 1987 / 2012"
+  },
+  {
+   "value": 1.228125,
+   "what": "ratio Niue: 2012 / 1987"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Niue: 1992 vs 1997"
+  },
+  {
+   "value": 0.874644,
+   "what": "ratio Niue: 1992 / 1997"
+  },
+  {
+   "value": 1.143322,
+   "what": "ratio Niue: 1997 / 1992"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Niue: 1992 vs 2002"
+  },
+  {
+   "value": 0.892442,
+   "what": "ratio Niue: 1992 / 2002"
+  },
+  {
+   "value": 1.120521,
+   "what": "ratio Niue: 2002 / 1992"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Niue: 1992 vs 2007"
+  },
+  {
+   "value": 0.84573,
+   "what": "ratio Niue: 1992 / 2007"
+  },
+  {
+   "value": 1.18241,
+   "what": "ratio Niue: 2007 / 1992"
+  },
+  {
+   "value": 8.6,
+   "what": "difference Niue: 1992 vs 2012"
+  },
+  {
+   "value": 0.78117,
+   "what": "ratio Niue: 1992 / 2012"
+  },
+  {
+   "value": 1.28013,
+   "what": "ratio Niue: 2012 / 1992"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Niue: 1997 vs 2002"
+  },
+  {
+   "value": 1.020349,
+   "what": "ratio Niue: 1997 / 2002"
+  },
+  {
+   "value": 0.980057,
+   "what": "ratio Niue: 2002 / 1997"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Niue: 1997 vs 2007"
+  },
+  {
+   "value": 0.966942,
+   "what": "ratio Niue: 1997 / 2007"
+  },
+  {
+   "value": 1.034188,
+   "what": "ratio Niue: 2007 / 1997"
+  },
+  {
+   "value": 4.2,
+   "what": "difference Niue: 1997 vs 2012"
+  },
+  {
+   "value": 0.89313,
+   "what": "ratio Niue: 1997 / 2012"
+  },
+  {
+   "value": 1.119658,
+   "what": "ratio Niue: 2012 / 1997"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Niue: 2002 vs 2007"
+  },
+  {
+   "value": 0.947658,
+   "what": "ratio Niue: 2002 / 2007"
+  },
+  {
+   "value": 1.055233,
+   "what": "ratio Niue: 2007 / 2002"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Niue: 2002 vs 2012"
+  },
+  {
+   "value": 0.875318,
+   "what": "ratio Niue: 2002 / 2012"
+  },
+  {
+   "value": 1.142442,
+   "what": "ratio Niue: 2012 / 2002"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Niue: 2007 vs 2012"
+  },
+  {
+   "value": 0.923664,
+   "what": "ratio Niue: 2007 / 2012"
+  },
+  {
+   "value": 1.082645,
+   "what": "ratio Niue: 2012 / 2007"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1972 vs 1977"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1972 / 1977"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1977 / 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1972 vs 1982"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1972 / 1982"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1982 / 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1972 vs 1987"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1972 / 1987"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1987 / 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1972 vs 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1972 / 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1992 / 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1972 vs 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1972 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1997 / 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1972 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1972 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2002 / 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1972 vs 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1972 / 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2007 / 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1972 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1972 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2012 / 1972"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1977 vs 1982"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1977 / 1982"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1982 / 1977"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1977 vs 1987"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1977 / 1987"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1987 / 1977"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1977 vs 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1977 / 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1992 / 1977"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1977 vs 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1977 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1997 / 1977"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1977 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1977 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2002 / 1977"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1977 vs 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1977 / 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2007 / 1977"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1977 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1977 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2012 / 1977"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1982 vs 1987"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1982 / 1987"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1987 / 1982"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1982 vs 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1982 / 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1992 / 1982"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1982 vs 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1982 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1997 / 1982"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1982 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1982 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2002 / 1982"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1982 vs 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1982 / 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2007 / 1982"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1982 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1982 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2012 / 1982"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1987 vs 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1987 / 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1992 / 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1987 vs 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1987 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1997 / 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1987 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1987 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2002 / 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1987 vs 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1987 / 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2007 / 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1987 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1987 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2012 / 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1992 vs 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1992 / 1997"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1997 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1992 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1992 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2002 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1992 vs 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1992 / 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2007 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1992 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1992 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2012 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1997 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1997 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2002 / 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1997 vs 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1997 / 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2007 / 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 1997 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 1997 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2012 / 1997"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 2002 vs 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2002 / 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2007 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 2002 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2002 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2012 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Saint Barthelemy: 2007 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2007 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Saint Barthelemy: 2012 / 2007"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Saint Vincent and the Grenadines: 1972 vs 1977"
+  },
+  {
+   "value": 0.995392,
+   "what": "ratio Saint Vincent and the Grenadines: 1972 / 1977"
+  },
+  {
+   "value": 1.00463,
+   "what": "ratio Saint Vincent and the Grenadines: 1977 / 1972"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Saint Vincent and the Grenadines: 1972 vs 1982"
+  },
+  {
+   "value": 0.990826,
+   "what": "ratio Saint Vincent and the Grenadines: 1972 / 1982"
+  },
+  {
+   "value": 1.009259,
+   "what": "ratio Saint Vincent and the Grenadines: 1982 / 1972"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Saint Vincent and the Grenadines: 1972 vs 1987"
+  },
+  {
+   "value": 0.988558,
+   "what": "ratio Saint Vincent and the Grenadines: 1972 / 1987"
+  },
+  {
+   "value": 1.011574,
+   "what": "ratio Saint Vincent and the Grenadines: 1987 / 1972"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Saint Vincent and the Grenadines: 1972 vs 1992"
+  },
+  {
+   "value": 0.981818,
+   "what": "ratio Saint Vincent and the Grenadines: 1972 / 1992"
+  },
+  {
+   "value": 1.018519,
+   "what": "ratio Saint Vincent and the Grenadines: 1992 / 1972"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Saint Vincent and the Grenadines: 1972 vs 1997"
+  },
+  {
+   "value": 0.970787,
+   "what": "ratio Saint Vincent and the Grenadines: 1972 / 1997"
+  },
+  {
+   "value": 1.030093,
+   "what": "ratio Saint Vincent and the Grenadines: 1997 / 1972"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Saint Vincent and the Grenadines: 1972 vs 2002"
+  },
+  {
+   "value": 0.957871,
+   "what": "ratio Saint Vincent and the Grenadines: 1972 / 2002"
+  },
+  {
+   "value": 1.043981,
+   "what": "ratio Saint Vincent and the Grenadines: 2002 / 1972"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Saint Vincent and the Grenadines: 1972 vs 2007"
+  },
+  {
+   "value": 0.945295,
+   "what": "ratio Saint Vincent and the Grenadines: 1972 / 2007"
+  },
+  {
+   "value": 1.05787,
+   "what": "ratio Saint Vincent and the Grenadines: 2007 / 1972"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Saint Vincent and the Grenadines: 1972 vs 2012"
+  },
+  {
+   "value": 0.933045,
+   "what": "ratio Saint Vincent and the Grenadines: 1972 / 2012"
+  },
+  {
+   "value": 1.071759,
+   "what": "ratio Saint Vincent and the Grenadines: 2012 / 1972"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Saint Vincent and the Grenadines: 1977 vs 1982"
+  },
+  {
+   "value": 0.995413,
+   "what": "ratio Saint Vincent and the Grenadines: 1977 / 1982"
+  },
+  {
+   "value": 1.004608,
+   "what": "ratio Saint Vincent and the Grenadines: 1982 / 1977"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Saint Vincent and the Grenadines: 1977 vs 1987"
+  },
+  {
+   "value": 0.993135,
+   "what": "ratio Saint Vincent and the Grenadines: 1977 / 1987"
+  },
+  {
+   "value": 1.006912,
+   "what": "ratio Saint Vincent and the Grenadines: 1987 / 1977"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Saint Vincent and the Grenadines: 1977 vs 1992"
+  },
+  {
+   "value": 0.986364,
+   "what": "ratio Saint Vincent and the Grenadines: 1977 / 1992"
+  },
+  {
+   "value": 1.013825,
+   "what": "ratio Saint Vincent and the Grenadines: 1992 / 1977"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Saint Vincent and the Grenadines: 1977 vs 1997"
+  },
+  {
+   "value": 0.975281,
+   "what": "ratio Saint Vincent and the Grenadines: 1977 / 1997"
+  },
+  {
+   "value": 1.025346,
+   "what": "ratio Saint Vincent and the Grenadines: 1997 / 1977"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Saint Vincent and the Grenadines: 1977 vs 2002"
+  },
+  {
+   "value": 0.962306,
+   "what": "ratio Saint Vincent and the Grenadines: 1977 / 2002"
+  },
+  {
+   "value": 1.039171,
+   "what": "ratio Saint Vincent and the Grenadines: 2002 / 1977"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Saint Vincent and the Grenadines: 1977 vs 2007"
+  },
+  {
+   "value": 0.949672,
+   "what": "ratio Saint Vincent and the Grenadines: 1977 / 2007"
+  },
+  {
+   "value": 1.052995,
+   "what": "ratio Saint Vincent and the Grenadines: 2007 / 1977"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Saint Vincent and the Grenadines: 1977 vs 2012"
+  },
+  {
+   "value": 0.937365,
+   "what": "ratio Saint Vincent and the Grenadines: 1977 / 2012"
+  },
+  {
+   "value": 1.06682,
+   "what": "ratio Saint Vincent and the Grenadines: 2012 / 1977"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Saint Vincent and the Grenadines: 1982 vs 1987"
+  },
+  {
+   "value": 0.997712,
+   "what": "ratio Saint Vincent and the Grenadines: 1982 / 1987"
+  },
+  {
+   "value": 1.002294,
+   "what": "ratio Saint Vincent and the Grenadines: 1987 / 1982"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Saint Vincent and the Grenadines: 1982 vs 1992"
+  },
+  {
+   "value": 0.990909,
+   "what": "ratio Saint Vincent and the Grenadines: 1982 / 1992"
+  },
+  {
+   "value": 1.009174,
+   "what": "ratio Saint Vincent and the Grenadines: 1992 / 1982"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Saint Vincent and the Grenadines: 1982 vs 1997"
+  },
+  {
+   "value": 0.979775,
+   "what": "ratio Saint Vincent and the Grenadines: 1982 / 1997"
+  },
+  {
+   "value": 1.020642,
+   "what": "ratio Saint Vincent and the Grenadines: 1997 / 1982"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Saint Vincent and the Grenadines: 1982 vs 2002"
+  },
+  {
+   "value": 0.966741,
+   "what": "ratio Saint Vincent and the Grenadines: 1982 / 2002"
+  },
+  {
+   "value": 1.034404,
+   "what": "ratio Saint Vincent and the Grenadines: 2002 / 1982"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Saint Vincent and the Grenadines: 1982 vs 2007"
+  },
+  {
+   "value": 0.954048,
+   "what": "ratio Saint Vincent and the Grenadines: 1982 / 2007"
+  },
+  {
+   "value": 1.048165,
+   "what": "ratio Saint Vincent and the Grenadines: 2007 / 1982"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Saint Vincent and the Grenadines: 1982 vs 2012"
+  },
+  {
+   "value": 0.941685,
+   "what": "ratio Saint Vincent and the Grenadines: 1982 / 2012"
+  },
+  {
+   "value": 1.061927,
+   "what": "ratio Saint Vincent and the Grenadines: 2012 / 1982"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Saint Vincent and the Grenadines: 1987 vs 1992"
+  },
+  {
+   "value": 0.993182,
+   "what": "ratio Saint Vincent and the Grenadines: 1987 / 1992"
+  },
+  {
+   "value": 1.006865,
+   "what": "ratio Saint Vincent and the Grenadines: 1992 / 1987"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Saint Vincent and the Grenadines: 1987 vs 1997"
+  },
+  {
+   "value": 0.982022,
+   "what": "ratio Saint Vincent and the Grenadines: 1987 / 1997"
+  },
+  {
+   "value": 1.018307,
+   "what": "ratio Saint Vincent and the Grenadines: 1997 / 1987"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Saint Vincent and the Grenadines: 1987 vs 2002"
+  },
+  {
+   "value": 0.968958,
+   "what": "ratio Saint Vincent and the Grenadines: 1987 / 2002"
+  },
+  {
+   "value": 1.032037,
+   "what": "ratio Saint Vincent and the Grenadines: 2002 / 1987"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Saint Vincent and the Grenadines: 1987 vs 2007"
+  },
+  {
+   "value": 0.956236,
+   "what": "ratio Saint Vincent and the Grenadines: 1987 / 2007"
+  },
+  {
+   "value": 1.045767,
+   "what": "ratio Saint Vincent and the Grenadines: 2007 / 1987"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Saint Vincent and the Grenadines: 1987 vs 2012"
+  },
+  {
+   "value": 0.943844,
+   "what": "ratio Saint Vincent and the Grenadines: 1987 / 2012"
+  },
+  {
+   "value": 1.059497,
+   "what": "ratio Saint Vincent and the Grenadines: 2012 / 1987"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Saint Vincent and the Grenadines: 1992 vs 1997"
+  },
+  {
+   "value": 0.988764,
+   "what": "ratio Saint Vincent and the Grenadines: 1992 / 1997"
+  },
+  {
+   "value": 1.011364,
+   "what": "ratio Saint Vincent and the Grenadines: 1997 / 1992"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Saint Vincent and the Grenadines: 1992 vs 2002"
+  },
+  {
+   "value": 0.97561,
+   "what": "ratio Saint Vincent and the Grenadines: 1992 / 2002"
+  },
+  {
+   "value": 1.025,
+   "what": "ratio Saint Vincent and the Grenadines: 2002 / 1992"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Saint Vincent and the Grenadines: 1992 vs 2007"
+  },
+  {
+   "value": 0.962801,
+   "what": "ratio Saint Vincent and the Grenadines: 1992 / 2007"
+  },
+  {
+   "value": 1.038636,
+   "what": "ratio Saint Vincent and the Grenadines: 2007 / 1992"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Saint Vincent and the Grenadines: 1992 vs 2012"
+  },
+  {
+   "value": 0.950324,
+   "what": "ratio Saint Vincent and the Grenadines: 1992 / 2012"
+  },
+  {
+   "value": 1.052273,
+   "what": "ratio Saint Vincent and the Grenadines: 2012 / 1992"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Saint Vincent and the Grenadines: 1997 vs 2002"
+  },
+  {
+   "value": 0.986696,
+   "what": "ratio Saint Vincent and the Grenadines: 1997 / 2002"
+  },
+  {
+   "value": 1.013483,
+   "what": "ratio Saint Vincent and the Grenadines: 2002 / 1997"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Saint Vincent and the Grenadines: 1997 vs 2007"
+  },
+  {
+   "value": 0.973742,
+   "what": "ratio Saint Vincent and the Grenadines: 1997 / 2007"
+  },
+  {
+   "value": 1.026966,
+   "what": "ratio Saint Vincent and the Grenadines: 2007 / 1997"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Saint Vincent and the Grenadines: 1997 vs 2012"
+  },
+  {
+   "value": 0.961123,
+   "what": "ratio Saint Vincent and the Grenadines: 1997 / 2012"
+  },
+  {
+   "value": 1.040449,
+   "what": "ratio Saint Vincent and the Grenadines: 2012 / 1997"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Saint Vincent and the Grenadines: 2002 vs 2007"
+  },
+  {
+   "value": 0.986871,
+   "what": "ratio Saint Vincent and the Grenadines: 2002 / 2007"
+  },
+  {
+   "value": 1.013304,
+   "what": "ratio Saint Vincent and the Grenadines: 2007 / 2002"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Saint Vincent and the Grenadines: 2002 vs 2012"
+  },
+  {
+   "value": 0.974082,
+   "what": "ratio Saint Vincent and the Grenadines: 2002 / 2012"
+  },
+  {
+   "value": 1.026608,
+   "what": "ratio Saint Vincent and the Grenadines: 2012 / 2002"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Saint Vincent and the Grenadines: 2007 vs 2012"
+  },
+  {
+   "value": 0.987041,
+   "what": "ratio Saint Vincent and the Grenadines: 2007 / 2012"
+  },
+  {
+   "value": 1.013129,
+   "what": "ratio Saint Vincent and the Grenadines: 2012 / 2007"
+  },
+  {
+   "value": 59.3,
+   "what": "difference at 1972: New Zealand vs Niue"
+  },
+  {
+   "value": 18.1,
+   "what": "difference at 1972: New Zealand vs Saint Barthelemy"
+  },
+  {
+   "value": 38.7,
+   "what": "difference at 1972: New Zealand vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 77.4,
+   "what": "difference at 1972: Niue vs Saint Barthelemy"
+  },
+  {
+   "value": 20.6,
+   "what": "difference at 1972: Niue vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 56.8,
+   "what": "difference at 1972: Saint Barthelemy vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 56.7,
+   "what": "difference at 1977: New Zealand vs Niue"
+  },
+  {
+   "value": 16.9,
+   "what": "difference at 1977: New Zealand vs Saint Barthelemy"
+  },
+  {
+   "value": 39.7,
+   "what": "difference at 1977: New Zealand vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 73.6,
+   "what": "difference at 1977: Niue vs Saint Barthelemy"
+  },
+  {
+   "value": 17.0,
+   "what": "difference at 1977: Niue vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 56.6,
+   "what": "difference at 1977: Saint Barthelemy vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 53.3,
+   "what": "difference at 1982: New Zealand vs Niue"
+  },
+  {
+   "value": 16.4,
+   "what": "difference at 1982: New Zealand vs Saint Barthelemy"
+  },
+  {
+   "value": 40.0,
+   "what": "difference at 1982: New Zealand vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 69.7,
+   "what": "difference at 1982: Niue vs Saint Barthelemy"
+  },
+  {
+   "value": 13.3,
+   "what": "difference at 1982: Niue vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 56.4,
+   "what": "difference at 1982: Saint Barthelemy vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 52.1,
+   "what": "difference at 1987: New Zealand vs Niue"
+  },
+  {
+   "value": 15.9,
+   "what": "difference at 1987: New Zealand vs Saint Barthelemy"
+  },
+  {
+   "value": 40.4,
+   "what": "difference at 1987: New Zealand vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 68.0,
+   "what": "difference at 1987: Niue vs Saint Barthelemy"
+  },
+  {
+   "value": 11.7,
+   "what": "difference at 1987: Niue vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 56.3,
+   "what": "difference at 1987: Saint Barthelemy vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 54.4,
+   "what": "difference at 1992: New Zealand vs Niue"
+  },
+  {
+   "value": 14.9,
+   "what": "difference at 1992: New Zealand vs Saint Barthelemy"
+  },
+  {
+   "value": 41.1,
+   "what": "difference at 1992: New Zealand vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 69.3,
+   "what": "difference at 1992: Niue vs Saint Barthelemy"
+  },
+  {
+   "value": 13.3,
+   "what": "difference at 1992: Niue vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 56.0,
+   "what": "difference at 1992: Saint Barthelemy vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 50.4,
+   "what": "difference at 1997: New Zealand vs Niue"
+  },
+  {
+   "value": 14.5,
+   "what": "difference at 1997: New Zealand vs Saint Barthelemy"
+  },
+  {
+   "value": 41.0,
+   "what": "difference at 1997: New Zealand vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 64.9,
+   "what": "difference at 1997: Niue vs Saint Barthelemy"
+  },
+  {
+   "value": 9.4,
+   "what": "difference at 1997: Niue vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 55.5,
+   "what": "difference at 1997: Saint Barthelemy vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 51.4,
+   "what": "difference at 2002: New Zealand vs Niue"
+  },
+  {
+   "value": 14.2,
+   "what": "difference at 2002: New Zealand vs Saint Barthelemy"
+  },
+  {
+   "value": 40.7,
+   "what": "difference at 2002: New Zealand vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 65.6,
+   "what": "difference at 2002: Niue vs Saint Barthelemy"
+  },
+  {
+   "value": 10.7,
+   "what": "difference at 2002: Niue vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 54.9,
+   "what": "difference at 2002: Saint Barthelemy vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 49.6,
+   "what": "difference at 2007: New Zealand vs Niue"
+  },
+  {
+   "value": 14.1,
+   "what": "difference at 2007: New Zealand vs Saint Barthelemy"
+  },
+  {
+   "value": 40.2,
+   "what": "difference at 2007: New Zealand vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 63.7,
+   "what": "difference at 2007: Niue vs Saint Barthelemy"
+  },
+  {
+   "value": 9.4,
+   "what": "difference at 2007: Niue vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 54.3,
+   "what": "difference at 2007: Saint Barthelemy vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 46.5,
+   "what": "difference at 2012: New Zealand vs Niue"
+  },
+  {
+   "value": 14.2,
+   "what": "difference at 2012: New Zealand vs Saint Barthelemy"
+  },
+  {
+   "value": 39.5,
+   "what": "difference at 2012: New Zealand vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 60.7,
+   "what": "difference at 2012: Niue vs Saint Barthelemy"
+  },
+  {
+   "value": 7.0,
+   "what": "difference at 2012: Niue vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 53.7,
+   "what": "difference at 2012: Saint Barthelemy vs Saint Vincent and the Grenadines"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1972",
+   "1977",
+   "1982",
+   "1987",
+   "1992",
+   "1997",
+   "2002",
+   "2007",
+   "2012"
+  ],
+  "series": [
+   "New Zealand",
+   "Niue",
+   "Saint Barthelemy",
+   "Saint Vincent and the Grenadines"
+  ]
+ }
+}

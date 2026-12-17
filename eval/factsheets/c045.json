@@ -1,0 +1,562 @@
+{
+ "id": "c045",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "international $",
+ "decimals": 0,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "GDP per person by country, 2008",
+ "x_label": "Country",
+ "y_label": "GDP per person (international $)",
+ "values": [
+  {
+   "x": "Chad",
+   "series": "GDP per person",
+   "value": 2601.0
+  },
+  {
+   "x": "Dominican Republic",
+   "series": "GDP per person",
+   "value": 14030.0
+  },
+  {
+   "x": "Kenya",
+   "series": "GDP per person",
+   "value": 4003.0
+  },
+  {
+   "x": "Libya",
+   "series": "GDP per person",
+   "value": 21915.0
+  },
+  {
+   "x": "Norway",
+   "series": "GDP per person",
+   "value": 87297.0
+  },
+  {
+   "x": "Saint Vincent and the Grenadines",
+   "series": "GDP per person",
+   "value": 13850.0
+  },
+  {
+   "x": "Seychelles",
+   "series": "GDP per person",
+   "value": 21990.0
+  },
+  {
+   "x": "United Arab Emirates",
+   "series": "GDP per person",
+   "value": 80285.0
+  }
+ ],
+ "series": {
+  "GDP per person": {
+   "max": {
+    "at": "Norway",
+    "value": 87297.0
+   },
+   "min": {
+    "at": "Chad",
+    "value": 2601.0
+   },
+   "mean": 30746.375
+  }
+ },
+ "categories": {
+  "Chad": {
+   "max": {
+    "series": "GDP per person",
+    "value": 2601.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 2601.0
+   }
+  },
+  "Dominican Republic": {
+   "max": {
+    "series": "GDP per person",
+    "value": 14030.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 14030.0
+   }
+  },
+  "Kenya": {
+   "max": {
+    "series": "GDP per person",
+    "value": 4003.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 4003.0
+   }
+  },
+  "Libya": {
+   "max": {
+    "series": "GDP per person",
+    "value": 21915.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 21915.0
+   }
+  },
+  "Norway": {
+   "max": {
+    "series": "GDP per person",
+    "value": 87297.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 87297.0
+   }
+  },
+  "Saint Vincent and the Grenadines": {
+   "max": {
+    "series": "GDP per person",
+    "value": 13850.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 13850.0
+   }
+  },
+  "Seychelles": {
+   "max": {
+    "series": "GDP per person",
+    "value": 21990.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 21990.0
+   }
+  },
+  "United Arab Emirates": {
+   "max": {
+    "series": "GDP per person",
+    "value": 80285.0
+   },
+   "min": {
+    "series": "GDP per person",
+    "value": 80285.0
+   }
+  }
+ },
+ "ranks": {
+  "GDP per person": [
+   "Norway",
+   "United Arab Emirates",
+   "Seychelles",
+   "Libya",
+   "Dominican Republic",
+   "Saint Vincent and the Grenadines",
+   "Kenya",
+   "Chad"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Norway",
+   "series": "GDP per person",
+   "value": 87297.0
+  },
+  "min": {
+   "x": "Chad",
+   "series": "GDP per person",
+   "value": 2601.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 2601.0,
+   "what": "value GDP per person at Chad"
+  },
+  {
+   "value": 14030.0,
+   "what": "value GDP per person at Dominican Republic"
+  },
+  {
+   "value": 4003.0,
+   "what": "value GDP per person at Kenya"
+  },
+  {
+   "value": 21915.0,
+   "what": "value GDP per person at Libya"
+  },
+  {
+   "value": 87297.0,
+   "what": "value GDP per person at Norway"
+  },
+  {
+   "value": 13850.0,
+   "what": "value GDP per person at Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 21990.0,
+   "what": "value GDP per person at Seychelles"
+  },
+  {
+   "value": 80285.0,
+   "what": "value GDP per person at United Arab Emirates"
+  },
+  {
+   "value": 30746.375,
+   "what": "mean GDP per person"
+  },
+  {
+   "value": 11429.0,
+   "what": "difference GDP per person: Chad vs Dominican Republic"
+  },
+  {
+   "value": 0.185388,
+   "what": "ratio GDP per person: Chad / Dominican Republic"
+  },
+  {
+   "value": 5.394079,
+   "what": "ratio GDP per person: Dominican Republic / Chad"
+  },
+  {
+   "value": 1402.0,
+   "what": "difference GDP per person: Chad vs Kenya"
+  },
+  {
+   "value": 0.649763,
+   "what": "ratio GDP per person: Chad / Kenya"
+  },
+  {
+   "value": 1.539023,
+   "what": "ratio GDP per person: Kenya / Chad"
+  },
+  {
+   "value": 19314.0,
+   "what": "difference GDP per person: Chad vs Libya"
+  },
+  {
+   "value": 0.118686,
+   "what": "ratio GDP per person: Chad / Libya"
+  },
+  {
+   "value": 8.425606,
+   "what": "ratio GDP per person: Libya / Chad"
+  },
+  {
+   "value": 84696.0,
+   "what": "difference GDP per person: Chad vs Norway"
+  },
+  {
+   "value": 0.029795,
+   "what": "ratio GDP per person: Chad / Norway"
+  },
+  {
+   "value": 33.56286,
+   "what": "ratio GDP per person: Norway / Chad"
+  },
+  {
+   "value": 11249.0,
+   "what": "difference GDP per person: Chad vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 0.187798,
+   "what": "ratio GDP per person: Chad / Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 5.324875,
+   "what": "ratio GDP per person: Saint Vincent and the Grenadines / Chad"
+  },
+  {
+   "value": 19389.0,
+   "what": "difference GDP per person: Chad vs Seychelles"
+  },
+  {
+   "value": 0.118281,
+   "what": "ratio GDP per person: Chad / Seychelles"
+  },
+  {
+   "value": 8.454441,
+   "what": "ratio GDP per person: Seychelles / Chad"
+  },
+  {
+   "value": 77684.0,
+   "what": "difference GDP per person: Chad vs United Arab Emirates"
+  },
+  {
+   "value": 0.032397,
+   "what": "ratio GDP per person: Chad / United Arab Emirates"
+  },
+  {
+   "value": 30.866974,
+   "what": "ratio GDP per person: United Arab Emirates / Chad"
+  },
+  {
+   "value": 10027.0,
+   "what": "difference GDP per person: Dominican Republic vs Kenya"
+  },
+  {
+   "value": 3.504871,
+   "what": "ratio GDP per person: Dominican Republic / Kenya"
+  },
+  {
+   "value": 0.285317,
+   "what": "ratio GDP per person: Kenya / Dominican Republic"
+  },
+  {
+   "value": 7885.0,
+   "what": "difference GDP per person: Dominican Republic vs Libya"
+  },
+  {
+   "value": 0.640201,
+   "what": "ratio GDP per person: Dominican Republic / Libya"
+  },
+  {
+   "value": 1.56201,
+   "what": "ratio GDP per person: Libya / Dominican Republic"
+  },
+  {
+   "value": 73267.0,
+   "what": "difference GDP per person: Dominican Republic vs Norway"
+  },
+  {
+   "value": 0.160716,
+   "what": "ratio GDP per person: Dominican Republic / Norway"
+  },
+  {
+   "value": 6.222167,
+   "what": "ratio GDP per person: Norway / Dominican Republic"
+  },
+  {
+   "value": 180.0,
+   "what": "difference GDP per person: Dominican Republic vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 1.012996,
+   "what": "ratio GDP per person: Dominican Republic / Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 0.98717,
+   "what": "ratio GDP per person: Saint Vincent and the Grenadines / Dominican Republic"
+  },
+  {
+   "value": 7960.0,
+   "what": "difference GDP per person: Dominican Republic vs Seychelles"
+  },
+  {
+   "value": 0.638017,
+   "what": "ratio GDP per person: Dominican Republic / Seychelles"
+  },
+  {
+   "value": 1.567356,
+   "what": "ratio GDP per person: Seychelles / Dominican Republic"
+  },
+  {
+   "value": 66255.0,
+   "what": "difference GDP per person: Dominican Republic vs United Arab Emirates"
+  },
+  {
+   "value": 0.174752,
+   "what": "ratio GDP per person: Dominican Republic / United Arab Emirates"
+  },
+  {
+   "value": 5.722381,
+   "what": "ratio GDP per person: United Arab Emirates / Dominican Republic"
+  },
+  {
+   "value": 17912.0,
+   "what": "difference GDP per person: Kenya vs Libya"
+  },
+  {
+   "value": 0.18266,
+   "what": "ratio GDP per person: Kenya / Libya"
+  },
+  {
+   "value": 5.474644,
+   "what": "ratio GDP per person: Libya / Kenya"
+  },
+  {
+   "value": 83294.0,
+   "what": "difference GDP per person: Kenya vs Norway"
+  },
+  {
+   "value": 0.045855,
+   "what": "ratio GDP per person: Kenya / Norway"
+  },
+  {
+   "value": 21.807894,
+   "what": "ratio GDP per person: Norway / Kenya"
+  },
+  {
+   "value": 9847.0,
+   "what": "difference GDP per person: Kenya vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 0.289025,
+   "what": "ratio GDP per person: Kenya / Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 3.459905,
+   "what": "ratio GDP per person: Saint Vincent and the Grenadines / Kenya"
+  },
+  {
+   "value": 17987.0,
+   "what": "difference GDP per person: Kenya vs Seychelles"
+  },
+  {
+   "value": 0.182037,
+   "what": "ratio GDP per person: Kenya / Seychelles"
+  },
+  {
+   "value": 5.49338,
+   "what": "ratio GDP per person: Seychelles / Kenya"
+  },
+  {
+   "value": 76282.0,
+   "what": "difference GDP per person: Kenya vs United Arab Emirates"
+  },
+  {
+   "value": 0.04986,
+   "what": "ratio GDP per person: Kenya / United Arab Emirates"
+  },
+  {
+   "value": 20.056208,
+   "what": "ratio GDP per person: United Arab Emirates / Kenya"
+  },
+  {
+   "value": 65382.0,
+   "what": "difference GDP per person: Libya vs Norway"
+  },
+  {
+   "value": 0.25104,
+   "what": "ratio GDP per person: Libya / Norway"
+  },
+  {
+   "value": 3.983436,
+   "what": "ratio GDP per person: Norway / Libya"
+  },
+  {
+   "value": 8065.0,
+   "what": "difference GDP per person: Libya vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 1.58231,
+   "what": "ratio GDP per person: Libya / Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 0.631987,
+   "what": "ratio GDP per person: Saint Vincent and the Grenadines / Libya"
+  },
+  {
+   "value": 75.0,
+   "what": "difference GDP per person: Libya vs Seychelles"
+  },
+  {
+   "value": 0.996589,
+   "what": "ratio GDP per person: Libya / Seychelles"
+  },
+  {
+   "value": 1.003422,
+   "what": "ratio GDP per person: Seychelles / Libya"
+  },
+  {
+   "value": 58370.0,
+   "what": "difference GDP per person: Libya vs United Arab Emirates"
+  },
+  {
+   "value": 0.272965,
+   "what": "ratio GDP per person: Libya / United Arab Emirates"
+  },
+  {
+   "value": 3.663473,
+   "what": "ratio GDP per person: United Arab Emirates / Libya"
+  },
+  {
+   "value": 73447.0,
+   "what": "difference GDP per person: Norway vs Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 6.303032,
+   "what": "ratio GDP per person: Norway / Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 0.158654,
+   "what": "ratio GDP per person: Saint Vincent and the Grenadines / Norway"
+  },
+  {
+   "value": 65307.0,
+   "what": "difference GDP per person: Norway vs Seychelles"
+  },
+  {
+   "value": 3.96985,
+   "what": "ratio GDP per person: Norway / Seychelles"
+  },
+  {
+   "value": 0.251899,
+   "what": "ratio GDP per person: Seychelles / Norway"
+  },
+  {
+   "value": 7012.0,
+   "what": "difference GDP per person: Norway vs United Arab Emirates"
+  },
+  {
+   "value": 1.087339,
+   "what": "ratio GDP per person: Norway / United Arab Emirates"
+  },
+  {
+   "value": 0.919677,
+   "what": "ratio GDP per person: United Arab Emirates / Norway"
+  },
+  {
+   "value": 8140.0,
+   "what": "difference GDP per person: Saint Vincent and the Grenadines vs Seychelles"
+  },
+  {
+   "value": 0.629832,
+   "what": "ratio GDP per person: Saint Vincent and the Grenadines / Seychelles"
+  },
+  {
+   "value": 1.587726,
+   "what": "ratio GDP per person: Seychelles / Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 66435.0,
+   "what": "difference GDP per person: Saint Vincent and the Grenadines vs United Arab Emirates"
+  },
+  {
+   "value": 0.17251,
+   "what": "ratio GDP per person: Saint Vincent and the Grenadines / United Arab Emirates"
+  },
+  {
+   "value": 5.796751,
+   "what": "ratio GDP per person: United Arab Emirates / Saint Vincent and the Grenadines"
+  },
+  {
+   "value": 58295.0,
+   "what": "difference GDP per person: Seychelles vs United Arab Emirates"
+  },
+  {
+   "value": 0.273899,
+   "what": "ratio GDP per person: Seychelles / United Arab Emirates"
+  },
+  {
+   "value": 3.650978,
+   "what": "ratio GDP per person: United Arab Emirates / Seychelles"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Chad",
+   "Dominican Republic",
+   "Kenya",
+   "Libya",
+   "Norway",
+   "Saint Vincent and the Grenadines",
+   "Seychelles",
+   "United Arab Emirates"
+  ],
+  "series": [
+   "GDP per person"
+  ]
+ }
+}

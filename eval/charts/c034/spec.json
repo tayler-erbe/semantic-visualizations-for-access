@@ -1,0 +1,16 @@
+{
+  "type": "line",
+  "complexity": "2-4",
+  "dataset": "gdp-per-capita-worldbank",
+  "title": "GDP per person, 4 countries, 1991-2000",
+  "x_label": "Year",
+  "y_label": "GDP per person (international $)",
+  "unit": "international $",
+  "decimals": 0,
+  "x_is_year": true,
+  "id": "c034",
+  "source": "Our World in Data, grapher/gdp-per-capita-worldbank; Eurostat, OECD, IMF, and World Bank (2026) - with minor processing by Our World in Data",
+  "source_url": "https://ourworldindata.org/grapher/gdp-per-capita-worldbank",
+  "license": "CC BY 4.0 (Our World in Data)",
+  "retrieved": "2026-12-16"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "bar",
+  "complexity": "1",
+  "dataset": "share-of-population-urban",
+  "title": "Share of people living in cities by country, 1994",
+  "x_label": "Country",
+  "y_label": "Share of people living in cities (%)",
+  "unit": "%",
+  "decimals": 1,
+  "x_is_year": false,
+  "id": "c001",
+  "source": "Our World in Data, grapher/share-of-population-urban; United Nations Department of Economic and Social Affairs, Population Division (2025) - with minor processing by Our World in Data",
+  "source_url": "https://ourworldindata.org/grapher/share-of-population-urban",
+  "license": "CC BY 4.0 (Our World in Data)",
+  "retrieved": "2026-12-16"
+}

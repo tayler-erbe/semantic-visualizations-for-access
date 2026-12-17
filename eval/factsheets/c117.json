@@ -1,0 +1,457 @@
+{
+ "id": "c117",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "deaths per 100 births",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Child mortality by country, 2020",
+ "x_label": "Country",
+ "y_label": "Child mortality (deaths per 100 births)",
+ "values": [
+  {
+   "x": "Algeria",
+   "series": "Child mortality",
+   "value": 2.3
+  },
+  {
+   "x": "Dominican Republic",
+   "series": "Child mortality",
+   "value": 3.4
+  },
+  {
+   "x": "Greece",
+   "series": "Child mortality",
+   "value": 0.4
+  },
+  {
+   "x": "Kazakhstan",
+   "series": "Child mortality",
+   "value": 1.0
+  },
+  {
+   "x": "Netherlands",
+   "series": "Child mortality",
+   "value": 0.4
+  },
+  {
+   "x": "Panama",
+   "series": "Child mortality",
+   "value": 1.6
+  },
+  {
+   "x": "Ukraine",
+   "series": "Child mortality",
+   "value": 0.8
+  }
+ ],
+ "series": {
+  "Child mortality": {
+   "max": {
+    "at": "Dominican Republic",
+    "value": 3.4
+   },
+   "min": {
+    "at": "Greece",
+    "value": 0.4
+   },
+   "mean": 1.4142857142857144
+  }
+ },
+ "categories": {
+  "Algeria": {
+   "max": {
+    "series": "Child mortality",
+    "value": 2.3
+   },
+   "min": {
+    "series": "Child mortality",
+    "value": 2.3
+   }
+  },
+  "Dominican Republic": {
+   "max": {
+    "series": "Child mortality",
+    "value": 3.4
+   },
+   "min": {
+    "series": "Child mortality",
+    "value": 3.4
+   }
+  },
+  "Greece": {
+   "max": {
+    "series": "Child mortality",
+    "value": 0.4
+   },
+   "min": {
+    "series": "Child mortality",
+    "value": 0.4
+   }
+  },
+  "Kazakhstan": {
+   "max": {
+    "series": "Child mortality",
+    "value": 1.0
+   },
+   "min": {
+    "series": "Child mortality",
+    "value": 1.0
+   }
+  },
+  "Netherlands": {
+   "max": {
+    "series": "Child mortality",
+    "value": 0.4
+   },
+   "min": {
+    "series": "Child mortality",
+    "value": 0.4
+   }
+  },
+  "Panama": {
+   "max": {
+    "series": "Child mortality",
+    "value": 1.6
+   },
+   "min": {
+    "series": "Child mortality",
+    "value": 1.6
+   }
+  },
+  "Ukraine": {
+   "max": {
+    "series": "Child mortality",
+    "value": 0.8
+   },
+   "min": {
+    "series": "Child mortality",
+    "value": 0.8
+   }
+  }
+ },
+ "ranks": {
+  "Child mortality": [
+   "Dominican Republic",
+   "Algeria",
+   "Panama",
+   "Kazakhstan",
+   "Ukraine",
+   "Greece",
+   "Netherlands"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Dominican Republic",
+   "series": "Child mortality",
+   "value": 3.4
+  },
+  "min": {
+   "x": "Greece",
+   "series": "Child mortality",
+   "value": 0.4
+  }
+ },
+ "numbers": [
+  {
+   "value": 2.3,
+   "what": "value Child mortality at Algeria"
+  },
+  {
+   "value": 3.4,
+   "what": "value Child mortality at Dominican Republic"
+  },
+  {
+   "value": 0.4,
+   "what": "value Child mortality at Greece"
+  },
+  {
+   "value": 1.0,
+   "what": "value Child mortality at Kazakhstan"
+  },
+  {
+   "value": 0.4,
+   "what": "value Child mortality at Netherlands"
+  },
+  {
+   "value": 1.6,
+   "what": "value Child mortality at Panama"
+  },
+  {
+   "value": 0.8,
+   "what": "value Child mortality at Ukraine"
+  },
+  {
+   "value": 1.414286,
+   "what": "mean Child mortality"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Child mortality: Algeria vs Dominican Republic"
+  },
+  {
+   "value": 0.676471,
+   "what": "ratio Child mortality: Algeria / Dominican Republic"
+  },
+  {
+   "value": 1.478261,
+   "what": "ratio Child mortality: Dominican Republic / Algeria"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Child mortality: Algeria vs Greece"
+  },
+  {
+   "value": 5.75,
+   "what": "ratio Child mortality: Algeria / Greece"
+  },
+  {
+   "value": 0.173913,
+   "what": "ratio Child mortality: Greece / Algeria"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Child mortality: Algeria vs Kazakhstan"
+  },
+  {
+   "value": 2.3,
+   "what": "ratio Child mortality: Algeria / Kazakhstan"
+  },
+  {
+   "value": 0.434783,
+   "what": "ratio Child mortality: Kazakhstan / Algeria"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Child mortality: Algeria vs Netherlands"
+  },
+  {
+   "value": 5.75,
+   "what": "ratio Child mortality: Algeria / Netherlands"
+  },
+  {
+   "value": 0.173913,
+   "what": "ratio Child mortality: Netherlands / Algeria"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Child mortality: Algeria vs Panama"
+  },
+  {
+   "value": 1.4375,
+   "what": "ratio Child mortality: Algeria / Panama"
+  },
+  {
+   "value": 0.695652,
+   "what": "ratio Child mortality: Panama / Algeria"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Child mortality: Algeria vs Ukraine"
+  },
+  {
+   "value": 2.875,
+   "what": "ratio Child mortality: Algeria / Ukraine"
+  },
+  {
+   "value": 0.347826,
+   "what": "ratio Child mortality: Ukraine / Algeria"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Child mortality: Dominican Republic vs Greece"
+  },
+  {
+   "value": 8.5,
+   "what": "ratio Child mortality: Dominican Republic / Greece"
+  },
+  {
+   "value": 0.117647,
+   "what": "ratio Child mortality: Greece / Dominican Republic"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Child mortality: Dominican Republic vs Kazakhstan"
+  },
+  {
+   "value": 3.4,
+   "what": "ratio Child mortality: Dominican Republic / Kazakhstan"
+  },
+  {
+   "value": 0.294118,
+   "what": "ratio Child mortality: Kazakhstan / Dominican Republic"
+  },
+  {
+   "value": 3.0,
+   "what": "difference Child mortality: Dominican Republic vs Netherlands"
+  },
+  {
+   "value": 8.5,
+   "what": "ratio Child mortality: Dominican Republic / Netherlands"
+  },
+  {
+   "value": 0.117647,
+   "what": "ratio Child mortality: Netherlands / Dominican Republic"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Child mortality: Dominican Republic vs Panama"
+  },
+  {
+   "value": 2.125,
+   "what": "ratio Child mortality: Dominican Republic / Panama"
+  },
+  {
+   "value": 0.470588,
+   "what": "ratio Child mortality: Panama / Dominican Republic"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Child mortality: Dominican Republic vs Ukraine"
+  },
+  {
+   "value": 4.25,
+   "what": "ratio Child mortality: Dominican Republic / Ukraine"
+  },
+  {
+   "value": 0.235294,
+   "what": "ratio Child mortality: Ukraine / Dominican Republic"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Child mortality: Greece vs Kazakhstan"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio Child mortality: Greece / Kazakhstan"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio Child mortality: Kazakhstan / Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Child mortality: Greece vs Netherlands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Child mortality: Greece / Netherlands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Child mortality: Netherlands / Greece"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Child mortality: Greece vs Panama"
+  },
+  {
+   "value": 0.25,
+   "what": "ratio Child mortality: Greece / Panama"
+  },
+  {
+   "value": 4.0,
+   "what": "ratio Child mortality: Panama / Greece"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Child mortality: Greece vs Ukraine"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Child mortality: Greece / Ukraine"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Child mortality: Ukraine / Greece"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Child mortality: Kazakhstan vs Netherlands"
+  },
+  {
+   "value": 2.5,
+   "what": "ratio Child mortality: Kazakhstan / Netherlands"
+  },
+  {
+   "value": 0.4,
+   "what": "ratio Child mortality: Netherlands / Kazakhstan"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Child mortality: Kazakhstan vs Panama"
+  },
+  {
+   "value": 0.625,
+   "what": "ratio Child mortality: Kazakhstan / Panama"
+  },
+  {
+   "value": 1.6,
+   "what": "ratio Child mortality: Panama / Kazakhstan"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Child mortality: Kazakhstan vs Ukraine"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Child mortality: Kazakhstan / Ukraine"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Child mortality: Ukraine / Kazakhstan"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Child mortality: Netherlands vs Panama"
+  },
+  {
+   "value": 0.25,
+   "what": "ratio Child mortality: Netherlands / Panama"
+  },
+  {
+   "value": 4.0,
+   "what": "ratio Child mortality: Panama / Netherlands"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Child mortality: Netherlands vs Ukraine"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Child mortality: Netherlands / Ukraine"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Child mortality: Ukraine / Netherlands"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Child mortality: Panama vs Ukraine"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Child mortality: Panama / Ukraine"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Child mortality: Ukraine / Panama"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Algeria",
+   "Dominican Republic",
+   "Greece",
+   "Kazakhstan",
+   "Netherlands",
+   "Panama",
+   "Ukraine"
+  ],
+  "series": [
+   "Child mortality"
+  ]
+ }
+}

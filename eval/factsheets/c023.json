@@ -1,0 +1,364 @@
+{
+ "id": "c023",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "tonnes",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "CO2 emissions per person by country, 1991",
+ "x_label": "Country",
+ "y_label": "CO2 emissions per person (tonnes)",
+ "values": [
+  {
+   "x": "Brunei",
+   "series": "CO2 emissions per person",
+   "value": 26.3
+  },
+  {
+   "x": "Bulgaria",
+   "series": "CO2 emissions per person",
+   "value": 7.1
+  },
+  {
+   "x": "Cote d'Ivoire",
+   "series": "CO2 emissions per person",
+   "value": 0.3
+  },
+  {
+   "x": "Palau",
+   "series": "CO2 emissions per person",
+   "value": 15.0
+  },
+  {
+   "x": "Paraguay",
+   "series": "CO2 emissions per person",
+   "value": 0.5
+  },
+  {
+   "x": "Senegal",
+   "series": "CO2 emissions per person",
+   "value": 0.4
+  }
+ ],
+ "series": {
+  "CO2 emissions per person": {
+   "max": {
+    "at": "Brunei",
+    "value": 26.3
+   },
+   "min": {
+    "at": "Cote d'Ivoire",
+    "value": 0.3
+   },
+   "mean": 8.266666666666667
+  }
+ },
+ "categories": {
+  "Brunei": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 26.3
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 26.3
+   }
+  },
+  "Bulgaria": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 7.1
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 7.1
+   }
+  },
+  "Cote d'Ivoire": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 0.3
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 0.3
+   }
+  },
+  "Palau": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 15.0
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 15.0
+   }
+  },
+  "Paraguay": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 0.5
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 0.5
+   }
+  },
+  "Senegal": {
+   "max": {
+    "series": "CO2 emissions per person",
+    "value": 0.4
+   },
+   "min": {
+    "series": "CO2 emissions per person",
+    "value": 0.4
+   }
+  }
+ },
+ "ranks": {
+  "CO2 emissions per person": [
+   "Brunei",
+   "Palau",
+   "Bulgaria",
+   "Paraguay",
+   "Senegal",
+   "Cote d'Ivoire"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Brunei",
+   "series": "CO2 emissions per person",
+   "value": 26.3
+  },
+  "min": {
+   "x": "Cote d'Ivoire",
+   "series": "CO2 emissions per person",
+   "value": 0.3
+  }
+ },
+ "numbers": [
+  {
+   "value": 26.3,
+   "what": "value CO2 emissions per person at Brunei"
+  },
+  {
+   "value": 7.1,
+   "what": "value CO2 emissions per person at Bulgaria"
+  },
+  {
+   "value": 0.3,
+   "what": "value CO2 emissions per person at Cote d'Ivoire"
+  },
+  {
+   "value": 15.0,
+   "what": "value CO2 emissions per person at Palau"
+  },
+  {
+   "value": 0.5,
+   "what": "value CO2 emissions per person at Paraguay"
+  },
+  {
+   "value": 0.4,
+   "what": "value CO2 emissions per person at Senegal"
+  },
+  {
+   "value": 8.266667,
+   "what": "mean CO2 emissions per person"
+  },
+  {
+   "value": 19.2,
+   "what": "difference CO2 emissions per person: Brunei vs Bulgaria"
+  },
+  {
+   "value": 3.704225,
+   "what": "ratio CO2 emissions per person: Brunei / Bulgaria"
+  },
+  {
+   "value": 0.269962,
+   "what": "ratio CO2 emissions per person: Bulgaria / Brunei"
+  },
+  {
+   "value": 26.0,
+   "what": "difference CO2 emissions per person: Brunei vs Cote d'Ivoire"
+  },
+  {
+   "value": 87.666667,
+   "what": "ratio CO2 emissions per person: Brunei / Cote d'Ivoire"
+  },
+  {
+   "value": 0.011407,
+   "what": "ratio CO2 emissions per person: Cote d'Ivoire / Brunei"
+  },
+  {
+   "value": 11.3,
+   "what": "difference CO2 emissions per person: Brunei vs Palau"
+  },
+  {
+   "value": 1.753333,
+   "what": "ratio CO2 emissions per person: Brunei / Palau"
+  },
+  {
+   "value": 0.570342,
+   "what": "ratio CO2 emissions per person: Palau / Brunei"
+  },
+  {
+   "value": 25.8,
+   "what": "difference CO2 emissions per person: Brunei vs Paraguay"
+  },
+  {
+   "value": 52.6,
+   "what": "ratio CO2 emissions per person: Brunei / Paraguay"
+  },
+  {
+   "value": 0.019011,
+   "what": "ratio CO2 emissions per person: Paraguay / Brunei"
+  },
+  {
+   "value": 25.9,
+   "what": "difference CO2 emissions per person: Brunei vs Senegal"
+  },
+  {
+   "value": 65.75,
+   "what": "ratio CO2 emissions per person: Brunei / Senegal"
+  },
+  {
+   "value": 0.015209,
+   "what": "ratio CO2 emissions per person: Senegal / Brunei"
+  },
+  {
+   "value": 6.8,
+   "what": "difference CO2 emissions per person: Bulgaria vs Cote d'Ivoire"
+  },
+  {
+   "value": 23.666667,
+   "what": "ratio CO2 emissions per person: Bulgaria / Cote d'Ivoire"
+  },
+  {
+   "value": 0.042254,
+   "what": "ratio CO2 emissions per person: Cote d'Ivoire / Bulgaria"
+  },
+  {
+   "value": 7.9,
+   "what": "difference CO2 emissions per person: Bulgaria vs Palau"
+  },
+  {
+   "value": 0.473333,
+   "what": "ratio CO2 emissions per person: Bulgaria / Palau"
+  },
+  {
+   "value": 2.112676,
+   "what": "ratio CO2 emissions per person: Palau / Bulgaria"
+  },
+  {
+   "value": 6.6,
+   "what": "difference CO2 emissions per person: Bulgaria vs Paraguay"
+  },
+  {
+   "value": 14.2,
+   "what": "ratio CO2 emissions per person: Bulgaria / Paraguay"
+  },
+  {
+   "value": 0.070423,
+   "what": "ratio CO2 emissions per person: Paraguay / Bulgaria"
+  },
+  {
+   "value": 6.7,
+   "what": "difference CO2 emissions per person: Bulgaria vs Senegal"
+  },
+  {
+   "value": 17.75,
+   "what": "ratio CO2 emissions per person: Bulgaria / Senegal"
+  },
+  {
+   "value": 0.056338,
+   "what": "ratio CO2 emissions per person: Senegal / Bulgaria"
+  },
+  {
+   "value": 14.7,
+   "what": "difference CO2 emissions per person: Cote d'Ivoire vs Palau"
+  },
+  {
+   "value": 0.02,
+   "what": "ratio CO2 emissions per person: Cote d'Ivoire / Palau"
+  },
+  {
+   "value": 50.0,
+   "what": "ratio CO2 emissions per person: Palau / Cote d'Ivoire"
+  },
+  {
+   "value": 0.2,
+   "what": "difference CO2 emissions per person: Cote d'Ivoire vs Paraguay"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio CO2 emissions per person: Cote d'Ivoire / Paraguay"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio CO2 emissions per person: Paraguay / Cote d'Ivoire"
+  },
+  {
+   "value": 0.1,
+   "what": "difference CO2 emissions per person: Cote d'Ivoire vs Senegal"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio CO2 emissions per person: Cote d'Ivoire / Senegal"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio CO2 emissions per person: Senegal / Cote d'Ivoire"
+  },
+  {
+   "value": 14.5,
+   "what": "difference CO2 emissions per person: Palau vs Paraguay"
+  },
+  {
+   "value": 30.0,
+   "what": "ratio CO2 emissions per person: Palau / Paraguay"
+  },
+  {
+   "value": 0.033333,
+   "what": "ratio CO2 emissions per person: Paraguay / Palau"
+  },
+  {
+   "value": 14.6,
+   "what": "difference CO2 emissions per person: Palau vs Senegal"
+  },
+  {
+   "value": 37.5,
+   "what": "ratio CO2 emissions per person: Palau / Senegal"
+  },
+  {
+   "value": 0.026667,
+   "what": "ratio CO2 emissions per person: Senegal / Palau"
+  },
+  {
+   "value": 0.1,
+   "what": "difference CO2 emissions per person: Paraguay vs Senegal"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio CO2 emissions per person: Paraguay / Senegal"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio CO2 emissions per person: Senegal / Paraguay"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Brunei",
+   "Bulgaria",
+   "Cote d'Ivoire",
+   "Palau",
+   "Paraguay",
+   "Senegal"
+  ],
+  "series": [
+   "CO2 emissions per person"
+  ]
+ }
+}

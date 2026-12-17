@@ -1,0 +1,283 @@
+{
+ "id": "c106",
+ "type": "bar",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of people with electricity by country, 1990",
+ "x_label": "Country",
+ "y_label": "Share of people with electricity (%)",
+ "values": [
+  {
+   "x": "Albania",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  },
+  {
+   "x": "Croatia",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  },
+  {
+   "x": "Curacao",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  },
+  {
+   "x": "Faroe Islands",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  },
+  {
+   "x": "Hungary",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  }
+ ],
+ "series": {
+  "Share of people with electricity": {
+   "max": {
+    "at": "Albania",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Albania",
+    "value": 100.0
+   },
+   "mean": 100.0
+  }
+ },
+ "categories": {
+  "Albania": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   }
+  },
+  "Croatia": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   }
+  },
+  "Curacao": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   }
+  },
+  "Faroe Islands": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   }
+  },
+  "Hungary": {
+   "max": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Share of people with electricity",
+    "value": 100.0
+   }
+  }
+ },
+ "ranks": {
+  "Share of people with electricity": [
+   "Albania",
+   "Croatia",
+   "Curacao",
+   "Faroe Islands",
+   "Hungary"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Hungary",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  },
+  "min": {
+   "x": "Albania",
+   "series": "Share of people with electricity",
+   "value": 100.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 100.0,
+   "what": "value Share of people with electricity at Albania"
+  },
+  {
+   "value": 100.0,
+   "what": "value Share of people with electricity at Croatia"
+  },
+  {
+   "value": 100.0,
+   "what": "value Share of people with electricity at Curacao"
+  },
+  {
+   "value": 100.0,
+   "what": "value Share of people with electricity at Faroe Islands"
+  },
+  {
+   "value": 100.0,
+   "what": "value Share of people with electricity at Hungary"
+  },
+  {
+   "value": 100.0,
+   "what": "mean Share of people with electricity"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people with electricity: Albania vs Croatia"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Albania / Croatia"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Croatia / Albania"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people with electricity: Albania vs Curacao"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Albania / Curacao"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Curacao / Albania"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people with electricity: Albania vs Faroe Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Albania / Faroe Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Faroe Islands / Albania"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people with electricity: Albania vs Hungary"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Albania / Hungary"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Hungary / Albania"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people with electricity: Croatia vs Curacao"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Croatia / Curacao"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Curacao / Croatia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people with electricity: Croatia vs Faroe Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Croatia / Faroe Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Faroe Islands / Croatia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people with electricity: Croatia vs Hungary"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Croatia / Hungary"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Hungary / Croatia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people with electricity: Curacao vs Faroe Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Curacao / Faroe Islands"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Faroe Islands / Curacao"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people with electricity: Curacao vs Hungary"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Curacao / Hungary"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Hungary / Curacao"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Share of people with electricity: Faroe Islands vs Hungary"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Faroe Islands / Hungary"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Share of people with electricity: Hungary / Faroe Islands"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Albania",
+   "Croatia",
+   "Curacao",
+   "Faroe Islands",
+   "Hungary"
+  ],
+  "series": [
+   "Share of people with electricity"
+  ]
+ }
+}

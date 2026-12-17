@@ -1,0 +1,1461 @@
+{
+ "id": "c029",
+ "type": "area",
+ "complexity": "1",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Share of people living in cities, Hungary, 2001-2021",
+ "x_label": "Year",
+ "y_label": "Share of people living in cities (%)",
+ "values": [
+  {
+   "x": "2001",
+   "series": "Hungary",
+   "value": 64.6
+  },
+  {
+   "x": "2003",
+   "series": "Hungary",
+   "value": 64.8
+  },
+  {
+   "x": "2005",
+   "series": "Hungary",
+   "value": 66.1
+  },
+  {
+   "x": "2007",
+   "series": "Hungary",
+   "value": 67.0
+  },
+  {
+   "x": "2009",
+   "series": "Hungary",
+   "value": 68.5
+  },
+  {
+   "x": "2011",
+   "series": "Hungary",
+   "value": 69.5
+  },
+  {
+   "x": "2013",
+   "series": "Hungary",
+   "value": 69.9
+  },
+  {
+   "x": "2015",
+   "series": "Hungary",
+   "value": 70.5
+  },
+  {
+   "x": "2017",
+   "series": "Hungary",
+   "value": 70.5
+  },
+  {
+   "x": "2019",
+   "series": "Hungary",
+   "value": 70.5
+  },
+  {
+   "x": "2021",
+   "series": "Hungary",
+   "value": 70.2
+  }
+ ],
+ "series": {
+  "Hungary": {
+   "first": {
+    "at": "2001",
+    "value": 64.6
+   },
+   "last": {
+    "at": "2021",
+    "value": 70.2
+   },
+   "change": 5.6000000000000085,
+   "direction": "up",
+   "pct_change": 8.668730650154814,
+   "max": {
+    "at": "2015",
+    "value": 70.5
+   },
+   "min": {
+    "at": "2001",
+    "value": 64.6
+   },
+   "mean": 68.37272727272727,
+   "largest_step": {
+    "from": "2007",
+    "to": "2009",
+    "change": 1.5
+   },
+   "steps": [
+    {
+     "from": "2001",
+     "to": "2003",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    },
+    {
+     "from": "2003",
+     "to": "2005",
+     "change": 1.2999999999999972,
+     "direction": "up"
+    },
+    {
+     "from": "2005",
+     "to": "2007",
+     "change": 0.9000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "2007",
+     "to": "2009",
+     "change": 1.5,
+     "direction": "up"
+    },
+    {
+     "from": "2009",
+     "to": "2011",
+     "change": 1.0,
+     "direction": "up"
+    },
+    {
+     "from": "2011",
+     "to": "2013",
+     "change": 0.4000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "2013",
+     "to": "2015",
+     "change": 0.5999999999999943,
+     "direction": "up"
+    },
+    {
+     "from": "2015",
+     "to": "2017",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2017",
+     "to": "2019",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2019",
+     "to": "2021",
+     "change": -0.29999999999999716,
+     "direction": "down"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "2001": {
+   "max": {
+    "series": "Hungary",
+    "value": 64.6
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 64.6
+   }
+  },
+  "2003": {
+   "max": {
+    "series": "Hungary",
+    "value": 64.8
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 64.8
+   }
+  },
+  "2005": {
+   "max": {
+    "series": "Hungary",
+    "value": 66.1
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 66.1
+   }
+  },
+  "2007": {
+   "max": {
+    "series": "Hungary",
+    "value": 67.0
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 67.0
+   }
+  },
+  "2009": {
+   "max": {
+    "series": "Hungary",
+    "value": 68.5
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 68.5
+   }
+  },
+  "2011": {
+   "max": {
+    "series": "Hungary",
+    "value": 69.5
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 69.5
+   }
+  },
+  "2013": {
+   "max": {
+    "series": "Hungary",
+    "value": 69.9
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 69.9
+   }
+  },
+  "2015": {
+   "max": {
+    "series": "Hungary",
+    "value": 70.5
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 70.5
+   }
+  },
+  "2017": {
+   "max": {
+    "series": "Hungary",
+    "value": 70.5
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 70.5
+   }
+  },
+  "2019": {
+   "max": {
+    "series": "Hungary",
+    "value": 70.5
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 70.5
+   }
+  },
+  "2021": {
+   "max": {
+    "series": "Hungary",
+    "value": 70.2
+   },
+   "min": {
+    "series": "Hungary",
+    "value": 70.2
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2019",
+   "series": "Hungary",
+   "value": 70.5
+  },
+  "min": {
+   "x": "2001",
+   "series": "Hungary",
+   "value": 64.6
+  }
+ },
+ "numbers": [
+  {
+   "value": 64.6,
+   "what": "value Hungary at 2001"
+  },
+  {
+   "value": 64.8,
+   "what": "value Hungary at 2003"
+  },
+  {
+   "value": 66.1,
+   "what": "value Hungary at 2005"
+  },
+  {
+   "value": 67.0,
+   "what": "value Hungary at 2007"
+  },
+  {
+   "value": 68.5,
+   "what": "value Hungary at 2009"
+  },
+  {
+   "value": 69.5,
+   "what": "value Hungary at 2011"
+  },
+  {
+   "value": 69.9,
+   "what": "value Hungary at 2013"
+  },
+  {
+   "value": 70.5,
+   "what": "value Hungary at 2015"
+  },
+  {
+   "value": 70.5,
+   "what": "value Hungary at 2017"
+  },
+  {
+   "value": 70.5,
+   "what": "value Hungary at 2019"
+  },
+  {
+   "value": 70.2,
+   "what": "value Hungary at 2021"
+  },
+  {
+   "value": 5.6,
+   "what": "change Hungary 2001 to 2021"
+  },
+  {
+   "value": 68.372727,
+   "what": "mean Hungary"
+  },
+  {
+   "value": 8.668731,
+   "what": "percent change Hungary"
+  },
+  {
+   "value": 0.2,
+   "what": "change Hungary 2001 to 2003"
+  },
+  {
+   "value": 0.309598,
+   "what": "percent change Hungary 2001 to 2003"
+  },
+  {
+   "value": 1.5,
+   "what": "change Hungary 2001 to 2005"
+  },
+  {
+   "value": 2.321981,
+   "what": "percent change Hungary 2001 to 2005"
+  },
+  {
+   "value": 2.4,
+   "what": "change Hungary 2001 to 2007"
+  },
+  {
+   "value": 3.71517,
+   "what": "percent change Hungary 2001 to 2007"
+  },
+  {
+   "value": 3.9,
+   "what": "change Hungary 2001 to 2009"
+  },
+  {
+   "value": 6.037152,
+   "what": "percent change Hungary 2001 to 2009"
+  },
+  {
+   "value": 4.9,
+   "what": "change Hungary 2001 to 2011"
+  },
+  {
+   "value": 7.585139,
+   "what": "percent change Hungary 2001 to 2011"
+  },
+  {
+   "value": 5.3,
+   "what": "change Hungary 2001 to 2013"
+  },
+  {
+   "value": 8.204334,
+   "what": "percent change Hungary 2001 to 2013"
+  },
+  {
+   "value": 5.9,
+   "what": "change Hungary 2001 to 2015"
+  },
+  {
+   "value": 9.133127,
+   "what": "percent change Hungary 2001 to 2015"
+  },
+  {
+   "value": 5.9,
+   "what": "change Hungary 2001 to 2017"
+  },
+  {
+   "value": 9.133127,
+   "what": "percent change Hungary 2001 to 2017"
+  },
+  {
+   "value": 5.9,
+   "what": "change Hungary 2001 to 2019"
+  },
+  {
+   "value": 9.133127,
+   "what": "percent change Hungary 2001 to 2019"
+  },
+  {
+   "value": 5.6,
+   "what": "change Hungary 2001 to 2021"
+  },
+  {
+   "value": 8.668731,
+   "what": "percent change Hungary 2001 to 2021"
+  },
+  {
+   "value": 1.3,
+   "what": "change Hungary 2003 to 2005"
+  },
+  {
+   "value": 2.006173,
+   "what": "percent change Hungary 2003 to 2005"
+  },
+  {
+   "value": 2.2,
+   "what": "change Hungary 2003 to 2007"
+  },
+  {
+   "value": 3.395062,
+   "what": "percent change Hungary 2003 to 2007"
+  },
+  {
+   "value": 3.7,
+   "what": "change Hungary 2003 to 2009"
+  },
+  {
+   "value": 5.709877,
+   "what": "percent change Hungary 2003 to 2009"
+  },
+  {
+   "value": 4.7,
+   "what": "change Hungary 2003 to 2011"
+  },
+  {
+   "value": 7.253086,
+   "what": "percent change Hungary 2003 to 2011"
+  },
+  {
+   "value": 5.1,
+   "what": "change Hungary 2003 to 2013"
+  },
+  {
+   "value": 7.87037,
+   "what": "percent change Hungary 2003 to 2013"
+  },
+  {
+   "value": 5.7,
+   "what": "change Hungary 2003 to 2015"
+  },
+  {
+   "value": 8.796296,
+   "what": "percent change Hungary 2003 to 2015"
+  },
+  {
+   "value": 5.7,
+   "what": "change Hungary 2003 to 2017"
+  },
+  {
+   "value": 8.796296,
+   "what": "percent change Hungary 2003 to 2017"
+  },
+  {
+   "value": 5.7,
+   "what": "change Hungary 2003 to 2019"
+  },
+  {
+   "value": 8.796296,
+   "what": "percent change Hungary 2003 to 2019"
+  },
+  {
+   "value": 5.4,
+   "what": "change Hungary 2003 to 2021"
+  },
+  {
+   "value": 8.333333,
+   "what": "percent change Hungary 2003 to 2021"
+  },
+  {
+   "value": 0.9,
+   "what": "change Hungary 2005 to 2007"
+  },
+  {
+   "value": 1.361573,
+   "what": "percent change Hungary 2005 to 2007"
+  },
+  {
+   "value": 2.4,
+   "what": "change Hungary 2005 to 2009"
+  },
+  {
+   "value": 3.630862,
+   "what": "percent change Hungary 2005 to 2009"
+  },
+  {
+   "value": 3.4,
+   "what": "change Hungary 2005 to 2011"
+  },
+  {
+   "value": 5.143722,
+   "what": "percent change Hungary 2005 to 2011"
+  },
+  {
+   "value": 3.8,
+   "what": "change Hungary 2005 to 2013"
+  },
+  {
+   "value": 5.748865,
+   "what": "percent change Hungary 2005 to 2013"
+  },
+  {
+   "value": 4.4,
+   "what": "change Hungary 2005 to 2015"
+  },
+  {
+   "value": 6.656581,
+   "what": "percent change Hungary 2005 to 2015"
+  },
+  {
+   "value": 4.4,
+   "what": "change Hungary 2005 to 2017"
+  },
+  {
+   "value": 6.656581,
+   "what": "percent change Hungary 2005 to 2017"
+  },
+  {
+   "value": 4.4,
+   "what": "change Hungary 2005 to 2019"
+  },
+  {
+   "value": 6.656581,
+   "what": "percent change Hungary 2005 to 2019"
+  },
+  {
+   "value": 4.1,
+   "what": "change Hungary 2005 to 2021"
+  },
+  {
+   "value": 6.202723,
+   "what": "percent change Hungary 2005 to 2021"
+  },
+  {
+   "value": 1.5,
+   "what": "change Hungary 2007 to 2009"
+  },
+  {
+   "value": 2.238806,
+   "what": "percent change Hungary 2007 to 2009"
+  },
+  {
+   "value": 2.5,
+   "what": "change Hungary 2007 to 2011"
+  },
+  {
+   "value": 3.731343,
+   "what": "percent change Hungary 2007 to 2011"
+  },
+  {
+   "value": 2.9,
+   "what": "change Hungary 2007 to 2013"
+  },
+  {
+   "value": 4.328358,
+   "what": "percent change Hungary 2007 to 2013"
+  },
+  {
+   "value": 3.5,
+   "what": "change Hungary 2007 to 2015"
+  },
+  {
+   "value": 5.223881,
+   "what": "percent change Hungary 2007 to 2015"
+  },
+  {
+   "value": 3.5,
+   "what": "change Hungary 2007 to 2017"
+  },
+  {
+   "value": 5.223881,
+   "what": "percent change Hungary 2007 to 2017"
+  },
+  {
+   "value": 3.5,
+   "what": "change Hungary 2007 to 2019"
+  },
+  {
+   "value": 5.223881,
+   "what": "percent change Hungary 2007 to 2019"
+  },
+  {
+   "value": 3.2,
+   "what": "change Hungary 2007 to 2021"
+  },
+  {
+   "value": 4.776119,
+   "what": "percent change Hungary 2007 to 2021"
+  },
+  {
+   "value": 1.0,
+   "what": "change Hungary 2009 to 2011"
+  },
+  {
+   "value": 1.459854,
+   "what": "percent change Hungary 2009 to 2011"
+  },
+  {
+   "value": 1.4,
+   "what": "change Hungary 2009 to 2013"
+  },
+  {
+   "value": 2.043796,
+   "what": "percent change Hungary 2009 to 2013"
+  },
+  {
+   "value": 2.0,
+   "what": "change Hungary 2009 to 2015"
+  },
+  {
+   "value": 2.919708,
+   "what": "percent change Hungary 2009 to 2015"
+  },
+  {
+   "value": 2.0,
+   "what": "change Hungary 2009 to 2017"
+  },
+  {
+   "value": 2.919708,
+   "what": "percent change Hungary 2009 to 2017"
+  },
+  {
+   "value": 2.0,
+   "what": "change Hungary 2009 to 2019"
+  },
+  {
+   "value": 2.919708,
+   "what": "percent change Hungary 2009 to 2019"
+  },
+  {
+   "value": 1.7,
+   "what": "change Hungary 2009 to 2021"
+  },
+  {
+   "value": 2.481752,
+   "what": "percent change Hungary 2009 to 2021"
+  },
+  {
+   "value": 0.4,
+   "what": "change Hungary 2011 to 2013"
+  },
+  {
+   "value": 0.57554,
+   "what": "percent change Hungary 2011 to 2013"
+  },
+  {
+   "value": 1.0,
+   "what": "change Hungary 2011 to 2015"
+  },
+  {
+   "value": 1.438849,
+   "what": "percent change Hungary 2011 to 2015"
+  },
+  {
+   "value": 1.0,
+   "what": "change Hungary 2011 to 2017"
+  },
+  {
+   "value": 1.438849,
+   "what": "percent change Hungary 2011 to 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "change Hungary 2011 to 2019"
+  },
+  {
+   "value": 1.438849,
+   "what": "percent change Hungary 2011 to 2019"
+  },
+  {
+   "value": 0.7,
+   "what": "change Hungary 2011 to 2021"
+  },
+  {
+   "value": 1.007194,
+   "what": "percent change Hungary 2011 to 2021"
+  },
+  {
+   "value": 0.6,
+   "what": "change Hungary 2013 to 2015"
+  },
+  {
+   "value": 0.858369,
+   "what": "percent change Hungary 2013 to 2015"
+  },
+  {
+   "value": 0.6,
+   "what": "change Hungary 2013 to 2017"
+  },
+  {
+   "value": 0.858369,
+   "what": "percent change Hungary 2013 to 2017"
+  },
+  {
+   "value": 0.6,
+   "what": "change Hungary 2013 to 2019"
+  },
+  {
+   "value": 0.858369,
+   "what": "percent change Hungary 2013 to 2019"
+  },
+  {
+   "value": 0.3,
+   "what": "change Hungary 2013 to 2021"
+  },
+  {
+   "value": 0.429185,
+   "what": "percent change Hungary 2013 to 2021"
+  },
+  {
+   "value": 0.0,
+   "what": "change Hungary 2015 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Hungary 2015 to 2017"
+  },
+  {
+   "value": 0.0,
+   "what": "change Hungary 2015 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Hungary 2015 to 2019"
+  },
+  {
+   "value": 0.3,
+   "what": "change Hungary 2015 to 2021"
+  },
+  {
+   "value": 0.425532,
+   "what": "percent change Hungary 2015 to 2021"
+  },
+  {
+   "value": 0.0,
+   "what": "change Hungary 2017 to 2019"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Hungary 2017 to 2019"
+  },
+  {
+   "value": 0.3,
+   "what": "change Hungary 2017 to 2021"
+  },
+  {
+   "value": 0.425532,
+   "what": "percent change Hungary 2017 to 2021"
+  },
+  {
+   "value": 0.3,
+   "what": "change Hungary 2019 to 2021"
+  },
+  {
+   "value": 0.425532,
+   "what": "percent change Hungary 2019 to 2021"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Hungary: 2001 vs 2003"
+  },
+  {
+   "value": 0.996914,
+   "what": "ratio Hungary: 2001 / 2003"
+  },
+  {
+   "value": 1.003096,
+   "what": "ratio Hungary: 2003 / 2001"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Hungary: 2001 vs 2005"
+  },
+  {
+   "value": 0.977307,
+   "what": "ratio Hungary: 2001 / 2005"
+  },
+  {
+   "value": 1.02322,
+   "what": "ratio Hungary: 2005 / 2001"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Hungary: 2001 vs 2007"
+  },
+  {
+   "value": 0.964179,
+   "what": "ratio Hungary: 2001 / 2007"
+  },
+  {
+   "value": 1.037152,
+   "what": "ratio Hungary: 2007 / 2001"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Hungary: 2001 vs 2009"
+  },
+  {
+   "value": 0.943066,
+   "what": "ratio Hungary: 2001 / 2009"
+  },
+  {
+   "value": 1.060372,
+   "what": "ratio Hungary: 2009 / 2001"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Hungary: 2001 vs 2011"
+  },
+  {
+   "value": 0.929496,
+   "what": "ratio Hungary: 2001 / 2011"
+  },
+  {
+   "value": 1.075851,
+   "what": "ratio Hungary: 2011 / 2001"
+  },
+  {
+   "value": 5.3,
+   "what": "difference Hungary: 2001 vs 2013"
+  },
+  {
+   "value": 0.924177,
+   "what": "ratio Hungary: 2001 / 2013"
+  },
+  {
+   "value": 1.082043,
+   "what": "ratio Hungary: 2013 / 2001"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Hungary: 2001 vs 2015"
+  },
+  {
+   "value": 0.916312,
+   "what": "ratio Hungary: 2001 / 2015"
+  },
+  {
+   "value": 1.091331,
+   "what": "ratio Hungary: 2015 / 2001"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Hungary: 2001 vs 2017"
+  },
+  {
+   "value": 0.916312,
+   "what": "ratio Hungary: 2001 / 2017"
+  },
+  {
+   "value": 1.091331,
+   "what": "ratio Hungary: 2017 / 2001"
+  },
+  {
+   "value": 5.9,
+   "what": "difference Hungary: 2001 vs 2019"
+  },
+  {
+   "value": 0.916312,
+   "what": "ratio Hungary: 2001 / 2019"
+  },
+  {
+   "value": 1.091331,
+   "what": "ratio Hungary: 2019 / 2001"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Hungary: 2001 vs 2021"
+  },
+  {
+   "value": 0.920228,
+   "what": "ratio Hungary: 2001 / 2021"
+  },
+  {
+   "value": 1.086687,
+   "what": "ratio Hungary: 2021 / 2001"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Hungary: 2003 vs 2005"
+  },
+  {
+   "value": 0.980333,
+   "what": "ratio Hungary: 2003 / 2005"
+  },
+  {
+   "value": 1.020062,
+   "what": "ratio Hungary: 2005 / 2003"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Hungary: 2003 vs 2007"
+  },
+  {
+   "value": 0.967164,
+   "what": "ratio Hungary: 2003 / 2007"
+  },
+  {
+   "value": 1.033951,
+   "what": "ratio Hungary: 2007 / 2003"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Hungary: 2003 vs 2009"
+  },
+  {
+   "value": 0.945985,
+   "what": "ratio Hungary: 2003 / 2009"
+  },
+  {
+   "value": 1.057099,
+   "what": "ratio Hungary: 2009 / 2003"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Hungary: 2003 vs 2011"
+  },
+  {
+   "value": 0.932374,
+   "what": "ratio Hungary: 2003 / 2011"
+  },
+  {
+   "value": 1.072531,
+   "what": "ratio Hungary: 2011 / 2003"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Hungary: 2003 vs 2013"
+  },
+  {
+   "value": 0.927039,
+   "what": "ratio Hungary: 2003 / 2013"
+  },
+  {
+   "value": 1.078704,
+   "what": "ratio Hungary: 2013 / 2003"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Hungary: 2003 vs 2015"
+  },
+  {
+   "value": 0.919149,
+   "what": "ratio Hungary: 2003 / 2015"
+  },
+  {
+   "value": 1.087963,
+   "what": "ratio Hungary: 2015 / 2003"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Hungary: 2003 vs 2017"
+  },
+  {
+   "value": 0.919149,
+   "what": "ratio Hungary: 2003 / 2017"
+  },
+  {
+   "value": 1.087963,
+   "what": "ratio Hungary: 2017 / 2003"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Hungary: 2003 vs 2019"
+  },
+  {
+   "value": 0.919149,
+   "what": "ratio Hungary: 2003 / 2019"
+  },
+  {
+   "value": 1.087963,
+   "what": "ratio Hungary: 2019 / 2003"
+  },
+  {
+   "value": 5.4,
+   "what": "difference Hungary: 2003 vs 2021"
+  },
+  {
+   "value": 0.923077,
+   "what": "ratio Hungary: 2003 / 2021"
+  },
+  {
+   "value": 1.083333,
+   "what": "ratio Hungary: 2021 / 2003"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Hungary: 2005 vs 2007"
+  },
+  {
+   "value": 0.986567,
+   "what": "ratio Hungary: 2005 / 2007"
+  },
+  {
+   "value": 1.013616,
+   "what": "ratio Hungary: 2007 / 2005"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Hungary: 2005 vs 2009"
+  },
+  {
+   "value": 0.964964,
+   "what": "ratio Hungary: 2005 / 2009"
+  },
+  {
+   "value": 1.036309,
+   "what": "ratio Hungary: 2009 / 2005"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Hungary: 2005 vs 2011"
+  },
+  {
+   "value": 0.951079,
+   "what": "ratio Hungary: 2005 / 2011"
+  },
+  {
+   "value": 1.051437,
+   "what": "ratio Hungary: 2011 / 2005"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Hungary: 2005 vs 2013"
+  },
+  {
+   "value": 0.945637,
+   "what": "ratio Hungary: 2005 / 2013"
+  },
+  {
+   "value": 1.057489,
+   "what": "ratio Hungary: 2013 / 2005"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Hungary: 2005 vs 2015"
+  },
+  {
+   "value": 0.937589,
+   "what": "ratio Hungary: 2005 / 2015"
+  },
+  {
+   "value": 1.066566,
+   "what": "ratio Hungary: 2015 / 2005"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Hungary: 2005 vs 2017"
+  },
+  {
+   "value": 0.937589,
+   "what": "ratio Hungary: 2005 / 2017"
+  },
+  {
+   "value": 1.066566,
+   "what": "ratio Hungary: 2017 / 2005"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Hungary: 2005 vs 2019"
+  },
+  {
+   "value": 0.937589,
+   "what": "ratio Hungary: 2005 / 2019"
+  },
+  {
+   "value": 1.066566,
+   "what": "ratio Hungary: 2019 / 2005"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Hungary: 2005 vs 2021"
+  },
+  {
+   "value": 0.941595,
+   "what": "ratio Hungary: 2005 / 2021"
+  },
+  {
+   "value": 1.062027,
+   "what": "ratio Hungary: 2021 / 2005"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Hungary: 2007 vs 2009"
+  },
+  {
+   "value": 0.978102,
+   "what": "ratio Hungary: 2007 / 2009"
+  },
+  {
+   "value": 1.022388,
+   "what": "ratio Hungary: 2009 / 2007"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Hungary: 2007 vs 2011"
+  },
+  {
+   "value": 0.964029,
+   "what": "ratio Hungary: 2007 / 2011"
+  },
+  {
+   "value": 1.037313,
+   "what": "ratio Hungary: 2011 / 2007"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Hungary: 2007 vs 2013"
+  },
+  {
+   "value": 0.958512,
+   "what": "ratio Hungary: 2007 / 2013"
+  },
+  {
+   "value": 1.043284,
+   "what": "ratio Hungary: 2013 / 2007"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Hungary: 2007 vs 2015"
+  },
+  {
+   "value": 0.950355,
+   "what": "ratio Hungary: 2007 / 2015"
+  },
+  {
+   "value": 1.052239,
+   "what": "ratio Hungary: 2015 / 2007"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Hungary: 2007 vs 2017"
+  },
+  {
+   "value": 0.950355,
+   "what": "ratio Hungary: 2007 / 2017"
+  },
+  {
+   "value": 1.052239,
+   "what": "ratio Hungary: 2017 / 2007"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Hungary: 2007 vs 2019"
+  },
+  {
+   "value": 0.950355,
+   "what": "ratio Hungary: 2007 / 2019"
+  },
+  {
+   "value": 1.052239,
+   "what": "ratio Hungary: 2019 / 2007"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Hungary: 2007 vs 2021"
+  },
+  {
+   "value": 0.954416,
+   "what": "ratio Hungary: 2007 / 2021"
+  },
+  {
+   "value": 1.047761,
+   "what": "ratio Hungary: 2021 / 2007"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Hungary: 2009 vs 2011"
+  },
+  {
+   "value": 0.985612,
+   "what": "ratio Hungary: 2009 / 2011"
+  },
+  {
+   "value": 1.014599,
+   "what": "ratio Hungary: 2011 / 2009"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Hungary: 2009 vs 2013"
+  },
+  {
+   "value": 0.979971,
+   "what": "ratio Hungary: 2009 / 2013"
+  },
+  {
+   "value": 1.020438,
+   "what": "ratio Hungary: 2013 / 2009"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Hungary: 2009 vs 2015"
+  },
+  {
+   "value": 0.971631,
+   "what": "ratio Hungary: 2009 / 2015"
+  },
+  {
+   "value": 1.029197,
+   "what": "ratio Hungary: 2015 / 2009"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Hungary: 2009 vs 2017"
+  },
+  {
+   "value": 0.971631,
+   "what": "ratio Hungary: 2009 / 2017"
+  },
+  {
+   "value": 1.029197,
+   "what": "ratio Hungary: 2017 / 2009"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Hungary: 2009 vs 2019"
+  },
+  {
+   "value": 0.971631,
+   "what": "ratio Hungary: 2009 / 2019"
+  },
+  {
+   "value": 1.029197,
+   "what": "ratio Hungary: 2019 / 2009"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Hungary: 2009 vs 2021"
+  },
+  {
+   "value": 0.975783,
+   "what": "ratio Hungary: 2009 / 2021"
+  },
+  {
+   "value": 1.024818,
+   "what": "ratio Hungary: 2021 / 2009"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Hungary: 2011 vs 2013"
+  },
+  {
+   "value": 0.994278,
+   "what": "ratio Hungary: 2011 / 2013"
+  },
+  {
+   "value": 1.005755,
+   "what": "ratio Hungary: 2013 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Hungary: 2011 vs 2015"
+  },
+  {
+   "value": 0.985816,
+   "what": "ratio Hungary: 2011 / 2015"
+  },
+  {
+   "value": 1.014388,
+   "what": "ratio Hungary: 2015 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Hungary: 2011 vs 2017"
+  },
+  {
+   "value": 0.985816,
+   "what": "ratio Hungary: 2011 / 2017"
+  },
+  {
+   "value": 1.014388,
+   "what": "ratio Hungary: 2017 / 2011"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Hungary: 2011 vs 2019"
+  },
+  {
+   "value": 0.985816,
+   "what": "ratio Hungary: 2011 / 2019"
+  },
+  {
+   "value": 1.014388,
+   "what": "ratio Hungary: 2019 / 2011"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Hungary: 2011 vs 2021"
+  },
+  {
+   "value": 0.990028,
+   "what": "ratio Hungary: 2011 / 2021"
+  },
+  {
+   "value": 1.010072,
+   "what": "ratio Hungary: 2021 / 2011"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Hungary: 2013 vs 2015"
+  },
+  {
+   "value": 0.991489,
+   "what": "ratio Hungary: 2013 / 2015"
+  },
+  {
+   "value": 1.008584,
+   "what": "ratio Hungary: 2015 / 2013"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Hungary: 2013 vs 2017"
+  },
+  {
+   "value": 0.991489,
+   "what": "ratio Hungary: 2013 / 2017"
+  },
+  {
+   "value": 1.008584,
+   "what": "ratio Hungary: 2017 / 2013"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Hungary: 2013 vs 2019"
+  },
+  {
+   "value": 0.991489,
+   "what": "ratio Hungary: 2013 / 2019"
+  },
+  {
+   "value": 1.008584,
+   "what": "ratio Hungary: 2019 / 2013"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Hungary: 2013 vs 2021"
+  },
+  {
+   "value": 0.995726,
+   "what": "ratio Hungary: 2013 / 2021"
+  },
+  {
+   "value": 1.004292,
+   "what": "ratio Hungary: 2021 / 2013"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Hungary: 2015 vs 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Hungary: 2015 / 2017"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Hungary: 2017 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Hungary: 2015 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Hungary: 2015 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Hungary: 2019 / 2015"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Hungary: 2015 vs 2021"
+  },
+  {
+   "value": 1.004274,
+   "what": "ratio Hungary: 2015 / 2021"
+  },
+  {
+   "value": 0.995745,
+   "what": "ratio Hungary: 2021 / 2015"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Hungary: 2017 vs 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Hungary: 2017 / 2019"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Hungary: 2019 / 2017"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Hungary: 2017 vs 2021"
+  },
+  {
+   "value": 1.004274,
+   "what": "ratio Hungary: 2017 / 2021"
+  },
+  {
+   "value": 0.995745,
+   "what": "ratio Hungary: 2021 / 2017"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Hungary: 2019 vs 2021"
+  },
+  {
+   "value": 1.004274,
+   "what": "ratio Hungary: 2019 / 2021"
+  },
+  {
+   "value": 0.995745,
+   "what": "ratio Hungary: 2021 / 2019"
+  }
+ ],
+ "entities": {
+  "x": [
+   "2001",
+   "2003",
+   "2005",
+   "2007",
+   "2009",
+   "2011",
+   "2013",
+   "2015",
+   "2017",
+   "2019",
+   "2021"
+  ],
+  "series": [
+   "Hungary"
+  ]
+ }
+}

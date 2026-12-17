@@ -1,0 +1,1852 @@
+{
+ "id": "c090",
+ "type": "stacked_bar",
+ "complexity": "5+",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from coal, gas, hydro, solar, wind and oil, 2018",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Kyrgyzstan",
+   "series": "Coal",
+   "value": 7.1
+  },
+  {
+   "x": "Kyrgyzstan",
+   "series": "Gas",
+   "value": 0.5
+  },
+  {
+   "x": "Kyrgyzstan",
+   "series": "Hydro",
+   "value": 91.8
+  },
+  {
+   "x": "Kyrgyzstan",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Kyrgyzstan",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "Kyrgyzstan",
+   "series": "Oil",
+   "value": 0.6
+  },
+  {
+   "x": "Libya",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Libya",
+   "series": "Gas",
+   "value": 65.6
+  },
+  {
+   "x": "Libya",
+   "series": "Hydro",
+   "value": 0.0
+  },
+  {
+   "x": "Libya",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Libya",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "Libya",
+   "series": "Oil",
+   "value": 34.4
+  },
+  {
+   "x": "Palestine",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Palestine",
+   "series": "Gas",
+   "value": 0.0
+  },
+  {
+   "x": "Palestine",
+   "series": "Hydro",
+   "value": 0.0
+  },
+  {
+   "x": "Palestine",
+   "series": "Solar",
+   "value": 14.3
+  },
+  {
+   "x": "Palestine",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "Palestine",
+   "series": "Oil",
+   "value": 85.7
+  },
+  {
+   "x": "Peru",
+   "series": "Coal",
+   "value": 0.2
+  },
+  {
+   "x": "Peru",
+   "series": "Gas",
+   "value": 37.9
+  },
+  {
+   "x": "Peru",
+   "series": "Hydro",
+   "value": 56.2
+  },
+  {
+   "x": "Peru",
+   "series": "Solar",
+   "value": 1.4
+  },
+  {
+   "x": "Peru",
+   "series": "Wind",
+   "value": 2.7
+  },
+  {
+   "x": "Peru",
+   "series": "Oil",
+   "value": 0.8
+  },
+  {
+   "x": "Syria",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Syria",
+   "series": "Gas",
+   "value": 47.0
+  },
+  {
+   "x": "Syria",
+   "series": "Hydro",
+   "value": 3.4
+  },
+  {
+   "x": "Syria",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Syria",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "Syria",
+   "series": "Oil",
+   "value": 49.5
+  },
+  {
+   "x": "United States",
+   "series": "Coal",
+   "value": 27.4
+  },
+  {
+   "x": "United States",
+   "series": "Gas",
+   "value": 35.0
+  },
+  {
+   "x": "United States",
+   "series": "Hydro",
+   "value": 6.8
+  },
+  {
+   "x": "United States",
+   "series": "Solar",
+   "value": 2.2
+  },
+  {
+   "x": "United States",
+   "series": "Wind",
+   "value": 6.5
+  },
+  {
+   "x": "United States",
+   "series": "Oil",
+   "value": 1.0
+  }
+ ],
+ "series": {
+  "Coal": {
+   "max": {
+    "at": "United States",
+    "value": 27.4
+   },
+   "min": {
+    "at": "Libya",
+    "value": 0.0
+   },
+   "mean": 5.783333333333332
+  },
+  "Gas": {
+   "max": {
+    "at": "Libya",
+    "value": 65.6
+   },
+   "min": {
+    "at": "Palestine",
+    "value": 0.0
+   },
+   "mean": 31.0
+  },
+  "Hydro": {
+   "max": {
+    "at": "Kyrgyzstan",
+    "value": 91.8
+   },
+   "min": {
+    "at": "Libya",
+    "value": 0.0
+   },
+   "mean": 26.366666666666664
+  },
+  "Solar": {
+   "max": {
+    "at": "Palestine",
+    "value": 14.3
+   },
+   "min": {
+    "at": "Kyrgyzstan",
+    "value": 0.0
+   },
+   "mean": 2.983333333333334
+  },
+  "Wind": {
+   "max": {
+    "at": "United States",
+    "value": 6.5
+   },
+   "min": {
+    "at": "Kyrgyzstan",
+    "value": 0.0
+   },
+   "mean": 1.5333333333333332
+  },
+  "Oil": {
+   "max": {
+    "at": "Palestine",
+    "value": 85.7
+   },
+   "min": {
+    "at": "Kyrgyzstan",
+    "value": 0.6
+   },
+   "mean": 28.666666666666668
+  }
+ },
+ "categories": {
+  "Kyrgyzstan": {
+   "max": {
+    "series": "Hydro",
+    "value": 91.8
+   },
+   "min": {
+    "series": "Solar",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Libya": {
+   "max": {
+    "series": "Gas",
+    "value": 65.6
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Palestine": {
+   "max": {
+    "series": "Oil",
+    "value": 85.7
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Peru": {
+   "max": {
+    "series": "Hydro",
+    "value": 56.2
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.2
+   },
+   "total": 99.2
+  },
+  "Syria": {
+   "max": {
+    "series": "Oil",
+    "value": 49.5
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 99.9
+  },
+  "United States": {
+   "max": {
+    "series": "Gas",
+    "value": 35.0
+   },
+   "min": {
+    "series": "Oil",
+    "value": 1.0
+   },
+   "total": 78.9
+  }
+ },
+ "ranks": {
+  "Coal": [
+   "United States",
+   "Kyrgyzstan",
+   "Peru",
+   "Libya",
+   "Palestine",
+   "Syria"
+  ],
+  "Gas": [
+   "Libya",
+   "Syria",
+   "Peru",
+   "United States",
+   "Kyrgyzstan",
+   "Palestine"
+  ],
+  "Hydro": [
+   "Kyrgyzstan",
+   "Peru",
+   "United States",
+   "Syria",
+   "Libya",
+   "Palestine"
+  ],
+  "Solar": [
+   "Palestine",
+   "United States",
+   "Peru",
+   "Kyrgyzstan",
+   "Libya",
+   "Syria"
+  ],
+  "Wind": [
+   "United States",
+   "Peru",
+   "Kyrgyzstan",
+   "Libya",
+   "Palestine",
+   "Syria"
+  ],
+  "Oil": [
+   "Palestine",
+   "Syria",
+   "Libya",
+   "United States",
+   "Peru",
+   "Kyrgyzstan"
+  ],
+  "_total": [
+   "Kyrgyzstan",
+   "Libya",
+   "Palestine",
+   "Syria",
+   "Peru",
+   "United States"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Kyrgyzstan",
+   "series": "Hydro",
+   "value": 91.8
+  },
+  "min": {
+   "x": "Kyrgyzstan",
+   "series": "Solar",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 7.1,
+   "what": "value Coal at Kyrgyzstan"
+  },
+  {
+   "value": 0.5,
+   "what": "value Gas at Kyrgyzstan"
+  },
+  {
+   "value": 91.8,
+   "what": "value Hydro at Kyrgyzstan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at Kyrgyzstan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at Kyrgyzstan"
+  },
+  {
+   "value": 0.6,
+   "what": "value Oil at Kyrgyzstan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Libya"
+  },
+  {
+   "value": 65.6,
+   "what": "value Gas at Libya"
+  },
+  {
+   "value": 0.0,
+   "what": "value Hydro at Libya"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at Libya"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at Libya"
+  },
+  {
+   "value": 34.4,
+   "what": "value Oil at Libya"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Palestine"
+  },
+  {
+   "value": 0.0,
+   "what": "value Gas at Palestine"
+  },
+  {
+   "value": 0.0,
+   "what": "value Hydro at Palestine"
+  },
+  {
+   "value": 14.3,
+   "what": "value Solar at Palestine"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at Palestine"
+  },
+  {
+   "value": 85.7,
+   "what": "value Oil at Palestine"
+  },
+  {
+   "value": 0.2,
+   "what": "value Coal at Peru"
+  },
+  {
+   "value": 37.9,
+   "what": "value Gas at Peru"
+  },
+  {
+   "value": 56.2,
+   "what": "value Hydro at Peru"
+  },
+  {
+   "value": 1.4,
+   "what": "value Solar at Peru"
+  },
+  {
+   "value": 2.7,
+   "what": "value Wind at Peru"
+  },
+  {
+   "value": 0.8,
+   "what": "value Oil at Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Syria"
+  },
+  {
+   "value": 47.0,
+   "what": "value Gas at Syria"
+  },
+  {
+   "value": 3.4,
+   "what": "value Hydro at Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at Syria"
+  },
+  {
+   "value": 49.5,
+   "what": "value Oil at Syria"
+  },
+  {
+   "value": 27.4,
+   "what": "value Coal at United States"
+  },
+  {
+   "value": 35.0,
+   "what": "value Gas at United States"
+  },
+  {
+   "value": 6.8,
+   "what": "value Hydro at United States"
+  },
+  {
+   "value": 2.2,
+   "what": "value Solar at United States"
+  },
+  {
+   "value": 6.5,
+   "what": "value Wind at United States"
+  },
+  {
+   "value": 1.0,
+   "what": "value Oil at United States"
+  },
+  {
+   "value": 5.783333,
+   "what": "mean Coal"
+  },
+  {
+   "value": 7.1,
+   "what": "difference Coal: Kyrgyzstan vs Libya"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Libya / Kyrgyzstan"
+  },
+  {
+   "value": 7.1,
+   "what": "difference Coal: Kyrgyzstan vs Palestine"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Palestine / Kyrgyzstan"
+  },
+  {
+   "value": 6.9,
+   "what": "difference Coal: Kyrgyzstan vs Peru"
+  },
+  {
+   "value": 35.5,
+   "what": "ratio Coal: Kyrgyzstan / Peru"
+  },
+  {
+   "value": 0.028169,
+   "what": "ratio Coal: Peru / Kyrgyzstan"
+  },
+  {
+   "value": 7.1,
+   "what": "difference Coal: Kyrgyzstan vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Syria / Kyrgyzstan"
+  },
+  {
+   "value": 20.3,
+   "what": "difference Coal: Kyrgyzstan vs United States"
+  },
+  {
+   "value": 0.259124,
+   "what": "ratio Coal: Kyrgyzstan / United States"
+  },
+  {
+   "value": 3.859155,
+   "what": "ratio Coal: United States / Kyrgyzstan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Libya vs Palestine"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Coal: Libya vs Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Libya / Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Libya vs Syria"
+  },
+  {
+   "value": 27.4,
+   "what": "difference Coal: Libya vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Libya / United States"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Coal: Palestine vs Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Palestine / Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Palestine vs Syria"
+  },
+  {
+   "value": 27.4,
+   "what": "difference Coal: Palestine vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Palestine / United States"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Coal: Peru vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Syria / Peru"
+  },
+  {
+   "value": 27.2,
+   "what": "difference Coal: Peru vs United States"
+  },
+  {
+   "value": 0.007299,
+   "what": "ratio Coal: Peru / United States"
+  },
+  {
+   "value": 137.0,
+   "what": "ratio Coal: United States / Peru"
+  },
+  {
+   "value": 27.4,
+   "what": "difference Coal: Syria vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Syria / United States"
+  },
+  {
+   "value": 31.0,
+   "what": "mean Gas"
+  },
+  {
+   "value": 65.1,
+   "what": "difference Gas: Kyrgyzstan vs Libya"
+  },
+  {
+   "value": 0.007622,
+   "what": "ratio Gas: Kyrgyzstan / Libya"
+  },
+  {
+   "value": 131.2,
+   "what": "ratio Gas: Libya / Kyrgyzstan"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Gas: Kyrgyzstan vs Palestine"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Palestine / Kyrgyzstan"
+  },
+  {
+   "value": 37.4,
+   "what": "difference Gas: Kyrgyzstan vs Peru"
+  },
+  {
+   "value": 0.013193,
+   "what": "ratio Gas: Kyrgyzstan / Peru"
+  },
+  {
+   "value": 75.8,
+   "what": "ratio Gas: Peru / Kyrgyzstan"
+  },
+  {
+   "value": 46.5,
+   "what": "difference Gas: Kyrgyzstan vs Syria"
+  },
+  {
+   "value": 0.010638,
+   "what": "ratio Gas: Kyrgyzstan / Syria"
+  },
+  {
+   "value": 94.0,
+   "what": "ratio Gas: Syria / Kyrgyzstan"
+  },
+  {
+   "value": 34.5,
+   "what": "difference Gas: Kyrgyzstan vs United States"
+  },
+  {
+   "value": 0.014286,
+   "what": "ratio Gas: Kyrgyzstan / United States"
+  },
+  {
+   "value": 70.0,
+   "what": "ratio Gas: United States / Kyrgyzstan"
+  },
+  {
+   "value": 65.6,
+   "what": "difference Gas: Libya vs Palestine"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Palestine / Libya"
+  },
+  {
+   "value": 27.7,
+   "what": "difference Gas: Libya vs Peru"
+  },
+  {
+   "value": 1.730871,
+   "what": "ratio Gas: Libya / Peru"
+  },
+  {
+   "value": 0.577744,
+   "what": "ratio Gas: Peru / Libya"
+  },
+  {
+   "value": 18.6,
+   "what": "difference Gas: Libya vs Syria"
+  },
+  {
+   "value": 1.395745,
+   "what": "ratio Gas: Libya / Syria"
+  },
+  {
+   "value": 0.716463,
+   "what": "ratio Gas: Syria / Libya"
+  },
+  {
+   "value": 30.6,
+   "what": "difference Gas: Libya vs United States"
+  },
+  {
+   "value": 1.874286,
+   "what": "ratio Gas: Libya / United States"
+  },
+  {
+   "value": 0.533537,
+   "what": "ratio Gas: United States / Libya"
+  },
+  {
+   "value": 37.9,
+   "what": "difference Gas: Palestine vs Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Palestine / Peru"
+  },
+  {
+   "value": 47.0,
+   "what": "difference Gas: Palestine vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Palestine / Syria"
+  },
+  {
+   "value": 35.0,
+   "what": "difference Gas: Palestine vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Gas: Palestine / United States"
+  },
+  {
+   "value": 9.1,
+   "what": "difference Gas: Peru vs Syria"
+  },
+  {
+   "value": 0.806383,
+   "what": "ratio Gas: Peru / Syria"
+  },
+  {
+   "value": 1.240106,
+   "what": "ratio Gas: Syria / Peru"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Gas: Peru vs United States"
+  },
+  {
+   "value": 1.082857,
+   "what": "ratio Gas: Peru / United States"
+  },
+  {
+   "value": 0.923483,
+   "what": "ratio Gas: United States / Peru"
+  },
+  {
+   "value": 12.0,
+   "what": "difference Gas: Syria vs United States"
+  },
+  {
+   "value": 1.342857,
+   "what": "ratio Gas: Syria / United States"
+  },
+  {
+   "value": 0.744681,
+   "what": "ratio Gas: United States / Syria"
+  },
+  {
+   "value": 26.366667,
+   "what": "mean Hydro"
+  },
+  {
+   "value": 91.8,
+   "what": "difference Hydro: Kyrgyzstan vs Libya"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Libya / Kyrgyzstan"
+  },
+  {
+   "value": 91.8,
+   "what": "difference Hydro: Kyrgyzstan vs Palestine"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Palestine / Kyrgyzstan"
+  },
+  {
+   "value": 35.6,
+   "what": "difference Hydro: Kyrgyzstan vs Peru"
+  },
+  {
+   "value": 1.633452,
+   "what": "ratio Hydro: Kyrgyzstan / Peru"
+  },
+  {
+   "value": 0.6122,
+   "what": "ratio Hydro: Peru / Kyrgyzstan"
+  },
+  {
+   "value": 88.4,
+   "what": "difference Hydro: Kyrgyzstan vs Syria"
+  },
+  {
+   "value": 27.0,
+   "what": "ratio Hydro: Kyrgyzstan / Syria"
+  },
+  {
+   "value": 0.037037,
+   "what": "ratio Hydro: Syria / Kyrgyzstan"
+  },
+  {
+   "value": 85.0,
+   "what": "difference Hydro: Kyrgyzstan vs United States"
+  },
+  {
+   "value": 13.5,
+   "what": "ratio Hydro: Kyrgyzstan / United States"
+  },
+  {
+   "value": 0.074074,
+   "what": "ratio Hydro: United States / Kyrgyzstan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Hydro: Libya vs Palestine"
+  },
+  {
+   "value": 56.2,
+   "what": "difference Hydro: Libya vs Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Libya / Peru"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Hydro: Libya vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Libya / Syria"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Hydro: Libya vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Libya / United States"
+  },
+  {
+   "value": 56.2,
+   "what": "difference Hydro: Palestine vs Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Palestine / Peru"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Hydro: Palestine vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Palestine / Syria"
+  },
+  {
+   "value": 6.8,
+   "what": "difference Hydro: Palestine vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Hydro: Palestine / United States"
+  },
+  {
+   "value": 52.8,
+   "what": "difference Hydro: Peru vs Syria"
+  },
+  {
+   "value": 16.529412,
+   "what": "ratio Hydro: Peru / Syria"
+  },
+  {
+   "value": 0.060498,
+   "what": "ratio Hydro: Syria / Peru"
+  },
+  {
+   "value": 49.4,
+   "what": "difference Hydro: Peru vs United States"
+  },
+  {
+   "value": 8.264706,
+   "what": "ratio Hydro: Peru / United States"
+  },
+  {
+   "value": 0.120996,
+   "what": "ratio Hydro: United States / Peru"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Hydro: Syria vs United States"
+  },
+  {
+   "value": 0.5,
+   "what": "ratio Hydro: Syria / United States"
+  },
+  {
+   "value": 2.0,
+   "what": "ratio Hydro: United States / Syria"
+  },
+  {
+   "value": 2.983333,
+   "what": "mean Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Solar: Kyrgyzstan vs Libya"
+  },
+  {
+   "value": 14.3,
+   "what": "difference Solar: Kyrgyzstan vs Palestine"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Kyrgyzstan / Palestine"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Solar: Kyrgyzstan vs Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Kyrgyzstan / Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Solar: Kyrgyzstan vs Syria"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Solar: Kyrgyzstan vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Kyrgyzstan / United States"
+  },
+  {
+   "value": 14.3,
+   "what": "difference Solar: Libya vs Palestine"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Libya / Palestine"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Solar: Libya vs Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Libya / Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Solar: Libya vs Syria"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Solar: Libya vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Libya / United States"
+  },
+  {
+   "value": 12.9,
+   "what": "difference Solar: Palestine vs Peru"
+  },
+  {
+   "value": 10.214286,
+   "what": "ratio Solar: Palestine / Peru"
+  },
+  {
+   "value": 0.097902,
+   "what": "ratio Solar: Peru / Palestine"
+  },
+  {
+   "value": 14.3,
+   "what": "difference Solar: Palestine vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Syria / Palestine"
+  },
+  {
+   "value": 12.1,
+   "what": "difference Solar: Palestine vs United States"
+  },
+  {
+   "value": 6.5,
+   "what": "ratio Solar: Palestine / United States"
+  },
+  {
+   "value": 0.153846,
+   "what": "ratio Solar: United States / Palestine"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Solar: Peru vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Syria / Peru"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Solar: Peru vs United States"
+  },
+  {
+   "value": 0.636364,
+   "what": "ratio Solar: Peru / United States"
+  },
+  {
+   "value": 1.571429,
+   "what": "ratio Solar: United States / Peru"
+  },
+  {
+   "value": 2.2,
+   "what": "difference Solar: Syria vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Syria / United States"
+  },
+  {
+   "value": 1.533333,
+   "what": "mean Wind"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Kyrgyzstan vs Libya"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Kyrgyzstan vs Palestine"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Wind: Kyrgyzstan vs Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Kyrgyzstan / Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Kyrgyzstan vs Syria"
+  },
+  {
+   "value": 6.5,
+   "what": "difference Wind: Kyrgyzstan vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Kyrgyzstan / United States"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Libya vs Palestine"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Wind: Libya vs Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Libya / Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Libya vs Syria"
+  },
+  {
+   "value": 6.5,
+   "what": "difference Wind: Libya vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Libya / United States"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Wind: Palestine vs Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Palestine / Peru"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Palestine vs Syria"
+  },
+  {
+   "value": 6.5,
+   "what": "difference Wind: Palestine vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Palestine / United States"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Wind: Peru vs Syria"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Syria / Peru"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Wind: Peru vs United States"
+  },
+  {
+   "value": 0.415385,
+   "what": "ratio Wind: Peru / United States"
+  },
+  {
+   "value": 2.407407,
+   "what": "ratio Wind: United States / Peru"
+  },
+  {
+   "value": 6.5,
+   "what": "difference Wind: Syria vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Syria / United States"
+  },
+  {
+   "value": 28.666667,
+   "what": "mean Oil"
+  },
+  {
+   "value": 33.8,
+   "what": "difference Oil: Kyrgyzstan vs Libya"
+  },
+  {
+   "value": 0.017442,
+   "what": "ratio Oil: Kyrgyzstan / Libya"
+  },
+  {
+   "value": 57.333333,
+   "what": "ratio Oil: Libya / Kyrgyzstan"
+  },
+  {
+   "value": 85.1,
+   "what": "difference Oil: Kyrgyzstan vs Palestine"
+  },
+  {
+   "value": 0.007001,
+   "what": "ratio Oil: Kyrgyzstan / Palestine"
+  },
+  {
+   "value": 142.833333,
+   "what": "ratio Oil: Palestine / Kyrgyzstan"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Oil: Kyrgyzstan vs Peru"
+  },
+  {
+   "value": 0.75,
+   "what": "ratio Oil: Kyrgyzstan / Peru"
+  },
+  {
+   "value": 1.333333,
+   "what": "ratio Oil: Peru / Kyrgyzstan"
+  },
+  {
+   "value": 48.9,
+   "what": "difference Oil: Kyrgyzstan vs Syria"
+  },
+  {
+   "value": 0.012121,
+   "what": "ratio Oil: Kyrgyzstan / Syria"
+  },
+  {
+   "value": 82.5,
+   "what": "ratio Oil: Syria / Kyrgyzstan"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Oil: Kyrgyzstan vs United States"
+  },
+  {
+   "value": 0.6,
+   "what": "ratio Oil: Kyrgyzstan / United States"
+  },
+  {
+   "value": 1.666667,
+   "what": "ratio Oil: United States / Kyrgyzstan"
+  },
+  {
+   "value": 51.3,
+   "what": "difference Oil: Libya vs Palestine"
+  },
+  {
+   "value": 0.4014,
+   "what": "ratio Oil: Libya / Palestine"
+  },
+  {
+   "value": 2.491279,
+   "what": "ratio Oil: Palestine / Libya"
+  },
+  {
+   "value": 33.6,
+   "what": "difference Oil: Libya vs Peru"
+  },
+  {
+   "value": 43.0,
+   "what": "ratio Oil: Libya / Peru"
+  },
+  {
+   "value": 0.023256,
+   "what": "ratio Oil: Peru / Libya"
+  },
+  {
+   "value": 15.1,
+   "what": "difference Oil: Libya vs Syria"
+  },
+  {
+   "value": 0.694949,
+   "what": "ratio Oil: Libya / Syria"
+  },
+  {
+   "value": 1.438953,
+   "what": "ratio Oil: Syria / Libya"
+  },
+  {
+   "value": 33.4,
+   "what": "difference Oil: Libya vs United States"
+  },
+  {
+   "value": 34.4,
+   "what": "ratio Oil: Libya / United States"
+  },
+  {
+   "value": 0.02907,
+   "what": "ratio Oil: United States / Libya"
+  },
+  {
+   "value": 84.9,
+   "what": "difference Oil: Palestine vs Peru"
+  },
+  {
+   "value": 107.125,
+   "what": "ratio Oil: Palestine / Peru"
+  },
+  {
+   "value": 0.009335,
+   "what": "ratio Oil: Peru / Palestine"
+  },
+  {
+   "value": 36.2,
+   "what": "difference Oil: Palestine vs Syria"
+  },
+  {
+   "value": 1.731313,
+   "what": "ratio Oil: Palestine / Syria"
+  },
+  {
+   "value": 0.577596,
+   "what": "ratio Oil: Syria / Palestine"
+  },
+  {
+   "value": 84.7,
+   "what": "difference Oil: Palestine vs United States"
+  },
+  {
+   "value": 85.7,
+   "what": "ratio Oil: Palestine / United States"
+  },
+  {
+   "value": 0.011669,
+   "what": "ratio Oil: United States / Palestine"
+  },
+  {
+   "value": 48.7,
+   "what": "difference Oil: Peru vs Syria"
+  },
+  {
+   "value": 0.016162,
+   "what": "ratio Oil: Peru / Syria"
+  },
+  {
+   "value": 61.875,
+   "what": "ratio Oil: Syria / Peru"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Oil: Peru vs United States"
+  },
+  {
+   "value": 0.8,
+   "what": "ratio Oil: Peru / United States"
+  },
+  {
+   "value": 1.25,
+   "what": "ratio Oil: United States / Peru"
+  },
+  {
+   "value": 48.5,
+   "what": "difference Oil: Syria vs United States"
+  },
+  {
+   "value": 49.5,
+   "what": "ratio Oil: Syria / United States"
+  },
+  {
+   "value": 0.020202,
+   "what": "ratio Oil: United States / Syria"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Kyrgyzstan"
+  },
+  {
+   "value": 6.6,
+   "what": "difference at Kyrgyzstan: Coal vs Gas"
+  },
+  {
+   "value": 84.7,
+   "what": "difference at Kyrgyzstan: Coal vs Hydro"
+  },
+  {
+   "value": 7.1,
+   "what": "difference at Kyrgyzstan: Coal vs Solar"
+  },
+  {
+   "value": 7.1,
+   "what": "difference at Kyrgyzstan: Coal vs Wind"
+  },
+  {
+   "value": 6.5,
+   "what": "difference at Kyrgyzstan: Coal vs Oil"
+  },
+  {
+   "value": 91.3,
+   "what": "difference at Kyrgyzstan: Gas vs Hydro"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at Kyrgyzstan: Gas vs Solar"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at Kyrgyzstan: Gas vs Wind"
+  },
+  {
+   "value": 0.1,
+   "what": "difference at Kyrgyzstan: Gas vs Oil"
+  },
+  {
+   "value": 91.8,
+   "what": "difference at Kyrgyzstan: Hydro vs Solar"
+  },
+  {
+   "value": 91.8,
+   "what": "difference at Kyrgyzstan: Hydro vs Wind"
+  },
+  {
+   "value": 91.2,
+   "what": "difference at Kyrgyzstan: Hydro vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Kyrgyzstan: Solar vs Wind"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at Kyrgyzstan: Solar vs Oil"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at Kyrgyzstan: Wind vs Oil"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Libya"
+  },
+  {
+   "value": 65.6,
+   "what": "difference at Libya: Coal vs Gas"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Libya: Coal vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Libya: Coal vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Libya: Coal vs Wind"
+  },
+  {
+   "value": 34.4,
+   "what": "difference at Libya: Coal vs Oil"
+  },
+  {
+   "value": 65.6,
+   "what": "difference at Libya: Gas vs Hydro"
+  },
+  {
+   "value": 65.6,
+   "what": "difference at Libya: Gas vs Solar"
+  },
+  {
+   "value": 65.6,
+   "what": "difference at Libya: Gas vs Wind"
+  },
+  {
+   "value": 31.2,
+   "what": "difference at Libya: Gas vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Libya: Hydro vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Libya: Hydro vs Wind"
+  },
+  {
+   "value": 34.4,
+   "what": "difference at Libya: Hydro vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Libya: Solar vs Wind"
+  },
+  {
+   "value": 34.4,
+   "what": "difference at Libya: Solar vs Oil"
+  },
+  {
+   "value": 34.4,
+   "what": "difference at Libya: Wind vs Oil"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Palestine"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Palestine: Coal vs Gas"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Palestine: Coal vs Hydro"
+  },
+  {
+   "value": 14.3,
+   "what": "difference at Palestine: Coal vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Palestine: Coal vs Wind"
+  },
+  {
+   "value": 85.7,
+   "what": "difference at Palestine: Coal vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Palestine: Gas vs Hydro"
+  },
+  {
+   "value": 14.3,
+   "what": "difference at Palestine: Gas vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Palestine: Gas vs Wind"
+  },
+  {
+   "value": 85.7,
+   "what": "difference at Palestine: Gas vs Oil"
+  },
+  {
+   "value": 14.3,
+   "what": "difference at Palestine: Hydro vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Palestine: Hydro vs Wind"
+  },
+  {
+   "value": 85.7,
+   "what": "difference at Palestine: Hydro vs Oil"
+  },
+  {
+   "value": 14.3,
+   "what": "difference at Palestine: Solar vs Wind"
+  },
+  {
+   "value": 71.4,
+   "what": "difference at Palestine: Solar vs Oil"
+  },
+  {
+   "value": 85.7,
+   "what": "difference at Palestine: Wind vs Oil"
+  },
+  {
+   "value": 99.2,
+   "what": "total at Peru"
+  },
+  {
+   "value": 37.7,
+   "what": "difference at Peru: Coal vs Gas"
+  },
+  {
+   "value": 56.0,
+   "what": "difference at Peru: Coal vs Hydro"
+  },
+  {
+   "value": 1.2,
+   "what": "difference at Peru: Coal vs Solar"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at Peru: Coal vs Wind"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at Peru: Coal vs Oil"
+  },
+  {
+   "value": 18.3,
+   "what": "difference at Peru: Gas vs Hydro"
+  },
+  {
+   "value": 36.5,
+   "what": "difference at Peru: Gas vs Solar"
+  },
+  {
+   "value": 35.2,
+   "what": "difference at Peru: Gas vs Wind"
+  },
+  {
+   "value": 37.1,
+   "what": "difference at Peru: Gas vs Oil"
+  },
+  {
+   "value": 54.8,
+   "what": "difference at Peru: Hydro vs Solar"
+  },
+  {
+   "value": 53.5,
+   "what": "difference at Peru: Hydro vs Wind"
+  },
+  {
+   "value": 55.4,
+   "what": "difference at Peru: Hydro vs Oil"
+  },
+  {
+   "value": 1.3,
+   "what": "difference at Peru: Solar vs Wind"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at Peru: Solar vs Oil"
+  },
+  {
+   "value": 1.9,
+   "what": "difference at Peru: Wind vs Oil"
+  },
+  {
+   "value": 99.9,
+   "what": "total at Syria"
+  },
+  {
+   "value": 47.0,
+   "what": "difference at Syria: Coal vs Gas"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at Syria: Coal vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Syria: Coal vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Syria: Coal vs Wind"
+  },
+  {
+   "value": 49.5,
+   "what": "difference at Syria: Coal vs Oil"
+  },
+  {
+   "value": 43.6,
+   "what": "difference at Syria: Gas vs Hydro"
+  },
+  {
+   "value": 47.0,
+   "what": "difference at Syria: Gas vs Solar"
+  },
+  {
+   "value": 47.0,
+   "what": "difference at Syria: Gas vs Wind"
+  },
+  {
+   "value": 2.5,
+   "what": "difference at Syria: Gas vs Oil"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at Syria: Hydro vs Solar"
+  },
+  {
+   "value": 3.4,
+   "what": "difference at Syria: Hydro vs Wind"
+  },
+  {
+   "value": 46.1,
+   "what": "difference at Syria: Hydro vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Syria: Solar vs Wind"
+  },
+  {
+   "value": 49.5,
+   "what": "difference at Syria: Solar vs Oil"
+  },
+  {
+   "value": 49.5,
+   "what": "difference at Syria: Wind vs Oil"
+  },
+  {
+   "value": 78.9,
+   "what": "total at United States"
+  },
+  {
+   "value": 7.6,
+   "what": "difference at United States: Coal vs Gas"
+  },
+  {
+   "value": 20.6,
+   "what": "difference at United States: Coal vs Hydro"
+  },
+  {
+   "value": 25.2,
+   "what": "difference at United States: Coal vs Solar"
+  },
+  {
+   "value": 20.9,
+   "what": "difference at United States: Coal vs Wind"
+  },
+  {
+   "value": 26.4,
+   "what": "difference at United States: Coal vs Oil"
+  },
+  {
+   "value": 28.2,
+   "what": "difference at United States: Gas vs Hydro"
+  },
+  {
+   "value": 32.8,
+   "what": "difference at United States: Gas vs Solar"
+  },
+  {
+   "value": 28.5,
+   "what": "difference at United States: Gas vs Wind"
+  },
+  {
+   "value": 34.0,
+   "what": "difference at United States: Gas vs Oil"
+  },
+  {
+   "value": 4.6,
+   "what": "difference at United States: Hydro vs Solar"
+  },
+  {
+   "value": 0.3,
+   "what": "difference at United States: Hydro vs Wind"
+  },
+  {
+   "value": 5.8,
+   "what": "difference at United States: Hydro vs Oil"
+  },
+  {
+   "value": 4.3,
+   "what": "difference at United States: Solar vs Wind"
+  },
+  {
+   "value": 1.2,
+   "what": "difference at United States: Solar vs Oil"
+  },
+  {
+   "value": 5.5,
+   "what": "difference at United States: Wind vs Oil"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Kyrgyzstan vs Libya"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Kyrgyzstan vs Palestine"
+  },
+  {
+   "value": 0.1,
+   "what": "difference in total: Kyrgyzstan vs Syria"
+  },
+  {
+   "value": 0.8,
+   "what": "difference in total: Kyrgyzstan vs Peru"
+  },
+  {
+   "value": 21.1,
+   "what": "difference in total: Kyrgyzstan vs United States"
+  },
+  {
+   "value": 0.0,
+   "what": "difference in total: Libya vs Palestine"
+  },
+  {
+   "value": 0.1,
+   "what": "difference in total: Libya vs Syria"
+  },
+  {
+   "value": 0.8,
+   "what": "difference in total: Libya vs Peru"
+  },
+  {
+   "value": 21.1,
+   "what": "difference in total: Libya vs United States"
+  },
+  {
+   "value": 0.1,
+   "what": "difference in total: Palestine vs Syria"
+  },
+  {
+   "value": 0.8,
+   "what": "difference in total: Palestine vs Peru"
+  },
+  {
+   "value": 21.1,
+   "what": "difference in total: Palestine vs United States"
+  },
+  {
+   "value": 0.7,
+   "what": "difference in total: Syria vs Peru"
+  },
+  {
+   "value": 21.0,
+   "what": "difference in total: Syria vs United States"
+  },
+  {
+   "value": 20.3,
+   "what": "difference in total: Peru vs United States"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Kyrgyzstan",
+   "Libya",
+   "Palestine",
+   "Peru",
+   "Syria",
+   "United States"
+  ],
+  "series": [
+   "Coal",
+   "Gas",
+   "Hydro",
+   "Solar",
+   "Wind",
+   "Oil"
+  ]
+ }
+}

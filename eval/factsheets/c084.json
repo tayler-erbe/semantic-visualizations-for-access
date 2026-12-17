@@ -1,0 +1,531 @@
+{
+ "id": "c084",
+ "type": "area",
+ "complexity": "1",
+ "unit": "million tonnes",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Annual CO2 emissions, Slovenia, 1982-1987",
+ "x_label": "Year",
+ "y_label": "Annual CO2 emissions (million tonnes)",
+ "values": [
+  {
+   "x": "1982",
+   "series": "Slovenia",
+   "value": 13.4
+  },
+  {
+   "x": "1983",
+   "series": "Slovenia",
+   "value": 14.5
+  },
+  {
+   "x": "1984",
+   "series": "Slovenia",
+   "value": 15.4
+  },
+  {
+   "x": "1985",
+   "series": "Slovenia",
+   "value": 15.7
+  },
+  {
+   "x": "1986",
+   "series": "Slovenia",
+   "value": 16.3
+  },
+  {
+   "x": "1987",
+   "series": "Slovenia",
+   "value": 16.3
+  }
+ ],
+ "series": {
+  "Slovenia": {
+   "first": {
+    "at": "1982",
+    "value": 13.4
+   },
+   "last": {
+    "at": "1987",
+    "value": 16.3
+   },
+   "change": 2.9000000000000004,
+   "direction": "up",
+   "pct_change": 21.64179104477612,
+   "max": {
+    "at": "1986",
+    "value": 16.3
+   },
+   "min": {
+    "at": "1982",
+    "value": 13.4
+   },
+   "mean": 15.266666666666666,
+   "largest_step": {
+    "from": "1982",
+    "to": "1983",
+    "change": 1.0999999999999996
+   },
+   "steps": [
+    {
+     "from": "1982",
+     "to": "1983",
+     "change": 1.0999999999999996,
+     "direction": "up"
+    },
+    {
+     "from": "1983",
+     "to": "1984",
+     "change": 0.9000000000000004,
+     "direction": "up"
+    },
+    {
+     "from": "1984",
+     "to": "1985",
+     "change": 0.29999999999999893,
+     "direction": "up"
+    },
+    {
+     "from": "1985",
+     "to": "1986",
+     "change": 0.6000000000000014,
+     "direction": "up"
+    },
+    {
+     "from": "1986",
+     "to": "1987",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1982": {
+   "max": {
+    "series": "Slovenia",
+    "value": 13.4
+   },
+   "min": {
+    "series": "Slovenia",
+    "value": 13.4
+   }
+  },
+  "1983": {
+   "max": {
+    "series": "Slovenia",
+    "value": 14.5
+   },
+   "min": {
+    "series": "Slovenia",
+    "value": 14.5
+   }
+  },
+  "1984": {
+   "max": {
+    "series": "Slovenia",
+    "value": 15.4
+   },
+   "min": {
+    "series": "Slovenia",
+    "value": 15.4
+   }
+  },
+  "1985": {
+   "max": {
+    "series": "Slovenia",
+    "value": 15.7
+   },
+   "min": {
+    "series": "Slovenia",
+    "value": 15.7
+   }
+  },
+  "1986": {
+   "max": {
+    "series": "Slovenia",
+    "value": 16.3
+   },
+   "min": {
+    "series": "Slovenia",
+    "value": 16.3
+   }
+  },
+  "1987": {
+   "max": {
+    "series": "Slovenia",
+    "value": 16.3
+   },
+   "min": {
+    "series": "Slovenia",
+    "value": 16.3
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1987",
+   "series": "Slovenia",
+   "value": 16.3
+  },
+  "min": {
+   "x": "1982",
+   "series": "Slovenia",
+   "value": 13.4
+  }
+ },
+ "numbers": [
+  {
+   "value": 13.4,
+   "what": "value Slovenia at 1982"
+  },
+  {
+   "value": 14.5,
+   "what": "value Slovenia at 1983"
+  },
+  {
+   "value": 15.4,
+   "what": "value Slovenia at 1984"
+  },
+  {
+   "value": 15.7,
+   "what": "value Slovenia at 1985"
+  },
+  {
+   "value": 16.3,
+   "what": "value Slovenia at 1986"
+  },
+  {
+   "value": 16.3,
+   "what": "value Slovenia at 1987"
+  },
+  {
+   "value": 2.9,
+   "what": "change Slovenia 1982 to 1987"
+  },
+  {
+   "value": 15.266667,
+   "what": "mean Slovenia"
+  },
+  {
+   "value": 21.641791,
+   "what": "percent change Slovenia"
+  },
+  {
+   "value": 1.1,
+   "what": "change Slovenia 1982 to 1983"
+  },
+  {
+   "value": 8.208955,
+   "what": "percent change Slovenia 1982 to 1983"
+  },
+  {
+   "value": 2.0,
+   "what": "change Slovenia 1982 to 1984"
+  },
+  {
+   "value": 14.925373,
+   "what": "percent change Slovenia 1982 to 1984"
+  },
+  {
+   "value": 2.3,
+   "what": "change Slovenia 1982 to 1985"
+  },
+  {
+   "value": 17.164179,
+   "what": "percent change Slovenia 1982 to 1985"
+  },
+  {
+   "value": 2.9,
+   "what": "change Slovenia 1982 to 1986"
+  },
+  {
+   "value": 21.641791,
+   "what": "percent change Slovenia 1982 to 1986"
+  },
+  {
+   "value": 2.9,
+   "what": "change Slovenia 1982 to 1987"
+  },
+  {
+   "value": 21.641791,
+   "what": "percent change Slovenia 1982 to 1987"
+  },
+  {
+   "value": 0.9,
+   "what": "change Slovenia 1983 to 1984"
+  },
+  {
+   "value": 6.206897,
+   "what": "percent change Slovenia 1983 to 1984"
+  },
+  {
+   "value": 1.2,
+   "what": "change Slovenia 1983 to 1985"
+  },
+  {
+   "value": 8.275862,
+   "what": "percent change Slovenia 1983 to 1985"
+  },
+  {
+   "value": 1.8,
+   "what": "change Slovenia 1983 to 1986"
+  },
+  {
+   "value": 12.413793,
+   "what": "percent change Slovenia 1983 to 1986"
+  },
+  {
+   "value": 1.8,
+   "what": "change Slovenia 1983 to 1987"
+  },
+  {
+   "value": 12.413793,
+   "what": "percent change Slovenia 1983 to 1987"
+  },
+  {
+   "value": 0.3,
+   "what": "change Slovenia 1984 to 1985"
+  },
+  {
+   "value": 1.948052,
+   "what": "percent change Slovenia 1984 to 1985"
+  },
+  {
+   "value": 0.9,
+   "what": "change Slovenia 1984 to 1986"
+  },
+  {
+   "value": 5.844156,
+   "what": "percent change Slovenia 1984 to 1986"
+  },
+  {
+   "value": 0.9,
+   "what": "change Slovenia 1984 to 1987"
+  },
+  {
+   "value": 5.844156,
+   "what": "percent change Slovenia 1984 to 1987"
+  },
+  {
+   "value": 0.6,
+   "what": "change Slovenia 1985 to 1986"
+  },
+  {
+   "value": 3.821656,
+   "what": "percent change Slovenia 1985 to 1986"
+  },
+  {
+   "value": 0.6,
+   "what": "change Slovenia 1985 to 1987"
+  },
+  {
+   "value": 3.821656,
+   "what": "percent change Slovenia 1985 to 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "change Slovenia 1986 to 1987"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Slovenia 1986 to 1987"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Slovenia: 1982 vs 1983"
+  },
+  {
+   "value": 0.924138,
+   "what": "ratio Slovenia: 1982 / 1983"
+  },
+  {
+   "value": 1.08209,
+   "what": "ratio Slovenia: 1983 / 1982"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Slovenia: 1982 vs 1984"
+  },
+  {
+   "value": 0.87013,
+   "what": "ratio Slovenia: 1982 / 1984"
+  },
+  {
+   "value": 1.149254,
+   "what": "ratio Slovenia: 1984 / 1982"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Slovenia: 1982 vs 1985"
+  },
+  {
+   "value": 0.853503,
+   "what": "ratio Slovenia: 1982 / 1985"
+  },
+  {
+   "value": 1.171642,
+   "what": "ratio Slovenia: 1985 / 1982"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Slovenia: 1982 vs 1986"
+  },
+  {
+   "value": 0.822086,
+   "what": "ratio Slovenia: 1982 / 1986"
+  },
+  {
+   "value": 1.216418,
+   "what": "ratio Slovenia: 1986 / 1982"
+  },
+  {
+   "value": 2.9,
+   "what": "difference Slovenia: 1982 vs 1987"
+  },
+  {
+   "value": 0.822086,
+   "what": "ratio Slovenia: 1982 / 1987"
+  },
+  {
+   "value": 1.216418,
+   "what": "ratio Slovenia: 1987 / 1982"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Slovenia: 1983 vs 1984"
+  },
+  {
+   "value": 0.941558,
+   "what": "ratio Slovenia: 1983 / 1984"
+  },
+  {
+   "value": 1.062069,
+   "what": "ratio Slovenia: 1984 / 1983"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Slovenia: 1983 vs 1985"
+  },
+  {
+   "value": 0.923567,
+   "what": "ratio Slovenia: 1983 / 1985"
+  },
+  {
+   "value": 1.082759,
+   "what": "ratio Slovenia: 1985 / 1983"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Slovenia: 1983 vs 1986"
+  },
+  {
+   "value": 0.889571,
+   "what": "ratio Slovenia: 1983 / 1986"
+  },
+  {
+   "value": 1.124138,
+   "what": "ratio Slovenia: 1986 / 1983"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Slovenia: 1983 vs 1987"
+  },
+  {
+   "value": 0.889571,
+   "what": "ratio Slovenia: 1983 / 1987"
+  },
+  {
+   "value": 1.124138,
+   "what": "ratio Slovenia: 1987 / 1983"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Slovenia: 1984 vs 1985"
+  },
+  {
+   "value": 0.980892,
+   "what": "ratio Slovenia: 1984 / 1985"
+  },
+  {
+   "value": 1.019481,
+   "what": "ratio Slovenia: 1985 / 1984"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Slovenia: 1984 vs 1986"
+  },
+  {
+   "value": 0.944785,
+   "what": "ratio Slovenia: 1984 / 1986"
+  },
+  {
+   "value": 1.058442,
+   "what": "ratio Slovenia: 1986 / 1984"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Slovenia: 1984 vs 1987"
+  },
+  {
+   "value": 0.944785,
+   "what": "ratio Slovenia: 1984 / 1987"
+  },
+  {
+   "value": 1.058442,
+   "what": "ratio Slovenia: 1987 / 1984"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Slovenia: 1985 vs 1986"
+  },
+  {
+   "value": 0.96319,
+   "what": "ratio Slovenia: 1985 / 1986"
+  },
+  {
+   "value": 1.038217,
+   "what": "ratio Slovenia: 1986 / 1985"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Slovenia: 1985 vs 1987"
+  },
+  {
+   "value": 0.96319,
+   "what": "ratio Slovenia: 1985 / 1987"
+  },
+  {
+   "value": 1.038217,
+   "what": "ratio Slovenia: 1987 / 1985"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Slovenia: 1986 vs 1987"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Slovenia: 1986 / 1987"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Slovenia: 1987 / 1986"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1982",
+   "1983",
+   "1984",
+   "1985",
+   "1986",
+   "1987"
+  ],
+  "series": [
+   "Slovenia"
+  ]
+ }
+}

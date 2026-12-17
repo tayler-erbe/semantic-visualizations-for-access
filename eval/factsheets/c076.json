@@ -1,0 +1,8331 @@
+{
+ "id": "c076",
+ "type": "line",
+ "complexity": "5+",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "Share of people with electricity, 5 countries, 1990-2012",
+ "x_label": "Year",
+ "y_label": "Share of people with electricity (%)",
+ "values": [
+  {
+   "x": "1990",
+   "series": "Brazil",
+   "value": 87.5
+  },
+  {
+   "x": "1992",
+   "series": "Brazil",
+   "value": 88.8
+  },
+  {
+   "x": "1994",
+   "series": "Brazil",
+   "value": 91.9
+  },
+  {
+   "x": "1996",
+   "series": "Brazil",
+   "value": 92.9
+  },
+  {
+   "x": "1998",
+   "series": "Brazil",
+   "value": 94.2
+  },
+  {
+   "x": "2000",
+   "series": "Brazil",
+   "value": 94.4
+  },
+  {
+   "x": "2002",
+   "series": "Brazil",
+   "value": 96.7
+  },
+  {
+   "x": "2004",
+   "series": "Brazil",
+   "value": 96.8
+  },
+  {
+   "x": "2006",
+   "series": "Brazil",
+   "value": 97.6
+  },
+  {
+   "x": "2008",
+   "series": "Brazil",
+   "value": 98.5
+  },
+  {
+   "x": "2010",
+   "series": "Brazil",
+   "value": 98.6
+  },
+  {
+   "x": "2012",
+   "series": "Brazil",
+   "value": 99.5
+  },
+  {
+   "x": "1990",
+   "series": "Brunei",
+   "value": 100.0
+  },
+  {
+   "x": "1992",
+   "series": "Brunei",
+   "value": 100.0
+  },
+  {
+   "x": "1994",
+   "series": "Brunei",
+   "value": 100.0
+  },
+  {
+   "x": "1996",
+   "series": "Brunei",
+   "value": 100.0
+  },
+  {
+   "x": "1998",
+   "series": "Brunei",
+   "value": 100.0
+  },
+  {
+   "x": "2000",
+   "series": "Brunei",
+   "value": 100.0
+  },
+  {
+   "x": "2002",
+   "series": "Brunei",
+   "value": 100.0
+  },
+  {
+   "x": "2004",
+   "series": "Brunei",
+   "value": 100.0
+  },
+  {
+   "x": "2006",
+   "series": "Brunei",
+   "value": 100.0
+  },
+  {
+   "x": "2008",
+   "series": "Brunei",
+   "value": 100.0
+  },
+  {
+   "x": "2010",
+   "series": "Brunei",
+   "value": 100.0
+  },
+  {
+   "x": "2012",
+   "series": "Brunei",
+   "value": 100.0
+  },
+  {
+   "x": "1990",
+   "series": "French Polynesia",
+   "value": 100.0
+  },
+  {
+   "x": "1992",
+   "series": "French Polynesia",
+   "value": 100.0
+  },
+  {
+   "x": "1994",
+   "series": "French Polynesia",
+   "value": 100.0
+  },
+  {
+   "x": "1996",
+   "series": "French Polynesia",
+   "value": 100.0
+  },
+  {
+   "x": "1998",
+   "series": "French Polynesia",
+   "value": 100.0
+  },
+  {
+   "x": "2000",
+   "series": "French Polynesia",
+   "value": 100.0
+  },
+  {
+   "x": "2002",
+   "series": "French Polynesia",
+   "value": 100.0
+  },
+  {
+   "x": "2004",
+   "series": "French Polynesia",
+   "value": 100.0
+  },
+  {
+   "x": "2006",
+   "series": "French Polynesia",
+   "value": 100.0
+  },
+  {
+   "x": "2008",
+   "series": "French Polynesia",
+   "value": 100.0
+  },
+  {
+   "x": "2010",
+   "series": "French Polynesia",
+   "value": 100.0
+  },
+  {
+   "x": "2012",
+   "series": "French Polynesia",
+   "value": 100.0
+  },
+  {
+   "x": "1990",
+   "series": "Moldova",
+   "value": 100.0
+  },
+  {
+   "x": "1992",
+   "series": "Moldova",
+   "value": 100.0
+  },
+  {
+   "x": "1994",
+   "series": "Moldova",
+   "value": 100.0
+  },
+  {
+   "x": "1996",
+   "series": "Moldova",
+   "value": 100.0
+  },
+  {
+   "x": "1998",
+   "series": "Moldova",
+   "value": 100.0
+  },
+  {
+   "x": "2000",
+   "series": "Moldova",
+   "value": 98.7
+  },
+  {
+   "x": "2002",
+   "series": "Moldova",
+   "value": 99.0
+  },
+  {
+   "x": "2004",
+   "series": "Moldova",
+   "value": 99.1
+  },
+  {
+   "x": "2006",
+   "series": "Moldova",
+   "value": 98.9
+  },
+  {
+   "x": "2008",
+   "series": "Moldova",
+   "value": 99.1
+  },
+  {
+   "x": "2010",
+   "series": "Moldova",
+   "value": 99.3
+  },
+  {
+   "x": "2012",
+   "series": "Moldova",
+   "value": 99.5
+  },
+  {
+   "x": "1990",
+   "series": "Monaco",
+   "value": 100.0
+  },
+  {
+   "x": "1992",
+   "series": "Monaco",
+   "value": 100.0
+  },
+  {
+   "x": "1994",
+   "series": "Monaco",
+   "value": 100.0
+  },
+  {
+   "x": "1996",
+   "series": "Monaco",
+   "value": 100.0
+  },
+  {
+   "x": "1998",
+   "series": "Monaco",
+   "value": 100.0
+  },
+  {
+   "x": "2000",
+   "series": "Monaco",
+   "value": 100.0
+  },
+  {
+   "x": "2002",
+   "series": "Monaco",
+   "value": 100.0
+  },
+  {
+   "x": "2004",
+   "series": "Monaco",
+   "value": 100.0
+  },
+  {
+   "x": "2006",
+   "series": "Monaco",
+   "value": 100.0
+  },
+  {
+   "x": "2008",
+   "series": "Monaco",
+   "value": 100.0
+  },
+  {
+   "x": "2010",
+   "series": "Monaco",
+   "value": 100.0
+  },
+  {
+   "x": "2012",
+   "series": "Monaco",
+   "value": 100.0
+  }
+ ],
+ "series": {
+  "Brazil": {
+   "first": {
+    "at": "1990",
+    "value": 87.5
+   },
+   "last": {
+    "at": "2012",
+    "value": 99.5
+   },
+   "change": 12.0,
+   "direction": "up",
+   "pct_change": 13.714285714285715,
+   "max": {
+    "at": "2012",
+    "value": 99.5
+   },
+   "min": {
+    "at": "1990",
+    "value": 87.5
+   },
+   "mean": 94.78333333333335,
+   "largest_step": {
+    "from": "1992",
+    "to": "1994",
+    "change": 3.1000000000000085
+   },
+   "steps": [
+    {
+     "from": "1990",
+     "to": "1992",
+     "change": 1.2999999999999972,
+     "direction": "up"
+    },
+    {
+     "from": "1992",
+     "to": "1994",
+     "change": 3.1000000000000085,
+     "direction": "up"
+    },
+    {
+     "from": "1994",
+     "to": "1996",
+     "change": 1.0,
+     "direction": "up"
+    },
+    {
+     "from": "1996",
+     "to": "1998",
+     "change": 1.2999999999999972,
+     "direction": "up"
+    },
+    {
+     "from": "1998",
+     "to": "2000",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    },
+    {
+     "from": "2000",
+     "to": "2002",
+     "change": 2.299999999999997,
+     "direction": "up"
+    },
+    {
+     "from": "2002",
+     "to": "2004",
+     "change": 0.09999999999999432,
+     "direction": "up"
+    },
+    {
+     "from": "2004",
+     "to": "2006",
+     "change": 0.7999999999999972,
+     "direction": "up"
+    },
+    {
+     "from": "2006",
+     "to": "2008",
+     "change": 0.9000000000000057,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2010",
+     "change": 0.09999999999999432,
+     "direction": "up"
+    },
+    {
+     "from": "2010",
+     "to": "2012",
+     "change": 0.9000000000000057,
+     "direction": "up"
+    }
+   ]
+  },
+  "Brunei": {
+   "first": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2012",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "min": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "mean": 100.0,
+   "largest_step": {
+    "from": "1990",
+    "to": "1992",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "1990",
+     "to": "1992",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1992",
+     "to": "1994",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1994",
+     "to": "1996",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1996",
+     "to": "1998",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1998",
+     "to": "2000",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2000",
+     "to": "2002",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2002",
+     "to": "2004",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2004",
+     "to": "2006",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2006",
+     "to": "2008",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2008",
+     "to": "2010",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2010",
+     "to": "2012",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "French Polynesia": {
+   "first": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2012",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "min": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "mean": 100.0,
+   "largest_step": {
+    "from": "1990",
+    "to": "1992",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "1990",
+     "to": "1992",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1992",
+     "to": "1994",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1994",
+     "to": "1996",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1996",
+     "to": "1998",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1998",
+     "to": "2000",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2000",
+     "to": "2002",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2002",
+     "to": "2004",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2004",
+     "to": "2006",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2006",
+     "to": "2008",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2008",
+     "to": "2010",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2010",
+     "to": "2012",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  },
+  "Moldova": {
+   "first": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2012",
+    "value": 99.5
+   },
+   "change": -0.5,
+   "direction": "down",
+   "pct_change": -0.5,
+   "max": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "min": {
+    "at": "2000",
+    "value": 98.7
+   },
+   "mean": 99.46666666666665,
+   "largest_step": {
+    "from": "1998",
+    "to": "2000",
+    "change": -1.2999999999999972
+   },
+   "steps": [
+    {
+     "from": "1990",
+     "to": "1992",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1992",
+     "to": "1994",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1994",
+     "to": "1996",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1996",
+     "to": "1998",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1998",
+     "to": "2000",
+     "change": -1.2999999999999972,
+     "direction": "down"
+    },
+    {
+     "from": "2000",
+     "to": "2002",
+     "change": 0.29999999999999716,
+     "direction": "up"
+    },
+    {
+     "from": "2002",
+     "to": "2004",
+     "change": 0.09999999999999432,
+     "direction": "up"
+    },
+    {
+     "from": "2004",
+     "to": "2006",
+     "change": -0.19999999999998863,
+     "direction": "down"
+    },
+    {
+     "from": "2006",
+     "to": "2008",
+     "change": 0.19999999999998863,
+     "direction": "up"
+    },
+    {
+     "from": "2008",
+     "to": "2010",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    },
+    {
+     "from": "2010",
+     "to": "2012",
+     "change": 0.20000000000000284,
+     "direction": "up"
+    }
+   ]
+  },
+  "Monaco": {
+   "first": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "last": {
+    "at": "2012",
+    "value": 100.0
+   },
+   "change": 0.0,
+   "direction": "flat",
+   "pct_change": 0.0,
+   "max": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "min": {
+    "at": "1990",
+    "value": 100.0
+   },
+   "mean": 100.0,
+   "largest_step": {
+    "from": "1990",
+    "to": "1992",
+    "change": 0.0
+   },
+   "steps": [
+    {
+     "from": "1990",
+     "to": "1992",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1992",
+     "to": "1994",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1994",
+     "to": "1996",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1996",
+     "to": "1998",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "1998",
+     "to": "2000",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2000",
+     "to": "2002",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2002",
+     "to": "2004",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2004",
+     "to": "2006",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2006",
+     "to": "2008",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2008",
+     "to": "2010",
+     "change": 0.0,
+     "direction": "flat"
+    },
+    {
+     "from": "2010",
+     "to": "2012",
+     "change": 0.0,
+     "direction": "flat"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1990": {
+   "max": {
+    "series": "Brunei",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Brazil",
+    "value": 87.5
+   }
+  },
+  "1992": {
+   "max": {
+    "series": "Brunei",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Brazil",
+    "value": 88.8
+   }
+  },
+  "1994": {
+   "max": {
+    "series": "Brunei",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Brazil",
+    "value": 91.9
+   }
+  },
+  "1996": {
+   "max": {
+    "series": "Brunei",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Brazil",
+    "value": 92.9
+   }
+  },
+  "1998": {
+   "max": {
+    "series": "Brunei",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Brazil",
+    "value": 94.2
+   }
+  },
+  "2000": {
+   "max": {
+    "series": "Brunei",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Brazil",
+    "value": 94.4
+   }
+  },
+  "2002": {
+   "max": {
+    "series": "Brunei",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Brazil",
+    "value": 96.7
+   }
+  },
+  "2004": {
+   "max": {
+    "series": "Brunei",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Brazil",
+    "value": 96.8
+   }
+  },
+  "2006": {
+   "max": {
+    "series": "Brunei",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Brazil",
+    "value": 97.6
+   }
+  },
+  "2008": {
+   "max": {
+    "series": "Brunei",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Brazil",
+    "value": 98.5
+   }
+  },
+  "2010": {
+   "max": {
+    "series": "Brunei",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Brazil",
+    "value": 98.6
+   }
+  },
+  "2012": {
+   "max": {
+    "series": "Brunei",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Brazil",
+    "value": 99.5
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "2012",
+   "series": "Monaco",
+   "value": 100.0
+  },
+  "min": {
+   "x": "1990",
+   "series": "Brazil",
+   "value": 87.5
+  }
+ },
+ "numbers": [
+  {
+   "value": 87.5,
+   "what": "value Brazil at 1990"
+  },
+  {
+   "value": 88.8,
+   "what": "value Brazil at 1992"
+  },
+  {
+   "value": 91.9,
+   "what": "value Brazil at 1994"
+  },
+  {
+   "value": 92.9,
+   "what": "value Brazil at 1996"
+  },
+  {
+   "value": 94.2,
+   "what": "value Brazil at 1998"
+  },
+  {
+   "value": 94.4,
+   "what": "value Brazil at 2000"
+  },
+  {
+   "value": 96.7,
+   "what": "value Brazil at 2002"
+  },
+  {
+   "value": 96.8,
+   "what": "value Brazil at 2004"
+  },
+  {
+   "value": 97.6,
+   "what": "value Brazil at 2006"
+  },
+  {
+   "value": 98.5,
+   "what": "value Brazil at 2008"
+  },
+  {
+   "value": 98.6,
+   "what": "value Brazil at 2010"
+  },
+  {
+   "value": 99.5,
+   "what": "value Brazil at 2012"
+  },
+  {
+   "value": 100.0,
+   "what": "value Brunei at 1990"
+  },
+  {
+   "value": 100.0,
+   "what": "value Brunei at 1992"
+  },
+  {
+   "value": 100.0,
+   "what": "value Brunei at 1994"
+  },
+  {
+   "value": 100.0,
+   "what": "value Brunei at 1996"
+  },
+  {
+   "value": 100.0,
+   "what": "value Brunei at 1998"
+  },
+  {
+   "value": 100.0,
+   "what": "value Brunei at 2000"
+  },
+  {
+   "value": 100.0,
+   "what": "value Brunei at 2002"
+  },
+  {
+   "value": 100.0,
+   "what": "value Brunei at 2004"
+  },
+  {
+   "value": 100.0,
+   "what": "value Brunei at 2006"
+  },
+  {
+   "value": 100.0,
+   "what": "value Brunei at 2008"
+  },
+  {
+   "value": 100.0,
+   "what": "value Brunei at 2010"
+  },
+  {
+   "value": 100.0,
+   "what": "value Brunei at 2012"
+  },
+  {
+   "value": 100.0,
+   "what": "value French Polynesia at 1990"
+  },
+  {
+   "value": 100.0,
+   "what": "value French Polynesia at 1992"
+  },
+  {
+   "value": 100.0,
+   "what": "value French Polynesia at 1994"
+  },
+  {
+   "value": 100.0,
+   "what": "value French Polynesia at 1996"
+  },
+  {
+   "value": 100.0,
+   "what": "value French Polynesia at 1998"
+  },
+  {
+   "value": 100.0,
+   "what": "value French Polynesia at 2000"
+  },
+  {
+   "value": 100.0,
+   "what": "value French Polynesia at 2002"
+  },
+  {
+   "value": 100.0,
+   "what": "value French Polynesia at 2004"
+  },
+  {
+   "value": 100.0,
+   "what": "value French Polynesia at 2006"
+  },
+  {
+   "value": 100.0,
+   "what": "value French Polynesia at 2008"
+  },
+  {
+   "value": 100.0,
+   "what": "value French Polynesia at 2010"
+  },
+  {
+   "value": 100.0,
+   "what": "value French Polynesia at 2012"
+  },
+  {
+   "value": 100.0,
+   "what": "value Moldova at 1990"
+  },
+  {
+   "value": 100.0,
+   "what": "value Moldova at 1992"
+  },
+  {
+   "value": 100.0,
+   "what": "value Moldova at 1994"
+  },
+  {
+   "value": 100.0,
+   "what": "value Moldova at 1996"
+  },
+  {
+   "value": 100.0,
+   "what": "value Moldova at 1998"
+  },
+  {
+   "value": 98.7,
+   "what": "value Moldova at 2000"
+  },
+  {
+   "value": 99.0,
+   "what": "value Moldova at 2002"
+  },
+  {
+   "value": 99.1,
+   "what": "value Moldova at 2004"
+  },
+  {
+   "value": 98.9,
+   "what": "value Moldova at 2006"
+  },
+  {
+   "value": 99.1,
+   "what": "value Moldova at 2008"
+  },
+  {
+   "value": 99.3,
+   "what": "value Moldova at 2010"
+  },
+  {
+   "value": 99.5,
+   "what": "value Moldova at 2012"
+  },
+  {
+   "value": 100.0,
+   "what": "value Monaco at 1990"
+  },
+  {
+   "value": 100.0,
+   "what": "value Monaco at 1992"
+  },
+  {
+   "value": 100.0,
+   "what": "value Monaco at 1994"
+  },
+  {
+   "value": 100.0,
+   "what": "value Monaco at 1996"
+  },
+  {
+   "value": 100.0,
+   "what": "value Monaco at 1998"
+  },
+  {
+   "value": 100.0,
+   "what": "value Monaco at 2000"
+  },
+  {
+   "value": 100.0,
+   "what": "value Monaco at 2002"
+  },
+  {
+   "value": 100.0,
+   "what": "value Monaco at 2004"
+  },
+  {
+   "value": 100.0,
+   "what": "value Monaco at 2006"
+  },
+  {
+   "value": 100.0,
+   "what": "value Monaco at 2008"
+  },
+  {
+   "value": 100.0,
+   "what": "value Monaco at 2010"
+  },
+  {
+   "value": 100.0,
+   "what": "value Monaco at 2012"
+  },
+  {
+   "value": 12.0,
+   "what": "change Brazil 1990 to 2012"
+  },
+  {
+   "value": 94.783333,
+   "what": "mean Brazil"
+  },
+  {
+   "value": 13.714286,
+   "what": "percent change Brazil"
+  },
+  {
+   "value": 1.3,
+   "what": "change Brazil 1990 to 1992"
+  },
+  {
+   "value": 1.485714,
+   "what": "percent change Brazil 1990 to 1992"
+  },
+  {
+   "value": 4.4,
+   "what": "change Brazil 1990 to 1994"
+  },
+  {
+   "value": 5.028571,
+   "what": "percent change Brazil 1990 to 1994"
+  },
+  {
+   "value": 5.4,
+   "what": "change Brazil 1990 to 1996"
+  },
+  {
+   "value": 6.171429,
+   "what": "percent change Brazil 1990 to 1996"
+  },
+  {
+   "value": 6.7,
+   "what": "change Brazil 1990 to 1998"
+  },
+  {
+   "value": 7.657143,
+   "what": "percent change Brazil 1990 to 1998"
+  },
+  {
+   "value": 6.9,
+   "what": "change Brazil 1990 to 2000"
+  },
+  {
+   "value": 7.885714,
+   "what": "percent change Brazil 1990 to 2000"
+  },
+  {
+   "value": 9.2,
+   "what": "change Brazil 1990 to 2002"
+  },
+  {
+   "value": 10.514286,
+   "what": "percent change Brazil 1990 to 2002"
+  },
+  {
+   "value": 9.3,
+   "what": "change Brazil 1990 to 2004"
+  },
+  {
+   "value": 10.628571,
+   "what": "percent change Brazil 1990 to 2004"
+  },
+  {
+   "value": 10.1,
+   "what": "change Brazil 1990 to 2006"
+  },
+  {
+   "value": 11.542857,
+   "what": "percent change Brazil 1990 to 2006"
+  },
+  {
+   "value": 11.0,
+   "what": "change Brazil 1990 to 2008"
+  },
+  {
+   "value": 12.571429,
+   "what": "percent change Brazil 1990 to 2008"
+  },
+  {
+   "value": 11.1,
+   "what": "change Brazil 1990 to 2010"
+  },
+  {
+   "value": 12.685714,
+   "what": "percent change Brazil 1990 to 2010"
+  },
+  {
+   "value": 12.0,
+   "what": "change Brazil 1990 to 2012"
+  },
+  {
+   "value": 13.714286,
+   "what": "percent change Brazil 1990 to 2012"
+  },
+  {
+   "value": 3.1,
+   "what": "change Brazil 1992 to 1994"
+  },
+  {
+   "value": 3.490991,
+   "what": "percent change Brazil 1992 to 1994"
+  },
+  {
+   "value": 4.1,
+   "what": "change Brazil 1992 to 1996"
+  },
+  {
+   "value": 4.617117,
+   "what": "percent change Brazil 1992 to 1996"
+  },
+  {
+   "value": 5.4,
+   "what": "change Brazil 1992 to 1998"
+  },
+  {
+   "value": 6.081081,
+   "what": "percent change Brazil 1992 to 1998"
+  },
+  {
+   "value": 5.6,
+   "what": "change Brazil 1992 to 2000"
+  },
+  {
+   "value": 6.306306,
+   "what": "percent change Brazil 1992 to 2000"
+  },
+  {
+   "value": 7.9,
+   "what": "change Brazil 1992 to 2002"
+  },
+  {
+   "value": 8.896396,
+   "what": "percent change Brazil 1992 to 2002"
+  },
+  {
+   "value": 8.0,
+   "what": "change Brazil 1992 to 2004"
+  },
+  {
+   "value": 9.009009,
+   "what": "percent change Brazil 1992 to 2004"
+  },
+  {
+   "value": 8.8,
+   "what": "change Brazil 1992 to 2006"
+  },
+  {
+   "value": 9.90991,
+   "what": "percent change Brazil 1992 to 2006"
+  },
+  {
+   "value": 9.7,
+   "what": "change Brazil 1992 to 2008"
+  },
+  {
+   "value": 10.923423,
+   "what": "percent change Brazil 1992 to 2008"
+  },
+  {
+   "value": 9.8,
+   "what": "change Brazil 1992 to 2010"
+  },
+  {
+   "value": 11.036036,
+   "what": "percent change Brazil 1992 to 2010"
+  },
+  {
+   "value": 10.7,
+   "what": "change Brazil 1992 to 2012"
+  },
+  {
+   "value": 12.04955,
+   "what": "percent change Brazil 1992 to 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "change Brazil 1994 to 1996"
+  },
+  {
+   "value": 1.088139,
+   "what": "percent change Brazil 1994 to 1996"
+  },
+  {
+   "value": 2.3,
+   "what": "change Brazil 1994 to 1998"
+  },
+  {
+   "value": 2.50272,
+   "what": "percent change Brazil 1994 to 1998"
+  },
+  {
+   "value": 2.5,
+   "what": "change Brazil 1994 to 2000"
+  },
+  {
+   "value": 2.720348,
+   "what": "percent change Brazil 1994 to 2000"
+  },
+  {
+   "value": 4.8,
+   "what": "change Brazil 1994 to 2002"
+  },
+  {
+   "value": 5.223069,
+   "what": "percent change Brazil 1994 to 2002"
+  },
+  {
+   "value": 4.9,
+   "what": "change Brazil 1994 to 2004"
+  },
+  {
+   "value": 5.331882,
+   "what": "percent change Brazil 1994 to 2004"
+  },
+  {
+   "value": 5.7,
+   "what": "change Brazil 1994 to 2006"
+  },
+  {
+   "value": 6.202394,
+   "what": "percent change Brazil 1994 to 2006"
+  },
+  {
+   "value": 6.6,
+   "what": "change Brazil 1994 to 2008"
+  },
+  {
+   "value": 7.181719,
+   "what": "percent change Brazil 1994 to 2008"
+  },
+  {
+   "value": 6.7,
+   "what": "change Brazil 1994 to 2010"
+  },
+  {
+   "value": 7.290533,
+   "what": "percent change Brazil 1994 to 2010"
+  },
+  {
+   "value": 7.6,
+   "what": "change Brazil 1994 to 2012"
+  },
+  {
+   "value": 8.269859,
+   "what": "percent change Brazil 1994 to 2012"
+  },
+  {
+   "value": 1.3,
+   "what": "change Brazil 1996 to 1998"
+  },
+  {
+   "value": 1.399354,
+   "what": "percent change Brazil 1996 to 1998"
+  },
+  {
+   "value": 1.5,
+   "what": "change Brazil 1996 to 2000"
+  },
+  {
+   "value": 1.614639,
+   "what": "percent change Brazil 1996 to 2000"
+  },
+  {
+   "value": 3.8,
+   "what": "change Brazil 1996 to 2002"
+  },
+  {
+   "value": 4.09042,
+   "what": "percent change Brazil 1996 to 2002"
+  },
+  {
+   "value": 3.9,
+   "what": "change Brazil 1996 to 2004"
+  },
+  {
+   "value": 4.198062,
+   "what": "percent change Brazil 1996 to 2004"
+  },
+  {
+   "value": 4.7,
+   "what": "change Brazil 1996 to 2006"
+  },
+  {
+   "value": 5.059203,
+   "what": "percent change Brazil 1996 to 2006"
+  },
+  {
+   "value": 5.6,
+   "what": "change Brazil 1996 to 2008"
+  },
+  {
+   "value": 6.027987,
+   "what": "percent change Brazil 1996 to 2008"
+  },
+  {
+   "value": 5.7,
+   "what": "change Brazil 1996 to 2010"
+  },
+  {
+   "value": 6.13563,
+   "what": "percent change Brazil 1996 to 2010"
+  },
+  {
+   "value": 6.6,
+   "what": "change Brazil 1996 to 2012"
+  },
+  {
+   "value": 7.104413,
+   "what": "percent change Brazil 1996 to 2012"
+  },
+  {
+   "value": 0.2,
+   "what": "change Brazil 1998 to 2000"
+  },
+  {
+   "value": 0.212314,
+   "what": "percent change Brazil 1998 to 2000"
+  },
+  {
+   "value": 2.5,
+   "what": "change Brazil 1998 to 2002"
+  },
+  {
+   "value": 2.653928,
+   "what": "percent change Brazil 1998 to 2002"
+  },
+  {
+   "value": 2.6,
+   "what": "change Brazil 1998 to 2004"
+  },
+  {
+   "value": 2.760085,
+   "what": "percent change Brazil 1998 to 2004"
+  },
+  {
+   "value": 3.4,
+   "what": "change Brazil 1998 to 2006"
+  },
+  {
+   "value": 3.609342,
+   "what": "percent change Brazil 1998 to 2006"
+  },
+  {
+   "value": 4.3,
+   "what": "change Brazil 1998 to 2008"
+  },
+  {
+   "value": 4.564756,
+   "what": "percent change Brazil 1998 to 2008"
+  },
+  {
+   "value": 4.4,
+   "what": "change Brazil 1998 to 2010"
+  },
+  {
+   "value": 4.670913,
+   "what": "percent change Brazil 1998 to 2010"
+  },
+  {
+   "value": 5.3,
+   "what": "change Brazil 1998 to 2012"
+  },
+  {
+   "value": 5.626327,
+   "what": "percent change Brazil 1998 to 2012"
+  },
+  {
+   "value": 2.3,
+   "what": "change Brazil 2000 to 2002"
+  },
+  {
+   "value": 2.436441,
+   "what": "percent change Brazil 2000 to 2002"
+  },
+  {
+   "value": 2.4,
+   "what": "change Brazil 2000 to 2004"
+  },
+  {
+   "value": 2.542373,
+   "what": "percent change Brazil 2000 to 2004"
+  },
+  {
+   "value": 3.2,
+   "what": "change Brazil 2000 to 2006"
+  },
+  {
+   "value": 3.389831,
+   "what": "percent change Brazil 2000 to 2006"
+  },
+  {
+   "value": 4.1,
+   "what": "change Brazil 2000 to 2008"
+  },
+  {
+   "value": 4.34322,
+   "what": "percent change Brazil 2000 to 2008"
+  },
+  {
+   "value": 4.2,
+   "what": "change Brazil 2000 to 2010"
+  },
+  {
+   "value": 4.449153,
+   "what": "percent change Brazil 2000 to 2010"
+  },
+  {
+   "value": 5.1,
+   "what": "change Brazil 2000 to 2012"
+  },
+  {
+   "value": 5.402542,
+   "what": "percent change Brazil 2000 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change Brazil 2002 to 2004"
+  },
+  {
+   "value": 0.103413,
+   "what": "percent change Brazil 2002 to 2004"
+  },
+  {
+   "value": 0.9,
+   "what": "change Brazil 2002 to 2006"
+  },
+  {
+   "value": 0.930714,
+   "what": "percent change Brazil 2002 to 2006"
+  },
+  {
+   "value": 1.8,
+   "what": "change Brazil 2002 to 2008"
+  },
+  {
+   "value": 1.861427,
+   "what": "percent change Brazil 2002 to 2008"
+  },
+  {
+   "value": 1.9,
+   "what": "change Brazil 2002 to 2010"
+  },
+  {
+   "value": 1.96484,
+   "what": "percent change Brazil 2002 to 2010"
+  },
+  {
+   "value": 2.8,
+   "what": "change Brazil 2002 to 2012"
+  },
+  {
+   "value": 2.895553,
+   "what": "percent change Brazil 2002 to 2012"
+  },
+  {
+   "value": 0.8,
+   "what": "change Brazil 2004 to 2006"
+  },
+  {
+   "value": 0.826446,
+   "what": "percent change Brazil 2004 to 2006"
+  },
+  {
+   "value": 1.7,
+   "what": "change Brazil 2004 to 2008"
+  },
+  {
+   "value": 1.756198,
+   "what": "percent change Brazil 2004 to 2008"
+  },
+  {
+   "value": 1.8,
+   "what": "change Brazil 2004 to 2010"
+  },
+  {
+   "value": 1.859504,
+   "what": "percent change Brazil 2004 to 2010"
+  },
+  {
+   "value": 2.7,
+   "what": "change Brazil 2004 to 2012"
+  },
+  {
+   "value": 2.789256,
+   "what": "percent change Brazil 2004 to 2012"
+  },
+  {
+   "value": 0.9,
+   "what": "change Brazil 2006 to 2008"
+  },
+  {
+   "value": 0.922131,
+   "what": "percent change Brazil 2006 to 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "change Brazil 2006 to 2010"
+  },
+  {
+   "value": 1.02459,
+   "what": "percent change Brazil 2006 to 2010"
+  },
+  {
+   "value": 1.9,
+   "what": "change Brazil 2006 to 2012"
+  },
+  {
+   "value": 1.946721,
+   "what": "percent change Brazil 2006 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change Brazil 2008 to 2010"
+  },
+  {
+   "value": 0.101523,
+   "what": "percent change Brazil 2008 to 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "change Brazil 2008 to 2012"
+  },
+  {
+   "value": 1.015228,
+   "what": "percent change Brazil 2008 to 2012"
+  },
+  {
+   "value": 0.9,
+   "what": "change Brazil 2010 to 2012"
+  },
+  {
+   "value": 0.912779,
+   "what": "percent change Brazil 2010 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1990 to 2012"
+  },
+  {
+   "value": 100.0,
+   "what": "mean Brunei"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1990 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1990 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1990 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1990 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1990 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1990 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1990 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1990 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1990 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1990 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1990 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1990 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1990 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1990 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1990 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1990 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1990 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1990 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1990 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1990 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1990 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1990 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1992 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1992 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1992 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1992 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1992 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1992 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1992 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1992 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1992 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1992 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1992 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1992 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1992 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1992 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1992 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1992 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1992 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1992 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1992 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1992 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1994 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1994 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1994 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1994 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1994 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1994 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1994 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1994 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1994 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1994 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1994 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1994 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1994 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1994 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1994 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1994 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1994 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1994 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1996 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1996 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1996 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1996 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1996 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1996 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1996 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1996 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1996 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1996 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1996 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1996 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1996 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1996 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1996 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1996 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1998 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1998 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1998 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1998 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1998 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1998 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1998 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1998 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1998 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1998 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1998 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1998 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 1998 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 1998 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2000 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2000 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2000 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2000 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2000 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2000 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2000 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2000 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2000 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2000 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2000 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2000 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2002 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2002 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2002 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2002 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2002 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2002 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2002 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2002 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2002 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2002 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2004 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2004 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2004 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2004 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2004 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2004 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2004 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2004 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2006 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2006 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2006 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2006 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2006 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2006 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2008 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2008 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2008 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2008 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Brunei 2010 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Brunei 2010 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1990 to 2012"
+  },
+  {
+   "value": 100.0,
+   "what": "mean French Polynesia"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1990 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1990 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1990 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1990 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1990 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1990 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1990 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1990 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1990 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1990 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1990 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1990 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1990 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1990 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1990 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1990 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1990 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1990 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1990 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1990 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1990 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1990 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1992 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1992 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1992 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1992 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1992 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1992 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1992 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1992 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1992 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1992 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1992 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1992 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1992 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1992 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1992 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1992 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1992 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1992 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1992 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1992 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1994 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1994 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1994 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1994 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1994 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1994 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1994 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1994 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1994 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1994 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1994 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1994 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1994 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1994 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1994 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1994 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1994 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1994 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1996 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1996 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1996 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1996 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1996 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1996 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1996 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1996 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1996 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1996 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1996 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1996 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1996 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1996 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1996 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1996 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1998 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1998 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1998 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1998 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1998 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1998 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1998 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1998 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1998 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1998 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1998 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1998 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 1998 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 1998 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2000 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2000 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2000 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2000 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2000 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2000 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2000 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2000 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2000 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2000 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2000 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2000 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2002 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2002 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2002 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2002 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2002 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2002 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2002 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2002 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2002 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2002 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2004 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2004 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2004 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2004 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2004 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2004 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2004 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2004 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2006 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2006 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2006 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2006 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2006 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2006 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2008 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2008 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2008 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2008 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change French Polynesia 2010 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change French Polynesia 2010 to 2012"
+  },
+  {
+   "value": 0.5,
+   "what": "change Moldova 1990 to 2012"
+  },
+  {
+   "value": 99.466667,
+   "what": "mean Moldova"
+  },
+  {
+   "value": 0.5,
+   "what": "percent change Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "change Moldova 1990 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Moldova 1990 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "change Moldova 1990 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Moldova 1990 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "change Moldova 1990 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Moldova 1990 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Moldova 1990 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Moldova 1990 to 1998"
+  },
+  {
+   "value": 1.3,
+   "what": "change Moldova 1990 to 2000"
+  },
+  {
+   "value": 1.3,
+   "what": "percent change Moldova 1990 to 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "change Moldova 1990 to 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "percent change Moldova 1990 to 2002"
+  },
+  {
+   "value": 0.9,
+   "what": "change Moldova 1990 to 2004"
+  },
+  {
+   "value": 0.9,
+   "what": "percent change Moldova 1990 to 2004"
+  },
+  {
+   "value": 1.1,
+   "what": "change Moldova 1990 to 2006"
+  },
+  {
+   "value": 1.1,
+   "what": "percent change Moldova 1990 to 2006"
+  },
+  {
+   "value": 0.9,
+   "what": "change Moldova 1990 to 2008"
+  },
+  {
+   "value": 0.9,
+   "what": "percent change Moldova 1990 to 2008"
+  },
+  {
+   "value": 0.7,
+   "what": "change Moldova 1990 to 2010"
+  },
+  {
+   "value": 0.7,
+   "what": "percent change Moldova 1990 to 2010"
+  },
+  {
+   "value": 0.5,
+   "what": "change Moldova 1990 to 2012"
+  },
+  {
+   "value": 0.5,
+   "what": "percent change Moldova 1990 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Moldova 1992 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Moldova 1992 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "change Moldova 1992 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Moldova 1992 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Moldova 1992 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Moldova 1992 to 1998"
+  },
+  {
+   "value": 1.3,
+   "what": "change Moldova 1992 to 2000"
+  },
+  {
+   "value": 1.3,
+   "what": "percent change Moldova 1992 to 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "change Moldova 1992 to 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "percent change Moldova 1992 to 2002"
+  },
+  {
+   "value": 0.9,
+   "what": "change Moldova 1992 to 2004"
+  },
+  {
+   "value": 0.9,
+   "what": "percent change Moldova 1992 to 2004"
+  },
+  {
+   "value": 1.1,
+   "what": "change Moldova 1992 to 2006"
+  },
+  {
+   "value": 1.1,
+   "what": "percent change Moldova 1992 to 2006"
+  },
+  {
+   "value": 0.9,
+   "what": "change Moldova 1992 to 2008"
+  },
+  {
+   "value": 0.9,
+   "what": "percent change Moldova 1992 to 2008"
+  },
+  {
+   "value": 0.7,
+   "what": "change Moldova 1992 to 2010"
+  },
+  {
+   "value": 0.7,
+   "what": "percent change Moldova 1992 to 2010"
+  },
+  {
+   "value": 0.5,
+   "what": "change Moldova 1992 to 2012"
+  },
+  {
+   "value": 0.5,
+   "what": "percent change Moldova 1992 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Moldova 1994 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Moldova 1994 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Moldova 1994 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Moldova 1994 to 1998"
+  },
+  {
+   "value": 1.3,
+   "what": "change Moldova 1994 to 2000"
+  },
+  {
+   "value": 1.3,
+   "what": "percent change Moldova 1994 to 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "change Moldova 1994 to 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "percent change Moldova 1994 to 2002"
+  },
+  {
+   "value": 0.9,
+   "what": "change Moldova 1994 to 2004"
+  },
+  {
+   "value": 0.9,
+   "what": "percent change Moldova 1994 to 2004"
+  },
+  {
+   "value": 1.1,
+   "what": "change Moldova 1994 to 2006"
+  },
+  {
+   "value": 1.1,
+   "what": "percent change Moldova 1994 to 2006"
+  },
+  {
+   "value": 0.9,
+   "what": "change Moldova 1994 to 2008"
+  },
+  {
+   "value": 0.9,
+   "what": "percent change Moldova 1994 to 2008"
+  },
+  {
+   "value": 0.7,
+   "what": "change Moldova 1994 to 2010"
+  },
+  {
+   "value": 0.7,
+   "what": "percent change Moldova 1994 to 2010"
+  },
+  {
+   "value": 0.5,
+   "what": "change Moldova 1994 to 2012"
+  },
+  {
+   "value": 0.5,
+   "what": "percent change Moldova 1994 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Moldova 1996 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Moldova 1996 to 1998"
+  },
+  {
+   "value": 1.3,
+   "what": "change Moldova 1996 to 2000"
+  },
+  {
+   "value": 1.3,
+   "what": "percent change Moldova 1996 to 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "change Moldova 1996 to 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "percent change Moldova 1996 to 2002"
+  },
+  {
+   "value": 0.9,
+   "what": "change Moldova 1996 to 2004"
+  },
+  {
+   "value": 0.9,
+   "what": "percent change Moldova 1996 to 2004"
+  },
+  {
+   "value": 1.1,
+   "what": "change Moldova 1996 to 2006"
+  },
+  {
+   "value": 1.1,
+   "what": "percent change Moldova 1996 to 2006"
+  },
+  {
+   "value": 0.9,
+   "what": "change Moldova 1996 to 2008"
+  },
+  {
+   "value": 0.9,
+   "what": "percent change Moldova 1996 to 2008"
+  },
+  {
+   "value": 0.7,
+   "what": "change Moldova 1996 to 2010"
+  },
+  {
+   "value": 0.7,
+   "what": "percent change Moldova 1996 to 2010"
+  },
+  {
+   "value": 0.5,
+   "what": "change Moldova 1996 to 2012"
+  },
+  {
+   "value": 0.5,
+   "what": "percent change Moldova 1996 to 2012"
+  },
+  {
+   "value": 1.3,
+   "what": "change Moldova 1998 to 2000"
+  },
+  {
+   "value": 1.3,
+   "what": "percent change Moldova 1998 to 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "change Moldova 1998 to 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "percent change Moldova 1998 to 2002"
+  },
+  {
+   "value": 0.9,
+   "what": "change Moldova 1998 to 2004"
+  },
+  {
+   "value": 0.9,
+   "what": "percent change Moldova 1998 to 2004"
+  },
+  {
+   "value": 1.1,
+   "what": "change Moldova 1998 to 2006"
+  },
+  {
+   "value": 1.1,
+   "what": "percent change Moldova 1998 to 2006"
+  },
+  {
+   "value": 0.9,
+   "what": "change Moldova 1998 to 2008"
+  },
+  {
+   "value": 0.9,
+   "what": "percent change Moldova 1998 to 2008"
+  },
+  {
+   "value": 0.7,
+   "what": "change Moldova 1998 to 2010"
+  },
+  {
+   "value": 0.7,
+   "what": "percent change Moldova 1998 to 2010"
+  },
+  {
+   "value": 0.5,
+   "what": "change Moldova 1998 to 2012"
+  },
+  {
+   "value": 0.5,
+   "what": "percent change Moldova 1998 to 2012"
+  },
+  {
+   "value": 0.3,
+   "what": "change Moldova 2000 to 2002"
+  },
+  {
+   "value": 0.303951,
+   "what": "percent change Moldova 2000 to 2002"
+  },
+  {
+   "value": 0.4,
+   "what": "change Moldova 2000 to 2004"
+  },
+  {
+   "value": 0.405268,
+   "what": "percent change Moldova 2000 to 2004"
+  },
+  {
+   "value": 0.2,
+   "what": "change Moldova 2000 to 2006"
+  },
+  {
+   "value": 0.202634,
+   "what": "percent change Moldova 2000 to 2006"
+  },
+  {
+   "value": 0.4,
+   "what": "change Moldova 2000 to 2008"
+  },
+  {
+   "value": 0.405268,
+   "what": "percent change Moldova 2000 to 2008"
+  },
+  {
+   "value": 0.6,
+   "what": "change Moldova 2000 to 2010"
+  },
+  {
+   "value": 0.607903,
+   "what": "percent change Moldova 2000 to 2010"
+  },
+  {
+   "value": 0.8,
+   "what": "change Moldova 2000 to 2012"
+  },
+  {
+   "value": 0.810537,
+   "what": "percent change Moldova 2000 to 2012"
+  },
+  {
+   "value": 0.1,
+   "what": "change Moldova 2002 to 2004"
+  },
+  {
+   "value": 0.10101,
+   "what": "percent change Moldova 2002 to 2004"
+  },
+  {
+   "value": 0.1,
+   "what": "change Moldova 2002 to 2006"
+  },
+  {
+   "value": 0.10101,
+   "what": "percent change Moldova 2002 to 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "change Moldova 2002 to 2008"
+  },
+  {
+   "value": 0.10101,
+   "what": "percent change Moldova 2002 to 2008"
+  },
+  {
+   "value": 0.3,
+   "what": "change Moldova 2002 to 2010"
+  },
+  {
+   "value": 0.30303,
+   "what": "percent change Moldova 2002 to 2010"
+  },
+  {
+   "value": 0.5,
+   "what": "change Moldova 2002 to 2012"
+  },
+  {
+   "value": 0.505051,
+   "what": "percent change Moldova 2002 to 2012"
+  },
+  {
+   "value": 0.2,
+   "what": "change Moldova 2004 to 2006"
+  },
+  {
+   "value": 0.201816,
+   "what": "percent change Moldova 2004 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Moldova 2004 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Moldova 2004 to 2008"
+  },
+  {
+   "value": 0.2,
+   "what": "change Moldova 2004 to 2010"
+  },
+  {
+   "value": 0.201816,
+   "what": "percent change Moldova 2004 to 2010"
+  },
+  {
+   "value": 0.4,
+   "what": "change Moldova 2004 to 2012"
+  },
+  {
+   "value": 0.403633,
+   "what": "percent change Moldova 2004 to 2012"
+  },
+  {
+   "value": 0.2,
+   "what": "change Moldova 2006 to 2008"
+  },
+  {
+   "value": 0.202224,
+   "what": "percent change Moldova 2006 to 2008"
+  },
+  {
+   "value": 0.4,
+   "what": "change Moldova 2006 to 2010"
+  },
+  {
+   "value": 0.404449,
+   "what": "percent change Moldova 2006 to 2010"
+  },
+  {
+   "value": 0.6,
+   "what": "change Moldova 2006 to 2012"
+  },
+  {
+   "value": 0.606673,
+   "what": "percent change Moldova 2006 to 2012"
+  },
+  {
+   "value": 0.2,
+   "what": "change Moldova 2008 to 2010"
+  },
+  {
+   "value": 0.201816,
+   "what": "percent change Moldova 2008 to 2010"
+  },
+  {
+   "value": 0.4,
+   "what": "change Moldova 2008 to 2012"
+  },
+  {
+   "value": 0.403633,
+   "what": "percent change Moldova 2008 to 2012"
+  },
+  {
+   "value": 0.2,
+   "what": "change Moldova 2010 to 2012"
+  },
+  {
+   "value": 0.20141,
+   "what": "percent change Moldova 2010 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1990 to 2012"
+  },
+  {
+   "value": 100.0,
+   "what": "mean Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1990 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1990 to 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1990 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1990 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1990 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1990 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1990 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1990 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1990 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1990 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1990 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1990 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1990 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1990 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1990 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1990 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1990 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1990 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1990 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1990 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1990 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1990 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1992 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1992 to 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1992 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1992 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1992 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1992 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1992 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1992 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1992 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1992 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1992 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1992 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1992 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1992 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1992 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1992 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1992 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1992 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1992 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1992 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1994 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1994 to 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1994 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1994 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1994 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1994 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1994 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1994 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1994 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1994 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1994 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1994 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1994 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1994 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1994 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1994 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1994 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1994 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1996 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1996 to 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1996 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1996 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1996 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1996 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1996 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1996 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1996 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1996 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1996 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1996 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1996 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1996 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1996 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1996 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1998 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1998 to 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1998 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1998 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1998 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1998 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1998 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1998 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1998 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1998 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1998 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1998 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 1998 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 1998 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2000 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2000 to 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2000 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2000 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2000 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2000 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2000 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2000 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2000 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2000 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2000 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2000 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2002 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2002 to 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2002 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2002 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2002 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2002 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2002 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2002 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2002 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2002 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2004 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2004 to 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2004 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2004 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2004 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2004 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2004 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2004 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2006 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2006 to 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2006 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2006 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2006 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2006 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2008 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2008 to 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2008 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2008 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "change Monaco 2010 to 2012"
+  },
+  {
+   "value": 0.0,
+   "what": "percent change Monaco 2010 to 2012"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Brazil: 1990 vs 1992"
+  },
+  {
+   "value": 0.98536,
+   "what": "ratio Brazil: 1990 / 1992"
+  },
+  {
+   "value": 1.014857,
+   "what": "ratio Brazil: 1992 / 1990"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Brazil: 1990 vs 1994"
+  },
+  {
+   "value": 0.952122,
+   "what": "ratio Brazil: 1990 / 1994"
+  },
+  {
+   "value": 1.050286,
+   "what": "ratio Brazil: 1994 / 1990"
+  },
+  {
+   "value": 5.4,
+   "what": "difference Brazil: 1990 vs 1996"
+  },
+  {
+   "value": 0.941873,
+   "what": "ratio Brazil: 1990 / 1996"
+  },
+  {
+   "value": 1.061714,
+   "what": "ratio Brazil: 1996 / 1990"
+  },
+  {
+   "value": 6.7,
+   "what": "difference Brazil: 1990 vs 1998"
+  },
+  {
+   "value": 0.928875,
+   "what": "ratio Brazil: 1990 / 1998"
+  },
+  {
+   "value": 1.076571,
+   "what": "ratio Brazil: 1998 / 1990"
+  },
+  {
+   "value": 6.9,
+   "what": "difference Brazil: 1990 vs 2000"
+  },
+  {
+   "value": 0.926907,
+   "what": "ratio Brazil: 1990 / 2000"
+  },
+  {
+   "value": 1.078857,
+   "what": "ratio Brazil: 2000 / 1990"
+  },
+  {
+   "value": 9.2,
+   "what": "difference Brazil: 1990 vs 2002"
+  },
+  {
+   "value": 0.90486,
+   "what": "ratio Brazil: 1990 / 2002"
+  },
+  {
+   "value": 1.105143,
+   "what": "ratio Brazil: 2002 / 1990"
+  },
+  {
+   "value": 9.3,
+   "what": "difference Brazil: 1990 vs 2004"
+  },
+  {
+   "value": 0.903926,
+   "what": "ratio Brazil: 1990 / 2004"
+  },
+  {
+   "value": 1.106286,
+   "what": "ratio Brazil: 2004 / 1990"
+  },
+  {
+   "value": 10.1,
+   "what": "difference Brazil: 1990 vs 2006"
+  },
+  {
+   "value": 0.896516,
+   "what": "ratio Brazil: 1990 / 2006"
+  },
+  {
+   "value": 1.115429,
+   "what": "ratio Brazil: 2006 / 1990"
+  },
+  {
+   "value": 11.0,
+   "what": "difference Brazil: 1990 vs 2008"
+  },
+  {
+   "value": 0.888325,
+   "what": "ratio Brazil: 1990 / 2008"
+  },
+  {
+   "value": 1.125714,
+   "what": "ratio Brazil: 2008 / 1990"
+  },
+  {
+   "value": 11.1,
+   "what": "difference Brazil: 1990 vs 2010"
+  },
+  {
+   "value": 0.887424,
+   "what": "ratio Brazil: 1990 / 2010"
+  },
+  {
+   "value": 1.126857,
+   "what": "ratio Brazil: 2010 / 1990"
+  },
+  {
+   "value": 12.0,
+   "what": "difference Brazil: 1990 vs 2012"
+  },
+  {
+   "value": 0.879397,
+   "what": "ratio Brazil: 1990 / 2012"
+  },
+  {
+   "value": 1.137143,
+   "what": "ratio Brazil: 2012 / 1990"
+  },
+  {
+   "value": 3.1,
+   "what": "difference Brazil: 1992 vs 1994"
+  },
+  {
+   "value": 0.966268,
+   "what": "ratio Brazil: 1992 / 1994"
+  },
+  {
+   "value": 1.03491,
+   "what": "ratio Brazil: 1994 / 1992"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Brazil: 1992 vs 1996"
+  },
+  {
+   "value": 0.955867,
+   "what": "ratio Brazil: 1992 / 1996"
+  },
+  {
+   "value": 1.046171,
+   "what": "ratio Brazil: 1996 / 1992"
+  },
+  {
+   "value": 5.4,
+   "what": "difference Brazil: 1992 vs 1998"
+  },
+  {
+   "value": 0.942675,
+   "what": "ratio Brazil: 1992 / 1998"
+  },
+  {
+   "value": 1.060811,
+   "what": "ratio Brazil: 1998 / 1992"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Brazil: 1992 vs 2000"
+  },
+  {
+   "value": 0.940678,
+   "what": "ratio Brazil: 1992 / 2000"
+  },
+  {
+   "value": 1.063063,
+   "what": "ratio Brazil: 2000 / 1992"
+  },
+  {
+   "value": 7.9,
+   "what": "difference Brazil: 1992 vs 2002"
+  },
+  {
+   "value": 0.918304,
+   "what": "ratio Brazil: 1992 / 2002"
+  },
+  {
+   "value": 1.088964,
+   "what": "ratio Brazil: 2002 / 1992"
+  },
+  {
+   "value": 8.0,
+   "what": "difference Brazil: 1992 vs 2004"
+  },
+  {
+   "value": 0.917355,
+   "what": "ratio Brazil: 1992 / 2004"
+  },
+  {
+   "value": 1.09009,
+   "what": "ratio Brazil: 2004 / 1992"
+  },
+  {
+   "value": 8.8,
+   "what": "difference Brazil: 1992 vs 2006"
+  },
+  {
+   "value": 0.909836,
+   "what": "ratio Brazil: 1992 / 2006"
+  },
+  {
+   "value": 1.099099,
+   "what": "ratio Brazil: 2006 / 1992"
+  },
+  {
+   "value": 9.7,
+   "what": "difference Brazil: 1992 vs 2008"
+  },
+  {
+   "value": 0.901523,
+   "what": "ratio Brazil: 1992 / 2008"
+  },
+  {
+   "value": 1.109234,
+   "what": "ratio Brazil: 2008 / 1992"
+  },
+  {
+   "value": 9.8,
+   "what": "difference Brazil: 1992 vs 2010"
+  },
+  {
+   "value": 0.900609,
+   "what": "ratio Brazil: 1992 / 2010"
+  },
+  {
+   "value": 1.11036,
+   "what": "ratio Brazil: 2010 / 1992"
+  },
+  {
+   "value": 10.7,
+   "what": "difference Brazil: 1992 vs 2012"
+  },
+  {
+   "value": 0.892462,
+   "what": "ratio Brazil: 1992 / 2012"
+  },
+  {
+   "value": 1.120495,
+   "what": "ratio Brazil: 2012 / 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Brazil: 1994 vs 1996"
+  },
+  {
+   "value": 0.989236,
+   "what": "ratio Brazil: 1994 / 1996"
+  },
+  {
+   "value": 1.010881,
+   "what": "ratio Brazil: 1996 / 1994"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Brazil: 1994 vs 1998"
+  },
+  {
+   "value": 0.975584,
+   "what": "ratio Brazil: 1994 / 1998"
+  },
+  {
+   "value": 1.025027,
+   "what": "ratio Brazil: 1998 / 1994"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Brazil: 1994 vs 2000"
+  },
+  {
+   "value": 0.973517,
+   "what": "ratio Brazil: 1994 / 2000"
+  },
+  {
+   "value": 1.027203,
+   "what": "ratio Brazil: 2000 / 1994"
+  },
+  {
+   "value": 4.8,
+   "what": "difference Brazil: 1994 vs 2002"
+  },
+  {
+   "value": 0.950362,
+   "what": "ratio Brazil: 1994 / 2002"
+  },
+  {
+   "value": 1.052231,
+   "what": "ratio Brazil: 2002 / 1994"
+  },
+  {
+   "value": 4.9,
+   "what": "difference Brazil: 1994 vs 2004"
+  },
+  {
+   "value": 0.94938,
+   "what": "ratio Brazil: 1994 / 2004"
+  },
+  {
+   "value": 1.053319,
+   "what": "ratio Brazil: 2004 / 1994"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Brazil: 1994 vs 2006"
+  },
+  {
+   "value": 0.941598,
+   "what": "ratio Brazil: 1994 / 2006"
+  },
+  {
+   "value": 1.062024,
+   "what": "ratio Brazil: 2006 / 1994"
+  },
+  {
+   "value": 6.6,
+   "what": "difference Brazil: 1994 vs 2008"
+  },
+  {
+   "value": 0.932995,
+   "what": "ratio Brazil: 1994 / 2008"
+  },
+  {
+   "value": 1.071817,
+   "what": "ratio Brazil: 2008 / 1994"
+  },
+  {
+   "value": 6.7,
+   "what": "difference Brazil: 1994 vs 2010"
+  },
+  {
+   "value": 0.932049,
+   "what": "ratio Brazil: 1994 / 2010"
+  },
+  {
+   "value": 1.072905,
+   "what": "ratio Brazil: 2010 / 1994"
+  },
+  {
+   "value": 7.6,
+   "what": "difference Brazil: 1994 vs 2012"
+  },
+  {
+   "value": 0.923618,
+   "what": "ratio Brazil: 1994 / 2012"
+  },
+  {
+   "value": 1.082699,
+   "what": "ratio Brazil: 2012 / 1994"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Brazil: 1996 vs 1998"
+  },
+  {
+   "value": 0.9862,
+   "what": "ratio Brazil: 1996 / 1998"
+  },
+  {
+   "value": 1.013994,
+   "what": "ratio Brazil: 1998 / 1996"
+  },
+  {
+   "value": 1.5,
+   "what": "difference Brazil: 1996 vs 2000"
+  },
+  {
+   "value": 0.98411,
+   "what": "ratio Brazil: 1996 / 2000"
+  },
+  {
+   "value": 1.016146,
+   "what": "ratio Brazil: 2000 / 1996"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Brazil: 1996 vs 2002"
+  },
+  {
+   "value": 0.960703,
+   "what": "ratio Brazil: 1996 / 2002"
+  },
+  {
+   "value": 1.040904,
+   "what": "ratio Brazil: 2002 / 1996"
+  },
+  {
+   "value": 3.9,
+   "what": "difference Brazil: 1996 vs 2004"
+  },
+  {
+   "value": 0.959711,
+   "what": "ratio Brazil: 1996 / 2004"
+  },
+  {
+   "value": 1.041981,
+   "what": "ratio Brazil: 2004 / 1996"
+  },
+  {
+   "value": 4.7,
+   "what": "difference Brazil: 1996 vs 2006"
+  },
+  {
+   "value": 0.951844,
+   "what": "ratio Brazil: 1996 / 2006"
+  },
+  {
+   "value": 1.050592,
+   "what": "ratio Brazil: 2006 / 1996"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Brazil: 1996 vs 2008"
+  },
+  {
+   "value": 0.943147,
+   "what": "ratio Brazil: 1996 / 2008"
+  },
+  {
+   "value": 1.06028,
+   "what": "ratio Brazil: 2008 / 1996"
+  },
+  {
+   "value": 5.7,
+   "what": "difference Brazil: 1996 vs 2010"
+  },
+  {
+   "value": 0.942191,
+   "what": "ratio Brazil: 1996 / 2010"
+  },
+  {
+   "value": 1.061356,
+   "what": "ratio Brazil: 2010 / 1996"
+  },
+  {
+   "value": 6.6,
+   "what": "difference Brazil: 1996 vs 2012"
+  },
+  {
+   "value": 0.933668,
+   "what": "ratio Brazil: 1996 / 2012"
+  },
+  {
+   "value": 1.071044,
+   "what": "ratio Brazil: 2012 / 1996"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Brazil: 1998 vs 2000"
+  },
+  {
+   "value": 0.997881,
+   "what": "ratio Brazil: 1998 / 2000"
+  },
+  {
+   "value": 1.002123,
+   "what": "ratio Brazil: 2000 / 1998"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Brazil: 1998 vs 2002"
+  },
+  {
+   "value": 0.974147,
+   "what": "ratio Brazil: 1998 / 2002"
+  },
+  {
+   "value": 1.026539,
+   "what": "ratio Brazil: 2002 / 1998"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Brazil: 1998 vs 2004"
+  },
+  {
+   "value": 0.97314,
+   "what": "ratio Brazil: 1998 / 2004"
+  },
+  {
+   "value": 1.027601,
+   "what": "ratio Brazil: 2004 / 1998"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Brazil: 1998 vs 2006"
+  },
+  {
+   "value": 0.965164,
+   "what": "ratio Brazil: 1998 / 2006"
+  },
+  {
+   "value": 1.036093,
+   "what": "ratio Brazil: 2006 / 1998"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Brazil: 1998 vs 2008"
+  },
+  {
+   "value": 0.956345,
+   "what": "ratio Brazil: 1998 / 2008"
+  },
+  {
+   "value": 1.045648,
+   "what": "ratio Brazil: 2008 / 1998"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Brazil: 1998 vs 2010"
+  },
+  {
+   "value": 0.955375,
+   "what": "ratio Brazil: 1998 / 2010"
+  },
+  {
+   "value": 1.046709,
+   "what": "ratio Brazil: 2010 / 1998"
+  },
+  {
+   "value": 5.3,
+   "what": "difference Brazil: 1998 vs 2012"
+  },
+  {
+   "value": 0.946734,
+   "what": "ratio Brazil: 1998 / 2012"
+  },
+  {
+   "value": 1.056263,
+   "what": "ratio Brazil: 2012 / 1998"
+  },
+  {
+   "value": 2.3,
+   "what": "difference Brazil: 2000 vs 2002"
+  },
+  {
+   "value": 0.976215,
+   "what": "ratio Brazil: 2000 / 2002"
+  },
+  {
+   "value": 1.024364,
+   "what": "ratio Brazil: 2002 / 2000"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Brazil: 2000 vs 2004"
+  },
+  {
+   "value": 0.975207,
+   "what": "ratio Brazil: 2000 / 2004"
+  },
+  {
+   "value": 1.025424,
+   "what": "ratio Brazil: 2004 / 2000"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Brazil: 2000 vs 2006"
+  },
+  {
+   "value": 0.967213,
+   "what": "ratio Brazil: 2000 / 2006"
+  },
+  {
+   "value": 1.033898,
+   "what": "ratio Brazil: 2006 / 2000"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Brazil: 2000 vs 2008"
+  },
+  {
+   "value": 0.958376,
+   "what": "ratio Brazil: 2000 / 2008"
+  },
+  {
+   "value": 1.043432,
+   "what": "ratio Brazil: 2008 / 2000"
+  },
+  {
+   "value": 4.2,
+   "what": "difference Brazil: 2000 vs 2010"
+  },
+  {
+   "value": 0.957404,
+   "what": "ratio Brazil: 2000 / 2010"
+  },
+  {
+   "value": 1.044492,
+   "what": "ratio Brazil: 2010 / 2000"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Brazil: 2000 vs 2012"
+  },
+  {
+   "value": 0.948744,
+   "what": "ratio Brazil: 2000 / 2012"
+  },
+  {
+   "value": 1.054025,
+   "what": "ratio Brazil: 2012 / 2000"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Brazil: 2002 vs 2004"
+  },
+  {
+   "value": 0.998967,
+   "what": "ratio Brazil: 2002 / 2004"
+  },
+  {
+   "value": 1.001034,
+   "what": "ratio Brazil: 2004 / 2002"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Brazil: 2002 vs 2006"
+  },
+  {
+   "value": 0.990779,
+   "what": "ratio Brazil: 2002 / 2006"
+  },
+  {
+   "value": 1.009307,
+   "what": "ratio Brazil: 2006 / 2002"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Brazil: 2002 vs 2008"
+  },
+  {
+   "value": 0.981726,
+   "what": "ratio Brazil: 2002 / 2008"
+  },
+  {
+   "value": 1.018614,
+   "what": "ratio Brazil: 2008 / 2002"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Brazil: 2002 vs 2010"
+  },
+  {
+   "value": 0.98073,
+   "what": "ratio Brazil: 2002 / 2010"
+  },
+  {
+   "value": 1.019648,
+   "what": "ratio Brazil: 2010 / 2002"
+  },
+  {
+   "value": 2.8,
+   "what": "difference Brazil: 2002 vs 2012"
+  },
+  {
+   "value": 0.971859,
+   "what": "ratio Brazil: 2002 / 2012"
+  },
+  {
+   "value": 1.028956,
+   "what": "ratio Brazil: 2012 / 2002"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Brazil: 2004 vs 2006"
+  },
+  {
+   "value": 0.991803,
+   "what": "ratio Brazil: 2004 / 2006"
+  },
+  {
+   "value": 1.008264,
+   "what": "ratio Brazil: 2006 / 2004"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Brazil: 2004 vs 2008"
+  },
+  {
+   "value": 0.982741,
+   "what": "ratio Brazil: 2004 / 2008"
+  },
+  {
+   "value": 1.017562,
+   "what": "ratio Brazil: 2008 / 2004"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Brazil: 2004 vs 2010"
+  },
+  {
+   "value": 0.981744,
+   "what": "ratio Brazil: 2004 / 2010"
+  },
+  {
+   "value": 1.018595,
+   "what": "ratio Brazil: 2010 / 2004"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Brazil: 2004 vs 2012"
+  },
+  {
+   "value": 0.972864,
+   "what": "ratio Brazil: 2004 / 2012"
+  },
+  {
+   "value": 1.027893,
+   "what": "ratio Brazil: 2012 / 2004"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Brazil: 2006 vs 2008"
+  },
+  {
+   "value": 0.990863,
+   "what": "ratio Brazil: 2006 / 2008"
+  },
+  {
+   "value": 1.009221,
+   "what": "ratio Brazil: 2008 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Brazil: 2006 vs 2010"
+  },
+  {
+   "value": 0.989858,
+   "what": "ratio Brazil: 2006 / 2010"
+  },
+  {
+   "value": 1.010246,
+   "what": "ratio Brazil: 2010 / 2006"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Brazil: 2006 vs 2012"
+  },
+  {
+   "value": 0.980905,
+   "what": "ratio Brazil: 2006 / 2012"
+  },
+  {
+   "value": 1.019467,
+   "what": "ratio Brazil: 2012 / 2006"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Brazil: 2008 vs 2010"
+  },
+  {
+   "value": 0.998986,
+   "what": "ratio Brazil: 2008 / 2010"
+  },
+  {
+   "value": 1.001015,
+   "what": "ratio Brazil: 2010 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Brazil: 2008 vs 2012"
+  },
+  {
+   "value": 0.98995,
+   "what": "ratio Brazil: 2008 / 2012"
+  },
+  {
+   "value": 1.010152,
+   "what": "ratio Brazil: 2012 / 2008"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Brazil: 2010 vs 2012"
+  },
+  {
+   "value": 0.990955,
+   "what": "ratio Brazil: 2010 / 2012"
+  },
+  {
+   "value": 1.009128,
+   "what": "ratio Brazil: 2012 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1990 vs 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1990 / 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1992 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1990 vs 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1990 / 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1994 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1990 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1990 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1996 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1990 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1990 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1998 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1990 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1990 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2000 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1990 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1990 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2002 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1990 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1990 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2004 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1990 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1990 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2006 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1990 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1990 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2008 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1990 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1990 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2010 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1990 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1990 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2012 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1992 vs 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1992 / 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1994 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1992 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1992 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1996 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1992 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1992 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1998 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1992 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1992 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2000 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1992 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1992 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2002 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1992 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1992 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2004 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1992 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1992 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2006 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1992 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1992 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2008 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1992 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1992 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2010 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1992 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1992 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2012 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1994 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1994 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1996 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1994 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1994 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1998 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1994 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1994 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2000 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1994 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1994 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2002 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1994 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1994 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2004 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1994 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1994 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2006 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1994 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1994 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2008 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1994 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1994 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2010 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1994 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1994 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2012 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1996 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1996 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1998 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1996 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1996 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2000 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1996 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1996 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2002 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1996 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1996 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2004 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1996 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1996 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2006 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1996 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1996 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2008 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1996 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1996 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2010 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1996 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1996 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2012 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1998 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1998 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2000 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1998 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1998 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2002 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1998 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1998 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2004 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1998 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1998 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2006 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1998 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1998 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2008 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1998 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1998 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2010 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 1998 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 1998 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2012 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2000 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2000 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2002 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2000 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2000 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2004 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2000 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2000 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2006 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2000 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2000 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2008 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2000 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2000 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2010 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2000 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2000 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2012 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2002 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2002 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2004 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2002 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2002 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2006 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2002 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2002 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2008 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2002 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2002 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2010 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2002 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2002 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2012 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2004 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2004 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2006 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2004 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2004 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2008 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2004 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2004 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2010 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2004 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2004 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2012 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2006 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2006 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2008 / 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2006 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2006 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2010 / 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2006 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2006 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2012 / 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2008 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2008 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2010 / 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2008 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2008 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2012 / 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Brunei: 2010 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2010 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Brunei: 2012 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1990 vs 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1990 / 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1992 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1990 vs 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1990 / 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1994 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1990 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1990 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1996 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1990 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1990 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1998 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1990 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1990 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2000 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1990 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1990 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2002 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1990 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1990 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2004 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1990 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1990 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2006 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1990 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1990 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2008 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1990 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1990 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2010 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1990 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1990 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2012 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1992 vs 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1992 / 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1994 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1992 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1992 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1996 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1992 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1992 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1998 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1992 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1992 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2000 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1992 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1992 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2002 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1992 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1992 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2004 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1992 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1992 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2006 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1992 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1992 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2008 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1992 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1992 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2010 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1992 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1992 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2012 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1994 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1994 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1996 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1994 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1994 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1998 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1994 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1994 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2000 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1994 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1994 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2002 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1994 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1994 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2004 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1994 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1994 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2006 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1994 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1994 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2008 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1994 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1994 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2010 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1994 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1994 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2012 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1996 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1996 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1998 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1996 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1996 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2000 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1996 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1996 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2002 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1996 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1996 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2004 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1996 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1996 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2006 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1996 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1996 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2008 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1996 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1996 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2010 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1996 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1996 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2012 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1998 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1998 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2000 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1998 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1998 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2002 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1998 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1998 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2004 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1998 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1998 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2006 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1998 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1998 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2008 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1998 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1998 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2010 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 1998 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 1998 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2012 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2000 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2000 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2002 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2000 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2000 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2004 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2000 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2000 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2006 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2000 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2000 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2008 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2000 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2000 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2010 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2000 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2000 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2012 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2002 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2002 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2004 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2002 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2002 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2006 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2002 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2002 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2008 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2002 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2002 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2010 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2002 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2002 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2012 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2004 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2004 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2006 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2004 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2004 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2008 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2004 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2004 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2010 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2004 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2004 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2012 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2006 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2006 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2008 / 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2006 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2006 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2010 / 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2006 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2006 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2012 / 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2008 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2008 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2010 / 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2008 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2008 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2012 / 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference French Polynesia: 2010 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2010 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio French Polynesia: 2012 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Moldova: 1990 vs 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1990 / 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1992 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Moldova: 1990 vs 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1990 / 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1994 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Moldova: 1990 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1990 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1996 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Moldova: 1990 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1990 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1998 / 1990"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Moldova: 1990 vs 2000"
+  },
+  {
+   "value": 1.013171,
+   "what": "ratio Moldova: 1990 / 2000"
+  },
+  {
+   "value": 0.987,
+   "what": "ratio Moldova: 2000 / 1990"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Moldova: 1990 vs 2002"
+  },
+  {
+   "value": 1.010101,
+   "what": "ratio Moldova: 1990 / 2002"
+  },
+  {
+   "value": 0.99,
+   "what": "ratio Moldova: 2002 / 1990"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Moldova: 1990 vs 2004"
+  },
+  {
+   "value": 1.009082,
+   "what": "ratio Moldova: 1990 / 2004"
+  },
+  {
+   "value": 0.991,
+   "what": "ratio Moldova: 2004 / 1990"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Moldova: 1990 vs 2006"
+  },
+  {
+   "value": 1.011122,
+   "what": "ratio Moldova: 1990 / 2006"
+  },
+  {
+   "value": 0.989,
+   "what": "ratio Moldova: 2006 / 1990"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Moldova: 1990 vs 2008"
+  },
+  {
+   "value": 1.009082,
+   "what": "ratio Moldova: 1990 / 2008"
+  },
+  {
+   "value": 0.991,
+   "what": "ratio Moldova: 2008 / 1990"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Moldova: 1990 vs 2010"
+  },
+  {
+   "value": 1.007049,
+   "what": "ratio Moldova: 1990 / 2010"
+  },
+  {
+   "value": 0.993,
+   "what": "ratio Moldova: 2010 / 1990"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Moldova: 1990 vs 2012"
+  },
+  {
+   "value": 1.005025,
+   "what": "ratio Moldova: 1990 / 2012"
+  },
+  {
+   "value": 0.995,
+   "what": "ratio Moldova: 2012 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Moldova: 1992 vs 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1992 / 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1994 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Moldova: 1992 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1992 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1996 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Moldova: 1992 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1992 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1998 / 1992"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Moldova: 1992 vs 2000"
+  },
+  {
+   "value": 1.013171,
+   "what": "ratio Moldova: 1992 / 2000"
+  },
+  {
+   "value": 0.987,
+   "what": "ratio Moldova: 2000 / 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Moldova: 1992 vs 2002"
+  },
+  {
+   "value": 1.010101,
+   "what": "ratio Moldova: 1992 / 2002"
+  },
+  {
+   "value": 0.99,
+   "what": "ratio Moldova: 2002 / 1992"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Moldova: 1992 vs 2004"
+  },
+  {
+   "value": 1.009082,
+   "what": "ratio Moldova: 1992 / 2004"
+  },
+  {
+   "value": 0.991,
+   "what": "ratio Moldova: 2004 / 1992"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Moldova: 1992 vs 2006"
+  },
+  {
+   "value": 1.011122,
+   "what": "ratio Moldova: 1992 / 2006"
+  },
+  {
+   "value": 0.989,
+   "what": "ratio Moldova: 2006 / 1992"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Moldova: 1992 vs 2008"
+  },
+  {
+   "value": 1.009082,
+   "what": "ratio Moldova: 1992 / 2008"
+  },
+  {
+   "value": 0.991,
+   "what": "ratio Moldova: 2008 / 1992"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Moldova: 1992 vs 2010"
+  },
+  {
+   "value": 1.007049,
+   "what": "ratio Moldova: 1992 / 2010"
+  },
+  {
+   "value": 0.993,
+   "what": "ratio Moldova: 2010 / 1992"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Moldova: 1992 vs 2012"
+  },
+  {
+   "value": 1.005025,
+   "what": "ratio Moldova: 1992 / 2012"
+  },
+  {
+   "value": 0.995,
+   "what": "ratio Moldova: 2012 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Moldova: 1994 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1994 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1996 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Moldova: 1994 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1994 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1998 / 1994"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Moldova: 1994 vs 2000"
+  },
+  {
+   "value": 1.013171,
+   "what": "ratio Moldova: 1994 / 2000"
+  },
+  {
+   "value": 0.987,
+   "what": "ratio Moldova: 2000 / 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Moldova: 1994 vs 2002"
+  },
+  {
+   "value": 1.010101,
+   "what": "ratio Moldova: 1994 / 2002"
+  },
+  {
+   "value": 0.99,
+   "what": "ratio Moldova: 2002 / 1994"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Moldova: 1994 vs 2004"
+  },
+  {
+   "value": 1.009082,
+   "what": "ratio Moldova: 1994 / 2004"
+  },
+  {
+   "value": 0.991,
+   "what": "ratio Moldova: 2004 / 1994"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Moldova: 1994 vs 2006"
+  },
+  {
+   "value": 1.011122,
+   "what": "ratio Moldova: 1994 / 2006"
+  },
+  {
+   "value": 0.989,
+   "what": "ratio Moldova: 2006 / 1994"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Moldova: 1994 vs 2008"
+  },
+  {
+   "value": 1.009082,
+   "what": "ratio Moldova: 1994 / 2008"
+  },
+  {
+   "value": 0.991,
+   "what": "ratio Moldova: 2008 / 1994"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Moldova: 1994 vs 2010"
+  },
+  {
+   "value": 1.007049,
+   "what": "ratio Moldova: 1994 / 2010"
+  },
+  {
+   "value": 0.993,
+   "what": "ratio Moldova: 2010 / 1994"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Moldova: 1994 vs 2012"
+  },
+  {
+   "value": 1.005025,
+   "what": "ratio Moldova: 1994 / 2012"
+  },
+  {
+   "value": 0.995,
+   "what": "ratio Moldova: 2012 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Moldova: 1996 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1996 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 1998 / 1996"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Moldova: 1996 vs 2000"
+  },
+  {
+   "value": 1.013171,
+   "what": "ratio Moldova: 1996 / 2000"
+  },
+  {
+   "value": 0.987,
+   "what": "ratio Moldova: 2000 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Moldova: 1996 vs 2002"
+  },
+  {
+   "value": 1.010101,
+   "what": "ratio Moldova: 1996 / 2002"
+  },
+  {
+   "value": 0.99,
+   "what": "ratio Moldova: 2002 / 1996"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Moldova: 1996 vs 2004"
+  },
+  {
+   "value": 1.009082,
+   "what": "ratio Moldova: 1996 / 2004"
+  },
+  {
+   "value": 0.991,
+   "what": "ratio Moldova: 2004 / 1996"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Moldova: 1996 vs 2006"
+  },
+  {
+   "value": 1.011122,
+   "what": "ratio Moldova: 1996 / 2006"
+  },
+  {
+   "value": 0.989,
+   "what": "ratio Moldova: 2006 / 1996"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Moldova: 1996 vs 2008"
+  },
+  {
+   "value": 1.009082,
+   "what": "ratio Moldova: 1996 / 2008"
+  },
+  {
+   "value": 0.991,
+   "what": "ratio Moldova: 2008 / 1996"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Moldova: 1996 vs 2010"
+  },
+  {
+   "value": 1.007049,
+   "what": "ratio Moldova: 1996 / 2010"
+  },
+  {
+   "value": 0.993,
+   "what": "ratio Moldova: 2010 / 1996"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Moldova: 1996 vs 2012"
+  },
+  {
+   "value": 1.005025,
+   "what": "ratio Moldova: 1996 / 2012"
+  },
+  {
+   "value": 0.995,
+   "what": "ratio Moldova: 2012 / 1996"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Moldova: 1998 vs 2000"
+  },
+  {
+   "value": 1.013171,
+   "what": "ratio Moldova: 1998 / 2000"
+  },
+  {
+   "value": 0.987,
+   "what": "ratio Moldova: 2000 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Moldova: 1998 vs 2002"
+  },
+  {
+   "value": 1.010101,
+   "what": "ratio Moldova: 1998 / 2002"
+  },
+  {
+   "value": 0.99,
+   "what": "ratio Moldova: 2002 / 1998"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Moldova: 1998 vs 2004"
+  },
+  {
+   "value": 1.009082,
+   "what": "ratio Moldova: 1998 / 2004"
+  },
+  {
+   "value": 0.991,
+   "what": "ratio Moldova: 2004 / 1998"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Moldova: 1998 vs 2006"
+  },
+  {
+   "value": 1.011122,
+   "what": "ratio Moldova: 1998 / 2006"
+  },
+  {
+   "value": 0.989,
+   "what": "ratio Moldova: 2006 / 1998"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Moldova: 1998 vs 2008"
+  },
+  {
+   "value": 1.009082,
+   "what": "ratio Moldova: 1998 / 2008"
+  },
+  {
+   "value": 0.991,
+   "what": "ratio Moldova: 2008 / 1998"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Moldova: 1998 vs 2010"
+  },
+  {
+   "value": 1.007049,
+   "what": "ratio Moldova: 1998 / 2010"
+  },
+  {
+   "value": 0.993,
+   "what": "ratio Moldova: 2010 / 1998"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Moldova: 1998 vs 2012"
+  },
+  {
+   "value": 1.005025,
+   "what": "ratio Moldova: 1998 / 2012"
+  },
+  {
+   "value": 0.995,
+   "what": "ratio Moldova: 2012 / 1998"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Moldova: 2000 vs 2002"
+  },
+  {
+   "value": 0.99697,
+   "what": "ratio Moldova: 2000 / 2002"
+  },
+  {
+   "value": 1.00304,
+   "what": "ratio Moldova: 2002 / 2000"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Moldova: 2000 vs 2004"
+  },
+  {
+   "value": 0.995964,
+   "what": "ratio Moldova: 2000 / 2004"
+  },
+  {
+   "value": 1.004053,
+   "what": "ratio Moldova: 2004 / 2000"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Moldova: 2000 vs 2006"
+  },
+  {
+   "value": 0.997978,
+   "what": "ratio Moldova: 2000 / 2006"
+  },
+  {
+   "value": 1.002026,
+   "what": "ratio Moldova: 2006 / 2000"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Moldova: 2000 vs 2008"
+  },
+  {
+   "value": 0.995964,
+   "what": "ratio Moldova: 2000 / 2008"
+  },
+  {
+   "value": 1.004053,
+   "what": "ratio Moldova: 2008 / 2000"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Moldova: 2000 vs 2010"
+  },
+  {
+   "value": 0.993958,
+   "what": "ratio Moldova: 2000 / 2010"
+  },
+  {
+   "value": 1.006079,
+   "what": "ratio Moldova: 2010 / 2000"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Moldova: 2000 vs 2012"
+  },
+  {
+   "value": 0.99196,
+   "what": "ratio Moldova: 2000 / 2012"
+  },
+  {
+   "value": 1.008105,
+   "what": "ratio Moldova: 2012 / 2000"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Moldova: 2002 vs 2004"
+  },
+  {
+   "value": 0.998991,
+   "what": "ratio Moldova: 2002 / 2004"
+  },
+  {
+   "value": 1.00101,
+   "what": "ratio Moldova: 2004 / 2002"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Moldova: 2002 vs 2006"
+  },
+  {
+   "value": 1.001011,
+   "what": "ratio Moldova: 2002 / 2006"
+  },
+  {
+   "value": 0.99899,
+   "what": "ratio Moldova: 2006 / 2002"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Moldova: 2002 vs 2008"
+  },
+  {
+   "value": 0.998991,
+   "what": "ratio Moldova: 2002 / 2008"
+  },
+  {
+   "value": 1.00101,
+   "what": "ratio Moldova: 2008 / 2002"
+  },
+  {
+   "value": 0.3,
+   "what": "difference Moldova: 2002 vs 2010"
+  },
+  {
+   "value": 0.996979,
+   "what": "ratio Moldova: 2002 / 2010"
+  },
+  {
+   "value": 1.00303,
+   "what": "ratio Moldova: 2010 / 2002"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Moldova: 2002 vs 2012"
+  },
+  {
+   "value": 0.994975,
+   "what": "ratio Moldova: 2002 / 2012"
+  },
+  {
+   "value": 1.005051,
+   "what": "ratio Moldova: 2012 / 2002"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Moldova: 2004 vs 2006"
+  },
+  {
+   "value": 1.002022,
+   "what": "ratio Moldova: 2004 / 2006"
+  },
+  {
+   "value": 0.997982,
+   "what": "ratio Moldova: 2006 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Moldova: 2004 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 2004 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Moldova: 2008 / 2004"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Moldova: 2004 vs 2010"
+  },
+  {
+   "value": 0.997986,
+   "what": "ratio Moldova: 2004 / 2010"
+  },
+  {
+   "value": 1.002018,
+   "what": "ratio Moldova: 2010 / 2004"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Moldova: 2004 vs 2012"
+  },
+  {
+   "value": 0.99598,
+   "what": "ratio Moldova: 2004 / 2012"
+  },
+  {
+   "value": 1.004036,
+   "what": "ratio Moldova: 2012 / 2004"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Moldova: 2006 vs 2008"
+  },
+  {
+   "value": 0.997982,
+   "what": "ratio Moldova: 2006 / 2008"
+  },
+  {
+   "value": 1.002022,
+   "what": "ratio Moldova: 2008 / 2006"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Moldova: 2006 vs 2010"
+  },
+  {
+   "value": 0.995972,
+   "what": "ratio Moldova: 2006 / 2010"
+  },
+  {
+   "value": 1.004044,
+   "what": "ratio Moldova: 2010 / 2006"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Moldova: 2006 vs 2012"
+  },
+  {
+   "value": 0.99397,
+   "what": "ratio Moldova: 2006 / 2012"
+  },
+  {
+   "value": 1.006067,
+   "what": "ratio Moldova: 2012 / 2006"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Moldova: 2008 vs 2010"
+  },
+  {
+   "value": 0.997986,
+   "what": "ratio Moldova: 2008 / 2010"
+  },
+  {
+   "value": 1.002018,
+   "what": "ratio Moldova: 2010 / 2008"
+  },
+  {
+   "value": 0.4,
+   "what": "difference Moldova: 2008 vs 2012"
+  },
+  {
+   "value": 0.99598,
+   "what": "ratio Moldova: 2008 / 2012"
+  },
+  {
+   "value": 1.004036,
+   "what": "ratio Moldova: 2012 / 2008"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Moldova: 2010 vs 2012"
+  },
+  {
+   "value": 0.99799,
+   "what": "ratio Moldova: 2010 / 2012"
+  },
+  {
+   "value": 1.002014,
+   "what": "ratio Moldova: 2012 / 2010"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1990 vs 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1990 / 1992"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1992 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1990 vs 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1990 / 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1994 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1990 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1990 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1996 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1990 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1990 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1998 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1990 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1990 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2000 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1990 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1990 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2002 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1990 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1990 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2004 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1990 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1990 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2006 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1990 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1990 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2008 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1990 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1990 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2010 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1990 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1990 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2012 / 1990"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1992 vs 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1992 / 1994"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1994 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1992 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1992 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1996 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1992 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1992 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1998 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1992 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1992 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2000 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1992 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1992 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2002 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1992 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1992 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2004 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1992 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1992 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2006 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1992 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1992 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2008 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1992 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1992 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2010 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1992 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1992 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2012 / 1992"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1994 vs 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1994 / 1996"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1996 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1994 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1994 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1998 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1994 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1994 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2000 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1994 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1994 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2002 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1994 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1994 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2004 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1994 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1994 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2006 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1994 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1994 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2008 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1994 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1994 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2010 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1994 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1994 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2012 / 1994"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1996 vs 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1996 / 1998"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1998 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1996 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1996 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2000 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1996 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1996 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2002 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1996 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1996 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2004 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1996 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1996 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2006 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1996 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1996 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2008 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1996 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1996 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2010 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1996 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1996 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2012 / 1996"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1998 vs 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1998 / 2000"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2000 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1998 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1998 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2002 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1998 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1998 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2004 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1998 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1998 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2006 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1998 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1998 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2008 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1998 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1998 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2010 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 1998 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 1998 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2012 / 1998"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2000 vs 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2000 / 2002"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2002 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2000 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2000 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2004 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2000 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2000 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2006 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2000 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2000 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2008 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2000 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2000 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2010 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2000 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2000 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2012 / 2000"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2002 vs 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2002 / 2004"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2004 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2002 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2002 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2006 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2002 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2002 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2008 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2002 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2002 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2010 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2002 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2002 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2012 / 2002"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2004 vs 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2004 / 2006"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2006 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2004 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2004 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2008 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2004 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2004 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2010 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2004 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2004 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2012 / 2004"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2006 vs 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2006 / 2008"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2008 / 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2006 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2006 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2010 / 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2006 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2006 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2012 / 2006"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2008 vs 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2008 / 2010"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2010 / 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2008 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2008 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2012 / 2008"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Monaco: 2010 vs 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2010 / 2012"
+  },
+  {
+   "value": 1.0,
+   "what": "ratio Monaco: 2012 / 2010"
+  },
+  {
+   "value": 12.5,
+   "what": "difference at 1990: Brazil vs Brunei"
+  },
+  {
+   "value": 12.5,
+   "what": "difference at 1990: Brazil vs French Polynesia"
+  },
+  {
+   "value": 12.5,
+   "what": "difference at 1990: Brazil vs Moldova"
+  },
+  {
+   "value": 12.5,
+   "what": "difference at 1990: Brazil vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1990: Brunei vs French Polynesia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1990: Brunei vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1990: Brunei vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1990: French Polynesia vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1990: French Polynesia vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1990: Moldova vs Monaco"
+  },
+  {
+   "value": 11.2,
+   "what": "difference at 1992: Brazil vs Brunei"
+  },
+  {
+   "value": 11.2,
+   "what": "difference at 1992: Brazil vs French Polynesia"
+  },
+  {
+   "value": 11.2,
+   "what": "difference at 1992: Brazil vs Moldova"
+  },
+  {
+   "value": 11.2,
+   "what": "difference at 1992: Brazil vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1992: Brunei vs French Polynesia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1992: Brunei vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1992: Brunei vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1992: French Polynesia vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1992: French Polynesia vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1992: Moldova vs Monaco"
+  },
+  {
+   "value": 8.1,
+   "what": "difference at 1994: Brazil vs Brunei"
+  },
+  {
+   "value": 8.1,
+   "what": "difference at 1994: Brazil vs French Polynesia"
+  },
+  {
+   "value": 8.1,
+   "what": "difference at 1994: Brazil vs Moldova"
+  },
+  {
+   "value": 8.1,
+   "what": "difference at 1994: Brazil vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1994: Brunei vs French Polynesia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1994: Brunei vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1994: Brunei vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1994: French Polynesia vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1994: French Polynesia vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1994: Moldova vs Monaco"
+  },
+  {
+   "value": 7.1,
+   "what": "difference at 1996: Brazil vs Brunei"
+  },
+  {
+   "value": 7.1,
+   "what": "difference at 1996: Brazil vs French Polynesia"
+  },
+  {
+   "value": 7.1,
+   "what": "difference at 1996: Brazil vs Moldova"
+  },
+  {
+   "value": 7.1,
+   "what": "difference at 1996: Brazil vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1996: Brunei vs French Polynesia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1996: Brunei vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1996: Brunei vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1996: French Polynesia vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1996: French Polynesia vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1996: Moldova vs Monaco"
+  },
+  {
+   "value": 5.8,
+   "what": "difference at 1998: Brazil vs Brunei"
+  },
+  {
+   "value": 5.8,
+   "what": "difference at 1998: Brazil vs French Polynesia"
+  },
+  {
+   "value": 5.8,
+   "what": "difference at 1998: Brazil vs Moldova"
+  },
+  {
+   "value": 5.8,
+   "what": "difference at 1998: Brazil vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1998: Brunei vs French Polynesia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1998: Brunei vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1998: Brunei vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1998: French Polynesia vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1998: French Polynesia vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 1998: Moldova vs Monaco"
+  },
+  {
+   "value": 5.6,
+   "what": "difference at 2000: Brazil vs Brunei"
+  },
+  {
+   "value": 5.6,
+   "what": "difference at 2000: Brazil vs French Polynesia"
+  },
+  {
+   "value": 4.3,
+   "what": "difference at 2000: Brazil vs Moldova"
+  },
+  {
+   "value": 5.6,
+   "what": "difference at 2000: Brazil vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2000: Brunei vs French Polynesia"
+  },
+  {
+   "value": 1.3,
+   "what": "difference at 2000: Brunei vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2000: Brunei vs Monaco"
+  },
+  {
+   "value": 1.3,
+   "what": "difference at 2000: French Polynesia vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2000: French Polynesia vs Monaco"
+  },
+  {
+   "value": 1.3,
+   "what": "difference at 2000: Moldova vs Monaco"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 2002: Brazil vs Brunei"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 2002: Brazil vs French Polynesia"
+  },
+  {
+   "value": 2.3,
+   "what": "difference at 2002: Brazil vs Moldova"
+  },
+  {
+   "value": 3.3,
+   "what": "difference at 2002: Brazil vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2002: Brunei vs French Polynesia"
+  },
+  {
+   "value": 1.0,
+   "what": "difference at 2002: Brunei vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2002: Brunei vs Monaco"
+  },
+  {
+   "value": 1.0,
+   "what": "difference at 2002: French Polynesia vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2002: French Polynesia vs Monaco"
+  },
+  {
+   "value": 1.0,
+   "what": "difference at 2002: Moldova vs Monaco"
+  },
+  {
+   "value": 3.2,
+   "what": "difference at 2004: Brazil vs Brunei"
+  },
+  {
+   "value": 3.2,
+   "what": "difference at 2004: Brazil vs French Polynesia"
+  },
+  {
+   "value": 2.3,
+   "what": "difference at 2004: Brazil vs Moldova"
+  },
+  {
+   "value": 3.2,
+   "what": "difference at 2004: Brazil vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2004: Brunei vs French Polynesia"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 2004: Brunei vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2004: Brunei vs Monaco"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 2004: French Polynesia vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2004: French Polynesia vs Monaco"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 2004: Moldova vs Monaco"
+  },
+  {
+   "value": 2.4,
+   "what": "difference at 2006: Brazil vs Brunei"
+  },
+  {
+   "value": 2.4,
+   "what": "difference at 2006: Brazil vs French Polynesia"
+  },
+  {
+   "value": 1.3,
+   "what": "difference at 2006: Brazil vs Moldova"
+  },
+  {
+   "value": 2.4,
+   "what": "difference at 2006: Brazil vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2006: Brunei vs French Polynesia"
+  },
+  {
+   "value": 1.1,
+   "what": "difference at 2006: Brunei vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2006: Brunei vs Monaco"
+  },
+  {
+   "value": 1.1,
+   "what": "difference at 2006: French Polynesia vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2006: French Polynesia vs Monaco"
+  },
+  {
+   "value": 1.1,
+   "what": "difference at 2006: Moldova vs Monaco"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at 2008: Brazil vs Brunei"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at 2008: Brazil vs French Polynesia"
+  },
+  {
+   "value": 0.6,
+   "what": "difference at 2008: Brazil vs Moldova"
+  },
+  {
+   "value": 1.5,
+   "what": "difference at 2008: Brazil vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2008: Brunei vs French Polynesia"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 2008: Brunei vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2008: Brunei vs Monaco"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 2008: French Polynesia vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2008: French Polynesia vs Monaco"
+  },
+  {
+   "value": 0.9,
+   "what": "difference at 2008: Moldova vs Monaco"
+  },
+  {
+   "value": 1.4,
+   "what": "difference at 2010: Brazil vs Brunei"
+  },
+  {
+   "value": 1.4,
+   "what": "difference at 2010: Brazil vs French Polynesia"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 2010: Brazil vs Moldova"
+  },
+  {
+   "value": 1.4,
+   "what": "difference at 2010: Brazil vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2010: Brunei vs French Polynesia"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 2010: Brunei vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2010: Brunei vs Monaco"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 2010: French Polynesia vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2010: French Polynesia vs Monaco"
+  },
+  {
+   "value": 0.7,
+   "what": "difference at 2010: Moldova vs Monaco"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 2012: Brazil vs Brunei"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 2012: Brazil vs French Polynesia"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2012: Brazil vs Moldova"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 2012: Brazil vs Monaco"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2012: Brunei vs French Polynesia"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 2012: Brunei vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2012: Brunei vs Monaco"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 2012: French Polynesia vs Moldova"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at 2012: French Polynesia vs Monaco"
+  },
+  {
+   "value": 0.5,
+   "what": "difference at 2012: Moldova vs Monaco"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1990",
+   "1992",
+   "1994",
+   "1996",
+   "1998",
+   "2000",
+   "2002",
+   "2004",
+   "2006",
+   "2008",
+   "2010",
+   "2012"
+  ],
+  "series": [
+   "Brazil",
+   "Brunei",
+   "French Polynesia",
+   "Moldova",
+   "Monaco"
+  ]
+ }
+}

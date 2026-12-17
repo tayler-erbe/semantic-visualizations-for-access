@@ -1,0 +1,1235 @@
+{
+ "id": "c105",
+ "type": "line",
+ "complexity": "1",
+ "unit": "tonnes",
+ "decimals": 1,
+ "x_is_year": true,
+ "time_along": "x",
+ "title": "CO2 emissions per person, Finland, 1964-1973",
+ "x_label": "Year",
+ "y_label": "CO2 emissions per person (tonnes)",
+ "values": [
+  {
+   "x": "1964",
+   "series": "Finland",
+   "value": 4.9
+  },
+  {
+   "x": "1965",
+   "series": "Finland",
+   "value": 5.4
+  },
+  {
+   "x": "1966",
+   "series": "Finland",
+   "value": 6.2
+  },
+  {
+   "x": "1967",
+   "series": "Finland",
+   "value": 6.1
+  },
+  {
+   "x": "1968",
+   "series": "Finland",
+   "value": 7.0
+  },
+  {
+   "x": "1969",
+   "series": "Finland",
+   "value": 8.1
+  },
+  {
+   "x": "1970",
+   "series": "Finland",
+   "value": 8.6
+  },
+  {
+   "x": "1971",
+   "series": "Finland",
+   "value": 8.7
+  },
+  {
+   "x": "1972",
+   "series": "Finland",
+   "value": 9.5
+  },
+  {
+   "x": "1973",
+   "series": "Finland",
+   "value": 10.5
+  }
+ ],
+ "series": {
+  "Finland": {
+   "first": {
+    "at": "1964",
+    "value": 4.9
+   },
+   "last": {
+    "at": "1973",
+    "value": 10.5
+   },
+   "change": 5.6,
+   "direction": "up",
+   "pct_change": 114.28571428571428,
+   "max": {
+    "at": "1973",
+    "value": 10.5
+   },
+   "min": {
+    "at": "1964",
+    "value": 4.9
+   },
+   "mean": 7.5,
+   "largest_step": {
+    "from": "1968",
+    "to": "1969",
+    "change": 1.0999999999999996
+   },
+   "steps": [
+    {
+     "from": "1964",
+     "to": "1965",
+     "change": 0.5,
+     "direction": "up"
+    },
+    {
+     "from": "1965",
+     "to": "1966",
+     "change": 0.7999999999999998,
+     "direction": "up"
+    },
+    {
+     "from": "1966",
+     "to": "1967",
+     "change": -0.10000000000000053,
+     "direction": "down"
+    },
+    {
+     "from": "1967",
+     "to": "1968",
+     "change": 0.9000000000000004,
+     "direction": "up"
+    },
+    {
+     "from": "1968",
+     "to": "1969",
+     "change": 1.0999999999999996,
+     "direction": "up"
+    },
+    {
+     "from": "1969",
+     "to": "1970",
+     "change": 0.5,
+     "direction": "up"
+    },
+    {
+     "from": "1970",
+     "to": "1971",
+     "change": 0.09999999999999964,
+     "direction": "up"
+    },
+    {
+     "from": "1971",
+     "to": "1972",
+     "change": 0.8000000000000007,
+     "direction": "up"
+    },
+    {
+     "from": "1972",
+     "to": "1973",
+     "change": 1.0,
+     "direction": "up"
+    }
+   ]
+  }
+ },
+ "categories": {
+  "1964": {
+   "max": {
+    "series": "Finland",
+    "value": 4.9
+   },
+   "min": {
+    "series": "Finland",
+    "value": 4.9
+   }
+  },
+  "1965": {
+   "max": {
+    "series": "Finland",
+    "value": 5.4
+   },
+   "min": {
+    "series": "Finland",
+    "value": 5.4
+   }
+  },
+  "1966": {
+   "max": {
+    "series": "Finland",
+    "value": 6.2
+   },
+   "min": {
+    "series": "Finland",
+    "value": 6.2
+   }
+  },
+  "1967": {
+   "max": {
+    "series": "Finland",
+    "value": 6.1
+   },
+   "min": {
+    "series": "Finland",
+    "value": 6.1
+   }
+  },
+  "1968": {
+   "max": {
+    "series": "Finland",
+    "value": 7.0
+   },
+   "min": {
+    "series": "Finland",
+    "value": 7.0
+   }
+  },
+  "1969": {
+   "max": {
+    "series": "Finland",
+    "value": 8.1
+   },
+   "min": {
+    "series": "Finland",
+    "value": 8.1
+   }
+  },
+  "1970": {
+   "max": {
+    "series": "Finland",
+    "value": 8.6
+   },
+   "min": {
+    "series": "Finland",
+    "value": 8.6
+   }
+  },
+  "1971": {
+   "max": {
+    "series": "Finland",
+    "value": 8.7
+   },
+   "min": {
+    "series": "Finland",
+    "value": 8.7
+   }
+  },
+  "1972": {
+   "max": {
+    "series": "Finland",
+    "value": 9.5
+   },
+   "min": {
+    "series": "Finland",
+    "value": 9.5
+   }
+  },
+  "1973": {
+   "max": {
+    "series": "Finland",
+    "value": 10.5
+   },
+   "min": {
+    "series": "Finland",
+    "value": 10.5
+   }
+  }
+ },
+ "ranks": {},
+ "overall": {
+  "max": {
+   "x": "1973",
+   "series": "Finland",
+   "value": 10.5
+  },
+  "min": {
+   "x": "1964",
+   "series": "Finland",
+   "value": 4.9
+  }
+ },
+ "numbers": [
+  {
+   "value": 4.9,
+   "what": "value Finland at 1964"
+  },
+  {
+   "value": 5.4,
+   "what": "value Finland at 1965"
+  },
+  {
+   "value": 6.2,
+   "what": "value Finland at 1966"
+  },
+  {
+   "value": 6.1,
+   "what": "value Finland at 1967"
+  },
+  {
+   "value": 7.0,
+   "what": "value Finland at 1968"
+  },
+  {
+   "value": 8.1,
+   "what": "value Finland at 1969"
+  },
+  {
+   "value": 8.6,
+   "what": "value Finland at 1970"
+  },
+  {
+   "value": 8.7,
+   "what": "value Finland at 1971"
+  },
+  {
+   "value": 9.5,
+   "what": "value Finland at 1972"
+  },
+  {
+   "value": 10.5,
+   "what": "value Finland at 1973"
+  },
+  {
+   "value": 5.6,
+   "what": "change Finland 1964 to 1973"
+  },
+  {
+   "value": 7.5,
+   "what": "mean Finland"
+  },
+  {
+   "value": 114.285714,
+   "what": "percent change Finland"
+  },
+  {
+   "value": 0.5,
+   "what": "change Finland 1964 to 1965"
+  },
+  {
+   "value": 10.204082,
+   "what": "percent change Finland 1964 to 1965"
+  },
+  {
+   "value": 1.3,
+   "what": "change Finland 1964 to 1966"
+  },
+  {
+   "value": 26.530612,
+   "what": "percent change Finland 1964 to 1966"
+  },
+  {
+   "value": 1.2,
+   "what": "change Finland 1964 to 1967"
+  },
+  {
+   "value": 24.489796,
+   "what": "percent change Finland 1964 to 1967"
+  },
+  {
+   "value": 2.1,
+   "what": "change Finland 1964 to 1968"
+  },
+  {
+   "value": 42.857143,
+   "what": "percent change Finland 1964 to 1968"
+  },
+  {
+   "value": 3.2,
+   "what": "change Finland 1964 to 1969"
+  },
+  {
+   "value": 65.306122,
+   "what": "percent change Finland 1964 to 1969"
+  },
+  {
+   "value": 3.7,
+   "what": "change Finland 1964 to 1970"
+  },
+  {
+   "value": 75.510204,
+   "what": "percent change Finland 1964 to 1970"
+  },
+  {
+   "value": 3.8,
+   "what": "change Finland 1964 to 1971"
+  },
+  {
+   "value": 77.55102,
+   "what": "percent change Finland 1964 to 1971"
+  },
+  {
+   "value": 4.6,
+   "what": "change Finland 1964 to 1972"
+  },
+  {
+   "value": 93.877551,
+   "what": "percent change Finland 1964 to 1972"
+  },
+  {
+   "value": 5.6,
+   "what": "change Finland 1964 to 1973"
+  },
+  {
+   "value": 114.285714,
+   "what": "percent change Finland 1964 to 1973"
+  },
+  {
+   "value": 0.8,
+   "what": "change Finland 1965 to 1966"
+  },
+  {
+   "value": 14.814815,
+   "what": "percent change Finland 1965 to 1966"
+  },
+  {
+   "value": 0.7,
+   "what": "change Finland 1965 to 1967"
+  },
+  {
+   "value": 12.962963,
+   "what": "percent change Finland 1965 to 1967"
+  },
+  {
+   "value": 1.6,
+   "what": "change Finland 1965 to 1968"
+  },
+  {
+   "value": 29.62963,
+   "what": "percent change Finland 1965 to 1968"
+  },
+  {
+   "value": 2.7,
+   "what": "change Finland 1965 to 1969"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Finland 1965 to 1969"
+  },
+  {
+   "value": 3.2,
+   "what": "change Finland 1965 to 1970"
+  },
+  {
+   "value": 59.259259,
+   "what": "percent change Finland 1965 to 1970"
+  },
+  {
+   "value": 3.3,
+   "what": "change Finland 1965 to 1971"
+  },
+  {
+   "value": 61.111111,
+   "what": "percent change Finland 1965 to 1971"
+  },
+  {
+   "value": 4.1,
+   "what": "change Finland 1965 to 1972"
+  },
+  {
+   "value": 75.925926,
+   "what": "percent change Finland 1965 to 1972"
+  },
+  {
+   "value": 5.1,
+   "what": "change Finland 1965 to 1973"
+  },
+  {
+   "value": 94.444444,
+   "what": "percent change Finland 1965 to 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "change Finland 1966 to 1967"
+  },
+  {
+   "value": 1.612903,
+   "what": "percent change Finland 1966 to 1967"
+  },
+  {
+   "value": 0.8,
+   "what": "change Finland 1966 to 1968"
+  },
+  {
+   "value": 12.903226,
+   "what": "percent change Finland 1966 to 1968"
+  },
+  {
+   "value": 1.9,
+   "what": "change Finland 1966 to 1969"
+  },
+  {
+   "value": 30.645161,
+   "what": "percent change Finland 1966 to 1969"
+  },
+  {
+   "value": 2.4,
+   "what": "change Finland 1966 to 1970"
+  },
+  {
+   "value": 38.709677,
+   "what": "percent change Finland 1966 to 1970"
+  },
+  {
+   "value": 2.5,
+   "what": "change Finland 1966 to 1971"
+  },
+  {
+   "value": 40.322581,
+   "what": "percent change Finland 1966 to 1971"
+  },
+  {
+   "value": 3.3,
+   "what": "change Finland 1966 to 1972"
+  },
+  {
+   "value": 53.225806,
+   "what": "percent change Finland 1966 to 1972"
+  },
+  {
+   "value": 4.3,
+   "what": "change Finland 1966 to 1973"
+  },
+  {
+   "value": 69.354839,
+   "what": "percent change Finland 1966 to 1973"
+  },
+  {
+   "value": 0.9,
+   "what": "change Finland 1967 to 1968"
+  },
+  {
+   "value": 14.754098,
+   "what": "percent change Finland 1967 to 1968"
+  },
+  {
+   "value": 2.0,
+   "what": "change Finland 1967 to 1969"
+  },
+  {
+   "value": 32.786885,
+   "what": "percent change Finland 1967 to 1969"
+  },
+  {
+   "value": 2.5,
+   "what": "change Finland 1967 to 1970"
+  },
+  {
+   "value": 40.983607,
+   "what": "percent change Finland 1967 to 1970"
+  },
+  {
+   "value": 2.6,
+   "what": "change Finland 1967 to 1971"
+  },
+  {
+   "value": 42.622951,
+   "what": "percent change Finland 1967 to 1971"
+  },
+  {
+   "value": 3.4,
+   "what": "change Finland 1967 to 1972"
+  },
+  {
+   "value": 55.737705,
+   "what": "percent change Finland 1967 to 1972"
+  },
+  {
+   "value": 4.4,
+   "what": "change Finland 1967 to 1973"
+  },
+  {
+   "value": 72.131148,
+   "what": "percent change Finland 1967 to 1973"
+  },
+  {
+   "value": 1.1,
+   "what": "change Finland 1968 to 1969"
+  },
+  {
+   "value": 15.714286,
+   "what": "percent change Finland 1968 to 1969"
+  },
+  {
+   "value": 1.6,
+   "what": "change Finland 1968 to 1970"
+  },
+  {
+   "value": 22.857143,
+   "what": "percent change Finland 1968 to 1970"
+  },
+  {
+   "value": 1.7,
+   "what": "change Finland 1968 to 1971"
+  },
+  {
+   "value": 24.285714,
+   "what": "percent change Finland 1968 to 1971"
+  },
+  {
+   "value": 2.5,
+   "what": "change Finland 1968 to 1972"
+  },
+  {
+   "value": 35.714286,
+   "what": "percent change Finland 1968 to 1972"
+  },
+  {
+   "value": 3.5,
+   "what": "change Finland 1968 to 1973"
+  },
+  {
+   "value": 50.0,
+   "what": "percent change Finland 1968 to 1973"
+  },
+  {
+   "value": 0.5,
+   "what": "change Finland 1969 to 1970"
+  },
+  {
+   "value": 6.17284,
+   "what": "percent change Finland 1969 to 1970"
+  },
+  {
+   "value": 0.6,
+   "what": "change Finland 1969 to 1971"
+  },
+  {
+   "value": 7.407407,
+   "what": "percent change Finland 1969 to 1971"
+  },
+  {
+   "value": 1.4,
+   "what": "change Finland 1969 to 1972"
+  },
+  {
+   "value": 17.283951,
+   "what": "percent change Finland 1969 to 1972"
+  },
+  {
+   "value": 2.4,
+   "what": "change Finland 1969 to 1973"
+  },
+  {
+   "value": 29.62963,
+   "what": "percent change Finland 1969 to 1973"
+  },
+  {
+   "value": 0.1,
+   "what": "change Finland 1970 to 1971"
+  },
+  {
+   "value": 1.162791,
+   "what": "percent change Finland 1970 to 1971"
+  },
+  {
+   "value": 0.9,
+   "what": "change Finland 1970 to 1972"
+  },
+  {
+   "value": 10.465116,
+   "what": "percent change Finland 1970 to 1972"
+  },
+  {
+   "value": 1.9,
+   "what": "change Finland 1970 to 1973"
+  },
+  {
+   "value": 22.093023,
+   "what": "percent change Finland 1970 to 1973"
+  },
+  {
+   "value": 0.8,
+   "what": "change Finland 1971 to 1972"
+  },
+  {
+   "value": 9.195402,
+   "what": "percent change Finland 1971 to 1972"
+  },
+  {
+   "value": 1.8,
+   "what": "change Finland 1971 to 1973"
+  },
+  {
+   "value": 20.689655,
+   "what": "percent change Finland 1971 to 1973"
+  },
+  {
+   "value": 1.0,
+   "what": "change Finland 1972 to 1973"
+  },
+  {
+   "value": 10.526316,
+   "what": "percent change Finland 1972 to 1973"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Finland: 1964 vs 1965"
+  },
+  {
+   "value": 0.907407,
+   "what": "ratio Finland: 1964 / 1965"
+  },
+  {
+   "value": 1.102041,
+   "what": "ratio Finland: 1965 / 1964"
+  },
+  {
+   "value": 1.3,
+   "what": "difference Finland: 1964 vs 1966"
+  },
+  {
+   "value": 0.790323,
+   "what": "ratio Finland: 1964 / 1966"
+  },
+  {
+   "value": 1.265306,
+   "what": "ratio Finland: 1966 / 1964"
+  },
+  {
+   "value": 1.2,
+   "what": "difference Finland: 1964 vs 1967"
+  },
+  {
+   "value": 0.803279,
+   "what": "ratio Finland: 1964 / 1967"
+  },
+  {
+   "value": 1.244898,
+   "what": "ratio Finland: 1967 / 1964"
+  },
+  {
+   "value": 2.1,
+   "what": "difference Finland: 1964 vs 1968"
+  },
+  {
+   "value": 0.7,
+   "what": "ratio Finland: 1964 / 1968"
+  },
+  {
+   "value": 1.428571,
+   "what": "ratio Finland: 1968 / 1964"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Finland: 1964 vs 1969"
+  },
+  {
+   "value": 0.604938,
+   "what": "ratio Finland: 1964 / 1969"
+  },
+  {
+   "value": 1.653061,
+   "what": "ratio Finland: 1969 / 1964"
+  },
+  {
+   "value": 3.7,
+   "what": "difference Finland: 1964 vs 1970"
+  },
+  {
+   "value": 0.569767,
+   "what": "ratio Finland: 1964 / 1970"
+  },
+  {
+   "value": 1.755102,
+   "what": "ratio Finland: 1970 / 1964"
+  },
+  {
+   "value": 3.8,
+   "what": "difference Finland: 1964 vs 1971"
+  },
+  {
+   "value": 0.563218,
+   "what": "ratio Finland: 1964 / 1971"
+  },
+  {
+   "value": 1.77551,
+   "what": "ratio Finland: 1971 / 1964"
+  },
+  {
+   "value": 4.6,
+   "what": "difference Finland: 1964 vs 1972"
+  },
+  {
+   "value": 0.515789,
+   "what": "ratio Finland: 1964 / 1972"
+  },
+  {
+   "value": 1.938776,
+   "what": "ratio Finland: 1972 / 1964"
+  },
+  {
+   "value": 5.6,
+   "what": "difference Finland: 1964 vs 1973"
+  },
+  {
+   "value": 0.466667,
+   "what": "ratio Finland: 1964 / 1973"
+  },
+  {
+   "value": 2.142857,
+   "what": "ratio Finland: 1973 / 1964"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Finland: 1965 vs 1966"
+  },
+  {
+   "value": 0.870968,
+   "what": "ratio Finland: 1965 / 1966"
+  },
+  {
+   "value": 1.148148,
+   "what": "ratio Finland: 1966 / 1965"
+  },
+  {
+   "value": 0.7,
+   "what": "difference Finland: 1965 vs 1967"
+  },
+  {
+   "value": 0.885246,
+   "what": "ratio Finland: 1965 / 1967"
+  },
+  {
+   "value": 1.12963,
+   "what": "ratio Finland: 1967 / 1965"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Finland: 1965 vs 1968"
+  },
+  {
+   "value": 0.771429,
+   "what": "ratio Finland: 1965 / 1968"
+  },
+  {
+   "value": 1.296296,
+   "what": "ratio Finland: 1968 / 1965"
+  },
+  {
+   "value": 2.7,
+   "what": "difference Finland: 1965 vs 1969"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Finland: 1965 / 1969"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Finland: 1969 / 1965"
+  },
+  {
+   "value": 3.2,
+   "what": "difference Finland: 1965 vs 1970"
+  },
+  {
+   "value": 0.627907,
+   "what": "ratio Finland: 1965 / 1970"
+  },
+  {
+   "value": 1.592593,
+   "what": "ratio Finland: 1970 / 1965"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Finland: 1965 vs 1971"
+  },
+  {
+   "value": 0.62069,
+   "what": "ratio Finland: 1965 / 1971"
+  },
+  {
+   "value": 1.611111,
+   "what": "ratio Finland: 1971 / 1965"
+  },
+  {
+   "value": 4.1,
+   "what": "difference Finland: 1965 vs 1972"
+  },
+  {
+   "value": 0.568421,
+   "what": "ratio Finland: 1965 / 1972"
+  },
+  {
+   "value": 1.759259,
+   "what": "ratio Finland: 1972 / 1965"
+  },
+  {
+   "value": 5.1,
+   "what": "difference Finland: 1965 vs 1973"
+  },
+  {
+   "value": 0.514286,
+   "what": "ratio Finland: 1965 / 1973"
+  },
+  {
+   "value": 1.944444,
+   "what": "ratio Finland: 1973 / 1965"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Finland: 1966 vs 1967"
+  },
+  {
+   "value": 1.016393,
+   "what": "ratio Finland: 1966 / 1967"
+  },
+  {
+   "value": 0.983871,
+   "what": "ratio Finland: 1967 / 1966"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Finland: 1966 vs 1968"
+  },
+  {
+   "value": 0.885714,
+   "what": "ratio Finland: 1966 / 1968"
+  },
+  {
+   "value": 1.129032,
+   "what": "ratio Finland: 1968 / 1966"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Finland: 1966 vs 1969"
+  },
+  {
+   "value": 0.765432,
+   "what": "ratio Finland: 1966 / 1969"
+  },
+  {
+   "value": 1.306452,
+   "what": "ratio Finland: 1969 / 1966"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Finland: 1966 vs 1970"
+  },
+  {
+   "value": 0.72093,
+   "what": "ratio Finland: 1966 / 1970"
+  },
+  {
+   "value": 1.387097,
+   "what": "ratio Finland: 1970 / 1966"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Finland: 1966 vs 1971"
+  },
+  {
+   "value": 0.712644,
+   "what": "ratio Finland: 1966 / 1971"
+  },
+  {
+   "value": 1.403226,
+   "what": "ratio Finland: 1971 / 1966"
+  },
+  {
+   "value": 3.3,
+   "what": "difference Finland: 1966 vs 1972"
+  },
+  {
+   "value": 0.652632,
+   "what": "ratio Finland: 1966 / 1972"
+  },
+  {
+   "value": 1.532258,
+   "what": "ratio Finland: 1972 / 1966"
+  },
+  {
+   "value": 4.3,
+   "what": "difference Finland: 1966 vs 1973"
+  },
+  {
+   "value": 0.590476,
+   "what": "ratio Finland: 1966 / 1973"
+  },
+  {
+   "value": 1.693548,
+   "what": "ratio Finland: 1973 / 1966"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Finland: 1967 vs 1968"
+  },
+  {
+   "value": 0.871429,
+   "what": "ratio Finland: 1967 / 1968"
+  },
+  {
+   "value": 1.147541,
+   "what": "ratio Finland: 1968 / 1967"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Finland: 1967 vs 1969"
+  },
+  {
+   "value": 0.753086,
+   "what": "ratio Finland: 1967 / 1969"
+  },
+  {
+   "value": 1.327869,
+   "what": "ratio Finland: 1969 / 1967"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Finland: 1967 vs 1970"
+  },
+  {
+   "value": 0.709302,
+   "what": "ratio Finland: 1967 / 1970"
+  },
+  {
+   "value": 1.409836,
+   "what": "ratio Finland: 1970 / 1967"
+  },
+  {
+   "value": 2.6,
+   "what": "difference Finland: 1967 vs 1971"
+  },
+  {
+   "value": 0.701149,
+   "what": "ratio Finland: 1967 / 1971"
+  },
+  {
+   "value": 1.42623,
+   "what": "ratio Finland: 1971 / 1967"
+  },
+  {
+   "value": 3.4,
+   "what": "difference Finland: 1967 vs 1972"
+  },
+  {
+   "value": 0.642105,
+   "what": "ratio Finland: 1967 / 1972"
+  },
+  {
+   "value": 1.557377,
+   "what": "ratio Finland: 1972 / 1967"
+  },
+  {
+   "value": 4.4,
+   "what": "difference Finland: 1967 vs 1973"
+  },
+  {
+   "value": 0.580952,
+   "what": "ratio Finland: 1967 / 1973"
+  },
+  {
+   "value": 1.721311,
+   "what": "ratio Finland: 1973 / 1967"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Finland: 1968 vs 1969"
+  },
+  {
+   "value": 0.864198,
+   "what": "ratio Finland: 1968 / 1969"
+  },
+  {
+   "value": 1.157143,
+   "what": "ratio Finland: 1969 / 1968"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Finland: 1968 vs 1970"
+  },
+  {
+   "value": 0.813953,
+   "what": "ratio Finland: 1968 / 1970"
+  },
+  {
+   "value": 1.228571,
+   "what": "ratio Finland: 1970 / 1968"
+  },
+  {
+   "value": 1.7,
+   "what": "difference Finland: 1968 vs 1971"
+  },
+  {
+   "value": 0.804598,
+   "what": "ratio Finland: 1968 / 1971"
+  },
+  {
+   "value": 1.242857,
+   "what": "ratio Finland: 1971 / 1968"
+  },
+  {
+   "value": 2.5,
+   "what": "difference Finland: 1968 vs 1972"
+  },
+  {
+   "value": 0.736842,
+   "what": "ratio Finland: 1968 / 1972"
+  },
+  {
+   "value": 1.357143,
+   "what": "ratio Finland: 1972 / 1968"
+  },
+  {
+   "value": 3.5,
+   "what": "difference Finland: 1968 vs 1973"
+  },
+  {
+   "value": 0.666667,
+   "what": "ratio Finland: 1968 / 1973"
+  },
+  {
+   "value": 1.5,
+   "what": "ratio Finland: 1973 / 1968"
+  },
+  {
+   "value": 0.5,
+   "what": "difference Finland: 1969 vs 1970"
+  },
+  {
+   "value": 0.94186,
+   "what": "ratio Finland: 1969 / 1970"
+  },
+  {
+   "value": 1.061728,
+   "what": "ratio Finland: 1970 / 1969"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Finland: 1969 vs 1971"
+  },
+  {
+   "value": 0.931034,
+   "what": "ratio Finland: 1969 / 1971"
+  },
+  {
+   "value": 1.074074,
+   "what": "ratio Finland: 1971 / 1969"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Finland: 1969 vs 1972"
+  },
+  {
+   "value": 0.852632,
+   "what": "ratio Finland: 1969 / 1972"
+  },
+  {
+   "value": 1.17284,
+   "what": "ratio Finland: 1972 / 1969"
+  },
+  {
+   "value": 2.4,
+   "what": "difference Finland: 1969 vs 1973"
+  },
+  {
+   "value": 0.771429,
+   "what": "ratio Finland: 1969 / 1973"
+  },
+  {
+   "value": 1.296296,
+   "what": "ratio Finland: 1973 / 1969"
+  },
+  {
+   "value": 0.1,
+   "what": "difference Finland: 1970 vs 1971"
+  },
+  {
+   "value": 0.988506,
+   "what": "ratio Finland: 1970 / 1971"
+  },
+  {
+   "value": 1.011628,
+   "what": "ratio Finland: 1971 / 1970"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Finland: 1970 vs 1972"
+  },
+  {
+   "value": 0.905263,
+   "what": "ratio Finland: 1970 / 1972"
+  },
+  {
+   "value": 1.104651,
+   "what": "ratio Finland: 1972 / 1970"
+  },
+  {
+   "value": 1.9,
+   "what": "difference Finland: 1970 vs 1973"
+  },
+  {
+   "value": 0.819048,
+   "what": "ratio Finland: 1970 / 1973"
+  },
+  {
+   "value": 1.22093,
+   "what": "ratio Finland: 1973 / 1970"
+  },
+  {
+   "value": 0.8,
+   "what": "difference Finland: 1971 vs 1972"
+  },
+  {
+   "value": 0.915789,
+   "what": "ratio Finland: 1971 / 1972"
+  },
+  {
+   "value": 1.091954,
+   "what": "ratio Finland: 1972 / 1971"
+  },
+  {
+   "value": 1.8,
+   "what": "difference Finland: 1971 vs 1973"
+  },
+  {
+   "value": 0.828571,
+   "what": "ratio Finland: 1971 / 1973"
+  },
+  {
+   "value": 1.206897,
+   "what": "ratio Finland: 1973 / 1971"
+  },
+  {
+   "value": 1.0,
+   "what": "difference Finland: 1972 vs 1973"
+  },
+  {
+   "value": 0.904762,
+   "what": "ratio Finland: 1972 / 1973"
+  },
+  {
+   "value": 1.105263,
+   "what": "ratio Finland: 1973 / 1972"
+  }
+ ],
+ "entities": {
+  "x": [
+   "1964",
+   "1965",
+   "1966",
+   "1967",
+   "1968",
+   "1969",
+   "1970",
+   "1971",
+   "1972",
+   "1973"
+  ],
+  "series": [
+   "Finland"
+  ]
+ }
+}

@@ -1,0 +1,860 @@
+{
+ "id": "c078",
+ "type": "stacked_bar",
+ "complexity": "5+",
+ "unit": "%",
+ "decimals": 1,
+ "x_is_year": false,
+ "time_along": null,
+ "title": "Share of electricity from coal, hydro, solar, wind and bioenergy, 2022",
+ "x_label": "Country",
+ "y_label": "Share of electricity (%)",
+ "values": [
+  {
+   "x": "Greece",
+   "series": "Coal",
+   "value": 11.1
+  },
+  {
+   "x": "Greece",
+   "series": "Hydro",
+   "value": 7.5
+  },
+  {
+   "x": "Greece",
+   "series": "Solar",
+   "value": 13.8
+  },
+  {
+   "x": "Greece",
+   "series": "Wind",
+   "value": 21.1
+  },
+  {
+   "x": "Greece",
+   "series": "Bioenergy",
+   "value": 1.1
+  },
+  {
+   "x": "Kazakhstan",
+   "series": "Coal",
+   "value": 62.2
+  },
+  {
+   "x": "Kazakhstan",
+   "series": "Hydro",
+   "value": 8.1
+  },
+  {
+   "x": "Kazakhstan",
+   "series": "Solar",
+   "value": 1.6
+  },
+  {
+   "x": "Kazakhstan",
+   "series": "Wind",
+   "value": 2.0
+  },
+  {
+   "x": "Kazakhstan",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Lesotho",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Lesotho",
+   "series": "Hydro",
+   "value": 100.0
+  },
+  {
+   "x": "Lesotho",
+   "series": "Solar",
+   "value": 0.0
+  },
+  {
+   "x": "Lesotho",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "Lesotho",
+   "series": "Bioenergy",
+   "value": 0.0
+  },
+  {
+   "x": "Papua New Guinea",
+   "series": "Coal",
+   "value": 0.0
+  },
+  {
+   "x": "Papua New Guinea",
+   "series": "Hydro",
+   "value": 18.5
+  },
+  {
+   "x": "Papua New Guinea",
+   "series": "Solar",
+   "value": 0.2
+  },
+  {
+   "x": "Papua New Guinea",
+   "series": "Wind",
+   "value": 0.0
+  },
+  {
+   "x": "Papua New Guinea",
+   "series": "Bioenergy",
+   "value": 0.2
+  }
+ ],
+ "series": {
+  "Coal": {
+   "max": {
+    "at": "Kazakhstan",
+    "value": 62.2
+   },
+   "min": {
+    "at": "Lesotho",
+    "value": 0.0
+   },
+   "mean": 18.325
+  },
+  "Hydro": {
+   "max": {
+    "at": "Lesotho",
+    "value": 100.0
+   },
+   "min": {
+    "at": "Greece",
+    "value": 7.5
+   },
+   "mean": 33.525
+  },
+  "Solar": {
+   "max": {
+    "at": "Greece",
+    "value": 13.8
+   },
+   "min": {
+    "at": "Lesotho",
+    "value": 0.0
+   },
+   "mean": 3.9000000000000004
+  },
+  "Wind": {
+   "max": {
+    "at": "Greece",
+    "value": 21.1
+   },
+   "min": {
+    "at": "Lesotho",
+    "value": 0.0
+   },
+   "mean": 5.775
+  },
+  "Bioenergy": {
+   "max": {
+    "at": "Greece",
+    "value": 1.1
+   },
+   "min": {
+    "at": "Kazakhstan",
+    "value": 0.0
+   },
+   "mean": 0.325
+  }
+ },
+ "categories": {
+  "Greece": {
+   "max": {
+    "series": "Wind",
+    "value": 21.1
+   },
+   "min": {
+    "series": "Bioenergy",
+    "value": 1.1
+   },
+   "total": 54.6
+  },
+  "Kazakhstan": {
+   "max": {
+    "series": "Coal",
+    "value": 62.2
+   },
+   "min": {
+    "series": "Bioenergy",
+    "value": 0.0
+   },
+   "total": 73.9
+  },
+  "Lesotho": {
+   "max": {
+    "series": "Hydro",
+    "value": 100.0
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 100.0
+  },
+  "Papua New Guinea": {
+   "max": {
+    "series": "Hydro",
+    "value": 18.5
+   },
+   "min": {
+    "series": "Coal",
+    "value": 0.0
+   },
+   "total": 18.9
+  }
+ },
+ "ranks": {
+  "Coal": [
+   "Kazakhstan",
+   "Greece",
+   "Lesotho",
+   "Papua New Guinea"
+  ],
+  "Hydro": [
+   "Lesotho",
+   "Papua New Guinea",
+   "Kazakhstan",
+   "Greece"
+  ],
+  "Solar": [
+   "Greece",
+   "Kazakhstan",
+   "Papua New Guinea",
+   "Lesotho"
+  ],
+  "Wind": [
+   "Greece",
+   "Kazakhstan",
+   "Lesotho",
+   "Papua New Guinea"
+  ],
+  "Bioenergy": [
+   "Greece",
+   "Papua New Guinea",
+   "Kazakhstan",
+   "Lesotho"
+  ],
+  "_total": [
+   "Lesotho",
+   "Kazakhstan",
+   "Greece",
+   "Papua New Guinea"
+  ]
+ },
+ "overall": {
+  "max": {
+   "x": "Lesotho",
+   "series": "Hydro",
+   "value": 100.0
+  },
+  "min": {
+   "x": "Kazakhstan",
+   "series": "Bioenergy",
+   "value": 0.0
+  }
+ },
+ "numbers": [
+  {
+   "value": 11.1,
+   "what": "value Coal at Greece"
+  },
+  {
+   "value": 7.5,
+   "what": "value Hydro at Greece"
+  },
+  {
+   "value": 13.8,
+   "what": "value Solar at Greece"
+  },
+  {
+   "value": 21.1,
+   "what": "value Wind at Greece"
+  },
+  {
+   "value": 1.1,
+   "what": "value Bioenergy at Greece"
+  },
+  {
+   "value": 62.2,
+   "what": "value Coal at Kazakhstan"
+  },
+  {
+   "value": 8.1,
+   "what": "value Hydro at Kazakhstan"
+  },
+  {
+   "value": 1.6,
+   "what": "value Solar at Kazakhstan"
+  },
+  {
+   "value": 2.0,
+   "what": "value Wind at Kazakhstan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Kazakhstan"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Lesotho"
+  },
+  {
+   "value": 100.0,
+   "what": "value Hydro at Lesotho"
+  },
+  {
+   "value": 0.0,
+   "what": "value Solar at Lesotho"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at Lesotho"
+  },
+  {
+   "value": 0.0,
+   "what": "value Bioenergy at Lesotho"
+  },
+  {
+   "value": 0.0,
+   "what": "value Coal at Papua New Guinea"
+  },
+  {
+   "value": 18.5,
+   "what": "value Hydro at Papua New Guinea"
+  },
+  {
+   "value": 0.2,
+   "what": "value Solar at Papua New Guinea"
+  },
+  {
+   "value": 0.0,
+   "what": "value Wind at Papua New Guinea"
+  },
+  {
+   "value": 0.2,
+   "what": "value Bioenergy at Papua New Guinea"
+  },
+  {
+   "value": 18.325,
+   "what": "mean Coal"
+  },
+  {
+   "value": 51.1,
+   "what": "difference Coal: Greece vs Kazakhstan"
+  },
+  {
+   "value": 0.178457,
+   "what": "ratio Coal: Greece / Kazakhstan"
+  },
+  {
+   "value": 5.603604,
+   "what": "ratio Coal: Kazakhstan / Greece"
+  },
+  {
+   "value": 11.1,
+   "what": "difference Coal: Greece vs Lesotho"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Lesotho / Greece"
+  },
+  {
+   "value": 11.1,
+   "what": "difference Coal: Greece vs Papua New Guinea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Papua New Guinea / Greece"
+  },
+  {
+   "value": 62.2,
+   "what": "difference Coal: Kazakhstan vs Lesotho"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Lesotho / Kazakhstan"
+  },
+  {
+   "value": 62.2,
+   "what": "difference Coal: Kazakhstan vs Papua New Guinea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Coal: Papua New Guinea / Kazakhstan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Coal: Lesotho vs Papua New Guinea"
+  },
+  {
+   "value": 33.525,
+   "what": "mean Hydro"
+  },
+  {
+   "value": 0.6,
+   "what": "difference Hydro: Greece vs Kazakhstan"
+  },
+  {
+   "value": 0.925926,
+   "what": "ratio Hydro: Greece / Kazakhstan"
+  },
+  {
+   "value": 1.08,
+   "what": "ratio Hydro: Kazakhstan / Greece"
+  },
+  {
+   "value": 92.5,
+   "what": "difference Hydro: Greece vs Lesotho"
+  },
+  {
+   "value": 0.075,
+   "what": "ratio Hydro: Greece / Lesotho"
+  },
+  {
+   "value": 13.333333,
+   "what": "ratio Hydro: Lesotho / Greece"
+  },
+  {
+   "value": 11.0,
+   "what": "difference Hydro: Greece vs Papua New Guinea"
+  },
+  {
+   "value": 0.405405,
+   "what": "ratio Hydro: Greece / Papua New Guinea"
+  },
+  {
+   "value": 2.466667,
+   "what": "ratio Hydro: Papua New Guinea / Greece"
+  },
+  {
+   "value": 91.9,
+   "what": "difference Hydro: Kazakhstan vs Lesotho"
+  },
+  {
+   "value": 0.081,
+   "what": "ratio Hydro: Kazakhstan / Lesotho"
+  },
+  {
+   "value": 12.345679,
+   "what": "ratio Hydro: Lesotho / Kazakhstan"
+  },
+  {
+   "value": 10.4,
+   "what": "difference Hydro: Kazakhstan vs Papua New Guinea"
+  },
+  {
+   "value": 0.437838,
+   "what": "ratio Hydro: Kazakhstan / Papua New Guinea"
+  },
+  {
+   "value": 2.283951,
+   "what": "ratio Hydro: Papua New Guinea / Kazakhstan"
+  },
+  {
+   "value": 81.5,
+   "what": "difference Hydro: Lesotho vs Papua New Guinea"
+  },
+  {
+   "value": 5.405405,
+   "what": "ratio Hydro: Lesotho / Papua New Guinea"
+  },
+  {
+   "value": 0.185,
+   "what": "ratio Hydro: Papua New Guinea / Lesotho"
+  },
+  {
+   "value": 3.9,
+   "what": "mean Solar"
+  },
+  {
+   "value": 12.2,
+   "what": "difference Solar: Greece vs Kazakhstan"
+  },
+  {
+   "value": 8.625,
+   "what": "ratio Solar: Greece / Kazakhstan"
+  },
+  {
+   "value": 0.115942,
+   "what": "ratio Solar: Kazakhstan / Greece"
+  },
+  {
+   "value": 13.8,
+   "what": "difference Solar: Greece vs Lesotho"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Lesotho / Greece"
+  },
+  {
+   "value": 13.6,
+   "what": "difference Solar: Greece vs Papua New Guinea"
+  },
+  {
+   "value": 69.0,
+   "what": "ratio Solar: Greece / Papua New Guinea"
+  },
+  {
+   "value": 0.014493,
+   "what": "ratio Solar: Papua New Guinea / Greece"
+  },
+  {
+   "value": 1.6,
+   "what": "difference Solar: Kazakhstan vs Lesotho"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Lesotho / Kazakhstan"
+  },
+  {
+   "value": 1.4,
+   "what": "difference Solar: Kazakhstan vs Papua New Guinea"
+  },
+  {
+   "value": 8.0,
+   "what": "ratio Solar: Kazakhstan / Papua New Guinea"
+  },
+  {
+   "value": 0.125,
+   "what": "ratio Solar: Papua New Guinea / Kazakhstan"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Solar: Lesotho vs Papua New Guinea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Solar: Lesotho / Papua New Guinea"
+  },
+  {
+   "value": 5.775,
+   "what": "mean Wind"
+  },
+  {
+   "value": 19.1,
+   "what": "difference Wind: Greece vs Kazakhstan"
+  },
+  {
+   "value": 10.55,
+   "what": "ratio Wind: Greece / Kazakhstan"
+  },
+  {
+   "value": 0.094787,
+   "what": "ratio Wind: Kazakhstan / Greece"
+  },
+  {
+   "value": 21.1,
+   "what": "difference Wind: Greece vs Lesotho"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Lesotho / Greece"
+  },
+  {
+   "value": 21.1,
+   "what": "difference Wind: Greece vs Papua New Guinea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Papua New Guinea / Greece"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Wind: Kazakhstan vs Lesotho"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Lesotho / Kazakhstan"
+  },
+  {
+   "value": 2.0,
+   "what": "difference Wind: Kazakhstan vs Papua New Guinea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Wind: Papua New Guinea / Kazakhstan"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Wind: Lesotho vs Papua New Guinea"
+  },
+  {
+   "value": 0.325,
+   "what": "mean Bioenergy"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Bioenergy: Greece vs Kazakhstan"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Kazakhstan / Greece"
+  },
+  {
+   "value": 1.1,
+   "what": "difference Bioenergy: Greece vs Lesotho"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Lesotho / Greece"
+  },
+  {
+   "value": 0.9,
+   "what": "difference Bioenergy: Greece vs Papua New Guinea"
+  },
+  {
+   "value": 5.5,
+   "what": "ratio Bioenergy: Greece / Papua New Guinea"
+  },
+  {
+   "value": 0.181818,
+   "what": "ratio Bioenergy: Papua New Guinea / Greece"
+  },
+  {
+   "value": 0.0,
+   "what": "difference Bioenergy: Kazakhstan vs Lesotho"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Bioenergy: Kazakhstan vs Papua New Guinea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Kazakhstan / Papua New Guinea"
+  },
+  {
+   "value": 0.2,
+   "what": "difference Bioenergy: Lesotho vs Papua New Guinea"
+  },
+  {
+   "value": 0.0,
+   "what": "ratio Bioenergy: Lesotho / Papua New Guinea"
+  },
+  {
+   "value": 54.6,
+   "what": "total at Greece"
+  },
+  {
+   "value": 3.6,
+   "what": "difference at Greece: Coal vs Hydro"
+  },
+  {
+   "value": 2.7,
+   "what": "difference at Greece: Coal vs Solar"
+  },
+  {
+   "value": 10.0,
+   "what": "difference at Greece: Coal vs Wind"
+  },
+  {
+   "value": 10.0,
+   "what": "difference at Greece: Coal vs Bioenergy"
+  },
+  {
+   "value": 6.3,
+   "what": "difference at Greece: Hydro vs Solar"
+  },
+  {
+   "value": 13.6,
+   "what": "difference at Greece: Hydro vs Wind"
+  },
+  {
+   "value": 6.4,
+   "what": "difference at Greece: Hydro vs Bioenergy"
+  },
+  {
+   "value": 7.3,
+   "what": "difference at Greece: Solar vs Wind"
+  },
+  {
+   "value": 12.7,
+   "what": "difference at Greece: Solar vs Bioenergy"
+  },
+  {
+   "value": 20.0,
+   "what": "difference at Greece: Wind vs Bioenergy"
+  },
+  {
+   "value": 73.9,
+   "what": "total at Kazakhstan"
+  },
+  {
+   "value": 54.1,
+   "what": "difference at Kazakhstan: Coal vs Hydro"
+  },
+  {
+   "value": 60.6,
+   "what": "difference at Kazakhstan: Coal vs Solar"
+  },
+  {
+   "value": 60.2,
+   "what": "difference at Kazakhstan: Coal vs Wind"
+  },
+  {
+   "value": 62.2,
+   "what": "difference at Kazakhstan: Coal vs Bioenergy"
+  },
+  {
+   "value": 6.5,
+   "what": "difference at Kazakhstan: Hydro vs Solar"
+  },
+  {
+   "value": 6.1,
+   "what": "difference at Kazakhstan: Hydro vs Wind"
+  },
+  {
+   "value": 8.1,
+   "what": "difference at Kazakhstan: Hydro vs Bioenergy"
+  },
+  {
+   "value": 0.4,
+   "what": "difference at Kazakhstan: Solar vs Wind"
+  },
+  {
+   "value": 1.6,
+   "what": "difference at Kazakhstan: Solar vs Bioenergy"
+  },
+  {
+   "value": 2.0,
+   "what": "difference at Kazakhstan: Wind vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "total at Lesotho"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Lesotho: Coal vs Hydro"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Lesotho: Coal vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Lesotho: Coal vs Wind"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Lesotho: Coal vs Bioenergy"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Lesotho: Hydro vs Solar"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Lesotho: Hydro vs Wind"
+  },
+  {
+   "value": 100.0,
+   "what": "difference at Lesotho: Hydro vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Lesotho: Solar vs Wind"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Lesotho: Solar vs Bioenergy"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Lesotho: Wind vs Bioenergy"
+  },
+  {
+   "value": 18.9,
+   "what": "total at Papua New Guinea"
+  },
+  {
+   "value": 18.5,
+   "what": "difference at Papua New Guinea: Coal vs Hydro"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Papua New Guinea: Coal vs Solar"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Papua New Guinea: Coal vs Wind"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Papua New Guinea: Coal vs Bioenergy"
+  },
+  {
+   "value": 18.3,
+   "what": "difference at Papua New Guinea: Hydro vs Solar"
+  },
+  {
+   "value": 18.5,
+   "what": "difference at Papua New Guinea: Hydro vs Wind"
+  },
+  {
+   "value": 18.3,
+   "what": "difference at Papua New Guinea: Hydro vs Bioenergy"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Papua New Guinea: Solar vs Wind"
+  },
+  {
+   "value": 0.0,
+   "what": "difference at Papua New Guinea: Solar vs Bioenergy"
+  },
+  {
+   "value": 0.2,
+   "what": "difference at Papua New Guinea: Wind vs Bioenergy"
+  },
+  {
+   "value": 26.1,
+   "what": "difference in total: Lesotho vs Kazakhstan"
+  },
+  {
+   "value": 45.4,
+   "what": "difference in total: Lesotho vs Greece"
+  },
+  {
+   "value": 81.1,
+   "what": "difference in total: Lesotho vs Papua New Guinea"
+  },
+  {
+   "value": 19.3,
+   "what": "difference in total: Kazakhstan vs Greece"
+  },
+  {
+   "value": 55.0,
+   "what": "difference in total: Kazakhstan vs Papua New Guinea"
+  },
+  {
+   "value": 35.7,
+   "what": "difference in total: Greece vs Papua New Guinea"
+  }
+ ],
+ "entities": {
+  "x": [
+   "Greece",
+   "Kazakhstan",
+   "Lesotho",
+   "Papua New Guinea"
+  ],
+  "series": [
+   "Coal",
+   "Hydro",
+   "Solar",
+   "Wind",
+   "Bioenergy"
+  ]
+ }
+}
